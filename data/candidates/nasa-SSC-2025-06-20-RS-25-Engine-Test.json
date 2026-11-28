@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-SSC-2025-06-20-RS-25-Engine-Test",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-02T09:00:23Z",
   "duration": 529.03,
   "source_file": {
@@ -64,5 +64,6 @@
     445.95,
     478.98,
     512.02
-  ]
+  ],
+  "pass_reason": "same 500 s RS-25 full-duration story as ccf-20261114-08; fifth RS-25 Short"
 }
