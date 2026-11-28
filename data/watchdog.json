@@ -1,8 +1,8 @@
 {
- "at": "2026-11-28T18:20:00Z",
+ "at": "2026-11-28T23:05:00Z",
  "healthy": false,
- "numbers": {"passed": 84, "needs_build": 0, "needs_qa": 0, "build_failed": 96, "uploaded": 275, "dropped": 104, "scheduled_next_48h": 7, "scheduled_nov28_mt": 10, "scheduled_nov29_mt": 1},
- "note": "Nothing to QA. Nov 28 MT full (10). Nov 29 has 1 because the YouTube daily upload cap runs until 2026-11-28T22:52Z; the upload cron fills Nov 29 from the 84 passed Shorts after that, before the 6 PM MT check. Upload (17:32Z), harvest (18:12Z) and stats landing on time. No editor pass: 84 passed is about 8 days of supply and new specs cannot be voiced (ccf-20261128-03 to -10 also failed on ElevenLabs quota).",
- "fixed": ["dashboard data regenerated; Control Room upload was blocked by a permission check this run"],
- "needs_charles": "ElevenLabs quota is used up (0 credits). 96 specs failed to build (ccf-20261122-25 through ccf-20261128-10). Add credits or wait for the monthly reset, then add the IDs to triggers/build-ids and push triggers/build."
+ "numbers": {"passed": 74, "needs_build": 0, "needs_qa": 0, "build_failed": 98, "uploaded": 285, "dropped": 104, "scheduled_next_48h": 14, "scheduled_nov28_mt": 10, "scheduled_nov29_mt": 10, "scheduled_nov30_mt": 1},
+ "note": "Nothing to QA. Pushed triggers/upload right after the YouTube cap lifted (22:52Z); the 23:02Z run uploaded 10 and Nov 29 MT is now full. Nov 30 fills after the cap lifts again ~23:02Z Nov 29. Harvest (18:12Z) and stats landing. No editor pass: 74 passed is about 7 days of supply and new specs cannot be voiced.",
+ "fixed": ["upload started when the cap lifted; Nov 29 filled to 10", "Control Room datasets refreshed"],
+ "needs_charles": "ElevenLabs quota still at 0 credits. 98 specs blocked in build_failed (ccf-20261122-25 through ccf-20261128-12). Add credits or wait for the monthly reset, then list the IDs in triggers/build-ids and push triggers/build."
 }
