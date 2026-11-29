@@ -1,61 +1,72 @@
 {
- "asset_id": "video:919106",
- "source": "dvids",
- "lane": "aviation_naval",
- "matched_query": "hand-harvest",
- "title": "USS Higgins Live Fire Missile Launch B-Roll",
- "description": "PHILIPPINE SEA (Apr. 5, 2024) The Arleigh Burke-class guided-missile destroyer USS Higgins (DDG 76) launches a standard missile 2 (SM-2) from the forward vertical launching system while operating in the Philippine Sea, April 5. Higgins is forward deployed and assigned to Destroyer Squadron (DESRON) 15, the Navy’s largest DESRON and the U.S. 7th fleet’s principal surface force. (U.S. Navy photo by Mass Communication Specialist 1st Class Hannah Fry)",
- "credit": "",
- "page_url": "https://www.dvidshub.net/video/919106/uss-higgins-live-fire-missile-launch-b-roll",
- "via": "DVIDS",
- "license": "public domain",
- "date": "04.05.2024",
- "location_text": "(UNDISCLOSED LOCATION)",
- "id": "dvids-video-919106",
- "status": "passed_over",
- "harvested_at": "2026-11-20T06:00:30Z",
- "duration": 50.538,
- "source_file": {
-  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2404/DOD_110234411/DOD_110234411.mp4",
-  "width": 2704,
-  "height": 1520
- },
- "scene_cuts": [
-  4.97
- ],
- "drama_score": 36,
- "audio": {
-  "silence_starts": [
-   0.0
+  "asset_id": "video:919106",
+  "source": "dvids",
+  "lane": "aviation_naval",
+  "matched_query": "missile launch",
+  "title": "USS Higgins Live Fire Missile Launch B-Roll",
+  "description": "PHILIPPINE SEA (Apr. 5, 2024) The Arleigh Burke-class guided-missile destroyer USS Higgins (DDG 76) launches a standard missile 2 (SM-2) from the forward vertical launching system while operating in the Philippine Sea, April 5. Higgins is forward deployed and assigned to Destroyer Squadron (DESRON) 15, the Navy’s largest DESRON and the U.S. 7th fleet’s principal surface force. (U.S. Navy photo by Mass Communication Specialist 1st Class Hannah Fry)",
+  "keywords": "missile launch, SM-2 standard missile, First to Fight, SM-2 missile, CTF 71/DESRON 15",
+  "date": "2024-04-05T01:24:00-04:00",
+  "date_published": "2024-04-13T06:38:06-04:00",
+  "branch": "Navy",
+  "unit_name": "Commander, Destroyer Squadron 15",
+  "credit": "Petty Officer 1st Class Hannah Fry",
+  "category": "B-Roll",
+  "virin": "240405-N-ZS816-5932",
+  "location": {
+    "city": "",
+    "state": "",
+    "country": "Undisclosed Location",
+    "state_abbreviation": null,
+    "country_abbreviation": "UL"
+  },
+  "page_url": "https://www.dvidshub.net/video/919106/uss-higgins-live-fire-missile-launch-b-roll",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "aspect_ratio": "16:9",
+  "id": "dvids-video-919106",
+  "status": "new",
+  "harvested_at": "2026-11-29T20:53:41Z",
+  "duration": 50.54,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2404/DOD_110234411/DOD_110234411-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 13134199
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    4.97
   ],
-  "silence_ends": [
-   5.0
+  "drama_score": 36,
+  "audio": {
+    "silence_starts": [
+      0.0
+    ],
+    "silence_ends": [
+      5.0
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-919106.jpg",
+  "sheet_times": [
+    1.56,
+    4.69,
+    7.82,
+    10.95,
+    14.07,
+    17.2,
+    20.33,
+    23.46,
+    26.58,
+    29.71,
+    32.84,
+    35.96,
+    39.09,
+    42.22,
+    45.35,
+    48.47
   ]
- },
- "sheet": "data/candidates/dvids-video-919106.jpg",
- "sheet_times": [
-  1.25,
-  3.75,
-  6.25,
-  8.76,
-  11.26,
-  13.76,
-  16.26,
-  18.76,
-  21.27,
-  23.77,
-  26.27,
-  28.77,
-  31.27,
-  33.78,
-  36.28,
-  38.78,
-  41.28,
-  43.78,
-  46.28,
-  48.79
- ],
- "copyright_flags": [],
- "transcript": [],
- "pass_reason": "Single missile launch with no outcome or story"
 }
