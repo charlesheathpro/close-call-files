@@ -1,8 +1,8 @@
 {
- "at": "2026-11-29T10:20:00Z",
+ "at": "2026-11-29T14:22:00Z",
  "healthy": false,
- "numbers": {"passed": 74, "needs_build": 0, "needs_qa": 0, "build_failed": 107, "uploaded": 285, "dropped": 104, "scheduled_nov29_mt": 10, "scheduled_nov30_mt": 1, "scheduled_next_48h": 11},
- "note": "Nothing to QA. Nov 29 MT full. Nov 30 has 1 because YouTube uploadLimitExceeded is active until 2026-11-29T23:03Z; 74 passed are waiting, so the next upload run after the cap fills it. No editor pass: passed supply is ample and new specs cannot be voiced. Harvest (18:12Z Nov 28), builds, uploads, stats and review all landing.",
- "fixed": ["Control Room datasets pipeline, supply, daily, shorts refreshed (summary and health uploads were blocked by a permission check this run)"],
- "needs_charles": "ElevenLabs quota at 0 credits. 107 specs blocked in build_failed (ElevenLabs 401 quota_exceeded). Add credits or upgrade the plan, then push the build_failed IDs to triggers/build-ids."
+ "numbers": {"passed": 74, "needs_build": 0, "needs_qa": 0, "build_failed": 109, "uploaded": 285, "dropped": 104, "scheduled_nov29_et": 10, "scheduled_nov30_et": 1, "scheduled_next_48h": 9},
+ "note": "Nothing to QA. Nov 29 full (10/10). Nov 30 has 1 because YouTube uploadLimitExceeded is active until 2026-11-29T23:03:58Z; 74 passed are waiting and the 23:08Z scheduled upload run (every 3 h, last at 14:08Z) will fill it. No editor pass: passed supply covers 7+ days and new specs cannot be voiced. Harvest (18:12Z Nov 28), builds, uploads, stats and review all landing.",
+ "fixed": ["Control Room: all six datasets uploaded and pointed at new blobs, read back and checksums verified"],
+ "needs_charles": "ElevenLabs quota at 0 credits. 109 specs blocked in build_failed (ElevenLabs 401 quota_exceeded). Add credits or upgrade the plan, then push the build_failed IDs to triggers/build-ids."
 }
