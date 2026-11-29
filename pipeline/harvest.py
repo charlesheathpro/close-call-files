@@ -260,8 +260,22 @@ HOOKS = [(r"\b(infant|baby|child|children|boy|girl|toddler|teen)", 5), (r"\b(dog
          (r"\b(engine test|hot fire|test fire|drop test|crash test|launch|liftoff|landing|ejection|sled|parachute|booster)", 3)]
 
 
-def title_score(title):
+# queries marked "firepower" (detonations, missile shots, live fire) find titles that say "training" or "live fire";
+# for those only the narrow list below counts as routine, and assets once skipped as "routine title" get another look
+FIREPOWER_ROUTINE = re.compile(r"\b(ceremony|change of command|award|memorial|interview|press conference|news conference|q&a|"
+                               r"briefing|graduation|retirement|visit|tour|promotion|reenlistment|recruit|band|concert|psa|"
+                               r"safety tips|funding|greets?|homecoming|welcomes|trailer|recap|spotlight|profile|"
+                               r"maintenance|preparation|prepares?|animation|time-?lapse)\b", re.I)
+FIREPOWER_HOOK = re.compile(r"\b(detonat\w*|blast|explosi\w*|demolition|missile|rocket|launch\w*|fires?|firing|shot|strike|breach\w*|"
+                            r"charge|ordnance|bomb\w*|torpedo|sinkex|gun|artillery|himars|mlrs|patriot|intercept\w*)\b", re.I)
+
+
+def title_score(title, firepower=False):
     t = title or ""
+    if firepower:
+        if FIREPOWER_ROUTINE.search(t) or not FIREPOWER_HOOK.search(t):
+            return -1
+        return 3 + sum(w for rx, w in HOOKS if re.search(rx, t, re.I))
     if ROUTINE.search(t):
         return -1
     return sum(w for rx, w in HOOKS if re.search(rx, t, re.I))
@@ -411,6 +425,7 @@ def main():
         n = min(cfg.get("daily_drama_queries", 12), len(dq))
         queries = [(dq[(day * n + k) % len(dq)], None, 2) for k in range(n)] + queries
     dvids_blocked = False
+    firepower_q = {q["q"] for q in cfg.get("drama_queries", []) if q.get("firepower")}
     for q, q_since, pages in queries:
         try:
             results = search(q, q_since, cfg, max_pages=pages)
@@ -423,8 +438,16 @@ def main():
             continue
         for r in results:
             aid = r.get("id")
-            if aid and aid not in seen and aid not in found:
+            if not aid or aid in found:
+                continue
+            fresh = aid not in seen
+            if q.get("firepower") and not fresh and seen[aid].get("result") == "routine title" \
+                    and title_score(r.get("title"), True) > 0:
+                fresh = True  # skipped by the general routine filter; firepower titles get another look
+            if fresh:
                 found[aid] = (q["lane"], q["q"], r.get("title"))
+                if q.get("firepower"):
+                    firepower_q.add(q["q"])
         print(f"{q['q']!r}: {len(results)} results, {len(found)} new so far")
     # NASA and U.S. federal works on Wikimedia Commons
     day = int(now_utc().strftime("%j"))
@@ -443,14 +466,16 @@ def main():
                 print(f"{src_name} query {q['q']!r} failed: {e}")
         print(f"after {src_name}: {len(found)} new so far")
     # drop routine footage by title, then strongest stories first
-    for aid in [a for a, v in found.items() if title_score(v[2]) < 0]:
+    def tscore(v):
+        return title_score(v[2], v[1] in firepower_q)
+    for aid in [a for a, v in found.items() if tscore(v) < 0]:
         seen[aid] = {"at": iso(), "result": "routine title"}
         found.pop(aid)
     qw = cfg.get("query_weights", {})
-    found = dict(sorted(found.items(), key=lambda kv: -(title_score(kv[1][2]) * qw.get(kv[1][1], 1.0))))
+    found = dict(sorted(found.items(), key=lambda kv: -(tscore(kv[1]) * qw.get(kv[1][1], 1.0))))
     # interleave lanes and sources so each gets a share of the run
     # titles with a hook go first; plain titles only once those run out
-    hooked = {a: v for a, v in found.items() if title_score(v[2]) > 0}
+    hooked = {a: v for a, v in found.items() if tscore(v) > 0}
     plain = {a: v for a, v in found.items() if a not in hooked}
     found = {**interleave(hooked), **interleave(plain)}
     print(f"{len(found)} unseen assets ({len(hooked)} with a hook in the title); processing up to {limit}")
