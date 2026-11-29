@@ -2,7 +2,7 @@
   "asset_id": "nasa:GRC-2021-CN-00008",
   "source": "nasa",
   "lane": "aviation_naval",
-  "matched_query": "fire",
+  "matched_query": "Saffire",
   "title": "Saffire-V Experiment January 2021",
   "description": "A sample of polymethyl methacrylate, also known as Plexiglas, was burned in the Saffire-V experiment. Ribs were manufactured into the material to see how the flame behaved when small structures were incorporated into larger materials. Researchers discovered that fires in microgravity typically grow and burn faster on the thinner ribs and materials as opposed to thicker samples on the right.",
   "keywords": "GRC-2021-CN-00008, Saffire, experiment, fire, fire safety, research, NASA Glenn",
@@ -16,8 +16,8 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-GRC-2021-CN-00008",
-  "status": "passed_over",
-  "harvested_at": "2026-11-12T00:47:26Z",
+  "status": "used",
+  "harvested_at": "2026-11-29T17:54:51Z",
   "duration": 76.0,
   "source_file": {
     "src": "https://images-assets.nasa.gov/video/GRC-2021-CN-00008/GRC-2021-CN-00008~orig.mp4",
@@ -28,7 +28,7 @@
   "transcript_source": "whisper",
   "transcript": [],
   "scene_cuts": [],
-  "drama_score": 50,
+  "drama_score": 52,
   "audio": {
     "silence_starts": [],
     "silence_ends": []
@@ -52,5 +52,5 @@
     68.42,
     73.14
   ],
-  "pass_reason": "abstract green lab footage of small flames; nothing reads on a phone"
+  "used_by": "ccf-20261129-06"
 }
