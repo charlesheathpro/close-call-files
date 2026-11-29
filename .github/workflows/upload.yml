@@ -21,12 +21,15 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install requests tzdata
-      - run: git pull -q --rebase origin main && python pipeline/upload.py
+      - run: git pull -q --rebase origin main && python pipeline/upload.py && (python pipeline/tiktok.py || true)
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           CCF_WORK: ${{ runner.temp }}/ccf
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
       - if: always()
         run: bash scripts/commit.sh "Upload $(date -u +%Y-%m-%dT%H:%M)"
       # GitHub runs scheduled workflows hours late, so each run stays on watch for about 5.5 hours:
@@ -38,10 +41,14 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           CCF_WORK: ${{ runner.temp }}/ccf
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
         run: |
           for i in $(seq 1 21); do
             sleep 900
             git pull -q --rebase -X theirs origin main || { git rebase --abort || true; git pull -q --no-rebase -X ours origin main; }
             python pipeline/upload.py --quiet-if-idle || true
+            python pipeline/tiktok.py || true
             bash scripts/commit.sh "Upload $(date -u +%Y-%m-%dT%H:%M)" || true
           done
