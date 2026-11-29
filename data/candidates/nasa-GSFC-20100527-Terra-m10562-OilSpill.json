@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-GSFC-20100527-Terra-m10562-OilSpill",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-12T00:44:08Z",
   "duration": 204.95,
   "source_file": {
@@ -69,5 +69,6 @@
     172.5,
     185.28,
     198.06
-  ]
+  ],
+  "pass_reason": "static satellite stills, nothing moving"
 }

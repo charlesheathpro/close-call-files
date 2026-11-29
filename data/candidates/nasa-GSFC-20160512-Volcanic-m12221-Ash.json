@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-GSFC-20160512-Volcanic-m12221-Ash",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-10-27T23:17:36Z",
   "duration": 96.68,
   "source_file": {
@@ -103,5 +103,6 @@
     81.15,
     87.16,
     93.18
-  ]
+  ],
+  "pass_reason": "model animation"
 }

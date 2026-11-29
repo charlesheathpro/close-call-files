@@ -26,7 +26,7 @@
   "time_start": 0.0,
   "aspect_ratio": "16:9",
   "id": "dvids-video-848849",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-28T18:09:21Z",
   "duration": 61.13,
   "source_file": {
@@ -77,5 +77,6 @@
     51.15,
     54.94,
     58.73
-  ]
+  ],
+  "pass_reason": "aircraft tiny in the vertical frame for most of the clip; spec drafted and dropped after preview"
 }
