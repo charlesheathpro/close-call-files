@@ -1,4 +1,4 @@
-# Playbook (computed 2026-11-29T03:54:59Z from 254 Shorts older than 48 hours)
+# Playbook (computed 2026-11-29T11:44:52Z from 254 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -23,11 +23,11 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: katrina rooftop hoist, man and boy pulled out through a roof (-0.4, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 169310 views, 102% watched
-- Biggest blast on an Army base in 10 years: 24097 views, 89% watched
-- Parachuting to a sick sailor at sea: 48670 views, 78% watched
+- Raft in heavy seas, 40 miles out: 170139 views, 102% watched
+- Biggest blast on an Army base in 10 years: 24099 views, 89% watched
+- Parachuting to a sick sailor at sea: 48896 views, 78% watched
 - Flipped hull 11 miles out, 3 men on top: 47532 views, 81% watched
-- Engineer rides an F/A-18 through a loop: 41350 views, 83% watched
+- Engineer rides an F/A-18 through a loop: 41372 views, 83% watched
 
 ## Weakest Shorts
 - Florence: 67 people, 12 pets in one day: 131 views, 45% watched
@@ -37,11 +37,12 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
 
 ## QA rejections this week (do not repeat these)
-- ccf-20261121-18: Clean, well-cropped 16mm launch footage, but it is the fourth Artemis II liftoff angle in the queue and shows a routine launch with no visible danger.
-- ccf-20261122-01: r3 removed the animation opener and the interview cut-ins, but the real footage is hazy and distant: the liftoff is a speck for 8 seconds and the in-air capsule shots are pale and repetitive. No visible danger at Short scale, and a pad abort already ran as ccf-20261121-16.
-- ccf-20261122-04: Third F/A-18 incentive ride in this batch with the same hook pattern, and the weakest one: the opener is a calm back-seat shot with sky and no visible maneuver. Interchangeable with -05 and -06.
 - ccf-20261122-10: No danger or close call: a photographer's T-38 ride, mostly cockpit selfies and a ladder shot after the opening formation, and nothing on screen backs the 'landed with every camera still rolling' outcome.
 - ccf-20261122-14: Calm record flight with no danger on screen; about ten seconds on the same altimeter dial, and it is the third X-15 Short from the same documentary in this batch.
 - ccf-20261122-18: Calm blue-sky basket transfer with no visible danger; most of the 30 s is the same underside shot of the Jayhawk from a rain-spotted lens, and the 33 s source has nothing else to cut to. Dropped.
 - ccf-20261122-22: About 35 seconds of grey lunar surface through the LM window with nothing changing; the computer alarms are only narrated, never seen, and the last shot is a letterboxed quarantine room.
 - ccf-20261122-27: One continuous helicopter shot of a normal, uneventful launch for the whole Short; no danger, no turn, and the rocket is small in the frame.
+
+## Changed tonight
+- lane_mix {'rescue': 0.11, 'aviation_naval': 0.79, 'hazards': 0.1} -> {'rescue': 0.09, 'aviation_naval': 0.81, 'hazards': 0.09}
+- query weights for 88 searches

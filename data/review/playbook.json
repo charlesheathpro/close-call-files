@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-29T03:54:59Z",
+  "at": "2026-11-29T11:44:52Z",
   "mature": 254,
   "features": [
     {
@@ -183,6 +183,11 @@
       "effect": 0.25
     },
     {
+      "feature": "story: fighter jet vertical landing",
+      "n": 1,
+      "effect": 0.23
+    },
+    {
       "feature": "story: flooded neighborhood, airboats hand residents to guard high water trucks",
       "n": 1,
       "effect": 0.23
@@ -194,11 +199,6 @@
     },
     {
       "feature": "story: boat aground in breaking surf at night, tethered surface swimmer wades out and walks the boater ashore",
-      "n": 1,
-      "effect": 0.22
-    },
-    {
-      "feature": "story: fighter jet vertical landing",
       "n": 1,
       "effect": 0.22
     },
@@ -233,11 +233,6 @@
       "effect": 0.2
     },
     {
-      "feature": "story: disabled shrimp trawler in breaking surf off a beach, four men hoisted by helicopter",
-      "n": 1,
-      "effect": 0.19
-    },
-    {
       "feature": "story: elderly sailor and dog, disabled sailboat far offshore",
       "n": 1,
       "effect": 0.19
@@ -245,6 +240,11 @@
     {
       "feature": "music: aviation",
       "n": 48,
+      "effect": 0.18
+    },
+    {
+      "feature": "story: disabled shrimp trawler in breaking surf off a beach, four men hoisted by helicopter",
+      "n": 1,
       "effect": 0.18
     },
     {
@@ -378,11 +378,6 @@
       "effect": 0.09
     },
     {
-      "feature": "hook names a child",
-      "n": 18,
-      "effect": 0.08
-    },
-    {
       "feature": "story: boat fire rescue",
       "n": 1,
       "effect": 0.08
@@ -408,6 +403,11 @@
       "effect": 0.08
     },
     {
+      "feature": "hook names a child",
+      "n": 18,
+      "effect": 0.07
+    },
+    {
       "feature": "length under 30 s",
       "n": 64,
       "effect": 0.07
@@ -425,17 +425,17 @@
     {
       "feature": "story: shark bite far offshore, swimmer and litter hoist from a ship plowing through whitecaps (hoist cam)",
       "n": 1,
-      "effect": 0.07
-    },
-    {
-      "feature": "music: sea",
-      "n": 82,
       "effect": 0.06
     },
     {
       "feature": "story: stranded on jetty",
       "n": 1,
       "effect": 0.06
+    },
+    {
+      "feature": "music: sea",
+      "n": 82,
+      "effect": 0.05
     },
     {
       "feature": "source: nasa",
@@ -668,6 +668,11 @@
       "effect": -0.01
     },
     {
+      "feature": "story: uncrewed cargo capsule docks itself to the space station and splashes down",
+      "n": 1,
+      "effect": -0.01
+    },
+    {
       "feature": "source: dvids",
       "n": 200,
       "effect": -0.02
@@ -690,11 +695,6 @@
     {
       "feature": "story: mountain hoist",
       "n": 2,
-      "effect": -0.02
-    },
-    {
-      "feature": "story: uncrewed cargo capsule docks itself to the space station and splashes down",
-      "n": 1,
       "effect": -0.02
     },
     {
@@ -973,6 +973,11 @@
       "effect": -0.11
     },
     {
+      "feature": "story: booster separation seen by long-range tracking cameras",
+      "n": 1,
+      "effect": -0.11
+    },
+    {
       "feature": "story: fishing boat sinks on camera with one man aboard, helicopter hoist",
       "n": 1,
       "effect": -0.11
@@ -986,11 +991,6 @@
       "feature": "story: swimmer lowered over whitecaps to a fishing boat far offshore, basket hoist",
       "n": 1,
       "effect": -0.11
-    },
-    {
-      "feature": "story: booster separation seen by long-range tracking cameras",
-      "n": 1,
-      "effect": -0.12
     },
     {
       "feature": "story: helicopter rescue school in heavy surf and cliffs",
@@ -1133,11 +1133,6 @@
       "effect": -0.16
     },
     {
-      "feature": "music: rescue",
-      "n": 32,
-      "effect": -0.17
-    },
-    {
       "feature": "story: floatplane crash on a mountainside, 11 survivors hoisted",
       "n": 1,
       "effect": -0.17
@@ -1146,6 +1141,11 @@
       "feature": "story: man in fast hurricane floodwater, agent brings him back along a rope with a raft",
       "n": 1,
       "effect": -0.17
+    },
+    {
+      "feature": "music: rescue",
+      "n": 32,
+      "effect": -0.18
     },
     {
       "feature": "story: airliner down in a lagoon, boat pickup off the wing",
@@ -1253,14 +1253,14 @@
       "effect": -0.23
     },
     {
-      "feature": "music: mountain",
-      "n": 18,
-      "effect": -0.24
-    },
-    {
       "feature": "story: rocket engine test cut short",
       "n": 1,
       "effect": -0.24
+    },
+    {
+      "feature": "music: mountain",
+      "n": 18,
+      "effect": -0.25
     },
     {
       "feature": "story: sailboat aground in breaking surf, swimmer drops in, three young men basket-hoisted",
@@ -1303,12 +1303,12 @@
       "effect": -0.32
     },
     {
-      "feature": "story: attic flood hoist",
+      "feature": "story: record-holding spy jet takeoff",
       "n": 1,
-      "effect": -0.35
+      "effect": -0.34
     },
     {
-      "feature": "story: record-holding spy jet takeoff",
+      "feature": "story: attic flood hoist",
       "n": 1,
       "effect": -0.35
     },
@@ -1367,21 +1367,21 @@
     {
       "short_id": "ccf-20261119-10",
       "title": "Raft in heavy seas, 40 miles out",
-      "views": 169310.0,
+      "views": 170139.0,
       "ret": 102.32,
       "score": 2.48
     },
     {
       "short_id": "ccf-20261117-26",
       "title": "Biggest blast on an Army base in 10 years",
-      "views": 24097.0,
+      "views": 24099.0,
       "ret": 89.08,
-      "score": 1.617
+      "score": 1.616
     },
     {
       "short_id": "ccf-20261115-27",
       "title": "Parachuting to a sick sailor at sea",
-      "views": 48670.0,
+      "views": 48896.0,
       "ret": 77.89,
       "score": 1.597
     },
@@ -1390,14 +1390,14 @@
       "title": "Flipped hull 11 miles out, 3 men on top",
       "views": 47532.0,
       "ret": 80.89,
-      "score": 1.573
+      "score": 1.572
     },
     {
       "short_id": "ccf-20261115-53",
       "title": "Engineer rides an F/A-18 through a loop",
-      "views": 41350.0,
+      "views": 41372.0,
       "ret": 83.02,
-      "score": 1.566
+      "score": 1.565
     }
   ],
   "bottom": [
@@ -1434,7 +1434,7 @@
       "title": "Dog hoisted from a sinking catamaran",
       "views": 14.0,
       "ret": 67.2,
-      "score": -2.103
+      "score": -2.102
     }
   ],
   "query_weights": {
@@ -1530,21 +1530,9 @@
   "lane_scores": {
     "rescue": -0.1,
     "hazards": -0.28,
-    "aviation_naval": 0.25
+    "aviation_naval": 0.26
   },
   "qa_rejections_7d": [
-    {
-      "short_id": "ccf-20261121-18",
-      "notes": "Clean, well-cropped 16mm launch footage, but it is the fourth Artemis II liftoff angle in the queue and shows a routine launch with no visible danger."
-    },
-    {
-      "short_id": "ccf-20261122-01",
-      "notes": "r3 removed the animation opener and the interview cut-ins, but the real footage is hazy and distant: the liftoff is a speck for 8 seconds and the in-air capsule shots are pale and repetitive. No visible danger at Short scale, and a pad abort already ran as ccf-20261121-16."
-    },
-    {
-      "short_id": "ccf-20261122-04",
-      "notes": "Third F/A-18 incentive ride in this batch with the same hook pattern, and the weakest one: the opener is a calm back-seat shot with sky and no visible maneuver. Interchangeable with -05 and -06."
-    },
     {
       "short_id": "ccf-20261122-10",
       "notes": "No danger or close call: a photographer's T-38 ride, mostly cockpit selfies and a ladder shot after the opening formation, and nothing on screen backs the 'landed with every camera still rolling' outcome."
@@ -1566,6 +1554,9 @@
       "notes": "One continuous helicopter shot of a normal, uneventful launch for the whole Short; no danger, no turn, and the rocket is small in the frame."
     }
   ],
-  "config_changed_at": "2026-11-28T11:32:29Z",
-  "changed": []
+  "config_changed_at": "2026-11-29T11:44:52Z",
+  "changed": [
+    "lane_mix {'rescue': 0.11, 'aviation_naval': 0.79, 'hazards': 0.1} -> {'rescue': 0.09, 'aviation_naval': 0.81, 'hazards': 0.09}",
+    "query weights for 88 searches"
+  ]
 }
