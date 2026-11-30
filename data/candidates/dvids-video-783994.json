@@ -26,7 +26,7 @@
   "time_start": 0.0,
   "aspect_ratio": "16:9",
   "id": "dvids-video-783994",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-29T21:02:21Z",
   "duration": 90.5,
   "source_file": {
@@ -64,5 +64,6 @@
     75.93,
     81.56,
     87.18
-  ]
+  ],
+  "pass_reason": "about 6 s of launch action; the rest is a drone sitting on its rail"
 }
