@@ -26,7 +26,7 @@
   "time_start": 4.004,
   "aspect_ratio": "16:9",
   "id": "dvids-video-139353",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-29T20:55:47Z",
   "duration": 315.65,
   "source_file": {
@@ -849,5 +849,6 @@
     266.53,
     285.98,
     305.42
-  ]
+  ],
+  "pass_reason": "HiFIRE payload weight checks, no flight"
 }
