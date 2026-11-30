@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-GSFC-20181213-CRYOep8-m13118-LAUNCH",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-05T01:33:46Z",
   "duration": 313.68,
   "source_file": {
@@ -339,5 +339,6 @@
     264.25,
     283.82,
     303.4
-  ]
+  ],
+  "pass_reason": "launch only a few dark distant seconds; mostly interviews and graphics"
 }
