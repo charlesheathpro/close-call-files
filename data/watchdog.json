@@ -1,8 +1,8 @@
 {
- "at": "2026-11-30T14:20:00Z",
+ "at": "2026-11-30T18:22:00Z",
  "healthy": false,
- "numbers": {"passed": 64, "needs_build": 0, "needs_qa": 0, "build_failed": 152, "uploaded": 295, "dropped": 104, "scheduled_nov30": 10, "scheduled_dec01": 1},
- "note": "Nothing to QA. Nov 30 full (10/10). Dec 1 has 1 because YouTube uploadLimitExceeded is active until 2026-11-30T23:17:48Z; 64 passed are waiting (about 6 days of supply), so Dec 1 fills when the cap lifts (the upload run on watch retries every 15 min). No editor pass: new specs cannot be voiced (ElevenLabs 0 credits; all 16 specs written today failed on it). Harvest, builds, stats and upload watch runs are all landing.",
+ "numbers": {"passed": 64, "needs_build": 0, "needs_qa": 0, "build_failed": 157, "uploaded": 295, "dropped": 104, "scheduled_nov30": 10, "scheduled_dec01": 1},
+ "note": "Nothing to QA. Nov 30 full (10/10). Dec 1 has 1 because YouTube uploadLimitExceeded is active until 2026-11-30T23:17:48Z; 64 passed are waiting (about 6 days of supply), so Dec 1 and Dec 2 fill when the cap lifts. No editor pass: new specs cannot be voiced (ElevenLabs 0 credits; the 5 specs written since the last check also failed on it). Harvest, builds, stats and upload runs are all landing.",
  "fixed": ["Control Room: all 6 datasets uploaded and repointed, checksums verified"],
- "needs_charles": "ElevenLabs quota at 0 credits; 152 specs blocked in build_failed. Passed supply runs out around Dec 6. Add credits, then push the build_failed IDs to triggers/build-ids. Alternative: set voice.engine to kokoro in config/channel.json (different narrator voice; not switched without Charles's say)."
+ "needs_charles": "ElevenLabs quota at 0 credits; 157 specs blocked in build_failed. Passed supply runs out around Dec 6. Add credits, then push the build_failed IDs to triggers/build-ids. Alternative: set voice.engine to kokoro in config/channel.json (different narrator voice; not switched without Charles's say)."
 }
