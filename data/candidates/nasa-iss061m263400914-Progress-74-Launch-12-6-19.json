@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-iss061m263400914-Progress-74-Launch-12-6-19",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-10-29T17:24:11Z",
   "duration": 1952.07,
   "source_file": {
@@ -269,7 +269,7 @@
     {
       "s": 145.58,
       "e": 147.95,
-      "text": "TEMPERATURES ARE AROUND 33Â°"
+      "text": "TEMPERATURES ARE AROUND 33\u00c2\u00b0"
     },
     {
       "s": 147.95,
@@ -759,7 +759,7 @@
     {
       "s": 630.63,
       "e": 633.03,
-      "text": "AROUND 33Â° FAHRENHEIT THIS"
+      "text": "AROUND 33\u00c2\u00b0 FAHRENHEIT THIS"
     },
     {
       "s": 633.03,
@@ -2085,5 +2085,6 @@
     1646.63,
     1768.61,
     1890.58
-  ]
+  ],
+  "pass_reason": "Roscosmos launch feed with burned-in logo, 4:3 soft"
 }

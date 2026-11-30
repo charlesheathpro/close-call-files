@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-iss063m262051358-Expedition-63-Progress-76-launch-200723",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-10-29T17:13:55Z",
   "duration": 2487.0,
   "source_file": {
@@ -2809,5 +2809,6 @@
     2097.98,
     2253.39,
     2408.8
-  ]
+  ],
+  "pass_reason": "Roscosmos launch feed with burned-in logo"
 }

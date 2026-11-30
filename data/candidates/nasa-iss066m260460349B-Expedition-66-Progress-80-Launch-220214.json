@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-iss066m260460349B-Expedition-66-Progress-80-Launch-220214",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-10-29T17:00:58Z",
   "duration": 2408.67,
   "source_file": {
@@ -29,7 +29,7 @@
     {
       "s": 0.0,
       "e": 572.71,
-      "text": "♪ Music Playing ♪"
+      "text": "\u266a Music Playing \u266a"
     },
     {
       "s": 572.77,
@@ -2523,5 +2523,6 @@
     2031.89,
     2182.4,
     2332.91
-  ]
+  ],
+  "pass_reason": "Roscosmos launch feed with burned-in logo"
 }

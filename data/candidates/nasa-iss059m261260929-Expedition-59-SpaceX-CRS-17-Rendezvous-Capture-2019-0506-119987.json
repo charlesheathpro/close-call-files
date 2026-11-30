@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-iss059m261260929-Expedition-59-SpaceX-CRS-17-Rendezvous-Capture-2019-0506-119987",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-02T20:34:00Z",
   "duration": 6623.25,
   "source_file": {
@@ -1439,17 +1439,17 @@
     {
       "s": 1819.52,
       "e": 1820.02,
-      "text": "âª"
+      "text": "\u00e2\u0099\u00aa"
     },
     {
       "s": 1820.02,
       "e": 1820.15,
-      "text": "âª"
+      "text": "\u00e2\u0099\u00aa"
     },
     {
       "s": 1820.15,
       "e": 1912.68,
-      "text": "âª"
+      "text": "\u00e2\u0099\u00aa"
     },
     {
       "s": 1912.68,
@@ -4844,5 +4844,6 @@
     5587.95,
     6001.87,
     6415.79
-  ]
+  ],
+  "pass_reason": "5.9 GB 110 minute source too heavy to build; Dragon arrival story ran Nov 16 (ccf-20261116-18)"
 }
