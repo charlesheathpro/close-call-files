@@ -1,8 +1,8 @@
 {
- "at": "2026-11-30T02:20:00Z",
+ "at": "2026-11-30T06:22:00Z",
  "healthy": false,
- "numbers": {"passed": 64, "needs_build": 0, "needs_qa": 0, "build_failed": 128, "uploaded": 295, "dropped": 104, "scheduled_nov29_mt": 10, "scheduled_nov30_mt": 10, "scheduled_dec01_mt": 1},
- "note": "Nothing to QA. Nov 29 and Nov 30 full (10/10). Dec 1 has 1 because YouTube uploadLimitExceeded is active until 2026-11-30T23:17:48Z; 64 passed are waiting, so Dec 1 fills when the cap lifts. No editor pass: new specs cannot be voiced (ElevenLabs 0 credits; all 23 specs written Nov 29 failed on it) and the passed backlog already covers about 6 days. Harvest, builds, uploads, stats all landing.",
- "fixed": ["Control Room: pipeline, health, supply, daily uploaded and repointed, checksums verified; shorts and summary uploads blocked by a permission check"],
- "needs_charles": "ElevenLabs quota at 0 credits; 128 specs blocked in build_failed. Add credits, then push the build_failed IDs to triggers/build-ids. Alternative: set voice.engine to kokoro in config/channel.json (different narrator voice; not switched without Charles's say)."
+ "numbers": {"passed": 64, "needs_build": 0, "needs_qa": 0, "build_failed": 136, "uploaded": 295, "dropped": 104, "scheduled_nov30_et": 10, "scheduled_dec01_et": 1},
+ "note": "Nothing to QA. Nov 30 full (10/10). Dec 1 has 1 because YouTube uploadLimitExceeded is active until 2026-11-30T23:17:48Z; 64 passed are waiting, so Dec 1 fills on the first upload run after the cap lifts. No editor pass: new specs cannot be voiced (ElevenLabs 0 credits; the 8 specs written Nov 29 night also failed on it) and the passed backlog covers about 6 days. Harvest, builds, stats landing; upload runs are no-ops while the cap is active.",
+ "fixed": ["Control Room: all 6 datasets uploaded and repointed, checksum verified"],
+ "needs_charles": "ElevenLabs quota at 0 credits; 136 specs blocked in build_failed. Add credits, then push the build_failed IDs to triggers/build-ids. Alternative: set voice.engine to kokoro in config/channel.json (different narrator voice; not switched without Charles's say)."
 }
