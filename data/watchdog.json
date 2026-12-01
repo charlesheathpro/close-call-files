@@ -1,8 +1,8 @@
 {
- "at": "2026-12-01T10:22:00Z",
+ "at": "2026-12-01T14:22:00Z",
  "healthy": false,
- "numbers": {"passed": 54, "needs_build": 0, "needs_qa": 0, "build_failed": 179, "uploaded": 305, "dropped": 104, "scheduled_dec01_mt": 10, "scheduled_dec02_mt": 1, "scheduled_next_48h": 11},
- "note": "Nothing to QA. Dec 1 (MT) is full at 10. Dec 2 has 1 because the YouTube uploadLimitExceeded cap runs until 2026-12-01T23:34Z. 54 passed Shorts are waiting, enough for about 5 days, so the first upload run after the cap lifts fills Dec 2. Upload, harvest and stats runs are landing on time. No editor pass: new specs can't be voiced while ElevenLabs is at 0 credits (179 blocked, all with the same quota error).",
- "fixed": ["Control Room datasets regenerated; 5 of 6 re-uploaded (summary upload was refused by a permission check this run)"],
- "needs_charles": "ElevenLabs quota is at 0 credits and 179 specs are stuck in build_failed. The passed supply runs out around Dec 5 to 6. Add credits, then push the build_failed IDs to triggers/build-ids. Alternative: set voice.engine to kokoro in config/channel.json (a different narrator voice; not switched without Charles's say)."
+ "numbers": {"passed": 54, "needs_build": 0, "needs_qa": 0, "build_failed": 185, "uploaded": 305, "dropped": 104, "scheduled_dec01_mt": 10, "scheduled_dec02_mt": 1, "scheduled_next_48h": 11},
+ "note": "Nothing to QA. Dec 1 (MT) is full at 10. Dec 2 has 1 because the YouTube uploadLimitExceeded cap runs until 2026-12-01T23:34Z; 54 passed Shorts are waiting, so the first upload run after the cap lifts fills Dec 2. Upload, harvest and stats runs are landing. No editor pass: every build since the quota ran out fails with ElevenLabs 401 quota_exceeded (185 blocked, 6 more since 10:22Z), so new specs would only add to build_failed.",
+ "fixed": ["Control Room datasets regenerated; health, supply, daily, shorts re-uploaded (summary and pipeline uploads refused by a permission check this run)"],
+ "needs_charles": "ElevenLabs quota is at 0 credits and 185 specs are stuck in build_failed. The passed supply runs out around Dec 5 to 6. Add credits, then push the build_failed IDs to triggers/build-ids. Alternative: set voice.engine to kokoro in config/channel.json (a different narrator voice; not switched without Charles's say)."
 }
