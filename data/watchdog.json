@@ -1,8 +1,8 @@
 {
- "at": "2026-11-30T22:20:00Z",
+ "at": "2026-12-01T02:20:00Z",
  "healthy": false,
- "numbers": {"passed": 64, "needs_build": 0, "needs_qa": 0, "build_failed": 161, "uploaded": 295, "dropped": 104, "scheduled_nov30": 10, "scheduled_dec01": 1, "scheduled_dec02": 0},
- "note": "Nothing to QA. Nov 30 full. Dec 1 and Dec 2 are short only because YouTube uploadLimitExceeded runs until 2026-11-30T23:17:48Z; 64 passed are waiting (about 6 days). Upload runs are sparse (last 10:31Z), so a follow-up at 23:30Z checks for an upload run and pushes triggers/upload if none. No editor pass: new specs cannot be voiced (ElevenLabs 0 credits; the 4 specs written this afternoon also failed on it).",
- "fixed": ["Control Room: health, supply, daily, shorts uploaded and repointed (checksum verified); summary and pipeline uploads were refused by a permission check this run and still show the 18:20Z data", "Follow-up scheduled 23:30Z to start an upload once the YouTube cap lifts"],
- "needs_charles": "ElevenLabs quota at 0 credits; 161 specs blocked in build_failed. Passed supply runs out around Dec 6. Add credits, then push the build_failed IDs to triggers/build-ids. Alternative: set voice.engine to kokoro in config/channel.json (different narrator voice; not switched without Charles's say)."
+ "numbers": {"passed": 54, "needs_build": 0, "needs_qa": 0, "build_failed": 164, "uploaded": 305, "dropped": 104, "scheduled_nov30_mt": 10, "scheduled_dec01_mt": 10, "scheduled_dec02_mt": 1},
+ "note": "Nothing to QA. Nov 30 and Dec 1 (MT) full with 10 each. Dec 2 has 1 because YouTube uploadLimitExceeded runs until 2026-12-01T23:34Z (the 23:32Z run uploaded 10 and then hit the cap again). 54 passed are waiting, about 5 days of supply, so the next upload run after the cap lifts fills Dec 2. Upload, harvest and stats runs are all landing on time. No editor pass this run: new specs can't be voiced (ElevenLabs is at 0 credits, and the 3 specs written at 01:00Z also failed on it).",
+ "fixed": ["Control Room: health, supply, daily, shorts and pipeline uploaded and repointed (health checksum verified on readback); the summary upload was refused by a permission check again and still shows the 18:20Z data"],
+ "needs_charles": "ElevenLabs quota at 0 credits; 164 specs stuck in build_failed. Passed supply runs out around Dec 5 to 6. Add credits, then push the build_failed IDs to triggers/build-ids. Alternative: set voice.engine to kokoro in config/channel.json (different narrator voice; not switched without Charles's say)."
 }
