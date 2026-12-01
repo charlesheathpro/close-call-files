@@ -1,26 +1,25 @@
-# Editor notes (review of Nov 29, 2026, evening run)
+# Editor notes (review of Nov 30, 2026)
 
 ## Where we are
-585 subscribers (up 12 since the morning review), 295 Shorts uploaded, no rejections. Next 24 h: 10 of 10 booked. Passed buffer 64 (aviation and naval 42, rescue 15, hazards 7), enough to about Dec 6. Harvest: 6 new clips (DVIDS blocked), 2,002 unused.
+622 subscribers (up 37, best day yet), 305 Shorts uploaded, no rejections. Next 24 h: 10 of 10 booked. Passed buffer 54 (aviation and naval 37, rescue 11, hazards 6), enough to about Dec 6. Harvest: 15 new, 1,868 unused.
 
 ## Today's job
-ElevenLabs credits are still at zero: 128 specs sit in build_failed on quota. Write only a few specs, rescue and hazards first, until credits return. Never lower the bar.
+ElevenLabs credits are still at zero: 164 specs sit in build_failed on quota. Write only a few specs, rescue and hazards first. Never lower the bar.
 
-## Numbers (257 mature Shorts)
-- Last 16 days: rescue 72 Shorts, median 1,246 views, 66% watched, 180 subs. Aviation and naval 58, median 1,397, 78%, 215 subs.
-- Last 10 mature: median 65% watched (three still show 0 from analytics lag). Best: F-35B vertical landing 124%, frozen football smash 89%. Weakest: cruise ship hoist 44%.
-- Day one leaders: island full of live bombs 3,261, old bombs off a Hawaii beach 3,010, icebreaker 1,596. Raft in heavy seas now 170,436.
+## Numbers (269 mature Shorts)
+- Last 16 days: rescue 74 Shorts, median 1,233 views, 66% watched, 185 subs. Aviation and naval 64, median 1,312, 77%, 226 subs.
+- Last 10 mature: median 59% watched, down from 65. Dragging: space hardware and calm launches (Falcon Heavy 52%, Moon capsule 53%), HIMARS 53%, snowmelt rope rescue 40%.
+- Day one and two leaders: Island full of live bombs 25,595, old bombs off a Hawaii beach 7,806, icebreaker 3,633, spy plane with a car on its tail 3,468.
 
 ## Do more
-- Huge visible impacts and live ordnance: blasts, unexploded bombs, missiles or gunfire hitting ships.
+- Live ordnance and huge visible blasts: unexploded bombs, demolitions, gunfire hitting ships.
 - One raft or boat against a big sea, distance in line one.
-- Machines doing something startling: icebreakers, hovering jets, refuelling inches apart, test smashes.
-- Tsunamis seen with a place name.
+- Startling machines: icebreakers, odd landings, jets going vertical, refuelling inches apart.
 
 ## Do less
-- Hoists in calm conditions and long helicopter lifts with no visible peril.
-- Controlled or routine fire and calm launches (launch deck ignition 42 views, prescribed burn 40%).
+- Rocket and capsule hardware stories with no danger on screen.
+- Hoists in calm water and long lifts with no visible peril.
 - Repeating a hook, ship or rocket within 3 days.
 
 ## Lane mix
-learn.py set rescue 0.09, aviation and naval 0.81, hazards 0.09. Kept: aviation holds viewers 12 points longer with more subscribers over 130 recent Shorts. The buffer is aviation heavy (42 of 64), so write rescue and hazards first.
+learn.py left rescue 0.09, aviation and naval 0.81, hazards 0.09. Kept: aviation holds viewers 11 points longer with more subscribers over 146 recent Shorts. Inside aviation, lean to blasts and ordnance over space. The buffer is aviation heavy (37 of 54), so write rescue and hazards first.
