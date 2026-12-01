@@ -17,7 +17,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "commons-NASA-s-Ascent-Abort-2-Flight-Test-Launches-atop-Northrop-Gru",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-21T17:03:41Z",
   "duration": 125.68,
   "source_file": {
@@ -204,5 +204,6 @@
     105.62,
     113.44,
     121.27
-  ]
+  ],
+  "pass_reason": "Ascent Abort-2 already ran (ccf-20261028-08)"
 }

@@ -17,7 +17,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "commons-NASA-s-Ascent-Abort-2-Test-of-Orion",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-21T17:05:59Z",
   "duration": 98.25,
   "source_file": {
@@ -60,5 +60,6 @@
     82.48,
     88.59,
     94.7
-  ]
+  ],
+  "pass_reason": "Ascent Abort-2 already ran; this is a preview animation"
 }

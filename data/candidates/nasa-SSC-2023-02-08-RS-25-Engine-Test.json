@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-SSC-2023-02-08-RS-25-Engine-Test",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-02T08:57:01Z",
   "duration": 522.03,
   "source_file": {
@@ -81,5 +81,6 @@
     440.04,
     472.64,
     505.24
-  ]
+  ],
+  "pass_reason": "500 s RS-25 hot fire already ran (ccf-20261114-08); RS-25 Short ran Nov 29"
 }
