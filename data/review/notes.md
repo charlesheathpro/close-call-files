@@ -9,8 +9,7 @@ ElevenLabs credits are still at zero: 206 specs sit in build_failed on quota. Wr
 ## Numbers (284 mature Shorts)
 - Last 16 days: aviation and naval 70 Shorts, median 1,386 views, 78% watched, 248 subs. Rescue 60, median 1,223, 66%, 177 subs. Hazards 10, median 1,290, 75%, 33 subs.
 - Last 10 mature: median 74% watched, up from 59. Low: burning Osprey mockup drill 47%, THAAD intercept 62%, hovercraft beach run 63%.
-- Top of the last 10 days: Island full of live bombs 34,937, California harbor tsunami 27,174, Army base blast 24,192 (89%), Harpoon hits a warship 21,593, missiles hitting a warship 15,559.
-- Young leaders: shuttle boosters breaking away 1,488, Green Berets blow an 1897 bridge 1,320, NASCAR parachute jump 1,241.
+- Top of the last 10 days: Island full of live bombs 34,937, California harbor tsunami 27,174, Army base blast 24,192 (89%), Harpoon hits a warship 21,593.
 
 ## Do more
 - Live ordnance and huge visible blasts: old bombs, demolitions, missiles hitting ships.
