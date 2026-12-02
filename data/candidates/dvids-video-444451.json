@@ -22,7 +22,7 @@
   "time_start": 0.0,
   "aspect_ratio": "",
   "id": "dvids-video-444451",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-02T08:55:39Z",
   "duration": 51.97,
   "source_file": {
@@ -62,5 +62,6 @@
     43.43,
     46.64,
     49.86
-  ]
+  ],
+  "pass_reason": "gray 640x480 FLIR tracking of a calm boat; no capture on screen"
 }
