@@ -26,7 +26,7 @@
   "time_start": 1.16783,
   "aspect_ratio": "16:9",
   "id": "dvids-video-630562",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-08T16:25:09Z",
   "duration": 190.44,
   "source_file": {
@@ -387,5 +387,6 @@
     160.45,
     172.25,
     184.04
-  ]
+  ],
+  "pass_reason": "contains network news footage (CBSN, MSNBC); non-federal content"
 }
