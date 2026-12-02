@@ -1,0 +1,65 @@
+{
+  "asset_id": "video:753295",
+  "source": "dvids",
+  "lane": "rescue",
+  "matched_query": "rss-tag",
+  "title": "Coast Guard rescues 2 jet skiers near Texas City, Texas",
+  "description": "A Coast Guard Station Galveston boat crew locates and rescues two overdue jet skiers approximately two miles north of the Texas City Dike in Texas City, Texas, May 19, 2020. Coast Guard Sector Houston-Galveston watchstanders received a report of an overdue jet ski with two people aboard the previous night and issued an urgent marine information broadcast. (U.S. Coast Guard video)",
+  "keywords": "",
+  "date": "05.19.2020",
+  "date_published": "05.19.2020 17:47",
+  "branch": "",
+  "unit_name": "U.S. Coast Guard Heartland",
+  "credit": "U.S. Coast Guard Heartland",
+  "category": "",
+  "virin": "200519-G-G0108-2001",
+  "location": {
+    "city": "TEXAS, US"
+  },
+  "page_url": "https://www.dvidshub.net/video/753295",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "aspect_ratio": "",
+  "id": "dvids-video-753295",
+  "status": "passed_over",
+  "harvested_at": "2026-12-02T13:13:20Z",
+  "duration": 58.26,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2005/DOD_107821568/DOD_107821568-640x480-922k.mp4",
+    "width": 640,
+    "height": 480
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [],
+  "drama_score": 94,
+  "audio": {
+    "silence_starts": [
+      0.0
+    ],
+    "silence_ends": [
+      58.3
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-753295.jpg",
+  "sheet_times": [
+    1.81,
+    5.42,
+    9.03,
+    12.64,
+    16.25,
+    19.86,
+    23.47,
+    27.08,
+    30.69,
+    34.3,
+    37.91,
+    41.52,
+    45.13,
+    48.74,
+    52.35,
+    55.96
+  ],
+  "pass_reason": "night grey FLIR; jet ski rescues already used twice"
+}
