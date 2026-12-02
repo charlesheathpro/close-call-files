@@ -17,7 +17,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "commons-NOAA-Shares-Flashy-First-Imagery-from-GOES-18-Lightning-Mapp",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-05T01:50:04Z",
   "duration": 136.38,
   "source_file": {
@@ -63,5 +63,6 @@
     114.65,
     123.14,
     131.63
-  ]
+  ],
+  "pass_reason": "satellite data visualization with text cards, nothing physical on screen"
 }

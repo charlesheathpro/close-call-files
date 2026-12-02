@@ -17,7 +17,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "commons-NOAA-Satellites-Monitor-Canadian-Wildfires-and-Smoke-NESDIS-",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-10-29T17:26:15Z",
   "duration": 134.07,
   "source_file": {
@@ -67,5 +67,6 @@
     112.7,
     121.05,
     129.39
-  ]
+  ],
+  "pass_reason": "satellite data visualization with text cards, nothing physical on screen"
 }
