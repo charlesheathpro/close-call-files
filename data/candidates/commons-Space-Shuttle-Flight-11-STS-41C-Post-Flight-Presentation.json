@@ -17,7 +17,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "commons-Space-Shuttle-Flight-11-STS-41C-Post-Flight-Presentation",
-  "status": "used",
+  "status": "passed_over",
   "harvested_at": "2026-11-21T05:12:48Z",
   "duration": 1159.52,
   "source_file": {
@@ -1412,5 +1412,6 @@
     1050.36,
     1122.8
   ],
-  "used_by": "ccf-20261124-14"
+  "used_by": "ccf-20261124-14",
+  "pass_reason": "STS-41C Solar Max story already told in ccf-20261124-14"
 }
