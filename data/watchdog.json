@@ -1,22 +1,21 @@
 {
- "at": "2026-12-01T23:56:00Z",
+ "at": "2026-12-02T02:26:00Z",
  "healthy": false,
  "numbers": {
   "passed": 44,
   "needs_build": 0,
   "needs_qa": 0,
-  "build_failed": 198,
+  "build_failed": 206,
   "uploaded": 315,
   "dropped": 104,
-  "scheduled_dec01_mt_remaining": 2,
+  "scheduled_next_48h": 12,
   "scheduled_dec02_mt": 10,
-  "scheduled_next_48h": 4,
   "scheduled_dec03_mt": 1
  },
- "note": "Nothing to QA. Dec 1 (MT) is full. Dec 2 has 1 because YouTube's uploadLimitExceeded cap runs until 2026-12-01T23:34Z; 54 passed Shorts are waiting. GitHub has skipped every scheduled upload run since 12:10Z, so this run pushes triggers/upload right after the cap lifts. No editor pass: every build still fails with ElevenLabs 401 quota_exceeded (198 blocked), so new specs would only add to build_failed. Harvest ran Nov 30 23:15Z; today's 10:07Z scheduled harvest was skipped by GitHub (still inside 30 h). Update 23:56Z: the triggered upload run at 23:35Z uploaded 10; Dec 2 is full, Dec 3 fills on the next daily window.",
+ "note": "Nothing to QA. Dec 2 (MT) is full with 10. Dec 3 has 1 because YouTube's uploadLimitExceeded cap runs until 2026-12-02T23:39Z; 44 passed Shorts are waiting, enough for Dec 3 through about Dec 6. No editor pass: every build still fails with ElevenLabs 401 quota_exceeded (206 blocked), so new specs only add to build_failed. Harvest last landed Nov 30 23:25Z (inside 30 h until 05:25Z Dec 2). Upload and stats runs landed within window.",
  "fixed": [
-  "Control Room: pipeline, daily and shorts datasets uploaded, repointed and read back; summary, health and supply uploads were blocked by a permission check in this session and still show the 18:20Z data",
-  "triggers/upload pushed after the 23:34Z cap lift"
+  "Control Room: all 6 datasets uploaded, repointed and read back"
  ],
- "needs_charles": "ElevenLabs quota is at 0 credits and 198 specs are stuck in build_failed. The 54 passed Shorts run out around Dec 6. Add credits, then push the build_failed IDs to triggers/build-ids. Alternative: set voice.engine to kokoro in config/channel.json (a different narrator voice; not switched without Charles's say)."
+ "todo_next_run": "After 23:39Z Dec 2, if no upload run has landed, push date > triggers/upload to fill Dec 3. If harvest has not landed by 05:25Z Dec 2, push archive to triggers/harvest.",
+ "needs_charles": "ElevenLabs quota is at 0 credits and 206 specs are stuck in build_failed. The 44 passed Shorts run out around Dec 6. Add credits, then push the build_failed IDs to triggers/build-ids. Alternative: switch voice.engine to kokoro in config/channel.json (a different narrator voice; not switched without Charles's say)."
 }
