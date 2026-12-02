@@ -1,21 +1,21 @@
 {
- "at": "2026-12-02T18:22:00Z",
+ "at": "2026-12-02T22:22:00Z",
  "healthy": false,
  "numbers": {
   "passed": 44,
   "needs_build": 0,
   "needs_qa": 0,
-  "build_failed": 235,
+  "build_failed": 242,
   "uploaded": 315,
   "dropped": 104,
-  "scheduled_next_48h": 7,
+  "scheduled_next_48h": 4,
   "scheduled_dec02_mt": 10,
   "scheduled_dec03_mt": 1
  },
- "note": "Nothing to QA. Dec 2 full with 10. Dec 3 has 1 because YouTube's uploadLimitExceeded cap runs until 2026-12-02T23:39Z; 44 passed Shorts are waiting (enough through about Dec 6). No editor pass: every build still fails with ElevenLabs 401 quota_exceeded (235 blocked, now including ccf-20261202-17 to 21), so new specs only add to build_failed. Upload ran 16:02Z, harvest 07:54Z, stats Dec 2: all landing.",
+ "note": "Nothing to QA. Dec 2 full with 10. Dec 3 has 1 because YouTube's uploadLimitExceeded cap runs until 2026-12-02T23:39Z; the hourly upload cron (:41) should fill Dec 3 at 23:41Z from the 44 passed Shorts (enough through about Dec 6). No editor pass: every build still fails with ElevenLabs 401 quota_exceeded (242 blocked, now including ccf-20261202-22 to 28 from today's editor runs), so new specs only add to build_failed. Harvest 07:54Z, stats 13:14Z, upload cron running: all landing.",
  "fixed": [
-  "Control Room: pipeline and daily uploaded, repointed and read back; summary, health, supply and shorts uploads were refused by a permission check and still point at the 14:25Z files"
+  "Control Room: all 6 datasets uploaded, repointed and read back (hashes match)"
  ],
- "todo_next_run": "After 23:39Z Dec 2, if no upload run has landed, push date > triggers/upload to fill Dec 3. Retry the four refused dataset uploads.",
- "needs_charles": "ElevenLabs quota is at 0 credits and 235 specs are stuck in build_failed. The 44 passed Shorts run out around Dec 6. Add credits, then push the build_failed IDs to triggers/build-ids. Alternative: switch voice.engine to kokoro in config/channel.json (a different narrator voice; not switched without Charles's say)."
+ "todo_next_run": "If no upload run has landed after 23:41Z Dec 2 and Dec 3 still has fewer than 10, push date > triggers/upload.",
+ "needs_charles": "ElevenLabs quota is at 0 credits and 242 specs are stuck in build_failed. The 44 passed Shorts run out around Dec 6. Add credits, then push the build_failed IDs to triggers/build-ids. Alternative: switch voice.engine to kokoro in config/channel.json (works in build.yml today, but a different narrator voice; not switched without Charles's say)."
 }
