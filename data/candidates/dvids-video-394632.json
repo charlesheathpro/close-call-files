@@ -1,0 +1,65 @@
+{
+  "asset_id": "video:394632",
+  "source": "dvids",
+  "lane": "rescue",
+  "matched_query": "tag-rss",
+  "title": "Coast Guard Engages Lancha in High-Speed Chase",
+  "description": "Air Station Corpus Christi and Station South Padre Island chase down a lancha fishing illegally in U.S. waters March 13, 2015.\nU.S. Coast Guard video by Air Station Corpus Christi.",
+  "keywords": "",
+  "date": "2015-03-13T00:00:00Z",
+  "credit": "Courtesy Video, U.S. Coast Guard PADET Texas",
+  "virin": "150313-G-xx999-001",
+  "location": {
+    "text": "TEXAS, US"
+  },
+  "page_url": "https://www.dvidshub.net/video/394632/",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "id": "dvids-video-394632",
+  "status": "passed_over",
+  "harvested_at": "2026-12-03T12:46:28Z",
+  "duration": 29.84,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1503/DOD_102294552/DOD_102294552.mp4",
+    "width": 1280,
+    "height": 720
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    2.0,
+    4.0,
+    7.07,
+    13.45
+  ],
+  "drama_score": 93,
+  "audio": {
+    "silence_starts": [
+      0.0
+    ],
+    "silence_ends": [
+      4.0
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-394632.jpg",
+  "sheet_times": [
+    0.92,
+    2.75,
+    4.59,
+    6.42,
+    8.25,
+    10.09,
+    11.92,
+    13.76,
+    15.59,
+    17.42,
+    19.26,
+    21.09,
+    22.93,
+    24.76,
+    26.59,
+    28.43
+  ],
+  "pass_reason": "boats tiny in frame after the first 10 s, about 20 s usable"
+}
