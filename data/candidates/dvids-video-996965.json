@@ -1,0 +1,65 @@
+{
+  "asset_id": "video:996965",
+  "source": "dvids",
+  "lane": "hazards",
+  "matched_query": "tag-rss",
+  "title": "Mt. Wilson during Eaton Fire",
+  "description": "Views from Mt. Wilson on edge of the Eaton Fire, January 14, 2025 (Forest Service video by Andrew Avitt)",
+  "keywords": "",
+  "date": "2025-01-14T00:00:00Z",
+  "credit": "Video by Andrew Avitt, Forest Service",
+  "virin": "250114-O-NM884-9030",
+  "location": {
+    "text": "CALIFORNIA, US"
+  },
+  "page_url": "https://www.dvidshub.net/video/996965/",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "id": "dvids-video-996965",
+  "status": "passed_over",
+  "harvested_at": "2026-12-03T16:57:55Z",
+  "duration": 102.5,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2602/DOD_111539238/DOD_111539238.mp4",
+    "width": 3840,
+    "height": 2160
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    21.66,
+    36.14,
+    45.55,
+    84.82
+  ],
+  "drama_score": 67,
+  "audio": {
+    "silence_starts": [
+      0.0
+    ],
+    "silence_ends": [
+      102.5
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-996965.jpg",
+  "sheet_times": [
+    3.19,
+    9.56,
+    15.94,
+    22.31,
+    28.69,
+    35.06,
+    41.44,
+    47.81,
+    54.19,
+    60.56,
+    66.94,
+    73.31,
+    79.69,
+    86.06,
+    92.44,
+    98.81
+  ],
+  "pass_reason": "same Mount Wilson story as ccf-20261203-22 (cited there as extra source)"
+}
