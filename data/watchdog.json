@@ -1,19 +1,19 @@
 {
- "at": "2026-12-03T14:23:00Z",
+ "at": "2026-12-03T18:20:00Z",
  "healthy": false,
  "numbers": {
   "passed": 34,
   "needs_build": 0,
   "needs_qa": 0,
-  "build_failed": 271,
+  "build_failed": 279,
   "uploaded": 325,
   "dropped": 104,
-  "scheduled_next_48h": 9,
+  "scheduled_next_48h": 7,
   "scheduled_dec03_mt": 10,
   "scheduled_dec04_mt": 1
  },
- "note": "Nothing to QA. Dec 3 full with 10. Dec 4 has 1; YouTube uploadLimitExceeded runs until 2026-12-04T02:18Z, then the upload cron fills Dec 4 from the 34 passed Shorts. Every build still fails with ElevenLabs 401 quota_exceeded (271 blocked, now through ccf-20261203-18), so no editor pass: new specs would only add to build_failed. Harvest Dec 3 12:47Z, stats Dec 3 01:54Z, builds and uploads (14:04Z) landing.",
- "fixed": ["Control Room: 6 of 6 datasets refreshed and read back"],
+ "note": "Nothing to QA. Dec 3 full with 10. Dec 4 has 1; YouTube uploadLimitExceeded until 2026-12-04T02:18Z, then the upload cron fills Dec 4 from the 34 passed Shorts (enough for Dec 4, 5 and 6). Every build still fails with ElevenLabs 401 quota_exceeded (279 blocked, now through ccf-20261203-26), so no editor pass. Harvest Dec 3 12:47Z, stats Dec 3, builds and uploads (17:34Z) landing.",
+ "fixed": ["Control Room refreshed"],
  "todo_next_run": "After 02:41Z Dec 4, confirm Dec 4 reaches 10; if no upload landed, push date > triggers/upload. If ElevenLabs is still at 0 when passed drops below 20 (about Dec 5), switch voice.engine to kokoro under the Nov 13 order so the blocked specs can build.",
- "needs_charles": "ElevenLabs quota is at 0 credits and 271 specs are stuck in build_failed. The 34 passed Shorts last until about Dec 6. Add credits, then push the build_failed IDs to triggers/build-ids. Otherwise a later run switches the narrator to kokoro (different voice) around Dec 5 to keep 10 a day."
+ "needs_charles": "ElevenLabs quota is at 0 credits and 279 specs are stuck in build_failed. The 34 passed Shorts last until about Dec 6. Add credits, then push the build_failed IDs to triggers/build-ids. Otherwise a later run switches the narrator to kokoro (different voice) around Dec 5 to keep 10 a day."
 }
