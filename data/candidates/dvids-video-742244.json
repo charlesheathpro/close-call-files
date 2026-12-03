@@ -1,0 +1,63 @@
+{
+  "asset_id": "video:742244",
+  "source": "dvids",
+  "lane": "aviation_naval",
+  "matched_query": "tag scan",
+  "title": "ICEX 2020 - USS Toledo (SSN-769)",
+  "description": "USS Toledo (SSN-769) surfaces at Ice Camp Seadragon.",
+  "keywords": "",
+  "date": "03.04.2020",
+  "branch": "",
+  "unit_name": "Commander, Submarine Force, U.S. Pacific Fleet",
+  "credit": "Senior Chief Petty Officer Brandon Raile, Commander, Submarine Force, U.S. Pacific Fleet",
+  "location": {
+    "text": "ARCTIC OCEAN, ALASKA, US"
+  },
+  "page_url": "https://www.dvidshub.net/video/742244/icex-2020-uss-toledo-ssn-769",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "id": "dvids-video-742244",
+  "status": "passed_over",
+  "harvested_at": "2026-12-03T21:45:53Z",
+  "duration": 30.61,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2003/DOD_107716552/DOD_107716552-1024x576-1769k.mp4",
+    "width": 1024,
+    "height": 576,
+    "size": 7303137
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    12.7,
+    15.47,
+    20.67,
+    26.0
+  ],
+  "drama_score": 45,
+  "audio": {
+    "silence_starts": [],
+    "silence_ends": []
+  },
+  "sheet": "data/candidates/dvids-video-742244.jpg",
+  "sheet_times": [
+    0.94,
+    2.82,
+    4.71,
+    6.59,
+    8.47,
+    10.35,
+    12.23,
+    14.12,
+    16.0,
+    17.88,
+    19.76,
+    21.64,
+    23.53,
+    25.41,
+    27.29,
+    29.17
+  ],
+  "pass_reason": "sub already surfaced, static, title graphics"
+}
