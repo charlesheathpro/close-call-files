@@ -1,0 +1,62 @@
+{
+  "asset_id": "video:871832",
+  "source": "dvids",
+  "lane": "rescue",
+  "matched_query": "tag scan",
+  "title": "Coast Guard rescues 2 from vessel taking on water near the Chandeleur Islands, Louisiana.",
+  "description": "Coast Guard Station Gulfport rescues two boaters Jan. 28, 2023 near the Chandeleur Island, Louisiana. The boatcrew arrived on scene and embarked the two boaters aboard and transported them to Bay of St. Louis, Mississippi.",
+  "keywords": "",
+  "date": "01.28.2023",
+  "branch": "",
+  "unit_name": "U.S. Coast Guard Heartland",
+  "credit": "Petty Officer 3rd Class James Hague, U.S. Coast Guard Heartland",
+  "location": {
+    "text": "LOUISIANA, US"
+  },
+  "page_url": "https://www.dvidshub.net/video/871832/coast-guard-rescues-2-vessel-taking-water-near-chandeleur-islands-louisiana",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "id": "dvids-video-871832",
+  "status": "passed_over",
+  "harvested_at": "2026-12-03T20:44:27Z",
+  "duration": 33.87,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2301/DOD_109429298/DOD_109429298.mp4",
+    "width": 720,
+    "height": 480,
+    "size": 23175281
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [],
+  "drama_score": 100,
+  "audio": {
+    "silence_starts": [
+      0.0
+    ],
+    "silence_ends": [
+      33.8
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-871832.jpg",
+  "sheet_times": [
+    1.04,
+    3.13,
+    5.21,
+    7.3,
+    9.38,
+    11.47,
+    13.56,
+    15.64,
+    17.73,
+    19.81,
+    21.9,
+    23.98,
+    26.07,
+    28.15,
+    30.24,
+    32.32
+  ],
+  "pass_reason": "murky green FLIR, 480p, no drama"
+}

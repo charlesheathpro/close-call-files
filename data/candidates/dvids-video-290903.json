@@ -1,0 +1,61 @@
+{
+  "asset_id": "video:290903",
+  "source": "dvids",
+  "lane": "aviation_naval",
+  "matched_query": "tag scan",
+  "title": "Air Guard Tanker Makes Emergency Landing",
+  "description": "@ 2013 - The crew of an Air National Guard KC-135 make an emergency landing after one of the plane's four engines failed.",
+  "keywords": "",
+  "date": "05.17.2013",
+  "branch": "",
+  "unit_name": "War.gov",
+  "credit": ", War.gov",
+  "location": {
+    "text": "MILWAUKEE, WISCONSIN, US"
+  },
+  "page_url": "https://www.dvidshub.net/video/290903/air-guard-tanker-makes-emergency-landing",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "id": "dvids-video-290903",
+  "status": "passed_over",
+  "harvested_at": "2026-12-03T20:44:36Z",
+  "duration": 46.21,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1305/DOD_100816395/DOD_100816395-720x406-800k.mp4",
+    "width": 720,
+    "height": 406,
+    "size": 5120340
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    5.14,
+    41.07
+  ],
+  "drama_score": 94,
+  "audio": {
+    "silence_starts": [],
+    "silence_ends": []
+  },
+  "sheet": "data/candidates/dvids-video-290903.jpg",
+  "sheet_times": [
+    1.43,
+    4.29,
+    7.14,
+    10.0,
+    12.86,
+    15.71,
+    18.57,
+    21.43,
+    24.28,
+    27.14,
+    30.0,
+    32.85,
+    35.71,
+    38.57,
+    41.42,
+    44.28
+  ],
+  "pass_reason": "406p source, too small"
+}
