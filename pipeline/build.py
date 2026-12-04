@@ -926,7 +926,16 @@ def main():
     ap.add_argument("--max", type=int, default=16)
     args = ap.parse_args()
     cfg = config()
-    dirs = [SHORTS / i for i in args.ids] if args.ids else [d for d in short_dirs() if short_state(d) == "needs_build"]
+    if args.ids:
+        dirs = [SHORTS / i for i in args.ids]
+    else:
+        dirs = [d for d in short_dirs() if short_state(d) == "needs_build"]
+        # Dec 4: retry Shorts that failed only on the ElevenLabs quota, newest first, now that
+        # the narrator can be Kokoro. Skipped while the engine is still ElevenLabs.
+        if cfg["voice"].get("engine") != "elevenlabs":
+            quota = [d for d in short_dirs() if short_state(d) == "build_failed"
+                     and "ElevenLabs" in str((load_json(d / "build.json") or {}).get("error", ""))]
+            dirs += sorted(quota, key=lambda d: d.name, reverse=True)
     dirs = dirs[: args.max]
     print(f"{len(dirs)} to build")
     failures = 0
