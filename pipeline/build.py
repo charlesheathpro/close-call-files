@@ -827,6 +827,19 @@ def plan_shots(spec, timeline, total, cand=None):
             if best is not None:
                 break
         if best is None:
+            # Fallback (Dec 4): equal shares failed because one shot is short. Use every shot,
+            # each for a share proportional to its length, as long as none is slowed below MIN_SPEED.
+            shots = extend_shots(shots0, cand, 3.5)
+            lens = [float(x["end"]) - float(x["start"]) for x in shots]
+            tot = sum(lens)
+            if tot >= MIN_SPEED * win:
+                for sh, ln in zip(shots, lens):
+                    sh = dict(sh)
+                    dur = ln * win / tot
+                    sh["speed"] = round(min(1.0, tot / win), 3)
+                    sh["_dur"] = round(dur, 3)
+                    out.append(sh)
+                continue
             raise RuntimeError(f"line {i + 1}: shots are {', '.join(f'{x:.1f}' for x in lens)}s even after extending, "
                                f"but the line needs {win:.1f}s; give that line longer or more shots")
         _, chosen, share = best
