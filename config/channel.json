@@ -25,19 +25,28 @@
   "default_language": "en",
   "contains_synthetic_media": false,
   "voice": {
-    "engine": "elevenlabs",
-    "voice_id": "nPczCjzI2devNBz1zQrb",
-    "voice_name": "Brian",
-    "model_id": "eleven_v4",
-    "single_take": true,
-    "voice_settings": {
-      "stability": 0.7,
-      "similarity_boost": 0.8
-    },
-    "note": "Calm storyteller read: even, restrained, no acted emotion, about 160 words a minute. Only [short pause] tags are sent; all other tags are stripped by the build.",
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "note": "Kokoro fallback (watchdog, Dec 4 2026): ElevenLabs is at 0 credits and 321 specs were stuck in build_failed. To go back to Brian once credits are added, copy elevenlabs_backup over this block.",
     "allowed_tags": [
       "short pause"
-    ]
+    ],
+    "elevenlabs_backup": {
+      "engine": "elevenlabs",
+      "voice_id": "nPczCjzI2devNBz1zQrb",
+      "voice_name": "Brian",
+      "model_id": "eleven_v4",
+      "single_take": true,
+      "voice_settings": {
+        "stability": 0.7,
+        "similarity_boost": 0.8
+      },
+      "note": "Calm storyteller read: even, restrained, no acted emotion, about 160 words a minute. Only [short pause] tags are sent; all other tags are stripped by the build.",
+      "allowed_tags": [
+        "short pause"
+      ]
+    }
   },
   "lane_mix": {
     "rescue": 0.09,
