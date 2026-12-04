@@ -1,7 +1,673 @@
 {
   "short_id": "ccf-20261204-01",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-04T09:03:42Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 278 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"e7bd5a644e603fc0e6da9e1cc8fd6adb\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T22:56:49Z",
+  "duration": 40.229,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This is the Hudson River, choked with ice right beside Manhattan.",
+      "start": 0.05,
+      "end": 4.087,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.344
+        },
+        {
+          "w": "is",
+          "s": 0.344,
+          "e": 0.49
+        },
+        {
+          "w": "the",
+          "s": 0.49,
+          "e": 0.711
+        },
+        {
+          "w": "Hudson",
+          "s": 0.711,
+          "e": 1.151
+        },
+        {
+          "w": "River,",
+          "s": 1.151,
+          "e": 1.591
+        },
+        {
+          "w": "choked",
+          "s": 1.591,
+          "e": 2.032
+        },
+        {
+          "w": "with",
+          "s": 2.032,
+          "e": 2.325
+        },
+        {
+          "w": "ice",
+          "s": 2.325,
+          "e": 2.546
+        },
+        {
+          "w": "right",
+          "s": 2.546,
+          "e": 2.913
+        },
+        {
+          "w": "beside",
+          "s": 2.913,
+          "e": 3.353
+        },
+        {
+          "w": "Manhattan.",
+          "s": 3.353,
+          "e": 4.087
+        }
+      ]
+    },
+    {
+      "text": "In January 2026, freezing temperatures and a snowstorm hit the Northeast.",
+      "start": 4.307,
+      "end": 10.265,
+      "words": [
+        {
+          "w": "In",
+          "s": 4.307,
+          "e": 4.493
+        },
+        {
+          "w": "January",
+          "s": 4.493,
+          "e": 5.145
+        },
+        {
+          "w": "2026,",
+          "s": 5.145,
+          "e": 5.61
+        },
+        {
+          "w": "freezing",
+          "s": 5.61,
+          "e": 6.355
+        },
+        {
+          "w": "temperatures",
+          "s": 6.355,
+          "e": 7.472
+        },
+        {
+          "w": "and",
+          "s": 7.472,
+          "e": 7.751
+        },
+        {
+          "w": "a",
+          "s": 7.751,
+          "e": 7.938
+        },
+        {
+          "w": "snowstorm",
+          "s": 7.938,
+          "e": 8.775
+        },
+        {
+          "w": "hit",
+          "s": 8.775,
+          "e": 9.055
+        },
+        {
+          "w": "the",
+          "s": 9.055,
+          "e": 9.334
+        },
+        {
+          "w": "Northeast.",
+          "s": 9.334,
+          "e": 10.265
+        }
+      ]
+    },
+    {
+      "text": "Ice packed into the lower Hudson and the Port of New York and New Jersey.",
+      "start": 10.485,
+      "end": 14.707,
+      "words": [
+        {
+          "w": "Ice",
+          "s": 10.485,
+          "e": 10.7
+        },
+        {
+          "w": "packed",
+          "s": 10.7,
+          "e": 11.129
+        },
+        {
+          "w": "into",
+          "s": 11.129,
+          "e": 11.415
+        },
+        {
+          "w": "the",
+          "s": 11.415,
+          "e": 11.63
+        },
+        {
+          "w": "lower",
+          "s": 11.63,
+          "e": 11.988
+        },
+        {
+          "w": "Hudson",
+          "s": 11.988,
+          "e": 12.417
+        },
+        {
+          "w": "and",
+          "s": 12.417,
+          "e": 12.632
+        },
+        {
+          "w": "the",
+          "s": 12.632,
+          "e": 12.847
+        },
+        {
+          "w": "Port",
+          "s": 12.847,
+          "e": 13.133
+        },
+        {
+          "w": "of",
+          "s": 13.133,
+          "e": 13.276
+        },
+        {
+          "w": "New",
+          "s": 13.276,
+          "e": 13.491
+        },
+        {
+          "w": "York",
+          "s": 13.491,
+          "e": 13.777
+        },
+        {
+          "w": "and",
+          "s": 13.777,
+          "e": 13.992
+        },
+        {
+          "w": "New",
+          "s": 13.992,
+          "e": 14.206
+        },
+        {
+          "w": "Jersey.",
+          "s": 14.206,
+          "e": 14.707
+        }
+      ]
+    },
+    {
+      "text": "The Coast Guard sent in two cutters, the Hawser and the Katherine Walker.",
+      "start": 14.927,
+      "end": 19.248,
+      "words": [
+        {
+          "w": "The",
+          "s": 14.927,
+          "e": 15.14
+        },
+        {
+          "w": "Coast",
+          "s": 15.14,
+          "e": 15.494
+        },
+        {
+          "w": "Guard",
+          "s": 15.494,
+          "e": 15.848
+        },
+        {
+          "w": "sent",
+          "s": 15.848,
+          "e": 16.131
+        },
+        {
+          "w": "in",
+          "s": 16.131,
+          "e": 16.273
+        },
+        {
+          "w": "two",
+          "s": 16.273,
+          "e": 16.486
+        },
+        {
+          "w": "cutters,",
+          "s": 16.486,
+          "e": 17.052
+        },
+        {
+          "w": "the",
+          "s": 17.052,
+          "e": 17.265
+        },
+        {
+          "w": "Hawser",
+          "s": 17.265,
+          "e": 17.69
+        },
+        {
+          "w": "and",
+          "s": 17.69,
+          "e": 17.902
+        },
+        {
+          "w": "the",
+          "s": 17.902,
+          "e": 18.115
+        },
+        {
+          "w": "Katherine",
+          "s": 18.115,
+          "e": 18.752
+        },
+        {
+          "w": "Walker.",
+          "s": 18.752,
+          "e": 19.248
+        }
+      ]
+    },
+    {
+      "text": "Icebreaking hulls ride up onto the ice and crack it under their own weight, then push the broken pieces aside.",
+      "start": 19.468,
+      "end": 26.454,
+      "words": [
+        {
+          "w": "Icebreaking",
+          "s": 19.468,
+          "e": 20.312
+        },
+        {
+          "w": "hulls",
+          "s": 20.312,
+          "e": 20.696
+        },
+        {
+          "w": "ride",
+          "s": 20.696,
+          "e": 21.003
+        },
+        {
+          "w": "up",
+          "s": 21.003,
+          "e": 21.157
+        },
+        {
+          "w": "onto",
+          "s": 21.157,
+          "e": 21.464
+        },
+        {
+          "w": "the",
+          "s": 21.464,
+          "e": 21.694
+        },
+        {
+          "w": "ice",
+          "s": 21.694,
+          "e": 21.925
+        },
+        {
+          "w": "and",
+          "s": 21.925,
+          "e": 22.155
+        },
+        {
+          "w": "crack",
+          "s": 22.155,
+          "e": 22.539
+        },
+        {
+          "w": "it",
+          "s": 22.539,
+          "e": 22.692
+        },
+        {
+          "w": "under",
+          "s": 22.692,
+          "e": 23.076
+        },
+        {
+          "w": "their",
+          "s": 23.076,
+          "e": 23.46
+        },
+        {
+          "w": "own",
+          "s": 23.46,
+          "e": 23.69
+        },
+        {
+          "w": "weight,",
+          "s": 23.69,
+          "e": 24.228
+        },
+        {
+          "w": "then",
+          "s": 24.228,
+          "e": 24.535
+        },
+        {
+          "w": "push",
+          "s": 24.535,
+          "e": 24.842
+        },
+        {
+          "w": "the",
+          "s": 24.842,
+          "e": 25.072
+        },
+        {
+          "w": "broken",
+          "s": 25.072,
+          "e": 25.533
+        },
+        {
+          "w": "pieces",
+          "s": 25.533,
+          "e": 25.994
+        },
+        {
+          "w": "aside.",
+          "s": 25.994,
+          "e": 26.454
+        }
+      ]
+    },
+    {
+      "text": "Slabs of ice split apart and slid along the hull.",
+      "start": 26.674,
+      "end": 29.432,
+      "words": [
+        {
+          "w": "Slabs",
+          "s": 26.674,
+          "e": 27.019
+        },
+        {
+          "w": "of",
+          "s": 27.019,
+          "e": 27.157
+        },
+        {
+          "w": "ice",
+          "s": 27.157,
+          "e": 27.364
+        },
+        {
+          "w": "split",
+          "s": 27.364,
+          "e": 27.709
+        },
+        {
+          "w": "apart",
+          "s": 27.709,
+          "e": 28.053
+        },
+        {
+          "w": "and",
+          "s": 28.053,
+          "e": 28.26
+        },
+        {
+          "w": "slid",
+          "s": 28.26,
+          "e": 28.536
+        },
+        {
+          "w": "along",
+          "s": 28.536,
+          "e": 28.881
+        },
+        {
+          "w": "the",
+          "s": 28.881,
+          "e": 29.087
+        },
+        {
+          "w": "hull.",
+          "s": 29.087,
+          "e": 29.432
+        }
+      ]
+    },
+    {
+      "text": "Behind them, a dark lane of open water opened up through the white.",
+      "start": 29.652,
+      "end": 33.871,
+      "words": [
+        {
+          "w": "Behind",
+          "s": 29.652,
+          "e": 30.104
+        },
+        {
+          "w": "them,",
+          "s": 30.104,
+          "e": 30.481
+        },
+        {
+          "w": "a",
+          "s": 30.481,
+          "e": 30.631
+        },
+        {
+          "w": "dark",
+          "s": 30.631,
+          "e": 30.933
+        },
+        {
+          "w": "lane",
+          "s": 30.933,
+          "e": 31.234
+        },
+        {
+          "w": "of",
+          "s": 31.234,
+          "e": 31.385
+        },
+        {
+          "w": "open",
+          "s": 31.385,
+          "e": 31.686
+        },
+        {
+          "w": "water",
+          "s": 31.686,
+          "e": 32.063
+        },
+        {
+          "w": "opened",
+          "s": 32.063,
+          "e": 32.515
+        },
+        {
+          "w": "up",
+          "s": 32.515,
+          "e": 32.665
+        },
+        {
+          "w": "through",
+          "s": 32.665,
+          "e": 33.193
+        },
+        {
+          "w": "the",
+          "s": 33.193,
+          "e": 33.419
+        },
+        {
+          "w": "white.",
+          "s": 33.419,
+          "e": 33.871
+        }
+      ]
+    },
+    {
+      "text": "The two cutters worked the lower Hudson and the port clear of ice, leaving open water in their wake.",
+      "start": 34.091,
+      "end": 40.029,
+      "words": [
+        {
+          "w": "The",
+          "s": 34.091,
+          "e": 34.308
+        },
+        {
+          "w": "two",
+          "s": 34.308,
+          "e": 34.525
+        },
+        {
+          "w": "cutters",
+          "s": 34.525,
+          "e": 35.032
+        },
+        {
+          "w": "worked",
+          "s": 35.032,
+          "e": 35.467
+        },
+        {
+          "w": "the",
+          "s": 35.467,
+          "e": 35.684
+        },
+        {
+          "w": "lower",
+          "s": 35.684,
+          "e": 36.046
+        },
+        {
+          "w": "Hudson",
+          "s": 36.046,
+          "e": 36.481
+        },
+        {
+          "w": "and",
+          "s": 36.481,
+          "e": 36.698
+        },
+        {
+          "w": "the",
+          "s": 36.698,
+          "e": 36.915
+        },
+        {
+          "w": "port",
+          "s": 36.915,
+          "e": 37.205
+        },
+        {
+          "w": "clear",
+          "s": 37.205,
+          "e": 37.567
+        },
+        {
+          "w": "of",
+          "s": 37.567,
+          "e": 37.712
+        },
+        {
+          "w": "ice,",
+          "s": 37.712,
+          "e": 38.001
+        },
+        {
+          "w": "leaving",
+          "s": 38.001,
+          "e": 38.508
+        },
+        {
+          "w": "open",
+          "s": 38.508,
+          "e": 38.798
+        },
+        {
+          "w": "water",
+          "s": 38.798,
+          "e": 39.16
+        },
+        {
+          "w": "in",
+          "s": 39.16,
+          "e": 39.305
+        },
+        {
+          "w": "their",
+          "s": 39.305,
+          "e": 39.667
+        },
+        {
+          "w": "wake.",
+          "s": 39.667,
+          "e": 40.029
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 40.23
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.004
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261204-01/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261204-01-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261204-01/ccf-20261204-01.mp4"
 }

@@ -1,7 +1,379 @@
 {
   "short_id": "ccf-20261204-02",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-04T09:03:42Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 144 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"e7d5c86baece789597fc26c29af8bbc6\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T22:57:48Z",
+  "duration": 19.33,
+  "source_resolution": "1024x576",
+  "timeline": [
+    {
+      "text": "Four pumps could not keep this shrimp boat afloat.",
+      "start": 0.05,
+      "end": 2.746,
+      "words": [
+        {
+          "w": "Four",
+          "s": 0.05,
+          "e": 0.307
+        },
+        {
+          "w": "pumps",
+          "s": 0.307,
+          "e": 0.628
+        },
+        {
+          "w": "could",
+          "s": 0.628,
+          "e": 0.949
+        },
+        {
+          "w": "not",
+          "s": 0.949,
+          "e": 1.141
+        },
+        {
+          "w": "keep",
+          "s": 1.141,
+          "e": 1.398
+        },
+        {
+          "w": "this",
+          "s": 1.398,
+          "e": 1.655
+        },
+        {
+          "w": "shrimp",
+          "s": 1.655,
+          "e": 2.04
+        },
+        {
+          "w": "boat",
+          "s": 2.04,
+          "e": 2.297
+        },
+        {
+          "w": "afloat.",
+          "s": 2.297,
+          "e": 2.746
+        }
+      ]
+    },
+    {
+      "text": "It was flooding five miles off South Padre Island, Texas.",
+      "start": 2.966,
+      "end": 6.557,
+      "words": [
+        {
+          "w": "It",
+          "s": 2.966,
+          "e": 3.116
+        },
+        {
+          "w": "was",
+          "s": 3.116,
+          "e": 3.34
+        },
+        {
+          "w": "flooding",
+          "s": 3.34,
+          "e": 3.939
+        },
+        {
+          "w": "five",
+          "s": 3.939,
+          "e": 4.238
+        },
+        {
+          "w": "miles",
+          "s": 4.238,
+          "e": 4.612
+        },
+        {
+          "w": "off",
+          "s": 4.612,
+          "e": 4.836
+        },
+        {
+          "w": "South",
+          "s": 4.836,
+          "e": 5.21
+        },
+        {
+          "w": "Padre",
+          "s": 5.21,
+          "e": 5.584
+        },
+        {
+          "w": "Island,",
+          "s": 5.584,
+          "e": 6.108
+        },
+        {
+          "w": "Texas.",
+          "s": 6.108,
+          "e": 6.557
+        }
+      ]
+    },
+    {
+      "text": "Coast Guard crews took the four fishermen off first.",
+      "start": 6.777,
+      "end": 9.928,
+      "words": [
+        {
+          "w": "Coast",
+          "s": 6.777,
+          "e": 7.135
+        },
+        {
+          "w": "Guard",
+          "s": 7.135,
+          "e": 7.493
+        },
+        {
+          "w": "crews",
+          "s": 7.493,
+          "e": 7.851
+        },
+        {
+          "w": "took",
+          "s": 7.851,
+          "e": 8.138
+        },
+        {
+          "w": "the",
+          "s": 8.138,
+          "e": 8.352
+        },
+        {
+          "w": "four",
+          "s": 8.352,
+          "e": 8.639
+        },
+        {
+          "w": "fishermen",
+          "s": 8.639,
+          "e": 9.284
+        },
+        {
+          "w": "off",
+          "s": 9.284,
+          "e": 9.498
+        },
+        {
+          "w": "first.",
+          "s": 9.498,
+          "e": 9.928
+        }
+      ]
+    },
+    {
+      "text": "Dewatering pumps pull water out of a hull faster than any crew can bail.",
+      "start": 10.148,
+      "end": 14.269,
+      "words": [
+        {
+          "w": "Dewatering",
+          "s": 10.148,
+          "e": 10.835
+        },
+        {
+          "w": "pumps",
+          "s": 10.835,
+          "e": 11.178
+        },
+        {
+          "w": "pull",
+          "s": 11.178,
+          "e": 11.453
+        },
+        {
+          "w": "water",
+          "s": 11.453,
+          "e": 11.796
+        },
+        {
+          "w": "out",
+          "s": 11.796,
+          "e": 12.002
+        },
+        {
+          "w": "of",
+          "s": 12.002,
+          "e": 12.14
+        },
+        {
+          "w": "a",
+          "s": 12.14,
+          "e": 12.277
+        },
+        {
+          "w": "hull",
+          "s": 12.277,
+          "e": 12.552
+        },
+        {
+          "w": "faster",
+          "s": 12.552,
+          "e": 12.964
+        },
+        {
+          "w": "than",
+          "s": 12.964,
+          "e": 13.239
+        },
+        {
+          "w": "any",
+          "s": 13.239,
+          "e": 13.445
+        },
+        {
+          "w": "crew",
+          "s": 13.445,
+          "e": 13.719
+        },
+        {
+          "w": "can",
+          "s": 13.719,
+          "e": 13.925
+        },
+        {
+          "w": "bail.",
+          "s": 13.925,
+          "e": 14.269
+        }
+      ]
+    },
+    {
+      "text": "The water kept coming in.",
+      "start": 14.489,
+      "end": 15.957,
+      "words": [
+        {
+          "w": "The",
+          "s": 14.489,
+          "e": 14.699
+        },
+        {
+          "w": "water",
+          "s": 14.699,
+          "e": 15.048
+        },
+        {
+          "w": "kept",
+          "s": 15.048,
+          "e": 15.328
+        },
+        {
+          "w": "coming",
+          "s": 15.328,
+          "e": 15.747
+        },
+        {
+          "w": "in.",
+          "s": 15.747,
+          "e": 15.957
+        }
+      ]
+    },
+    {
+      "text": "The flooding never slowed, and the shrimp boat sank.",
+      "start": 16.177,
+      "end": 19.13,
+      "words": [
+        {
+          "w": "The",
+          "s": 16.177,
+          "e": 16.378
+        },
+        {
+          "w": "flooding",
+          "s": 16.378,
+          "e": 16.915
+        },
+        {
+          "w": "never",
+          "s": 16.915,
+          "e": 17.251
+        },
+        {
+          "w": "slowed,",
+          "s": 17.251,
+          "e": 17.72
+        },
+        {
+          "w": "and",
+          "s": 17.72,
+          "e": 17.922
+        },
+        {
+          "w": "the",
+          "s": 17.922,
+          "e": 18.123
+        },
+        {
+          "w": "shrimp",
+          "s": 18.123,
+          "e": 18.526
+        },
+        {
+          "w": "boat",
+          "s": 18.526,
+          "e": 18.794
+        },
+        {
+          "w": "sank.",
+          "s": 18.794,
+          "e": 19.13
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 19.33
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.003
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261204-02/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261204-02-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261204-02/ccf-20261204-02.mp4"
 }

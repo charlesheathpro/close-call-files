@@ -1,7 +1,691 @@
 {
   "short_id": "ccf-20261203-44",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-04T05:21:57Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 290 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"653356c39b0ed83b06a6eafa9019c9f2\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T22:48:23Z",
+  "duration": 43.362,
+  "source_resolution": "1024x576",
+  "timeline": [
+    {
+      "text": "This Coast Guard cutter was burying its bow in the strongest February storm in seventy years.",
+      "start": 0.05,
+      "end": 6.014,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.356
+        },
+        {
+          "w": "Coast",
+          "s": 0.356,
+          "e": 0.738
+        },
+        {
+          "w": "Guard",
+          "s": 0.738,
+          "e": 1.12
+        },
+        {
+          "w": "cutter",
+          "s": 1.12,
+          "e": 1.579
+        },
+        {
+          "w": "was",
+          "s": 1.579,
+          "e": 1.809
+        },
+        {
+          "w": "burying",
+          "s": 1.809,
+          "e": 2.344
+        },
+        {
+          "w": "its",
+          "s": 2.344,
+          "e": 2.573
+        },
+        {
+          "w": "bow",
+          "s": 2.573,
+          "e": 2.802
+        },
+        {
+          "w": "in",
+          "s": 2.802,
+          "e": 2.955
+        },
+        {
+          "w": "the",
+          "s": 2.955,
+          "e": 3.185
+        },
+        {
+          "w": "strongest",
+          "s": 3.185,
+          "e": 3.873
+        },
+        {
+          "w": "February",
+          "s": 3.873,
+          "e": 4.484
+        },
+        {
+          "w": "storm",
+          "s": 4.484,
+          "e": 4.867
+        },
+        {
+          "w": "in",
+          "s": 4.867,
+          "e": 5.02
+        },
+        {
+          "w": "seventy",
+          "s": 5.02,
+          "e": 5.555
+        },
+        {
+          "w": "years.",
+          "s": 5.555,
+          "e": 6.014
+        }
+      ]
+    },
+    {
+      "text": "Super Typhoon Wutip was tearing across the western Pacific.",
+      "start": 6.234,
+      "end": 10.228,
+      "words": [
+        {
+          "w": "Super",
+          "s": 6.234,
+          "e": 6.625
+        },
+        {
+          "w": "Typhoon",
+          "s": 6.625,
+          "e": 7.173
+        },
+        {
+          "w": "Wutip",
+          "s": 7.173,
+          "e": 7.565
+        },
+        {
+          "w": "was",
+          "s": 7.565,
+          "e": 7.8
+        },
+        {
+          "w": "tearing",
+          "s": 7.8,
+          "e": 8.348
+        },
+        {
+          "w": "across",
+          "s": 8.348,
+          "e": 8.818
+        },
+        {
+          "w": "the",
+          "s": 8.818,
+          "e": 9.053
+        },
+        {
+          "w": "western",
+          "s": 9.053,
+          "e": 9.601
+        },
+        {
+          "w": "Pacific.",
+          "s": 9.601,
+          "e": 10.228
+        }
+      ]
+    },
+    {
+      "text": "The cutter Sequoia led a typhoon avoidance group out of Guam, with two 110-foot patrol boats.",
+      "start": 10.448,
+      "end": 17.285,
+      "words": [
+        {
+          "w": "The",
+          "s": 10.448,
+          "e": 10.708
+        },
+        {
+          "w": "cutter",
+          "s": 10.708,
+          "e": 11.227
+        },
+        {
+          "w": "Sequoia",
+          "s": 11.227,
+          "e": 11.833
+        },
+        {
+          "w": "led",
+          "s": 11.833,
+          "e": 12.092
+        },
+        {
+          "w": "a",
+          "s": 12.092,
+          "e": 12.265
+        },
+        {
+          "w": "typhoon",
+          "s": 12.265,
+          "e": 12.871
+        },
+        {
+          "w": "avoidance",
+          "s": 12.871,
+          "e": 13.65
+        },
+        {
+          "w": "group",
+          "s": 13.65,
+          "e": 14.083
+        },
+        {
+          "w": "out",
+          "s": 14.083,
+          "e": 14.342
+        },
+        {
+          "w": "of",
+          "s": 14.342,
+          "e": 14.515
+        },
+        {
+          "w": "Guam,",
+          "s": 14.515,
+          "e": 14.948
+        },
+        {
+          "w": "with",
+          "s": 14.948,
+          "e": 15.294
+        },
+        {
+          "w": "two",
+          "s": 15.294,
+          "e": 15.554
+        },
+        {
+          "w": "110-foot",
+          "s": 15.554,
+          "e": 16.246
+        },
+        {
+          "w": "patrol",
+          "s": 16.246,
+          "e": 16.765
+        },
+        {
+          "w": "boats.",
+          "s": 16.765,
+          "e": 17.285
+        }
+      ]
+    },
+    {
+      "text": "Ships often head to sea before a typhoon on purpose. Tied to a pier, they can be battered against it. Out at sea, they can ride the waves and stay ready to help.",
+      "start": 17.505,
+      "end": 28.071,
+      "words": [
+        {
+          "w": "Ships",
+          "s": 17.505,
+          "e": 17.908
+        },
+        {
+          "w": "often",
+          "s": 17.908,
+          "e": 18.311
+        },
+        {
+          "w": "head",
+          "s": 18.311,
+          "e": 18.634
+        },
+        {
+          "w": "to",
+          "s": 18.634,
+          "e": 18.795
+        },
+        {
+          "w": "sea",
+          "s": 18.795,
+          "e": 19.037
+        },
+        {
+          "w": "before",
+          "s": 19.037,
+          "e": 19.521
+        },
+        {
+          "w": "a",
+          "s": 19.521,
+          "e": 19.682
+        },
+        {
+          "w": "typhoon",
+          "s": 19.682,
+          "e": 20.247
+        },
+        {
+          "w": "on",
+          "s": 20.247,
+          "e": 20.408
+        },
+        {
+          "w": "purpose.",
+          "s": 20.408,
+          "e": 21.054
+        },
+        {
+          "w": "Tied",
+          "s": 21.054,
+          "e": 21.376
+        },
+        {
+          "w": "to",
+          "s": 21.376,
+          "e": 21.537
+        },
+        {
+          "w": "a",
+          "s": 21.537,
+          "e": 21.699
+        },
+        {
+          "w": "pier,",
+          "s": 21.699,
+          "e": 22.102
+        },
+        {
+          "w": "they",
+          "s": 22.102,
+          "e": 22.425
+        },
+        {
+          "w": "can",
+          "s": 22.425,
+          "e": 22.667
+        },
+        {
+          "w": "be",
+          "s": 22.667,
+          "e": 22.828
+        },
+        {
+          "w": "battered",
+          "s": 22.828,
+          "e": 23.473
+        },
+        {
+          "w": "against",
+          "s": 23.473,
+          "e": 24.038
+        },
+        {
+          "w": "it.",
+          "s": 24.038,
+          "e": 24.28
+        },
+        {
+          "w": "Out",
+          "s": 24.28,
+          "e": 24.522
+        },
+        {
+          "w": "at",
+          "s": 24.522,
+          "e": 24.683
+        },
+        {
+          "w": "sea,",
+          "s": 24.683,
+          "e": 25.006
+        },
+        {
+          "w": "they",
+          "s": 25.006,
+          "e": 25.328
+        },
+        {
+          "w": "can",
+          "s": 25.328,
+          "e": 25.57
+        },
+        {
+          "w": "ride",
+          "s": 25.57,
+          "e": 25.893
+        },
+        {
+          "w": "the",
+          "s": 25.893,
+          "e": 26.135
+        },
+        {
+          "w": "waves",
+          "s": 26.135,
+          "e": 26.538
+        },
+        {
+          "w": "and",
+          "s": 26.538,
+          "e": 26.78
+        },
+        {
+          "w": "stay",
+          "s": 26.78,
+          "e": 27.103
+        },
+        {
+          "w": "ready",
+          "s": 27.103,
+          "e": 27.506
+        },
+        {
+          "w": "to",
+          "s": 27.506,
+          "e": 27.667
+        },
+        {
+          "w": "help.",
+          "s": 27.667,
+          "e": 28.071
+        }
+      ]
+    },
+    {
+      "text": "Their job was to protect the Coast Guard's ability to respond, and handle any search and rescue during the storm.",
+      "start": 28.291,
+      "end": 35.294,
+      "words": [
+        {
+          "w": "Their",
+          "s": 28.291,
+          "e": 28.663
+        },
+        {
+          "w": "job",
+          "s": 28.663,
+          "e": 28.887
+        },
+        {
+          "w": "was",
+          "s": 28.887,
+          "e": 29.11
+        },
+        {
+          "w": "to",
+          "s": 29.11,
+          "e": 29.259
+        },
+        {
+          "w": "protect",
+          "s": 29.259,
+          "e": 29.781
+        },
+        {
+          "w": "the",
+          "s": 29.781,
+          "e": 30.004
+        },
+        {
+          "w": "Coast",
+          "s": 30.004,
+          "e": 30.377
+        },
+        {
+          "w": "Guard's",
+          "s": 30.377,
+          "e": 30.898
+        },
+        {
+          "w": "ability",
+          "s": 30.898,
+          "e": 31.42
+        },
+        {
+          "w": "to",
+          "s": 31.42,
+          "e": 31.569
+        },
+        {
+          "w": "respond,",
+          "s": 31.569,
+          "e": 32.165
+        },
+        {
+          "w": "and",
+          "s": 32.165,
+          "e": 32.388
+        },
+        {
+          "w": "handle",
+          "s": 32.388,
+          "e": 32.835
+        },
+        {
+          "w": "any",
+          "s": 32.835,
+          "e": 33.059
+        },
+        {
+          "w": "search",
+          "s": 33.059,
+          "e": 33.506
+        },
+        {
+          "w": "and",
+          "s": 33.506,
+          "e": 33.729
+        },
+        {
+          "w": "rescue",
+          "s": 33.729,
+          "e": 34.176
+        },
+        {
+          "w": "during",
+          "s": 34.176,
+          "e": 34.623
+        },
+        {
+          "w": "the",
+          "s": 34.623,
+          "e": 34.847
+        },
+        {
+          "w": "storm.",
+          "s": 34.847,
+          "e": 35.294
+        }
+      ]
+    },
+    {
+      "text": "And the waves kept coming over the bow.",
+      "start": 35.514,
+      "end": 37.572,
+      "words": [
+        {
+          "w": "And",
+          "s": 35.514,
+          "e": 35.707
+        },
+        {
+          "w": "the",
+          "s": 35.707,
+          "e": 35.9
+        },
+        {
+          "w": "waves",
+          "s": 35.9,
+          "e": 36.221
+        },
+        {
+          "w": "kept",
+          "s": 36.221,
+          "e": 36.479
+        },
+        {
+          "w": "coming",
+          "s": 36.479,
+          "e": 36.864
+        },
+        {
+          "w": "over",
+          "s": 36.864,
+          "e": 37.122
+        },
+        {
+          "w": "the",
+          "s": 37.122,
+          "e": 37.315
+        },
+        {
+          "w": "bow.",
+          "s": 37.315,
+          "e": 37.572
+        }
+      ]
+    },
+    {
+      "text": "Sequoia and its crew made it back to Apra Harbor, Guam, after the typhoon patrol.",
+      "start": 37.792,
+      "end": 43.162,
+      "words": [
+        {
+          "w": "Sequoia",
+          "s": 37.792,
+          "e": 38.353
+        },
+        {
+          "w": "and",
+          "s": 38.353,
+          "e": 38.593
+        },
+        {
+          "w": "its",
+          "s": 38.593,
+          "e": 38.834
+        },
+        {
+          "w": "crew",
+          "s": 38.834,
+          "e": 39.155
+        },
+        {
+          "w": "made",
+          "s": 39.155,
+          "e": 39.475
+        },
+        {
+          "w": "it",
+          "s": 39.475,
+          "e": 39.635
+        },
+        {
+          "w": "back",
+          "s": 39.635,
+          "e": 39.956
+        },
+        {
+          "w": "to",
+          "s": 39.956,
+          "e": 40.116
+        },
+        {
+          "w": "Apra",
+          "s": 40.116,
+          "e": 40.437
+        },
+        {
+          "w": "Harbor,",
+          "s": 40.437,
+          "e": 40.998
+        },
+        {
+          "w": "Guam,",
+          "s": 40.998,
+          "e": 41.399
+        },
+        {
+          "w": "after",
+          "s": 41.399,
+          "e": 41.8
+        },
+        {
+          "w": "the",
+          "s": 41.8,
+          "e": 42.04
+        },
+        {
+          "w": "typhoon",
+          "s": 42.04,
+          "e": 42.601
+        },
+        {
+          "w": "patrol.",
+          "s": 42.601,
+          "e": 43.162
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 43.37
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.004
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-44/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-44-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-44/ccf-20261203-44.mp4"
 }

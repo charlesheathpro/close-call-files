@@ -1,7 +1,641 @@
 {
   "short_id": "ccf-20261203-42",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-04T05:14:05Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 264 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"57b5bde36a1469fd4eada8075177a04a\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T22:45:40Z",
+  "duration": 40.082,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "That spray is old World War Two ordnance going off under the Baltic Sea.",
+      "start": 0.05,
+      "end": 4.562,
+      "words": [
+        {
+          "w": "That",
+          "s": 0.05,
+          "e": 0.356
+        },
+        {
+          "w": "spray",
+          "s": 0.356,
+          "e": 0.738
+        },
+        {
+          "w": "is",
+          "s": 0.738,
+          "e": 0.891
+        },
+        {
+          "w": "old",
+          "s": 0.891,
+          "e": 1.121
+        },
+        {
+          "w": "World",
+          "s": 1.121,
+          "e": 1.503
+        },
+        {
+          "w": "War",
+          "s": 1.503,
+          "e": 1.732
+        },
+        {
+          "w": "Two",
+          "s": 1.732,
+          "e": 1.962
+        },
+        {
+          "w": "ordnance",
+          "s": 1.962,
+          "e": 2.574
+        },
+        {
+          "w": "going",
+          "s": 2.574,
+          "e": 2.956
+        },
+        {
+          "w": "off",
+          "s": 2.956,
+          "e": 3.186
+        },
+        {
+          "w": "under",
+          "s": 3.186,
+          "e": 3.568
+        },
+        {
+          "w": "the",
+          "s": 3.568,
+          "e": 3.797
+        },
+        {
+          "w": "Baltic",
+          "s": 3.797,
+          "e": 4.256
+        },
+        {
+          "w": "Sea.",
+          "s": 4.256,
+          "e": 4.562
+        }
+      ]
+    },
+    {
+      "text": "In the port of Liepaja, Latvia, lies the wreck of the Ilmenau, a German cargo ship from the war.",
+      "start": 4.782,
+      "end": 11.327,
+      "words": [
+        {
+          "w": "In",
+          "s": 4.782,
+          "e": 4.948
+        },
+        {
+          "w": "the",
+          "s": 4.948,
+          "e": 5.196
+        },
+        {
+          "w": "port",
+          "s": 5.196,
+          "e": 5.528
+        },
+        {
+          "w": "of",
+          "s": 5.528,
+          "e": 5.693
+        },
+        {
+          "w": "Liepaja,",
+          "s": 5.693,
+          "e": 6.356
+        },
+        {
+          "w": "Latvia,",
+          "s": 6.356,
+          "e": 6.936
+        },
+        {
+          "w": "lies",
+          "s": 6.936,
+          "e": 7.268
+        },
+        {
+          "w": "the",
+          "s": 7.268,
+          "e": 7.516
+        },
+        {
+          "w": "wreck",
+          "s": 7.516,
+          "e": 7.93
+        },
+        {
+          "w": "of",
+          "s": 7.93,
+          "e": 8.096
+        },
+        {
+          "w": "the",
+          "s": 8.096,
+          "e": 8.345
+        },
+        {
+          "w": "Ilmenau,",
+          "s": 8.345,
+          "e": 9.007
+        },
+        {
+          "w": "a",
+          "s": 9.007,
+          "e": 9.173
+        },
+        {
+          "w": "German",
+          "s": 9.173,
+          "e": 9.67
+        },
+        {
+          "w": "cargo",
+          "s": 9.67,
+          "e": 10.084
+        },
+        {
+          "w": "ship",
+          "s": 10.084,
+          "e": 10.416
+        },
+        {
+          "w": "from",
+          "s": 10.416,
+          "e": 10.747
+        },
+        {
+          "w": "the",
+          "s": 10.747,
+          "e": 10.996
+        },
+        {
+          "w": "war.",
+          "s": 10.996,
+          "e": 11.327
+        }
+      ]
+    },
+    {
+      "text": "Old munitions sat near its rotting hull and lay scattered all around it.",
+      "start": 11.547,
+      "end": 15.879,
+      "words": [
+        {
+          "w": "Old",
+          "s": 11.547,
+          "e": 11.764
+        },
+        {
+          "w": "munitions",
+          "s": 11.764,
+          "e": 12.414
+        },
+        {
+          "w": "sat",
+          "s": 12.414,
+          "e": 12.63
+        },
+        {
+          "w": "near",
+          "s": 12.63,
+          "e": 12.919
+        },
+        {
+          "w": "its",
+          "s": 12.919,
+          "e": 13.135
+        },
+        {
+          "w": "rotting",
+          "s": 13.135,
+          "e": 13.641
+        },
+        {
+          "w": "hull",
+          "s": 13.641,
+          "e": 13.93
+        },
+        {
+          "w": "and",
+          "s": 13.93,
+          "e": 14.146
+        },
+        {
+          "w": "lay",
+          "s": 14.146,
+          "e": 14.363
+        },
+        {
+          "w": "scattered",
+          "s": 14.363,
+          "e": 15.013
+        },
+        {
+          "w": "all",
+          "s": 15.013,
+          "e": 15.229
+        },
+        {
+          "w": "around",
+          "s": 15.229,
+          "e": 15.662
+        },
+        {
+          "w": "it.",
+          "s": 15.662,
+          "e": 15.879
+        }
+      ]
+    },
+    {
+      "text": "U.S. Navy bomb divers from Mobile Unit Eight teamed up with Latvian Navy divers to deal with them.",
+      "start": 16.099,
+      "end": 22.946,
+      "words": [
+        {
+          "w": "U.S.",
+          "s": 16.099,
+          "e": 16.437
+        },
+        {
+          "w": "Navy",
+          "s": 16.437,
+          "e": 16.775
+        },
+        {
+          "w": "bomb",
+          "s": 16.775,
+          "e": 17.113
+        },
+        {
+          "w": "divers",
+          "s": 17.113,
+          "e": 17.62
+        },
+        {
+          "w": "from",
+          "s": 17.62,
+          "e": 17.959
+        },
+        {
+          "w": "Mobile",
+          "s": 17.959,
+          "e": 18.466
+        },
+        {
+          "w": "Unit",
+          "s": 18.466,
+          "e": 18.804
+        },
+        {
+          "w": "Eight",
+          "s": 18.804,
+          "e": 19.226
+        },
+        {
+          "w": "teamed",
+          "s": 19.226,
+          "e": 19.734
+        },
+        {
+          "w": "up",
+          "s": 19.734,
+          "e": 19.903
+        },
+        {
+          "w": "with",
+          "s": 19.903,
+          "e": 20.241
+        },
+        {
+          "w": "Latvian",
+          "s": 20.241,
+          "e": 20.832
+        },
+        {
+          "w": "Navy",
+          "s": 20.832,
+          "e": 21.171
+        },
+        {
+          "w": "divers",
+          "s": 21.171,
+          "e": 21.678
+        },
+        {
+          "w": "to",
+          "s": 21.678,
+          "e": 21.847
+        },
+        {
+          "w": "deal",
+          "s": 21.847,
+          "e": 22.185
+        },
+        {
+          "w": "with",
+          "s": 22.185,
+          "e": 22.523
+        },
+        {
+          "w": "them.",
+          "s": 22.523,
+          "e": 22.946
+        }
+      ]
+    },
+    {
+      "text": "Explosives can turn unstable after decades underwater, so the job was to find each one, move it, and destroy it safely.",
+      "start": 23.166,
+      "end": 31.819,
+      "words": [
+        {
+          "w": "Explosives",
+          "s": 23.166,
+          "e": 24.04
+        },
+        {
+          "w": "can",
+          "s": 24.04,
+          "e": 24.302
+        },
+        {
+          "w": "turn",
+          "s": 24.302,
+          "e": 24.652
+        },
+        {
+          "w": "unstable",
+          "s": 24.652,
+          "e": 25.351
+        },
+        {
+          "w": "after",
+          "s": 25.351,
+          "e": 25.788
+        },
+        {
+          "w": "decades",
+          "s": 25.788,
+          "e": 26.4
+        },
+        {
+          "w": "underwater,",
+          "s": 26.4,
+          "e": 27.361
+        },
+        {
+          "w": "so",
+          "s": 27.361,
+          "e": 27.536
+        },
+        {
+          "w": "the",
+          "s": 27.536,
+          "e": 27.798
+        },
+        {
+          "w": "job",
+          "s": 27.798,
+          "e": 28.06
+        },
+        {
+          "w": "was",
+          "s": 28.06,
+          "e": 28.323
+        },
+        {
+          "w": "to",
+          "s": 28.323,
+          "e": 28.497
+        },
+        {
+          "w": "find",
+          "s": 28.497,
+          "e": 28.847
+        },
+        {
+          "w": "each",
+          "s": 28.847,
+          "e": 29.197
+        },
+        {
+          "w": "one,",
+          "s": 29.197,
+          "e": 29.546
+        },
+        {
+          "w": "move",
+          "s": 29.546,
+          "e": 29.896
+        },
+        {
+          "w": "it,",
+          "s": 29.896,
+          "e": 30.158
+        },
+        {
+          "w": "and",
+          "s": 30.158,
+          "e": 30.42
+        },
+        {
+          "w": "destroy",
+          "s": 30.42,
+          "e": 31.032
+        },
+        {
+          "w": "it",
+          "s": 31.032,
+          "e": 31.207
+        },
+        {
+          "w": "safely.",
+          "s": 31.207,
+          "e": 31.819
+        }
+      ]
+    },
+    {
+      "text": "One by one, the divers went back down.",
+      "start": 32.039,
+      "end": 34.482,
+      "words": [
+        {
+          "w": "One",
+          "s": 32.039,
+          "e": 32.275
+        },
+        {
+          "w": "by",
+          "s": 32.275,
+          "e": 32.433
+        },
+        {
+          "w": "one,",
+          "s": 32.433,
+          "e": 32.748
+        },
+        {
+          "w": "the",
+          "s": 32.748,
+          "e": 32.985
+        },
+        {
+          "w": "divers",
+          "s": 32.985,
+          "e": 33.458
+        },
+        {
+          "w": "went",
+          "s": 33.458,
+          "e": 33.773
+        },
+        {
+          "w": "back",
+          "s": 33.773,
+          "e": 34.088
+        },
+        {
+          "w": "down.",
+          "s": 34.088,
+          "e": 34.482
+        }
+      ]
+    },
+    {
+      "text": "The divers removed and destroyed more than fifty old munitions from around the wreck.",
+      "start": 34.702,
+      "end": 39.882,
+      "words": [
+        {
+          "w": "The",
+          "s": 34.702,
+          "e": 34.918
+        },
+        {
+          "w": "divers",
+          "s": 34.918,
+          "e": 35.35
+        },
+        {
+          "w": "removed",
+          "s": 35.35,
+          "e": 35.853
+        },
+        {
+          "w": "and",
+          "s": 35.853,
+          "e": 36.069
+        },
+        {
+          "w": "destroyed",
+          "s": 36.069,
+          "e": 36.717
+        },
+        {
+          "w": "more",
+          "s": 36.717,
+          "e": 37.004
+        },
+        {
+          "w": "than",
+          "s": 37.004,
+          "e": 37.292
+        },
+        {
+          "w": "fifty",
+          "s": 37.292,
+          "e": 37.652
+        },
+        {
+          "w": "old",
+          "s": 37.652,
+          "e": 37.867
+        },
+        {
+          "w": "munitions",
+          "s": 37.867,
+          "e": 38.515
+        },
+        {
+          "w": "from",
+          "s": 38.515,
+          "e": 38.803
+        },
+        {
+          "w": "around",
+          "s": 38.803,
+          "e": 39.234
+        },
+        {
+          "w": "the",
+          "s": 39.234,
+          "e": 39.45
+        },
+        {
+          "w": "wreck.",
+          "s": 39.45,
+          "e": 39.882
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 40.1
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.018
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-42/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-42-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-42/ccf-20261203-42.mp4"
 }

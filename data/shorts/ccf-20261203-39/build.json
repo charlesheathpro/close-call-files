@@ -1,7 +1,452 @@
 {
   "short_id": "ccf-20261203-39",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-04T01:32:49Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 180 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"917af6602352207771810167f1100347\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T22:39:58Z",
+  "duration": 25.701,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "Thirty miles off Texas, this boat was taking on water with four people aboard.",
+      "start": 0.05,
+      "end": 5.351,
+      "words": [
+        {
+          "w": "Thirty",
+          "s": 0.05,
+          "e": 0.539
+        },
+        {
+          "w": "miles",
+          "s": 0.539,
+          "e": 0.947
+        },
+        {
+          "w": "off",
+          "s": 0.947,
+          "e": 1.192
+        },
+        {
+          "w": "Texas,",
+          "s": 1.192,
+          "e": 1.681
+        },
+        {
+          "w": "this",
+          "s": 1.681,
+          "e": 2.007
+        },
+        {
+          "w": "boat",
+          "s": 2.007,
+          "e": 2.333
+        },
+        {
+          "w": "was",
+          "s": 2.333,
+          "e": 2.578
+        },
+        {
+          "w": "taking",
+          "s": 2.578,
+          "e": 3.067
+        },
+        {
+          "w": "on",
+          "s": 3.067,
+          "e": 3.23
+        },
+        {
+          "w": "water",
+          "s": 3.23,
+          "e": 3.638
+        },
+        {
+          "w": "with",
+          "s": 3.638,
+          "e": 3.964
+        },
+        {
+          "w": "four",
+          "s": 3.964,
+          "e": 4.291
+        },
+        {
+          "w": "people",
+          "s": 4.291,
+          "e": 4.78
+        },
+        {
+          "w": "aboard.",
+          "s": 4.78,
+          "e": 5.351
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard Dolphin helicopter from Air Station Corpus Christi put a rescue swimmer on the boat to pump it out.",
+      "start": 5.571,
+      "end": 12.744,
+      "words": [
+        {
+          "w": "A",
+          "s": 5.571,
+          "e": 5.722
+        },
+        {
+          "w": "Coast",
+          "s": 5.722,
+          "e": 6.099
+        },
+        {
+          "w": "Guard",
+          "s": 6.099,
+          "e": 6.477
+        },
+        {
+          "w": "Dolphin",
+          "s": 6.477,
+          "e": 7.006
+        },
+        {
+          "w": "helicopter",
+          "s": 7.006,
+          "e": 7.761
+        },
+        {
+          "w": "from",
+          "s": 7.761,
+          "e": 8.063
+        },
+        {
+          "w": "Air",
+          "s": 8.063,
+          "e": 8.289
+        },
+        {
+          "w": "Station",
+          "s": 8.289,
+          "e": 8.818
+        },
+        {
+          "w": "Corpus",
+          "s": 8.818,
+          "e": 9.271
+        },
+        {
+          "w": "Christi",
+          "s": 9.271,
+          "e": 9.799
+        },
+        {
+          "w": "put",
+          "s": 9.799,
+          "e": 10.026
+        },
+        {
+          "w": "a",
+          "s": 10.026,
+          "e": 10.177
+        },
+        {
+          "w": "rescue",
+          "s": 10.177,
+          "e": 10.63
+        },
+        {
+          "w": "swimmer",
+          "s": 10.63,
+          "e": 11.159
+        },
+        {
+          "w": "on",
+          "s": 11.159,
+          "e": 11.31
+        },
+        {
+          "w": "the",
+          "s": 11.31,
+          "e": 11.536
+        },
+        {
+          "w": "boat",
+          "s": 11.536,
+          "e": 11.838
+        },
+        {
+          "w": "to",
+          "s": 11.838,
+          "e": 11.989
+        },
+        {
+          "w": "pump",
+          "s": 11.989,
+          "e": 12.291
+        },
+        {
+          "w": "it",
+          "s": 12.291,
+          "e": 12.442
+        },
+        {
+          "w": "out.",
+          "s": 12.442,
+          "e": 12.744
+        }
+      ]
+    },
+    {
+      "text": "A dewatering pump runs on its own engine, so it keeps working even when the boat's power fails.",
+      "start": 12.964,
+      "end": 18.801,
+      "words": [
+        {
+          "w": "A",
+          "s": 12.964,
+          "e": 13.112
+        },
+        {
+          "w": "dewatering",
+          "s": 13.112,
+          "e": 13.851
+        },
+        {
+          "w": "pump",
+          "s": 13.851,
+          "e": 14.146
+        },
+        {
+          "w": "runs",
+          "s": 14.146,
+          "e": 14.442
+        },
+        {
+          "w": "on",
+          "s": 14.442,
+          "e": 14.59
+        },
+        {
+          "w": "its",
+          "s": 14.59,
+          "e": 14.811
+        },
+        {
+          "w": "own",
+          "s": 14.811,
+          "e": 15.033
+        },
+        {
+          "w": "engine,",
+          "s": 15.033,
+          "e": 15.55
+        },
+        {
+          "w": "so",
+          "s": 15.55,
+          "e": 15.698
+        },
+        {
+          "w": "it",
+          "s": 15.698,
+          "e": 15.846
+        },
+        {
+          "w": "keeps",
+          "s": 15.846,
+          "e": 16.215
+        },
+        {
+          "w": "working",
+          "s": 16.215,
+          "e": 16.732
+        },
+        {
+          "w": "even",
+          "s": 16.732,
+          "e": 17.028
+        },
+        {
+          "w": "when",
+          "s": 17.028,
+          "e": 17.323
+        },
+        {
+          "w": "the",
+          "s": 17.323,
+          "e": 17.545
+        },
+        {
+          "w": "boat's",
+          "s": 17.545,
+          "e": 17.988
+        },
+        {
+          "w": "power",
+          "s": 17.988,
+          "e": 18.357
+        },
+        {
+          "w": "fails.",
+          "s": 18.357,
+          "e": 18.801
+        }
+      ]
+    },
+    {
+      "text": "Then the swimmer rode back up.",
+      "start": 19.021,
+      "end": 20.644,
+      "words": [
+        {
+          "w": "Then",
+          "s": 19.021,
+          "e": 19.28
+        },
+        {
+          "w": "the",
+          "s": 19.28,
+          "e": 19.475
+        },
+        {
+          "w": "swimmer",
+          "s": 19.475,
+          "e": 19.93
+        },
+        {
+          "w": "rode",
+          "s": 19.93,
+          "e": 20.19
+        },
+        {
+          "w": "back",
+          "s": 20.19,
+          "e": 20.449
+        },
+        {
+          "w": "up.",
+          "s": 20.449,
+          "e": 20.644
+        }
+      ]
+    },
+    {
+      "text": "The boat and its four people were escorted safely to Packery Channel Park.",
+      "start": 20.864,
+      "end": 25.501,
+      "words": [
+        {
+          "w": "The",
+          "s": 20.864,
+          "e": 21.089
+        },
+        {
+          "w": "boat",
+          "s": 21.089,
+          "e": 21.388
+        },
+        {
+          "w": "and",
+          "s": 21.388,
+          "e": 21.612
+        },
+        {
+          "w": "its",
+          "s": 21.612,
+          "e": 21.836
+        },
+        {
+          "w": "four",
+          "s": 21.836,
+          "e": 22.135
+        },
+        {
+          "w": "people",
+          "s": 22.135,
+          "e": 22.584
+        },
+        {
+          "w": "were",
+          "s": 22.584,
+          "e": 22.883
+        },
+        {
+          "w": "escorted",
+          "s": 22.883,
+          "e": 23.481
+        },
+        {
+          "w": "safely",
+          "s": 23.481,
+          "e": 23.93
+        },
+        {
+          "w": "to",
+          "s": 23.93,
+          "e": 24.08
+        },
+        {
+          "w": "Packery",
+          "s": 24.08,
+          "e": 24.603
+        },
+        {
+          "w": "Channel",
+          "s": 24.603,
+          "e": 25.127
+        },
+        {
+          "w": "Park.",
+          "s": 25.127,
+          "e": 25.501
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 25.7
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.001
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-39/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-39-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-39/ccf-20261203-39.mp4"
 }
