@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T04:04:01Z",
+  "at": "2026-12-04T11:39:34Z",
   "mature": 304,
   "features": [
     {
@@ -518,11 +518,6 @@
       "effect": 0.06
     },
     {
-      "feature": "story: space shuttle on a 747, last ferry flight",
-      "n": 1,
-      "effect": 0.06
-    },
-    {
       "feature": "length under 30 s",
       "n": 69,
       "effect": 0.05
@@ -544,6 +539,11 @@
     },
     {
       "feature": "story: man stranded on jetty in breaking waves, boat crew line rescue",
+      "n": 1,
+      "effect": 0.05
+    },
+    {
+      "feature": "story: space shuttle on a 747, last ferry flight",
       "n": 1,
       "effect": 0.05
     },
@@ -983,11 +983,6 @@
       "effect": -0.06
     },
     {
-      "feature": "story: tug and barge rolls over offshore, four in a life raft in whitecaps, boat crew pickup and helicopter hoist",
-      "n": 1,
-      "effect": -0.06
-    },
-    {
       "feature": "story: would-be rescuers swim after a paddle boarder and need rescue themselves, helicopter basket hoist",
       "n": 1,
       "effect": -0.06
@@ -1029,6 +1024,11 @@
     },
     {
       "feature": "story: rooftop hoist",
+      "n": 1,
+      "effect": -0.07
+    },
+    {
+      "feature": "story: tug and barge rolls over offshore, four in a life raft in whitecaps, boat crew pickup and helicopter hoist",
       "n": 1,
       "effect": -0.07
     },
@@ -1418,6 +1418,11 @@
       "effect": -0.19
     },
     {
+      "feature": "story: rocket falls back onto its pad and explodes seconds after liftoff, historic color film",
+      "n": 1,
+      "effect": -0.19
+    },
+    {
       "feature": "story: storm sailboat hoist",
       "n": 1,
       "effect": -0.19
@@ -1439,11 +1444,6 @@
     },
     {
       "feature": "story: hiker trapped on a sheer sea cliff, swimmer lowered down the face, hoisted together",
-      "n": 1,
-      "effect": -0.2
-    },
-    {
-      "feature": "story: rocket falls back onto its pad and explodes seconds after liftoff, historic color film",
       "n": 1,
       "effect": -0.2
     },
@@ -1617,21 +1617,21 @@
     {
       "short_id": "ccf-20261119-10",
       "title": "Raft in heavy seas, 40 miles out",
-      "views": 173339.0,
+      "views": 173430.0,
       "ret": 102.25,
       "score": 2.576
     },
     {
       "short_id": "ccf-20261117-26",
       "title": "Biggest blast on an Army base in 10 years",
-      "views": 24260.0,
+      "views": 24258.0,
       "ret": 88.69,
       "score": 1.664
     },
     {
       "short_id": "ccf-20261115-27",
       "title": "Parachuting to a sick sailor at sea",
-      "views": 48911.0,
+      "views": 48912.0,
       "ret": 77.8,
       "score": 1.662
     },
@@ -1645,7 +1645,7 @@
     {
       "short_id": "ccf-20261115-53",
       "title": "Engineer rides an F/A-18 through a loop",
-      "views": 41436.0,
+      "views": 41439.0,
       "ret": 82.93,
       "score": 1.629
     }
@@ -1663,7 +1663,7 @@
       "title": "Crab boat sank at night off Washington",
       "views": 95.0,
       "ret": 44.7,
-      "score": -1.836
+      "score": -1.837
     },
     {
       "short_id": "ccf-20261102-07",

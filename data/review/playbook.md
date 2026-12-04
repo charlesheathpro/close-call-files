@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-04T04:04:01Z from 304 Shorts older than 48 hours)
+# Playbook (computed 2026-12-04T11:39:34Z from 304 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -23,11 +23,11 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: katrina rooftop hoist, man and boy pulled out through a roof (-0.4, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 173339 views, 102% watched
-- Biggest blast on an Army base in 10 years: 24260 views, 89% watched
-- Parachuting to a sick sailor at sea: 48911 views, 78% watched
+- Raft in heavy seas, 40 miles out: 173430 views, 102% watched
+- Biggest blast on an Army base in 10 years: 24258 views, 89% watched
+- Parachuting to a sick sailor at sea: 48912 views, 78% watched
 - Flipped hull 11 miles out, 3 men on top: 47533 views, 81% watched
-- Engineer rides an F/A-18 through a loop: 41436 views, 83% watched
+- Engineer rides an F/A-18 through a loop: 41439 views, 83% watched
 
 ## Weakest Shorts
 - Florence: 67 people, 12 pets in one day: 131 views, 45% watched
