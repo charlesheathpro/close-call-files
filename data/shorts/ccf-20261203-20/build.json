@@ -1,7 +1,601 @@
 {
   "short_id": "ccf-20261203-20",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T17:10:56Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 250 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"54ca7ae88cb4d9ce10665e58807d4aa9\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T23:49:29Z",
+  "duration": 35.489,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "A five hundred fifty foot warship, burying its bow in the Atlantic.",
+      "start": 0.05,
+      "end": 4.349,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.201
+        },
+        {
+          "w": "five",
+          "s": 0.201,
+          "e": 0.502
+        },
+        {
+          "w": "hundred",
+          "s": 0.502,
+          "e": 1.03
+        },
+        {
+          "w": "fifty",
+          "s": 1.03,
+          "e": 1.407
+        },
+        {
+          "w": "foot",
+          "s": 1.407,
+          "e": 1.709
+        },
+        {
+          "w": "warship,",
+          "s": 1.709,
+          "e": 2.312
+        },
+        {
+          "w": "burying",
+          "s": 2.312,
+          "e": 2.84
+        },
+        {
+          "w": "its",
+          "s": 2.84,
+          "e": 3.067
+        },
+        {
+          "w": "bow",
+          "s": 3.067,
+          "e": 3.293
+        },
+        {
+          "w": "in",
+          "s": 3.293,
+          "e": 3.444
+        },
+        {
+          "w": "the",
+          "s": 3.444,
+          "e": 3.67
+        },
+        {
+          "w": "Atlantic.",
+          "s": 3.67,
+          "e": 4.349
+        }
+      ]
+    },
+    {
+      "text": "February ninth, twenty twenty. The guided missile cruiser USS Vella Gulf, sailing with the Eisenhower strike group.",
+      "start": 4.569,
+      "end": 12.707,
+      "words": [
+        {
+          "w": "February",
+          "s": 4.569,
+          "e": 5.226
+        },
+        {
+          "w": "ninth,",
+          "s": 5.226,
+          "e": 5.719
+        },
+        {
+          "w": "twenty",
+          "s": 5.719,
+          "e": 6.213
+        },
+        {
+          "w": "twenty.",
+          "s": 6.213,
+          "e": 6.788
+        },
+        {
+          "w": "The",
+          "s": 6.788,
+          "e": 7.035
+        },
+        {
+          "w": "guided",
+          "s": 7.035,
+          "e": 7.528
+        },
+        {
+          "w": "missile",
+          "s": 7.528,
+          "e": 8.103
+        },
+        {
+          "w": "cruiser",
+          "s": 8.103,
+          "e": 8.679
+        },
+        {
+          "w": "USS",
+          "s": 8.679,
+          "e": 8.925
+        },
+        {
+          "w": "Vella",
+          "s": 8.925,
+          "e": 9.336
+        },
+        {
+          "w": "Gulf,",
+          "s": 9.336,
+          "e": 9.747
+        },
+        {
+          "w": "sailing",
+          "s": 9.747,
+          "e": 10.323
+        },
+        {
+          "w": "with",
+          "s": 10.323,
+          "e": 10.652
+        },
+        {
+          "w": "the",
+          "s": 10.652,
+          "e": 10.898
+        },
+        {
+          "w": "Eisenhower",
+          "s": 10.898,
+          "e": 11.72
+        },
+        {
+          "w": "strike",
+          "s": 11.72,
+          "e": 12.214
+        },
+        {
+          "w": "group.",
+          "s": 12.214,
+          "e": 12.707
+        }
+      ]
+    },
+    {
+      "text": "Sailors took the cruiser's small boat out into the swells.",
+      "start": 12.927,
+      "end": 16.298,
+      "words": [
+        {
+          "w": "Sailors",
+          "s": 12.927,
+          "e": 13.408
+        },
+        {
+          "w": "took",
+          "s": 13.408,
+          "e": 13.684
+        },
+        {
+          "w": "the",
+          "s": 13.684,
+          "e": 13.89
+        },
+        {
+          "w": "cruiser's",
+          "s": 13.89,
+          "e": 14.509
+        },
+        {
+          "w": "small",
+          "s": 14.509,
+          "e": 14.853
+        },
+        {
+          "w": "boat",
+          "s": 14.853,
+          "e": 15.129
+        },
+        {
+          "w": "out",
+          "s": 15.129,
+          "e": 15.335
+        },
+        {
+          "w": "into",
+          "s": 15.335,
+          "e": 15.61
+        },
+        {
+          "w": "the",
+          "s": 15.61,
+          "e": 15.817
+        },
+        {
+          "w": "swells.",
+          "s": 15.817,
+          "e": 16.298
+        }
+      ]
+    },
+    {
+      "text": "A rigid hull inflatable has a hard hull for speed, and air filled tubes that keep it floating even when waves fill it.",
+      "start": 16.518,
+      "end": 23.972,
+      "words": [
+        {
+          "w": "A",
+          "s": 16.518,
+          "e": 16.671
+        },
+        {
+          "w": "rigid",
+          "s": 16.671,
+          "e": 17.051
+        },
+        {
+          "w": "hull",
+          "s": 17.051,
+          "e": 17.355
+        },
+        {
+          "w": "inflatable",
+          "s": 17.355,
+          "e": 18.116
+        },
+        {
+          "w": "has",
+          "s": 18.116,
+          "e": 18.344
+        },
+        {
+          "w": "a",
+          "s": 18.344,
+          "e": 18.496
+        },
+        {
+          "w": "hard",
+          "s": 18.496,
+          "e": 18.8
+        },
+        {
+          "w": "hull",
+          "s": 18.8,
+          "e": 19.104
+        },
+        {
+          "w": "for",
+          "s": 19.104,
+          "e": 19.333
+        },
+        {
+          "w": "speed,",
+          "s": 19.333,
+          "e": 19.789
+        },
+        {
+          "w": "and",
+          "s": 19.789,
+          "e": 20.017
+        },
+        {
+          "w": "air",
+          "s": 20.017,
+          "e": 20.245
+        },
+        {
+          "w": "filled",
+          "s": 20.245,
+          "e": 20.702
+        },
+        {
+          "w": "tubes",
+          "s": 20.702,
+          "e": 21.082
+        },
+        {
+          "w": "that",
+          "s": 21.082,
+          "e": 21.386
+        },
+        {
+          "w": "keep",
+          "s": 21.386,
+          "e": 21.69
+        },
+        {
+          "w": "it",
+          "s": 21.69,
+          "e": 21.842
+        },
+        {
+          "w": "floating",
+          "s": 21.842,
+          "e": 22.451
+        },
+        {
+          "w": "even",
+          "s": 22.451,
+          "e": 22.755
+        },
+        {
+          "w": "when",
+          "s": 22.755,
+          "e": 23.059
+        },
+        {
+          "w": "waves",
+          "s": 23.059,
+          "e": 23.44
+        },
+        {
+          "w": "fill",
+          "s": 23.44,
+          "e": 23.744
+        },
+        {
+          "w": "it.",
+          "s": 23.744,
+          "e": 23.972
+        }
+      ]
+    },
+    {
+      "text": "Back aboard the cruiser, the sea came over the bow, again and again.",
+      "start": 24.192,
+      "end": 27.974,
+      "words": [
+        {
+          "w": "Back",
+          "s": 24.192,
+          "e": 24.462
+        },
+        {
+          "w": "aboard",
+          "s": 24.462,
+          "e": 24.867
+        },
+        {
+          "w": "the",
+          "s": 24.867,
+          "e": 25.07
+        },
+        {
+          "w": "cruiser,",
+          "s": 25.07,
+          "e": 25.61
+        },
+        {
+          "w": "the",
+          "s": 25.61,
+          "e": 25.813
+        },
+        {
+          "w": "sea",
+          "s": 25.813,
+          "e": 26.016
+        },
+        {
+          "w": "came",
+          "s": 26.016,
+          "e": 26.286
+        },
+        {
+          "w": "over",
+          "s": 26.286,
+          "e": 26.556
+        },
+        {
+          "w": "the",
+          "s": 26.556,
+          "e": 26.758
+        },
+        {
+          "w": "bow,",
+          "s": 26.758,
+          "e": 27.029
+        },
+        {
+          "w": "again",
+          "s": 27.029,
+          "e": 27.366
+        },
+        {
+          "w": "and",
+          "s": 27.366,
+          "e": 27.569
+        },
+        {
+          "w": "again.",
+          "s": 27.569,
+          "e": 27.974
+        }
+      ]
+    },
+    {
+      "text": "Then a helicopter came in to land on the stern.",
+      "start": 28.194,
+      "end": 30.928,
+      "words": [
+        {
+          "w": "Then",
+          "s": 28.194,
+          "e": 28.475
+        },
+        {
+          "w": "a",
+          "s": 28.475,
+          "e": 28.615
+        },
+        {
+          "w": "helicopter",
+          "s": 28.615,
+          "e": 29.316
+        },
+        {
+          "w": "came",
+          "s": 29.316,
+          "e": 29.596
+        },
+        {
+          "w": "in",
+          "s": 29.596,
+          "e": 29.737
+        },
+        {
+          "w": "to",
+          "s": 29.737,
+          "e": 29.877
+        },
+        {
+          "w": "land",
+          "s": 29.877,
+          "e": 30.157
+        },
+        {
+          "w": "on",
+          "s": 30.157,
+          "e": 30.297
+        },
+        {
+          "w": "the",
+          "s": 30.297,
+          "e": 30.508
+        },
+        {
+          "w": "stern.",
+          "s": 30.508,
+          "e": 30.928
+        }
+      ]
+    },
+    {
+      "text": "The Seahawk touched down on the Vella Gulf's flight deck in the heavy seas.",
+      "start": 31.148,
+      "end": 35.289,
+      "words": [
+        {
+          "w": "The",
+          "s": 31.148,
+          "e": 31.349
+        },
+        {
+          "w": "Seahawk",
+          "s": 31.349,
+          "e": 31.816
+        },
+        {
+          "w": "touched",
+          "s": 31.816,
+          "e": 32.284
+        },
+        {
+          "w": "down",
+          "s": 32.284,
+          "e": 32.551
+        },
+        {
+          "w": "on",
+          "s": 32.551,
+          "e": 32.685
+        },
+        {
+          "w": "the",
+          "s": 32.685,
+          "e": 32.885
+        },
+        {
+          "w": "Vella",
+          "s": 32.885,
+          "e": 33.219
+        },
+        {
+          "w": "Gulf's",
+          "s": 33.219,
+          "e": 33.62
+        },
+        {
+          "w": "flight",
+          "s": 33.62,
+          "e": 34.02
+        },
+        {
+          "w": "deck",
+          "s": 34.02,
+          "e": 34.288
+        },
+        {
+          "w": "in",
+          "s": 34.288,
+          "e": 34.421
+        },
+        {
+          "w": "the",
+          "s": 34.421,
+          "e": 34.622
+        },
+        {
+          "w": "heavy",
+          "s": 34.622,
+          "e": 34.955
+        },
+        {
+          "w": "seas.",
+          "s": 34.955,
+          "e": 35.289
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 35.5
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.011
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-20/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-20-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-20/ccf-20261203-20.mp4"
 }

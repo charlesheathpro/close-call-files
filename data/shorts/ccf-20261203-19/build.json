@@ -1,7 +1,631 @@
 {
   "short_id": "ccf-20261203-19",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T17:10:53Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 268 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"385b2e0e3480ccba564b7274e554c1cd\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T23:51:20Z",
+  "duration": 39.349,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "Forty six people abandoned this ship, six hundred ninety miles west of Dutch Harbor, Alaska.",
+      "start": 0.05,
+      "end": 6.269,
+      "words": [
+        {
+          "w": "Forty",
+          "s": 0.05,
+          "e": 0.449
+        },
+        {
+          "w": "six",
+          "s": 0.449,
+          "e": 0.688
+        },
+        {
+          "w": "people",
+          "s": 0.688,
+          "e": 1.166
+        },
+        {
+          "w": "abandoned",
+          "s": 1.166,
+          "e": 1.884
+        },
+        {
+          "w": "this",
+          "s": 1.884,
+          "e": 2.203
+        },
+        {
+          "w": "ship,",
+          "s": 2.203,
+          "e": 2.601
+        },
+        {
+          "w": "six",
+          "s": 2.601,
+          "e": 2.84
+        },
+        {
+          "w": "hundred",
+          "s": 2.84,
+          "e": 3.399
+        },
+        {
+          "w": "ninety",
+          "s": 3.399,
+          "e": 3.877
+        },
+        {
+          "w": "miles",
+          "s": 3.877,
+          "e": 4.276
+        },
+        {
+          "w": "west",
+          "s": 4.276,
+          "e": 4.594
+        },
+        {
+          "w": "of",
+          "s": 4.594,
+          "e": 4.754
+        },
+        {
+          "w": "Dutch",
+          "s": 4.754,
+          "e": 5.153
+        },
+        {
+          "w": "Harbor,",
+          "s": 5.153,
+          "e": 5.711
+        },
+        {
+          "w": "Alaska.",
+          "s": 5.711,
+          "e": 6.269
+        }
+      ]
+    },
+    {
+      "text": "July twenty sixth, twenty sixteen. The two hundred twenty foot fishing vessel Alaska Juris began taking on water near Kiska Island.",
+      "start": 6.489,
+      "end": 15.871,
+      "words": [
+        {
+          "w": "July",
+          "s": 6.489,
+          "e": 6.827
+        },
+        {
+          "w": "twenty",
+          "s": 6.827,
+          "e": 7.334
+        },
+        {
+          "w": "sixth,",
+          "s": 7.334,
+          "e": 7.841
+        },
+        {
+          "w": "twenty",
+          "s": 7.841,
+          "e": 8.348
+        },
+        {
+          "w": "sixteen.",
+          "s": 8.348,
+          "e": 9.025
+        },
+        {
+          "w": "The",
+          "s": 9.025,
+          "e": 9.278
+        },
+        {
+          "w": "two",
+          "s": 9.278,
+          "e": 9.532
+        },
+        {
+          "w": "hundred",
+          "s": 9.532,
+          "e": 10.123
+        },
+        {
+          "w": "twenty",
+          "s": 10.123,
+          "e": 10.631
+        },
+        {
+          "w": "foot",
+          "s": 10.631,
+          "e": 10.969
+        },
+        {
+          "w": "fishing",
+          "s": 10.969,
+          "e": 11.56
+        },
+        {
+          "w": "vessel",
+          "s": 11.56,
+          "e": 12.068
+        },
+        {
+          "w": "Alaska",
+          "s": 12.068,
+          "e": 12.575
+        },
+        {
+          "w": "Juris",
+          "s": 12.575,
+          "e": 12.997
+        },
+        {
+          "w": "began",
+          "s": 12.997,
+          "e": 13.42
+        },
+        {
+          "w": "taking",
+          "s": 13.42,
+          "e": 13.927
+        },
+        {
+          "w": "on",
+          "s": 13.927,
+          "e": 14.096
+        },
+        {
+          "w": "water",
+          "s": 14.096,
+          "e": 14.519
+        },
+        {
+          "w": "near",
+          "s": 14.519,
+          "e": 14.857
+        },
+        {
+          "w": "Kiska",
+          "s": 14.857,
+          "e": 15.28
+        },
+        {
+          "w": "Island.",
+          "s": 15.28,
+          "e": 15.871
+        }
+      ]
+    },
+    {
+      "text": "The whole crew went over the side into life rafts.",
+      "start": 16.091,
+      "end": 19.096,
+      "words": [
+        {
+          "w": "The",
+          "s": 16.091,
+          "e": 16.311
+        },
+        {
+          "w": "whole",
+          "s": 16.311,
+          "e": 16.678
+        },
+        {
+          "w": "crew",
+          "s": 16.678,
+          "e": 16.971
+        },
+        {
+          "w": "went",
+          "s": 16.971,
+          "e": 17.264
+        },
+        {
+          "w": "over",
+          "s": 17.264,
+          "e": 17.557
+        },
+        {
+          "w": "the",
+          "s": 17.557,
+          "e": 17.777
+        },
+        {
+          "w": "side",
+          "s": 17.777,
+          "e": 18.07
+        },
+        {
+          "w": "into",
+          "s": 18.07,
+          "e": 18.363
+        },
+        {
+          "w": "life",
+          "s": 18.363,
+          "e": 18.656
+        },
+        {
+          "w": "rafts.",
+          "s": 18.656,
+          "e": 19.096
+        }
+      ]
+    },
+    {
+      "text": "A ship's life raft inflates from a canister in seconds, under a canopy that keeps out the spray.",
+      "start": 19.316,
+      "end": 25.382,
+      "words": [
+        {
+          "w": "A",
+          "s": 19.316,
+          "e": 19.464
+        },
+        {
+          "w": "ship's",
+          "s": 19.464,
+          "e": 19.907
+        },
+        {
+          "w": "life",
+          "s": 19.907,
+          "e": 20.203
+        },
+        {
+          "w": "raft",
+          "s": 20.203,
+          "e": 20.499
+        },
+        {
+          "w": "inflates",
+          "s": 20.499,
+          "e": 21.091
+        },
+        {
+          "w": "from",
+          "s": 21.091,
+          "e": 21.387
+        },
+        {
+          "w": "a",
+          "s": 21.387,
+          "e": 21.535
+        },
+        {
+          "w": "canister",
+          "s": 21.535,
+          "e": 22.127
+        },
+        {
+          "w": "in",
+          "s": 22.127,
+          "e": 22.275
+        },
+        {
+          "w": "seconds,",
+          "s": 22.275,
+          "e": 22.867
+        },
+        {
+          "w": "under",
+          "s": 22.867,
+          "e": 23.237
+        },
+        {
+          "w": "a",
+          "s": 23.237,
+          "e": 23.385
+        },
+        {
+          "w": "canopy",
+          "s": 23.385,
+          "e": 23.829
+        },
+        {
+          "w": "that",
+          "s": 23.829,
+          "e": 24.125
+        },
+        {
+          "w": "keeps",
+          "s": 24.125,
+          "e": 24.495
+        },
+        {
+          "w": "out",
+          "s": 24.495,
+          "e": 24.717
+        },
+        {
+          "w": "the",
+          "s": 24.717,
+          "e": 24.938
+        },
+        {
+          "w": "spray.",
+          "s": 24.938,
+          "e": 25.382
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard aircrew from Kodiak flew out and circled the scene.",
+      "start": 25.602,
+      "end": 29.464,
+      "words": [
+        {
+          "w": "A",
+          "s": 25.602,
+          "e": 25.743
+        },
+        {
+          "w": "Coast",
+          "s": 25.743,
+          "e": 26.094
+        },
+        {
+          "w": "Guard",
+          "s": 26.094,
+          "e": 26.445
+        },
+        {
+          "w": "aircrew",
+          "s": 26.445,
+          "e": 26.936
+        },
+        {
+          "w": "from",
+          "s": 26.936,
+          "e": 27.217
+        },
+        {
+          "w": "Kodiak",
+          "s": 27.217,
+          "e": 27.638
+        },
+        {
+          "w": "flew",
+          "s": 27.638,
+          "e": 27.919
+        },
+        {
+          "w": "out",
+          "s": 27.919,
+          "e": 28.13
+        },
+        {
+          "w": "and",
+          "s": 28.13,
+          "e": 28.34
+        },
+        {
+          "w": "circled",
+          "s": 28.34,
+          "e": 28.832
+        },
+        {
+          "w": "the",
+          "s": 28.832,
+          "e": 29.043
+        },
+        {
+          "w": "scene.",
+          "s": 29.043,
+          "e": 29.464
+        }
+      ]
+    },
+    {
+      "text": "Then two passing cargo ships turned in to help.",
+      "start": 29.684,
+      "end": 32.468,
+      "words": [
+        {
+          "w": "Then",
+          "s": 29.684,
+          "e": 29.969
+        },
+        {
+          "w": "two",
+          "s": 29.969,
+          "e": 30.184
+        },
+        {
+          "w": "passing",
+          "s": 30.184,
+          "e": 30.683
+        },
+        {
+          "w": "cargo",
+          "s": 30.683,
+          "e": 31.04
+        },
+        {
+          "w": "ships",
+          "s": 31.04,
+          "e": 31.397
+        },
+        {
+          "w": "turned",
+          "s": 31.397,
+          "e": 31.826
+        },
+        {
+          "w": "in",
+          "s": 31.826,
+          "e": 31.968
+        },
+        {
+          "w": "to",
+          "s": 31.968,
+          "e": 32.111
+        },
+        {
+          "w": "help.",
+          "s": 32.111,
+          "e": 32.468
+        }
+      ]
+    },
+    {
+      "text": "All forty six crew members were transferred to the Spar Canis and the Vienna Express, to be carried to Adak.",
+      "start": 32.688,
+      "end": 39.149,
+      "words": [
+        {
+          "w": "All",
+          "s": 32.688,
+          "e": 32.906
+        },
+        {
+          "w": "forty",
+          "s": 32.906,
+          "e": 33.269
+        },
+        {
+          "w": "six",
+          "s": 33.269,
+          "e": 33.487
+        },
+        {
+          "w": "crew",
+          "s": 33.487,
+          "e": 33.777
+        },
+        {
+          "w": "members",
+          "s": 33.777,
+          "e": 34.285
+        },
+        {
+          "w": "were",
+          "s": 34.285,
+          "e": 34.576
+        },
+        {
+          "w": "transferred",
+          "s": 34.576,
+          "e": 35.374
+        },
+        {
+          "w": "to",
+          "s": 35.374,
+          "e": 35.52
+        },
+        {
+          "w": "the",
+          "s": 35.52,
+          "e": 35.737
+        },
+        {
+          "w": "Spar",
+          "s": 35.737,
+          "e": 36.028
+        },
+        {
+          "w": "Canis",
+          "s": 36.028,
+          "e": 36.391
+        },
+        {
+          "w": "and",
+          "s": 36.391,
+          "e": 36.608
+        },
+        {
+          "w": "the",
+          "s": 36.608,
+          "e": 36.826
+        },
+        {
+          "w": "Vienna",
+          "s": 36.826,
+          "e": 37.262
+        },
+        {
+          "w": "Express,",
+          "s": 37.262,
+          "e": 37.843
+        },
+        {
+          "w": "to",
+          "s": 37.843,
+          "e": 37.988
+        },
+        {
+          "w": "be",
+          "s": 37.988,
+          "e": 38.133
+        },
+        {
+          "w": "carried",
+          "s": 38.133,
+          "e": 38.641
+        },
+        {
+          "w": "to",
+          "s": 38.641,
+          "e": 38.786
+        },
+        {
+          "w": "Adak.",
+          "s": 38.786,
+          "e": 39.149
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 39.37
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.017
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-19/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-19-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-19/ccf-20261203-19.mp4"
 }

@@ -1,7 +1,621 @@
 {
   "short_id": "ccf-20261203-22",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T17:11:04Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 279 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"40280e3becbfedc7831fd2248c1903ba\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T23:45:01Z",
+  "duration": 39.752,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "The Eaton Fire climbed right up to the towers on top of Mount Wilson.",
+      "start": 0.05,
+      "end": 4.117,
+      "words": [
+        {
+          "w": "The",
+          "s": 0.05,
+          "e": 0.268
+        },
+        {
+          "w": "Eaton",
+          "s": 0.268,
+          "e": 0.631
+        },
+        {
+          "w": "Fire",
+          "s": 0.631,
+          "e": 0.921
+        },
+        {
+          "w": "climbed",
+          "s": 0.921,
+          "e": 1.43
+        },
+        {
+          "w": "right",
+          "s": 1.43,
+          "e": 1.793
+        },
+        {
+          "w": "up",
+          "s": 1.793,
+          "e": 1.938
+        },
+        {
+          "w": "to",
+          "s": 1.938,
+          "e": 2.083
+        },
+        {
+          "w": "the",
+          "s": 2.083,
+          "e": 2.301
+        },
+        {
+          "w": "towers",
+          "s": 2.301,
+          "e": 2.737
+        },
+        {
+          "w": "on",
+          "s": 2.737,
+          "e": 2.882
+        },
+        {
+          "w": "top",
+          "s": 2.882,
+          "e": 3.1
+        },
+        {
+          "w": "of",
+          "s": 3.1,
+          "e": 3.245
+        },
+        {
+          "w": "Mount",
+          "s": 3.245,
+          "e": 3.609
+        },
+        {
+          "w": "Wilson.",
+          "s": 3.609,
+          "e": 4.117
+        }
+      ]
+    },
+    {
+      "text": "January twenty twenty five, in the mountains above Los Angeles.",
+      "start": 4.337,
+      "end": 8.668,
+      "words": [
+        {
+          "w": "January",
+          "s": 4.337,
+          "e": 4.898
+        },
+        {
+          "w": "twenty",
+          "s": 4.898,
+          "e": 5.38
+        },
+        {
+          "w": "twenty",
+          "s": 5.38,
+          "e": 5.861
+        },
+        {
+          "w": "five,",
+          "s": 5.861,
+          "e": 6.262
+        },
+        {
+          "w": "in",
+          "s": 6.262,
+          "e": 6.422
+        },
+        {
+          "w": "the",
+          "s": 6.422,
+          "e": 6.663
+        },
+        {
+          "w": "mountains",
+          "s": 6.663,
+          "e": 7.385
+        },
+        {
+          "w": "above",
+          "s": 7.385,
+          "e": 7.786
+        },
+        {
+          "w": "Los",
+          "s": 7.786,
+          "e": 8.026
+        },
+        {
+          "w": "Angeles.",
+          "s": 8.026,
+          "e": 8.668
+        }
+      ]
+    },
+    {
+      "text": "The summit holds the historic Mount Wilson Observatory and a crowd of broadcast towers.",
+      "start": 8.888,
+      "end": 14.813,
+      "words": [
+        {
+          "w": "The",
+          "s": 8.888,
+          "e": 9.125
+        },
+        {
+          "w": "summit",
+          "s": 9.125,
+          "e": 9.599
+        },
+        {
+          "w": "holds",
+          "s": 9.599,
+          "e": 9.994
+        },
+        {
+          "w": "the",
+          "s": 9.994,
+          "e": 10.231
+        },
+        {
+          "w": "historic",
+          "s": 10.231,
+          "e": 10.863
+        },
+        {
+          "w": "Mount",
+          "s": 10.863,
+          "e": 11.258
+        },
+        {
+          "w": "Wilson",
+          "s": 11.258,
+          "e": 11.732
+        },
+        {
+          "w": "Observatory",
+          "s": 11.732,
+          "e": 12.601
+        },
+        {
+          "w": "and",
+          "s": 12.601,
+          "e": 12.838
+        },
+        {
+          "w": "a",
+          "s": 12.838,
+          "e": 12.996
+        },
+        {
+          "w": "crowd",
+          "s": 12.996,
+          "e": 13.391
+        },
+        {
+          "w": "of",
+          "s": 13.391,
+          "e": 13.549
+        },
+        {
+          "w": "broadcast",
+          "s": 13.549,
+          "e": 14.26
+        },
+        {
+          "w": "towers.",
+          "s": 14.26,
+          "e": 14.813
+        }
+      ]
+    },
+    {
+      "text": "Months before the fire, Forest Service crews had cut and treated the brush around them.",
+      "start": 15.033,
+      "end": 20.145,
+      "words": [
+        {
+          "w": "Months",
+          "s": 15.033,
+          "e": 15.453
+        },
+        {
+          "w": "before",
+          "s": 15.453,
+          "e": 15.874
+        },
+        {
+          "w": "the",
+          "s": 15.874,
+          "e": 16.084
+        },
+        {
+          "w": "fire,",
+          "s": 16.084,
+          "e": 16.434
+        },
+        {
+          "w": "Forest",
+          "s": 16.434,
+          "e": 16.854
+        },
+        {
+          "w": "Service",
+          "s": 16.854,
+          "e": 17.344
+        },
+        {
+          "w": "crews",
+          "s": 17.344,
+          "e": 17.694
+        },
+        {
+          "w": "had",
+          "s": 17.694,
+          "e": 17.904
+        },
+        {
+          "w": "cut",
+          "s": 17.904,
+          "e": 18.114
+        },
+        {
+          "w": "and",
+          "s": 18.114,
+          "e": 18.324
+        },
+        {
+          "w": "treated",
+          "s": 18.324,
+          "e": 18.815
+        },
+        {
+          "w": "the",
+          "s": 18.815,
+          "e": 19.025
+        },
+        {
+          "w": "brush",
+          "s": 19.025,
+          "e": 19.375
+        },
+        {
+          "w": "around",
+          "s": 19.375,
+          "e": 19.795
+        },
+        {
+          "w": "them.",
+          "s": 19.795,
+          "e": 20.145
+        }
+      ]
+    },
+    {
+      "text": "Clearing fuel away from buildings leaves a fire less to burn, and gives engine crews room to stand and fight.",
+      "start": 20.365,
+      "end": 27.145,
+      "words": [
+        {
+          "w": "Clearing",
+          "s": 20.365,
+          "e": 20.961
+        },
+        {
+          "w": "fuel",
+          "s": 20.961,
+          "e": 21.259
+        },
+        {
+          "w": "away",
+          "s": 21.259,
+          "e": 21.557
+        },
+        {
+          "w": "from",
+          "s": 21.557,
+          "e": 21.855
+        },
+        {
+          "w": "buildings",
+          "s": 21.855,
+          "e": 22.526
+        },
+        {
+          "w": "leaves",
+          "s": 22.526,
+          "e": 22.973
+        },
+        {
+          "w": "a",
+          "s": 22.973,
+          "e": 23.122
+        },
+        {
+          "w": "fire",
+          "s": 23.122,
+          "e": 23.42
+        },
+        {
+          "w": "less",
+          "s": 23.42,
+          "e": 23.718
+        },
+        {
+          "w": "to",
+          "s": 23.718,
+          "e": 23.867
+        },
+        {
+          "w": "burn,",
+          "s": 23.867,
+          "e": 24.239
+        },
+        {
+          "w": "and",
+          "s": 24.239,
+          "e": 24.463
+        },
+        {
+          "w": "gives",
+          "s": 24.463,
+          "e": 24.835
+        },
+        {
+          "w": "engine",
+          "s": 24.835,
+          "e": 25.282
+        },
+        {
+          "w": "crews",
+          "s": 25.282,
+          "e": 25.655
+        },
+        {
+          "w": "room",
+          "s": 25.655,
+          "e": 25.953
+        },
+        {
+          "w": "to",
+          "s": 25.953,
+          "e": 26.102
+        },
+        {
+          "w": "stand",
+          "s": 26.102,
+          "e": 26.474
+        },
+        {
+          "w": "and",
+          "s": 26.474,
+          "e": 26.698
+        },
+        {
+          "w": "fight.",
+          "s": 26.698,
+          "e": 27.145
+        }
+      ]
+    },
+    {
+      "text": "When the flames arrived, firefighters made their stand at the summit.",
+      "start": 27.365,
+      "end": 31.089,
+      "words": [
+        {
+          "w": "When",
+          "s": 27.365,
+          "e": 27.617
+        },
+        {
+          "w": "the",
+          "s": 27.617,
+          "e": 27.807
+        },
+        {
+          "w": "flames",
+          "s": 27.807,
+          "e": 28.186
+        },
+        {
+          "w": "arrived,",
+          "s": 28.186,
+          "e": 28.69
+        },
+        {
+          "w": "firefighters",
+          "s": 28.69,
+          "e": 29.448
+        },
+        {
+          "w": "made",
+          "s": 29.448,
+          "e": 29.7
+        },
+        {
+          "w": "their",
+          "s": 29.7,
+          "e": 30.016
+        },
+        {
+          "w": "stand",
+          "s": 30.016,
+          "e": 30.332
+        },
+        {
+          "w": "at",
+          "s": 30.332,
+          "e": 30.458
+        },
+        {
+          "w": "the",
+          "s": 30.458,
+          "e": 30.647
+        },
+        {
+          "w": "summit.",
+          "s": 30.647,
+          "e": 31.089
+        }
+      ]
+    },
+    {
+      "text": "Firefighters during the Eaton Fire, and the treatments done months earlier, protected the observatory and towers on Mount Wilson.",
+      "start": 31.309,
+      "end": 39.552,
+      "words": [
+        {
+          "w": "Firefighters",
+          "s": 31.309,
+          "e": 32.2
+        },
+        {
+          "w": "during",
+          "s": 32.2,
+          "e": 32.646
+        },
+        {
+          "w": "the",
+          "s": 32.646,
+          "e": 32.868
+        },
+        {
+          "w": "Eaton",
+          "s": 32.868,
+          "e": 33.24
+        },
+        {
+          "w": "Fire,",
+          "s": 33.24,
+          "e": 33.611
+        },
+        {
+          "w": "and",
+          "s": 33.611,
+          "e": 33.834
+        },
+        {
+          "w": "the",
+          "s": 33.834,
+          "e": 34.057
+        },
+        {
+          "w": "treatments",
+          "s": 34.057,
+          "e": 34.799
+        },
+        {
+          "w": "done",
+          "s": 34.799,
+          "e": 35.096
+        },
+        {
+          "w": "months",
+          "s": 35.096,
+          "e": 35.542
+        },
+        {
+          "w": "earlier,",
+          "s": 35.542,
+          "e": 36.136
+        },
+        {
+          "w": "protected",
+          "s": 36.136,
+          "e": 36.804
+        },
+        {
+          "w": "the",
+          "s": 36.804,
+          "e": 37.027
+        },
+        {
+          "w": "observatory",
+          "s": 37.027,
+          "e": 37.844
+        },
+        {
+          "w": "and",
+          "s": 37.844,
+          "e": 38.067
+        },
+        {
+          "w": "towers",
+          "s": 38.067,
+          "e": 38.512
+        },
+        {
+          "w": "on",
+          "s": 38.512,
+          "e": 38.661
+        },
+        {
+          "w": "Mount",
+          "s": 38.661,
+          "e": 39.032
+        },
+        {
+          "w": "Wilson.",
+          "s": 39.032,
+          "e": 39.552
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 39.77
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.015
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-22/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-22-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-22/ccf-20261203-22.mp4"
 }

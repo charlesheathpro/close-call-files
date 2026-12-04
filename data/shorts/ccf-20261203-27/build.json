@@ -1,7 +1,770 @@
 {
   "short_id": "ccf-20261203-27",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T21:06:12Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 318 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"391654932501956cd2d3c7835e2ff653\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T23:35:02Z",
+  "duration": 48.696,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Navy divers sank this rusting ship on purpose.",
+      "start": 0.05,
+      "end": 3.228,
+      "words": [
+        {
+          "w": "Navy",
+          "s": 0.05,
+          "e": 0.376
+        },
+        {
+          "w": "divers",
+          "s": 0.376,
+          "e": 0.865
+        },
+        {
+          "w": "sank",
+          "s": 0.865,
+          "e": 1.191
+        },
+        {
+          "w": "this",
+          "s": 1.191,
+          "e": 1.517
+        },
+        {
+          "w": "rusting",
+          "s": 1.517,
+          "e": 2.088
+        },
+        {
+          "w": "ship",
+          "s": 2.088,
+          "e": 2.414
+        },
+        {
+          "w": "on",
+          "s": 2.414,
+          "e": 2.577
+        },
+        {
+          "w": "purpose.",
+          "s": 2.577,
+          "e": 3.229
+        }
+      ]
+    },
+    {
+      "text": "She was the Micro Glory, a 185 foot cargo ship launched in 1978 to carry people between Micronesia's outer islands.",
+      "start": 3.449,
+      "end": 13.961,
+      "words": [
+        {
+          "w": "She",
+          "s": 3.449,
+          "e": 3.774
+        },
+        {
+          "w": "was",
+          "s": 3.774,
+          "e": 4.099
+        },
+        {
+          "w": "the",
+          "s": 4.099,
+          "e": 4.424
+        },
+        {
+          "w": "Micro",
+          "s": 4.424,
+          "e": 4.966
+        },
+        {
+          "w": "Glory,",
+          "s": 4.966,
+          "e": 5.616
+        },
+        {
+          "w": "a",
+          "s": 5.616,
+          "e": 5.833
+        },
+        {
+          "w": "185",
+          "s": 5.833,
+          "e": 6.158
+        },
+        {
+          "w": "foot",
+          "s": 6.158,
+          "e": 6.591
+        },
+        {
+          "w": "cargo",
+          "s": 6.591,
+          "e": 7.133
+        },
+        {
+          "w": "ship",
+          "s": 7.133,
+          "e": 7.567
+        },
+        {
+          "w": "launched",
+          "s": 7.567,
+          "e": 8.434
+        },
+        {
+          "w": "in",
+          "s": 8.434,
+          "e": 8.651
+        },
+        {
+          "w": "1978",
+          "s": 8.651,
+          "e": 9.084
+        },
+        {
+          "w": "to",
+          "s": 9.084,
+          "e": 9.301
+        },
+        {
+          "w": "carry",
+          "s": 9.301,
+          "e": 9.843
+        },
+        {
+          "w": "people",
+          "s": 9.843,
+          "e": 10.493
+        },
+        {
+          "w": "between",
+          "s": 10.493,
+          "e": 11.252
+        },
+        {
+          "w": "Micronesia's",
+          "s": 11.252,
+          "e": 12.552
+        },
+        {
+          "w": "outer",
+          "s": 12.552,
+          "e": 13.094
+        },
+        {
+          "w": "islands.",
+          "s": 13.094,
+          "e": 13.961
+        }
+      ]
+    },
+    {
+      "text": "For years she sat rotting at a pier in Pohnpei, listing eleven degrees and leaking from her shaft seals.",
+      "start": 14.181,
+      "end": 20.715,
+      "words": [
+        {
+          "w": "For",
+          "s": 14.181,
+          "e": 14.407
+        },
+        {
+          "w": "years",
+          "s": 14.407,
+          "e": 14.782
+        },
+        {
+          "w": "she",
+          "s": 14.782,
+          "e": 15.007
+        },
+        {
+          "w": "sat",
+          "s": 15.007,
+          "e": 15.233
+        },
+        {
+          "w": "rotting",
+          "s": 15.233,
+          "e": 15.758
+        },
+        {
+          "w": "at",
+          "s": 15.758,
+          "e": 15.909
+        },
+        {
+          "w": "a",
+          "s": 15.909,
+          "e": 16.059
+        },
+        {
+          "w": "pier",
+          "s": 16.059,
+          "e": 16.359
+        },
+        {
+          "w": "in",
+          "s": 16.359,
+          "e": 16.509
+        },
+        {
+          "w": "Pohnpei,",
+          "s": 16.509,
+          "e": 17.11
+        },
+        {
+          "w": "listing",
+          "s": 17.11,
+          "e": 17.636
+        },
+        {
+          "w": "eleven",
+          "s": 17.636,
+          "e": 18.087
+        },
+        {
+          "w": "degrees",
+          "s": 18.087,
+          "e": 18.612
+        },
+        {
+          "w": "and",
+          "s": 18.612,
+          "e": 18.838
+        },
+        {
+          "w": "leaking",
+          "s": 18.838,
+          "e": 19.363
+        },
+        {
+          "w": "from",
+          "s": 19.363,
+          "e": 19.664
+        },
+        {
+          "w": "her",
+          "s": 19.664,
+          "e": 19.889
+        },
+        {
+          "w": "shaft",
+          "s": 19.889,
+          "e": 20.264
+        },
+        {
+          "w": "seals.",
+          "s": 20.264,
+          "e": 20.715
+        }
+      ]
+    },
+    {
+      "text": "One storm could have capsized her in the harbor.",
+      "start": 20.935,
+      "end": 23.376,
+      "words": [
+        {
+          "w": "One",
+          "s": 20.935,
+          "e": 21.118
+        },
+        {
+          "w": "storm",
+          "s": 21.118,
+          "e": 21.423
+        },
+        {
+          "w": "could",
+          "s": 21.423,
+          "e": 21.728
+        },
+        {
+          "w": "have",
+          "s": 21.728,
+          "e": 21.972
+        },
+        {
+          "w": "capsized",
+          "s": 21.972,
+          "e": 22.461
+        },
+        {
+          "w": "her",
+          "s": 22.461,
+          "e": 22.644
+        },
+        {
+          "w": "in",
+          "s": 22.644,
+          "e": 22.766
+        },
+        {
+          "w": "the",
+          "s": 22.766,
+          "e": 22.949
+        },
+        {
+          "w": "harbor.",
+          "s": 22.949,
+          "e": 23.376
+        }
+      ]
+    },
+    {
+      "text": "So Navy salvage divers went aboard and worked beside local crews for more than a month.",
+      "start": 23.596,
+      "end": 29.072,
+      "words": [
+        {
+          "w": "So",
+          "s": 23.596,
+          "e": 23.746
+        },
+        {
+          "w": "Navy",
+          "s": 23.746,
+          "e": 24.046
+        },
+        {
+          "w": "salvage",
+          "s": 24.046,
+          "e": 24.571
+        },
+        {
+          "w": "divers",
+          "s": 24.571,
+          "e": 25.021
+        },
+        {
+          "w": "went",
+          "s": 25.021,
+          "e": 25.321
+        },
+        {
+          "w": "aboard",
+          "s": 25.321,
+          "e": 25.771
+        },
+        {
+          "w": "and",
+          "s": 25.771,
+          "e": 25.996
+        },
+        {
+          "w": "worked",
+          "s": 25.996,
+          "e": 26.446
+        },
+        {
+          "w": "beside",
+          "s": 26.446,
+          "e": 26.896
+        },
+        {
+          "w": "local",
+          "s": 26.896,
+          "e": 27.272
+        },
+        {
+          "w": "crews",
+          "s": 27.272,
+          "e": 27.647
+        },
+        {
+          "w": "for",
+          "s": 27.647,
+          "e": 27.872
+        },
+        {
+          "w": "more",
+          "s": 27.872,
+          "e": 28.172
+        },
+        {
+          "w": "than",
+          "s": 28.172,
+          "e": 28.472
+        },
+        {
+          "w": "a",
+          "s": 28.472,
+          "e": 28.622
+        },
+        {
+          "w": "month.",
+          "s": 28.622,
+          "e": 29.072
+        }
+      ]
+    },
+    {
+      "text": "Before a ship is sunk at sea, the fuel, oil and lubricants have to come out, or the wreck keeps leaking on the seafloor.",
+      "start": 29.292,
+      "end": 36.875,
+      "words": [
+        {
+          "w": "Before",
+          "s": 29.292,
+          "e": 29.756
+        },
+        {
+          "w": "a",
+          "s": 29.756,
+          "e": 29.911
+        },
+        {
+          "w": "ship",
+          "s": 29.911,
+          "e": 30.22
+        },
+        {
+          "w": "is",
+          "s": 30.22,
+          "e": 30.375
+        },
+        {
+          "w": "sunk",
+          "s": 30.375,
+          "e": 30.685
+        },
+        {
+          "w": "at",
+          "s": 30.685,
+          "e": 30.839
+        },
+        {
+          "w": "sea,",
+          "s": 30.839,
+          "e": 31.149
+        },
+        {
+          "w": "the",
+          "s": 31.149,
+          "e": 31.381
+        },
+        {
+          "w": "fuel,",
+          "s": 31.381,
+          "e": 31.768
+        },
+        {
+          "w": "oil",
+          "s": 31.768,
+          "e": 32.0
+        },
+        {
+          "w": "and",
+          "s": 32.0,
+          "e": 32.232
+        },
+        {
+          "w": "lubricants",
+          "s": 32.232,
+          "e": 33.006
+        },
+        {
+          "w": "have",
+          "s": 33.006,
+          "e": 33.315
+        },
+        {
+          "w": "to",
+          "s": 33.315,
+          "e": 33.47
+        },
+        {
+          "w": "come",
+          "s": 33.47,
+          "e": 33.78
+        },
+        {
+          "w": "out,",
+          "s": 33.78,
+          "e": 34.089
+        },
+        {
+          "w": "or",
+          "s": 34.089,
+          "e": 34.244
+        },
+        {
+          "w": "the",
+          "s": 34.244,
+          "e": 34.476
+        },
+        {
+          "w": "wreck",
+          "s": 34.476,
+          "e": 34.863
+        },
+        {
+          "w": "keeps",
+          "s": 34.863,
+          "e": 35.25
+        },
+        {
+          "w": "leaking",
+          "s": 35.25,
+          "e": 35.791
+        },
+        {
+          "w": "on",
+          "s": 35.791,
+          "e": 35.946
+        },
+        {
+          "w": "the",
+          "s": 35.946,
+          "e": 36.178
+        },
+        {
+          "w": "seafloor.",
+          "s": 36.178,
+          "e": 36.875
+        }
+      ]
+    },
+    {
+      "text": "Then she was towed about five nautical miles northwest of the island, into open water.",
+      "start": 37.095,
+      "end": 42.631,
+      "words": [
+        {
+          "w": "Then",
+          "s": 37.095,
+          "e": 37.402
+        },
+        {
+          "w": "she",
+          "s": 37.402,
+          "e": 37.633
+        },
+        {
+          "w": "was",
+          "s": 37.633,
+          "e": 37.864
+        },
+        {
+          "w": "towed",
+          "s": 37.864,
+          "e": 38.248
+        },
+        {
+          "w": "about",
+          "s": 38.248,
+          "e": 38.633
+        },
+        {
+          "w": "five",
+          "s": 38.633,
+          "e": 38.94
+        },
+        {
+          "w": "nautical",
+          "s": 38.94,
+          "e": 39.556
+        },
+        {
+          "w": "miles",
+          "s": 39.556,
+          "e": 39.94
+        },
+        {
+          "w": "northwest",
+          "s": 39.94,
+          "e": 40.632
+        },
+        {
+          "w": "of",
+          "s": 40.632,
+          "e": 40.786
+        },
+        {
+          "w": "the",
+          "s": 40.786,
+          "e": 41.017
+        },
+        {
+          "w": "island,",
+          "s": 41.017,
+          "e": 41.555
+        },
+        {
+          "w": "into",
+          "s": 41.555,
+          "e": 41.862
+        },
+        {
+          "w": "open",
+          "s": 41.862,
+          "e": 42.17
+        },
+        {
+          "w": "water.",
+          "s": 42.17,
+          "e": 42.631
+        }
+      ]
+    },
+    {
+      "text": "In a rain squall, she began to roll.",
+      "start": 42.851,
+      "end": 44.902,
+      "words": [
+        {
+          "w": "In",
+          "s": 42.851,
+          "e": 42.988
+        },
+        {
+          "w": "a",
+          "s": 42.988,
+          "e": 43.125
+        },
+        {
+          "w": "rain",
+          "s": 43.125,
+          "e": 43.398
+        },
+        {
+          "w": "squall,",
+          "s": 43.398,
+          "e": 43.876
+        },
+        {
+          "w": "she",
+          "s": 43.876,
+          "e": 44.081
+        },
+        {
+          "w": "began",
+          "s": 44.081,
+          "e": 44.423
+        },
+        {
+          "w": "to",
+          "s": 44.423,
+          "e": 44.56
+        },
+        {
+          "w": "roll.",
+          "s": 44.56,
+          "e": 44.902
+        }
+      ]
+    },
+    {
+      "text": "She rolled over and sank to more than two thousand meters.",
+      "start": 45.122,
+      "end": 48.496,
+      "words": [
+        {
+          "w": "She",
+          "s": 45.122,
+          "e": 45.332
+        },
+        {
+          "w": "rolled",
+          "s": 45.332,
+          "e": 45.754
+        },
+        {
+          "w": "over",
+          "s": 45.754,
+          "e": 46.036
+        },
+        {
+          "w": "and",
+          "s": 46.036,
+          "e": 46.246
+        },
+        {
+          "w": "sank",
+          "s": 46.246,
+          "e": 46.528
+        },
+        {
+          "w": "to",
+          "s": 46.528,
+          "e": 46.668
+        },
+        {
+          "w": "more",
+          "s": 46.668,
+          "e": 46.95
+        },
+        {
+          "w": "than",
+          "s": 46.95,
+          "e": 47.231
+        },
+        {
+          "w": "two",
+          "s": 47.231,
+          "e": 47.442
+        },
+        {
+          "w": "thousand",
+          "s": 47.442,
+          "e": 48.004
+        },
+        {
+          "w": "meters.",
+          "s": 48.004,
+          "e": 48.496
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 48.7
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.004
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-27/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-27-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-27/ccf-20261203-27.mp4"
 }

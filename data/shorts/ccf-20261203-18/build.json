@@ -1,7 +1,270 @@
 {
   "short_id": "ccf-20261203-18",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T13:39:27Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 103 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"a3ceb5246f65690b55db873ba5a55ff5\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T23:52:08Z",
+  "duration": 16.356,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "Caught fishing illegally in U.S. waters, this crew ran.",
+      "start": 0.05,
+      "end": 3.821,
+      "words": [
+        {
+          "w": "Caught",
+          "s": 0.05,
+          "e": 0.531
+        },
+        {
+          "w": "fishing",
+          "s": 0.531,
+          "e": 1.093
+        },
+        {
+          "w": "illegally",
+          "s": 1.093,
+          "e": 1.815
+        },
+        {
+          "w": "in",
+          "s": 1.815,
+          "e": 1.975
+        },
+        {
+          "w": "U.S.",
+          "s": 1.975,
+          "e": 2.296
+        },
+        {
+          "w": "waters,",
+          "s": 2.296,
+          "e": 2.858
+        },
+        {
+          "w": "this",
+          "s": 2.858,
+          "e": 3.179
+        },
+        {
+          "w": "crew",
+          "s": 3.179,
+          "e": 3.5
+        },
+        {
+          "w": "ran.",
+          "s": 3.5,
+          "e": 3.821
+        }
+      ]
+    },
+    {
+      "text": "Off South Padre Island, Texas, December eleventh, twenty fifteen.",
+      "start": 4.041,
+      "end": 8.483,
+      "words": [
+        {
+          "w": "Off",
+          "s": 4.041,
+          "e": 4.274
+        },
+        {
+          "w": "South",
+          "s": 4.274,
+          "e": 4.664
+        },
+        {
+          "w": "Padre",
+          "s": 4.664,
+          "e": 5.054
+        },
+        {
+          "w": "Island,",
+          "s": 5.054,
+          "e": 5.6
+        },
+        {
+          "w": "Texas,",
+          "s": 5.6,
+          "e": 6.067
+        },
+        {
+          "w": "December",
+          "s": 6.067,
+          "e": 6.691
+        },
+        {
+          "w": "eleventh,",
+          "s": 6.691,
+          "e": 7.392
+        },
+        {
+          "w": "twenty",
+          "s": 7.392,
+          "e": 7.86
+        },
+        {
+          "w": "fifteen.",
+          "s": 7.86,
+          "e": 8.483
+        }
+      ]
+    },
+    {
+      "text": "Lanchas are Mexican fishing boats that poach in U.S. waters.",
+      "start": 8.703,
+      "end": 13.049,
+      "words": [
+        {
+          "w": "Lanchas",
+          "s": 8.703,
+          "e": 9.3
+        },
+        {
+          "w": "are",
+          "s": 9.3,
+          "e": 9.555
+        },
+        {
+          "w": "Mexican",
+          "s": 9.555,
+          "e": 10.152
+        },
+        {
+          "w": "fishing",
+          "s": 10.152,
+          "e": 10.748
+        },
+        {
+          "w": "boats",
+          "s": 10.748,
+          "e": 11.174
+        },
+        {
+          "w": "that",
+          "s": 11.174,
+          "e": 11.515
+        },
+        {
+          "w": "poach",
+          "s": 11.515,
+          "e": 11.941
+        },
+        {
+          "w": "in",
+          "s": 11.941,
+          "e": 12.112
+        },
+        {
+          "w": "U.S.",
+          "s": 12.112,
+          "e": 12.453
+        },
+        {
+          "w": "waters.",
+          "s": 12.453,
+          "e": 13.049
+        }
+      ]
+    },
+    {
+      "text": "Coast Guard air and boat crews stopped the lancha.",
+      "start": 13.269,
+      "end": 16.156,
+      "words": [
+        {
+          "w": "Coast",
+          "s": 13.269,
+          "e": 13.613
+        },
+        {
+          "w": "Guard",
+          "s": 13.613,
+          "e": 13.956
+        },
+        {
+          "w": "air",
+          "s": 13.956,
+          "e": 14.163
+        },
+        {
+          "w": "and",
+          "s": 14.163,
+          "e": 14.369
+        },
+        {
+          "w": "boat",
+          "s": 14.369,
+          "e": 14.644
+        },
+        {
+          "w": "crews",
+          "s": 14.644,
+          "e": 14.987
+        },
+        {
+          "w": "stopped",
+          "s": 14.987,
+          "e": 15.468
+        },
+        {
+          "w": "the",
+          "s": 15.468,
+          "e": 15.675
+        },
+        {
+          "w": "lancha.",
+          "s": 15.675,
+          "e": 16.156
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 16.37
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.01
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-18/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-18-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-18/ccf-20261203-18.mp4"
 }

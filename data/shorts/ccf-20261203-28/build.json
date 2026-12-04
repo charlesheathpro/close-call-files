@@ -1,7 +1,668 @@
 {
   "short_id": "ccf-20261203-28",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T21:06:14Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 282 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"507deb13dced6cb733c2533c570a31c0\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T23:32:13Z",
+  "duration": 42.538,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "A Marine rocket launcher fires, and the desert disappears in its dust.",
+      "start": 0.05,
+      "end": 4.591,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.201
+        },
+        {
+          "w": "Marine",
+          "s": 0.201,
+          "e": 0.656
+        },
+        {
+          "w": "rocket",
+          "s": 0.656,
+          "e": 1.11
+        },
+        {
+          "w": "launcher",
+          "s": 1.11,
+          "e": 1.715
+        },
+        {
+          "w": "fires,",
+          "s": 1.715,
+          "e": 2.169
+        },
+        {
+          "w": "and",
+          "s": 2.169,
+          "e": 2.396
+        },
+        {
+          "w": "the",
+          "s": 2.396,
+          "e": 2.623
+        },
+        {
+          "w": "desert",
+          "s": 2.623,
+          "e": 3.078
+        },
+        {
+          "w": "disappears",
+          "s": 3.078,
+          "e": 3.834
+        },
+        {
+          "w": "in",
+          "s": 3.834,
+          "e": 3.986
+        },
+        {
+          "w": "its",
+          "s": 3.986,
+          "e": 4.213
+        },
+        {
+          "w": "dust.",
+          "s": 4.213,
+          "e": 4.591
+        }
+      ]
+    },
+    {
+      "text": "July twenty twenty six, Twentynine Palms, California. Marines of 1st Battalion, 11th Marines.",
+      "start": 4.811,
+      "end": 12.118,
+      "words": [
+        {
+          "w": "July",
+          "s": 4.811,
+          "e": 5.172
+        },
+        {
+          "w": "twenty",
+          "s": 5.172,
+          "e": 5.713
+        },
+        {
+          "w": "twenty",
+          "s": 5.713,
+          "e": 6.255
+        },
+        {
+          "w": "six,",
+          "s": 6.255,
+          "e": 6.615
+        },
+        {
+          "w": "Twentynine",
+          "s": 6.615,
+          "e": 7.517
+        },
+        {
+          "w": "Palms,",
+          "s": 7.517,
+          "e": 8.059
+        },
+        {
+          "w": "California.",
+          "s": 8.059,
+          "e": 9.051
+        },
+        {
+          "w": "Marines",
+          "s": 9.051,
+          "e": 9.682
+        },
+        {
+          "w": "of",
+          "s": 9.682,
+          "e": 9.863
+        },
+        {
+          "w": "1st",
+          "s": 9.863,
+          "e": 10.133
+        },
+        {
+          "w": "Battalion,",
+          "s": 10.133,
+          "e": 11.035
+        },
+        {
+          "w": "11th",
+          "s": 11.035,
+          "e": 11.396
+        },
+        {
+          "w": "Marines.",
+          "s": 11.396,
+          "e": 12.118
+        }
+      ]
+    },
+    {
+      "text": "The drill was called RABIT, a one day live fire for every rocket platoon.",
+      "start": 12.338,
+      "end": 17.134,
+      "words": [
+        {
+          "w": "The",
+          "s": 12.338,
+          "e": 12.574
+        },
+        {
+          "w": "drill",
+          "s": 12.574,
+          "e": 12.967
+        },
+        {
+          "w": "was",
+          "s": 12.967,
+          "e": 13.203
+        },
+        {
+          "w": "called",
+          "s": 13.203,
+          "e": 13.674
+        },
+        {
+          "w": "RABIT,",
+          "s": 13.674,
+          "e": 14.146
+        },
+        {
+          "w": "a",
+          "s": 14.146,
+          "e": 14.303
+        },
+        {
+          "w": "one",
+          "s": 14.303,
+          "e": 14.539
+        },
+        {
+          "w": "day",
+          "s": 14.539,
+          "e": 14.775
+        },
+        {
+          "w": "live",
+          "s": 14.775,
+          "e": 15.089
+        },
+        {
+          "w": "fire",
+          "s": 15.089,
+          "e": 15.404
+        },
+        {
+          "w": "for",
+          "s": 15.404,
+          "e": 15.64
+        },
+        {
+          "w": "every",
+          "s": 15.64,
+          "e": 16.033
+        },
+        {
+          "w": "rocket",
+          "s": 16.033,
+          "e": 16.505
+        },
+        {
+          "w": "platoon.",
+          "s": 16.505,
+          "e": 17.134
+        }
+      ]
+    },
+    {
+      "text": "Each platoon had to take a fire mission, set up, shoot and move, while defending itself.",
+      "start": 17.354,
+      "end": 22.828,
+      "words": [
+        {
+          "w": "Each",
+          "s": 17.354,
+          "e": 17.649
+        },
+        {
+          "w": "platoon",
+          "s": 17.649,
+          "e": 18.167
+        },
+        {
+          "w": "had",
+          "s": 18.167,
+          "e": 18.389
+        },
+        {
+          "w": "to",
+          "s": 18.389,
+          "e": 18.537
+        },
+        {
+          "w": "take",
+          "s": 18.537,
+          "e": 18.833
+        },
+        {
+          "w": "a",
+          "s": 18.833,
+          "e": 18.981
+        },
+        {
+          "w": "fire",
+          "s": 18.981,
+          "e": 19.277
+        },
+        {
+          "w": "mission,",
+          "s": 19.277,
+          "e": 19.869
+        },
+        {
+          "w": "set",
+          "s": 19.869,
+          "e": 20.091
+        },
+        {
+          "w": "up,",
+          "s": 20.091,
+          "e": 20.312
+        },
+        {
+          "w": "shoot",
+          "s": 20.312,
+          "e": 20.682
+        },
+        {
+          "w": "and",
+          "s": 20.682,
+          "e": 20.904
+        },
+        {
+          "w": "move,",
+          "s": 20.904,
+          "e": 21.274
+        },
+        {
+          "w": "while",
+          "s": 21.274,
+          "e": 21.644
+        },
+        {
+          "w": "defending",
+          "s": 21.644,
+          "e": 22.31
+        },
+        {
+          "w": "itself.",
+          "s": 22.31,
+          "e": 22.828
+        }
+      ]
+    },
+    {
+      "text": "Rocket crews move fast after firing, because enemy radar can trace a rocket back to where it came from.",
+      "start": 23.048,
+      "end": 29.825,
+      "words": [
+        {
+          "w": "Rocket",
+          "s": 23.048,
+          "e": 23.52
+        },
+        {
+          "w": "crews",
+          "s": 23.52,
+          "e": 23.914
+        },
+        {
+          "w": "move",
+          "s": 23.914,
+          "e": 24.23
+        },
+        {
+          "w": "fast",
+          "s": 24.23,
+          "e": 24.545
+        },
+        {
+          "w": "after",
+          "s": 24.545,
+          "e": 24.939
+        },
+        {
+          "w": "firing,",
+          "s": 24.939,
+          "e": 25.491
+        },
+        {
+          "w": "because",
+          "s": 25.491,
+          "e": 26.042
+        },
+        {
+          "w": "enemy",
+          "s": 26.042,
+          "e": 26.436
+        },
+        {
+          "w": "radar",
+          "s": 26.436,
+          "e": 26.83
+        },
+        {
+          "w": "can",
+          "s": 26.83,
+          "e": 27.067
+        },
+        {
+          "w": "trace",
+          "s": 27.067,
+          "e": 27.461
+        },
+        {
+          "w": "a",
+          "s": 27.461,
+          "e": 27.618
+        },
+        {
+          "w": "rocket",
+          "s": 27.618,
+          "e": 28.091
+        },
+        {
+          "w": "back",
+          "s": 28.091,
+          "e": 28.407
+        },
+        {
+          "w": "to",
+          "s": 28.407,
+          "e": 28.564
+        },
+        {
+          "w": "where",
+          "s": 28.564,
+          "e": 28.958
+        },
+        {
+          "w": "it",
+          "s": 28.958,
+          "e": 29.116
+        },
+        {
+          "w": "came",
+          "s": 29.116,
+          "e": 29.431
+        },
+        {
+          "w": "from.",
+          "s": 29.431,
+          "e": 29.825
+        }
+      ]
+    },
+    {
+      "text": "Then the launcher fired again.",
+      "start": 30.045,
+      "end": 31.732,
+      "words": [
+        {
+          "w": "Then",
+          "s": 30.045,
+          "e": 30.305
+        },
+        {
+          "w": "the",
+          "s": 30.305,
+          "e": 30.499
+        },
+        {
+          "w": "launcher",
+          "s": 30.499,
+          "e": 31.018
+        },
+        {
+          "w": "fired",
+          "s": 31.018,
+          "e": 31.343
+        },
+        {
+          "w": "again.",
+          "s": 31.343,
+          "e": 31.732
+        }
+      ]
+    },
+    {
+      "text": "After the shots, a Marine guided the truck back to a stack of fresh rocket pods.",
+      "start": 31.952,
+      "end": 37.129,
+      "words": [
+        {
+          "w": "After",
+          "s": 31.952,
+          "e": 32.338
+        },
+        {
+          "w": "the",
+          "s": 32.338,
+          "e": 32.57
+        },
+        {
+          "w": "shots,",
+          "s": 32.57,
+          "e": 33.034
+        },
+        {
+          "w": "a",
+          "s": 33.034,
+          "e": 33.188
+        },
+        {
+          "w": "Marine",
+          "s": 33.188,
+          "e": 33.652
+        },
+        {
+          "w": "guided",
+          "s": 33.652,
+          "e": 34.116
+        },
+        {
+          "w": "the",
+          "s": 34.116,
+          "e": 34.347
+        },
+        {
+          "w": "truck",
+          "s": 34.347,
+          "e": 34.734
+        },
+        {
+          "w": "back",
+          "s": 34.734,
+          "e": 35.043
+        },
+        {
+          "w": "to",
+          "s": 35.043,
+          "e": 35.197
+        },
+        {
+          "w": "a",
+          "s": 35.197,
+          "e": 35.352
+        },
+        {
+          "w": "stack",
+          "s": 35.352,
+          "e": 35.738
+        },
+        {
+          "w": "of",
+          "s": 35.738,
+          "e": 35.893
+        },
+        {
+          "w": "fresh",
+          "s": 35.893,
+          "e": 36.279
+        },
+        {
+          "w": "rocket",
+          "s": 36.279,
+          "e": 36.743
+        },
+        {
+          "w": "pods.",
+          "s": 36.743,
+          "e": 37.129
+        }
+      ]
+    },
+    {
+      "text": "The crew lifted a fresh pod of six rockets into the launcher, ready to fire again.",
+      "start": 37.349,
+      "end": 42.338,
+      "words": [
+        {
+          "w": "The",
+          "s": 37.349,
+          "e": 37.569
+        },
+        {
+          "w": "crew",
+          "s": 37.569,
+          "e": 37.863
+        },
+        {
+          "w": "lifted",
+          "s": 37.863,
+          "e": 38.303
+        },
+        {
+          "w": "a",
+          "s": 38.303,
+          "e": 38.45
+        },
+        {
+          "w": "fresh",
+          "s": 38.45,
+          "e": 38.816
+        },
+        {
+          "w": "pod",
+          "s": 38.816,
+          "e": 39.037
+        },
+        {
+          "w": "of",
+          "s": 39.037,
+          "e": 39.183
+        },
+        {
+          "w": "six",
+          "s": 39.183,
+          "e": 39.403
+        },
+        {
+          "w": "rockets",
+          "s": 39.403,
+          "e": 39.917
+        },
+        {
+          "w": "into",
+          "s": 39.917,
+          "e": 40.21
+        },
+        {
+          "w": "the",
+          "s": 40.21,
+          "e": 40.43
+        },
+        {
+          "w": "launcher,",
+          "s": 40.43,
+          "e": 41.091
+        },
+        {
+          "w": "ready",
+          "s": 41.091,
+          "e": 41.458
+        },
+        {
+          "w": "to",
+          "s": 41.458,
+          "e": 41.604
+        },
+        {
+          "w": "fire",
+          "s": 41.604,
+          "e": 41.898
+        },
+        {
+          "w": "again.",
+          "s": 41.898,
+          "e": 42.338
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 42.57
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.028
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-28/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-28-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-28/ccf-20261203-28.mp4"
 }

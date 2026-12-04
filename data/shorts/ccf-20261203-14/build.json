@@ -1,7 +1,534 @@
 {
   "short_id": "ccf-20261203-14",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T13:28:11Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 233 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"691192e6e11825a38497b52422a9d5cf\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T23:59:46Z",
+  "duration": 35.092,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This crew flew straight into the eye of Hurricane Dorian. Four times.",
+      "start": 0.05,
+      "end": 4.527,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.359
+        },
+        {
+          "w": "crew",
+          "s": 0.359,
+          "e": 0.668
+        },
+        {
+          "w": "flew",
+          "s": 0.668,
+          "e": 0.976
+        },
+        {
+          "w": "straight",
+          "s": 0.976,
+          "e": 1.594
+        },
+        {
+          "w": "into",
+          "s": 1.594,
+          "e": 1.903
+        },
+        {
+          "w": "the",
+          "s": 1.903,
+          "e": 2.134
+        },
+        {
+          "w": "eye",
+          "s": 2.134,
+          "e": 2.366
+        },
+        {
+          "w": "of",
+          "s": 2.366,
+          "e": 2.52
+        },
+        {
+          "w": "Hurricane",
+          "s": 2.52,
+          "e": 3.215
+        },
+        {
+          "w": "Dorian.",
+          "s": 3.215,
+          "e": 3.755
+        },
+        {
+          "w": "Four",
+          "s": 3.755,
+          "e": 4.064
+        },
+        {
+          "w": "times.",
+          "s": 4.064,
+          "e": 4.527
+        }
+      ]
+    },
+    {
+      "text": "September second, twenty nineteen. The Air Force Reserve Hurricane Hunters.",
+      "start": 4.747,
+      "end": 9.794,
+      "words": [
+        {
+          "w": "September",
+          "s": 4.747,
+          "e": 5.435
+        },
+        {
+          "w": "second,",
+          "s": 5.435,
+          "e": 5.971
+        },
+        {
+          "w": "twenty",
+          "s": 5.971,
+          "e": 6.429
+        },
+        {
+          "w": "nineteen.",
+          "s": 6.429,
+          "e": 7.118
+        },
+        {
+          "w": "The",
+          "s": 7.118,
+          "e": 7.347
+        },
+        {
+          "w": "Air",
+          "s": 7.347,
+          "e": 7.576
+        },
+        {
+          "w": "Force",
+          "s": 7.576,
+          "e": 7.959
+        },
+        {
+          "w": "Reserve",
+          "s": 7.959,
+          "e": 8.494
+        },
+        {
+          "w": "Hurricane",
+          "s": 8.494,
+          "e": 9.182
+        },
+        {
+          "w": "Hunters.",
+          "s": 9.182,
+          "e": 9.794
+        }
+      ]
+    },
+    {
+      "text": "Before each pass, the crew loads dropsondes, instruments that fall through the storm on a small parachute and radio back pressure, wind and humidity.",
+      "start": 10.014,
+      "end": 20.13,
+      "words": [
+        {
+          "w": "Before",
+          "s": 10.014,
+          "e": 10.492
+        },
+        {
+          "w": "each",
+          "s": 10.492,
+          "e": 10.81
+        },
+        {
+          "w": "pass,",
+          "s": 10.81,
+          "e": 11.209
+        },
+        {
+          "w": "the",
+          "s": 11.209,
+          "e": 11.448
+        },
+        {
+          "w": "crew",
+          "s": 11.448,
+          "e": 11.766
+        },
+        {
+          "w": "loads",
+          "s": 11.766,
+          "e": 12.164
+        },
+        {
+          "w": "dropsondes,",
+          "s": 12.164,
+          "e": 13.041
+        },
+        {
+          "w": "instruments",
+          "s": 13.041,
+          "e": 13.917
+        },
+        {
+          "w": "that",
+          "s": 13.917,
+          "e": 14.236
+        },
+        {
+          "w": "fall",
+          "s": 14.236,
+          "e": 14.554
+        },
+        {
+          "w": "through",
+          "s": 14.554,
+          "e": 15.112
+        },
+        {
+          "w": "the",
+          "s": 15.112,
+          "e": 15.351
+        },
+        {
+          "w": "storm",
+          "s": 15.351,
+          "e": 15.749
+        },
+        {
+          "w": "on",
+          "s": 15.749,
+          "e": 15.908
+        },
+        {
+          "w": "a",
+          "s": 15.908,
+          "e": 16.068
+        },
+        {
+          "w": "small",
+          "s": 16.068,
+          "e": 16.466
+        },
+        {
+          "w": "parachute",
+          "s": 16.466,
+          "e": 17.183
+        },
+        {
+          "w": "and",
+          "s": 17.183,
+          "e": 17.422
+        },
+        {
+          "w": "radio",
+          "s": 17.422,
+          "e": 17.82
+        },
+        {
+          "w": "back",
+          "s": 17.82,
+          "e": 18.139
+        },
+        {
+          "w": "pressure,",
+          "s": 18.139,
+          "e": 18.856
+        },
+        {
+          "w": "wind",
+          "s": 18.856,
+          "e": 19.174
+        },
+        {
+          "w": "and",
+          "s": 19.174,
+          "e": 19.413
+        },
+        {
+          "w": "humidity.",
+          "s": 19.413,
+          "e": 20.13
+        }
+      ]
+    },
+    {
+      "text": "Inside the eye, the clouds stood up around the wing like the walls of a stadium.",
+      "start": 20.35,
+      "end": 25.299,
+      "words": [
+        {
+          "w": "Inside",
+          "s": 20.35,
+          "e": 20.8
+        },
+        {
+          "w": "the",
+          "s": 20.8,
+          "e": 21.025
+        },
+        {
+          "w": "eye,",
+          "s": 21.025,
+          "e": 21.325
+        },
+        {
+          "w": "the",
+          "s": 21.325,
+          "e": 21.55
+        },
+        {
+          "w": "clouds",
+          "s": 21.55,
+          "e": 22.0
+        },
+        {
+          "w": "stood",
+          "s": 22.0,
+          "e": 22.375
+        },
+        {
+          "w": "up",
+          "s": 22.375,
+          "e": 22.525
+        },
+        {
+          "w": "around",
+          "s": 22.525,
+          "e": 22.974
+        },
+        {
+          "w": "the",
+          "s": 22.974,
+          "e": 23.199
+        },
+        {
+          "w": "wing",
+          "s": 23.199,
+          "e": 23.499
+        },
+        {
+          "w": "like",
+          "s": 23.499,
+          "e": 23.799
+        },
+        {
+          "w": "the",
+          "s": 23.799,
+          "e": 24.024
+        },
+        {
+          "w": "walls",
+          "s": 24.024,
+          "e": 24.399
+        },
+        {
+          "w": "of",
+          "s": 24.399,
+          "e": 24.549
+        },
+        {
+          "w": "a",
+          "s": 24.549,
+          "e": 24.699
+        },
+        {
+          "w": "stadium.",
+          "s": 24.699,
+          "e": 25.299
+        }
+      ]
+    },
+    {
+      "text": "Then back out through the eyewall, and around for the next pass.",
+      "start": 25.519,
+      "end": 29.154,
+      "words": [
+        {
+          "w": "Then",
+          "s": 25.519,
+          "e": 25.793
+        },
+        {
+          "w": "back",
+          "s": 25.793,
+          "e": 26.068
+        },
+        {
+          "w": "out",
+          "s": 26.068,
+          "e": 26.273
+        },
+        {
+          "w": "through",
+          "s": 26.273,
+          "e": 26.754
+        },
+        {
+          "w": "the",
+          "s": 26.754,
+          "e": 26.959
+        },
+        {
+          "w": "eyewall,",
+          "s": 26.959,
+          "e": 27.508
+        },
+        {
+          "w": "and",
+          "s": 27.508,
+          "e": 27.714
+        },
+        {
+          "w": "around",
+          "s": 27.714,
+          "e": 28.125
+        },
+        {
+          "w": "for",
+          "s": 28.125,
+          "e": 28.331
+        },
+        {
+          "w": "the",
+          "s": 28.331,
+          "e": 28.537
+        },
+        {
+          "w": "next",
+          "s": 28.537,
+          "e": 28.811
+        },
+        {
+          "w": "pass.",
+          "s": 28.811,
+          "e": 29.154
+        }
+      ]
+    },
+    {
+      "text": "They made all four passes, gathering data for the National Hurricane Center's forecast.",
+      "start": 29.374,
+      "end": 34.892,
+      "words": [
+        {
+          "w": "They",
+          "s": 29.374,
+          "e": 29.668
+        },
+        {
+          "w": "made",
+          "s": 29.668,
+          "e": 29.963
+        },
+        {
+          "w": "all",
+          "s": 29.963,
+          "e": 30.183
+        },
+        {
+          "w": "four",
+          "s": 30.183,
+          "e": 30.478
+        },
+        {
+          "w": "passes,",
+          "s": 30.478,
+          "e": 30.993
+        },
+        {
+          "w": "gathering",
+          "s": 30.993,
+          "e": 31.655
+        },
+        {
+          "w": "data",
+          "s": 31.655,
+          "e": 31.949
+        },
+        {
+          "w": "for",
+          "s": 31.949,
+          "e": 32.17
+        },
+        {
+          "w": "the",
+          "s": 32.17,
+          "e": 32.391
+        },
+        {
+          "w": "National",
+          "s": 32.391,
+          "e": 32.979
+        },
+        {
+          "w": "Hurricane",
+          "s": 32.979,
+          "e": 33.641
+        },
+        {
+          "w": "Center's",
+          "s": 33.641,
+          "e": 34.23
+        },
+        {
+          "w": "forecast.",
+          "s": 34.23,
+          "e": 34.892
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 35.1
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.008
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-14/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-14-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-14/ccf-20261203-14.mp4"
 }

@@ -1,7 +1,574 @@
 {
   "short_id": "ccf-20261203-21",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T17:10:58Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 239 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"087c2a42ce5ae6e0a1d525e1ebfcc5fc\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T23:47:27Z",
+  "duration": 36.074,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "A fighter jet on its side, threading the valleys of Wales.",
+      "start": 0.05,
+      "end": 3.771,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.202
+        },
+        {
+          "w": "fighter",
+          "s": 0.202,
+          "e": 0.733
+        },
+        {
+          "w": "jet",
+          "s": 0.733,
+          "e": 0.961
+        },
+        {
+          "w": "on",
+          "s": 0.961,
+          "e": 1.113
+        },
+        {
+          "w": "its",
+          "s": 1.113,
+          "e": 1.341
+        },
+        {
+          "w": "side,",
+          "s": 1.341,
+          "e": 1.721
+        },
+        {
+          "w": "threading",
+          "s": 1.721,
+          "e": 2.404
+        },
+        {
+          "w": "the",
+          "s": 2.404,
+          "e": 2.632
+        },
+        {
+          "w": "valleys",
+          "s": 2.632,
+          "e": 3.164
+        },
+        {
+          "w": "of",
+          "s": 3.164,
+          "e": 3.315
+        },
+        {
+          "w": "Wales.",
+          "s": 3.315,
+          "e": 3.771
+        }
+      ]
+    },
+    {
+      "text": "April fourteenth, twenty twenty two. An F-15E Strike Eagle crew from the 494th Fighter Squadron, flying the Mach Loop.",
+      "start": 3.991,
+      "end": 13.913,
+      "words": [
+        {
+          "w": "April",
+          "s": 3.991,
+          "e": 4.487
+        },
+        {
+          "w": "fourteenth,",
+          "s": 4.487,
+          "e": 5.579
+        },
+        {
+          "w": "twenty",
+          "s": 5.579,
+          "e": 6.174
+        },
+        {
+          "w": "twenty",
+          "s": 6.174,
+          "e": 6.769
+        },
+        {
+          "w": "two.",
+          "s": 6.769,
+          "e": 7.166
+        },
+        {
+          "w": "An",
+          "s": 7.166,
+          "e": 7.364
+        },
+        {
+          "w": "F-15E",
+          "s": 7.364,
+          "e": 7.861
+        },
+        {
+          "w": "Strike",
+          "s": 7.861,
+          "e": 8.456
+        },
+        {
+          "w": "Eagle",
+          "s": 8.456,
+          "e": 8.952
+        },
+        {
+          "w": "crew",
+          "s": 8.952,
+          "e": 9.349
+        },
+        {
+          "w": "from",
+          "s": 9.349,
+          "e": 9.746
+        },
+        {
+          "w": "the",
+          "s": 9.746,
+          "e": 10.043
+        },
+        {
+          "w": "494th",
+          "s": 10.043,
+          "e": 10.539
+        },
+        {
+          "w": "Fighter",
+          "s": 10.539,
+          "e": 11.234
+        },
+        {
+          "w": "Squadron,",
+          "s": 11.234,
+          "e": 12.127
+        },
+        {
+          "w": "flying",
+          "s": 12.127,
+          "e": 12.722
+        },
+        {
+          "w": "the",
+          "s": 12.722,
+          "e": 13.02
+        },
+        {
+          "w": "Mach",
+          "s": 13.02,
+          "e": 13.417
+        },
+        {
+          "w": "Loop.",
+          "s": 13.417,
+          "e": 13.913
+        }
+      ]
+    },
+    {
+      "text": "The Mach Loop is a ring of valleys where crews practice flying low, between the hillsides.",
+      "start": 14.133,
+      "end": 19.444,
+      "words": [
+        {
+          "w": "The",
+          "s": 14.133,
+          "e": 14.342
+        },
+        {
+          "w": "Mach",
+          "s": 14.342,
+          "e": 14.622
+        },
+        {
+          "w": "Loop",
+          "s": 14.622,
+          "e": 14.902
+        },
+        {
+          "w": "is",
+          "s": 14.902,
+          "e": 15.041
+        },
+        {
+          "w": "a",
+          "s": 15.041,
+          "e": 15.181
+        },
+        {
+          "w": "ring",
+          "s": 15.181,
+          "e": 15.461
+        },
+        {
+          "w": "of",
+          "s": 15.461,
+          "e": 15.6
+        },
+        {
+          "w": "valleys",
+          "s": 15.6,
+          "e": 16.09
+        },
+        {
+          "w": "where",
+          "s": 16.09,
+          "e": 16.439
+        },
+        {
+          "w": "crews",
+          "s": 16.439,
+          "e": 16.789
+        },
+        {
+          "w": "practice",
+          "s": 16.789,
+          "e": 17.348
+        },
+        {
+          "w": "flying",
+          "s": 17.348,
+          "e": 17.767
+        },
+        {
+          "w": "low,",
+          "s": 17.767,
+          "e": 18.047
+        },
+        {
+          "w": "between",
+          "s": 18.047,
+          "e": 18.536
+        },
+        {
+          "w": "the",
+          "s": 18.536,
+          "e": 18.746
+        },
+        {
+          "w": "hillsides.",
+          "s": 18.746,
+          "e": 19.444
+        }
+      ]
+    },
+    {
+      "text": "Flying low keeps a jet behind the terrain, out of sight and harder to track, so crews train for it in places like this.",
+      "start": 19.664,
+      "end": 27.322,
+      "words": [
+        {
+          "w": "Flying",
+          "s": 19.664,
+          "e": 20.138
+        },
+        {
+          "w": "low",
+          "s": 20.138,
+          "e": 20.375
+        },
+        {
+          "w": "keeps",
+          "s": 20.375,
+          "e": 20.77
+        },
+        {
+          "w": "a",
+          "s": 20.77,
+          "e": 20.928
+        },
+        {
+          "w": "jet",
+          "s": 20.928,
+          "e": 21.164
+        },
+        {
+          "w": "behind",
+          "s": 21.164,
+          "e": 21.638
+        },
+        {
+          "w": "the",
+          "s": 21.638,
+          "e": 21.875
+        },
+        {
+          "w": "terrain,",
+          "s": 21.875,
+          "e": 22.507
+        },
+        {
+          "w": "out",
+          "s": 22.507,
+          "e": 22.743
+        },
+        {
+          "w": "of",
+          "s": 22.743,
+          "e": 22.901
+        },
+        {
+          "w": "sight",
+          "s": 22.901,
+          "e": 23.296
+        },
+        {
+          "w": "and",
+          "s": 23.296,
+          "e": 23.533
+        },
+        {
+          "w": "harder",
+          "s": 23.533,
+          "e": 24.007
+        },
+        {
+          "w": "to",
+          "s": 24.007,
+          "e": 24.164
+        },
+        {
+          "w": "track,",
+          "s": 24.164,
+          "e": 24.638
+        },
+        {
+          "w": "so",
+          "s": 24.638,
+          "e": 24.796
+        },
+        {
+          "w": "crews",
+          "s": 24.796,
+          "e": 25.191
+        },
+        {
+          "w": "train",
+          "s": 25.191,
+          "e": 25.585
+        },
+        {
+          "w": "for",
+          "s": 25.585,
+          "e": 25.822
+        },
+        {
+          "w": "it",
+          "s": 25.822,
+          "e": 25.98
+        },
+        {
+          "w": "in",
+          "s": 25.98,
+          "e": 26.138
+        },
+        {
+          "w": "places",
+          "s": 26.138,
+          "e": 26.612
+        },
+        {
+          "w": "like",
+          "s": 26.612,
+          "e": 26.928
+        },
+        {
+          "w": "this.",
+          "s": 26.928,
+          "e": 27.322
+        }
+      ]
+    },
+    {
+      "text": "On every turn, the ground filled the canopy.",
+      "start": 27.542,
+      "end": 30.114,
+      "words": [
+        {
+          "w": "On",
+          "s": 27.542,
+          "e": 27.681
+        },
+        {
+          "w": "every",
+          "s": 27.681,
+          "e": 28.029
+        },
+        {
+          "w": "turn,",
+          "s": 28.029,
+          "e": 28.376
+        },
+        {
+          "w": "the",
+          "s": 28.376,
+          "e": 28.585
+        },
+        {
+          "w": "ground",
+          "s": 28.585,
+          "e": 29.002
+        },
+        {
+          "w": "filled",
+          "s": 29.002,
+          "e": 29.419
+        },
+        {
+          "w": "the",
+          "s": 29.419,
+          "e": 29.628
+        },
+        {
+          "w": "canopy.",
+          "s": 29.628,
+          "e": 30.114
+        }
+      ]
+    },
+    {
+      "text": "The Strike Eagle crew finished their run through the Mach Loop and climbed out above the clouds.",
+      "start": 30.334,
+      "end": 35.874,
+      "words": [
+        {
+          "w": "The",
+          "s": 30.334,
+          "e": 30.542
+        },
+        {
+          "w": "Strike",
+          "s": 30.542,
+          "e": 30.957
+        },
+        {
+          "w": "Eagle",
+          "s": 30.957,
+          "e": 31.304
+        },
+        {
+          "w": "crew",
+          "s": 31.304,
+          "e": 31.58
+        },
+        {
+          "w": "finished",
+          "s": 31.58,
+          "e": 32.134
+        },
+        {
+          "w": "their",
+          "s": 32.134,
+          "e": 32.481
+        },
+        {
+          "w": "run",
+          "s": 32.481,
+          "e": 32.688
+        },
+        {
+          "w": "through",
+          "s": 32.688,
+          "e": 33.173
+        },
+        {
+          "w": "the",
+          "s": 33.173,
+          "e": 33.381
+        },
+        {
+          "w": "Mach",
+          "s": 33.381,
+          "e": 33.658
+        },
+        {
+          "w": "Loop",
+          "s": 33.658,
+          "e": 33.935
+        },
+        {
+          "w": "and",
+          "s": 33.935,
+          "e": 34.143
+        },
+        {
+          "w": "climbed",
+          "s": 34.143,
+          "e": 34.627
+        },
+        {
+          "w": "out",
+          "s": 34.627,
+          "e": 34.835
+        },
+        {
+          "w": "above",
+          "s": 34.835,
+          "e": 35.181
+        },
+        {
+          "w": "the",
+          "s": 35.181,
+          "e": 35.389
+        },
+        {
+          "w": "clouds.",
+          "s": 35.389,
+          "e": 35.874
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 36.1
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.026
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-21/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-21-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-21/ccf-20261203-21.mp4"
 }

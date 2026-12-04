@@ -1,7 +1,482 @@
 {
   "short_id": "ccf-20261203-15",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T13:28:11Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 202 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"a6202acc238d194da9caad67d2058fc5\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T23:57:54Z",
+  "duration": 32.304,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "This was the River Fire, burning near Mendocino, California.",
+      "start": 0.05,
+      "end": 3.995,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.353
+        },
+        {
+          "w": "was",
+          "s": 0.353,
+          "e": 0.581
+        },
+        {
+          "w": "the",
+          "s": 0.581,
+          "e": 0.809
+        },
+        {
+          "w": "River",
+          "s": 0.809,
+          "e": 1.188
+        },
+        {
+          "w": "Fire,",
+          "s": 1.188,
+          "e": 1.567
+        },
+        {
+          "w": "burning",
+          "s": 1.567,
+          "e": 2.098
+        },
+        {
+          "w": "near",
+          "s": 2.098,
+          "e": 2.402
+        },
+        {
+          "w": "Mendocino,",
+          "s": 2.402,
+          "e": 3.161
+        },
+        {
+          "w": "California.",
+          "s": 3.161,
+          "e": 3.995
+        }
+      ]
+    },
+    {
+      "text": "July twenty eighth, twenty eighteen. This view is from Forest Service Air Tanker 118, flying near an Air National Guard C-130 called MAFFS 6.",
+      "start": 4.215,
+      "end": 15.821,
+      "words": [
+        {
+          "w": "July",
+          "s": 4.215,
+          "e": 4.609
+        },
+        {
+          "w": "twenty",
+          "s": 4.609,
+          "e": 5.199
+        },
+        {
+          "w": "eighth,",
+          "s": 5.199,
+          "e": 5.887
+        },
+        {
+          "w": "twenty",
+          "s": 5.887,
+          "e": 6.477
+        },
+        {
+          "w": "eighteen.",
+          "s": 6.477,
+          "e": 7.363
+        },
+        {
+          "w": "This",
+          "s": 7.363,
+          "e": 7.756
+        },
+        {
+          "w": "view",
+          "s": 7.756,
+          "e": 8.149
+        },
+        {
+          "w": "is",
+          "s": 8.149,
+          "e": 8.346
+        },
+        {
+          "w": "from",
+          "s": 8.346,
+          "e": 8.74
+        },
+        {
+          "w": "Forest",
+          "s": 8.74,
+          "e": 9.33
+        },
+        {
+          "w": "Service",
+          "s": 9.33,
+          "e": 10.018
+        },
+        {
+          "w": "Air",
+          "s": 10.018,
+          "e": 10.313
+        },
+        {
+          "w": "Tanker",
+          "s": 10.313,
+          "e": 10.904
+        },
+        {
+          "w": "118,",
+          "s": 10.904,
+          "e": 11.297
+        },
+        {
+          "w": "flying",
+          "s": 11.297,
+          "e": 11.887
+        },
+        {
+          "w": "near",
+          "s": 11.887,
+          "e": 12.281
+        },
+        {
+          "w": "an",
+          "s": 12.281,
+          "e": 12.477
+        },
+        {
+          "w": "Air",
+          "s": 12.477,
+          "e": 12.772
+        },
+        {
+          "w": "National",
+          "s": 12.772,
+          "e": 13.559
+        },
+        {
+          "w": "Guard",
+          "s": 13.559,
+          "e": 14.051
+        },
+        {
+          "w": "C-130",
+          "s": 14.051,
+          "e": 14.543
+        },
+        {
+          "w": "called",
+          "s": 14.543,
+          "e": 15.133
+        },
+        {
+          "w": "MAFFS",
+          "s": 15.133,
+          "e": 15.625
+        },
+        {
+          "w": "6.",
+          "s": 15.625,
+          "e": 15.821
+        }
+      ]
+    },
+    {
+      "text": "MAFFS is a tank system that slides into a C-130's cargo bay, and it can empty up to three thousand gallons in under five seconds.",
+      "start": 16.041,
+      "end": 25.066,
+      "words": [
+        {
+          "w": "MAFFS",
+          "s": 16.041,
+          "e": 16.463
+        },
+        {
+          "w": "is",
+          "s": 16.463,
+          "e": 16.632
+        },
+        {
+          "w": "a",
+          "s": 16.632,
+          "e": 16.8
+        },
+        {
+          "w": "tank",
+          "s": 16.8,
+          "e": 17.138
+        },
+        {
+          "w": "system",
+          "s": 17.138,
+          "e": 17.644
+        },
+        {
+          "w": "that",
+          "s": 17.644,
+          "e": 17.981
+        },
+        {
+          "w": "slides",
+          "s": 17.981,
+          "e": 18.487
+        },
+        {
+          "w": "into",
+          "s": 18.487,
+          "e": 18.825
+        },
+        {
+          "w": "a",
+          "s": 18.825,
+          "e": 18.993
+        },
+        {
+          "w": "C-130's",
+          "s": 18.993,
+          "e": 19.584
+        },
+        {
+          "w": "cargo",
+          "s": 19.584,
+          "e": 20.005
+        },
+        {
+          "w": "bay,",
+          "s": 20.005,
+          "e": 20.343
+        },
+        {
+          "w": "and",
+          "s": 20.343,
+          "e": 20.596
+        },
+        {
+          "w": "it",
+          "s": 20.596,
+          "e": 20.764
+        },
+        {
+          "w": "can",
+          "s": 20.764,
+          "e": 21.017
+        },
+        {
+          "w": "empty",
+          "s": 21.017,
+          "e": 21.439
+        },
+        {
+          "w": "up",
+          "s": 21.439,
+          "e": 21.608
+        },
+        {
+          "w": "to",
+          "s": 21.608,
+          "e": 21.776
+        },
+        {
+          "w": "three",
+          "s": 21.776,
+          "e": 22.198
+        },
+        {
+          "w": "thousand",
+          "s": 22.198,
+          "e": 22.873
+        },
+        {
+          "w": "gallons",
+          "s": 22.873,
+          "e": 23.463
+        },
+        {
+          "w": "in",
+          "s": 23.463,
+          "e": 23.632
+        },
+        {
+          "w": "under",
+          "s": 23.632,
+          "e": 24.054
+        },
+        {
+          "w": "five",
+          "s": 24.054,
+          "e": 24.391
+        },
+        {
+          "w": "seconds.",
+          "s": 24.391,
+          "e": 25.066
+        }
+      ]
+    },
+    {
+      "text": "Then MAFFS 6 opened up.",
+      "start": 25.286,
+      "end": 26.869,
+      "words": [
+        {
+          "w": "Then",
+          "s": 25.286,
+          "e": 25.602
+        },
+        {
+          "w": "MAFFS",
+          "s": 25.602,
+          "e": 25.998
+        },
+        {
+          "w": "6",
+          "s": 25.998,
+          "e": 26.156
+        },
+        {
+          "w": "opened",
+          "s": 26.156,
+          "e": 26.631
+        },
+        {
+          "w": "up.",
+          "s": 26.631,
+          "e": 26.869
+        }
+      ]
+    },
+    {
+      "text": "MAFFS 6 laid a long red line of retardant down the slope beside the smoke.",
+      "start": 27.089,
+      "end": 32.104,
+      "words": [
+        {
+          "w": "MAFFS",
+          "s": 27.089,
+          "e": 27.493
+        },
+        {
+          "w": "6",
+          "s": 27.493,
+          "e": 27.655
+        },
+        {
+          "w": "laid",
+          "s": 27.655,
+          "e": 27.978
+        },
+        {
+          "w": "a",
+          "s": 27.978,
+          "e": 28.14
+        },
+        {
+          "w": "long",
+          "s": 28.14,
+          "e": 28.464
+        },
+        {
+          "w": "red",
+          "s": 28.464,
+          "e": 28.706
+        },
+        {
+          "w": "line",
+          "s": 28.706,
+          "e": 29.03
+        },
+        {
+          "w": "of",
+          "s": 29.03,
+          "e": 29.192
+        },
+        {
+          "w": "retardant",
+          "s": 29.192,
+          "e": 29.92
+        },
+        {
+          "w": "down",
+          "s": 29.92,
+          "e": 30.243
+        },
+        {
+          "w": "the",
+          "s": 30.243,
+          "e": 30.486
+        },
+        {
+          "w": "slope",
+          "s": 30.486,
+          "e": 30.89
+        },
+        {
+          "w": "beside",
+          "s": 30.89,
+          "e": 31.376
+        },
+        {
+          "w": "the",
+          "s": 31.376,
+          "e": 31.618
+        },
+        {
+          "w": "smoke.",
+          "s": 31.618,
+          "e": 32.104
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 32.3
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.004
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-15/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-15-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-15/ccf-20261203-15.mp4"
 }

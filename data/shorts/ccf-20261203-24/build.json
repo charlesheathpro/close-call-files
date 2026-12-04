@@ -1,7 +1,524 @@
 {
   "short_id": "ccf-20261203-24",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T17:33:25Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 237 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"cfb2e5a0e7bd842b946418023bd36eee\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T23:40:08Z",
+  "duration": 37.645,
+  "source_resolution": "1440x1080",
+  "timeline": [
+    {
+      "text": "This fighter jet has been flown by artificial intelligence.",
+      "start": 0.05,
+      "end": 3.905,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.352
+        },
+        {
+          "w": "fighter",
+          "s": 0.352,
+          "e": 0.882
+        },
+        {
+          "w": "jet",
+          "s": 0.882,
+          "e": 1.108
+        },
+        {
+          "w": "has",
+          "s": 1.108,
+          "e": 1.335
+        },
+        {
+          "w": "been",
+          "s": 1.335,
+          "e": 1.637
+        },
+        {
+          "w": "flown",
+          "s": 1.637,
+          "e": 2.015
+        },
+        {
+          "w": "by",
+          "s": 2.015,
+          "e": 2.167
+        },
+        {
+          "w": "artificial",
+          "s": 2.167,
+          "e": 2.923
+        },
+        {
+          "w": "intelligence.",
+          "s": 2.923,
+          "e": 3.905
+        }
+      ]
+    },
+    {
+      "text": "It is the X-62A VISTA, a modified F-16 test jet at Edwards Air Force Base, California.",
+      "start": 4.125,
+      "end": 11.608,
+      "words": [
+        {
+          "w": "It",
+          "s": 4.125,
+          "e": 4.333
+        },
+        {
+          "w": "is",
+          "s": 4.333,
+          "e": 4.541
+        },
+        {
+          "w": "the",
+          "s": 4.541,
+          "e": 4.853
+        },
+        {
+          "w": "X-62A",
+          "s": 4.853,
+          "e": 5.372
+        },
+        {
+          "w": "VISTA,",
+          "s": 5.372,
+          "e": 5.996
+        },
+        {
+          "w": "a",
+          "s": 5.996,
+          "e": 6.204
+        },
+        {
+          "w": "modified",
+          "s": 6.204,
+          "e": 7.035
+        },
+        {
+          "w": "F-16",
+          "s": 7.035,
+          "e": 7.451
+        },
+        {
+          "w": "test",
+          "s": 7.451,
+          "e": 7.867
+        },
+        {
+          "w": "jet",
+          "s": 7.867,
+          "e": 8.178
+        },
+        {
+          "w": "at",
+          "s": 8.178,
+          "e": 8.386
+        },
+        {
+          "w": "Edwards",
+          "s": 8.386,
+          "e": 9.114
+        },
+        {
+          "w": "Air",
+          "s": 9.114,
+          "e": 9.425
+        },
+        {
+          "w": "Force",
+          "s": 9.425,
+          "e": 9.945
+        },
+        {
+          "w": "Base,",
+          "s": 9.945,
+          "e": 10.465
+        },
+        {
+          "w": "California.",
+          "s": 10.465,
+          "e": 11.608
+        }
+      ]
+    },
+    {
+      "text": "VISTA stands for Variable Stability In-Flight Simulator Test Aircraft. Its computers can make it handle like a different airplane.",
+      "start": 11.828,
+      "end": 20.07,
+      "words": [
+        {
+          "w": "VISTA",
+          "s": 11.828,
+          "e": 12.192
+        },
+        {
+          "w": "stands",
+          "s": 12.192,
+          "e": 12.63
+        },
+        {
+          "w": "for",
+          "s": 12.63,
+          "e": 12.849
+        },
+        {
+          "w": "Variable",
+          "s": 12.849,
+          "e": 13.432
+        },
+        {
+          "w": "Stability",
+          "s": 13.432,
+          "e": 14.089
+        },
+        {
+          "w": "In-Flight",
+          "s": 14.089,
+          "e": 14.745
+        },
+        {
+          "w": "Simulator",
+          "s": 14.745,
+          "e": 15.402
+        },
+        {
+          "w": "Test",
+          "s": 15.402,
+          "e": 15.693
+        },
+        {
+          "w": "Aircraft.",
+          "s": 15.693,
+          "e": 16.35
+        },
+        {
+          "w": "Its",
+          "s": 16.35,
+          "e": 16.569
+        },
+        {
+          "w": "computers",
+          "s": 16.569,
+          "e": 17.225
+        },
+        {
+          "w": "can",
+          "s": 17.225,
+          "e": 17.444
+        },
+        {
+          "w": "make",
+          "s": 17.444,
+          "e": 17.736
+        },
+        {
+          "w": "it",
+          "s": 17.736,
+          "e": 17.882
+        },
+        {
+          "w": "handle",
+          "s": 17.882,
+          "e": 18.319
+        },
+        {
+          "w": "like",
+          "s": 18.319,
+          "e": 18.611
+        },
+        {
+          "w": "a",
+          "s": 18.611,
+          "e": 18.757
+        },
+        {
+          "w": "different",
+          "s": 18.757,
+          "e": 19.413
+        },
+        {
+          "w": "airplane.",
+          "s": 19.413,
+          "e": 20.07
+        }
+      ]
+    },
+    {
+      "text": "In December twenty twenty two, a joint Defense Department team handed the flying to AI agents.",
+      "start": 20.29,
+      "end": 26.872,
+      "words": [
+        {
+          "w": "In",
+          "s": 20.29,
+          "e": 20.454
+        },
+        {
+          "w": "December",
+          "s": 20.454,
+          "e": 21.113
+        },
+        {
+          "w": "twenty",
+          "s": 21.113,
+          "e": 21.606
+        },
+        {
+          "w": "twenty",
+          "s": 21.606,
+          "e": 22.1
+        },
+        {
+          "w": "two,",
+          "s": 22.1,
+          "e": 22.429
+        },
+        {
+          "w": "a",
+          "s": 22.429,
+          "e": 22.594
+        },
+        {
+          "w": "joint",
+          "s": 22.594,
+          "e": 23.005
+        },
+        {
+          "w": "Defense",
+          "s": 23.005,
+          "e": 23.581
+        },
+        {
+          "w": "Department",
+          "s": 23.581,
+          "e": 24.404
+        },
+        {
+          "w": "team",
+          "s": 24.404,
+          "e": 24.733
+        },
+        {
+          "w": "handed",
+          "s": 24.733,
+          "e": 25.226
+        },
+        {
+          "w": "the",
+          "s": 25.226,
+          "e": 25.473
+        },
+        {
+          "w": "flying",
+          "s": 25.473,
+          "e": 25.967
+        },
+        {
+          "w": "to",
+          "s": 25.967,
+          "e": 26.131
+        },
+        {
+          "w": "AI",
+          "s": 26.131,
+          "e": 26.296
+        },
+        {
+          "w": "agents.",
+          "s": 26.296,
+          "e": 26.872
+        }
+      ]
+    },
+    {
+      "text": "Then the software took it up over the desert.",
+      "start": 27.092,
+      "end": 29.342,
+      "words": [
+        {
+          "w": "Then",
+          "s": 27.092,
+          "e": 27.335
+        },
+        {
+          "w": "the",
+          "s": 27.335,
+          "e": 27.518
+        },
+        {
+          "w": "software",
+          "s": 27.518,
+          "e": 28.004
+        },
+        {
+          "w": "took",
+          "s": 28.004,
+          "e": 28.247
+        },
+        {
+          "w": "it",
+          "s": 28.247,
+          "e": 28.369
+        },
+        {
+          "w": "up",
+          "s": 28.369,
+          "e": 28.491
+        },
+        {
+          "w": "over",
+          "s": 28.491,
+          "e": 28.734
+        },
+        {
+          "w": "the",
+          "s": 28.734,
+          "e": 28.916
+        },
+        {
+          "w": "desert.",
+          "s": 28.916,
+          "e": 29.342
+        }
+      ]
+    },
+    {
+      "text": "Across twelve flight tests at Edwards, the AI agents piloted the X-62A through advanced fighter maneuvers.",
+      "start": 29.562,
+      "end": 37.445,
+      "words": [
+        {
+          "w": "Across",
+          "s": 29.562,
+          "e": 30.082
+        },
+        {
+          "w": "twelve",
+          "s": 30.082,
+          "e": 30.601
+        },
+        {
+          "w": "flight",
+          "s": 30.601,
+          "e": 31.121
+        },
+        {
+          "w": "tests",
+          "s": 31.121,
+          "e": 31.554
+        },
+        {
+          "w": "at",
+          "s": 31.554,
+          "e": 31.728
+        },
+        {
+          "w": "Edwards,",
+          "s": 31.728,
+          "e": 32.421
+        },
+        {
+          "w": "the",
+          "s": 32.421,
+          "e": 32.681
+        },
+        {
+          "w": "AI",
+          "s": 32.681,
+          "e": 32.854
+        },
+        {
+          "w": "agents",
+          "s": 32.854,
+          "e": 33.374
+        },
+        {
+          "w": "piloted",
+          "s": 33.374,
+          "e": 33.98
+        },
+        {
+          "w": "the",
+          "s": 33.98,
+          "e": 34.24
+        },
+        {
+          "w": "X-62A",
+          "s": 34.24,
+          "e": 34.673
+        },
+        {
+          "w": "through",
+          "s": 34.673,
+          "e": 35.28
+        },
+        {
+          "w": "advanced",
+          "s": 35.28,
+          "e": 35.973
+        },
+        {
+          "w": "fighter",
+          "s": 35.973,
+          "e": 36.579
+        },
+        {
+          "w": "maneuvers.",
+          "s": 36.579,
+          "e": 37.445
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 37.63
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.012
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.19
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-24/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-24-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-24/ccf-20261203-24.mp4"
 }
