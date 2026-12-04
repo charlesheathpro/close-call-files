@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261204-07",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "dvids-video-755139",
   "lane": "rescue",
   "story_type": "Coast Guard helicopter refuels on a Navy destroyer in heavy seas mid-rescue, then hoists an injured crewman off a container ship 275 miles out",
@@ -122,20 +122,20 @@
     ],
     [
       {
-        "start": 120.0,
-        "end": 122.4,
-        "layout": "fit",
-        "crop_x": 0.5
+        "start": 108.0,
+        "end": 110.6,
+        "layout": "crop",
+        "crop_x": 0.7
       },
       {
-        "start": 126.0,
-        "end": 128.4,
-        "layout": "fit",
-        "crop_x": 0.5
+        "start": 124.0,
+        "end": 126.6,
+        "layout": "crop",
+        "crop_x": 0.35
       },
       {
         "start": 154.0,
-        "end": 156.4,
+        "end": 156.6,
         "layout": "crop",
         "crop_x": 0.6
       }
