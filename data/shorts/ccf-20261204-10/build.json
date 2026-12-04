@@ -1,7 +1,566 @@
 {
   "short_id": "ccf-20261204-10",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-04T13:21:57Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 231 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"7a6e7bd7327ad6d04243558a1f30aafc\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T22:24:42Z",
+  "duration": 32.812,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Six paratroopers at a time, out the door of a Black Hawk and into an Alaska lake.",
+      "start": 0.05,
+      "end": 5.399,
+      "words": [
+        {
+          "w": "Six",
+          "s": 0.05,
+          "e": 0.29
+        },
+        {
+          "w": "paratroopers",
+          "s": 0.29,
+          "e": 1.248
+        },
+        {
+          "w": "at",
+          "s": 1.248,
+          "e": 1.407
+        },
+        {
+          "w": "a",
+          "s": 1.407,
+          "e": 1.567
+        },
+        {
+          "w": "time,",
+          "s": 1.567,
+          "e": 1.966
+        },
+        {
+          "w": "out",
+          "s": 1.966,
+          "e": 2.206
+        },
+        {
+          "w": "the",
+          "s": 2.206,
+          "e": 2.445
+        },
+        {
+          "w": "door",
+          "s": 2.445,
+          "e": 2.765
+        },
+        {
+          "w": "of",
+          "s": 2.765,
+          "e": 2.924
+        },
+        {
+          "w": "a",
+          "s": 2.924,
+          "e": 3.084
+        },
+        {
+          "w": "Black",
+          "s": 3.084,
+          "e": 3.483
+        },
+        {
+          "w": "Hawk",
+          "s": 3.483,
+          "e": 3.802
+        },
+        {
+          "w": "and",
+          "s": 3.802,
+          "e": 4.042
+        },
+        {
+          "w": "into",
+          "s": 4.042,
+          "e": 4.361
+        },
+        {
+          "w": "an",
+          "s": 4.361,
+          "e": 4.521
+        },
+        {
+          "w": "Alaska",
+          "s": 4.521,
+          "e": 5.0
+        },
+        {
+          "w": "lake.",
+          "s": 5.0,
+          "e": 5.399
+        }
+      ]
+    },
+    {
+      "text": "Alaska Army Guard aircrews flew soldiers from the 25th Infantry Division over Big Lake.",
+      "start": 5.619,
+      "end": 12.031,
+      "words": [
+        {
+          "w": "Alaska",
+          "s": 5.619,
+          "e": 6.139
+        },
+        {
+          "w": "Army",
+          "s": 6.139,
+          "e": 6.486
+        },
+        {
+          "w": "Guard",
+          "s": 6.486,
+          "e": 6.919
+        },
+        {
+          "w": "aircrews",
+          "s": 6.919,
+          "e": 7.612
+        },
+        {
+          "w": "flew",
+          "s": 7.612,
+          "e": 7.959
+        },
+        {
+          "w": "soldiers",
+          "s": 7.959,
+          "e": 8.652
+        },
+        {
+          "w": "from",
+          "s": 8.652,
+          "e": 8.999
+        },
+        {
+          "w": "the",
+          "s": 8.999,
+          "e": 9.259
+        },
+        {
+          "w": "25th",
+          "s": 9.259,
+          "e": 9.605
+        },
+        {
+          "w": "Infantry",
+          "s": 9.605,
+          "e": 10.298
+        },
+        {
+          "w": "Division",
+          "s": 10.298,
+          "e": 10.992
+        },
+        {
+          "w": "over",
+          "s": 10.992,
+          "e": 11.338
+        },
+        {
+          "w": "Big",
+          "s": 11.338,
+          "e": 11.598
+        },
+        {
+          "w": "Lake.",
+          "s": 11.598,
+          "e": 12.031
+        }
+      ]
+    },
+    {
+      "text": "Each jumper's chute was clipped to a static line inside the helicopter, so it pulled open the moment they fell clear.",
+      "start": 12.251,
+      "end": 19.232,
+      "words": [
+        {
+          "w": "Each",
+          "s": 12.251,
+          "e": 12.536
+        },
+        {
+          "w": "jumper's",
+          "s": 12.536,
+          "e": 13.106
+        },
+        {
+          "w": "chute",
+          "s": 13.106,
+          "e": 13.462
+        },
+        {
+          "w": "was",
+          "s": 13.462,
+          "e": 13.676
+        },
+        {
+          "w": "clipped",
+          "s": 13.676,
+          "e": 14.175
+        },
+        {
+          "w": "to",
+          "s": 14.175,
+          "e": 14.317
+        },
+        {
+          "w": "a",
+          "s": 14.317,
+          "e": 14.46
+        },
+        {
+          "w": "static",
+          "s": 14.46,
+          "e": 14.887
+        },
+        {
+          "w": "line",
+          "s": 14.887,
+          "e": 15.172
+        },
+        {
+          "w": "inside",
+          "s": 15.172,
+          "e": 15.599
+        },
+        {
+          "w": "the",
+          "s": 15.599,
+          "e": 15.813
+        },
+        {
+          "w": "helicopter,",
+          "s": 15.813,
+          "e": 16.597
+        },
+        {
+          "w": "so",
+          "s": 16.597,
+          "e": 16.739
+        },
+        {
+          "w": "it",
+          "s": 16.739,
+          "e": 16.882
+        },
+        {
+          "w": "pulled",
+          "s": 16.882,
+          "e": 17.309
+        },
+        {
+          "w": "open",
+          "s": 17.309,
+          "e": 17.594
+        },
+        {
+          "w": "the",
+          "s": 17.594,
+          "e": 17.808
+        },
+        {
+          "w": "moment",
+          "s": 17.808,
+          "e": 18.235
+        },
+        {
+          "w": "they",
+          "s": 18.235,
+          "e": 18.52
+        },
+        {
+          "w": "fell",
+          "s": 18.52,
+          "e": 18.805
+        },
+        {
+          "w": "clear.",
+          "s": 18.805,
+          "e": 19.233
+        }
+      ]
+    },
+    {
+      "text": "Seconds later, the canopies blossomed over the water.",
+      "start": 19.453,
+      "end": 22.569,
+      "words": [
+        {
+          "w": "Seconds",
+          "s": 19.453,
+          "e": 19.927
+        },
+        {
+          "w": "later,",
+          "s": 19.927,
+          "e": 20.333
+        },
+        {
+          "w": "the",
+          "s": 20.333,
+          "e": 20.537
+        },
+        {
+          "w": "canopies",
+          "s": 20.537,
+          "e": 21.079
+        },
+        {
+          "w": "blossomed",
+          "s": 21.079,
+          "e": 21.688
+        },
+        {
+          "w": "over",
+          "s": 21.688,
+          "e": 21.959
+        },
+        {
+          "w": "the",
+          "s": 21.959,
+          "e": 22.163
+        },
+        {
+          "w": "water.",
+          "s": 22.163,
+          "e": 22.569
+        }
+      ]
+    },
+    {
+      "text": "From up high, the chutes looked like specks.",
+      "start": 22.789,
+      "end": 25.055,
+      "words": [
+        {
+          "w": "From",
+          "s": 22.789,
+          "e": 23.034
+        },
+        {
+          "w": "up",
+          "s": 23.034,
+          "e": 23.157
+        },
+        {
+          "w": "high,",
+          "s": 23.157,
+          "e": 23.463
+        },
+        {
+          "w": "the",
+          "s": 23.463,
+          "e": 23.647
+        },
+        {
+          "w": "chutes",
+          "s": 23.647,
+          "e": 24.014
+        },
+        {
+          "w": "looked",
+          "s": 24.014,
+          "e": 24.382
+        },
+        {
+          "w": "like",
+          "s": 24.382,
+          "e": 24.627
+        },
+        {
+          "w": "specks.",
+          "s": 24.627,
+          "e": 25.055
+        }
+      ]
+    },
+    {
+      "text": "Then the Black Hawk turned back for six more.",
+      "start": 25.275,
+      "end": 27.643,
+      "words": [
+        {
+          "w": "Then",
+          "s": 25.275,
+          "e": 25.531
+        },
+        {
+          "w": "the",
+          "s": 25.531,
+          "e": 25.723
+        },
+        {
+          "w": "Black",
+          "s": 25.723,
+          "e": 26.043
+        },
+        {
+          "w": "Hawk",
+          "s": 26.043,
+          "e": 26.299
+        },
+        {
+          "w": "turned",
+          "s": 26.299,
+          "e": 26.683
+        },
+        {
+          "w": "back",
+          "s": 26.683,
+          "e": 26.939
+        },
+        {
+          "w": "for",
+          "s": 26.939,
+          "e": 27.131
+        },
+        {
+          "w": "six",
+          "s": 27.131,
+          "e": 27.323
+        },
+        {
+          "w": "more.",
+          "s": 27.323,
+          "e": 27.643
+        }
+      ]
+    },
+    {
+      "text": "The Guard crew flew two hundred paratroopers out over Big Lake, six at a time.",
+      "start": 27.863,
+      "end": 32.612,
+      "words": [
+        {
+          "w": "The",
+          "s": 27.863,
+          "e": 28.082
+        },
+        {
+          "w": "Guard",
+          "s": 28.082,
+          "e": 28.447
+        },
+        {
+          "w": "crew",
+          "s": 28.447,
+          "e": 28.74
+        },
+        {
+          "w": "flew",
+          "s": 28.74,
+          "e": 29.032
+        },
+        {
+          "w": "two",
+          "s": 29.032,
+          "e": 29.251
+        },
+        {
+          "w": "hundred",
+          "s": 29.251,
+          "e": 29.762
+        },
+        {
+          "w": "paratroopers",
+          "s": 29.762,
+          "e": 30.639
+        },
+        {
+          "w": "out",
+          "s": 30.639,
+          "e": 30.858
+        },
+        {
+          "w": "over",
+          "s": 30.858,
+          "e": 31.151
+        },
+        {
+          "w": "Big",
+          "s": 31.151,
+          "e": 31.37
+        },
+        {
+          "w": "Lake,",
+          "s": 31.37,
+          "e": 31.735
+        },
+        {
+          "w": "six",
+          "s": 31.735,
+          "e": 31.954
+        },
+        {
+          "w": "at",
+          "s": 31.954,
+          "e": 32.1
+        },
+        {
+          "w": "a",
+          "s": 32.1,
+          "e": 32.247
+        },
+        {
+          "w": "time.",
+          "s": 32.247,
+          "e": 32.612
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 32.83
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.021
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261204-10/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261204-10-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261204-10/ccf-20261204-10.mp4"
 }

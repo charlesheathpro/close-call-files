@@ -1,7 +1,591 @@
 {
   "short_id": "ccf-20261204-18",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-04T17:12:31Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 251 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"140e7973636bcc2efda7e2f72d064c99\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T22:32:37Z",
+  "duration": 36.561,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "Two windsurfers went missing in the water off Kayak Point, north of Everett, Washington.",
+      "start": 0.05,
+      "end": 5.635,
+      "words": [
+        {
+          "w": "Two",
+          "s": 0.05,
+          "e": 0.273
+        },
+        {
+          "w": "windsurfers",
+          "s": 0.273,
+          "e": 1.093
+        },
+        {
+          "w": "went",
+          "s": 1.093,
+          "e": 1.39
+        },
+        {
+          "w": "missing",
+          "s": 1.39,
+          "e": 1.912
+        },
+        {
+          "w": "in",
+          "s": 1.912,
+          "e": 2.061
+        },
+        {
+          "w": "the",
+          "s": 2.061,
+          "e": 2.284
+        },
+        {
+          "w": "water",
+          "s": 2.284,
+          "e": 2.656
+        },
+        {
+          "w": "off",
+          "s": 2.656,
+          "e": 2.88
+        },
+        {
+          "w": "Kayak",
+          "s": 2.88,
+          "e": 3.252
+        },
+        {
+          "w": "Point,",
+          "s": 3.252,
+          "e": 3.699
+        },
+        {
+          "w": "north",
+          "s": 3.699,
+          "e": 4.071
+        },
+        {
+          "w": "of",
+          "s": 4.071,
+          "e": 4.22
+        },
+        {
+          "w": "Everett,",
+          "s": 4.22,
+          "e": 4.816
+        },
+        {
+          "w": "Washington.",
+          "s": 4.816,
+          "e": 5.635
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard Dolphin helicopter crew from Port Angeles went searching.",
+      "start": 5.855,
+      "end": 10.1,
+      "words": [
+        {
+          "w": "A",
+          "s": 5.855,
+          "e": 5.992
+        },
+        {
+          "w": "Coast",
+          "s": 5.992,
+          "e": 6.334
+        },
+        {
+          "w": "Guard",
+          "s": 6.334,
+          "e": 6.677
+        },
+        {
+          "w": "Dolphin",
+          "s": 6.677,
+          "e": 7.156
+        },
+        {
+          "w": "helicopter",
+          "s": 7.156,
+          "e": 7.841
+        },
+        {
+          "w": "crew",
+          "s": 7.841,
+          "e": 8.115
+        },
+        {
+          "w": "from",
+          "s": 8.115,
+          "e": 8.388
+        },
+        {
+          "w": "Port",
+          "s": 8.388,
+          "e": 8.662
+        },
+        {
+          "w": "Angeles",
+          "s": 8.662,
+          "e": 9.142
+        },
+        {
+          "w": "went",
+          "s": 9.142,
+          "e": 9.416
+        },
+        {
+          "w": "searching.",
+          "s": 9.416,
+          "e": 10.1
+        }
+      ]
+    },
+    {
+      "text": "From the helicopter, a windsurfer in the water was a small orange speck in the chop.",
+      "start": 10.32,
+      "end": 15.489,
+      "words": [
+        {
+          "w": "From",
+          "s": 10.32,
+          "e": 10.611
+        },
+        {
+          "w": "the",
+          "s": 10.611,
+          "e": 10.83
+        },
+        {
+          "w": "helicopter,",
+          "s": 10.83,
+          "e": 11.631
+        },
+        {
+          "w": "a",
+          "s": 11.631,
+          "e": 11.776
+        },
+        {
+          "w": "windsurfer",
+          "s": 11.776,
+          "e": 12.504
+        },
+        {
+          "w": "in",
+          "s": 12.504,
+          "e": 12.65
+        },
+        {
+          "w": "the",
+          "s": 12.65,
+          "e": 12.868
+        },
+        {
+          "w": "water",
+          "s": 12.868,
+          "e": 13.232
+        },
+        {
+          "w": "was",
+          "s": 13.232,
+          "e": 13.451
+        },
+        {
+          "w": "a",
+          "s": 13.451,
+          "e": 13.596
+        },
+        {
+          "w": "small",
+          "s": 13.596,
+          "e": 13.96
+        },
+        {
+          "w": "orange",
+          "s": 13.96,
+          "e": 14.397
+        },
+        {
+          "w": "speck",
+          "s": 14.397,
+          "e": 14.761
+        },
+        {
+          "w": "in",
+          "s": 14.761,
+          "e": 14.907
+        },
+        {
+          "w": "the",
+          "s": 14.907,
+          "e": 15.125
+        },
+        {
+          "w": "chop.",
+          "s": 15.125,
+          "e": 15.489
+        }
+      ]
+    },
+    {
+      "text": "The crew lowered a rescue basket. A survivor only has to climb in and sit down, with no harness to fasten.",
+      "start": 15.709,
+      "end": 23.058,
+      "words": [
+        {
+          "w": "The",
+          "s": 15.709,
+          "e": 15.96
+        },
+        {
+          "w": "crew",
+          "s": 15.96,
+          "e": 16.294
+        },
+        {
+          "w": "lowered",
+          "s": 16.294,
+          "e": 16.878
+        },
+        {
+          "w": "a",
+          "s": 16.878,
+          "e": 17.045
+        },
+        {
+          "w": "rescue",
+          "s": 17.045,
+          "e": 17.546
+        },
+        {
+          "w": "basket.",
+          "s": 17.546,
+          "e": 18.131
+        },
+        {
+          "w": "A",
+          "s": 18.131,
+          "e": 18.298
+        },
+        {
+          "w": "survivor",
+          "s": 18.298,
+          "e": 18.966
+        },
+        {
+          "w": "only",
+          "s": 18.966,
+          "e": 19.3
+        },
+        {
+          "w": "has",
+          "s": 19.3,
+          "e": 19.55
+        },
+        {
+          "w": "to",
+          "s": 19.55,
+          "e": 19.717
+        },
+        {
+          "w": "climb",
+          "s": 19.717,
+          "e": 20.135
+        },
+        {
+          "w": "in",
+          "s": 20.135,
+          "e": 20.302
+        },
+        {
+          "w": "and",
+          "s": 20.302,
+          "e": 20.552
+        },
+        {
+          "w": "sit",
+          "s": 20.552,
+          "e": 20.803
+        },
+        {
+          "w": "down,",
+          "s": 20.803,
+          "e": 21.221
+        },
+        {
+          "w": "with",
+          "s": 21.221,
+          "e": 21.555
+        },
+        {
+          "w": "no",
+          "s": 21.555,
+          "e": 21.722
+        },
+        {
+          "w": "harness",
+          "s": 21.722,
+          "e": 22.306
+        },
+        {
+          "w": "to",
+          "s": 22.306,
+          "e": 22.473
+        },
+        {
+          "w": "fasten.",
+          "s": 22.473,
+          "e": 23.058
+        }
+      ]
+    },
+    {
+      "text": "He rolled into the basket, and the hoist lifted him toward the open door.",
+      "start": 23.278,
+      "end": 27.763,
+      "words": [
+        {
+          "w": "He",
+          "s": 23.278,
+          "e": 23.427
+        },
+        {
+          "w": "rolled",
+          "s": 23.427,
+          "e": 23.876
+        },
+        {
+          "w": "into",
+          "s": 23.876,
+          "e": 24.175
+        },
+        {
+          "w": "the",
+          "s": 24.175,
+          "e": 24.399
+        },
+        {
+          "w": "basket,",
+          "s": 24.399,
+          "e": 24.922
+        },
+        {
+          "w": "and",
+          "s": 24.922,
+          "e": 25.146
+        },
+        {
+          "w": "the",
+          "s": 25.146,
+          "e": 25.371
+        },
+        {
+          "w": "hoist",
+          "s": 25.371,
+          "e": 25.744
+        },
+        {
+          "w": "lifted",
+          "s": 25.744,
+          "e": 26.193
+        },
+        {
+          "w": "him",
+          "s": 26.193,
+          "e": 26.417
+        },
+        {
+          "w": "toward",
+          "s": 26.417,
+          "e": 26.866
+        },
+        {
+          "w": "the",
+          "s": 26.866,
+          "e": 27.09
+        },
+        {
+          "w": "open",
+          "s": 27.09,
+          "e": 27.389
+        },
+        {
+          "w": "door.",
+          "s": 27.389,
+          "e": 27.763
+        }
+      ]
+    },
+    {
+      "text": "Below, a Tulalip Fire Department boat crew worked the same search.",
+      "start": 27.983,
+      "end": 32.157,
+      "words": [
+        {
+          "w": "Below,",
+          "s": 27.983,
+          "e": 28.422
+        },
+        {
+          "w": "a",
+          "s": 28.422,
+          "e": 28.569
+        },
+        {
+          "w": "Tulalip",
+          "s": 28.569,
+          "e": 29.081
+        },
+        {
+          "w": "Fire",
+          "s": 29.081,
+          "e": 29.374
+        },
+        {
+          "w": "Department",
+          "s": 29.374,
+          "e": 30.107
+        },
+        {
+          "w": "boat",
+          "s": 30.107,
+          "e": 30.4
+        },
+        {
+          "w": "crew",
+          "s": 30.4,
+          "e": 30.693
+        },
+        {
+          "w": "worked",
+          "s": 30.693,
+          "e": 31.132
+        },
+        {
+          "w": "the",
+          "s": 31.132,
+          "e": 31.352
+        },
+        {
+          "w": "same",
+          "s": 31.352,
+          "e": 31.645
+        },
+        {
+          "w": "search.",
+          "s": 31.645,
+          "e": 32.157
+        }
+      ]
+    },
+    {
+      "text": "Both windsurfers were rescued, and both were in good condition.",
+      "start": 32.377,
+      "end": 36.361,
+      "words": [
+        {
+          "w": "Both",
+          "s": 32.377,
+          "e": 32.672
+        },
+        {
+          "w": "windsurfers",
+          "s": 32.672,
+          "e": 33.484
+        },
+        {
+          "w": "were",
+          "s": 33.484,
+          "e": 33.779
+        },
+        {
+          "w": "rescued,",
+          "s": 33.779,
+          "e": 34.369
+        },
+        {
+          "w": "and",
+          "s": 34.369,
+          "e": 34.59
+        },
+        {
+          "w": "both",
+          "s": 34.59,
+          "e": 34.886
+        },
+        {
+          "w": "were",
+          "s": 34.886,
+          "e": 35.181
+        },
+        {
+          "w": "in",
+          "s": 35.181,
+          "e": 35.328
+        },
+        {
+          "w": "good",
+          "s": 35.328,
+          "e": 35.623
+        },
+        {
+          "w": "condition.",
+          "s": 35.623,
+          "e": 36.361
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 36.57
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.006
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261204-18/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261204-18-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261204-18/ccf-20261204-18.mp4"
 }

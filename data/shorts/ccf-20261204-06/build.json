@@ -1,7 +1,474 @@
 {
   "short_id": "ccf-20261204-06",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-04T09:32:07Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 206 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"20842eb3bd6e17408e97fff560c958be\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T22:21:06Z",
+  "duration": 31.603,
+  "source_resolution": "1024x576",
+  "timeline": [
+    {
+      "text": "This is the Carr Fire, burning across the hills of Shasta County, California.",
+      "start": 0.05,
+      "end": 5.051,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.358
+        },
+        {
+          "w": "is",
+          "s": 0.358,
+          "e": 0.512
+        },
+        {
+          "w": "the",
+          "s": 0.512,
+          "e": 0.742
+        },
+        {
+          "w": "Carr",
+          "s": 0.742,
+          "e": 1.05
+        },
+        {
+          "w": "Fire,",
+          "s": 1.05,
+          "e": 1.435
+        },
+        {
+          "w": "burning",
+          "s": 1.435,
+          "e": 1.974
+        },
+        {
+          "w": "across",
+          "s": 1.974,
+          "e": 2.435
+        },
+        {
+          "w": "the",
+          "s": 2.435,
+          "e": 2.666
+        },
+        {
+          "w": "hills",
+          "s": 2.666,
+          "e": 3.051
+        },
+        {
+          "w": "of",
+          "s": 3.051,
+          "e": 3.205
+        },
+        {
+          "w": "Shasta",
+          "s": 3.205,
+          "e": 3.666
+        },
+        {
+          "w": "County,",
+          "s": 3.666,
+          "e": 4.205
+        },
+        {
+          "w": "California.",
+          "s": 4.205,
+          "e": 5.051
+        }
+      ]
+    },
+    {
+      "text": "By August fourth, 2018, it was only forty-one percent contained.",
+      "start": 5.271,
+      "end": 10.335,
+      "words": [
+        {
+          "w": "By",
+          "s": 5.271,
+          "e": 5.455
+        },
+        {
+          "w": "August",
+          "s": 5.455,
+          "e": 6.008
+        },
+        {
+          "w": "fourth,",
+          "s": 6.008,
+          "e": 6.652
+        },
+        {
+          "w": "2018,",
+          "s": 6.652,
+          "e": 7.113
+        },
+        {
+          "w": "it",
+          "s": 7.113,
+          "e": 7.297
+        },
+        {
+          "w": "was",
+          "s": 7.297,
+          "e": 7.573
+        },
+        {
+          "w": "only",
+          "s": 7.573,
+          "e": 7.941
+        },
+        {
+          "w": "forty-one",
+          "s": 7.941,
+          "e": 8.77
+        },
+        {
+          "w": "percent",
+          "s": 8.77,
+          "e": 9.414
+        },
+        {
+          "w": "contained.",
+          "s": 9.414,
+          "e": 10.335
+        }
+      ]
+    },
+    {
+      "text": "The California National Guard flew Black Hawks alongside CAL FIRE, making water drops.",
+      "start": 10.555,
+      "end": 16.703,
+      "words": [
+        {
+          "w": "The",
+          "s": 10.555,
+          "e": 10.804
+        },
+        {
+          "w": "California",
+          "s": 10.804,
+          "e": 11.635
+        },
+        {
+          "w": "National",
+          "s": 11.635,
+          "e": 12.3
+        },
+        {
+          "w": "Guard",
+          "s": 12.3,
+          "e": 12.715
+        },
+        {
+          "w": "flew",
+          "s": 12.715,
+          "e": 13.047
+        },
+        {
+          "w": "Black",
+          "s": 13.047,
+          "e": 13.463
+        },
+        {
+          "w": "Hawks",
+          "s": 13.463,
+          "e": 13.878
+        },
+        {
+          "w": "alongside",
+          "s": 13.878,
+          "e": 14.626
+        },
+        {
+          "w": "CAL",
+          "s": 14.626,
+          "e": 14.875
+        },
+        {
+          "w": "FIRE,",
+          "s": 14.875,
+          "e": 15.29
+        },
+        {
+          "w": "making",
+          "s": 15.29,
+          "e": 15.789
+        },
+        {
+          "w": "water",
+          "s": 15.789,
+          "e": 16.204
+        },
+        {
+          "w": "drops.",
+          "s": 16.204,
+          "e": 16.703
+        }
+      ]
+    },
+    {
+      "text": "Between drops, the crew dips the bucket into a lake and refills it in seconds, without ever landing.",
+      "start": 16.923,
+      "end": 23.089,
+      "words": [
+        {
+          "w": "Between",
+          "s": 16.923,
+          "e": 17.436
+        },
+        {
+          "w": "drops,",
+          "s": 17.436,
+          "e": 17.877
+        },
+        {
+          "w": "the",
+          "s": 17.877,
+          "e": 18.097
+        },
+        {
+          "w": "crew",
+          "s": 18.097,
+          "e": 18.391
+        },
+        {
+          "w": "dips",
+          "s": 18.391,
+          "e": 18.685
+        },
+        {
+          "w": "the",
+          "s": 18.685,
+          "e": 18.905
+        },
+        {
+          "w": "bucket",
+          "s": 18.905,
+          "e": 19.345
+        },
+        {
+          "w": "into",
+          "s": 19.345,
+          "e": 19.639
+        },
+        {
+          "w": "a",
+          "s": 19.639,
+          "e": 19.786
+        },
+        {
+          "w": "lake",
+          "s": 19.786,
+          "e": 20.079
+        },
+        {
+          "w": "and",
+          "s": 20.079,
+          "e": 20.3
+        },
+        {
+          "w": "refills",
+          "s": 20.3,
+          "e": 20.814
+        },
+        {
+          "w": "it",
+          "s": 20.814,
+          "e": 20.96
+        },
+        {
+          "w": "in",
+          "s": 20.96,
+          "e": 21.107
+        },
+        {
+          "w": "seconds,",
+          "s": 21.107,
+          "e": 21.695
+        },
+        {
+          "w": "without",
+          "s": 21.695,
+          "e": 22.208
+        },
+        {
+          "w": "ever",
+          "s": 22.208,
+          "e": 22.502
+        },
+        {
+          "w": "landing.",
+          "s": 22.502,
+          "e": 23.089
+        }
+      ]
+    },
+    {
+      "text": "Then it was straight back over the fire.",
+      "start": 23.309,
+      "end": 25.135,
+      "words": [
+        {
+          "w": "Then",
+          "s": 23.309,
+          "e": 23.531
+        },
+        {
+          "w": "it",
+          "s": 23.531,
+          "e": 23.641
+        },
+        {
+          "w": "was",
+          "s": 23.641,
+          "e": 23.807
+        },
+        {
+          "w": "straight",
+          "s": 23.807,
+          "e": 24.25
+        },
+        {
+          "w": "back",
+          "s": 24.25,
+          "e": 24.471
+        },
+        {
+          "w": "over",
+          "s": 24.471,
+          "e": 24.693
+        },
+        {
+          "w": "the",
+          "s": 24.693,
+          "e": 24.859
+        },
+        {
+          "w": "fire.",
+          "s": 24.859,
+          "e": 25.135
+        }
+      ]
+    },
+    {
+      "text": "The Carr Fire was finally one hundred percent contained on August thirtieth, 2018.",
+      "start": 25.355,
+      "end": 31.403,
+      "words": [
+        {
+          "w": "The",
+          "s": 25.355,
+          "e": 25.614
+        },
+        {
+          "w": "Carr",
+          "s": 25.614,
+          "e": 25.96
+        },
+        {
+          "w": "Fire",
+          "s": 25.96,
+          "e": 26.306
+        },
+        {
+          "w": "was",
+          "s": 26.306,
+          "e": 26.565
+        },
+        {
+          "w": "finally",
+          "s": 26.565,
+          "e": 27.169
+        },
+        {
+          "w": "one",
+          "s": 27.169,
+          "e": 27.429
+        },
+        {
+          "w": "hundred",
+          "s": 27.429,
+          "e": 28.033
+        },
+        {
+          "w": "percent",
+          "s": 28.033,
+          "e": 28.638
+        },
+        {
+          "w": "contained",
+          "s": 28.638,
+          "e": 29.416
+        },
+        {
+          "w": "on",
+          "s": 29.416,
+          "e": 29.588
+        },
+        {
+          "w": "August",
+          "s": 29.588,
+          "e": 30.107
+        },
+        {
+          "w": "thirtieth,",
+          "s": 30.107,
+          "e": 30.971
+        },
+        {
+          "w": "2018.",
+          "s": 30.971,
+          "e": 31.403
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 31.63
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.03
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261204-06/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261204-06-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261204-06/ccf-20261204-06.mp4"
 }

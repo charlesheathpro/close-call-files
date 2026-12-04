@@ -1,7 +1,554 @@
 {
   "short_id": "ccf-20261204-16",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-04T13:45:32Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 241 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"48e8a4d452f068837c34bdb869e01b47\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T22:30:00Z",
+  "duration": 35.785,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "This is the sky from inside the eye of Hurricane Erin.",
+      "start": 0.05,
+      "end": 3.164,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.333
+        },
+        {
+          "w": "is",
+          "s": 0.333,
+          "e": 0.475
+        },
+        {
+          "w": "the",
+          "s": 0.475,
+          "e": 0.687
+        },
+        {
+          "w": "sky",
+          "s": 0.687,
+          "e": 0.899
+        },
+        {
+          "w": "from",
+          "s": 0.899,
+          "e": 1.182
+        },
+        {
+          "w": "inside",
+          "s": 1.182,
+          "e": 1.607
+        },
+        {
+          "w": "the",
+          "s": 1.607,
+          "e": 1.82
+        },
+        {
+          "w": "eye",
+          "s": 1.82,
+          "e": 2.032
+        },
+        {
+          "w": "of",
+          "s": 2.032,
+          "e": 2.173
+        },
+        {
+          "w": "Hurricane",
+          "s": 2.173,
+          "e": 2.81
+        },
+        {
+          "w": "Erin.",
+          "s": 2.81,
+          "e": 3.164
+        }
+      ]
+    },
+    {
+      "text": "An Air Force Reserve Hurricane Hunter, a WC-130J, flew through the eyewall on August sixteenth, twenty twenty-five.",
+      "start": 3.384,
+      "end": 12.47,
+      "words": [
+        {
+          "w": "An",
+          "s": 3.384,
+          "e": 3.566
+        },
+        {
+          "w": "Air",
+          "s": 3.566,
+          "e": 3.839
+        },
+        {
+          "w": "Force",
+          "s": 3.839,
+          "e": 4.293
+        },
+        {
+          "w": "Reserve",
+          "s": 4.293,
+          "e": 4.929
+        },
+        {
+          "w": "Hurricane",
+          "s": 4.929,
+          "e": 5.747
+        },
+        {
+          "w": "Hunter,",
+          "s": 5.747,
+          "e": 6.383
+        },
+        {
+          "w": "a",
+          "s": 6.383,
+          "e": 6.564
+        },
+        {
+          "w": "WC-130J,",
+          "s": 6.564,
+          "e": 7.291
+        },
+        {
+          "w": "flew",
+          "s": 7.291,
+          "e": 7.655
+        },
+        {
+          "w": "through",
+          "s": 7.655,
+          "e": 8.291
+        },
+        {
+          "w": "the",
+          "s": 8.291,
+          "e": 8.563
+        },
+        {
+          "w": "eyewall",
+          "s": 8.563,
+          "e": 9.199
+        },
+        {
+          "w": "on",
+          "s": 9.199,
+          "e": 9.381
+        },
+        {
+          "w": "August",
+          "s": 9.381,
+          "e": 9.926
+        },
+        {
+          "w": "sixteenth,",
+          "s": 9.926,
+          "e": 10.834
+        },
+        {
+          "w": "twenty",
+          "s": 10.834,
+          "e": 11.38
+        },
+        {
+          "w": "twenty-five.",
+          "s": 11.38,
+          "e": 12.47
+        }
+      ]
+    },
+    {
+      "text": "Around the plane, a wall of cloud rose on every side, with clear blue sky straight above.",
+      "start": 12.69,
+      "end": 18.587,
+      "words": [
+        {
+          "w": "Around",
+          "s": 12.69,
+          "e": 13.168
+        },
+        {
+          "w": "the",
+          "s": 13.168,
+          "e": 13.407
+        },
+        {
+          "w": "plane,",
+          "s": 13.407,
+          "e": 13.885
+        },
+        {
+          "w": "a",
+          "s": 13.885,
+          "e": 14.045
+        },
+        {
+          "w": "wall",
+          "s": 14.045,
+          "e": 14.363
+        },
+        {
+          "w": "of",
+          "s": 14.363,
+          "e": 14.523
+        },
+        {
+          "w": "cloud",
+          "s": 14.523,
+          "e": 14.921
+        },
+        {
+          "w": "rose",
+          "s": 14.921,
+          "e": 15.24
+        },
+        {
+          "w": "on",
+          "s": 15.24,
+          "e": 15.399
+        },
+        {
+          "w": "every",
+          "s": 15.399,
+          "e": 15.798
+        },
+        {
+          "w": "side,",
+          "s": 15.798,
+          "e": 16.196
+        },
+        {
+          "w": "with",
+          "s": 16.196,
+          "e": 16.515
+        },
+        {
+          "w": "clear",
+          "s": 16.515,
+          "e": 16.913
+        },
+        {
+          "w": "blue",
+          "s": 16.913,
+          "e": 17.232
+        },
+        {
+          "w": "sky",
+          "s": 17.232,
+          "e": 17.471
+        },
+        {
+          "w": "straight",
+          "s": 17.471,
+          "e": 18.109
+        },
+        {
+          "w": "above.",
+          "s": 18.109,
+          "e": 18.587
+        }
+      ]
+    },
+    {
+      "text": "The eye is the calm center of a hurricane. Air sinks there and clears the clouds, while the strongest winds spin in the wall around it.",
+      "start": 18.807,
+      "end": 27.302,
+      "words": [
+        {
+          "w": "The",
+          "s": 18.807,
+          "e": 19.036
+        },
+        {
+          "w": "eye",
+          "s": 19.036,
+          "e": 19.266
+        },
+        {
+          "w": "is",
+          "s": 19.266,
+          "e": 19.419
+        },
+        {
+          "w": "the",
+          "s": 19.419,
+          "e": 19.649
+        },
+        {
+          "w": "calm",
+          "s": 19.649,
+          "e": 19.955
+        },
+        {
+          "w": "center",
+          "s": 19.955,
+          "e": 20.414
+        },
+        {
+          "w": "of",
+          "s": 20.414,
+          "e": 20.567
+        },
+        {
+          "w": "a",
+          "s": 20.567,
+          "e": 20.72
+        },
+        {
+          "w": "hurricane.",
+          "s": 20.72,
+          "e": 21.485
+        },
+        {
+          "w": "Air",
+          "s": 21.485,
+          "e": 21.715
+        },
+        {
+          "w": "sinks",
+          "s": 21.715,
+          "e": 22.098
+        },
+        {
+          "w": "there",
+          "s": 22.098,
+          "e": 22.48
+        },
+        {
+          "w": "and",
+          "s": 22.48,
+          "e": 22.71
+        },
+        {
+          "w": "clears",
+          "s": 22.71,
+          "e": 23.169
+        },
+        {
+          "w": "the",
+          "s": 23.169,
+          "e": 23.399
+        },
+        {
+          "w": "clouds,",
+          "s": 23.399,
+          "e": 23.935
+        },
+        {
+          "w": "while",
+          "s": 23.935,
+          "e": 24.317
+        },
+        {
+          "w": "the",
+          "s": 24.317,
+          "e": 24.547
+        },
+        {
+          "w": "strongest",
+          "s": 24.547,
+          "e": 25.236
+        },
+        {
+          "w": "winds",
+          "s": 25.236,
+          "e": 25.618
+        },
+        {
+          "w": "spin",
+          "s": 25.618,
+          "e": 25.925
+        },
+        {
+          "w": "in",
+          "s": 25.925,
+          "e": 26.078
+        },
+        {
+          "w": "the",
+          "s": 26.078,
+          "e": 26.307
+        },
+        {
+          "w": "wall",
+          "s": 26.307,
+          "e": 26.613
+        },
+        {
+          "w": "around",
+          "s": 26.613,
+          "e": 27.073
+        },
+        {
+          "w": "it.",
+          "s": 27.073,
+          "e": 27.302
+        }
+      ]
+    },
+    {
+      "text": "Then the crew turned back into the wall.",
+      "start": 27.522,
+      "end": 29.66,
+      "words": [
+        {
+          "w": "Then",
+          "s": 27.522,
+          "e": 27.781
+        },
+        {
+          "w": "the",
+          "s": 27.781,
+          "e": 27.976
+        },
+        {
+          "w": "crew",
+          "s": 27.976,
+          "e": 28.235
+        },
+        {
+          "w": "turned",
+          "s": 28.235,
+          "e": 28.624
+        },
+        {
+          "w": "back",
+          "s": 28.624,
+          "e": 28.883
+        },
+        {
+          "w": "into",
+          "s": 28.883,
+          "e": 29.142
+        },
+        {
+          "w": "the",
+          "s": 29.142,
+          "e": 29.336
+        },
+        {
+          "w": "wall.",
+          "s": 29.336,
+          "e": 29.66
+        }
+      ]
+    },
+    {
+      "text": "The Hurricane Hunters gathered Erin's data for the National Hurricane Center's forecasts.",
+      "start": 29.88,
+      "end": 35.585,
+      "words": [
+        {
+          "w": "The",
+          "s": 29.88,
+          "e": 30.1
+        },
+        {
+          "w": "Hurricane",
+          "s": 30.1,
+          "e": 30.758
+        },
+        {
+          "w": "Hunters",
+          "s": 30.758,
+          "e": 31.27
+        },
+        {
+          "w": "gathered",
+          "s": 31.27,
+          "e": 31.855
+        },
+        {
+          "w": "Erin's",
+          "s": 31.855,
+          "e": 32.294
+        },
+        {
+          "w": "data",
+          "s": 32.294,
+          "e": 32.587
+        },
+        {
+          "w": "for",
+          "s": 32.587,
+          "e": 32.806
+        },
+        {
+          "w": "the",
+          "s": 32.806,
+          "e": 33.026
+        },
+        {
+          "w": "National",
+          "s": 33.026,
+          "e": 33.611
+        },
+        {
+          "w": "Hurricane",
+          "s": 33.611,
+          "e": 34.269
+        },
+        {
+          "w": "Center's",
+          "s": 34.269,
+          "e": 34.854
+        },
+        {
+          "w": "forecasts.",
+          "s": 34.854,
+          "e": 35.585
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 35.8
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.015
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261204-16/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261204-16-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261204-16/ccf-20261204-16.mp4"
 }

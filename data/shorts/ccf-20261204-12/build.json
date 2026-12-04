@@ -2,6 +2,6 @@
   "short_id": "ccf-20261204-12",
   "revision": 1,
   "status": "error",
-  "built_at": "2026-12-04T13:29:55Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 246 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"fc9e6d9e691c34f4e5da62df8f02645c\"}}"
+  "built_at": "2026-12-04T22:25:02Z",
+  "error": "line 2: shots are 2.3, 1.9, 3.0, 3.2s even after extending, but the line needs 8.8s; give that line longer or more shots"
 }

@@ -1,7 +1,494 @@
 {
   "short_id": "ccf-20261204-13",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-04T13:29:59Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 208 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"184a2cd67dd89f0a385906279f6b27b8\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T22:26:15Z",
+  "duration": 33.385,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "A strip of expired aircraft explosives, gone in one fireball.",
+      "start": 0.05,
+      "end": 4.207,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.207
+        },
+        {
+          "w": "strip",
+          "s": 0.207,
+          "e": 0.599
+        },
+        {
+          "w": "of",
+          "s": 0.599,
+          "e": 0.756
+        },
+        {
+          "w": "expired",
+          "s": 0.756,
+          "e": 1.305
+        },
+        {
+          "w": "aircraft",
+          "s": 1.305,
+          "e": 1.932
+        },
+        {
+          "w": "explosives,",
+          "s": 1.932,
+          "e": 2.795
+        },
+        {
+          "w": "gone",
+          "s": 2.795,
+          "e": 3.109
+        },
+        {
+          "w": "in",
+          "s": 3.109,
+          "e": 3.266
+        },
+        {
+          "w": "one",
+          "s": 3.266,
+          "e": 3.501
+        },
+        {
+          "w": "fireball.",
+          "s": 3.501,
+          "e": 4.207
+        }
+      ]
+    },
+    {
+      "text": "Airmen from the 115th Fighter Wing laid them out on sheets of plastic explosive at Fort McCoy, Wisconsin.",
+      "start": 4.427,
+      "end": 12.439,
+      "words": [
+        {
+          "w": "Airmen",
+          "s": 4.427,
+          "e": 4.973
+        },
+        {
+          "w": "from",
+          "s": 4.973,
+          "e": 5.337
+        },
+        {
+          "w": "the",
+          "s": 5.337,
+          "e": 5.61
+        },
+        {
+          "w": "115th",
+          "s": 5.61,
+          "e": 6.066
+        },
+        {
+          "w": "Fighter",
+          "s": 6.066,
+          "e": 6.703
+        },
+        {
+          "w": "Wing",
+          "s": 6.703,
+          "e": 7.067
+        },
+        {
+          "w": "laid",
+          "s": 7.067,
+          "e": 7.431
+        },
+        {
+          "w": "them",
+          "s": 7.431,
+          "e": 7.796
+        },
+        {
+          "w": "out",
+          "s": 7.796,
+          "e": 8.069
+        },
+        {
+          "w": "on",
+          "s": 8.069,
+          "e": 8.251
+        },
+        {
+          "w": "sheets",
+          "s": 8.251,
+          "e": 8.797
+        },
+        {
+          "w": "of",
+          "s": 8.797,
+          "e": 8.979
+        },
+        {
+          "w": "plastic",
+          "s": 8.979,
+          "e": 9.617
+        },
+        {
+          "w": "explosive",
+          "s": 9.617,
+          "e": 10.436
+        },
+        {
+          "w": "at",
+          "s": 10.436,
+          "e": 10.618
+        },
+        {
+          "w": "Fort",
+          "s": 10.618,
+          "e": 10.982
+        },
+        {
+          "w": "McCoy,",
+          "s": 10.982,
+          "e": 11.529
+        },
+        {
+          "w": "Wisconsin.",
+          "s": 11.529,
+          "e": 12.439
+        }
+      ]
+    },
+    {
+      "text": "Aircraft explosives have set life spans, and when they expire, bomb disposal teams destroy them.",
+      "start": 12.659,
+      "end": 19.337,
+      "words": [
+        {
+          "w": "Aircraft",
+          "s": 12.659,
+          "e": 13.311
+        },
+        {
+          "w": "explosives",
+          "s": 13.311,
+          "e": 14.125
+        },
+        {
+          "w": "have",
+          "s": 14.125,
+          "e": 14.451
+        },
+        {
+          "w": "set",
+          "s": 14.451,
+          "e": 14.695
+        },
+        {
+          "w": "life",
+          "s": 14.695,
+          "e": 15.021
+        },
+        {
+          "w": "spans,",
+          "s": 15.021,
+          "e": 15.509
+        },
+        {
+          "w": "and",
+          "s": 15.509,
+          "e": 15.754
+        },
+        {
+          "w": "when",
+          "s": 15.754,
+          "e": 16.079
+        },
+        {
+          "w": "they",
+          "s": 16.079,
+          "e": 16.405
+        },
+        {
+          "w": "expire,",
+          "s": 16.405,
+          "e": 16.975
+        },
+        {
+          "w": "bomb",
+          "s": 16.975,
+          "e": 17.301
+        },
+        {
+          "w": "disposal",
+          "s": 17.301,
+          "e": 17.952
+        },
+        {
+          "w": "teams",
+          "s": 17.952,
+          "e": 18.359
+        },
+        {
+          "w": "destroy",
+          "s": 18.359,
+          "e": 18.929
+        },
+        {
+          "w": "them.",
+          "s": 18.929,
+          "e": 19.337
+        }
+      ]
+    },
+    {
+      "text": "Piece by piece, the rows filled the whole strip.",
+      "start": 19.557,
+      "end": 22.319,
+      "words": [
+        {
+          "w": "Piece",
+          "s": 19.557,
+          "e": 19.902
+        },
+        {
+          "w": "by",
+          "s": 19.902,
+          "e": 20.04
+        },
+        {
+          "w": "piece,",
+          "s": 20.04,
+          "e": 20.454
+        },
+        {
+          "w": "the",
+          "s": 20.454,
+          "e": 20.662
+        },
+        {
+          "w": "rows",
+          "s": 20.662,
+          "e": 20.938
+        },
+        {
+          "w": "filled",
+          "s": 20.938,
+          "e": 21.352
+        },
+        {
+          "w": "the",
+          "s": 21.352,
+          "e": 21.559
+        },
+        {
+          "w": "whole",
+          "s": 21.559,
+          "e": 21.905
+        },
+        {
+          "w": "strip.",
+          "s": 21.905,
+          "e": 22.319
+        }
+      ]
+    },
+    {
+      "text": "Then they rolled more sheet explosive over the top and pulled back to cover.",
+      "start": 22.539,
+      "end": 26.816,
+      "words": [
+        {
+          "w": "Then",
+          "s": 22.539,
+          "e": 22.811
+        },
+        {
+          "w": "they",
+          "s": 22.811,
+          "e": 23.082
+        },
+        {
+          "w": "rolled",
+          "s": 23.082,
+          "e": 23.489
+        },
+        {
+          "w": "more",
+          "s": 23.489,
+          "e": 23.761
+        },
+        {
+          "w": "sheet",
+          "s": 23.761,
+          "e": 24.1
+        },
+        {
+          "w": "explosive",
+          "s": 24.1,
+          "e": 24.711
+        },
+        {
+          "w": "over",
+          "s": 24.711,
+          "e": 24.983
+        },
+        {
+          "w": "the",
+          "s": 24.983,
+          "e": 25.186
+        },
+        {
+          "w": "top",
+          "s": 25.186,
+          "e": 25.39
+        },
+        {
+          "w": "and",
+          "s": 25.39,
+          "e": 25.594
+        },
+        {
+          "w": "pulled",
+          "s": 25.594,
+          "e": 26.001
+        },
+        {
+          "w": "back",
+          "s": 26.001,
+          "e": 26.272
+        },
+        {
+          "w": "to",
+          "s": 26.272,
+          "e": 26.408
+        },
+        {
+          "w": "cover.",
+          "s": 26.408,
+          "e": 26.816
+        }
+      ]
+    },
+    {
+      "text": "The 115th team destroyed the expired explosives in a string of controlled blasts.",
+      "start": 27.036,
+      "end": 33.185,
+      "words": [
+        {
+          "w": "The",
+          "s": 27.036,
+          "e": 27.299
+        },
+        {
+          "w": "115th",
+          "s": 27.299,
+          "e": 27.738
+        },
+        {
+          "w": "team",
+          "s": 27.738,
+          "e": 28.09
+        },
+        {
+          "w": "destroyed",
+          "s": 28.09,
+          "e": 28.88
+        },
+        {
+          "w": "the",
+          "s": 28.88,
+          "e": 29.144
+        },
+        {
+          "w": "expired",
+          "s": 29.144,
+          "e": 29.759
+        },
+        {
+          "w": "explosives",
+          "s": 29.759,
+          "e": 30.638
+        },
+        {
+          "w": "in",
+          "s": 30.638,
+          "e": 30.813
+        },
+        {
+          "w": "a",
+          "s": 30.813,
+          "e": 30.989
+        },
+        {
+          "w": "string",
+          "s": 30.989,
+          "e": 31.516
+        },
+        {
+          "w": "of",
+          "s": 31.516,
+          "e": 31.692
+        },
+        {
+          "w": "controlled",
+          "s": 31.692,
+          "e": 32.57
+        },
+        {
+          "w": "blasts.",
+          "s": 32.57,
+          "e": 33.185
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 33.4
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.015
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261204-13/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261204-13-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261204-13/ccf-20261204-13.mp4"
 }

@@ -1,7 +1,474 @@
 {
   "short_id": "ccf-20261204-09",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-04T13:21:54Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 198 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"262589d9fb883b8215f9045ff0d89c0e\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T22:23:36Z",
+  "duration": 27.944,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Thirty-seven hundred cubic feet of water a second, through one dam's gates.",
+      "start": 0.05,
+      "end": 4.83,
+      "words": [
+        {
+          "w": "Thirty-seven",
+          "s": 0.05,
+          "e": 0.932
+        },
+        {
+          "w": "hundred",
+          "s": 0.932,
+          "e": 1.447
+        },
+        {
+          "w": "cubic",
+          "s": 1.447,
+          "e": 1.815
+        },
+        {
+          "w": "feet",
+          "s": 1.815,
+          "e": 2.109
+        },
+        {
+          "w": "of",
+          "s": 2.109,
+          "e": 2.256
+        },
+        {
+          "w": "water",
+          "s": 2.256,
+          "e": 2.624
+        },
+        {
+          "w": "a",
+          "s": 2.624,
+          "e": 2.771
+        },
+        {
+          "w": "second,",
+          "s": 2.771,
+          "e": 3.286
+        },
+        {
+          "w": "through",
+          "s": 3.286,
+          "e": 3.8
+        },
+        {
+          "w": "one",
+          "s": 3.8,
+          "e": 4.021
+        },
+        {
+          "w": "dam's",
+          "s": 4.021,
+          "e": 4.389
+        },
+        {
+          "w": "gates.",
+          "s": 4.389,
+          "e": 4.83
+        }
+      ]
+    },
+    {
+      "text": "This is Beaver Dam on the White River in northwest Arkansas.",
+      "start": 5.05,
+      "end": 8.882,
+      "words": [
+        {
+          "w": "This",
+          "s": 5.05,
+          "e": 5.356
+        },
+        {
+          "w": "is",
+          "s": 5.356,
+          "e": 5.51
+        },
+        {
+          "w": "Beaver",
+          "s": 5.51,
+          "e": 5.97
+        },
+        {
+          "w": "Dam",
+          "s": 5.97,
+          "e": 6.2
+        },
+        {
+          "w": "on",
+          "s": 6.2,
+          "e": 6.353
+        },
+        {
+          "w": "the",
+          "s": 6.353,
+          "e": 6.583
+        },
+        {
+          "w": "White",
+          "s": 6.583,
+          "e": 6.966
+        },
+        {
+          "w": "River",
+          "s": 6.966,
+          "e": 7.349
+        },
+        {
+          "w": "in",
+          "s": 7.349,
+          "e": 7.502
+        },
+        {
+          "w": "northwest",
+          "s": 7.502,
+          "e": 8.192
+        },
+        {
+          "w": "Arkansas.",
+          "s": 8.192,
+          "e": 8.882
+        }
+      ]
+    },
+    {
+      "text": "Lakes like this catch flood runoff, then let it out slowly when the river below can take it.",
+      "start": 9.102,
+      "end": 14.333,
+      "words": [
+        {
+          "w": "Lakes",
+          "s": 9.102,
+          "e": 9.451
+        },
+        {
+          "w": "like",
+          "s": 9.451,
+          "e": 9.73
+        },
+        {
+          "w": "this",
+          "s": 9.73,
+          "e": 10.009
+        },
+        {
+          "w": "catch",
+          "s": 10.009,
+          "e": 10.357
+        },
+        {
+          "w": "flood",
+          "s": 10.357,
+          "e": 10.706
+        },
+        {
+          "w": "runoff,",
+          "s": 10.706,
+          "e": 11.194
+        },
+        {
+          "w": "then",
+          "s": 11.194,
+          "e": 11.473
+        },
+        {
+          "w": "let",
+          "s": 11.473,
+          "e": 11.682
+        },
+        {
+          "w": "it",
+          "s": 11.682,
+          "e": 11.822
+        },
+        {
+          "w": "out",
+          "s": 11.822,
+          "e": 12.031
+        },
+        {
+          "w": "slowly",
+          "s": 12.031,
+          "e": 12.45
+        },
+        {
+          "w": "when",
+          "s": 12.45,
+          "e": 12.729
+        },
+        {
+          "w": "the",
+          "s": 12.729,
+          "e": 12.938
+        },
+        {
+          "w": "river",
+          "s": 12.938,
+          "e": 13.287
+        },
+        {
+          "w": "below",
+          "s": 13.287,
+          "e": 13.635
+        },
+        {
+          "w": "can",
+          "s": 13.635,
+          "e": 13.844
+        },
+        {
+          "w": "take",
+          "s": 13.844,
+          "e": 14.123
+        },
+        {
+          "w": "it.",
+          "s": 14.123,
+          "e": 14.333
+        }
+      ]
+    },
+    {
+      "text": "Without the lake, all that water would roll downriver at one time.",
+      "start": 14.553,
+      "end": 18.57,
+      "words": [
+        {
+          "w": "Without",
+          "s": 14.553,
+          "e": 15.064
+        },
+        {
+          "w": "the",
+          "s": 15.064,
+          "e": 15.283
+        },
+        {
+          "w": "lake,",
+          "s": 15.283,
+          "e": 15.648
+        },
+        {
+          "w": "all",
+          "s": 15.648,
+          "e": 15.868
+        },
+        {
+          "w": "that",
+          "s": 15.868,
+          "e": 16.16
+        },
+        {
+          "w": "water",
+          "s": 16.16,
+          "e": 16.525
+        },
+        {
+          "w": "would",
+          "s": 16.525,
+          "e": 16.89
+        },
+        {
+          "w": "roll",
+          "s": 16.89,
+          "e": 17.183
+        },
+        {
+          "w": "downriver",
+          "s": 17.183,
+          "e": 17.84
+        },
+        {
+          "w": "at",
+          "s": 17.84,
+          "e": 17.986
+        },
+        {
+          "w": "one",
+          "s": 17.986,
+          "e": 18.205
+        },
+        {
+          "w": "time.",
+          "s": 18.205,
+          "e": 18.57
+        }
+      ]
+    },
+    {
+      "text": "The Corps warned landowners downstream to plan for high water.",
+      "start": 18.79,
+      "end": 22.67,
+      "words": [
+        {
+          "w": "The",
+          "s": 18.79,
+          "e": 19.01
+        },
+        {
+          "w": "Corps",
+          "s": 19.01,
+          "e": 19.376
+        },
+        {
+          "w": "warned",
+          "s": 19.376,
+          "e": 19.815
+        },
+        {
+          "w": "landowners",
+          "s": 19.815,
+          "e": 20.547
+        },
+        {
+          "w": "downstream",
+          "s": 20.547,
+          "e": 21.279
+        },
+        {
+          "w": "to",
+          "s": 21.279,
+          "e": 21.426
+        },
+        {
+          "w": "plan",
+          "s": 21.426,
+          "e": 21.718
+        },
+        {
+          "w": "for",
+          "s": 21.718,
+          "e": 21.938
+        },
+        {
+          "w": "high",
+          "s": 21.938,
+          "e": 22.231
+        },
+        {
+          "w": "water.",
+          "s": 22.231,
+          "e": 22.67
+        }
+      ]
+    },
+    {
+      "text": "Beaver Dam released about seventy-five hundred cubic feet of water a second.",
+      "start": 22.89,
+      "end": 27.744,
+      "words": [
+        {
+          "w": "Beaver",
+          "s": 22.89,
+          "e": 23.331
+        },
+        {
+          "w": "Dam",
+          "s": 23.331,
+          "e": 23.552
+        },
+        {
+          "w": "released",
+          "s": 23.552,
+          "e": 24.14
+        },
+        {
+          "w": "about",
+          "s": 24.14,
+          "e": 24.508
+        },
+        {
+          "w": "seventy-five",
+          "s": 24.508,
+          "e": 25.391
+        },
+        {
+          "w": "hundred",
+          "s": 25.391,
+          "e": 25.905
+        },
+        {
+          "w": "cubic",
+          "s": 25.905,
+          "e": 26.273
+        },
+        {
+          "w": "feet",
+          "s": 26.273,
+          "e": 26.567
+        },
+        {
+          "w": "of",
+          "s": 26.567,
+          "e": 26.714
+        },
+        {
+          "w": "water",
+          "s": 26.714,
+          "e": 27.082
+        },
+        {
+          "w": "a",
+          "s": 27.082,
+          "e": 27.229
+        },
+        {
+          "w": "second.",
+          "s": 27.229,
+          "e": 27.744
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 27.97
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.023
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.8
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261204-09/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261204-09-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261204-09/ccf-20261204-09.mp4"
 }

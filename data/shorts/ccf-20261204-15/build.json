@@ -1,7 +1,551 @@
 {
   "short_id": "ccf-20261204-15",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-04T13:45:32Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 237 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"3cdfa9ed7e94a05c9462f4f3f6debd7b\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T22:29:10Z",
+  "duration": 33.207,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "Whole neighborhoods of Baton Rouge sat under brown floodwater.",
+      "start": 0.05,
+      "end": 3.848,
+      "words": [
+        {
+          "w": "Whole",
+          "s": 0.05,
+          "e": 0.402
+        },
+        {
+          "w": "neighborhoods",
+          "s": 0.402,
+          "e": 1.316
+        },
+        {
+          "w": "of",
+          "s": 1.316,
+          "e": 1.457
+        },
+        {
+          "w": "Baton",
+          "s": 1.457,
+          "e": 1.808
+        },
+        {
+          "w": "Rouge",
+          "s": 1.808,
+          "e": 2.16
+        },
+        {
+          "w": "sat",
+          "s": 2.16,
+          "e": 2.371
+        },
+        {
+          "w": "under",
+          "s": 2.371,
+          "e": 2.723
+        },
+        {
+          "w": "brown",
+          "s": 2.723,
+          "e": 3.074
+        },
+        {
+          "w": "floodwater.",
+          "s": 3.074,
+          "e": 3.848
+        }
+      ]
+    },
+    {
+      "text": "In August twenty sixteen, the Louisiana National Guard flew over the flooding by helicopter.",
+      "start": 4.068,
+      "end": 9.999,
+      "words": [
+        {
+          "w": "In",
+          "s": 4.068,
+          "e": 4.218
+        },
+        {
+          "w": "August",
+          "s": 4.218,
+          "e": 4.669
+        },
+        {
+          "w": "twenty",
+          "s": 4.669,
+          "e": 5.119
+        },
+        {
+          "w": "sixteen,",
+          "s": 5.119,
+          "e": 5.72
+        },
+        {
+          "w": "the",
+          "s": 5.72,
+          "e": 5.945
+        },
+        {
+          "w": "Louisiana",
+          "s": 5.945,
+          "e": 6.621
+        },
+        {
+          "w": "National",
+          "s": 6.621,
+          "e": 7.221
+        },
+        {
+          "w": "Guard",
+          "s": 7.221,
+          "e": 7.597
+        },
+        {
+          "w": "flew",
+          "s": 7.597,
+          "e": 7.897
+        },
+        {
+          "w": "over",
+          "s": 7.897,
+          "e": 8.197
+        },
+        {
+          "w": "the",
+          "s": 8.197,
+          "e": 8.422
+        },
+        {
+          "w": "flooding",
+          "s": 8.422,
+          "e": 9.023
+        },
+        {
+          "w": "by",
+          "s": 9.023,
+          "e": 9.173
+        },
+        {
+          "w": "helicopter.",
+          "s": 9.173,
+          "e": 9.999
+        }
+      ]
+    },
+    {
+      "text": "On the ground, Guard trucks carried families and children out.",
+      "start": 10.219,
+      "end": 13.701,
+      "words": [
+        {
+          "w": "On",
+          "s": 10.219,
+          "e": 10.35
+        },
+        {
+          "w": "the",
+          "s": 10.35,
+          "e": 10.547
+        },
+        {
+          "w": "ground,",
+          "s": 10.547,
+          "e": 11.007
+        },
+        {
+          "w": "Guard",
+          "s": 11.007,
+          "e": 11.336
+        },
+        {
+          "w": "trucks",
+          "s": 11.336,
+          "e": 11.73
+        },
+        {
+          "w": "carried",
+          "s": 11.73,
+          "e": 12.19
+        },
+        {
+          "w": "families",
+          "s": 12.19,
+          "e": 12.716
+        },
+        {
+          "w": "and",
+          "s": 12.716,
+          "e": 12.913
+        },
+        {
+          "w": "children",
+          "s": 12.913,
+          "e": 13.439
+        },
+        {
+          "w": "out.",
+          "s": 13.439,
+          "e": 13.701
+        }
+      ]
+    },
+    {
+      "text": "These trucks ride high on big tires, so they can drive through water that would stall a car.",
+      "start": 13.921,
+      "end": 19.571,
+      "words": [
+        {
+          "w": "These",
+          "s": 13.921,
+          "e": 14.293
+        },
+        {
+          "w": "trucks",
+          "s": 14.293,
+          "e": 14.739
+        },
+        {
+          "w": "ride",
+          "s": 14.739,
+          "e": 15.036
+        },
+        {
+          "w": "high",
+          "s": 15.036,
+          "e": 15.334
+        },
+        {
+          "w": "on",
+          "s": 15.334,
+          "e": 15.482
+        },
+        {
+          "w": "big",
+          "s": 15.482,
+          "e": 15.705
+        },
+        {
+          "w": "tires,",
+          "s": 15.705,
+          "e": 16.151
+        },
+        {
+          "w": "so",
+          "s": 16.151,
+          "e": 16.3
+        },
+        {
+          "w": "they",
+          "s": 16.3,
+          "e": 16.597
+        },
+        {
+          "w": "can",
+          "s": 16.597,
+          "e": 16.82
+        },
+        {
+          "w": "drive",
+          "s": 16.82,
+          "e": 17.192
+        },
+        {
+          "w": "through",
+          "s": 17.192,
+          "e": 17.712
+        },
+        {
+          "w": "water",
+          "s": 17.712,
+          "e": 18.084
+        },
+        {
+          "w": "that",
+          "s": 18.084,
+          "e": 18.381
+        },
+        {
+          "w": "would",
+          "s": 18.381,
+          "e": 18.753
+        },
+        {
+          "w": "stall",
+          "s": 18.753,
+          "e": 19.125
+        },
+        {
+          "w": "a",
+          "s": 19.125,
+          "e": 19.273
+        },
+        {
+          "w": "car.",
+          "s": 19.273,
+          "e": 19.571
+        }
+      ]
+    },
+    {
+      "text": "Black Hawks brought in more people, and their dogs.",
+      "start": 19.791,
+      "end": 22.695,
+      "words": [
+        {
+          "w": "Black",
+          "s": 19.791,
+          "e": 20.128
+        },
+        {
+          "w": "Hawks",
+          "s": 20.128,
+          "e": 20.466
+        },
+        {
+          "w": "brought",
+          "s": 20.466,
+          "e": 20.939
+        },
+        {
+          "w": "in",
+          "s": 20.939,
+          "e": 21.074
+        },
+        {
+          "w": "more",
+          "s": 21.074,
+          "e": 21.344
+        },
+        {
+          "w": "people,",
+          "s": 21.344,
+          "e": 21.817
+        },
+        {
+          "w": "and",
+          "s": 21.817,
+          "e": 22.019
+        },
+        {
+          "w": "their",
+          "s": 22.019,
+          "e": 22.357
+        },
+        {
+          "w": "dogs.",
+          "s": 22.357,
+          "e": 22.695
+        }
+      ]
+    },
+    {
+      "text": "They landed beside a film studio that had become a shelter.",
+      "start": 22.915,
+      "end": 26.431,
+      "words": [
+        {
+          "w": "They",
+          "s": 22.915,
+          "e": 23.191
+        },
+        {
+          "w": "landed",
+          "s": 23.191,
+          "e": 23.604
+        },
+        {
+          "w": "beside",
+          "s": 23.604,
+          "e": 24.018
+        },
+        {
+          "w": "a",
+          "s": 24.018,
+          "e": 24.156
+        },
+        {
+          "w": "film",
+          "s": 24.156,
+          "e": 24.431
+        },
+        {
+          "w": "studio",
+          "s": 24.431,
+          "e": 24.845
+        },
+        {
+          "w": "that",
+          "s": 24.845,
+          "e": 25.121
+        },
+        {
+          "w": "had",
+          "s": 25.121,
+          "e": 25.328
+        },
+        {
+          "w": "become",
+          "s": 25.328,
+          "e": 25.741
+        },
+        {
+          "w": "a",
+          "s": 25.741,
+          "e": 25.879
+        },
+        {
+          "w": "shelter.",
+          "s": 25.879,
+          "e": 26.431
+        }
+      ]
+    },
+    {
+      "text": "The Guard carried the evacuees by truck and Black Hawk to the Celtic Studios shelter in Baton Rouge.",
+      "start": 26.651,
+      "end": 33.007,
+      "words": [
+        {
+          "w": "The",
+          "s": 26.651,
+          "e": 26.88
+        },
+        {
+          "w": "Guard",
+          "s": 26.88,
+          "e": 27.263
+        },
+        {
+          "w": "carried",
+          "s": 27.263,
+          "e": 27.799
+        },
+        {
+          "w": "the",
+          "s": 27.799,
+          "e": 28.029
+        },
+        {
+          "w": "evacuees",
+          "s": 28.029,
+          "e": 28.642
+        },
+        {
+          "w": "by",
+          "s": 28.642,
+          "e": 28.795
+        },
+        {
+          "w": "truck",
+          "s": 28.795,
+          "e": 29.178
+        },
+        {
+          "w": "and",
+          "s": 29.178,
+          "e": 29.408
+        },
+        {
+          "w": "Black",
+          "s": 29.408,
+          "e": 29.791
+        },
+        {
+          "w": "Hawk",
+          "s": 29.791,
+          "e": 30.097
+        },
+        {
+          "w": "to",
+          "s": 30.097,
+          "e": 30.25
+        },
+        {
+          "w": "the",
+          "s": 30.25,
+          "e": 30.48
+        },
+        {
+          "w": "Celtic",
+          "s": 30.48,
+          "e": 30.94
+        },
+        {
+          "w": "Studios",
+          "s": 30.94,
+          "e": 31.476
+        },
+        {
+          "w": "shelter",
+          "s": 31.476,
+          "e": 32.012
+        },
+        {
+          "w": "in",
+          "s": 32.012,
+          "e": 32.165
+        },
+        {
+          "w": "Baton",
+          "s": 32.165,
+          "e": 32.548
+        },
+        {
+          "w": "Rouge.",
+          "s": 32.548,
+          "e": 33.007
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 33.2
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.007
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.19
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.8
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261204-15/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261204-15-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261204-15/ccf-20261204-15.mp4"
 }

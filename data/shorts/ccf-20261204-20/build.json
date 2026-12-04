@@ -1,7 +1,427 @@
 {
   "short_id": "ccf-20261204-20",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-04T20:54:36Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 155 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"2b847848b508921d1641aab883b31533\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T22:33:30Z",
+  "duration": 22.226,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "A windsurfer was stranded on the rocks, with surf all around her.",
+      "start": 0.05,
+      "end": 3.95,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.192
+        },
+        {
+          "w": "windsurfer",
+          "s": 0.192,
+          "e": 0.901
+        },
+        {
+          "w": "was",
+          "s": 0.901,
+          "e": 1.114
+        },
+        {
+          "w": "stranded",
+          "s": 1.114,
+          "e": 1.681
+        },
+        {
+          "w": "on",
+          "s": 1.681,
+          "e": 1.823
+        },
+        {
+          "w": "the",
+          "s": 1.823,
+          "e": 2.035
+        },
+        {
+          "w": "rocks,",
+          "s": 2.035,
+          "e": 2.461
+        },
+        {
+          "w": "with",
+          "s": 2.461,
+          "e": 2.744
+        },
+        {
+          "w": "surf",
+          "s": 2.744,
+          "e": 3.028
+        },
+        {
+          "w": "all",
+          "s": 3.028,
+          "e": 3.241
+        },
+        {
+          "w": "around",
+          "s": 3.241,
+          "e": 3.666
+        },
+        {
+          "w": "her.",
+          "s": 3.666,
+          "e": 3.95
+        }
+      ]
+    },
+    {
+      "text": "The Coast Guard brought a forty five foot boat in close.",
+      "start": 4.17,
+      "end": 7.457,
+      "words": [
+        {
+          "w": "The",
+          "s": 4.17,
+          "e": 4.38
+        },
+        {
+          "w": "Coast",
+          "s": 4.38,
+          "e": 4.729
+        },
+        {
+          "w": "Guard",
+          "s": 4.729,
+          "e": 5.079
+        },
+        {
+          "w": "brought",
+          "s": 5.079,
+          "e": 5.569
+        },
+        {
+          "w": "a",
+          "s": 5.569,
+          "e": 5.708
+        },
+        {
+          "w": "forty",
+          "s": 5.708,
+          "e": 6.058
+        },
+        {
+          "w": "five",
+          "s": 6.058,
+          "e": 6.338
+        },
+        {
+          "w": "foot",
+          "s": 6.338,
+          "e": 6.617
+        },
+        {
+          "w": "boat",
+          "s": 6.617,
+          "e": 6.897
+        },
+        {
+          "w": "in",
+          "s": 6.897,
+          "e": 7.037
+        },
+        {
+          "w": "close.",
+          "s": 7.037,
+          "e": 7.457
+        }
+      ]
+    },
+    {
+      "text": "A boat in surf risks hitting the rocks, so a surface swimmer covers the last stretch.",
+      "start": 7.677,
+      "end": 12.831,
+      "words": [
+        {
+          "w": "A",
+          "s": 7.677,
+          "e": 7.82
+        },
+        {
+          "w": "boat",
+          "s": 7.82,
+          "e": 8.106
+        },
+        {
+          "w": "in",
+          "s": 8.106,
+          "e": 8.249
+        },
+        {
+          "w": "surf",
+          "s": 8.249,
+          "e": 8.536
+        },
+        {
+          "w": "risks",
+          "s": 8.536,
+          "e": 8.894
+        },
+        {
+          "w": "hitting",
+          "s": 8.894,
+          "e": 9.395
+        },
+        {
+          "w": "the",
+          "s": 9.395,
+          "e": 9.609
+        },
+        {
+          "w": "rocks,",
+          "s": 9.609,
+          "e": 10.039
+        },
+        {
+          "w": "so",
+          "s": 10.039,
+          "e": 10.182
+        },
+        {
+          "w": "a",
+          "s": 10.182,
+          "e": 10.325
+        },
+        {
+          "w": "surface",
+          "s": 10.325,
+          "e": 10.826
+        },
+        {
+          "w": "swimmer",
+          "s": 10.826,
+          "e": 11.328
+        },
+        {
+          "w": "covers",
+          "s": 11.328,
+          "e": 11.757
+        },
+        {
+          "w": "the",
+          "s": 11.757,
+          "e": 11.972
+        },
+        {
+          "w": "last",
+          "s": 11.972,
+          "e": 12.258
+        },
+        {
+          "w": "stretch.",
+          "s": 12.258,
+          "e": 12.831
+        }
+      ]
+    },
+    {
+      "text": "Petty Officer Andres Rios swam through the surf to the base of the rocks.",
+      "start": 13.051,
+      "end": 17.677,
+      "words": [
+        {
+          "w": "Petty",
+          "s": 13.051,
+          "e": 13.436
+        },
+        {
+          "w": "Officer",
+          "s": 13.436,
+          "e": 13.976
+        },
+        {
+          "w": "Andres",
+          "s": 13.976,
+          "e": 14.439
+        },
+        {
+          "w": "Rios",
+          "s": 14.439,
+          "e": 14.747
+        },
+        {
+          "w": "swam",
+          "s": 14.747,
+          "e": 15.055
+        },
+        {
+          "w": "through",
+          "s": 15.055,
+          "e": 15.595
+        },
+        {
+          "w": "the",
+          "s": 15.595,
+          "e": 15.826
+        },
+        {
+          "w": "surf",
+          "s": 15.826,
+          "e": 16.135
+        },
+        {
+          "w": "to",
+          "s": 16.135,
+          "e": 16.289
+        },
+        {
+          "w": "the",
+          "s": 16.289,
+          "e": 16.52
+        },
+        {
+          "w": "base",
+          "s": 16.52,
+          "e": 16.829
+        },
+        {
+          "w": "of",
+          "s": 16.829,
+          "e": 16.983
+        },
+        {
+          "w": "the",
+          "s": 16.983,
+          "e": 17.214
+        },
+        {
+          "w": "rocks.",
+          "s": 17.214,
+          "e": 17.677
+        }
+      ]
+    },
+    {
+      "text": "Rios helped her aboard the boat so she could be taken safely to shore.",
+      "start": 17.897,
+      "end": 22.026,
+      "words": [
+        {
+          "w": "Rios",
+          "s": 17.897,
+          "e": 18.186
+        },
+        {
+          "w": "helped",
+          "s": 18.186,
+          "e": 18.621
+        },
+        {
+          "w": "her",
+          "s": 18.621,
+          "e": 18.838
+        },
+        {
+          "w": "aboard",
+          "s": 18.838,
+          "e": 19.273
+        },
+        {
+          "w": "the",
+          "s": 19.273,
+          "e": 19.49
+        },
+        {
+          "w": "boat",
+          "s": 19.49,
+          "e": 19.78
+        },
+        {
+          "w": "so",
+          "s": 19.78,
+          "e": 19.925
+        },
+        {
+          "w": "she",
+          "s": 19.925,
+          "e": 20.142
+        },
+        {
+          "w": "could",
+          "s": 20.142,
+          "e": 20.505
+        },
+        {
+          "w": "be",
+          "s": 20.505,
+          "e": 20.65
+        },
+        {
+          "w": "taken",
+          "s": 20.65,
+          "e": 21.012
+        },
+        {
+          "w": "safely",
+          "s": 21.012,
+          "e": 21.446
+        },
+        {
+          "w": "to",
+          "s": 21.446,
+          "e": 21.591
+        },
+        {
+          "w": "shore.",
+          "s": 21.591,
+          "e": 22.026
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 22.23
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.007
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261204-20/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261204-20-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261204-20/ccf-20261204-20.mp4"
 }
