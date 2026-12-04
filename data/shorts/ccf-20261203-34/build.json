@@ -1,7 +1,643 @@
 {
   "short_id": "ccf-20261203-34",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-04T01:17:44Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 281 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"a89ac24110dca821357630799c61be24\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T23:23:51Z",
+  "duration": 42.274,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "These parachutes stand between a Starliner crew and the desert floor.",
+      "start": 0.05,
+      "end": 4.135,
+      "words": [
+        {
+          "w": "These",
+          "s": 0.05,
+          "e": 0.39
+        },
+        {
+          "w": "parachutes",
+          "s": 0.39,
+          "e": 1.071
+        },
+        {
+          "w": "stand",
+          "s": 1.071,
+          "e": 1.412
+        },
+        {
+          "w": "between",
+          "s": 1.412,
+          "e": 1.888
+        },
+        {
+          "w": "a",
+          "s": 1.888,
+          "e": 2.024
+        },
+        {
+          "w": "Starliner",
+          "s": 2.024,
+          "e": 2.637
+        },
+        {
+          "w": "crew",
+          "s": 2.637,
+          "e": 2.909
+        },
+        {
+          "w": "and",
+          "s": 2.909,
+          "e": 3.114
+        },
+        {
+          "w": "the",
+          "s": 3.114,
+          "e": 3.318
+        },
+        {
+          "w": "desert",
+          "s": 3.318,
+          "e": 3.726
+        },
+        {
+          "w": "floor.",
+          "s": 3.726,
+          "e": 4.135
+        }
+      ]
+    },
+    {
+      "text": "On January ninth, 2024, NASA tested Boeing Starliner's main parachute system at the Army's Yuma Proving Ground in Arizona.",
+      "start": 4.355,
+      "end": 14.776,
+      "words": [
+        {
+          "w": "On",
+          "s": 4.355,
+          "e": 4.555
+        },
+        {
+          "w": "January",
+          "s": 4.555,
+          "e": 5.257
+        },
+        {
+          "w": "ninth,",
+          "s": 5.257,
+          "e": 5.858
+        },
+        {
+          "w": "2024,",
+          "s": 5.858,
+          "e": 6.359
+        },
+        {
+          "w": "NASA",
+          "s": 6.359,
+          "e": 6.76
+        },
+        {
+          "w": "tested",
+          "s": 6.76,
+          "e": 7.361
+        },
+        {
+          "w": "Boeing",
+          "s": 7.361,
+          "e": 7.962
+        },
+        {
+          "w": "Starliner's",
+          "s": 7.962,
+          "e": 9.064
+        },
+        {
+          "w": "main",
+          "s": 9.064,
+          "e": 9.465
+        },
+        {
+          "w": "parachute",
+          "s": 9.465,
+          "e": 10.367
+        },
+        {
+          "w": "system",
+          "s": 10.367,
+          "e": 10.968
+        },
+        {
+          "w": "at",
+          "s": 10.968,
+          "e": 11.169
+        },
+        {
+          "w": "the",
+          "s": 11.169,
+          "e": 11.469
+        },
+        {
+          "w": "Army's",
+          "s": 11.469,
+          "e": 12.071
+        },
+        {
+          "w": "Yuma",
+          "s": 12.071,
+          "e": 12.471
+        },
+        {
+          "w": "Proving",
+          "s": 12.471,
+          "e": 13.173
+        },
+        {
+          "w": "Ground",
+          "s": 13.173,
+          "e": 13.774
+        },
+        {
+          "w": "in",
+          "s": 13.774,
+          "e": 13.975
+        },
+        {
+          "w": "Arizona.",
+          "s": 13.975,
+          "e": 14.776
+        }
+      ]
+    },
+    {
+      "text": "A test vehicle dropped out of a cargo plane and fell toward the desert.",
+      "start": 14.996,
+      "end": 19.071,
+      "words": [
+        {
+          "w": "A",
+          "s": 14.996,
+          "e": 15.132
+        },
+        {
+          "w": "test",
+          "s": 15.132,
+          "e": 15.404
+        },
+        {
+          "w": "vehicle",
+          "s": 15.404,
+          "e": 15.879
+        },
+        {
+          "w": "dropped",
+          "s": 15.879,
+          "e": 16.354
+        },
+        {
+          "w": "out",
+          "s": 16.354,
+          "e": 16.558
+        },
+        {
+          "w": "of",
+          "s": 16.558,
+          "e": 16.694
+        },
+        {
+          "w": "a",
+          "s": 16.694,
+          "e": 16.83
+        },
+        {
+          "w": "cargo",
+          "s": 16.83,
+          "e": 17.169
+        },
+        {
+          "w": "plane",
+          "s": 17.169,
+          "e": 17.509
+        },
+        {
+          "w": "and",
+          "s": 17.509,
+          "e": 17.713
+        },
+        {
+          "w": "fell",
+          "s": 17.713,
+          "e": 17.984
+        },
+        {
+          "w": "toward",
+          "s": 17.984,
+          "e": 18.392
+        },
+        {
+          "w": "the",
+          "s": 18.392,
+          "e": 18.596
+        },
+        {
+          "w": "desert.",
+          "s": 18.596,
+          "e": 19.071
+        }
+      ]
+    },
+    {
+      "text": "Big parachutes open in stages, held partly closed at first, so the shock of opening does not tear them apart.",
+      "start": 19.291,
+      "end": 26.796,
+      "words": [
+        {
+          "w": "Big",
+          "s": 19.291,
+          "e": 19.541
+        },
+        {
+          "w": "parachutes",
+          "s": 19.541,
+          "e": 20.375
+        },
+        {
+          "w": "open",
+          "s": 20.375,
+          "e": 20.708
+        },
+        {
+          "w": "in",
+          "s": 20.708,
+          "e": 20.875
+        },
+        {
+          "w": "stages,",
+          "s": 20.875,
+          "e": 21.459
+        },
+        {
+          "w": "held",
+          "s": 21.459,
+          "e": 21.792
+        },
+        {
+          "w": "partly",
+          "s": 21.792,
+          "e": 22.293
+        },
+        {
+          "w": "closed",
+          "s": 22.293,
+          "e": 22.793
+        },
+        {
+          "w": "at",
+          "s": 22.793,
+          "e": 22.96
+        },
+        {
+          "w": "first,",
+          "s": 22.96,
+          "e": 23.46
+        },
+        {
+          "w": "so",
+          "s": 23.46,
+          "e": 23.627
+        },
+        {
+          "w": "the",
+          "s": 23.627,
+          "e": 23.877
+        },
+        {
+          "w": "shock",
+          "s": 23.877,
+          "e": 24.294
+        },
+        {
+          "w": "of",
+          "s": 24.294,
+          "e": 24.461
+        },
+        {
+          "w": "opening",
+          "s": 24.461,
+          "e": 25.045
+        },
+        {
+          "w": "does",
+          "s": 25.045,
+          "e": 25.378
+        },
+        {
+          "w": "not",
+          "s": 25.378,
+          "e": 25.628
+        },
+        {
+          "w": "tear",
+          "s": 25.628,
+          "e": 25.962
+        },
+        {
+          "w": "them",
+          "s": 25.962,
+          "e": 26.295
+        },
+        {
+          "w": "apart.",
+          "s": 26.295,
+          "e": 26.796
+        }
+      ]
+    },
+    {
+      "text": "Then the main canopies bloomed open, red and white.",
+      "start": 27.016,
+      "end": 30.165,
+      "words": [
+        {
+          "w": "Then",
+          "s": 27.016,
+          "e": 27.309
+        },
+        {
+          "w": "the",
+          "s": 27.309,
+          "e": 27.528
+        },
+        {
+          "w": "main",
+          "s": 27.528,
+          "e": 27.821
+        },
+        {
+          "w": "canopies",
+          "s": 27.821,
+          "e": 28.407
+        },
+        {
+          "w": "bloomed",
+          "s": 28.407,
+          "e": 28.92
+        },
+        {
+          "w": "open,",
+          "s": 28.92,
+          "e": 29.286
+        },
+        {
+          "w": "red",
+          "s": 29.286,
+          "e": 29.506
+        },
+        {
+          "w": "and",
+          "s": 29.506,
+          "e": 29.726
+        },
+        {
+          "w": "white.",
+          "s": 29.726,
+          "e": 30.165
+        }
+      ]
+    },
+    {
+      "text": "They lowered the test vehicle toward the ground.",
+      "start": 30.385,
+      "end": 32.862,
+      "words": [
+        {
+          "w": "They",
+          "s": 30.385,
+          "e": 30.627
+        },
+        {
+          "w": "lowered",
+          "s": 30.627,
+          "e": 31.05
+        },
+        {
+          "w": "the",
+          "s": 31.05,
+          "e": 31.231
+        },
+        {
+          "w": "test",
+          "s": 31.231,
+          "e": 31.473
+        },
+        {
+          "w": "vehicle",
+          "s": 31.473,
+          "e": 31.896
+        },
+        {
+          "w": "toward",
+          "s": 31.896,
+          "e": 32.258
+        },
+        {
+          "w": "the",
+          "s": 32.258,
+          "e": 32.439
+        },
+        {
+          "w": "ground.",
+          "s": 32.439,
+          "e": 32.862
+        }
+      ]
+    },
+    {
+      "text": "Yuma has supported NASA testing since the earliest days of the space program.",
+      "start": 33.082,
+      "end": 37.834,
+      "words": [
+        {
+          "w": "Yuma",
+          "s": 33.082,
+          "e": 33.374
+        },
+        {
+          "w": "has",
+          "s": 33.374,
+          "e": 33.594
+        },
+        {
+          "w": "supported",
+          "s": 33.594,
+          "e": 34.252
+        },
+        {
+          "w": "NASA",
+          "s": 34.252,
+          "e": 34.544
+        },
+        {
+          "w": "testing",
+          "s": 34.544,
+          "e": 35.056
+        },
+        {
+          "w": "since",
+          "s": 35.056,
+          "e": 35.421
+        },
+        {
+          "w": "the",
+          "s": 35.421,
+          "e": 35.641
+        },
+        {
+          "w": "earliest",
+          "s": 35.641,
+          "e": 36.225
+        },
+        {
+          "w": "days",
+          "s": 36.225,
+          "e": 36.518
+        },
+        {
+          "w": "of",
+          "s": 36.518,
+          "e": 36.664
+        },
+        {
+          "w": "the",
+          "s": 36.664,
+          "e": 36.883
+        },
+        {
+          "w": "space",
+          "s": 36.883,
+          "e": 37.249
+        },
+        {
+          "w": "program.",
+          "s": 37.249,
+          "e": 37.834
+        }
+      ]
+    },
+    {
+      "text": "The test vehicle touched down on the desert under its main parachutes.",
+      "start": 38.054,
+      "end": 42.074,
+      "words": [
+        {
+          "w": "The",
+          "s": 38.054,
+          "e": 38.258
+        },
+        {
+          "w": "test",
+          "s": 38.258,
+          "e": 38.531
+        },
+        {
+          "w": "vehicle",
+          "s": 38.531,
+          "e": 39.008
+        },
+        {
+          "w": "touched",
+          "s": 39.008,
+          "e": 39.485
+        },
+        {
+          "w": "down",
+          "s": 39.485,
+          "e": 39.757
+        },
+        {
+          "w": "on",
+          "s": 39.757,
+          "e": 39.893
+        },
+        {
+          "w": "the",
+          "s": 39.893,
+          "e": 40.098
+        },
+        {
+          "w": "desert",
+          "s": 40.098,
+          "e": 40.507
+        },
+        {
+          "w": "under",
+          "s": 40.507,
+          "e": 40.847
+        },
+        {
+          "w": "its",
+          "s": 40.847,
+          "e": 41.052
+        },
+        {
+          "w": "main",
+          "s": 41.052,
+          "e": 41.324
+        },
+        {
+          "w": "parachutes.",
+          "s": 41.324,
+          "e": 42.074
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 42.27
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.008
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.19
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-34/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-34-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-34/ccf-20261203-34.mp4"
 }

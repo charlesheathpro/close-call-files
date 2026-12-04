@@ -1,7 +1,564 @@
 {
   "short_id": "ccf-20261204-11",
-  "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-04T22:24:52Z",
-  "error": "line 6: shots are 2.7, 6.5s even after extending, but the line needs 6.5s; give that line longer or more shots"
+  "revision": 2,
+  "status": "ok",
+  "built_at": "2026-12-04T23:10:51Z",
+  "duration": 37.429,
+  "source_resolution": "3840x2160",
+  "timeline": [
+    {
+      "text": "Fire in the hole. A charge goes off right behind the sandbags.",
+      "start": 0.05,
+      "end": 4.203,
+      "words": [
+        {
+          "w": "Fire",
+          "s": 0.05,
+          "e": 0.369
+        },
+        {
+          "w": "in",
+          "s": 0.369,
+          "e": 0.529
+        },
+        {
+          "w": "the",
+          "s": 0.529,
+          "e": 0.769
+        },
+        {
+          "w": "hole.",
+          "s": 0.769,
+          "e": 1.168
+        },
+        {
+          "w": "A",
+          "s": 1.168,
+          "e": 1.328
+        },
+        {
+          "w": "charge",
+          "s": 1.328,
+          "e": 1.807
+        },
+        {
+          "w": "goes",
+          "s": 1.807,
+          "e": 2.127
+        },
+        {
+          "w": "off",
+          "s": 2.127,
+          "e": 2.366
+        },
+        {
+          "w": "right",
+          "s": 2.366,
+          "e": 2.766
+        },
+        {
+          "w": "behind",
+          "s": 2.766,
+          "e": 3.245
+        },
+        {
+          "w": "the",
+          "s": 3.245,
+          "e": 3.484
+        },
+        {
+          "w": "sandbags.",
+          "s": 3.484,
+          "e": 4.203
+        }
+      ]
+    },
+    {
+      "text": "This multinational bomb disposal team was training at an air base in Queensland, Australia.",
+      "start": 4.423,
+      "end": 10.644,
+      "words": [
+        {
+          "w": "This",
+          "s": 4.423,
+          "e": 4.742
+        },
+        {
+          "w": "multinational",
+          "s": 4.742,
+          "e": 5.779
+        },
+        {
+          "w": "bomb",
+          "s": 5.779,
+          "e": 6.098
+        },
+        {
+          "w": "disposal",
+          "s": 6.098,
+          "e": 6.736
+        },
+        {
+          "w": "team",
+          "s": 6.736,
+          "e": 7.055
+        },
+        {
+          "w": "was",
+          "s": 7.055,
+          "e": 7.294
+        },
+        {
+          "w": "training",
+          "s": 7.294,
+          "e": 7.932
+        },
+        {
+          "w": "at",
+          "s": 7.932,
+          "e": 8.092
+        },
+        {
+          "w": "an",
+          "s": 8.092,
+          "e": 8.251
+        },
+        {
+          "w": "air",
+          "s": 8.251,
+          "e": 8.49
+        },
+        {
+          "w": "base",
+          "s": 8.49,
+          "e": 8.809
+        },
+        {
+          "w": "in",
+          "s": 8.809,
+          "e": 8.969
+        },
+        {
+          "w": "Queensland,",
+          "s": 8.969,
+          "e": 9.846
+        },
+        {
+          "w": "Australia.",
+          "s": 9.846,
+          "e": 10.644
+        }
+      ]
+    },
+    {
+      "text": "Their next job was Operation Render Safe, cutting the risk from leftover explosives of war across the Solomon Islands.",
+      "start": 10.864,
+      "end": 18.805,
+      "words": [
+        {
+          "w": "Their",
+          "s": 10.864,
+          "e": 11.261
+        },
+        {
+          "w": "next",
+          "s": 11.261,
+          "e": 11.578
+        },
+        {
+          "w": "job",
+          "s": 11.578,
+          "e": 11.817
+        },
+        {
+          "w": "was",
+          "s": 11.817,
+          "e": 12.055
+        },
+        {
+          "w": "Operation",
+          "s": 12.055,
+          "e": 12.77
+        },
+        {
+          "w": "Render",
+          "s": 12.77,
+          "e": 13.246
+        },
+        {
+          "w": "Safe,",
+          "s": 13.246,
+          "e": 13.643
+        },
+        {
+          "w": "cutting",
+          "s": 13.643,
+          "e": 14.199
+        },
+        {
+          "w": "the",
+          "s": 14.199,
+          "e": 14.437
+        },
+        {
+          "w": "risk",
+          "s": 14.437,
+          "e": 14.755
+        },
+        {
+          "w": "from",
+          "s": 14.755,
+          "e": 15.073
+        },
+        {
+          "w": "leftover",
+          "s": 15.073,
+          "e": 15.708
+        },
+        {
+          "w": "explosives",
+          "s": 15.708,
+          "e": 16.502
+        },
+        {
+          "w": "of",
+          "s": 16.502,
+          "e": 16.661
+        },
+        {
+          "w": "war",
+          "s": 16.661,
+          "e": 16.899
+        },
+        {
+          "w": "across",
+          "s": 16.899,
+          "e": 17.376
+        },
+        {
+          "w": "the",
+          "s": 17.376,
+          "e": 17.614
+        },
+        {
+          "w": "Solomon",
+          "s": 17.614,
+          "e": 18.17
+        },
+        {
+          "w": "Islands.",
+          "s": 18.17,
+          "e": 18.805
+        }
+      ]
+    },
+    {
+      "text": "Old munitions can sit in the ground for decades and still go off, so teams often destroy them where they lie with a charge of their own.",
+      "start": 19.025,
+      "end": 27.516,
+      "words": [
+        {
+          "w": "Old",
+          "s": 19.025,
+          "e": 19.255
+        },
+        {
+          "w": "munitions",
+          "s": 19.255,
+          "e": 19.943
+        },
+        {
+          "w": "can",
+          "s": 19.943,
+          "e": 20.173
+        },
+        {
+          "w": "sit",
+          "s": 20.173,
+          "e": 20.402
+        },
+        {
+          "w": "in",
+          "s": 20.402,
+          "e": 20.555
+        },
+        {
+          "w": "the",
+          "s": 20.555,
+          "e": 20.784
+        },
+        {
+          "w": "ground",
+          "s": 20.784,
+          "e": 21.243
+        },
+        {
+          "w": "for",
+          "s": 21.243,
+          "e": 21.473
+        },
+        {
+          "w": "decades",
+          "s": 21.473,
+          "e": 22.008
+        },
+        {
+          "w": "and",
+          "s": 22.008,
+          "e": 22.238
+        },
+        {
+          "w": "still",
+          "s": 22.238,
+          "e": 22.62
+        },
+        {
+          "w": "go",
+          "s": 22.62,
+          "e": 22.773
+        },
+        {
+          "w": "off,",
+          "s": 22.773,
+          "e": 23.079
+        },
+        {
+          "w": "so",
+          "s": 23.079,
+          "e": 23.232
+        },
+        {
+          "w": "teams",
+          "s": 23.232,
+          "e": 23.615
+        },
+        {
+          "w": "often",
+          "s": 23.615,
+          "e": 23.997
+        },
+        {
+          "w": "destroy",
+          "s": 23.997,
+          "e": 24.533
+        },
+        {
+          "w": "them",
+          "s": 24.533,
+          "e": 24.839
+        },
+        {
+          "w": "where",
+          "s": 24.839,
+          "e": 25.221
+        },
+        {
+          "w": "they",
+          "s": 25.221,
+          "e": 25.527
+        },
+        {
+          "w": "lie",
+          "s": 25.527,
+          "e": 25.757
+        },
+        {
+          "w": "with",
+          "s": 25.757,
+          "e": 26.063
+        },
+        {
+          "w": "a",
+          "s": 26.063,
+          "e": 26.215
+        },
+        {
+          "w": "charge",
+          "s": 26.215,
+          "e": 26.674
+        },
+        {
+          "w": "of",
+          "s": 26.674,
+          "e": 26.827
+        },
+        {
+          "w": "their",
+          "s": 26.827,
+          "e": 27.21
+        },
+        {
+          "w": "own.",
+          "s": 27.21,
+          "e": 27.516
+        }
+      ]
+    },
+    {
+      "text": "One after another, the practice charges went off.",
+      "start": 27.736,
+      "end": 30.71,
+      "words": [
+        {
+          "w": "One",
+          "s": 27.736,
+          "e": 27.948
+        },
+        {
+          "w": "after",
+          "s": 27.948,
+          "e": 28.302
+        },
+        {
+          "w": "another,",
+          "s": 28.302,
+          "e": 28.869
+        },
+        {
+          "w": "the",
+          "s": 28.869,
+          "e": 29.081
+        },
+        {
+          "w": "practice",
+          "s": 29.081,
+          "e": 29.648
+        },
+        {
+          "w": "charges",
+          "s": 29.648,
+          "e": 30.144
+        },
+        {
+          "w": "went",
+          "s": 30.144,
+          "e": 30.427
+        },
+        {
+          "w": "off.",
+          "s": 30.427,
+          "e": 30.71
+        }
+      ]
+    },
+    {
+      "text": "The team trained at Amberley before taking part in Operation Render Safe 2024.",
+      "start": 30.93,
+      "end": 37.229,
+      "words": [
+        {
+          "w": "The",
+          "s": 30.93,
+          "e": 31.217
+        },
+        {
+          "w": "team",
+          "s": 31.217,
+          "e": 31.598
+        },
+        {
+          "w": "trained",
+          "s": 31.598,
+          "e": 32.266
+        },
+        {
+          "w": "at",
+          "s": 32.266,
+          "e": 32.457
+        },
+        {
+          "w": "Amberley",
+          "s": 32.457,
+          "e": 33.221
+        },
+        {
+          "w": "before",
+          "s": 33.221,
+          "e": 33.793
+        },
+        {
+          "w": "taking",
+          "s": 33.793,
+          "e": 34.366
+        },
+        {
+          "w": "part",
+          "s": 34.366,
+          "e": 34.747
+        },
+        {
+          "w": "in",
+          "s": 34.747,
+          "e": 34.938
+        },
+        {
+          "w": "Operation",
+          "s": 34.938,
+          "e": 35.797
+        },
+        {
+          "w": "Render",
+          "s": 35.797,
+          "e": 36.37
+        },
+        {
+          "w": "Safe",
+          "s": 36.37,
+          "e": 36.751
+        },
+        {
+          "w": "2024.",
+          "s": 36.751,
+          "e": 37.229
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 37.43
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.004
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261204-11/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261204-11-r2.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261204-11/ccf-20261204-11.mp4"
 }

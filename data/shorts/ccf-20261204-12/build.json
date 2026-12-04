@@ -1,7 +1,594 @@
 {
   "short_id": "ccf-20261204-12",
-  "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-04T22:25:02Z",
-  "error": "line 2: shots are 2.3, 1.9, 3.0, 3.2s even after extending, but the line needs 8.8s; give that line longer or more shots"
+  "revision": 2,
+  "status": "ok",
+  "built_at": "2026-12-04T23:12:12Z",
+  "duration": 39.093,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Three fireballs, one after another, from a single pile of old explosives.",
+      "start": 0.05,
+      "end": 4.884,
+      "words": [
+        {
+          "w": "Three",
+          "s": 0.05,
+          "e": 0.434
+        },
+        {
+          "w": "fireballs,",
+          "s": 0.434,
+          "e": 1.201
+        },
+        {
+          "w": "one",
+          "s": 1.201,
+          "e": 1.431
+        },
+        {
+          "w": "after",
+          "s": 1.431,
+          "e": 1.815
+        },
+        {
+          "w": "another,",
+          "s": 1.815,
+          "e": 2.429
+        },
+        {
+          "w": "from",
+          "s": 2.429,
+          "e": 2.736
+        },
+        {
+          "w": "a",
+          "s": 2.736,
+          "e": 2.889
+        },
+        {
+          "w": "single",
+          "s": 2.889,
+          "e": 3.349
+        },
+        {
+          "w": "pile",
+          "s": 3.349,
+          "e": 3.656
+        },
+        {
+          "w": "of",
+          "s": 3.656,
+          "e": 3.81
+        },
+        {
+          "w": "old",
+          "s": 3.81,
+          "e": 4.04
+        },
+        {
+          "w": "explosives.",
+          "s": 4.04,
+          "e": 4.884
+        }
+      ]
+    },
+    {
+      "text": "This Air Force bomb disposal team from the 366th Civil Engineer Squadron drove out to Gowen Field in Idaho.",
+      "start": 5.104,
+      "end": 13.696,
+      "words": [
+        {
+          "w": "This",
+          "s": 5.104,
+          "e": 5.49
+        },
+        {
+          "w": "Air",
+          "s": 5.49,
+          "e": 5.78
+        },
+        {
+          "w": "Force",
+          "s": 5.78,
+          "e": 6.263
+        },
+        {
+          "w": "bomb",
+          "s": 6.263,
+          "e": 6.649
+        },
+        {
+          "w": "disposal",
+          "s": 6.649,
+          "e": 7.421
+        },
+        {
+          "w": "team",
+          "s": 7.421,
+          "e": 7.807
+        },
+        {
+          "w": "from",
+          "s": 7.807,
+          "e": 8.193
+        },
+        {
+          "w": "the",
+          "s": 8.193,
+          "e": 8.483
+        },
+        {
+          "w": "366th",
+          "s": 8.483,
+          "e": 8.966
+        },
+        {
+          "w": "Civil",
+          "s": 8.966,
+          "e": 9.448
+        },
+        {
+          "w": "Engineer",
+          "s": 9.448,
+          "e": 10.22
+        },
+        {
+          "w": "Squadron",
+          "s": 10.22,
+          "e": 10.993
+        },
+        {
+          "w": "drove",
+          "s": 10.993,
+          "e": 11.475
+        },
+        {
+          "w": "out",
+          "s": 11.475,
+          "e": 11.765
+        },
+        {
+          "w": "to",
+          "s": 11.765,
+          "e": 11.958
+        },
+        {
+          "w": "Gowen",
+          "s": 11.958,
+          "e": 12.441
+        },
+        {
+          "w": "Field",
+          "s": 12.441,
+          "e": 12.924
+        },
+        {
+          "w": "in",
+          "s": 12.924,
+          "e": 13.117
+        },
+        {
+          "w": "Idaho.",
+          "s": 13.117,
+          "e": 13.696
+        }
+      ]
+    },
+    {
+      "text": "In the crates were hand grenades, then row after row of cartridges laid out in the dirt.",
+      "start": 13.916,
+      "end": 19.318,
+      "words": [
+        {
+          "w": "In",
+          "s": 13.916,
+          "e": 14.066
+        },
+        {
+          "w": "the",
+          "s": 14.066,
+          "e": 14.291
+        },
+        {
+          "w": "crates",
+          "s": 14.291,
+          "e": 14.741
+        },
+        {
+          "w": "were",
+          "s": 14.741,
+          "e": 15.041
+        },
+        {
+          "w": "hand",
+          "s": 15.041,
+          "e": 15.341
+        },
+        {
+          "w": "grenades,",
+          "s": 15.341,
+          "e": 16.017
+        },
+        {
+          "w": "then",
+          "s": 16.017,
+          "e": 16.317
+        },
+        {
+          "w": "row",
+          "s": 16.317,
+          "e": 16.542
+        },
+        {
+          "w": "after",
+          "s": 16.542,
+          "e": 16.917
+        },
+        {
+          "w": "row",
+          "s": 16.917,
+          "e": 17.142
+        },
+        {
+          "w": "of",
+          "s": 17.142,
+          "e": 17.292
+        },
+        {
+          "w": "cartridges",
+          "s": 17.292,
+          "e": 18.043
+        },
+        {
+          "w": "laid",
+          "s": 18.043,
+          "e": 18.343
+        },
+        {
+          "w": "out",
+          "s": 18.343,
+          "e": 18.568
+        },
+        {
+          "w": "in",
+          "s": 18.568,
+          "e": 18.718
+        },
+        {
+          "w": "the",
+          "s": 18.718,
+          "e": 18.943
+        },
+        {
+          "w": "dirt.",
+          "s": 18.943,
+          "e": 19.318
+        }
+      ]
+    },
+    {
+      "text": "Munitions that are old or damaged are often destroyed this way, stacked together and set off in one controlled blast, far from anyone.",
+      "start": 19.538,
+      "end": 28.67,
+      "words": [
+        {
+          "w": "Munitions",
+          "s": 19.538,
+          "e": 20.272
+        },
+        {
+          "w": "that",
+          "s": 20.272,
+          "e": 20.598
+        },
+        {
+          "w": "are",
+          "s": 20.598,
+          "e": 20.843
+        },
+        {
+          "w": "old",
+          "s": 20.843,
+          "e": 21.087
+        },
+        {
+          "w": "or",
+          "s": 21.087,
+          "e": 21.25
+        },
+        {
+          "w": "damaged",
+          "s": 21.25,
+          "e": 21.821
+        },
+        {
+          "w": "are",
+          "s": 21.821,
+          "e": 22.066
+        },
+        {
+          "w": "often",
+          "s": 22.066,
+          "e": 22.473
+        },
+        {
+          "w": "destroyed",
+          "s": 22.473,
+          "e": 23.207
+        },
+        {
+          "w": "this",
+          "s": 23.207,
+          "e": 23.533
+        },
+        {
+          "w": "way,",
+          "s": 23.533,
+          "e": 23.859
+        },
+        {
+          "w": "stacked",
+          "s": 23.859,
+          "e": 24.43
+        },
+        {
+          "w": "together",
+          "s": 24.43,
+          "e": 25.082
+        },
+        {
+          "w": "and",
+          "s": 25.082,
+          "e": 25.327
+        },
+        {
+          "w": "set",
+          "s": 25.327,
+          "e": 25.572
+        },
+        {
+          "w": "off",
+          "s": 25.572,
+          "e": 25.816
+        },
+        {
+          "w": "in",
+          "s": 25.816,
+          "e": 25.979
+        },
+        {
+          "w": "one",
+          "s": 25.979,
+          "e": 26.224
+        },
+        {
+          "w": "controlled",
+          "s": 26.224,
+          "e": 27.039
+        },
+        {
+          "w": "blast,",
+          "s": 27.039,
+          "e": 27.528
+        },
+        {
+          "w": "far",
+          "s": 27.528,
+          "e": 27.773
+        },
+        {
+          "w": "from",
+          "s": 27.773,
+          "e": 28.099
+        },
+        {
+          "w": "anyone.",
+          "s": 28.099,
+          "e": 28.67
+        }
+      ]
+    },
+    {
+      "text": "The team ran out the firing wire and cleared the area.",
+      "start": 28.89,
+      "end": 32.144,
+      "words": [
+        {
+          "w": "The",
+          "s": 28.89,
+          "e": 29.112
+        },
+        {
+          "w": "team",
+          "s": 29.112,
+          "e": 29.408
+        },
+        {
+          "w": "ran",
+          "s": 29.408,
+          "e": 29.629
+        },
+        {
+          "w": "out",
+          "s": 29.629,
+          "e": 29.851
+        },
+        {
+          "w": "the",
+          "s": 29.851,
+          "e": 30.073
+        },
+        {
+          "w": "firing",
+          "s": 30.073,
+          "e": 30.517
+        },
+        {
+          "w": "wire",
+          "s": 30.517,
+          "e": 30.813
+        },
+        {
+          "w": "and",
+          "s": 30.813,
+          "e": 31.035
+        },
+        {
+          "w": "cleared",
+          "s": 31.035,
+          "e": 31.552
+        },
+        {
+          "w": "the",
+          "s": 31.552,
+          "e": 31.774
+        },
+        {
+          "w": "area.",
+          "s": 31.774,
+          "e": 32.144
+        }
+      ]
+    },
+    {
+      "text": "The 366th bomb disposal team set off the pile, and it went up in three huge blasts.",
+      "start": 32.364,
+      "end": 38.893,
+      "words": [
+        {
+          "w": "The",
+          "s": 32.364,
+          "e": 32.656
+        },
+        {
+          "w": "366th",
+          "s": 32.656,
+          "e": 33.143
+        },
+        {
+          "w": "bomb",
+          "s": 33.143,
+          "e": 33.533
+        },
+        {
+          "w": "disposal",
+          "s": 33.533,
+          "e": 34.313
+        },
+        {
+          "w": "team",
+          "s": 34.313,
+          "e": 34.703
+        },
+        {
+          "w": "set",
+          "s": 34.703,
+          "e": 34.995
+        },
+        {
+          "w": "off",
+          "s": 34.995,
+          "e": 35.287
+        },
+        {
+          "w": "the",
+          "s": 35.287,
+          "e": 35.58
+        },
+        {
+          "w": "pile,",
+          "s": 35.58,
+          "e": 36.067
+        },
+        {
+          "w": "and",
+          "s": 36.067,
+          "e": 36.359
+        },
+        {
+          "w": "it",
+          "s": 36.359,
+          "e": 36.554
+        },
+        {
+          "w": "went",
+          "s": 36.554,
+          "e": 36.944
+        },
+        {
+          "w": "up",
+          "s": 36.944,
+          "e": 37.139
+        },
+        {
+          "w": "in",
+          "s": 37.139,
+          "e": 37.334
+        },
+        {
+          "w": "three",
+          "s": 37.334,
+          "e": 37.821
+        },
+        {
+          "w": "huge",
+          "s": 37.821,
+          "e": 38.211
+        },
+        {
+          "w": "blasts.",
+          "s": 38.211,
+          "e": 38.893
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 39.1
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.007
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261204-12/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261204-12-r2.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261204-12/ccf-20261204-12.mp4"
 }

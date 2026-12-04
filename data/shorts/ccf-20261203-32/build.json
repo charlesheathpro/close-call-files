@@ -1,7 +1,655 @@
 {
   "short_id": "ccf-20261203-32",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T21:47:08Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 280 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"46aa70cef42f8312a32a2c0eb02fcf7b\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T23:21:18Z",
+  "duration": 40.002,
+  "source_resolution": "4032x2268",
+  "timeline": [
+    {
+      "text": "Soldiers from thirteen countries jumped out of a plane over the Great Pyramids.",
+      "start": 0.05,
+      "end": 4.93,
+      "words": [
+        {
+          "w": "Soldiers",
+          "s": 0.05,
+          "e": 0.624
+        },
+        {
+          "w": "from",
+          "s": 0.624,
+          "e": 0.911
+        },
+        {
+          "w": "thirteen",
+          "s": 0.911,
+          "e": 1.485
+        },
+        {
+          "w": "countries",
+          "s": 1.485,
+          "e": 2.131
+        },
+        {
+          "w": "jumped",
+          "s": 2.131,
+          "e": 2.562
+        },
+        {
+          "w": "out",
+          "s": 2.562,
+          "e": 2.777
+        },
+        {
+          "w": "of",
+          "s": 2.777,
+          "e": 2.92
+        },
+        {
+          "w": "a",
+          "s": 2.92,
+          "e": 3.064
+        },
+        {
+          "w": "plane",
+          "s": 3.064,
+          "e": 3.423
+        },
+        {
+          "w": "over",
+          "s": 3.423,
+          "e": 3.71
+        },
+        {
+          "w": "the",
+          "s": 3.71,
+          "e": 3.925
+        },
+        {
+          "w": "Great",
+          "s": 3.925,
+          "e": 4.284
+        },
+        {
+          "w": "Pyramids.",
+          "s": 4.284,
+          "e": 4.93
+        }
+      ]
+    },
+    {
+      "text": "September twenty twenty five, Giza, Egypt, during the exercise Bright Star.",
+      "start": 5.15,
+      "end": 10.595,
+      "words": [
+        {
+          "w": "September",
+          "s": 5.15,
+          "e": 5.904
+        },
+        {
+          "w": "twenty",
+          "s": 5.904,
+          "e": 6.406
+        },
+        {
+          "w": "twenty",
+          "s": 6.406,
+          "e": 6.909
+        },
+        {
+          "w": "five,",
+          "s": 6.909,
+          "e": 7.328
+        },
+        {
+          "w": "Giza,",
+          "s": 7.328,
+          "e": 7.747
+        },
+        {
+          "w": "Egypt,",
+          "s": 7.747,
+          "e": 8.249
+        },
+        {
+          "w": "during",
+          "s": 8.249,
+          "e": 8.752
+        },
+        {
+          "w": "the",
+          "s": 8.752,
+          "e": 9.003
+        },
+        {
+          "w": "exercise",
+          "s": 9.003,
+          "e": 9.674
+        },
+        {
+          "w": "Bright",
+          "s": 9.674,
+          "e": 10.176
+        },
+        {
+          "w": "Star.",
+          "s": 10.176,
+          "e": 10.595
+        }
+      ]
+    },
+    {
+      "text": "This camera fell with one of the U.S. Army jumpers, the city spread out below.",
+      "start": 10.815,
+      "end": 15.832,
+      "words": [
+        {
+          "w": "This",
+          "s": 10.815,
+          "e": 11.129
+        },
+        {
+          "w": "camera",
+          "s": 11.129,
+          "e": 11.599
+        },
+        {
+          "w": "fell",
+          "s": 11.599,
+          "e": 11.913
+        },
+        {
+          "w": "with",
+          "s": 11.913,
+          "e": 12.226
+        },
+        {
+          "w": "one",
+          "s": 12.226,
+          "e": 12.461
+        },
+        {
+          "w": "of",
+          "s": 12.461,
+          "e": 12.618
+        },
+        {
+          "w": "the",
+          "s": 12.618,
+          "e": 12.853
+        },
+        {
+          "w": "U.S.",
+          "s": 12.853,
+          "e": 13.167
+        },
+        {
+          "w": "Army",
+          "s": 13.167,
+          "e": 13.48
+        },
+        {
+          "w": "jumpers,",
+          "s": 13.48,
+          "e": 14.108
+        },
+        {
+          "w": "the",
+          "s": 14.108,
+          "e": 14.343
+        },
+        {
+          "w": "city",
+          "s": 14.343,
+          "e": 14.656
+        },
+        {
+          "w": "spread",
+          "s": 14.656,
+          "e": 15.127
+        },
+        {
+          "w": "out",
+          "s": 15.127,
+          "e": 15.362
+        },
+        {
+          "w": "below.",
+          "s": 15.362,
+          "e": 15.832
+        }
+      ]
+    },
+    {
+      "text": "Military free fall means falling first and opening late, so jumpers can leave the plane high and far from where they land.",
+      "start": 16.052,
+      "end": 23.851,
+      "words": [
+        {
+          "w": "Military",
+          "s": 16.052,
+          "e": 16.67
+        },
+        {
+          "w": "free",
+          "s": 16.67,
+          "e": 16.979
+        },
+        {
+          "w": "fall",
+          "s": 16.979,
+          "e": 17.288
+        },
+        {
+          "w": "means",
+          "s": 17.288,
+          "e": 17.674
+        },
+        {
+          "w": "falling",
+          "s": 17.674,
+          "e": 18.214
+        },
+        {
+          "w": "first",
+          "s": 18.214,
+          "e": 18.6
+        },
+        {
+          "w": "and",
+          "s": 18.6,
+          "e": 18.832
+        },
+        {
+          "w": "opening",
+          "s": 18.832,
+          "e": 19.372
+        },
+        {
+          "w": "late,",
+          "s": 19.372,
+          "e": 19.758
+        },
+        {
+          "w": "so",
+          "s": 19.758,
+          "e": 19.913
+        },
+        {
+          "w": "jumpers",
+          "s": 19.913,
+          "e": 20.453
+        },
+        {
+          "w": "can",
+          "s": 20.453,
+          "e": 20.685
+        },
+        {
+          "w": "leave",
+          "s": 20.685,
+          "e": 21.071
+        },
+        {
+          "w": "the",
+          "s": 21.071,
+          "e": 21.303
+        },
+        {
+          "w": "plane",
+          "s": 21.303,
+          "e": 21.689
+        },
+        {
+          "w": "high",
+          "s": 21.689,
+          "e": 21.998
+        },
+        {
+          "w": "and",
+          "s": 21.998,
+          "e": 22.229
+        },
+        {
+          "w": "far",
+          "s": 22.229,
+          "e": 22.461
+        },
+        {
+          "w": "from",
+          "s": 22.461,
+          "e": 22.77
+        },
+        {
+          "w": "where",
+          "s": 22.77,
+          "e": 23.156
+        },
+        {
+          "w": "they",
+          "s": 23.156,
+          "e": 23.465
+        },
+        {
+          "w": "land.",
+          "s": 23.465,
+          "e": 23.851
+        }
+      ]
+    },
+    {
+      "text": "Then his canopy opened.",
+      "start": 24.071,
+      "end": 25.507,
+      "words": [
+        {
+          "w": "Then",
+          "s": 24.071,
+          "e": 24.358
+        },
+        {
+          "w": "his",
+          "s": 24.358,
+          "e": 24.573
+        },
+        {
+          "w": "canopy",
+          "s": 24.573,
+          "e": 25.004
+        },
+        {
+          "w": "opened.",
+          "s": 25.004,
+          "e": 25.507
+        }
+      ]
+    },
+    {
+      "text": "Parachutes from the other nations drifted around him over the desert.",
+      "start": 25.727,
+      "end": 29.528,
+      "words": [
+        {
+          "w": "Parachutes",
+          "s": 25.727,
+          "e": 26.371
+        },
+        {
+          "w": "from",
+          "s": 26.371,
+          "e": 26.629
+        },
+        {
+          "w": "the",
+          "s": 26.629,
+          "e": 26.822
+        },
+        {
+          "w": "other",
+          "s": 26.822,
+          "e": 27.144
+        },
+        {
+          "w": "nations",
+          "s": 27.144,
+          "e": 27.595
+        },
+        {
+          "w": "drifted",
+          "s": 27.595,
+          "e": 28.046
+        },
+        {
+          "w": "around",
+          "s": 28.046,
+          "e": 28.433
+        },
+        {
+          "w": "him",
+          "s": 28.433,
+          "e": 28.626
+        },
+        {
+          "w": "over",
+          "s": 28.626,
+          "e": 28.884
+        },
+        {
+          "w": "the",
+          "s": 28.884,
+          "e": 29.077
+        },
+        {
+          "w": "desert.",
+          "s": 29.077,
+          "e": 29.528
+        }
+      ]
+    },
+    {
+      "text": "Below, the pyramids of Giza came into view.",
+      "start": 29.748,
+      "end": 32.407,
+      "words": [
+        {
+          "w": "Below,",
+          "s": 29.748,
+          "e": 30.191
+        },
+        {
+          "w": "the",
+          "s": 30.191,
+          "e": 30.413
+        },
+        {
+          "w": "pyramids",
+          "s": 30.413,
+          "e": 31.004
+        },
+        {
+          "w": "of",
+          "s": 31.004,
+          "e": 31.151
+        },
+        {
+          "w": "Giza",
+          "s": 31.151,
+          "e": 31.447
+        },
+        {
+          "w": "came",
+          "s": 31.447,
+          "e": 31.742
+        },
+        {
+          "w": "into",
+          "s": 31.742,
+          "e": 32.037
+        },
+        {
+          "w": "view.",
+          "s": 32.037,
+          "e": 32.407
+        }
+      ]
+    },
+    {
+      "text": "The jumpers steered down toward a landing zone in the sand.",
+      "start": 32.627,
+      "end": 35.921,
+      "words": [
+        {
+          "w": "The",
+          "s": 32.627,
+          "e": 32.824
+        },
+        {
+          "w": "jumpers",
+          "s": 32.824,
+          "e": 33.285
+        },
+        {
+          "w": "steered",
+          "s": 33.285,
+          "e": 33.747
+        },
+        {
+          "w": "down",
+          "s": 33.747,
+          "e": 34.01
+        },
+        {
+          "w": "toward",
+          "s": 34.01,
+          "e": 34.405
+        },
+        {
+          "w": "a",
+          "s": 34.405,
+          "e": 34.537
+        },
+        {
+          "w": "landing",
+          "s": 34.537,
+          "e": 34.998
+        },
+        {
+          "w": "zone",
+          "s": 34.998,
+          "e": 35.262
+        },
+        {
+          "w": "in",
+          "s": 35.262,
+          "e": 35.394
+        },
+        {
+          "w": "the",
+          "s": 35.394,
+          "e": 35.591
+        },
+        {
+          "w": "sand.",
+          "s": 35.591,
+          "e": 35.921
+        }
+      ]
+    },
+    {
+      "text": "They touched down in the desert, with the pyramids on the horizon.",
+      "start": 36.141,
+      "end": 39.802,
+      "words": [
+        {
+          "w": "They",
+          "s": 36.141,
+          "e": 36.407
+        },
+        {
+          "w": "touched",
+          "s": 36.407,
+          "e": 36.873
+        },
+        {
+          "w": "down",
+          "s": 36.873,
+          "e": 37.139
+        },
+        {
+          "w": "in",
+          "s": 37.139,
+          "e": 37.272
+        },
+        {
+          "w": "the",
+          "s": 37.272,
+          "e": 37.472
+        },
+        {
+          "w": "desert,",
+          "s": 37.472,
+          "e": 37.938
+        },
+        {
+          "w": "with",
+          "s": 37.938,
+          "e": 38.204
+        },
+        {
+          "w": "the",
+          "s": 38.204,
+          "e": 38.404
+        },
+        {
+          "w": "pyramids",
+          "s": 38.404,
+          "e": 38.936
+        },
+        {
+          "w": "on",
+          "s": 38.936,
+          "e": 39.069
+        },
+        {
+          "w": "the",
+          "s": 39.069,
+          "e": 39.269
+        },
+        {
+          "w": "horizon.",
+          "s": 39.269,
+          "e": 39.802
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 40.03
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.031
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-32/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-32-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-32/ccf-20261203-32.mp4"
 }

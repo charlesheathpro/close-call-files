@@ -1,7 +1,688 @@
 {
   "short_id": "ccf-20261203-30",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T21:21:50Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 290 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"5074319eee8e5bc2425356b46f4a6d8b\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T23:17:21Z",
+  "duration": 41.337,
+  "source_resolution": "1080x1920",
+  "timeline": [
+    {
+      "text": "Two Army parachutists flew down into a gorge, right under a giant steel bridge.",
+      "start": 0.05,
+      "end": 5.531,
+      "words": [
+        {
+          "w": "Two",
+          "s": 0.05,
+          "e": 0.292
+        },
+        {
+          "w": "Army",
+          "s": 0.292,
+          "e": 0.614
+        },
+        {
+          "w": "parachutists",
+          "s": 0.614,
+          "e": 1.581
+        },
+        {
+          "w": "flew",
+          "s": 1.581,
+          "e": 1.904
+        },
+        {
+          "w": "down",
+          "s": 1.904,
+          "e": 2.226
+        },
+        {
+          "w": "into",
+          "s": 2.226,
+          "e": 2.549
+        },
+        {
+          "w": "a",
+          "s": 2.549,
+          "e": 2.71
+        },
+        {
+          "w": "gorge,",
+          "s": 2.71,
+          "e": 3.193
+        },
+        {
+          "w": "right",
+          "s": 3.193,
+          "e": 3.596
+        },
+        {
+          "w": "under",
+          "s": 3.596,
+          "e": 3.999
+        },
+        {
+          "w": "a",
+          "s": 3.999,
+          "e": 4.161
+        },
+        {
+          "w": "giant",
+          "s": 4.161,
+          "e": 4.564
+        },
+        {
+          "w": "steel",
+          "s": 4.564,
+          "e": 4.967
+        },
+        {
+          "w": "bridge.",
+          "s": 4.967,
+          "e": 5.531
+        }
+      ]
+    },
+    {
+      "text": "October twenty twenty four. The Golden Knights, at Bridge Day in Fayetteville, West Virginia.",
+      "start": 5.751,
+      "end": 11.796,
+      "words": [
+        {
+          "w": "October",
+          "s": 5.751,
+          "e": 6.28
+        },
+        {
+          "w": "twenty",
+          "s": 6.28,
+          "e": 6.733
+        },
+        {
+          "w": "twenty",
+          "s": 6.733,
+          "e": 7.187
+        },
+        {
+          "w": "four.",
+          "s": 7.187,
+          "e": 7.564
+        },
+        {
+          "w": "The",
+          "s": 7.564,
+          "e": 7.791
+        },
+        {
+          "w": "Golden",
+          "s": 7.791,
+          "e": 8.244
+        },
+        {
+          "w": "Knights,",
+          "s": 8.244,
+          "e": 8.849
+        },
+        {
+          "w": "at",
+          "s": 8.849,
+          "e": 9.0
+        },
+        {
+          "w": "Bridge",
+          "s": 9.0,
+          "e": 9.453
+        },
+        {
+          "w": "Day",
+          "s": 9.453,
+          "e": 9.68
+        },
+        {
+          "w": "in",
+          "s": 9.68,
+          "e": 9.831
+        },
+        {
+          "w": "Fayetteville,",
+          "s": 9.831,
+          "e": 10.813
+        },
+        {
+          "w": "West",
+          "s": 10.813,
+          "e": 11.116
+        },
+        {
+          "w": "Virginia.",
+          "s": 11.116,
+          "e": 11.796
+        }
+      ]
+    },
+    {
+      "text": "One jumper filmed it as he flew with a teammate in an advanced parachute maneuver.",
+      "start": 12.016,
+      "end": 16.976,
+      "words": [
+        {
+          "w": "One",
+          "s": 12.016,
+          "e": 12.231
+        },
+        {
+          "w": "jumper",
+          "s": 12.231,
+          "e": 12.663
+        },
+        {
+          "w": "filmed",
+          "s": 12.663,
+          "e": 13.094
+        },
+        {
+          "w": "it",
+          "s": 13.094,
+          "e": 13.238
+        },
+        {
+          "w": "as",
+          "s": 13.238,
+          "e": 13.382
+        },
+        {
+          "w": "he",
+          "s": 13.382,
+          "e": 13.525
+        },
+        {
+          "w": "flew",
+          "s": 13.525,
+          "e": 13.813
+        },
+        {
+          "w": "with",
+          "s": 13.813,
+          "e": 14.1
+        },
+        {
+          "w": "a",
+          "s": 14.1,
+          "e": 14.244
+        },
+        {
+          "w": "teammate",
+          "s": 14.244,
+          "e": 14.819
+        },
+        {
+          "w": "in",
+          "s": 14.819,
+          "e": 14.963
+        },
+        {
+          "w": "an",
+          "s": 14.963,
+          "e": 15.107
+        },
+        {
+          "w": "advanced",
+          "s": 15.107,
+          "e": 15.682
+        },
+        {
+          "w": "parachute",
+          "s": 15.682,
+          "e": 16.329
+        },
+        {
+          "w": "maneuver.",
+          "s": 16.329,
+          "e": 16.976
+        }
+      ]
+    },
+    {
+      "text": "Below them, the New River Gorge, with the bridge stretched across it.",
+      "start": 17.196,
+      "end": 21.071,
+      "words": [
+        {
+          "w": "Below",
+          "s": 17.196,
+          "e": 17.53
+        },
+        {
+          "w": "them,",
+          "s": 17.53,
+          "e": 17.864
+        },
+        {
+          "w": "the",
+          "s": 17.864,
+          "e": 18.064
+        },
+        {
+          "w": "New",
+          "s": 18.064,
+          "e": 18.265
+        },
+        {
+          "w": "River",
+          "s": 18.265,
+          "e": 18.599
+        },
+        {
+          "w": "Gorge,",
+          "s": 18.599,
+          "e": 19.0
+        },
+        {
+          "w": "with",
+          "s": 19.0,
+          "e": 19.267
+        },
+        {
+          "w": "the",
+          "s": 19.267,
+          "e": 19.468
+        },
+        {
+          "w": "bridge",
+          "s": 19.468,
+          "e": 19.869
+        },
+        {
+          "w": "stretched",
+          "s": 19.869,
+          "e": 20.47
+        },
+        {
+          "w": "across",
+          "s": 20.47,
+          "e": 20.871
+        },
+        {
+          "w": "it.",
+          "s": 20.871,
+          "e": 21.071
+        }
+      ]
+    },
+    {
+      "text": "A modern parachute is a wing. Pulling the steering lines turns it and slows it, so a jumper can pick his landing spot.",
+      "start": 21.291,
+      "end": 28.898,
+      "words": [
+        {
+          "w": "A",
+          "s": 21.291,
+          "e": 21.445
+        },
+        {
+          "w": "modern",
+          "s": 21.445,
+          "e": 21.906
+        },
+        {
+          "w": "parachute",
+          "s": 21.906,
+          "e": 22.598
+        },
+        {
+          "w": "is",
+          "s": 22.598,
+          "e": 22.751
+        },
+        {
+          "w": "a",
+          "s": 22.751,
+          "e": 22.905
+        },
+        {
+          "w": "wing.",
+          "s": 22.905,
+          "e": 23.289
+        },
+        {
+          "w": "Pulling",
+          "s": 23.289,
+          "e": 23.827
+        },
+        {
+          "w": "the",
+          "s": 23.827,
+          "e": 24.057
+        },
+        {
+          "w": "steering",
+          "s": 24.057,
+          "e": 24.672
+        },
+        {
+          "w": "lines",
+          "s": 24.672,
+          "e": 25.056
+        },
+        {
+          "w": "turns",
+          "s": 25.056,
+          "e": 25.44
+        },
+        {
+          "w": "it",
+          "s": 25.44,
+          "e": 25.594
+        },
+        {
+          "w": "and",
+          "s": 25.594,
+          "e": 25.825
+        },
+        {
+          "w": "slows",
+          "s": 25.825,
+          "e": 26.209
+        },
+        {
+          "w": "it,",
+          "s": 26.209,
+          "e": 26.439
+        },
+        {
+          "w": "so",
+          "s": 26.439,
+          "e": 26.593
+        },
+        {
+          "w": "a",
+          "s": 26.593,
+          "e": 26.747
+        },
+        {
+          "w": "jumper",
+          "s": 26.747,
+          "e": 27.208
+        },
+        {
+          "w": "can",
+          "s": 27.208,
+          "e": 27.438
+        },
+        {
+          "w": "pick",
+          "s": 27.438,
+          "e": 27.745
+        },
+        {
+          "w": "his",
+          "s": 27.745,
+          "e": 27.976
+        },
+        {
+          "w": "landing",
+          "s": 27.976,
+          "e": 28.514
+        },
+        {
+          "w": "spot.",
+          "s": 28.514,
+          "e": 28.898
+        }
+      ]
+    },
+    {
+      "text": "Then they dropped into the gorge itself, trailing a flag and red smoke.",
+      "start": 29.118,
+      "end": 33.312,
+      "words": [
+        {
+          "w": "Then",
+          "s": 29.118,
+          "e": 29.398
+        },
+        {
+          "w": "they",
+          "s": 29.398,
+          "e": 29.677
+        },
+        {
+          "w": "dropped",
+          "s": 29.677,
+          "e": 30.166
+        },
+        {
+          "w": "into",
+          "s": 30.166,
+          "e": 30.446
+        },
+        {
+          "w": "the",
+          "s": 30.446,
+          "e": 30.656
+        },
+        {
+          "w": "gorge",
+          "s": 30.656,
+          "e": 31.005
+        },
+        {
+          "w": "itself,",
+          "s": 31.005,
+          "e": 31.495
+        },
+        {
+          "w": "trailing",
+          "s": 31.495,
+          "e": 32.054
+        },
+        {
+          "w": "a",
+          "s": 32.054,
+          "e": 32.194
+        },
+        {
+          "w": "flag",
+          "s": 32.194,
+          "e": 32.473
+        },
+        {
+          "w": "and",
+          "s": 32.473,
+          "e": 32.683
+        },
+        {
+          "w": "red",
+          "s": 32.683,
+          "e": 32.893
+        },
+        {
+          "w": "smoke.",
+          "s": 32.893,
+          "e": 33.312
+        }
+      ]
+    },
+    {
+      "text": "The steel arch swept past overhead as they sank below the bridge.",
+      "start": 33.532,
+      "end": 37.665,
+      "words": [
+        {
+          "w": "The",
+          "s": 33.532,
+          "e": 33.762
+        },
+        {
+          "w": "steel",
+          "s": 33.762,
+          "e": 34.144
+        },
+        {
+          "w": "arch",
+          "s": 34.144,
+          "e": 34.451
+        },
+        {
+          "w": "swept",
+          "s": 34.451,
+          "e": 34.833
+        },
+        {
+          "w": "past",
+          "s": 34.833,
+          "e": 35.139
+        },
+        {
+          "w": "overhead",
+          "s": 35.139,
+          "e": 35.752
+        },
+        {
+          "w": "as",
+          "s": 35.752,
+          "e": 35.905
+        },
+        {
+          "w": "they",
+          "s": 35.905,
+          "e": 36.211
+        },
+        {
+          "w": "sank",
+          "s": 36.211,
+          "e": 36.517
+        },
+        {
+          "w": "below",
+          "s": 36.517,
+          "e": 36.9
+        },
+        {
+          "w": "the",
+          "s": 36.9,
+          "e": 37.129
+        },
+        {
+          "w": "bridge.",
+          "s": 37.129,
+          "e": 37.665
+        }
+      ]
+    },
+    {
+      "text": "They touched down on the riverbank at the bottom of the gorge.",
+      "start": 37.885,
+      "end": 41.137,
+      "words": [
+        {
+          "w": "They",
+          "s": 37.885,
+          "e": 38.14
+        },
+        {
+          "w": "touched",
+          "s": 38.14,
+          "e": 38.586
+        },
+        {
+          "w": "down",
+          "s": 38.586,
+          "e": 38.841
+        },
+        {
+          "w": "on",
+          "s": 38.841,
+          "e": 38.969
+        },
+        {
+          "w": "the",
+          "s": 38.969,
+          "e": 39.16
+        },
+        {
+          "w": "riverbank",
+          "s": 39.16,
+          "e": 39.734
+        },
+        {
+          "w": "at",
+          "s": 39.734,
+          "e": 39.862
+        },
+        {
+          "w": "the",
+          "s": 39.862,
+          "e": 40.053
+        },
+        {
+          "w": "bottom",
+          "s": 40.053,
+          "e": 40.435
+        },
+        {
+          "w": "of",
+          "s": 40.435,
+          "e": 40.563
+        },
+        {
+          "w": "the",
+          "s": 40.563,
+          "e": 40.754
+        },
+        {
+          "w": "gorge.",
+          "s": 40.754,
+          "e": 41.137
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 41.37
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.029
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.8
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-30/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-30-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-30/ccf-20261203-30.mp4"
 }

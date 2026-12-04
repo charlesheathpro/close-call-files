@@ -1,7 +1,683 @@
 {
   "short_id": "ccf-20261204-04",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-04T22:59:59Z",
-  "error": "line 4: shots are 6.5, 2.6s even after extending, but the line needs 9.7s; give that line longer or more shots"
+  "status": "ok",
+  "built_at": "2026-12-04T23:15:27Z",
+  "duration": 46.414,
+  "source_resolution": "1024x576",
+  "timeline": [
+    {
+      "text": "These are the best hits from a full year of live Air Force bomb tests.",
+      "start": 0.05,
+      "end": 4.005,
+      "words": [
+        {
+          "w": "These",
+          "s": 0.05,
+          "e": 0.397
+        },
+        {
+          "w": "are",
+          "s": 0.397,
+          "e": 0.605
+        },
+        {
+          "w": "the",
+          "s": 0.605,
+          "e": 0.813
+        },
+        {
+          "w": "best",
+          "s": 0.813,
+          "e": 1.091
+        },
+        {
+          "w": "hits",
+          "s": 1.091,
+          "e": 1.368
+        },
+        {
+          "w": "from",
+          "s": 1.368,
+          "e": 1.646
+        },
+        {
+          "w": "a",
+          "s": 1.646,
+          "e": 1.785
+        },
+        {
+          "w": "full",
+          "s": 1.785,
+          "e": 2.062
+        },
+        {
+          "w": "year",
+          "s": 2.062,
+          "e": 2.34
+        },
+        {
+          "w": "of",
+          "s": 2.34,
+          "e": 2.479
+        },
+        {
+          "w": "live",
+          "s": 2.479,
+          "e": 2.756
+        },
+        {
+          "w": "Air",
+          "s": 2.756,
+          "e": 2.964
+        },
+        {
+          "w": "Force",
+          "s": 2.964,
+          "e": 3.311
+        },
+        {
+          "w": "bomb",
+          "s": 3.311,
+          "e": 3.589
+        },
+        {
+          "w": "tests.",
+          "s": 3.589,
+          "e": 4.005
+        }
+      ]
+    },
+    {
+      "text": "The program is called Combat Hammer, run by the 86th Fighter Weapons Squadron.",
+      "start": 4.225,
+      "end": 9.329,
+      "words": [
+        {
+          "w": "The",
+          "s": 4.225,
+          "e": 4.457
+        },
+        {
+          "w": "program",
+          "s": 4.457,
+          "e": 4.999
+        },
+        {
+          "w": "is",
+          "s": 4.999,
+          "e": 5.153
+        },
+        {
+          "w": "called",
+          "s": 5.153,
+          "e": 5.617
+        },
+        {
+          "w": "Combat",
+          "s": 5.617,
+          "e": 6.081
+        },
+        {
+          "w": "Hammer,",
+          "s": 6.081,
+          "e": 6.622
+        },
+        {
+          "w": "run",
+          "s": 6.622,
+          "e": 6.854
+        },
+        {
+          "w": "by",
+          "s": 6.854,
+          "e": 7.009
+        },
+        {
+          "w": "the",
+          "s": 7.009,
+          "e": 7.241
+        },
+        {
+          "w": "86th",
+          "s": 7.241,
+          "e": 7.55
+        },
+        {
+          "w": "Fighter",
+          "s": 7.55,
+          "e": 8.092
+        },
+        {
+          "w": "Weapons",
+          "s": 8.092,
+          "e": 8.633
+        },
+        {
+          "w": "Squadron.",
+          "s": 8.633,
+          "e": 9.329
+        }
+      ]
+    },
+    {
+      "text": "Its job is to prove the whole chain works, from the crews who load the weapons to the jets that drop them.",
+      "start": 9.549,
+      "end": 15.97,
+      "words": [
+        {
+          "w": "Its",
+          "s": 9.549,
+          "e": 9.776
+        },
+        {
+          "w": "job",
+          "s": 9.776,
+          "e": 10.002
+        },
+        {
+          "w": "is",
+          "s": 10.002,
+          "e": 10.153
+        },
+        {
+          "w": "to",
+          "s": 10.153,
+          "e": 10.304
+        },
+        {
+          "w": "prove",
+          "s": 10.304,
+          "e": 10.682
+        },
+        {
+          "w": "the",
+          "s": 10.682,
+          "e": 10.909
+        },
+        {
+          "w": "whole",
+          "s": 10.909,
+          "e": 11.286
+        },
+        {
+          "w": "chain",
+          "s": 11.286,
+          "e": 11.664
+        },
+        {
+          "w": "works,",
+          "s": 11.664,
+          "e": 12.118
+        },
+        {
+          "w": "from",
+          "s": 12.118,
+          "e": 12.42
+        },
+        {
+          "w": "the",
+          "s": 12.42,
+          "e": 12.646
+        },
+        {
+          "w": "crews",
+          "s": 12.646,
+          "e": 13.024
+        },
+        {
+          "w": "who",
+          "s": 13.024,
+          "e": 13.251
+        },
+        {
+          "w": "load",
+          "s": 13.251,
+          "e": 13.553
+        },
+        {
+          "w": "the",
+          "s": 13.553,
+          "e": 13.78
+        },
+        {
+          "w": "weapons",
+          "s": 13.78,
+          "e": 14.308
+        },
+        {
+          "w": "to",
+          "s": 14.308,
+          "e": 14.46
+        },
+        {
+          "w": "the",
+          "s": 14.46,
+          "e": 14.686
+        },
+        {
+          "w": "jets",
+          "s": 14.686,
+          "e": 14.988
+        },
+        {
+          "w": "that",
+          "s": 14.988,
+          "e": 15.291
+        },
+        {
+          "w": "drop",
+          "s": 15.291,
+          "e": 15.593
+        },
+        {
+          "w": "them.",
+          "s": 15.593,
+          "e": 15.971
+        }
+      ]
+    },
+    {
+      "text": "In 2019 that included the first evaluation of the APKWS laser guided rocket, fired by A-10s and F-16s.",
+      "start": 16.191,
+      "end": 25.706,
+      "words": [
+        {
+          "w": "In",
+          "s": 16.191,
+          "e": 16.414
+        },
+        {
+          "w": "2019",
+          "s": 16.414,
+          "e": 16.862
+        },
+        {
+          "w": "that",
+          "s": 16.862,
+          "e": 17.31
+        },
+        {
+          "w": "included",
+          "s": 17.31,
+          "e": 18.206
+        },
+        {
+          "w": "the",
+          "s": 18.206,
+          "e": 18.542
+        },
+        {
+          "w": "first",
+          "s": 18.542,
+          "e": 19.101
+        },
+        {
+          "w": "evaluation",
+          "s": 19.101,
+          "e": 20.221
+        },
+        {
+          "w": "of",
+          "s": 20.221,
+          "e": 20.445
+        },
+        {
+          "w": "the",
+          "s": 20.445,
+          "e": 20.781
+        },
+        {
+          "w": "APKWS",
+          "s": 20.781,
+          "e": 21.34
+        },
+        {
+          "w": "laser",
+          "s": 21.34,
+          "e": 21.9
+        },
+        {
+          "w": "guided",
+          "s": 21.9,
+          "e": 22.572
+        },
+        {
+          "w": "rocket,",
+          "s": 22.572,
+          "e": 23.355
+        },
+        {
+          "w": "fired",
+          "s": 23.355,
+          "e": 23.915
+        },
+        {
+          "w": "by",
+          "s": 23.915,
+          "e": 24.139
+        },
+        {
+          "w": "A-10s",
+          "s": 24.139,
+          "e": 24.699
+        },
+        {
+          "w": "and",
+          "s": 24.699,
+          "e": 25.035
+        },
+        {
+          "w": "F-16s.",
+          "s": 25.035,
+          "e": 25.706
+        }
+      ]
+    },
+    {
+      "text": "There was the longest shot of an unaltered JASSM cruise missile ever conducted.",
+      "start": 25.927,
+      "end": 30.769,
+      "words": [
+        {
+          "w": "There",
+          "s": 25.927,
+          "e": 26.288
+        },
+        {
+          "w": "was",
+          "s": 26.288,
+          "e": 26.505
+        },
+        {
+          "w": "the",
+          "s": 26.505,
+          "e": 26.722
+        },
+        {
+          "w": "longest",
+          "s": 26.722,
+          "e": 27.227
+        },
+        {
+          "w": "shot",
+          "s": 27.227,
+          "e": 27.517
+        },
+        {
+          "w": "of",
+          "s": 27.517,
+          "e": 27.661
+        },
+        {
+          "w": "an",
+          "s": 27.661,
+          "e": 27.806
+        },
+        {
+          "w": "unaltered",
+          "s": 27.806,
+          "e": 28.456
+        },
+        {
+          "w": "JASSM",
+          "s": 28.456,
+          "e": 28.818
+        },
+        {
+          "w": "cruise",
+          "s": 28.818,
+          "e": 29.251
+        },
+        {
+          "w": "missile",
+          "s": 29.251,
+          "e": 29.757
+        },
+        {
+          "w": "ever",
+          "s": 29.757,
+          "e": 30.046
+        },
+        {
+          "w": "conducted.",
+          "s": 30.046,
+          "e": 30.769
+        }
+      ]
+    },
+    {
+      "text": "And the first GBU-39 and GBU-49 bombs evaluated from an F-35.",
+      "start": 30.989,
+      "end": 38.075,
+      "words": [
+        {
+          "w": "And",
+          "s": 30.989,
+          "e": 31.406
+        },
+        {
+          "w": "the",
+          "s": 31.406,
+          "e": 31.823
+        },
+        {
+          "w": "first",
+          "s": 31.823,
+          "e": 32.517
+        },
+        {
+          "w": "GBU-39",
+          "s": 32.517,
+          "e": 33.351
+        },
+        {
+          "w": "and",
+          "s": 33.351,
+          "e": 33.768
+        },
+        {
+          "w": "GBU-49",
+          "s": 33.768,
+          "e": 34.601
+        },
+        {
+          "w": "bombs",
+          "s": 34.601,
+          "e": 35.296
+        },
+        {
+          "w": "evaluated",
+          "s": 35.296,
+          "e": 36.546
+        },
+        {
+          "w": "from",
+          "s": 36.546,
+          "e": 37.102
+        },
+        {
+          "w": "an",
+          "s": 37.102,
+          "e": 37.38
+        },
+        {
+          "w": "F-35.",
+          "s": 37.38,
+          "e": 38.075
+        }
+      ]
+    },
+    {
+      "text": "Bunkers, trucks and stacks of shipping containers all took the hits.",
+      "start": 38.295,
+      "end": 42.355,
+      "words": [
+        {
+          "w": "Bunkers,",
+          "s": 38.295,
+          "e": 38.855
+        },
+        {
+          "w": "trucks",
+          "s": 38.855,
+          "e": 39.275
+        },
+        {
+          "w": "and",
+          "s": 39.275,
+          "e": 39.485
+        },
+        {
+          "w": "stacks",
+          "s": 39.485,
+          "e": 39.905
+        },
+        {
+          "w": "of",
+          "s": 39.905,
+          "e": 40.045
+        },
+        {
+          "w": "shipping",
+          "s": 40.045,
+          "e": 40.605
+        },
+        {
+          "w": "containers",
+          "s": 40.605,
+          "e": 41.305
+        },
+        {
+          "w": "all",
+          "s": 41.305,
+          "e": 41.515
+        },
+        {
+          "w": "took",
+          "s": 41.515,
+          "e": 41.795
+        },
+        {
+          "w": "the",
+          "s": 41.795,
+          "e": 42.005
+        },
+        {
+          "w": "hits.",
+          "s": 42.005,
+          "e": 42.355
+        }
+      ]
+    },
+    {
+      "text": "Every shot in this reel ended in smoke and flying debris.",
+      "start": 42.575,
+      "end": 46.214,
+      "words": [
+        {
+          "w": "Every",
+          "s": 42.575,
+          "e": 42.962
+        },
+        {
+          "w": "shot",
+          "s": 42.962,
+          "e": 43.272
+        },
+        {
+          "w": "in",
+          "s": 43.272,
+          "e": 43.426
+        },
+        {
+          "w": "this",
+          "s": 43.426,
+          "e": 43.736
+        },
+        {
+          "w": "reel",
+          "s": 43.736,
+          "e": 44.046
+        },
+        {
+          "w": "ended",
+          "s": 44.046,
+          "e": 44.433
+        },
+        {
+          "w": "in",
+          "s": 44.433,
+          "e": 44.588
+        },
+        {
+          "w": "smoke",
+          "s": 44.588,
+          "e": 44.975
+        },
+        {
+          "w": "and",
+          "s": 44.975,
+          "e": 45.207
+        },
+        {
+          "w": "flying",
+          "s": 45.207,
+          "e": 45.672
+        },
+        {
+          "w": "debris.",
+          "s": 45.672,
+          "e": 46.214
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 46.43
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.019
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261204-04/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261204-04-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261204-04/ccf-20261204-04.mp4"
 }

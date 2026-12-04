@@ -1,7 +1,469 @@
 {
   "short_id": "ccf-20261203-35",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-04T01:17:45Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 199 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"5fcbd3019746cece0bdd20078ea6bcca\"}}"
+  "status": "ok",
+  "built_at": "2026-12-04T23:24:45Z",
+  "duration": 29.084,
+  "source_resolution": "1024x576",
+  "timeline": [
+    {
+      "text": "A suspected drug boat ran flat out off the Bahamas.",
+      "start": 0.05,
+      "end": 3.507,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.211
+        },
+        {
+          "w": "suspected",
+          "s": 0.211,
+          "e": 0.934
+        },
+        {
+          "w": "drug",
+          "s": 0.934,
+          "e": 1.256
+        },
+        {
+          "w": "boat",
+          "s": 1.256,
+          "e": 1.578
+        },
+        {
+          "w": "ran",
+          "s": 1.578,
+          "e": 1.819
+        },
+        {
+          "w": "flat",
+          "s": 1.819,
+          "e": 2.141
+        },
+        {
+          "w": "out",
+          "s": 2.141,
+          "e": 2.382
+        },
+        {
+          "w": "off",
+          "s": 2.382,
+          "e": 2.623
+        },
+        {
+          "w": "the",
+          "s": 2.623,
+          "e": 2.864
+        },
+        {
+          "w": "Bahamas.",
+          "s": 2.864,
+          "e": 3.507
+        }
+      ]
+    },
+    {
+      "text": "Overhead, a Coast Guard Ocean Sentry crew from Air Station Miami stayed on it.",
+      "start": 3.727,
+      "end": 8.901,
+      "words": [
+        {
+          "w": "Overhead,",
+          "s": 3.727,
+          "e": 4.433
+        },
+        {
+          "w": "a",
+          "s": 4.433,
+          "e": 4.59
+        },
+        {
+          "w": "Coast",
+          "s": 4.59,
+          "e": 4.982
+        },
+        {
+          "w": "Guard",
+          "s": 4.982,
+          "e": 5.374
+        },
+        {
+          "w": "Ocean",
+          "s": 5.374,
+          "e": 5.766
+        },
+        {
+          "w": "Sentry",
+          "s": 5.766,
+          "e": 6.236
+        },
+        {
+          "w": "crew",
+          "s": 6.236,
+          "e": 6.55
+        },
+        {
+          "w": "from",
+          "s": 6.55,
+          "e": 6.863
+        },
+        {
+          "w": "Air",
+          "s": 6.863,
+          "e": 7.098
+        },
+        {
+          "w": "Station",
+          "s": 7.098,
+          "e": 7.647
+        },
+        {
+          "w": "Miami",
+          "s": 7.647,
+          "e": 8.039
+        },
+        {
+          "w": "stayed",
+          "s": 8.039,
+          "e": 8.509
+        },
+        {
+          "w": "on",
+          "s": 8.509,
+          "e": 8.666
+        },
+        {
+          "w": "it.",
+          "s": 8.666,
+          "e": 8.901
+        }
+      ]
+    },
+    {
+      "text": "An infrared camera sees heat, so it can follow a boat at night or through haze.",
+      "start": 9.121,
+      "end": 14.099,
+      "words": [
+        {
+          "w": "An",
+          "s": 9.121,
+          "e": 9.274
+        },
+        {
+          "w": "infrared",
+          "s": 9.274,
+          "e": 9.887
+        },
+        {
+          "w": "camera",
+          "s": 9.887,
+          "e": 10.347
+        },
+        {
+          "w": "sees",
+          "s": 10.347,
+          "e": 10.653
+        },
+        {
+          "w": "heat,",
+          "s": 10.653,
+          "e": 11.036
+        },
+        {
+          "w": "so",
+          "s": 11.036,
+          "e": 11.189
+        },
+        {
+          "w": "it",
+          "s": 11.189,
+          "e": 11.342
+        },
+        {
+          "w": "can",
+          "s": 11.342,
+          "e": 11.572
+        },
+        {
+          "w": "follow",
+          "s": 11.572,
+          "e": 12.031
+        },
+        {
+          "w": "a",
+          "s": 12.031,
+          "e": 12.184
+        },
+        {
+          "w": "boat",
+          "s": 12.184,
+          "e": 12.491
+        },
+        {
+          "w": "at",
+          "s": 12.491,
+          "e": 12.644
+        },
+        {
+          "w": "night",
+          "s": 12.644,
+          "e": 13.027
+        },
+        {
+          "w": "or",
+          "s": 13.027,
+          "e": 13.18
+        },
+        {
+          "w": "through",
+          "s": 13.18,
+          "e": 13.716
+        },
+        {
+          "w": "haze.",
+          "s": 13.716,
+          "e": 14.099
+        }
+      ]
+    },
+    {
+      "text": "Then the boat cut hard circles across the water.",
+      "start": 14.319,
+      "end": 16.841,
+      "words": [
+        {
+          "w": "Then",
+          "s": 14.319,
+          "e": 14.571
+        },
+        {
+          "w": "the",
+          "s": 14.571,
+          "e": 14.76
+        },
+        {
+          "w": "boat",
+          "s": 14.76,
+          "e": 15.013
+        },
+        {
+          "w": "cut",
+          "s": 15.013,
+          "e": 15.202
+        },
+        {
+          "w": "hard",
+          "s": 15.202,
+          "e": 15.454
+        },
+        {
+          "w": "circles",
+          "s": 15.454,
+          "e": 15.895
+        },
+        {
+          "w": "across",
+          "s": 15.895,
+          "e": 16.274
+        },
+        {
+          "w": "the",
+          "s": 16.274,
+          "e": 16.463
+        },
+        {
+          "w": "water.",
+          "s": 16.463,
+          "e": 16.841
+        }
+      ]
+    },
+    {
+      "text": "A Royal Bahamian Defense Force boat crew pulled alongside.",
+      "start": 17.061,
+      "end": 20.803,
+      "words": [
+        {
+          "w": "A",
+          "s": 17.061,
+          "e": 17.208
+        },
+        {
+          "w": "Royal",
+          "s": 17.208,
+          "e": 17.575
+        },
+        {
+          "w": "Bahamian",
+          "s": 17.575,
+          "e": 18.162
+        },
+        {
+          "w": "Defense",
+          "s": 18.162,
+          "e": 18.675
+        },
+        {
+          "w": "Force",
+          "s": 18.675,
+          "e": 19.042
+        },
+        {
+          "w": "boat",
+          "s": 19.042,
+          "e": 19.336
+        },
+        {
+          "w": "crew",
+          "s": 19.336,
+          "e": 19.629
+        },
+        {
+          "w": "pulled",
+          "s": 19.629,
+          "e": 20.069
+        },
+        {
+          "w": "alongside.",
+          "s": 20.069,
+          "e": 20.803
+        }
+      ]
+    },
+    {
+      "text": "Bahamian authorities stopped three suspected smugglers and nearly two thousand five hundred seventy pounds of marijuana.",
+      "start": 21.023,
+      "end": 28.884,
+      "words": [
+        {
+          "w": "Bahamian",
+          "s": 21.023,
+          "e": 21.622
+        },
+        {
+          "w": "authorities",
+          "s": 21.622,
+          "e": 22.446
+        },
+        {
+          "w": "stopped",
+          "s": 22.446,
+          "e": 22.97
+        },
+        {
+          "w": "three",
+          "s": 22.97,
+          "e": 23.344
+        },
+        {
+          "w": "suspected",
+          "s": 23.344,
+          "e": 24.018
+        },
+        {
+          "w": "smugglers",
+          "s": 24.018,
+          "e": 24.692
+        },
+        {
+          "w": "and",
+          "s": 24.692,
+          "e": 24.916
+        },
+        {
+          "w": "nearly",
+          "s": 24.916,
+          "e": 25.365
+        },
+        {
+          "w": "two",
+          "s": 25.365,
+          "e": 25.59
+        },
+        {
+          "w": "thousand",
+          "s": 25.59,
+          "e": 26.189
+        },
+        {
+          "w": "five",
+          "s": 26.189,
+          "e": 26.488
+        },
+        {
+          "w": "hundred",
+          "s": 26.488,
+          "e": 27.012
+        },
+        {
+          "w": "seventy",
+          "s": 27.012,
+          "e": 27.536
+        },
+        {
+          "w": "pounds",
+          "s": 27.536,
+          "e": 27.986
+        },
+        {
+          "w": "of",
+          "s": 27.986,
+          "e": 28.135
+        },
+        {
+          "w": "marijuana.",
+          "s": 28.135,
+          "e": 28.884
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 29.1
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.016
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-35/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-35-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-35/ccf-20261203-35.mp4"
 }

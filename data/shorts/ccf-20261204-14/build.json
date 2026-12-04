@@ -1,9 +1,9 @@
 {
   "short_id": "ccf-20261204-14",
-  "revision": 1,
+  "revision": 2,
   "status": "ok",
-  "built_at": "2026-12-04T22:27:53Z",
-  "duration": 34.886,
+  "built_at": "2026-12-04T23:07:21Z",
+  "duration": 35.573,
   "source_resolution": "1920x1080",
   "timeline": [
     {
@@ -479,64 +479,79 @@
       ]
     },
     {
-      "text": "Everyone cleared the water safely, and the shark swam away uninjured.",
+      "text": "Everyone cleared the water safely, and the shark appeared unhurt as it swam away.",
       "start": 30.45,
-      "end": 34.686,
+      "end": 35.373,
       "words": [
         {
           "w": "Everyone",
           "s": 30.45,
-          "e": 31.024
+          "e": 31.029
         },
         {
           "w": "cleared",
-          "s": 31.024,
-          "e": 31.527
+          "s": 31.029,
+          "e": 31.536
         },
         {
           "w": "the",
-          "s": 31.527,
-          "e": 31.742
+          "s": 31.536,
+          "e": 31.753
         },
         {
           "w": "water",
-          "s": 31.742,
-          "e": 32.101
+          "s": 31.753,
+          "e": 32.115
         },
         {
           "w": "safely,",
-          "s": 32.101,
-          "e": 32.604
+          "s": 32.115,
+          "e": 32.622
         },
         {
           "w": "and",
-          "s": 32.604,
-          "e": 32.819
+          "s": 32.622,
+          "e": 32.839
         },
         {
           "w": "the",
-          "s": 32.819,
-          "e": 33.035
+          "s": 32.839,
+          "e": 33.057
         },
         {
           "w": "shark",
-          "s": 33.035,
-          "e": 33.394
+          "s": 33.057,
+          "e": 33.419
+        },
+        {
+          "w": "appeared",
+          "s": 33.419,
+          "e": 33.998
+        },
+        {
+          "w": "unhurt",
+          "s": 33.998,
+          "e": 34.432
+        },
+        {
+          "w": "as",
+          "s": 34.432,
+          "e": 34.577
+        },
+        {
+          "w": "it",
+          "s": 34.577,
+          "e": 34.722
         },
         {
           "w": "swam",
-          "s": 33.394,
-          "e": 33.681
+          "s": 34.722,
+          "e": 35.011
         },
         {
-          "w": "away",
-          "s": 33.681,
-          "e": 33.968
-        },
-        {
-          "w": "uninjured.",
-          "s": 33.968,
-          "e": 34.686
+          "w": "away.",
+          "s": 35.011,
+          "e": 35.373
         }
       ]
     }
@@ -548,19 +563,19 @@
     },
     "duration": {
       "ok": true,
-      "value": 34.9
+      "value": 35.6
     },
     "av_sync": {
       "ok": true,
-      "value": 0.014
+      "value": 0.027
     },
     "fits_narration": {
       "ok": true,
-      "value": 0.21
+      "value": 0.23
     },
     "loudness": {
       "ok": true,
-      "value": -14.0
+      "value": -14.1
     },
     "true_peak": {
       "ok": true,
@@ -586,6 +601,6 @@
   },
   "failed_checks": [],
   "render_sheet": "data/shorts/ccf-20261204-14/render_sheet.jpg",
-  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261204-14-r1.mp4",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261204-14-r2.mp4",
   "local_path": "/home/runner/work/_temp/ccf/ccf-20261204-14/ccf-20261204-14.mp4"
 }
