@@ -13,7 +13,10 @@
   "scheduled_dec05_mt": 1
  },
  "note": "Nothing to QA. Every build still fails with ElevenLabs 401 quota_exceeded (319 blocked, through ccf-20261204-18). YouTube daily cap active until 2026-12-05T02:28Z. Dec 4 MT is full at 10; the 24 passed Shorts cover Dec 5 and Dec 6 once the cap lifts. No editor pass, because 319 specs are already waiting on the voice quota. Harvest last ran Dec 3 12:47Z (inside 30 h), upload run 17:41Z, stats Dec 4.",
- "fixed": ["Control Room refreshed (6 of 6, read back OK)"],
+ "fixed": [
+  "Control Room refreshed (6 of 6, read back OK)",
+  "Harvest restarted (Dec 4 scheduled run skipped; run now in progress)"
+ ],
  "todo_next_run": "First run on Dec 5 UTC: if ElevenLabs is still at 0, set config/channel.json voice.engine to kokoro AND set voice.voice to a Kokoro voice name such as am_michael (build.py passes cfg['voice'] to Kokoro, and the current ElevenLabs voice_id will not work there), then push the newest ~30 build_failed IDs to triggers/build-ids plus date > triggers/build so Dec 7 fills. If the latest harvest has not succeeded by then (>30 h since Dec 3 12:47Z), push archive to triggers/harvest. After 02:28Z Dec 5, push date > triggers/upload if no upload landed.",
  "needs_charles": "ElevenLabs is at 0 credits and 319 specs are stuck in build_failed. The 24 passed Shorts cover Dec 5 and 6 only. Add credits, or the first Dec 5 UTC run switches the narrator to Kokoro (a different voice) to keep 10 a day."
 }
