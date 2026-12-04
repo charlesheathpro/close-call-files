@@ -1,19 +1,19 @@
 {
- "at": "2026-12-04T02:50:00Z",
+ "at": "2026-12-04T06:20:00Z",
  "healthy": false,
  "numbers": {
   "passed": 24,
   "needs_build": 0,
   "needs_qa": 0,
-  "build_failed": 293,
+  "build_failed": 301,
   "uploaded": 335,
   "dropped": 104,
   "scheduled_next_48h": 11,
   "scheduled_dec04_mt": 10,
   "scheduled_dec05_mt": 1
  },
- "note": "Nothing to QA. YouTube cap lifted 02:18Z; pushed triggers/upload at 02:25Z and the run uploaded 10 (Dec 4 MT now full at 10, Dec 5 has 1). 24 passed left: covers Dec 5 and Dec 6, Dec 7 is short by about 6. Every build still fails with ElevenLabs 401 quota_exceeded (293 blocked, through ccf-20261203-40), so no editor pass. Harvest Dec 3 12:47Z, stats Dec 3 17:26Z, builds 01:34Z landing.",
- "fixed": ["Started upload after cap lifted: 10 uploaded, Dec 4 full", "Control Room refreshed (6 of 6 datasets, read back)"],
- "todo_next_run": "Passed drops below 20 after the Dec 5 ~02:20Z upload. If ElevenLabs is still at 0 then, switch voice.engine to kokoro under the Nov 13 order and push the build_failed IDs to triggers/build-ids so Dec 7 fills. After 02:20Z Dec 5, push date > triggers/upload if no upload landed.",
- "needs_charles": "ElevenLabs quota is at 0 credits and 293 specs are stuck in build_failed. The 24 passed Shorts cover Dec 5 and 6 only. Add credits, or a run on Dec 5 switches the narrator to kokoro (different voice) to keep 10 a day."
+ "note": "Nothing to QA. Every build still fails with ElevenLabs 401 quota_exceeded (301 blocked, through ccf-20261203-48). YouTube daily cap active until 2026-12-05T02:28Z; Dec 4 MT full at 10, Dec 5 has 1 with 24 passed waiting, so Dec 5 and Dec 6 are covered and Dec 7 is short by about 6. No editor pass: 48h window covered and new specs would hit the same quota block. Harvest Dec 3 12:47Z, stats Dec 4, builds landing 05:40Z. build.yml already caches the Kokoro model, so the fallback switch is ready.",
+ "fixed": ["Control Room refreshed (6 of 6 datasets, read back, hashes match)"],
+ "todo_next_run": "First run on Dec 5 UTC: if ElevenLabs is still at 0, set voice.engine to kokoro under the Nov 13 order and push the newest ~30 build_failed IDs to triggers/build-ids plus date > triggers/build so Dec 7 fills. After 02:28Z Dec 5, push date > triggers/upload if no upload landed.",
+ "needs_charles": "ElevenLabs quota is at 0 credits and 301 specs are stuck in build_failed. The 24 passed Shorts cover Dec 5 and 6 only. Add credits, or a run on Dec 5 switches the narrator to kokoro (different voice) to keep 10 a day."
 }
