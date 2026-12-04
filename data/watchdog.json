@@ -1,22 +1,23 @@
 {
- "at": "2026-12-04T18:22:00Z",
+ "at": "2026-12-04T23:32:00Z",
  "healthy": false,
  "numbers": {
-  "passed": 24,
+  "passed": 43,
   "needs_build": 0,
   "needs_qa": 0,
-  "build_failed": 319,
+  "build_failed": 282,
   "uploaded": 335,
-  "dropped": 104,
-  "scheduled_next_48h": 7,
-  "scheduled_dec04_mt": 10,
+  "dropped": 124,
+  "scheduled_next_48h": 4,
   "scheduled_dec05_mt": 1
  },
- "note": "Nothing to QA. Every build still fails with ElevenLabs 401 quota_exceeded (319 blocked, through ccf-20261204-18). YouTube daily cap active until 2026-12-05T02:28Z. Dec 4 MT is full at 10; the 24 passed Shorts cover Dec 5 and Dec 6 once the cap lifts. No editor pass, because 319 specs are already waiting on the voice quota. Harvest last ran Dec 3 12:47Z (inside 30 h), upload run 17:41Z, stats Dec 4.",
+ "note": "ElevenLabs still at 0 credits. Switched the narrator to Kokoro am_michael (ElevenLabs block kept as voice.elevenlabs_backup in config/channel.json). 48 Kokoro rebuilds this run, all OK after the shot-share fix; QA passed 19, dropped 20, fixed and rebuilt 3. The YouTube daily cap lifts 2026-12-05T02:28Z, and the 43 passed Shorts cover Dec 5 to Dec 8.",
  "fixed": [
-  "Control Room refreshed (6 of 6, read back OK)",
-  "Harvest restarted (Dec 4 scheduled run skipped; run now in progress)"
+  "voice engine switched to Kokoro (321 builds were blocked on the ElevenLabs quota)",
+  "build.py: proportional shot-share fallback when one short shot breaks equal shares (Kokoro reads a little slower)",
+  "build.py: scheduled builds now retry ElevenLabs-quota failures, newest first, 16 per run, so the backlog drains on its own; triggers/build-ids emptied",
+  "Control Room: 5 of 6 datasets refreshed and read back (summary upload was blocked by a permission check this run)"
  ],
- "todo_next_run": "First run on Dec 5 UTC: if ElevenLabs is still at 0, set config/channel.json voice.engine to kokoro AND set voice.voice to a Kokoro voice name such as am_michael (build.py passes cfg['voice'] to Kokoro, and the current ElevenLabs voice_id will not work there), then push the newest ~30 build_failed IDs to triggers/build-ids plus date > triggers/build so Dec 7 fills. If the latest harvest has not succeeded by then (>30 h since Dec 3 12:47Z), push archive to triggers/harvest. After 02:28Z Dec 5, push date > triggers/upload if no upload landed.",
- "needs_charles": "ElevenLabs is at 0 credits and 319 specs are stuck in build_failed. The 24 passed Shorts cover Dec 5 and 6 only. Add credits, or the first Dec 5 UTC run switches the narrator to Kokoro (a different voice) to keep 10 a day."
+ "todo_next_run": "QA the Kokoro builds landing every 2 h (ccf-20261203-29 and older). If no upload lands after 02:28Z Dec 5, push date > triggers/upload. To go back to Brian once credits are added, copy voice.elevenlabs_backup over the voice block.",
+ "needs_charles": "The narrator is now Kokoro instead of ElevenLabs Brian, because ElevenLabs is at 0 credits. Add credits if you want Brian back."
 }
