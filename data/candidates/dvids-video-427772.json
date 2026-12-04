@@ -1,0 +1,67 @@
+{
+  "asset_id": "video:427772",
+  "source": "dvids",
+  "lane": "rescue",
+  "matched_query": {
+    "q": "editor rss"
+  },
+  "title": "Mobile-Based Coast Guardsmen Rescue Semi-Truck Driver from Burning Vehicle",
+  "description": "A semi-truck is engulfed in flames after an accident between the semi and a disabled vehicle caused it to flip. Four Coast Guardsmen, with Coast Guard Sector Mobile, witnessed the accident, called 911 and quickly responded by pulling the unconscious truck driver from the semi-truck cab before it was engulfed in flames, and rendered first aid until local emergency medical services arrived on-scene. (U.S. Coast Guard video courtesy of Coast Guard Sector Mobile)",
+  "keywords": "",
+  "date": "10.08.2015",
+  "credit": "U.S. Coast Guard video courtesy of Coast Guard Sector Mobile",
+  "page_url": "https://www.dvidshub.net/video/427772/mobile-based-coast-guardsmen-rescue-semi-truck-driver-burning-vehicle",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "location": {
+    "text": null
+  },
+  "virin": "151008-G-ZZ999-001",
+  "time_start": 0.0,
+  "id": "dvids-video-427772",
+  "status": "passed_over",
+  "harvested_at": "2026-12-04T05:13:40Z",
+  "duration": 21.87,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1510/DOD_102793049/DOD_102793049-1024x576-1769k.mp4",
+    "width": 1024,
+    "height": 576
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    9.91,
+    16.85
+  ],
+  "drama_score": 100,
+  "audio": {
+    "silence_starts": [
+      9.3,
+      16.7
+    ],
+    "silence_ends": [
+      10.5,
+      21.9
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-427772.jpg",
+  "sheet_times": [
+    0.67,
+    2.0,
+    3.34,
+    4.67,
+    6.01,
+    7.34,
+    8.68,
+    10.02,
+    11.35,
+    12.69,
+    14.02,
+    15.36,
+    16.69,
+    18.03,
+    19.36,
+    20.7
+  ],
+  "pass_reason": "only 9 s of fire, rest shows the rescued driver after first aid"
+}
