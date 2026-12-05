@@ -1,7 +1,601 @@
 {
   "short_id": "ccf-20261201-31",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T01:08:13Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 240 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"1c6f51dc31ba0c677d0cc51436ae279a\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T05:12:39Z",
+  "duration": 35.217,
+  "source_resolution": "640x480",
+  "timeline": [
+    {
+      "text": "Four fishermen were stuck on a dead boat in heavy seas, two hundred thirty miles from Kodiak, Alaska.",
+      "start": 0.05,
+      "end": 6.596,
+      "words": [
+        {
+          "w": "Four",
+          "s": 0.05,
+          "e": 0.358
+        },
+        {
+          "w": "fishermen",
+          "s": 0.358,
+          "e": 1.051
+        },
+        {
+          "w": "were",
+          "s": 1.051,
+          "e": 1.359
+        },
+        {
+          "w": "stuck",
+          "s": 1.359,
+          "e": 1.744
+        },
+        {
+          "w": "on",
+          "s": 1.744,
+          "e": 1.898
+        },
+        {
+          "w": "a",
+          "s": 1.898,
+          "e": 2.052
+        },
+        {
+          "w": "dead",
+          "s": 2.052,
+          "e": 2.36
+        },
+        {
+          "w": "boat",
+          "s": 2.36,
+          "e": 2.669
+        },
+        {
+          "w": "in",
+          "s": 2.669,
+          "e": 2.823
+        },
+        {
+          "w": "heavy",
+          "s": 2.823,
+          "e": 3.208
+        },
+        {
+          "w": "seas,",
+          "s": 3.208,
+          "e": 3.593
+        },
+        {
+          "w": "two",
+          "s": 3.593,
+          "e": 3.824
+        },
+        {
+          "w": "hundred",
+          "s": 3.824,
+          "e": 4.363
+        },
+        {
+          "w": "thirty",
+          "s": 4.363,
+          "e": 4.825
+        },
+        {
+          "w": "miles",
+          "s": 4.825,
+          "e": 5.21
+        },
+        {
+          "w": "from",
+          "s": 5.21,
+          "e": 5.518
+        },
+        {
+          "w": "Kodiak,",
+          "s": 5.518,
+          "e": 6.057
+        },
+        {
+          "w": "Alaska.",
+          "s": 6.057,
+          "e": 6.596
+        }
+      ]
+    },
+    {
+      "text": "The Lady Gudny had run into fuel problems and gone dead in the water.",
+      "start": 6.816,
+      "end": 11.424,
+      "words": [
+        {
+          "w": "The",
+          "s": 6.816,
+          "e": 7.063
+        },
+        {
+          "w": "Lady",
+          "s": 7.063,
+          "e": 7.392
+        },
+        {
+          "w": "Gudny",
+          "s": 7.392,
+          "e": 7.804
+        },
+        {
+          "w": "had",
+          "s": 7.804,
+          "e": 8.051
+        },
+        {
+          "w": "run",
+          "s": 8.051,
+          "e": 8.298
+        },
+        {
+          "w": "into",
+          "s": 8.298,
+          "e": 8.627
+        },
+        {
+          "w": "fuel",
+          "s": 8.627,
+          "e": 8.956
+        },
+        {
+          "w": "problems",
+          "s": 8.956,
+          "e": 9.614
+        },
+        {
+          "w": "and",
+          "s": 9.614,
+          "e": 9.861
+        },
+        {
+          "w": "gone",
+          "s": 9.861,
+          "e": 10.19
+        },
+        {
+          "w": "dead",
+          "s": 10.19,
+          "e": 10.519
+        },
+        {
+          "w": "in",
+          "s": 10.519,
+          "e": 10.684
+        },
+        {
+          "w": "the",
+          "s": 10.684,
+          "e": 10.931
+        },
+        {
+          "w": "water.",
+          "s": 10.931,
+          "e": 11.424
+        }
+      ]
+    },
+    {
+      "text": "A Jayhawk crew from Air Station Sitka flew out and hovered over her deck.",
+      "start": 11.644,
+      "end": 16.149,
+      "words": [
+        {
+          "w": "A",
+          "s": 11.644,
+          "e": 11.792
+        },
+        {
+          "w": "Jayhawk",
+          "s": 11.792,
+          "e": 12.309
+        },
+        {
+          "w": "crew",
+          "s": 12.309,
+          "e": 12.604
+        },
+        {
+          "w": "from",
+          "s": 12.604,
+          "e": 12.9
+        },
+        {
+          "w": "Air",
+          "s": 12.9,
+          "e": 13.121
+        },
+        {
+          "w": "Station",
+          "s": 13.121,
+          "e": 13.638
+        },
+        {
+          "w": "Sitka",
+          "s": 13.638,
+          "e": 14.007
+        },
+        {
+          "w": "flew",
+          "s": 14.007,
+          "e": 14.303
+        },
+        {
+          "w": "out",
+          "s": 14.303,
+          "e": 14.524
+        },
+        {
+          "w": "and",
+          "s": 14.524,
+          "e": 14.746
+        },
+        {
+          "w": "hovered",
+          "s": 14.746,
+          "e": 15.263
+        },
+        {
+          "w": "over",
+          "s": 15.263,
+          "e": 15.558
+        },
+        {
+          "w": "her",
+          "s": 15.558,
+          "e": 15.78
+        },
+        {
+          "w": "deck.",
+          "s": 15.78,
+          "e": 16.149
+        }
+      ]
+    },
+    {
+      "text": "The flight mechanic lowered the rescue basket into the spray.",
+      "start": 16.369,
+      "end": 19.97,
+      "words": [
+        {
+          "w": "The",
+          "s": 16.369,
+          "e": 16.577
+        },
+        {
+          "w": "flight",
+          "s": 16.577,
+          "e": 16.992
+        },
+        {
+          "w": "mechanic",
+          "s": 16.992,
+          "e": 17.546
+        },
+        {
+          "w": "lowered",
+          "s": 17.546,
+          "e": 18.031
+        },
+        {
+          "w": "the",
+          "s": 18.031,
+          "e": 18.239
+        },
+        {
+          "w": "rescue",
+          "s": 18.239,
+          "e": 18.654
+        },
+        {
+          "w": "basket",
+          "s": 18.654,
+          "e": 19.07
+        },
+        {
+          "w": "into",
+          "s": 19.07,
+          "e": 19.347
+        },
+        {
+          "w": "the",
+          "s": 19.347,
+          "e": 19.554
+        },
+        {
+          "w": "spray.",
+          "s": 19.554,
+          "e": 19.97
+        }
+      ]
+    },
+    {
+      "text": "A basket is quicker than sending a swimmer down. The fisherman climbs in, and the hoist does the rest.",
+      "start": 20.19,
+      "end": 26.59,
+      "words": [
+        {
+          "w": "A",
+          "s": 20.19,
+          "e": 20.339
+        },
+        {
+          "w": "basket",
+          "s": 20.339,
+          "e": 20.785
+        },
+        {
+          "w": "is",
+          "s": 20.785,
+          "e": 20.934
+        },
+        {
+          "w": "quicker",
+          "s": 20.934,
+          "e": 21.455
+        },
+        {
+          "w": "than",
+          "s": 21.455,
+          "e": 21.753
+        },
+        {
+          "w": "sending",
+          "s": 21.753,
+          "e": 22.273
+        },
+        {
+          "w": "a",
+          "s": 22.273,
+          "e": 22.422
+        },
+        {
+          "w": "swimmer",
+          "s": 22.422,
+          "e": 22.943
+        },
+        {
+          "w": "down.",
+          "s": 22.943,
+          "e": 23.315
+        },
+        {
+          "w": "The",
+          "s": 23.315,
+          "e": 23.539
+        },
+        {
+          "w": "fisherman",
+          "s": 23.539,
+          "e": 24.208
+        },
+        {
+          "w": "climbs",
+          "s": 24.208,
+          "e": 24.655
+        },
+        {
+          "w": "in,",
+          "s": 24.655,
+          "e": 24.878
+        },
+        {
+          "w": "and",
+          "s": 24.878,
+          "e": 25.101
+        },
+        {
+          "w": "the",
+          "s": 25.101,
+          "e": 25.325
+        },
+        {
+          "w": "hoist",
+          "s": 25.325,
+          "e": 25.697
+        },
+        {
+          "w": "does",
+          "s": 25.697,
+          "e": 25.994
+        },
+        {
+          "w": "the",
+          "s": 25.994,
+          "e": 26.218
+        },
+        {
+          "w": "rest.",
+          "s": 26.218,
+          "e": 26.59
+        }
+      ]
+    },
+    {
+      "text": "Then the cable pulled the basket back up through the rotor wash.",
+      "start": 26.81,
+      "end": 30.109,
+      "words": [
+        {
+          "w": "Then",
+          "s": 26.81,
+          "e": 27.059
+        },
+        {
+          "w": "the",
+          "s": 27.059,
+          "e": 27.245
+        },
+        {
+          "w": "cable",
+          "s": 27.245,
+          "e": 27.557
+        },
+        {
+          "w": "pulled",
+          "s": 27.557,
+          "e": 27.93
+        },
+        {
+          "w": "the",
+          "s": 27.93,
+          "e": 28.117
+        },
+        {
+          "w": "basket",
+          "s": 28.117,
+          "e": 28.49
+        },
+        {
+          "w": "back",
+          "s": 28.49,
+          "e": 28.739
+        },
+        {
+          "w": "up",
+          "s": 28.739,
+          "e": 28.864
+        },
+        {
+          "w": "through",
+          "s": 28.864,
+          "e": 29.3
+        },
+        {
+          "w": "the",
+          "s": 29.3,
+          "e": 29.486
+        },
+        {
+          "w": "rotor",
+          "s": 29.486,
+          "e": 29.798
+        },
+        {
+          "w": "wash.",
+          "s": 29.798,
+          "e": 30.109
+        }
+      ]
+    },
+    {
+      "text": "The Sitka Jayhawk crew hoisted all four fishermen off the Lady Gudny.",
+      "start": 30.329,
+      "end": 35.017,
+      "words": [
+        {
+          "w": "The",
+          "s": 30.329,
+          "e": 30.571
+        },
+        {
+          "w": "Sitka",
+          "s": 30.571,
+          "e": 30.976
+        },
+        {
+          "w": "Jayhawk",
+          "s": 30.976,
+          "e": 31.541
+        },
+        {
+          "w": "crew",
+          "s": 31.541,
+          "e": 31.865
+        },
+        {
+          "w": "hoisted",
+          "s": 31.865,
+          "e": 32.43
+        },
+        {
+          "w": "all",
+          "s": 32.43,
+          "e": 32.673
+        },
+        {
+          "w": "four",
+          "s": 32.673,
+          "e": 32.996
+        },
+        {
+          "w": "fishermen",
+          "s": 32.996,
+          "e": 33.724
+        },
+        {
+          "w": "off",
+          "s": 33.724,
+          "e": 33.966
+        },
+        {
+          "w": "the",
+          "s": 33.966,
+          "e": 34.209
+        },
+        {
+          "w": "Lady",
+          "s": 34.209,
+          "e": 34.532
+        },
+        {
+          "w": "Gudny.",
+          "s": 34.532,
+          "e": 35.017
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 35.23
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.016
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-31/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-31-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-31/ccf-20261201-31.mp4"
 }

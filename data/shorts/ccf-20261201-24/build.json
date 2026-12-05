@@ -1,7 +1,616 @@
 {
   "short_id": "ccf-20261201-24",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T21:06:01Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 248 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"79c2568e14c4cc5dc6476c57e02fec68\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T05:20:19Z",
+  "duration": 37.866,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "These Marines stepped off the ramp of a plane, high above a tiny island.",
+      "start": 0.05,
+      "end": 4.714,
+      "words": [
+        {
+          "w": "These",
+          "s": 0.05,
+          "e": 0.432
+        },
+        {
+          "w": "Marines",
+          "s": 0.432,
+          "e": 0.968
+        },
+        {
+          "w": "stepped",
+          "s": 0.968,
+          "e": 1.503
+        },
+        {
+          "w": "off",
+          "s": 1.503,
+          "e": 1.732
+        },
+        {
+          "w": "the",
+          "s": 1.732,
+          "e": 1.962
+        },
+        {
+          "w": "ramp",
+          "s": 1.962,
+          "e": 2.267
+        },
+        {
+          "w": "of",
+          "s": 2.267,
+          "e": 2.42
+        },
+        {
+          "w": "a",
+          "s": 2.42,
+          "e": 2.573
+        },
+        {
+          "w": "plane,",
+          "s": 2.573,
+          "e": 3.032
+        },
+        {
+          "w": "high",
+          "s": 3.032,
+          "e": 3.338
+        },
+        {
+          "w": "above",
+          "s": 3.338,
+          "e": 3.72
+        },
+        {
+          "w": "a",
+          "s": 3.72,
+          "e": 3.873
+        },
+        {
+          "w": "tiny",
+          "s": 3.873,
+          "e": 4.179
+        },
+        {
+          "w": "island.",
+          "s": 4.179,
+          "e": 4.714
+        }
+      ]
+    },
+    {
+      "text": "It was February twenty twenty one, over Ie Shima, off Okinawa, Japan.",
+      "start": 4.934,
+      "end": 10.101,
+      "words": [
+        {
+          "w": "It",
+          "s": 4.934,
+          "e": 5.112
+        },
+        {
+          "w": "was",
+          "s": 5.112,
+          "e": 5.38
+        },
+        {
+          "w": "February",
+          "s": 5.38,
+          "e": 6.092
+        },
+        {
+          "w": "twenty",
+          "s": 6.092,
+          "e": 6.627
+        },
+        {
+          "w": "twenty",
+          "s": 6.627,
+          "e": 7.161
+        },
+        {
+          "w": "one,",
+          "s": 7.161,
+          "e": 7.517
+        },
+        {
+          "w": "over",
+          "s": 7.517,
+          "e": 7.874
+        },
+        {
+          "w": "Ie",
+          "s": 7.874,
+          "e": 8.052
+        },
+        {
+          "w": "Shima,",
+          "s": 8.052,
+          "e": 8.586
+        },
+        {
+          "w": "off",
+          "s": 8.586,
+          "e": 8.854
+        },
+        {
+          "w": "Okinawa,",
+          "s": 8.854,
+          "e": 9.566
+        },
+        {
+          "w": "Japan.",
+          "s": 9.566,
+          "e": 10.101
+        }
+      ]
+    },
+    {
+      "text": "They were Marines with Third Landing Support Battalion, in an exercise called Hagatna Fury.",
+      "start": 10.321,
+      "end": 16.27,
+      "words": [
+        {
+          "w": "They",
+          "s": 10.321,
+          "e": 10.626
+        },
+        {
+          "w": "were",
+          "s": 10.626,
+          "e": 10.931
+        },
+        {
+          "w": "Marines",
+          "s": 10.931,
+          "e": 11.465
+        },
+        {
+          "w": "with",
+          "s": 11.465,
+          "e": 11.77
+        },
+        {
+          "w": "Third",
+          "s": 11.77,
+          "e": 12.151
+        },
+        {
+          "w": "Landing",
+          "s": 12.151,
+          "e": 12.685
+        },
+        {
+          "w": "Support",
+          "s": 12.685,
+          "e": 13.219
+        },
+        {
+          "w": "Battalion,",
+          "s": 13.219,
+          "e": 13.982
+        },
+        {
+          "w": "in",
+          "s": 13.982,
+          "e": 14.134
+        },
+        {
+          "w": "an",
+          "s": 14.134,
+          "e": 14.287
+        },
+        {
+          "w": "exercise",
+          "s": 14.287,
+          "e": 14.897
+        },
+        {
+          "w": "called",
+          "s": 14.897,
+          "e": 15.355
+        },
+        {
+          "w": "Hagatna",
+          "s": 15.355,
+          "e": 15.889
+        },
+        {
+          "w": "Fury.",
+          "s": 15.889,
+          "e": 16.27
+        }
+      ]
+    },
+    {
+      "text": "On a static line jump, a strap hooked inside the plane yanks the parachute open as the Marine falls away.",
+      "start": 16.49,
+      "end": 23.399,
+      "words": [
+        {
+          "w": "On",
+          "s": 16.49,
+          "e": 16.647
+        },
+        {
+          "w": "a",
+          "s": 16.647,
+          "e": 16.804
+        },
+        {
+          "w": "static",
+          "s": 16.804,
+          "e": 17.275
+        },
+        {
+          "w": "line",
+          "s": 17.275,
+          "e": 17.589
+        },
+        {
+          "w": "jump,",
+          "s": 17.589,
+          "e": 17.982
+        },
+        {
+          "w": "a",
+          "s": 17.982,
+          "e": 18.139
+        },
+        {
+          "w": "strap",
+          "s": 18.139,
+          "e": 18.531
+        },
+        {
+          "w": "hooked",
+          "s": 18.531,
+          "e": 19.002
+        },
+        {
+          "w": "inside",
+          "s": 19.002,
+          "e": 19.473
+        },
+        {
+          "w": "the",
+          "s": 19.473,
+          "e": 19.709
+        },
+        {
+          "w": "plane",
+          "s": 19.709,
+          "e": 20.101
+        },
+        {
+          "w": "yanks",
+          "s": 20.101,
+          "e": 20.494
+        },
+        {
+          "w": "the",
+          "s": 20.494,
+          "e": 20.73
+        },
+        {
+          "w": "parachute",
+          "s": 20.73,
+          "e": 21.436
+        },
+        {
+          "w": "open",
+          "s": 21.436,
+          "e": 21.75
+        },
+        {
+          "w": "as",
+          "s": 21.75,
+          "e": 21.907
+        },
+        {
+          "w": "the",
+          "s": 21.907,
+          "e": 22.143
+        },
+        {
+          "w": "Marine",
+          "s": 22.143,
+          "e": 22.614
+        },
+        {
+          "w": "falls",
+          "s": 22.614,
+          "e": 23.006
+        },
+        {
+          "w": "away.",
+          "s": 23.006,
+          "e": 23.399
+        }
+      ]
+    },
+    {
+      "text": "Then came the hard part, steering down onto a grass drop zone in the wind.",
+      "start": 23.619,
+      "end": 28.338,
+      "words": [
+        {
+          "w": "Then",
+          "s": 23.619,
+          "e": 23.928
+        },
+        {
+          "w": "came",
+          "s": 23.928,
+          "e": 24.238
+        },
+        {
+          "w": "the",
+          "s": 24.238,
+          "e": 24.47
+        },
+        {
+          "w": "hard",
+          "s": 24.47,
+          "e": 24.779
+        },
+        {
+          "w": "part,",
+          "s": 24.779,
+          "e": 25.166
+        },
+        {
+          "w": "steering",
+          "s": 25.166,
+          "e": 25.785
+        },
+        {
+          "w": "down",
+          "s": 25.785,
+          "e": 26.094
+        },
+        {
+          "w": "onto",
+          "s": 26.094,
+          "e": 26.404
+        },
+        {
+          "w": "a",
+          "s": 26.404,
+          "e": 26.558
+        },
+        {
+          "w": "grass",
+          "s": 26.558,
+          "e": 26.945
+        },
+        {
+          "w": "drop",
+          "s": 26.945,
+          "e": 27.255
+        },
+        {
+          "w": "zone",
+          "s": 27.255,
+          "e": 27.564
+        },
+        {
+          "w": "in",
+          "s": 27.564,
+          "e": 27.719
+        },
+        {
+          "w": "the",
+          "s": 27.719,
+          "e": 27.951
+        },
+        {
+          "w": "wind.",
+          "s": 27.951,
+          "e": 28.338
+        }
+      ]
+    },
+    {
+      "text": "One by one they touched down, and fought the canopy as it pulled across the grass.",
+      "start": 28.558,
+      "end": 33.424,
+      "words": [
+        {
+          "w": "One",
+          "s": 28.558,
+          "e": 28.776
+        },
+        {
+          "w": "by",
+          "s": 28.776,
+          "e": 28.921
+        },
+        {
+          "w": "one",
+          "s": 28.921,
+          "e": 29.139
+        },
+        {
+          "w": "they",
+          "s": 29.139,
+          "e": 29.429
+        },
+        {
+          "w": "touched",
+          "s": 29.429,
+          "e": 29.938
+        },
+        {
+          "w": "down,",
+          "s": 29.938,
+          "e": 30.301
+        },
+        {
+          "w": "and",
+          "s": 30.301,
+          "e": 30.519
+        },
+        {
+          "w": "fought",
+          "s": 30.519,
+          "e": 30.954
+        },
+        {
+          "w": "the",
+          "s": 30.954,
+          "e": 31.172
+        },
+        {
+          "w": "canopy",
+          "s": 31.172,
+          "e": 31.608
+        },
+        {
+          "w": "as",
+          "s": 31.608,
+          "e": 31.753
+        },
+        {
+          "w": "it",
+          "s": 31.753,
+          "e": 31.899
+        },
+        {
+          "w": "pulled",
+          "s": 31.899,
+          "e": 32.334
+        },
+        {
+          "w": "across",
+          "s": 32.334,
+          "e": 32.77
+        },
+        {
+          "w": "the",
+          "s": 32.77,
+          "e": 32.988
+        },
+        {
+          "w": "grass.",
+          "s": 32.988,
+          "e": 33.424
+        }
+      ]
+    },
+    {
+      "text": "The Marines landed on Ie Shima and gathered up their parachutes.",
+      "start": 33.644,
+      "end": 37.666,
+      "words": [
+        {
+          "w": "The",
+          "s": 33.644,
+          "e": 33.867
+        },
+        {
+          "w": "Marines",
+          "s": 33.867,
+          "e": 34.389
+        },
+        {
+          "w": "landed",
+          "s": 34.389,
+          "e": 34.836
+        },
+        {
+          "w": "on",
+          "s": 34.836,
+          "e": 34.985
+        },
+        {
+          "w": "Ie",
+          "s": 34.985,
+          "e": 35.134
+        },
+        {
+          "w": "Shima",
+          "s": 35.134,
+          "e": 35.506
+        },
+        {
+          "w": "and",
+          "s": 35.506,
+          "e": 35.73
+        },
+        {
+          "w": "gathered",
+          "s": 35.73,
+          "e": 36.326
+        },
+        {
+          "w": "up",
+          "s": 36.326,
+          "e": 36.475
+        },
+        {
+          "w": "their",
+          "s": 36.475,
+          "e": 36.847
+        },
+        {
+          "w": "parachutes.",
+          "s": 36.847,
+          "e": 37.666
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 37.87
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.001
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-24/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-24-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-24/ccf-20261201-24.mp4"
 }

@@ -1,7 +1,526 @@
 {
   "short_id": "ccf-20261201-26",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T21:10:26Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 239 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"2a76928db38d13e9df4b99e8bde69522\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T05:17:17Z",
+  "duration": 36.647,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Hurricane Harvey dropped roughly fifty two inches of rain on Southeast Texas.",
+      "start": 0.05,
+      "end": 5.162,
+      "words": [
+        {
+          "w": "Hurricane",
+          "s": 0.05,
+          "e": 0.747
+        },
+        {
+          "w": "Harvey",
+          "s": 0.747,
+          "e": 1.212
+        },
+        {
+          "w": "dropped",
+          "s": 1.212,
+          "e": 1.754
+        },
+        {
+          "w": "roughly",
+          "s": 1.754,
+          "e": 2.296
+        },
+        {
+          "w": "fifty",
+          "s": 2.296,
+          "e": 2.684
+        },
+        {
+          "w": "two",
+          "s": 2.684,
+          "e": 2.916
+        },
+        {
+          "w": "inches",
+          "s": 2.916,
+          "e": 3.381
+        },
+        {
+          "w": "of",
+          "s": 3.381,
+          "e": 3.536
+        },
+        {
+          "w": "rain",
+          "s": 3.536,
+          "e": 3.846
+        },
+        {
+          "w": "on",
+          "s": 3.846,
+          "e": 4.001
+        },
+        {
+          "w": "Southeast",
+          "s": 4.001,
+          "e": 4.698
+        },
+        {
+          "w": "Texas.",
+          "s": 4.698,
+          "e": 5.162
+        }
+      ]
+    },
+    {
+      "text": "That is more than four feet of water falling out of the sky.",
+      "start": 5.382,
+      "end": 8.871,
+      "words": [
+        {
+          "w": "That",
+          "s": 5.382,
+          "e": 5.673
+        },
+        {
+          "w": "is",
+          "s": 5.673,
+          "e": 5.818
+        },
+        {
+          "w": "more",
+          "s": 5.818,
+          "e": 6.109
+        },
+        {
+          "w": "than",
+          "s": 6.109,
+          "e": 6.4
+        },
+        {
+          "w": "four",
+          "s": 6.4,
+          "e": 6.69
+        },
+        {
+          "w": "feet",
+          "s": 6.69,
+          "e": 6.981
+        },
+        {
+          "w": "of",
+          "s": 6.981,
+          "e": 7.126
+        },
+        {
+          "w": "water",
+          "s": 7.126,
+          "e": 7.49
+        },
+        {
+          "w": "falling",
+          "s": 7.49,
+          "e": 7.999
+        },
+        {
+          "w": "out",
+          "s": 7.999,
+          "e": 8.217
+        },
+        {
+          "w": "of",
+          "s": 8.217,
+          "e": 8.362
+        },
+        {
+          "w": "the",
+          "s": 8.362,
+          "e": 8.58
+        },
+        {
+          "w": "sky.",
+          "s": 8.58,
+          "e": 8.871
+        }
+      ]
+    },
+    {
+      "text": "One trillion gallons reportedly fell on Harris County alone, in four days.",
+      "start": 9.091,
+      "end": 13.869,
+      "words": [
+        {
+          "w": "One",
+          "s": 9.091,
+          "e": 9.318
+        },
+        {
+          "w": "trillion",
+          "s": 9.318,
+          "e": 9.925
+        },
+        {
+          "w": "gallons",
+          "s": 9.925,
+          "e": 10.456
+        },
+        {
+          "w": "reportedly",
+          "s": 10.456,
+          "e": 11.214
+        },
+        {
+          "w": "fell",
+          "s": 11.214,
+          "e": 11.518
+        },
+        {
+          "w": "on",
+          "s": 11.518,
+          "e": 11.669
+        },
+        {
+          "w": "Harris",
+          "s": 11.669,
+          "e": 12.124
+        },
+        {
+          "w": "County",
+          "s": 12.124,
+          "e": 12.579
+        },
+        {
+          "w": "alone,",
+          "s": 12.579,
+          "e": 13.034
+        },
+        {
+          "w": "in",
+          "s": 13.034,
+          "e": 13.186
+        },
+        {
+          "w": "four",
+          "s": 13.186,
+          "e": 13.49
+        },
+        {
+          "w": "days.",
+          "s": 13.49,
+          "e": 13.869
+        }
+      ]
+    },
+    {
+      "text": "Arkansas sent nearly thirteen hundred soldiers and airmen to help.",
+      "start": 14.089,
+      "end": 18.294,
+      "words": [
+        {
+          "w": "Arkansas",
+          "s": 14.089,
+          "e": 14.679
+        },
+        {
+          "w": "sent",
+          "s": 14.679,
+          "e": 14.974
+        },
+        {
+          "w": "nearly",
+          "s": 14.974,
+          "e": 15.417
+        },
+        {
+          "w": "thirteen",
+          "s": 15.417,
+          "e": 16.007
+        },
+        {
+          "w": "hundred",
+          "s": 16.007,
+          "e": 16.523
+        },
+        {
+          "w": "soldiers",
+          "s": 16.523,
+          "e": 17.113
+        },
+        {
+          "w": "and",
+          "s": 17.113,
+          "e": 17.335
+        },
+        {
+          "w": "airmen",
+          "s": 17.335,
+          "e": 17.777
+        },
+        {
+          "w": "to",
+          "s": 17.777,
+          "e": 17.925
+        },
+        {
+          "w": "help.",
+          "s": 17.925,
+          "e": 18.294
+        }
+      ]
+    },
+    {
+      "text": "They brought over four hundred vehicles, including C-130s and Black Hawks.",
+      "start": 18.514,
+      "end": 23.404,
+      "words": [
+        {
+          "w": "They",
+          "s": 18.514,
+          "e": 18.819
+        },
+        {
+          "w": "brought",
+          "s": 18.819,
+          "e": 19.354
+        },
+        {
+          "w": "over",
+          "s": 19.354,
+          "e": 19.66
+        },
+        {
+          "w": "four",
+          "s": 19.66,
+          "e": 19.965
+        },
+        {
+          "w": "hundred",
+          "s": 19.965,
+          "e": 20.5
+        },
+        {
+          "w": "vehicles,",
+          "s": 20.5,
+          "e": 21.188
+        },
+        {
+          "w": "including",
+          "s": 21.188,
+          "e": 21.876
+        },
+        {
+          "w": "C-130s",
+          "s": 21.876,
+          "e": 22.334
+        },
+        {
+          "w": "and",
+          "s": 22.334,
+          "e": 22.563
+        },
+        {
+          "w": "Black",
+          "s": 22.563,
+          "e": 22.945
+        },
+        {
+          "w": "Hawks.",
+          "s": 22.945,
+          "e": 23.404
+        }
+      ]
+    },
+    {
+      "text": "Crews ran high water rescues, and even helped rescue stranded animals near Angleton.",
+      "start": 23.624,
+      "end": 29.328,
+      "words": [
+        {
+          "w": "Crews",
+          "s": 23.624,
+          "e": 24.02
+        },
+        {
+          "w": "ran",
+          "s": 24.02,
+          "e": 24.258
+        },
+        {
+          "w": "high",
+          "s": 24.258,
+          "e": 24.575
+        },
+        {
+          "w": "water",
+          "s": 24.575,
+          "e": 24.971
+        },
+        {
+          "w": "rescues,",
+          "s": 24.971,
+          "e": 25.605
+        },
+        {
+          "w": "and",
+          "s": 25.605,
+          "e": 25.842
+        },
+        {
+          "w": "even",
+          "s": 25.842,
+          "e": 26.159
+        },
+        {
+          "w": "helped",
+          "s": 26.159,
+          "e": 26.635
+        },
+        {
+          "w": "rescue",
+          "s": 26.635,
+          "e": 27.11
+        },
+        {
+          "w": "stranded",
+          "s": 27.11,
+          "e": 27.744
+        },
+        {
+          "w": "animals",
+          "s": 27.744,
+          "e": 28.298
+        },
+        {
+          "w": "near",
+          "s": 28.298,
+          "e": 28.615
+        },
+        {
+          "w": "Angleton.",
+          "s": 28.615,
+          "e": 29.328
+        }
+      ]
+    },
+    {
+      "text": "It became the Arkansas Guard's second largest domestic response, behind only Hurricane Katrina.",
+      "start": 29.548,
+      "end": 36.447,
+      "words": [
+        {
+          "w": "It",
+          "s": 29.548,
+          "e": 29.714
+        },
+        {
+          "w": "became",
+          "s": 29.714,
+          "e": 30.213
+        },
+        {
+          "w": "the",
+          "s": 30.213,
+          "e": 30.462
+        },
+        {
+          "w": "Arkansas",
+          "s": 30.462,
+          "e": 31.127
+        },
+        {
+          "w": "Guard's",
+          "s": 31.127,
+          "e": 31.709
+        },
+        {
+          "w": "second",
+          "s": 31.709,
+          "e": 32.208
+        },
+        {
+          "w": "largest",
+          "s": 32.208,
+          "e": 32.79
+        },
+        {
+          "w": "domestic",
+          "s": 32.79,
+          "e": 33.455
+        },
+        {
+          "w": "response,",
+          "s": 33.455,
+          "e": 34.203
+        },
+        {
+          "w": "behind",
+          "s": 34.203,
+          "e": 34.701
+        },
+        {
+          "w": "only",
+          "s": 34.701,
+          "e": 35.034
+        },
+        {
+          "w": "Hurricane",
+          "s": 35.034,
+          "e": 35.782
+        },
+        {
+          "w": "Katrina.",
+          "s": 35.782,
+          "e": 36.447
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 36.67
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.02
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-26/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-26-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-26/ccf-20261201-26.mp4"
 }

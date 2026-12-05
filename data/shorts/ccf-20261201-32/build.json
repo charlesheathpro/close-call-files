@@ -1,7 +1,596 @@
 {
   "short_id": "ccf-20261201-32",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T01:17:17Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 252 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"56e0241b8e29bc29a2d22cdfdd8a3abc\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T05:11:25Z",
+  "duration": 37.336,
+  "source_resolution": "3840x2160",
+  "timeline": [
+    {
+      "text": "Flames burned on the hillside above Highway 1 in Big Sur.",
+      "start": 0.05,
+      "end": 3.526,
+      "words": [
+        {
+          "w": "Flames",
+          "s": 0.05,
+          "e": 0.485
+        },
+        {
+          "w": "burned",
+          "s": 0.485,
+          "e": 0.919
+        },
+        {
+          "w": "on",
+          "s": 0.919,
+          "e": 1.064
+        },
+        {
+          "w": "the",
+          "s": 1.064,
+          "e": 1.281
+        },
+        {
+          "w": "hillside",
+          "s": 1.281,
+          "e": 1.861
+        },
+        {
+          "w": "above",
+          "s": 1.861,
+          "e": 2.223
+        },
+        {
+          "w": "Highway",
+          "s": 2.223,
+          "e": 2.73
+        },
+        {
+          "w": "1",
+          "s": 2.73,
+          "e": 2.875
+        },
+        {
+          "w": "in",
+          "s": 2.875,
+          "e": 3.019
+        },
+        {
+          "w": "Big",
+          "s": 3.019,
+          "e": 3.237
+        },
+        {
+          "w": "Sur.",
+          "s": 3.237,
+          "e": 3.526
+        }
+      ]
+    },
+    {
+      "text": "This was the Plaskett Fire, in the Los Padres National Forest, on August thirtieth, twenty twenty six.",
+      "start": 3.746,
+      "end": 10.534,
+      "words": [
+        {
+          "w": "This",
+          "s": 3.746,
+          "e": 4.062
+        },
+        {
+          "w": "was",
+          "s": 4.062,
+          "e": 4.299
+        },
+        {
+          "w": "the",
+          "s": 4.299,
+          "e": 4.536
+        },
+        {
+          "w": "Plaskett",
+          "s": 4.536,
+          "e": 5.167
+        },
+        {
+          "w": "Fire,",
+          "s": 5.167,
+          "e": 5.562
+        },
+        {
+          "w": "in",
+          "s": 5.562,
+          "e": 5.719
+        },
+        {
+          "w": "the",
+          "s": 5.719,
+          "e": 5.956
+        },
+        {
+          "w": "Los",
+          "s": 5.956,
+          "e": 6.193
+        },
+        {
+          "w": "Padres",
+          "s": 6.193,
+          "e": 6.667
+        },
+        {
+          "w": "National",
+          "s": 6.667,
+          "e": 7.298
+        },
+        {
+          "w": "Forest,",
+          "s": 7.298,
+          "e": 7.85
+        },
+        {
+          "w": "on",
+          "s": 7.85,
+          "e": 8.008
+        },
+        {
+          "w": "August",
+          "s": 8.008,
+          "e": 8.482
+        },
+        {
+          "w": "thirtieth,",
+          "s": 8.482,
+          "e": 9.271
+        },
+        {
+          "w": "twenty",
+          "s": 9.271,
+          "e": 9.744
+        },
+        {
+          "w": "twenty",
+          "s": 9.744,
+          "e": 10.218
+        },
+        {
+          "w": "six.",
+          "s": 10.218,
+          "e": 10.534
+        }
+      ]
+    },
+    {
+      "text": "Just below it ran the Willow Creek Bridge on the coast highway.",
+      "start": 10.754,
+      "end": 14.452,
+      "words": [
+        {
+          "w": "Just",
+          "s": 10.754,
+          "e": 11.038
+        },
+        {
+          "w": "below",
+          "s": 11.038,
+          "e": 11.394
+        },
+        {
+          "w": "it",
+          "s": 11.394,
+          "e": 11.536
+        },
+        {
+          "w": "ran",
+          "s": 11.536,
+          "e": 11.749
+        },
+        {
+          "w": "the",
+          "s": 11.749,
+          "e": 11.963
+        },
+        {
+          "w": "Willow",
+          "s": 11.963,
+          "e": 12.39
+        },
+        {
+          "w": "Creek",
+          "s": 12.39,
+          "e": 12.745
+        },
+        {
+          "w": "Bridge",
+          "s": 12.745,
+          "e": 13.172
+        },
+        {
+          "w": "on",
+          "s": 13.172,
+          "e": 13.314
+        },
+        {
+          "w": "the",
+          "s": 13.314,
+          "e": 13.528
+        },
+        {
+          "w": "coast",
+          "s": 13.528,
+          "e": 13.883
+        },
+        {
+          "w": "highway.",
+          "s": 13.883,
+          "e": 14.452
+        }
+      ]
+    },
+    {
+      "text": "Smoke poured off the ridge as the fire worked through the brush.",
+      "start": 14.672,
+      "end": 18.234,
+      "words": [
+        {
+          "w": "Smoke",
+          "s": 14.672,
+          "e": 15.008
+        },
+        {
+          "w": "poured",
+          "s": 15.008,
+          "e": 15.412
+        },
+        {
+          "w": "off",
+          "s": 15.412,
+          "e": 15.613
+        },
+        {
+          "w": "the",
+          "s": 15.613,
+          "e": 15.815
+        },
+        {
+          "w": "ridge",
+          "s": 15.815,
+          "e": 16.151
+        },
+        {
+          "w": "as",
+          "s": 16.151,
+          "e": 16.285
+        },
+        {
+          "w": "the",
+          "s": 16.285,
+          "e": 16.487
+        },
+        {
+          "w": "fire",
+          "s": 16.487,
+          "e": 16.756
+        },
+        {
+          "w": "worked",
+          "s": 16.756,
+          "e": 17.159
+        },
+        {
+          "w": "through",
+          "s": 17.159,
+          "e": 17.629
+        },
+        {
+          "w": "the",
+          "s": 17.629,
+          "e": 17.831
+        },
+        {
+          "w": "brush.",
+          "s": 17.831,
+          "e": 18.234
+        }
+      ]
+    },
+    {
+      "text": "Steep slopes are dangerous because flames preheat the fuel just uphill and the fire runs faster.",
+      "start": 18.454,
+      "end": 25.071,
+      "words": [
+        {
+          "w": "Steep",
+          "s": 18.454,
+          "e": 18.862
+        },
+        {
+          "w": "slopes",
+          "s": 18.862,
+          "e": 19.352
+        },
+        {
+          "w": "are",
+          "s": 19.352,
+          "e": 19.598
+        },
+        {
+          "w": "dangerous",
+          "s": 19.598,
+          "e": 20.333
+        },
+        {
+          "w": "because",
+          "s": 20.333,
+          "e": 20.905
+        },
+        {
+          "w": "flames",
+          "s": 20.905,
+          "e": 21.395
+        },
+        {
+          "w": "preheat",
+          "s": 21.395,
+          "e": 21.966
+        },
+        {
+          "w": "the",
+          "s": 21.966,
+          "e": 22.212
+        },
+        {
+          "w": "fuel",
+          "s": 22.212,
+          "e": 22.538
+        },
+        {
+          "w": "just",
+          "s": 22.538,
+          "e": 22.865
+        },
+        {
+          "w": "uphill",
+          "s": 22.865,
+          "e": 23.355
+        },
+        {
+          "w": "and",
+          "s": 23.355,
+          "e": 23.6
+        },
+        {
+          "w": "the",
+          "s": 23.6,
+          "e": 23.845
+        },
+        {
+          "w": "fire",
+          "s": 23.845,
+          "e": 24.172
+        },
+        {
+          "w": "runs",
+          "s": 24.172,
+          "e": 24.499
+        },
+        {
+          "w": "faster.",
+          "s": 24.499,
+          "e": 25.071
+        }
+      ]
+    },
+    {
+      "text": "It had started on August twenty sixth and grew past thirty thousand acres.",
+      "start": 25.291,
+      "end": 29.958,
+      "words": [
+        {
+          "w": "It",
+          "s": 25.291,
+          "e": 25.441
+        },
+        {
+          "w": "had",
+          "s": 25.441,
+          "e": 25.667
+        },
+        {
+          "w": "started",
+          "s": 25.667,
+          "e": 26.194
+        },
+        {
+          "w": "on",
+          "s": 26.194,
+          "e": 26.345
+        },
+        {
+          "w": "August",
+          "s": 26.345,
+          "e": 26.796
+        },
+        {
+          "w": "twenty",
+          "s": 26.796,
+          "e": 27.248
+        },
+        {
+          "w": "sixth",
+          "s": 27.248,
+          "e": 27.625
+        },
+        {
+          "w": "and",
+          "s": 27.625,
+          "e": 27.85
+        },
+        {
+          "w": "grew",
+          "s": 27.85,
+          "e": 28.152
+        },
+        {
+          "w": "past",
+          "s": 28.152,
+          "e": 28.453
+        },
+        {
+          "w": "thirty",
+          "s": 28.453,
+          "e": 28.904
+        },
+        {
+          "w": "thousand",
+          "s": 28.904,
+          "e": 29.507
+        },
+        {
+          "w": "acres.",
+          "s": 29.507,
+          "e": 29.958
+        }
+      ]
+    },
+    {
+      "text": "The Plaskett Fire was declared one hundred percent contained at thirty thousand one hundred twenty four acres.",
+      "start": 30.178,
+      "end": 37.136,
+      "words": [
+        {
+          "w": "The",
+          "s": 30.178,
+          "e": 30.4
+        },
+        {
+          "w": "Plaskett",
+          "s": 30.4,
+          "e": 30.993
+        },
+        {
+          "w": "Fire",
+          "s": 30.993,
+          "e": 31.289
+        },
+        {
+          "w": "was",
+          "s": 31.289,
+          "e": 31.511
+        },
+        {
+          "w": "declared",
+          "s": 31.511,
+          "e": 32.103
+        },
+        {
+          "w": "one",
+          "s": 32.103,
+          "e": 32.325
+        },
+        {
+          "w": "hundred",
+          "s": 32.325,
+          "e": 32.843
+        },
+        {
+          "w": "percent",
+          "s": 32.843,
+          "e": 33.361
+        },
+        {
+          "w": "contained",
+          "s": 33.361,
+          "e": 34.027
+        },
+        {
+          "w": "at",
+          "s": 34.027,
+          "e": 34.175
+        },
+        {
+          "w": "thirty",
+          "s": 34.175,
+          "e": 34.619
+        },
+        {
+          "w": "thousand",
+          "s": 34.619,
+          "e": 35.212
+        },
+        {
+          "w": "one",
+          "s": 35.212,
+          "e": 35.434
+        },
+        {
+          "w": "hundred",
+          "s": 35.434,
+          "e": 35.952
+        },
+        {
+          "w": "twenty",
+          "s": 35.952,
+          "e": 36.396
+        },
+        {
+          "w": "four",
+          "s": 36.396,
+          "e": 36.692
+        },
+        {
+          "w": "acres.",
+          "s": 36.692,
+          "e": 37.136
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 37.37
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.03
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-32/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-32-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-32/ccf-20261201-32.mp4"
 }

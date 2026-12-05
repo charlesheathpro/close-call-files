@@ -1,7 +1,596 @@
 {
   "short_id": "ccf-20261201-18",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T17:30:50Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 234 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"6b85d39c49f2824ee400d38f4e07d22f\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T05:29:33Z",
+  "duration": 34.46,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "A carrier's last line of defense opened fire.",
+      "start": 0.05,
+      "end": 2.851,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.194
+        },
+        {
+          "w": "carrier's",
+          "s": 0.194,
+          "e": 0.84
+        },
+        {
+          "w": "last",
+          "s": 0.84,
+          "e": 1.127
+        },
+        {
+          "w": "line",
+          "s": 1.127,
+          "e": 1.415
+        },
+        {
+          "w": "of",
+          "s": 1.415,
+          "e": 1.558
+        },
+        {
+          "w": "defense",
+          "s": 1.558,
+          "e": 2.061
+        },
+        {
+          "w": "opened",
+          "s": 2.061,
+          "e": 2.492
+        },
+        {
+          "w": "fire.",
+          "s": 2.492,
+          "e": 2.851
+        }
+      ]
+    },
+    {
+      "text": "This is the aircraft carrier Nimitz, in the Pacific Ocean, on August first, twenty twenty four.",
+      "start": 3.071,
+      "end": 9.034,
+      "words": [
+        {
+          "w": "This",
+          "s": 3.071,
+          "e": 3.369
+        },
+        {
+          "w": "is",
+          "s": 3.369,
+          "e": 3.519
+        },
+        {
+          "w": "the",
+          "s": 3.519,
+          "e": 3.742
+        },
+        {
+          "w": "aircraft",
+          "s": 3.742,
+          "e": 4.338
+        },
+        {
+          "w": "carrier",
+          "s": 4.338,
+          "e": 4.86
+        },
+        {
+          "w": "Nimitz,",
+          "s": 4.86,
+          "e": 5.382
+        },
+        {
+          "w": "in",
+          "s": 5.382,
+          "e": 5.531
+        },
+        {
+          "w": "the",
+          "s": 5.531,
+          "e": 5.755
+        },
+        {
+          "w": "Pacific",
+          "s": 5.755,
+          "e": 6.276
+        },
+        {
+          "w": "Ocean,",
+          "s": 6.276,
+          "e": 6.724
+        },
+        {
+          "w": "on",
+          "s": 6.724,
+          "e": 6.873
+        },
+        {
+          "w": "August",
+          "s": 6.873,
+          "e": 7.32
+        },
+        {
+          "w": "first,",
+          "s": 7.32,
+          "e": 7.767
+        },
+        {
+          "w": "twenty",
+          "s": 7.767,
+          "e": 8.214
+        },
+        {
+          "w": "twenty",
+          "s": 8.214,
+          "e": 8.661
+        },
+        {
+          "w": "four.",
+          "s": 8.661,
+          "e": 9.034
+        }
+      ]
+    },
+    {
+      "text": "The white dome is the Phalanx close in weapon system, a radar guided twenty millimeter Gatling gun.",
+      "start": 9.254,
+      "end": 15.82,
+      "words": [
+        {
+          "w": "The",
+          "s": 9.254,
+          "e": 9.489
+        },
+        {
+          "w": "white",
+          "s": 9.489,
+          "e": 9.879
+        },
+        {
+          "w": "dome",
+          "s": 9.879,
+          "e": 10.192
+        },
+        {
+          "w": "is",
+          "s": 10.192,
+          "e": 10.348
+        },
+        {
+          "w": "the",
+          "s": 10.348,
+          "e": 10.583
+        },
+        {
+          "w": "Phalanx",
+          "s": 10.583,
+          "e": 11.13
+        },
+        {
+          "w": "close",
+          "s": 11.13,
+          "e": 11.521
+        },
+        {
+          "w": "in",
+          "s": 11.521,
+          "e": 11.677
+        },
+        {
+          "w": "weapon",
+          "s": 11.677,
+          "e": 12.146
+        },
+        {
+          "w": "system,",
+          "s": 12.146,
+          "e": 12.693
+        },
+        {
+          "w": "a",
+          "s": 12.693,
+          "e": 12.85
+        },
+        {
+          "w": "radar",
+          "s": 12.85,
+          "e": 13.24
+        },
+        {
+          "w": "guided",
+          "s": 13.24,
+          "e": 13.709
+        },
+        {
+          "w": "twenty",
+          "s": 13.709,
+          "e": 14.178
+        },
+        {
+          "w": "millimeter",
+          "s": 14.178,
+          "e": 14.96
+        },
+        {
+          "w": "Gatling",
+          "s": 14.96,
+          "e": 15.507
+        },
+        {
+          "w": "gun.",
+          "s": 15.507,
+          "e": 15.82
+        }
+      ]
+    },
+    {
+      "text": "If a missile gets past every other defense, Phalanx tracks it on its own radar and throws a stream of rounds into its path.",
+      "start": 16.04,
+      "end": 24.04,
+      "words": [
+        {
+          "w": "If",
+          "s": 16.04,
+          "e": 16.197
+        },
+        {
+          "w": "a",
+          "s": 16.197,
+          "e": 16.354
+        },
+        {
+          "w": "missile",
+          "s": 16.354,
+          "e": 16.903
+        },
+        {
+          "w": "gets",
+          "s": 16.903,
+          "e": 17.216
+        },
+        {
+          "w": "past",
+          "s": 17.216,
+          "e": 17.53
+        },
+        {
+          "w": "every",
+          "s": 17.53,
+          "e": 17.922
+        },
+        {
+          "w": "other",
+          "s": 17.922,
+          "e": 18.315
+        },
+        {
+          "w": "defense,",
+          "s": 18.315,
+          "e": 18.942
+        },
+        {
+          "w": "Phalanx",
+          "s": 18.942,
+          "e": 19.491
+        },
+        {
+          "w": "tracks",
+          "s": 19.491,
+          "e": 19.962
+        },
+        {
+          "w": "it",
+          "s": 19.962,
+          "e": 20.119
+        },
+        {
+          "w": "on",
+          "s": 20.119,
+          "e": 20.275
+        },
+        {
+          "w": "its",
+          "s": 20.275,
+          "e": 20.511
+        },
+        {
+          "w": "own",
+          "s": 20.511,
+          "e": 20.746
+        },
+        {
+          "w": "radar",
+          "s": 20.746,
+          "e": 21.138
+        },
+        {
+          "w": "and",
+          "s": 21.138,
+          "e": 21.374
+        },
+        {
+          "w": "throws",
+          "s": 21.374,
+          "e": 21.844
+        },
+        {
+          "w": "a",
+          "s": 21.844,
+          "e": 22.001
+        },
+        {
+          "w": "stream",
+          "s": 22.001,
+          "e": 22.472
+        },
+        {
+          "w": "of",
+          "s": 22.472,
+          "e": 22.629
+        },
+        {
+          "w": "rounds",
+          "s": 22.629,
+          "e": 23.099
+        },
+        {
+          "w": "into",
+          "s": 23.099,
+          "e": 23.413
+        },
+        {
+          "w": "its",
+          "s": 23.413,
+          "e": 23.648
+        },
+        {
+          "w": "path.",
+          "s": 23.648,
+          "e": 24.04
+        }
+      ]
+    },
+    {
+      "text": "That day, the crew ran it in a live fire.",
+      "start": 24.26,
+      "end": 26.529,
+      "words": [
+        {
+          "w": "That",
+          "s": 24.26,
+          "e": 24.535
+        },
+        {
+          "w": "day,",
+          "s": 24.535,
+          "e": 24.81
+        },
+        {
+          "w": "the",
+          "s": 24.81,
+          "e": 25.017
+        },
+        {
+          "w": "crew",
+          "s": 25.017,
+          "e": 25.292
+        },
+        {
+          "w": "ran",
+          "s": 25.292,
+          "e": 25.498
+        },
+        {
+          "w": "it",
+          "s": 25.498,
+          "e": 25.635
+        },
+        {
+          "w": "in",
+          "s": 25.635,
+          "e": 25.773
+        },
+        {
+          "w": "a",
+          "s": 25.773,
+          "e": 25.91
+        },
+        {
+          "w": "live",
+          "s": 25.91,
+          "e": 26.185
+        },
+        {
+          "w": "fire.",
+          "s": 26.185,
+          "e": 26.529
+        }
+      ]
+    },
+    {
+      "text": "Smoke poured off the barrels as the mount swung out over the sea.",
+      "start": 26.749,
+      "end": 30.576,
+      "words": [
+        {
+          "w": "Smoke",
+          "s": 26.749,
+          "e": 27.11
+        },
+        {
+          "w": "poured",
+          "s": 27.11,
+          "e": 27.543
+        },
+        {
+          "w": "off",
+          "s": 27.543,
+          "e": 27.76
+        },
+        {
+          "w": "the",
+          "s": 27.76,
+          "e": 27.976
+        },
+        {
+          "w": "barrels",
+          "s": 27.976,
+          "e": 28.482
+        },
+        {
+          "w": "as",
+          "s": 28.482,
+          "e": 28.626
+        },
+        {
+          "w": "the",
+          "s": 28.626,
+          "e": 28.843
+        },
+        {
+          "w": "mount",
+          "s": 28.843,
+          "e": 29.204
+        },
+        {
+          "w": "swung",
+          "s": 29.204,
+          "e": 29.565
+        },
+        {
+          "w": "out",
+          "s": 29.565,
+          "e": 29.782
+        },
+        {
+          "w": "over",
+          "s": 29.782,
+          "e": 30.071
+        },
+        {
+          "w": "the",
+          "s": 30.071,
+          "e": 30.287
+        },
+        {
+          "w": "sea.",
+          "s": 30.287,
+          "e": 30.576
+        }
+      ]
+    },
+    {
+      "text": "Nimitz completed its Phalanx live fire out on the Pacific.",
+      "start": 30.796,
+      "end": 34.26,
+      "words": [
+        {
+          "w": "Nimitz",
+          "s": 30.796,
+          "e": 31.22
+        },
+        {
+          "w": "completed",
+          "s": 31.22,
+          "e": 31.857
+        },
+        {
+          "w": "its",
+          "s": 31.857,
+          "e": 32.069
+        },
+        {
+          "w": "Phalanx",
+          "s": 32.069,
+          "e": 32.563
+        },
+        {
+          "w": "live",
+          "s": 32.563,
+          "e": 32.846
+        },
+        {
+          "w": "fire",
+          "s": 32.846,
+          "e": 33.129
+        },
+        {
+          "w": "out",
+          "s": 33.129,
+          "e": 33.341
+        },
+        {
+          "w": "on",
+          "s": 33.341,
+          "e": 33.482
+        },
+        {
+          "w": "the",
+          "s": 33.482,
+          "e": 33.695
+        },
+        {
+          "w": "Pacific.",
+          "s": 33.695,
+          "e": 34.26
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 34.47
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.007
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-18/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-18-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-18/ccf-20261201-18.mp4"
 }

@@ -1,7 +1,676 @@
 {
   "short_id": "ccf-20261201-19",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T17:30:51Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 306 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"edf8783e48b0621f5217080b15687dcf\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T05:27:49Z",
+  "duration": 47.399,
+  "source_resolution": "1024x576",
+  "timeline": [
+    {
+      "text": "One charge in the dirt. One fireball. Then a column of earth climbing into the sky.",
+      "start": 0.05,
+      "end": 5.777,
+      "words": [
+        {
+          "w": "One",
+          "s": 0.05,
+          "e": 0.299
+        },
+        {
+          "w": "charge",
+          "s": 0.299,
+          "e": 0.797
+        },
+        {
+          "w": "in",
+          "s": 0.797,
+          "e": 0.963
+        },
+        {
+          "w": "the",
+          "s": 0.963,
+          "e": 1.212
+        },
+        {
+          "w": "dirt.",
+          "s": 1.212,
+          "e": 1.627
+        },
+        {
+          "w": "One",
+          "s": 1.627,
+          "e": 1.876
+        },
+        {
+          "w": "fireball.",
+          "s": 1.876,
+          "e": 2.623
+        },
+        {
+          "w": "Then",
+          "s": 2.623,
+          "e": 2.955
+        },
+        {
+          "w": "a",
+          "s": 2.955,
+          "e": 3.121
+        },
+        {
+          "w": "column",
+          "s": 3.121,
+          "e": 3.619
+        },
+        {
+          "w": "of",
+          "s": 3.619,
+          "e": 3.785
+        },
+        {
+          "w": "earth",
+          "s": 3.785,
+          "e": 4.2
+        },
+        {
+          "w": "climbing",
+          "s": 4.2,
+          "e": 4.864
+        },
+        {
+          "w": "into",
+          "s": 4.864,
+          "e": 5.196
+        },
+        {
+          "w": "the",
+          "s": 5.196,
+          "e": 5.445
+        },
+        {
+          "w": "sky.",
+          "s": 5.445,
+          "e": 5.777
+        }
+      ]
+    },
+    {
+      "text": "This was Sattahip Naval Base, Thailand, during Exercise Cobra Gold, on March third, twenty twenty.",
+      "start": 5.997,
+      "end": 12.659,
+      "words": [
+        {
+          "w": "This",
+          "s": 5.997,
+          "e": 6.314
+        },
+        {
+          "w": "was",
+          "s": 6.314,
+          "e": 6.552
+        },
+        {
+          "w": "Sattahip",
+          "s": 6.552,
+          "e": 7.186
+        },
+        {
+          "w": "Naval",
+          "s": 7.186,
+          "e": 7.583
+        },
+        {
+          "w": "Base,",
+          "s": 7.583,
+          "e": 7.979
+        },
+        {
+          "w": "Thailand,",
+          "s": 7.979,
+          "e": 8.693
+        },
+        {
+          "w": "during",
+          "s": 8.693,
+          "e": 9.169
+        },
+        {
+          "w": "Exercise",
+          "s": 9.169,
+          "e": 9.804
+        },
+        {
+          "w": "Cobra",
+          "s": 9.804,
+          "e": 10.2
+        },
+        {
+          "w": "Gold,",
+          "s": 10.2,
+          "e": 10.597
+        },
+        {
+          "w": "on",
+          "s": 10.597,
+          "e": 10.755
+        },
+        {
+          "w": "March",
+          "s": 10.755,
+          "e": 11.152
+        },
+        {
+          "w": "third,",
+          "s": 11.152,
+          "e": 11.628
+        },
+        {
+          "w": "twenty",
+          "s": 11.628,
+          "e": 12.104
+        },
+        {
+          "w": "twenty.",
+          "s": 12.104,
+          "e": 12.659
+        }
+      ]
+    },
+    {
+      "text": "U.S. Navy Underwater Construction Team Two worked side by side with Royal Thai Navy sailors.",
+      "start": 12.879,
+      "end": 19.663,
+      "words": [
+        {
+          "w": "U.S.",
+          "s": 12.879,
+          "e": 13.227
+        },
+        {
+          "w": "Navy",
+          "s": 13.227,
+          "e": 13.575
+        },
+        {
+          "w": "Underwater",
+          "s": 13.575,
+          "e": 14.444
+        },
+        {
+          "w": "Construction",
+          "s": 14.444,
+          "e": 15.488
+        },
+        {
+          "w": "Team",
+          "s": 15.488,
+          "e": 15.836
+        },
+        {
+          "w": "Two",
+          "s": 15.836,
+          "e": 16.097
+        },
+        {
+          "w": "worked",
+          "s": 16.097,
+          "e": 16.619
+        },
+        {
+          "w": "side",
+          "s": 16.619,
+          "e": 16.967
+        },
+        {
+          "w": "by",
+          "s": 16.967,
+          "e": 17.14
+        },
+        {
+          "w": "side",
+          "s": 17.14,
+          "e": 17.488
+        },
+        {
+          "w": "with",
+          "s": 17.488,
+          "e": 17.836
+        },
+        {
+          "w": "Royal",
+          "s": 17.836,
+          "e": 18.271
+        },
+        {
+          "w": "Thai",
+          "s": 18.271,
+          "e": 18.619
+        },
+        {
+          "w": "Navy",
+          "s": 18.619,
+          "e": 18.967
+        },
+        {
+          "w": "sailors.",
+          "s": 18.967,
+          "e": 19.663
+        }
+      ]
+    },
+    {
+      "text": "They wrapped charges around a tree trunk and dug others into the ground.",
+      "start": 19.883,
+      "end": 24.032,
+      "words": [
+        {
+          "w": "They",
+          "s": 19.883,
+          "e": 20.155
+        },
+        {
+          "w": "wrapped",
+          "s": 20.155,
+          "e": 20.631
+        },
+        {
+          "w": "charges",
+          "s": 20.631,
+          "e": 21.107
+        },
+        {
+          "w": "around",
+          "s": 21.107,
+          "e": 21.515
+        },
+        {
+          "w": "a",
+          "s": 21.515,
+          "e": 21.651
+        },
+        {
+          "w": "tree",
+          "s": 21.651,
+          "e": 21.923
+        },
+        {
+          "w": "trunk",
+          "s": 21.923,
+          "e": 22.263
+        },
+        {
+          "w": "and",
+          "s": 22.263,
+          "e": 22.468
+        },
+        {
+          "w": "dug",
+          "s": 22.468,
+          "e": 22.672
+        },
+        {
+          "w": "others",
+          "s": 22.672,
+          "e": 23.08
+        },
+        {
+          "w": "into",
+          "s": 23.08,
+          "e": 23.352
+        },
+        {
+          "w": "the",
+          "s": 23.352,
+          "e": 23.556
+        },
+        {
+          "w": "ground.",
+          "s": 23.556,
+          "e": 24.032
+        }
+      ]
+    },
+    {
+      "text": "Underwater construction divers use explosives to clear obstacles from harbors and beaches, and they practice with the same kinds of charges on land.",
+      "start": 24.252,
+      "end": 33.954,
+      "words": [
+        {
+          "w": "Underwater",
+          "s": 24.252,
+          "e": 25.022
+        },
+        {
+          "w": "construction",
+          "s": 25.022,
+          "e": 25.946
+        },
+        {
+          "w": "divers",
+          "s": 25.946,
+          "e": 26.408
+        },
+        {
+          "w": "use",
+          "s": 26.408,
+          "e": 26.639
+        },
+        {
+          "w": "explosives",
+          "s": 26.639,
+          "e": 27.409
+        },
+        {
+          "w": "to",
+          "s": 27.409,
+          "e": 27.563
+        },
+        {
+          "w": "clear",
+          "s": 27.563,
+          "e": 27.948
+        },
+        {
+          "w": "obstacles",
+          "s": 27.948,
+          "e": 28.641
+        },
+        {
+          "w": "from",
+          "s": 28.641,
+          "e": 28.949
+        },
+        {
+          "w": "harbors",
+          "s": 28.949,
+          "e": 29.488
+        },
+        {
+          "w": "and",
+          "s": 29.488,
+          "e": 29.719
+        },
+        {
+          "w": "beaches,",
+          "s": 29.719,
+          "e": 30.335
+        },
+        {
+          "w": "and",
+          "s": 30.335,
+          "e": 30.566
+        },
+        {
+          "w": "they",
+          "s": 30.566,
+          "e": 30.874
+        },
+        {
+          "w": "practice",
+          "s": 30.874,
+          "e": 31.49
+        },
+        {
+          "w": "with",
+          "s": 31.49,
+          "e": 31.798
+        },
+        {
+          "w": "the",
+          "s": 31.798,
+          "e": 32.029
+        },
+        {
+          "w": "same",
+          "s": 32.029,
+          "e": 32.337
+        },
+        {
+          "w": "kinds",
+          "s": 32.337,
+          "e": 32.722
+        },
+        {
+          "w": "of",
+          "s": 32.722,
+          "e": 32.876
+        },
+        {
+          "w": "charges",
+          "s": 32.876,
+          "e": 33.415
+        },
+        {
+          "w": "on",
+          "s": 33.415,
+          "e": 33.569
+        },
+        {
+          "w": "land.",
+          "s": 33.569,
+          "e": 33.954
+        }
+      ]
+    },
+    {
+      "text": "Then everyone pulled back, and the hillside went up, one blast after another.",
+      "start": 34.174,
+      "end": 38.972,
+      "words": [
+        {
+          "w": "Then",
+          "s": 34.174,
+          "e": 34.469
+        },
+        {
+          "w": "everyone",
+          "s": 34.469,
+          "e": 35.06
+        },
+        {
+          "w": "pulled",
+          "s": 35.06,
+          "e": 35.503
+        },
+        {
+          "w": "back,",
+          "s": 35.503,
+          "e": 35.872
+        },
+        {
+          "w": "and",
+          "s": 35.872,
+          "e": 36.093
+        },
+        {
+          "w": "the",
+          "s": 36.093,
+          "e": 36.315
+        },
+        {
+          "w": "hillside",
+          "s": 36.315,
+          "e": 36.905
+        },
+        {
+          "w": "went",
+          "s": 36.905,
+          "e": 37.2
+        },
+        {
+          "w": "up,",
+          "s": 37.2,
+          "e": 37.422
+        },
+        {
+          "w": "one",
+          "s": 37.422,
+          "e": 37.643
+        },
+        {
+          "w": "blast",
+          "s": 37.643,
+          "e": 38.012
+        },
+        {
+          "w": "after",
+          "s": 38.012,
+          "e": 38.381
+        },
+        {
+          "w": "another.",
+          "s": 38.381,
+          "e": 38.972
+        }
+      ]
+    },
+    {
+      "text": "The charges went off across the range at Sattahip, cloud after cloud, and the surface detonation exercise was complete.",
+      "start": 39.192,
+      "end": 47.199,
+      "words": [
+        {
+          "w": "The",
+          "s": 39.192,
+          "e": 39.43
+        },
+        {
+          "w": "charges",
+          "s": 39.43,
+          "e": 39.984
+        },
+        {
+          "w": "went",
+          "s": 39.984,
+          "e": 40.302
+        },
+        {
+          "w": "off",
+          "s": 40.302,
+          "e": 40.539
+        },
+        {
+          "w": "across",
+          "s": 40.539,
+          "e": 41.015
+        },
+        {
+          "w": "the",
+          "s": 41.015,
+          "e": 41.253
+        },
+        {
+          "w": "range",
+          "s": 41.253,
+          "e": 41.649
+        },
+        {
+          "w": "at",
+          "s": 41.649,
+          "e": 41.808
+        },
+        {
+          "w": "Sattahip,",
+          "s": 41.808,
+          "e": 42.521
+        },
+        {
+          "w": "cloud",
+          "s": 42.521,
+          "e": 42.918
+        },
+        {
+          "w": "after",
+          "s": 42.918,
+          "e": 43.314
+        },
+        {
+          "w": "cloud,",
+          "s": 43.314,
+          "e": 43.79
+        },
+        {
+          "w": "and",
+          "s": 43.79,
+          "e": 44.028
+        },
+        {
+          "w": "the",
+          "s": 44.028,
+          "e": 44.266
+        },
+        {
+          "w": "surface",
+          "s": 44.266,
+          "e": 44.821
+        },
+        {
+          "w": "detonation",
+          "s": 44.821,
+          "e": 45.613
+        },
+        {
+          "w": "exercise",
+          "s": 45.613,
+          "e": 46.248
+        },
+        {
+          "w": "was",
+          "s": 46.248,
+          "e": 46.486
+        },
+        {
+          "w": "complete.",
+          "s": 46.486,
+          "e": 47.199
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 47.4
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.001
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-19/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-19-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-19/ccf-20261201-19.mp4"
 }

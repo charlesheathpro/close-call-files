@@ -1,7 +1,486 @@
 {
   "short_id": "ccf-20261201-30",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T01:08:13Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 180 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"896fc09537e771872b70e6772e2febd6\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T05:14:09Z",
+  "duration": 26.574,
+  "source_resolution": "3840x2160",
+  "timeline": [
+    {
+      "text": "Marines crouched behind a shield as the charge blew.",
+      "start": 0.05,
+      "end": 3.161,
+      "words": [
+        {
+          "w": "Marines",
+          "s": 0.05,
+          "e": 0.534
+        },
+        {
+          "w": "crouched",
+          "s": 0.534,
+          "e": 1.087
+        },
+        {
+          "w": "behind",
+          "s": 1.087,
+          "e": 1.502
+        },
+        {
+          "w": "a",
+          "s": 1.502,
+          "e": 1.64
+        },
+        {
+          "w": "shield",
+          "s": 1.64,
+          "e": 2.055
+        },
+        {
+          "w": "as",
+          "s": 2.055,
+          "e": 2.193
+        },
+        {
+          "w": "the",
+          "s": 2.193,
+          "e": 2.4
+        },
+        {
+          "w": "charge",
+          "s": 2.4,
+          "e": 2.815
+        },
+        {
+          "w": "blew.",
+          "s": 2.815,
+          "e": 3.161
+        }
+      ]
+    },
+    {
+      "text": "They were with the 31st Marine Expeditionary Unit, on a demolition range at Camp Fuji, Japan.",
+      "start": 3.381,
+      "end": 10.247,
+      "words": [
+        {
+          "w": "They",
+          "s": 3.381,
+          "e": 3.728
+        },
+        {
+          "w": "were",
+          "s": 3.728,
+          "e": 4.076
+        },
+        {
+          "w": "with",
+          "s": 4.076,
+          "e": 4.424
+        },
+        {
+          "w": "the",
+          "s": 4.424,
+          "e": 4.685
+        },
+        {
+          "w": "31st",
+          "s": 4.685,
+          "e": 5.032
+        },
+        {
+          "w": "Marine",
+          "s": 5.032,
+          "e": 5.554
+        },
+        {
+          "w": "Expeditionary",
+          "s": 5.554,
+          "e": 6.684
+        },
+        {
+          "w": "Unit,",
+          "s": 6.684,
+          "e": 7.118
+        },
+        {
+          "w": "on",
+          "s": 7.118,
+          "e": 7.292
+        },
+        {
+          "w": "a",
+          "s": 7.292,
+          "e": 7.466
+        },
+        {
+          "w": "demolition",
+          "s": 7.466,
+          "e": 8.335
+        },
+        {
+          "w": "range",
+          "s": 8.335,
+          "e": 8.77
+        },
+        {
+          "w": "at",
+          "s": 8.77,
+          "e": 8.944
+        },
+        {
+          "w": "Camp",
+          "s": 8.944,
+          "e": 9.291
+        },
+        {
+          "w": "Fuji,",
+          "s": 9.291,
+          "e": 9.726
+        },
+        {
+          "w": "Japan.",
+          "s": 9.726,
+          "e": 10.247
+        }
+      ]
+    },
+    {
+      "text": "First, they fixed charges to wooden doors set up as targets.",
+      "start": 10.467,
+      "end": 14.349,
+      "words": [
+        {
+          "w": "First,",
+          "s": 10.467,
+          "e": 10.933
+        },
+        {
+          "w": "they",
+          "s": 10.933,
+          "e": 11.244
+        },
+        {
+          "w": "fixed",
+          "s": 11.244,
+          "e": 11.632
+        },
+        {
+          "w": "charges",
+          "s": 11.632,
+          "e": 12.175
+        },
+        {
+          "w": "to",
+          "s": 12.175,
+          "e": 12.33
+        },
+        {
+          "w": "wooden",
+          "s": 12.33,
+          "e": 12.796
+        },
+        {
+          "w": "doors",
+          "s": 12.796,
+          "e": 13.184
+        },
+        {
+          "w": "set",
+          "s": 13.184,
+          "e": 13.417
+        },
+        {
+          "w": "up",
+          "s": 13.417,
+          "e": 13.573
+        },
+        {
+          "w": "as",
+          "s": 13.573,
+          "e": 13.728
+        },
+        {
+          "w": "targets.",
+          "s": 13.728,
+          "e": 14.349
+        }
+      ]
+    },
+    {
+      "text": "Then they backed away and took cover.",
+      "start": 14.569,
+      "end": 16.312,
+      "words": [
+        {
+          "w": "Then",
+          "s": 14.569,
+          "e": 14.794
+        },
+        {
+          "w": "they",
+          "s": 14.794,
+          "e": 15.019
+        },
+        {
+          "w": "backed",
+          "s": 15.019,
+          "e": 15.356
+        },
+        {
+          "w": "away",
+          "s": 15.356,
+          "e": 15.581
+        },
+        {
+          "w": "and",
+          "s": 15.581,
+          "e": 15.75
+        },
+        {
+          "w": "took",
+          "s": 15.75,
+          "e": 15.975
+        },
+        {
+          "w": "cover.",
+          "s": 15.975,
+          "e": 16.312
+        }
+      ]
+    },
+    {
+      "text": "A breaching charge blows a locked door open in an instant.",
+      "start": 16.532,
+      "end": 19.753,
+      "words": [
+        {
+          "w": "A",
+          "s": 16.532,
+          "e": 16.661
+        },
+        {
+          "w": "breaching",
+          "s": 16.661,
+          "e": 17.241
+        },
+        {
+          "w": "charge",
+          "s": 17.241,
+          "e": 17.627
+        },
+        {
+          "w": "blows",
+          "s": 17.627,
+          "e": 17.949
+        },
+        {
+          "w": "a",
+          "s": 17.949,
+          "e": 18.078
+        },
+        {
+          "w": "locked",
+          "s": 18.078,
+          "e": 18.465
+        },
+        {
+          "w": "door",
+          "s": 18.465,
+          "e": 18.722
+        },
+        {
+          "w": "open",
+          "s": 18.722,
+          "e": 18.98
+        },
+        {
+          "w": "in",
+          "s": 18.98,
+          "e": 19.109
+        },
+        {
+          "w": "an",
+          "s": 19.109,
+          "e": 19.237
+        },
+        {
+          "w": "instant.",
+          "s": 19.237,
+          "e": 19.753
+        }
+      ]
+    },
+    {
+      "text": "Team after team took their turn on the range.",
+      "start": 19.973,
+      "end": 22.594,
+      "words": [
+        {
+          "w": "Team",
+          "s": 19.973,
+          "e": 20.256
+        },
+        {
+          "w": "after",
+          "s": 20.256,
+          "e": 20.61
+        },
+        {
+          "w": "team",
+          "s": 20.61,
+          "e": 20.894
+        },
+        {
+          "w": "took",
+          "s": 20.894,
+          "e": 21.177
+        },
+        {
+          "w": "their",
+          "s": 21.177,
+          "e": 21.532
+        },
+        {
+          "w": "turn",
+          "s": 21.532,
+          "e": 21.815
+        },
+        {
+          "w": "on",
+          "s": 21.815,
+          "e": 21.957
+        },
+        {
+          "w": "the",
+          "s": 21.957,
+          "e": 22.169
+        },
+        {
+          "w": "range.",
+          "s": 22.169,
+          "e": 22.594
+        }
+      ]
+    },
+    {
+      "text": "The last charge went up in a cloud of dust over the range.",
+      "start": 22.814,
+      "end": 26.374,
+      "words": [
+        {
+          "w": "The",
+          "s": 22.814,
+          "e": 23.042
+        },
+        {
+          "w": "last",
+          "s": 23.042,
+          "e": 23.345
+        },
+        {
+          "w": "charge",
+          "s": 23.345,
+          "e": 23.799
+        },
+        {
+          "w": "went",
+          "s": 23.799,
+          "e": 24.102
+        },
+        {
+          "w": "up",
+          "s": 24.102,
+          "e": 24.253
+        },
+        {
+          "w": "in",
+          "s": 24.253,
+          "e": 24.405
+        },
+        {
+          "w": "a",
+          "s": 24.405,
+          "e": 24.556
+        },
+        {
+          "w": "cloud",
+          "s": 24.556,
+          "e": 24.935
+        },
+        {
+          "w": "of",
+          "s": 24.935,
+          "e": 25.087
+        },
+        {
+          "w": "dust",
+          "s": 25.087,
+          "e": 25.39
+        },
+        {
+          "w": "over",
+          "s": 25.39,
+          "e": 25.693
+        },
+        {
+          "w": "the",
+          "s": 25.693,
+          "e": 25.92
+        },
+        {
+          "w": "range.",
+          "s": 25.92,
+          "e": 26.374
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 26.6
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.026
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-30/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-30-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-30/ccf-20261201-30.mp4"
 }

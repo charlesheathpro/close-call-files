@@ -1,7 +1,307 @@
 {
   "short_id": "ccf-20261201-27",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T00:58:35Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 102 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"ab42122f95c579fbac6f2b3301e9523b\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T05:15:57Z",
+  "duration": 16.3,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Allied missiles hit this warship until it sank.",
+      "start": 0.05,
+      "end": 2.803,
+      "words": [
+        {
+          "w": "Allied",
+          "s": 0.05,
+          "e": 0.463
+        },
+        {
+          "w": "missiles",
+          "s": 0.463,
+          "e": 1.014
+        },
+        {
+          "w": "hit",
+          "s": 1.014,
+          "e": 1.22
+        },
+        {
+          "w": "this",
+          "s": 1.22,
+          "e": 1.496
+        },
+        {
+          "w": "warship",
+          "s": 1.496,
+          "e": 1.977
+        },
+        {
+          "w": "until",
+          "s": 1.977,
+          "e": 2.322
+        },
+        {
+          "w": "it",
+          "s": 2.322,
+          "e": 2.459
+        },
+        {
+          "w": "sank.",
+          "s": 2.459,
+          "e": 2.804
+        }
+      ]
+    },
+    {
+      "text": "She was the frigate USS Boone.",
+      "start": 3.023,
+      "end": 4.958,
+      "words": [
+        {
+          "w": "She",
+          "s": 3.023,
+          "e": 3.256
+        },
+        {
+          "w": "was",
+          "s": 3.256,
+          "e": 3.488
+        },
+        {
+          "w": "the",
+          "s": 3.488,
+          "e": 3.72
+        },
+        {
+          "w": "frigate",
+          "s": 3.72,
+          "e": 4.261
+        },
+        {
+          "w": "USS",
+          "s": 4.261,
+          "e": 4.494
+        },
+        {
+          "w": "Boone.",
+          "s": 4.494,
+          "e": 4.958
+        }
+      ]
+    },
+    {
+      "text": "Warships and fighter jets fired live weapons at her.",
+      "start": 5.178,
+      "end": 8.452,
+      "words": [
+        {
+          "w": "Warships",
+          "s": 5.178,
+          "e": 5.773
+        },
+        {
+          "w": "and",
+          "s": 5.773,
+          "e": 5.996
+        },
+        {
+          "w": "fighter",
+          "s": 5.996,
+          "e": 6.517
+        },
+        {
+          "w": "jets",
+          "s": 6.517,
+          "e": 6.815
+        },
+        {
+          "w": "fired",
+          "s": 6.815,
+          "e": 7.187
+        },
+        {
+          "w": "live",
+          "s": 7.187,
+          "e": 7.485
+        },
+        {
+          "w": "weapons",
+          "s": 7.485,
+          "e": 8.005
+        },
+        {
+          "w": "at",
+          "s": 8.005,
+          "e": 8.154
+        },
+        {
+          "w": "her.",
+          "s": 8.154,
+          "e": 8.452
+        }
+      ]
+    },
+    {
+      "text": "It was a sinking exercise, live fire at a real ship.",
+      "start": 8.672,
+      "end": 12.492,
+      "words": [
+        {
+          "w": "It",
+          "s": 8.672,
+          "e": 8.846
+        },
+        {
+          "w": "was",
+          "s": 8.846,
+          "e": 9.106
+        },
+        {
+          "w": "a",
+          "s": 9.106,
+          "e": 9.28
+        },
+        {
+          "w": "sinking",
+          "s": 9.28,
+          "e": 9.887
+        },
+        {
+          "w": "exercise,",
+          "s": 9.887,
+          "e": 10.669
+        },
+        {
+          "w": "live",
+          "s": 10.669,
+          "e": 11.016
+        },
+        {
+          "w": "fire",
+          "s": 11.016,
+          "e": 11.363
+        },
+        {
+          "w": "at",
+          "s": 11.363,
+          "e": 11.537
+        },
+        {
+          "w": "a",
+          "s": 11.537,
+          "e": 11.711
+        },
+        {
+          "w": "real",
+          "s": 11.711,
+          "e": 12.058
+        },
+        {
+          "w": "ship.",
+          "s": 12.058,
+          "e": 12.492
+        }
+      ]
+    },
+    {
+      "text": "The ex-USS Boone rolled over and sank that day.",
+      "start": 12.712,
+      "end": 16.1,
+      "words": [
+        {
+          "w": "The",
+          "s": 12.712,
+          "e": 12.973
+        },
+        {
+          "w": "ex-USS",
+          "s": 12.973,
+          "e": 13.494
+        },
+        {
+          "w": "Boone",
+          "s": 13.494,
+          "e": 13.928
+        },
+        {
+          "w": "rolled",
+          "s": 13.928,
+          "e": 14.45
+        },
+        {
+          "w": "over",
+          "s": 14.45,
+          "e": 14.797
+        },
+        {
+          "w": "and",
+          "s": 14.797,
+          "e": 15.058
+        },
+        {
+          "w": "sank",
+          "s": 15.058,
+          "e": 15.405
+        },
+        {
+          "w": "that",
+          "s": 15.405,
+          "e": 15.753
+        },
+        {
+          "w": "day.",
+          "s": 15.753,
+          "e": 16.1
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 16.3
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.0
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.6
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-27/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-27-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-27/ccf-20261201-27.mp4"
 }

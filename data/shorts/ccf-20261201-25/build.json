@@ -1,7 +1,638 @@
 {
   "short_id": "ccf-20261201-25",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T21:06:03Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 280 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"721c667ae038033c09835214bcfd4b8d\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T05:18:52Z",
+  "duration": 40.141,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Floodwater had swallowed this entire neighborhood.",
+      "start": 0.05,
+      "end": 2.701,
+      "words": [
+        {
+          "w": "Floodwater",
+          "s": 0.05,
+          "e": 0.639
+        },
+        {
+          "w": "had",
+          "s": 0.639,
+          "e": 0.816
+        },
+        {
+          "w": "swallowed",
+          "s": 0.816,
+          "e": 1.346
+        },
+        {
+          "w": "this",
+          "s": 1.346,
+          "e": 1.581
+        },
+        {
+          "w": "entire",
+          "s": 1.581,
+          "e": 1.935
+        },
+        {
+          "w": "neighborhood.",
+          "s": 1.935,
+          "e": 2.701
+        }
+      ]
+    },
+    {
+      "text": "This was South Carolina, after Hurricane Florence, in September twenty eighteen.",
+      "start": 2.921,
+      "end": 8.074,
+      "words": [
+        {
+          "w": "This",
+          "s": 2.921,
+          "e": 3.215
+        },
+        {
+          "w": "was",
+          "s": 3.215,
+          "e": 3.436
+        },
+        {
+          "w": "South",
+          "s": 3.436,
+          "e": 3.804
+        },
+        {
+          "w": "Carolina,",
+          "s": 3.804,
+          "e": 4.467
+        },
+        {
+          "w": "after",
+          "s": 4.467,
+          "e": 4.835
+        },
+        {
+          "w": "Hurricane",
+          "s": 4.835,
+          "e": 5.497
+        },
+        {
+          "w": "Florence,",
+          "s": 5.497,
+          "e": 6.16
+        },
+        {
+          "w": "in",
+          "s": 6.16,
+          "e": 6.307
+        },
+        {
+          "w": "September",
+          "s": 6.307,
+          "e": 6.97
+        },
+        {
+          "w": "twenty",
+          "s": 6.97,
+          "e": 7.412
+        },
+        {
+          "w": "eighteen.",
+          "s": 7.412,
+          "e": 8.074
+        }
+      ]
+    },
+    {
+      "text": "The storm had moved on, but the rivers were still rising, and the flooding kept going.",
+      "start": 8.294,
+      "end": 13.448,
+      "words": [
+        {
+          "w": "The",
+          "s": 8.294,
+          "e": 8.512
+        },
+        {
+          "w": "storm",
+          "s": 8.512,
+          "e": 8.875
+        },
+        {
+          "w": "had",
+          "s": 8.875,
+          "e": 9.093
+        },
+        {
+          "w": "moved",
+          "s": 9.093,
+          "e": 9.456
+        },
+        {
+          "w": "on,",
+          "s": 9.456,
+          "e": 9.673
+        },
+        {
+          "w": "but",
+          "s": 9.673,
+          "e": 9.891
+        },
+        {
+          "w": "the",
+          "s": 9.891,
+          "e": 10.109
+        },
+        {
+          "w": "rivers",
+          "s": 10.109,
+          "e": 10.544
+        },
+        {
+          "w": "were",
+          "s": 10.544,
+          "e": 10.835
+        },
+        {
+          "w": "still",
+          "s": 10.835,
+          "e": 11.197
+        },
+        {
+          "w": "rising,",
+          "s": 11.197,
+          "e": 11.706
+        },
+        {
+          "w": "and",
+          "s": 11.706,
+          "e": 11.923
+        },
+        {
+          "w": "the",
+          "s": 11.923,
+          "e": 12.141
+        },
+        {
+          "w": "flooding",
+          "s": 12.141,
+          "e": 12.722
+        },
+        {
+          "w": "kept",
+          "s": 12.722,
+          "e": 13.012
+        },
+        {
+          "w": "going.",
+          "s": 13.012,
+          "e": 13.448
+        }
+      ]
+    },
+    {
+      "text": "So South Carolina National Guard trucks drove straight into the water.",
+      "start": 13.668,
+      "end": 18.035,
+      "words": [
+        {
+          "w": "So",
+          "s": 13.668,
+          "e": 13.813
+        },
+        {
+          "w": "South",
+          "s": 13.813,
+          "e": 14.177
+        },
+        {
+          "w": "Carolina",
+          "s": 14.177,
+          "e": 14.76
+        },
+        {
+          "w": "National",
+          "s": 14.76,
+          "e": 15.342
+        },
+        {
+          "w": "Guard",
+          "s": 15.342,
+          "e": 15.706
+        },
+        {
+          "w": "trucks",
+          "s": 15.706,
+          "e": 16.143
+        },
+        {
+          "w": "drove",
+          "s": 16.143,
+          "e": 16.507
+        },
+        {
+          "w": "straight",
+          "s": 16.507,
+          "e": 17.089
+        },
+        {
+          "w": "into",
+          "s": 17.089,
+          "e": 17.38
+        },
+        {
+          "w": "the",
+          "s": 17.38,
+          "e": 17.599
+        },
+        {
+          "w": "water.",
+          "s": 17.599,
+          "e": 18.035
+        }
+      ]
+    },
+    {
+      "text": "These tall Army trucks sit high off the ground, so they can push through water that would stall a family car.",
+      "start": 18.255,
+      "end": 24.857,
+      "words": [
+        {
+          "w": "These",
+          "s": 18.255,
+          "e": 18.622
+        },
+        {
+          "w": "tall",
+          "s": 18.622,
+          "e": 18.916
+        },
+        {
+          "w": "Army",
+          "s": 18.916,
+          "e": 19.209
+        },
+        {
+          "w": "trucks",
+          "s": 19.209,
+          "e": 19.649
+        },
+        {
+          "w": "sit",
+          "s": 19.649,
+          "e": 19.869
+        },
+        {
+          "w": "high",
+          "s": 19.869,
+          "e": 20.163
+        },
+        {
+          "w": "off",
+          "s": 20.163,
+          "e": 20.383
+        },
+        {
+          "w": "the",
+          "s": 20.383,
+          "e": 20.603
+        },
+        {
+          "w": "ground,",
+          "s": 20.603,
+          "e": 21.116
+        },
+        {
+          "w": "so",
+          "s": 21.116,
+          "e": 21.263
+        },
+        {
+          "w": "they",
+          "s": 21.263,
+          "e": 21.556
+        },
+        {
+          "w": "can",
+          "s": 21.556,
+          "e": 21.776
+        },
+        {
+          "w": "push",
+          "s": 21.776,
+          "e": 22.07
+        },
+        {
+          "w": "through",
+          "s": 22.07,
+          "e": 22.583
+        },
+        {
+          "w": "water",
+          "s": 22.583,
+          "e": 22.95
+        },
+        {
+          "w": "that",
+          "s": 22.95,
+          "e": 23.243
+        },
+        {
+          "w": "would",
+          "s": 23.243,
+          "e": 23.61
+        },
+        {
+          "w": "stall",
+          "s": 23.61,
+          "e": 23.977
+        },
+        {
+          "w": "a",
+          "s": 23.977,
+          "e": 24.124
+        },
+        {
+          "w": "family",
+          "s": 24.124,
+          "e": 24.564
+        },
+        {
+          "w": "car.",
+          "s": 24.564,
+          "e": 24.857
+        }
+      ]
+    },
+    {
+      "text": "Their job was reconnaissance, marking which homes were flooded, or about to be.",
+      "start": 25.077,
+      "end": 30.116,
+      "words": [
+        {
+          "w": "Their",
+          "s": 25.077,
+          "e": 25.453
+        },
+        {
+          "w": "job",
+          "s": 25.453,
+          "e": 25.679
+        },
+        {
+          "w": "was",
+          "s": 25.679,
+          "e": 25.904
+        },
+        {
+          "w": "reconnaissance,",
+          "s": 25.904,
+          "e": 27.032
+        },
+        {
+          "w": "marking",
+          "s": 27.032,
+          "e": 27.559
+        },
+        {
+          "w": "which",
+          "s": 27.559,
+          "e": 27.935
+        },
+        {
+          "w": "homes",
+          "s": 27.935,
+          "e": 28.311
+        },
+        {
+          "w": "were",
+          "s": 28.311,
+          "e": 28.612
+        },
+        {
+          "w": "flooded,",
+          "s": 28.612,
+          "e": 29.213
+        },
+        {
+          "w": "or",
+          "s": 29.213,
+          "e": 29.364
+        },
+        {
+          "w": "about",
+          "s": 29.364,
+          "e": 29.74
+        },
+        {
+          "w": "to",
+          "s": 29.74,
+          "e": 29.89
+        },
+        {
+          "w": "be.",
+          "s": 29.89,
+          "e": 30.116
+        }
+      ]
+    },
+    {
+      "text": "That told rescuers exactly where people were, and who had chosen to stay.",
+      "start": 30.336,
+      "end": 34.885,
+      "words": [
+        {
+          "w": "That",
+          "s": 30.336,
+          "e": 30.634
+        },
+        {
+          "w": "told",
+          "s": 30.634,
+          "e": 30.932
+        },
+        {
+          "w": "rescuers",
+          "s": 30.932,
+          "e": 31.529
+        },
+        {
+          "w": "exactly",
+          "s": 31.529,
+          "e": 32.051
+        },
+        {
+          "w": "where",
+          "s": 32.051,
+          "e": 32.424
+        },
+        {
+          "w": "people",
+          "s": 32.424,
+          "e": 32.872
+        },
+        {
+          "w": "were,",
+          "s": 32.872,
+          "e": 33.244
+        },
+        {
+          "w": "and",
+          "s": 33.244,
+          "e": 33.468
+        },
+        {
+          "w": "who",
+          "s": 33.468,
+          "e": 33.692
+        },
+        {
+          "w": "had",
+          "s": 33.692,
+          "e": 33.916
+        },
+        {
+          "w": "chosen",
+          "s": 33.916,
+          "e": 34.363
+        },
+        {
+          "w": "to",
+          "s": 34.363,
+          "e": 34.512
+        },
+        {
+          "w": "stay.",
+          "s": 34.512,
+          "e": 34.885
+        }
+      ]
+    },
+    {
+      "text": "The Guard teams marked the flooded neighborhoods so rescue crews knew where to go.",
+      "start": 35.105,
+      "end": 39.941,
+      "words": [
+        {
+          "w": "The",
+          "s": 35.105,
+          "e": 35.315
+        },
+        {
+          "w": "Guard",
+          "s": 35.315,
+          "e": 35.666
+        },
+        {
+          "w": "teams",
+          "s": 35.666,
+          "e": 36.016
+        },
+        {
+          "w": "marked",
+          "s": 36.016,
+          "e": 36.437
+        },
+        {
+          "w": "the",
+          "s": 36.437,
+          "e": 36.647
+        },
+        {
+          "w": "flooded",
+          "s": 36.647,
+          "e": 37.137
+        },
+        {
+          "w": "neighborhoods",
+          "s": 37.137,
+          "e": 38.048
+        },
+        {
+          "w": "so",
+          "s": 38.048,
+          "e": 38.189
+        },
+        {
+          "w": "rescue",
+          "s": 38.189,
+          "e": 38.609
+        },
+        {
+          "w": "crews",
+          "s": 38.609,
+          "e": 38.96
+        },
+        {
+          "w": "knew",
+          "s": 38.96,
+          "e": 39.24
+        },
+        {
+          "w": "where",
+          "s": 39.24,
+          "e": 39.59
+        },
+        {
+          "w": "to",
+          "s": 39.59,
+          "e": 39.73
+        },
+        {
+          "w": "go.",
+          "s": 39.73,
+          "e": 39.941
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 40.17
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.025
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-25/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-25-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-25/ccf-20261201-25.mp4"
 }
