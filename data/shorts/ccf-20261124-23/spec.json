@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261124-23",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "nasa-iss075m261951344-NASA-Astronaut-Anil-Menon-Soyuz-MS-29-Launch-260714",
   "lane": "aviation_naval",
   "story_type": "crewed Soyuz launch: liftoff, four boosters fall away in the sky, onboard camera over Earth",
@@ -141,30 +141,18 @@
         "crop_x": 0.5
       },
       {
-        "start": 4160.0,
-        "end": 4163.0,
-        "layout": "fit",
-        "crop_x": 0.6
-      },
-      {
-        "start": 4190.0,
-        "end": 4193.0,
-        "layout": "fit",
-        "crop_x": 0.4
+        "start": 3792.0,
+        "end": 3794.6,
+        "layout": "crop",
+        "crop_x": 0.5
       }
     ],
     [
       {
-        "start": 4250.0,
-        "end": 4253.0,
-        "layout": "fit",
+        "start": 3799.0,
+        "end": 3802.0,
+        "layout": "crop",
         "crop_x": 0.5
-      },
-      {
-        "start": 4220.0,
-        "end": 4223.0,
-        "layout": "fit",
-        "crop_x": 0.45
       }
     ],
     [
