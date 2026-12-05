@@ -1,7 +1,763 @@
 {
   "short_id": "ccf-20261201-15",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T17:28:54Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 315 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"b9b8c5167a81bd99da59df7890952c71\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T06:18:25Z",
+  "duration": 48.287,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Two launch towers that stood for decades came down in seconds.",
+      "start": 0.05,
+      "end": 3.925,
+      "words": [
+        {
+          "w": "Two",
+          "s": 0.05,
+          "e": 0.274
+        },
+        {
+          "w": "launch",
+          "s": 0.274,
+          "e": 0.721
+        },
+        {
+          "w": "towers",
+          "s": 0.721,
+          "e": 1.168
+        },
+        {
+          "w": "that",
+          "s": 1.168,
+          "e": 1.466
+        },
+        {
+          "w": "stood",
+          "s": 1.466,
+          "e": 1.838
+        },
+        {
+          "w": "for",
+          "s": 1.838,
+          "e": 2.062
+        },
+        {
+          "w": "decades",
+          "s": 2.062,
+          "e": 2.584
+        },
+        {
+          "w": "came",
+          "s": 2.584,
+          "e": 2.882
+        },
+        {
+          "w": "down",
+          "s": 2.882,
+          "e": 3.18
+        },
+        {
+          "w": "in",
+          "s": 3.18,
+          "e": 3.329
+        },
+        {
+          "w": "seconds.",
+          "s": 3.329,
+          "e": 3.925
+        }
+      ]
+    },
+    {
+      "text": "This is Space Launch Complex Six at Vandenberg, on the California coast, on June sixteenth, twenty twenty six.",
+      "start": 4.145,
+      "end": 11.78,
+      "words": [
+        {
+          "w": "This",
+          "s": 4.145,
+          "e": 4.473
+        },
+        {
+          "w": "is",
+          "s": 4.473,
+          "e": 4.638
+        },
+        {
+          "w": "Space",
+          "s": 4.638,
+          "e": 5.048
+        },
+        {
+          "w": "Launch",
+          "s": 5.048,
+          "e": 5.541
+        },
+        {
+          "w": "Complex",
+          "s": 5.541,
+          "e": 6.115
+        },
+        {
+          "w": "Six",
+          "s": 6.115,
+          "e": 6.362
+        },
+        {
+          "w": "at",
+          "s": 6.362,
+          "e": 6.526
+        },
+        {
+          "w": "Vandenberg,",
+          "s": 6.526,
+          "e": 7.429
+        },
+        {
+          "w": "on",
+          "s": 7.429,
+          "e": 7.593
+        },
+        {
+          "w": "the",
+          "s": 7.593,
+          "e": 7.839
+        },
+        {
+          "w": "California",
+          "s": 7.839,
+          "e": 8.66
+        },
+        {
+          "w": "coast,",
+          "s": 8.66,
+          "e": 9.153
+        },
+        {
+          "w": "on",
+          "s": 9.153,
+          "e": 9.317
+        },
+        {
+          "w": "June",
+          "s": 9.317,
+          "e": 9.646
+        },
+        {
+          "w": "sixteenth,",
+          "s": 9.646,
+          "e": 10.467
+        },
+        {
+          "w": "twenty",
+          "s": 10.467,
+          "e": 10.959
+        },
+        {
+          "w": "twenty",
+          "s": 10.959,
+          "e": 11.452
+        },
+        {
+          "w": "six.",
+          "s": 11.452,
+          "e": 11.78
+        }
+      ]
+    },
+    {
+      "text": "Over sixty years, this pad was rebuilt for one generation of spaceflight after another.",
+      "start": 12.0,
+      "end": 17.692,
+      "words": [
+        {
+          "w": "Over",
+          "s": 12.0,
+          "e": 12.308
+        },
+        {
+          "w": "sixty",
+          "s": 12.308,
+          "e": 12.693
+        },
+        {
+          "w": "years,",
+          "s": 12.693,
+          "e": 13.154
+        },
+        {
+          "w": "this",
+          "s": 13.154,
+          "e": 13.462
+        },
+        {
+          "w": "pad",
+          "s": 13.462,
+          "e": 13.692
+        },
+        {
+          "w": "was",
+          "s": 13.692,
+          "e": 13.923
+        },
+        {
+          "w": "rebuilt",
+          "s": 13.923,
+          "e": 14.462
+        },
+        {
+          "w": "for",
+          "s": 14.462,
+          "e": 14.692
+        },
+        {
+          "w": "one",
+          "s": 14.692,
+          "e": 14.923
+        },
+        {
+          "w": "generation",
+          "s": 14.923,
+          "e": 15.692
+        },
+        {
+          "w": "of",
+          "s": 15.692,
+          "e": 15.846
+        },
+        {
+          "w": "spaceflight",
+          "s": 15.846,
+          "e": 16.692
+        },
+        {
+          "w": "after",
+          "s": 16.692,
+          "e": 17.077
+        },
+        {
+          "w": "another.",
+          "s": 17.077,
+          "e": 17.692
+        }
+      ]
+    },
+    {
+      "text": "Then the Space Force handed the site to SpaceX, and the old towers had to go.",
+      "start": 17.912,
+      "end": 22.912,
+      "words": [
+        {
+          "w": "Then",
+          "s": 17.912,
+          "e": 18.235
+        },
+        {
+          "w": "the",
+          "s": 18.235,
+          "e": 18.477
+        },
+        {
+          "w": "Space",
+          "s": 18.477,
+          "e": 18.88
+        },
+        {
+          "w": "Force",
+          "s": 18.88,
+          "e": 19.283
+        },
+        {
+          "w": "handed",
+          "s": 19.283,
+          "e": 19.767
+        },
+        {
+          "w": "the",
+          "s": 19.767,
+          "e": 20.009
+        },
+        {
+          "w": "site",
+          "s": 20.009,
+          "e": 20.332
+        },
+        {
+          "w": "to",
+          "s": 20.332,
+          "e": 20.493
+        },
+        {
+          "w": "SpaceX,",
+          "s": 20.493,
+          "e": 21.057
+        },
+        {
+          "w": "and",
+          "s": 21.057,
+          "e": 21.299
+        },
+        {
+          "w": "the",
+          "s": 21.299,
+          "e": 21.541
+        },
+        {
+          "w": "old",
+          "s": 21.541,
+          "e": 21.783
+        },
+        {
+          "w": "towers",
+          "s": 21.783,
+          "e": 22.267
+        },
+        {
+          "w": "had",
+          "s": 22.267,
+          "e": 22.509
+        },
+        {
+          "w": "to",
+          "s": 22.509,
+          "e": 22.67
+        },
+        {
+          "w": "go.",
+          "s": 22.67,
+          "e": 22.912
+        }
+      ]
+    },
+    {
+      "text": "Demolition crews set cutting charges low on a tower, so it tips the way they choose, away from anything they want to keep.",
+      "start": 23.132,
+      "end": 31.196,
+      "words": [
+        {
+          "w": "Demolition",
+          "s": 23.132,
+          "e": 23.931
+        },
+        {
+          "w": "crews",
+          "s": 23.931,
+          "e": 24.33
+        },
+        {
+          "w": "set",
+          "s": 24.33,
+          "e": 24.569
+        },
+        {
+          "w": "cutting",
+          "s": 24.569,
+          "e": 25.128
+        },
+        {
+          "w": "charges",
+          "s": 25.128,
+          "e": 25.687
+        },
+        {
+          "w": "low",
+          "s": 25.687,
+          "e": 25.927
+        },
+        {
+          "w": "on",
+          "s": 25.927,
+          "e": 26.086
+        },
+        {
+          "w": "a",
+          "s": 26.086,
+          "e": 26.246
+        },
+        {
+          "w": "tower,",
+          "s": 26.246,
+          "e": 26.725
+        },
+        {
+          "w": "so",
+          "s": 26.725,
+          "e": 26.885
+        },
+        {
+          "w": "it",
+          "s": 26.885,
+          "e": 27.044
+        },
+        {
+          "w": "tips",
+          "s": 27.044,
+          "e": 27.364
+        },
+        {
+          "w": "the",
+          "s": 27.364,
+          "e": 27.603
+        },
+        {
+          "w": "way",
+          "s": 27.603,
+          "e": 27.843
+        },
+        {
+          "w": "they",
+          "s": 27.843,
+          "e": 28.162
+        },
+        {
+          "w": "choose,",
+          "s": 28.162,
+          "e": 28.721
+        },
+        {
+          "w": "away",
+          "s": 28.721,
+          "e": 29.04
+        },
+        {
+          "w": "from",
+          "s": 29.04,
+          "e": 29.36
+        },
+        {
+          "w": "anything",
+          "s": 29.36,
+          "e": 29.999
+        },
+        {
+          "w": "they",
+          "s": 29.999,
+          "e": 30.318
+        },
+        {
+          "w": "want",
+          "s": 30.318,
+          "e": 30.637
+        },
+        {
+          "w": "to",
+          "s": 30.637,
+          "e": 30.797
+        },
+        {
+          "w": "keep.",
+          "s": 30.797,
+          "e": 31.196
+        }
+      ]
+    },
+    {
+      "text": "The charges fired. One tower twisted and dropped, then the other folded into the dust.",
+      "start": 31.416,
+      "end": 37.205,
+      "words": [
+        {
+          "w": "The",
+          "s": 31.416,
+          "e": 31.657
+        },
+        {
+          "w": "charges",
+          "s": 31.657,
+          "e": 32.22
+        },
+        {
+          "w": "fired.",
+          "s": 32.22,
+          "e": 32.703
+        },
+        {
+          "w": "One",
+          "s": 32.703,
+          "e": 32.944
+        },
+        {
+          "w": "tower",
+          "s": 32.944,
+          "e": 33.346
+        },
+        {
+          "w": "twisted",
+          "s": 33.346,
+          "e": 33.909
+        },
+        {
+          "w": "and",
+          "s": 33.909,
+          "e": 34.15
+        },
+        {
+          "w": "dropped,",
+          "s": 34.15,
+          "e": 34.793
+        },
+        {
+          "w": "then",
+          "s": 34.793,
+          "e": 35.115
+        },
+        {
+          "w": "the",
+          "s": 35.115,
+          "e": 35.356
+        },
+        {
+          "w": "other",
+          "s": 35.356,
+          "e": 35.758
+        },
+        {
+          "w": "folded",
+          "s": 35.758,
+          "e": 36.24
+        },
+        {
+          "w": "into",
+          "s": 36.24,
+          "e": 36.562
+        },
+        {
+          "w": "the",
+          "s": 36.562,
+          "e": 36.803
+        },
+        {
+          "w": "dust.",
+          "s": 36.803,
+          "e": 37.205
+        }
+      ]
+    },
+    {
+      "text": "From the far side, the tower with the flag on it rolled over and hit the ground.",
+      "start": 37.425,
+      "end": 42.192,
+      "words": [
+        {
+          "w": "From",
+          "s": 37.425,
+          "e": 37.723
+        },
+        {
+          "w": "the",
+          "s": 37.723,
+          "e": 37.946
+        },
+        {
+          "w": "far",
+          "s": 37.946,
+          "e": 38.17
+        },
+        {
+          "w": "side,",
+          "s": 38.17,
+          "e": 38.542
+        },
+        {
+          "w": "the",
+          "s": 38.542,
+          "e": 38.766
+        },
+        {
+          "w": "tower",
+          "s": 38.766,
+          "e": 39.138
+        },
+        {
+          "w": "with",
+          "s": 39.138,
+          "e": 39.436
+        },
+        {
+          "w": "the",
+          "s": 39.436,
+          "e": 39.659
+        },
+        {
+          "w": "flag",
+          "s": 39.659,
+          "e": 39.957
+        },
+        {
+          "w": "on",
+          "s": 39.957,
+          "e": 40.106
+        },
+        {
+          "w": "it",
+          "s": 40.106,
+          "e": 40.255
+        },
+        {
+          "w": "rolled",
+          "s": 40.255,
+          "e": 40.702
+        },
+        {
+          "w": "over",
+          "s": 40.702,
+          "e": 41.0
+        },
+        {
+          "w": "and",
+          "s": 41.0,
+          "e": 41.223
+        },
+        {
+          "w": "hit",
+          "s": 41.223,
+          "e": 41.447
+        },
+        {
+          "w": "the",
+          "s": 41.447,
+          "e": 41.67
+        },
+        {
+          "w": "ground.",
+          "s": 41.67,
+          "e": 42.192
+        }
+      ]
+    },
+    {
+      "text": "Both towers came down, and the old pad was cleared to make way for modernized systems.",
+      "start": 42.412,
+      "end": 48.087,
+      "words": [
+        {
+          "w": "Both",
+          "s": 42.412,
+          "e": 42.731
+        },
+        {
+          "w": "towers",
+          "s": 42.731,
+          "e": 43.211
+        },
+        {
+          "w": "came",
+          "s": 43.211,
+          "e": 43.531
+        },
+        {
+          "w": "down,",
+          "s": 43.531,
+          "e": 43.931
+        },
+        {
+          "w": "and",
+          "s": 43.931,
+          "e": 44.17
+        },
+        {
+          "w": "the",
+          "s": 44.17,
+          "e": 44.41
+        },
+        {
+          "w": "old",
+          "s": 44.41,
+          "e": 44.65
+        },
+        {
+          "w": "pad",
+          "s": 44.65,
+          "e": 44.89
+        },
+        {
+          "w": "was",
+          "s": 44.89,
+          "e": 45.13
+        },
+        {
+          "w": "cleared",
+          "s": 45.13,
+          "e": 45.689
+        },
+        {
+          "w": "to",
+          "s": 45.689,
+          "e": 45.849
+        },
+        {
+          "w": "make",
+          "s": 45.849,
+          "e": 46.169
+        },
+        {
+          "w": "way",
+          "s": 46.169,
+          "e": 46.409
+        },
+        {
+          "w": "for",
+          "s": 46.409,
+          "e": 46.648
+        },
+        {
+          "w": "modernized",
+          "s": 46.648,
+          "e": 47.448
+        },
+        {
+          "w": "systems.",
+          "s": 47.448,
+          "e": 48.087
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 48.3
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.013
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-15/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-15-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-15/ccf-20261201-15.mp4"
 }

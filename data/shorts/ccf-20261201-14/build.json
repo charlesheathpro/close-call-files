@@ -1,7 +1,711 @@
 {
   "short_id": "ccf-20261201-14",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T17:28:53Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 287 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"ea92154774d9258889875771ee765e48\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T06:20:36Z",
+  "duration": 40.691,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Their sailboat ran out of fuel sixty miles off Galveston, in six to eight foot seas.",
+      "start": 0.05,
+      "end": 5.648,
+      "words": [
+        {
+          "w": "Their",
+          "s": 0.05,
+          "e": 0.456
+        },
+        {
+          "w": "sailboat",
+          "s": 0.456,
+          "e": 1.105
+        },
+        {
+          "w": "ran",
+          "s": 1.105,
+          "e": 1.348
+        },
+        {
+          "w": "out",
+          "s": 1.348,
+          "e": 1.592
+        },
+        {
+          "w": "of",
+          "s": 1.592,
+          "e": 1.754
+        },
+        {
+          "w": "fuel",
+          "s": 1.754,
+          "e": 2.078
+        },
+        {
+          "w": "sixty",
+          "s": 2.078,
+          "e": 2.484
+        },
+        {
+          "w": "miles",
+          "s": 2.484,
+          "e": 2.89
+        },
+        {
+          "w": "off",
+          "s": 2.89,
+          "e": 3.133
+        },
+        {
+          "w": "Galveston,",
+          "s": 3.133,
+          "e": 3.944
+        },
+        {
+          "w": "in",
+          "s": 3.944,
+          "e": 4.107
+        },
+        {
+          "w": "six",
+          "s": 4.107,
+          "e": 4.35
+        },
+        {
+          "w": "to",
+          "s": 4.35,
+          "e": 4.512
+        },
+        {
+          "w": "eight",
+          "s": 4.512,
+          "e": 4.918
+        },
+        {
+          "w": "foot",
+          "s": 4.918,
+          "e": 5.242
+        },
+        {
+          "w": "seas.",
+          "s": 5.242,
+          "e": 5.648
+        }
+      ]
+    },
+    {
+      "text": "The wind was blowing thirty four miles an hour. A man and a woman were aboard, and they called for help.",
+      "start": 5.868,
+      "end": 12.312,
+      "words": [
+        {
+          "w": "The",
+          "s": 5.868,
+          "e": 6.093
+        },
+        {
+          "w": "wind",
+          "s": 6.093,
+          "e": 6.393
+        },
+        {
+          "w": "was",
+          "s": 6.393,
+          "e": 6.617
+        },
+        {
+          "w": "blowing",
+          "s": 6.617,
+          "e": 7.142
+        },
+        {
+          "w": "thirty",
+          "s": 7.142,
+          "e": 7.592
+        },
+        {
+          "w": "four",
+          "s": 7.592,
+          "e": 7.891
+        },
+        {
+          "w": "miles",
+          "s": 7.891,
+          "e": 8.266
+        },
+        {
+          "w": "an",
+          "s": 8.266,
+          "e": 8.416
+        },
+        {
+          "w": "hour.",
+          "s": 8.416,
+          "e": 8.791
+        },
+        {
+          "w": "A",
+          "s": 8.791,
+          "e": 8.94
+        },
+        {
+          "w": "man",
+          "s": 8.94,
+          "e": 9.165
+        },
+        {
+          "w": "and",
+          "s": 9.165,
+          "e": 9.39
+        },
+        {
+          "w": "a",
+          "s": 9.39,
+          "e": 9.54
+        },
+        {
+          "w": "woman",
+          "s": 9.54,
+          "e": 9.915
+        },
+        {
+          "w": "were",
+          "s": 9.915,
+          "e": 10.214
+        },
+        {
+          "w": "aboard,",
+          "s": 10.214,
+          "e": 10.739
+        },
+        {
+          "w": "and",
+          "s": 10.739,
+          "e": 10.964
+        },
+        {
+          "w": "they",
+          "s": 10.964,
+          "e": 11.263
+        },
+        {
+          "w": "called",
+          "s": 11.263,
+          "e": 11.713
+        },
+        {
+          "w": "for",
+          "s": 11.713,
+          "e": 11.938
+        },
+        {
+          "w": "help.",
+          "s": 11.938,
+          "e": 12.313
+        }
+      ]
+    },
+    {
+      "text": "Coast Guard Cutter Harold Miller sent its twenty six foot small boat, with a camera on the bow.",
+      "start": 12.532,
+      "end": 18.229,
+      "words": [
+        {
+          "w": "Coast",
+          "s": 12.532,
+          "e": 12.893
+        },
+        {
+          "w": "Guard",
+          "s": 12.893,
+          "e": 13.254
+        },
+        {
+          "w": "Cutter",
+          "s": 13.254,
+          "e": 13.686
+        },
+        {
+          "w": "Harold",
+          "s": 13.686,
+          "e": 14.119
+        },
+        {
+          "w": "Miller",
+          "s": 14.119,
+          "e": 14.552
+        },
+        {
+          "w": "sent",
+          "s": 14.552,
+          "e": 14.84
+        },
+        {
+          "w": "its",
+          "s": 14.84,
+          "e": 15.056
+        },
+        {
+          "w": "twenty",
+          "s": 15.056,
+          "e": 15.489
+        },
+        {
+          "w": "six",
+          "s": 15.489,
+          "e": 15.705
+        },
+        {
+          "w": "foot",
+          "s": 15.705,
+          "e": 15.994
+        },
+        {
+          "w": "small",
+          "s": 15.994,
+          "e": 16.354
+        },
+        {
+          "w": "boat,",
+          "s": 16.354,
+          "e": 16.715
+        },
+        {
+          "w": "with",
+          "s": 16.715,
+          "e": 17.003
+        },
+        {
+          "w": "a",
+          "s": 17.003,
+          "e": 17.148
+        },
+        {
+          "w": "camera",
+          "s": 17.148,
+          "e": 17.58
+        },
+        {
+          "w": "on",
+          "s": 17.58,
+          "e": 17.724
+        },
+        {
+          "w": "the",
+          "s": 17.724,
+          "e": 17.941
+        },
+        {
+          "w": "bow.",
+          "s": 17.941,
+          "e": 18.229
+        }
+      ]
+    },
+    {
+      "text": "Cutters carry fast small boats because a big ship can't safely pull alongside a sailboat rolling in a swell.",
+      "start": 18.449,
+      "end": 25.172,
+      "words": [
+        {
+          "w": "Cutters",
+          "s": 18.449,
+          "e": 18.955
+        },
+        {
+          "w": "carry",
+          "s": 18.955,
+          "e": 19.317
+        },
+        {
+          "w": "fast",
+          "s": 19.317,
+          "e": 19.606
+        },
+        {
+          "w": "small",
+          "s": 19.606,
+          "e": 19.967
+        },
+        {
+          "w": "boats",
+          "s": 19.967,
+          "e": 20.329
+        },
+        {
+          "w": "because",
+          "s": 20.329,
+          "e": 20.835
+        },
+        {
+          "w": "a",
+          "s": 20.835,
+          "e": 20.979
+        },
+        {
+          "w": "big",
+          "s": 20.979,
+          "e": 21.196
+        },
+        {
+          "w": "ship",
+          "s": 21.196,
+          "e": 21.485
+        },
+        {
+          "w": "can't",
+          "s": 21.485,
+          "e": 21.847
+        },
+        {
+          "w": "safely",
+          "s": 21.847,
+          "e": 22.28
+        },
+        {
+          "w": "pull",
+          "s": 22.28,
+          "e": 22.569
+        },
+        {
+          "w": "alongside",
+          "s": 22.569,
+          "e": 23.22
+        },
+        {
+          "w": "a",
+          "s": 23.22,
+          "e": 23.365
+        },
+        {
+          "w": "sailboat",
+          "s": 23.365,
+          "e": 23.943
+        },
+        {
+          "w": "rolling",
+          "s": 23.943,
+          "e": 24.449
+        },
+        {
+          "w": "in",
+          "s": 24.449,
+          "e": 24.593
+        },
+        {
+          "w": "a",
+          "s": 24.593,
+          "e": 24.738
+        },
+        {
+          "w": "swell.",
+          "s": 24.738,
+          "e": 25.172
+        }
+      ]
+    },
+    {
+      "text": "The crew nosed in against the pitching hull, again and again, to reach the couple.",
+      "start": 25.392,
+      "end": 30.29,
+      "words": [
+        {
+          "w": "The",
+          "s": 25.392,
+          "e": 25.608
+        },
+        {
+          "w": "crew",
+          "s": 25.608,
+          "e": 25.896
+        },
+        {
+          "w": "nosed",
+          "s": 25.896,
+          "e": 26.256
+        },
+        {
+          "w": "in",
+          "s": 26.256,
+          "e": 26.4
+        },
+        {
+          "w": "against",
+          "s": 26.4,
+          "e": 26.904
+        },
+        {
+          "w": "the",
+          "s": 26.904,
+          "e": 27.12
+        },
+        {
+          "w": "pitching",
+          "s": 27.12,
+          "e": 27.697
+        },
+        {
+          "w": "hull,",
+          "s": 27.697,
+          "e": 28.057
+        },
+        {
+          "w": "again",
+          "s": 28.057,
+          "e": 28.417
+        },
+        {
+          "w": "and",
+          "s": 28.417,
+          "e": 28.633
+        },
+        {
+          "w": "again,",
+          "s": 28.633,
+          "e": 29.065
+        },
+        {
+          "w": "to",
+          "s": 29.065,
+          "e": 29.209
+        },
+        {
+          "w": "reach",
+          "s": 29.209,
+          "e": 29.569
+        },
+        {
+          "w": "the",
+          "s": 29.569,
+          "e": 29.785
+        },
+        {
+          "w": "couple.",
+          "s": 29.785,
+          "e": 30.29
+        }
+      ]
+    },
+    {
+      "text": "Then the small boat turned for home, spray running down the lens.",
+      "start": 30.51,
+      "end": 34.401,
+      "words": [
+        {
+          "w": "Then",
+          "s": 30.51,
+          "e": 30.798
+        },
+        {
+          "w": "the",
+          "s": 30.798,
+          "e": 31.014
+        },
+        {
+          "w": "small",
+          "s": 31.014,
+          "e": 31.374
+        },
+        {
+          "w": "boat",
+          "s": 31.374,
+          "e": 31.663
+        },
+        {
+          "w": "turned",
+          "s": 31.663,
+          "e": 32.095
+        },
+        {
+          "w": "for",
+          "s": 32.095,
+          "e": 32.311
+        },
+        {
+          "w": "home,",
+          "s": 32.311,
+          "e": 32.671
+        },
+        {
+          "w": "spray",
+          "s": 32.671,
+          "e": 33.032
+        },
+        {
+          "w": "running",
+          "s": 33.032,
+          "e": 33.536
+        },
+        {
+          "w": "down",
+          "s": 33.536,
+          "e": 33.824
+        },
+        {
+          "w": "the",
+          "s": 33.824,
+          "e": 34.04
+        },
+        {
+          "w": "lens.",
+          "s": 34.04,
+          "e": 34.401
+        }
+      ]
+    },
+    {
+      "text": "The boat crew took the man and woman off the sailboat and carried them back toward the cutter Harold Miller.",
+      "start": 34.621,
+      "end": 40.491,
+      "words": [
+        {
+          "w": "The",
+          "s": 34.621,
+          "e": 34.819
+        },
+        {
+          "w": "boat",
+          "s": 34.819,
+          "e": 35.082
+        },
+        {
+          "w": "crew",
+          "s": 35.082,
+          "e": 35.346
+        },
+        {
+          "w": "took",
+          "s": 35.346,
+          "e": 35.61
+        },
+        {
+          "w": "the",
+          "s": 35.61,
+          "e": 35.808
+        },
+        {
+          "w": "man",
+          "s": 35.808,
+          "e": 36.006
+        },
+        {
+          "w": "and",
+          "s": 36.006,
+          "e": 36.204
+        },
+        {
+          "w": "woman",
+          "s": 36.204,
+          "e": 36.534
+        },
+        {
+          "w": "off",
+          "s": 36.534,
+          "e": 36.731
+        },
+        {
+          "w": "the",
+          "s": 36.731,
+          "e": 36.929
+        },
+        {
+          "w": "sailboat",
+          "s": 36.929,
+          "e": 37.457
+        },
+        {
+          "w": "and",
+          "s": 37.457,
+          "e": 37.655
+        },
+        {
+          "w": "carried",
+          "s": 37.655,
+          "e": 38.117
+        },
+        {
+          "w": "them",
+          "s": 38.117,
+          "e": 38.38
+        },
+        {
+          "w": "back",
+          "s": 38.38,
+          "e": 38.644
+        },
+        {
+          "w": "toward",
+          "s": 38.644,
+          "e": 39.04
+        },
+        {
+          "w": "the",
+          "s": 39.04,
+          "e": 39.238
+        },
+        {
+          "w": "cutter",
+          "s": 39.238,
+          "e": 39.634
+        },
+        {
+          "w": "Harold",
+          "s": 39.634,
+          "e": 40.029
+        },
+        {
+          "w": "Miller.",
+          "s": 40.029,
+          "e": 40.491
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 40.7
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.009
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-14/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-14-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-14/ccf-20261201-14.mp4"
 }

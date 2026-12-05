@@ -1,7 +1,621 @@
 {
   "short_id": "ccf-20261201-16",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T17:30:47Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 259 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"9e914abf943d58ac3b5013173c38b820\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T06:15:51Z",
+  "duration": 38.434,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Their helicopter went down in the Gulf of Mexico. Three people ended up in a life raft.",
+      "start": 0.05,
+      "end": 5.7,
+      "words": [
+        {
+          "w": "Their",
+          "s": 0.05,
+          "e": 0.442
+        },
+        {
+          "w": "helicopter",
+          "s": 0.442,
+          "e": 1.227
+        },
+        {
+          "w": "went",
+          "s": 1.227,
+          "e": 1.541
+        },
+        {
+          "w": "down",
+          "s": 1.541,
+          "e": 1.855
+        },
+        {
+          "w": "in",
+          "s": 1.855,
+          "e": 2.012
+        },
+        {
+          "w": "the",
+          "s": 2.012,
+          "e": 2.247
+        },
+        {
+          "w": "Gulf",
+          "s": 2.247,
+          "e": 2.561
+        },
+        {
+          "w": "of",
+          "s": 2.561,
+          "e": 2.718
+        },
+        {
+          "w": "Mexico.",
+          "s": 2.718,
+          "e": 3.267
+        },
+        {
+          "w": "Three",
+          "s": 3.267,
+          "e": 3.66
+        },
+        {
+          "w": "people",
+          "s": 3.66,
+          "e": 4.131
+        },
+        {
+          "w": "ended",
+          "s": 4.131,
+          "e": 4.523
+        },
+        {
+          "w": "up",
+          "s": 4.523,
+          "e": 4.68
+        },
+        {
+          "w": "in",
+          "s": 4.68,
+          "e": 4.837
+        },
+        {
+          "w": "a",
+          "s": 4.837,
+          "e": 4.994
+        },
+        {
+          "w": "life",
+          "s": 4.994,
+          "e": 5.308
+        },
+        {
+          "w": "raft.",
+          "s": 5.308,
+          "e": 5.7
+        }
+      ]
+    },
+    {
+      "text": "It happened near Terrebonne Bay, Louisiana, on December fifteenth, twenty twenty two.",
+      "start": 5.92,
+      "end": 11.213,
+      "words": [
+        {
+          "w": "It",
+          "s": 5.92,
+          "e": 6.063
+        },
+        {
+          "w": "happened",
+          "s": 6.063,
+          "e": 6.635
+        },
+        {
+          "w": "near",
+          "s": 6.635,
+          "e": 6.921
+        },
+        {
+          "w": "Terrebonne",
+          "s": 6.921,
+          "e": 7.637
+        },
+        {
+          "w": "Bay,",
+          "s": 7.637,
+          "e": 7.923
+        },
+        {
+          "w": "Louisiana,",
+          "s": 7.923,
+          "e": 8.638
+        },
+        {
+          "w": "on",
+          "s": 8.638,
+          "e": 8.781
+        },
+        {
+          "w": "December",
+          "s": 8.781,
+          "e": 9.353
+        },
+        {
+          "w": "fifteenth,",
+          "s": 9.353,
+          "e": 10.068
+        },
+        {
+          "w": "twenty",
+          "s": 10.068,
+          "e": 10.498
+        },
+        {
+          "w": "twenty",
+          "s": 10.498,
+          "e": 10.927
+        },
+        {
+          "w": "two.",
+          "s": 10.927,
+          "e": 11.213
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard Jayhawk crew from Air Station New Orleans flew out to find them.",
+      "start": 11.433,
+      "end": 16.506,
+      "words": [
+        {
+          "w": "A",
+          "s": 11.433,
+          "e": 11.589
+        },
+        {
+          "w": "Coast",
+          "s": 11.589,
+          "e": 11.979
+        },
+        {
+          "w": "Guard",
+          "s": 11.979,
+          "e": 12.369
+        },
+        {
+          "w": "Jayhawk",
+          "s": 12.369,
+          "e": 12.916
+        },
+        {
+          "w": "crew",
+          "s": 12.916,
+          "e": 13.228
+        },
+        {
+          "w": "from",
+          "s": 13.228,
+          "e": 13.54
+        },
+        {
+          "w": "Air",
+          "s": 13.54,
+          "e": 13.774
+        },
+        {
+          "w": "Station",
+          "s": 13.774,
+          "e": 14.321
+        },
+        {
+          "w": "New",
+          "s": 14.321,
+          "e": 14.555
+        },
+        {
+          "w": "Orleans",
+          "s": 14.555,
+          "e": 15.101
+        },
+        {
+          "w": "flew",
+          "s": 15.101,
+          "e": 15.414
+        },
+        {
+          "w": "out",
+          "s": 15.414,
+          "e": 15.648
+        },
+        {
+          "w": "to",
+          "s": 15.648,
+          "e": 15.804
+        },
+        {
+          "w": "find",
+          "s": 15.804,
+          "e": 16.116
+        },
+        {
+          "w": "them.",
+          "s": 16.116,
+          "e": 16.506
+        }
+      ]
+    },
+    {
+      "text": "The flight mechanic runs the hoist from the open door and talks the pilot over the raft, because the pilots can't see straight down.",
+      "start": 16.726,
+      "end": 24.925,
+      "words": [
+        {
+          "w": "The",
+          "s": 16.726,
+          "e": 16.952
+        },
+        {
+          "w": "flight",
+          "s": 16.952,
+          "e": 17.403
+        },
+        {
+          "w": "mechanic",
+          "s": 17.403,
+          "e": 18.005
+        },
+        {
+          "w": "runs",
+          "s": 18.005,
+          "e": 18.306
+        },
+        {
+          "w": "the",
+          "s": 18.306,
+          "e": 18.532
+        },
+        {
+          "w": "hoist",
+          "s": 18.532,
+          "e": 18.908
+        },
+        {
+          "w": "from",
+          "s": 18.908,
+          "e": 19.209
+        },
+        {
+          "w": "the",
+          "s": 19.209,
+          "e": 19.434
+        },
+        {
+          "w": "open",
+          "s": 19.434,
+          "e": 19.735
+        },
+        {
+          "w": "door",
+          "s": 19.735,
+          "e": 20.036
+        },
+        {
+          "w": "and",
+          "s": 20.036,
+          "e": 20.262
+        },
+        {
+          "w": "talks",
+          "s": 20.262,
+          "e": 20.638
+        },
+        {
+          "w": "the",
+          "s": 20.638,
+          "e": 20.863
+        },
+        {
+          "w": "pilot",
+          "s": 20.863,
+          "e": 21.239
+        },
+        {
+          "w": "over",
+          "s": 21.239,
+          "e": 21.54
+        },
+        {
+          "w": "the",
+          "s": 21.54,
+          "e": 21.766
+        },
+        {
+          "w": "raft,",
+          "s": 21.766,
+          "e": 22.142
+        },
+        {
+          "w": "because",
+          "s": 22.142,
+          "e": 22.668
+        },
+        {
+          "w": "the",
+          "s": 22.668,
+          "e": 22.894
+        },
+        {
+          "w": "pilots",
+          "s": 22.894,
+          "e": 23.345
+        },
+        {
+          "w": "can't",
+          "s": 23.345,
+          "e": 23.722
+        },
+        {
+          "w": "see",
+          "s": 23.722,
+          "e": 23.947
+        },
+        {
+          "w": "straight",
+          "s": 23.947,
+          "e": 24.549
+        },
+        {
+          "w": "down.",
+          "s": 24.549,
+          "e": 24.925
+        }
+      ]
+    },
+    {
+      "text": "One by one, each passenger rode the basket up to the cabin door.",
+      "start": 25.145,
+      "end": 29.397,
+      "words": [
+        {
+          "w": "One",
+          "s": 25.145,
+          "e": 25.39
+        },
+        {
+          "w": "by",
+          "s": 25.39,
+          "e": 25.554
+        },
+        {
+          "w": "one,",
+          "s": 25.554,
+          "e": 25.881
+        },
+        {
+          "w": "each",
+          "s": 25.881,
+          "e": 26.208
+        },
+        {
+          "w": "passenger",
+          "s": 26.208,
+          "e": 26.944
+        },
+        {
+          "w": "rode",
+          "s": 26.944,
+          "e": 27.271
+        },
+        {
+          "w": "the",
+          "s": 27.271,
+          "e": 27.517
+        },
+        {
+          "w": "basket",
+          "s": 27.517,
+          "e": 28.007
+        },
+        {
+          "w": "up",
+          "s": 28.007,
+          "e": 28.171
+        },
+        {
+          "w": "to",
+          "s": 28.171,
+          "e": 28.334
+        },
+        {
+          "w": "the",
+          "s": 28.334,
+          "e": 28.58
+        },
+        {
+          "w": "cabin",
+          "s": 28.58,
+          "e": 28.989
+        },
+        {
+          "w": "door.",
+          "s": 28.989,
+          "e": 29.398
+        }
+      ]
+    },
+    {
+      "text": "Three people, three trips on the cable.",
+      "start": 29.617,
+      "end": 31.762,
+      "words": [
+        {
+          "w": "Three",
+          "s": 29.617,
+          "e": 29.942
+        },
+        {
+          "w": "people,",
+          "s": 29.942,
+          "e": 30.397
+        },
+        {
+          "w": "three",
+          "s": 30.397,
+          "e": 30.722
+        },
+        {
+          "w": "trips",
+          "s": 30.722,
+          "e": 31.047
+        },
+        {
+          "w": "on",
+          "s": 31.047,
+          "e": 31.177
+        },
+        {
+          "w": "the",
+          "s": 31.177,
+          "e": 31.372
+        },
+        {
+          "w": "cable.",
+          "s": 31.372,
+          "e": 31.762
+        }
+      ]
+    },
+    {
+      "text": "The Jayhawk crew rescued all three and flew them to Houma-Terrebonne Airport in stable condition.",
+      "start": 31.982,
+      "end": 38.234,
+      "words": [
+        {
+          "w": "The",
+          "s": 31.982,
+          "e": 32.208
+        },
+        {
+          "w": "Jayhawk",
+          "s": 32.208,
+          "e": 32.735
+        },
+        {
+          "w": "crew",
+          "s": 32.735,
+          "e": 33.036
+        },
+        {
+          "w": "rescued",
+          "s": 33.036,
+          "e": 33.564
+        },
+        {
+          "w": "all",
+          "s": 33.564,
+          "e": 33.79
+        },
+        {
+          "w": "three",
+          "s": 33.79,
+          "e": 34.166
+        },
+        {
+          "w": "and",
+          "s": 34.166,
+          "e": 34.392
+        },
+        {
+          "w": "flew",
+          "s": 34.392,
+          "e": 34.693
+        },
+        {
+          "w": "them",
+          "s": 34.693,
+          "e": 34.995
+        },
+        {
+          "w": "to",
+          "s": 34.995,
+          "e": 35.145
+        },
+        {
+          "w": "Houma-Terrebonne",
+          "s": 35.145,
+          "e": 36.351
+        },
+        {
+          "w": "Airport",
+          "s": 36.351,
+          "e": 36.878
+        },
+        {
+          "w": "in",
+          "s": 36.878,
+          "e": 37.028
+        },
+        {
+          "w": "stable",
+          "s": 37.028,
+          "e": 37.48
+        },
+        {
+          "w": "condition.",
+          "s": 37.48,
+          "e": 38.234
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 38.47
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.033
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-16/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-16-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-16/ccf-20261201-16.mp4"
 }
