@@ -1,7 +1,643 @@
 {
   "short_id": "ccf-20261129-08",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-29T21:00:26Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 269 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"c5f45e3def442e17a6eea69a1f12352c\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T13:42:43Z",
+  "duration": 41.054,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This was the largest detonation in the history of Hurlburt Field.",
+      "start": 0.05,
+      "end": 4.364,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.364
+        },
+        {
+          "w": "was",
+          "s": 0.364,
+          "e": 0.599
+        },
+        {
+          "w": "the",
+          "s": 0.599,
+          "e": 0.834
+        },
+        {
+          "w": "largest",
+          "s": 0.834,
+          "e": 1.383
+        },
+        {
+          "w": "detonation",
+          "s": 1.383,
+          "e": 2.168
+        },
+        {
+          "w": "in",
+          "s": 2.168,
+          "e": 2.325
+        },
+        {
+          "w": "the",
+          "s": 2.325,
+          "e": 2.56
+        },
+        {
+          "w": "history",
+          "s": 2.56,
+          "e": 3.109
+        },
+        {
+          "w": "of",
+          "s": 3.109,
+          "e": 3.266
+        },
+        {
+          "w": "Hurlburt",
+          "s": 3.266,
+          "e": 3.893
+        },
+        {
+          "w": "Field.",
+          "s": 3.893,
+          "e": 4.364
+        }
+      ]
+    },
+    {
+      "text": "It took hundreds of pounds of explosives, set by airmen from a unit called RED HORSE.",
+      "start": 4.584,
+      "end": 10.53,
+      "words": [
+        {
+          "w": "It",
+          "s": 4.584,
+          "e": 4.751
+        },
+        {
+          "w": "took",
+          "s": 4.751,
+          "e": 5.086
+        },
+        {
+          "w": "hundreds",
+          "s": 5.086,
+          "e": 5.756
+        },
+        {
+          "w": "of",
+          "s": 5.756,
+          "e": 5.924
+        },
+        {
+          "w": "pounds",
+          "s": 5.924,
+          "e": 6.426
+        },
+        {
+          "w": "of",
+          "s": 6.426,
+          "e": 6.594
+        },
+        {
+          "w": "explosives,",
+          "s": 6.594,
+          "e": 7.515
+        },
+        {
+          "w": "set",
+          "s": 7.515,
+          "e": 7.766
+        },
+        {
+          "w": "by",
+          "s": 7.766,
+          "e": 7.934
+        },
+        {
+          "w": "airmen",
+          "s": 7.934,
+          "e": 8.436
+        },
+        {
+          "w": "from",
+          "s": 8.436,
+          "e": 8.771
+        },
+        {
+          "w": "a",
+          "s": 8.771,
+          "e": 8.939
+        },
+        {
+          "w": "unit",
+          "s": 8.939,
+          "e": 9.274
+        },
+        {
+          "w": "called",
+          "s": 9.274,
+          "e": 9.776
+        },
+        {
+          "w": "RED",
+          "s": 9.776,
+          "e": 10.028
+        },
+        {
+          "w": "HORSE.",
+          "s": 10.028,
+          "e": 10.53
+        }
+      ]
+    },
+    {
+      "text": "RED HORSE engineers train to prepare, detonate and clear explosion sites.",
+      "start": 10.75,
+      "end": 16.075,
+      "words": [
+        {
+          "w": "RED",
+          "s": 10.75,
+          "e": 11.004
+        },
+        {
+          "w": "HORSE",
+          "s": 11.004,
+          "e": 11.426
+        },
+        {
+          "w": "engineers",
+          "s": 11.426,
+          "e": 12.187
+        },
+        {
+          "w": "train",
+          "s": 12.187,
+          "e": 12.61
+        },
+        {
+          "w": "to",
+          "s": 12.61,
+          "e": 12.779
+        },
+        {
+          "w": "prepare,",
+          "s": 12.779,
+          "e": 13.455
+        },
+        {
+          "w": "detonate",
+          "s": 13.455,
+          "e": 14.131
+        },
+        {
+          "w": "and",
+          "s": 14.131,
+          "e": 14.385
+        },
+        {
+          "w": "clear",
+          "s": 14.385,
+          "e": 14.807
+        },
+        {
+          "w": "explosion",
+          "s": 14.807,
+          "e": 15.568
+        },
+        {
+          "w": "sites.",
+          "s": 15.568,
+          "e": 16.075
+        }
+      ]
+    },
+    {
+      "text": "Every charge got a blasting cap, wired back to a firing point far away.",
+      "start": 16.295,
+      "end": 21.293,
+      "words": [
+        {
+          "w": "Every",
+          "s": 16.295,
+          "e": 16.712
+        },
+        {
+          "w": "charge",
+          "s": 16.712,
+          "e": 17.211
+        },
+        {
+          "w": "got",
+          "s": 17.211,
+          "e": 17.461
+        },
+        {
+          "w": "a",
+          "s": 17.461,
+          "e": 17.628
+        },
+        {
+          "w": "blasting",
+          "s": 17.628,
+          "e": 18.294
+        },
+        {
+          "w": "cap,",
+          "s": 18.294,
+          "e": 18.628
+        },
+        {
+          "w": "wired",
+          "s": 18.628,
+          "e": 19.044
+        },
+        {
+          "w": "back",
+          "s": 19.044,
+          "e": 19.377
+        },
+        {
+          "w": "to",
+          "s": 19.377,
+          "e": 19.544
+        },
+        {
+          "w": "a",
+          "s": 19.544,
+          "e": 19.711
+        },
+        {
+          "w": "firing",
+          "s": 19.711,
+          "e": 20.21
+        },
+        {
+          "w": "point",
+          "s": 20.21,
+          "e": 20.627
+        },
+        {
+          "w": "far",
+          "s": 20.627,
+          "e": 20.877
+        },
+        {
+          "w": "away.",
+          "s": 20.877,
+          "e": 21.293
+        }
+      ]
+    },
+    {
+      "text": "A blasting cap is the small charge that sets off the big one, so its wires stay shunted, twisted together, until the last moment.",
+      "start": 21.513,
+      "end": 30.339,
+      "words": [
+        {
+          "w": "A",
+          "s": 21.513,
+          "e": 21.678
+        },
+        {
+          "w": "blasting",
+          "s": 21.678,
+          "e": 22.338
+        },
+        {
+          "w": "cap",
+          "s": 22.338,
+          "e": 22.586
+        },
+        {
+          "w": "is",
+          "s": 22.586,
+          "e": 22.751
+        },
+        {
+          "w": "the",
+          "s": 22.751,
+          "e": 22.998
+        },
+        {
+          "w": "small",
+          "s": 22.998,
+          "e": 23.41
+        },
+        {
+          "w": "charge",
+          "s": 23.41,
+          "e": 23.905
+        },
+        {
+          "w": "that",
+          "s": 23.905,
+          "e": 24.235
+        },
+        {
+          "w": "sets",
+          "s": 24.235,
+          "e": 24.565
+        },
+        {
+          "w": "off",
+          "s": 24.565,
+          "e": 24.813
+        },
+        {
+          "w": "the",
+          "s": 24.813,
+          "e": 25.06
+        },
+        {
+          "w": "big",
+          "s": 25.06,
+          "e": 25.308
+        },
+        {
+          "w": "one,",
+          "s": 25.308,
+          "e": 25.638
+        },
+        {
+          "w": "so",
+          "s": 25.638,
+          "e": 25.802
+        },
+        {
+          "w": "its",
+          "s": 25.802,
+          "e": 26.05
+        },
+        {
+          "w": "wires",
+          "s": 26.05,
+          "e": 26.462
+        },
+        {
+          "w": "stay",
+          "s": 26.462,
+          "e": 26.792
+        },
+        {
+          "w": "shunted,",
+          "s": 26.792,
+          "e": 27.452
+        },
+        {
+          "w": "twisted",
+          "s": 27.452,
+          "e": 28.03
+        },
+        {
+          "w": "together,",
+          "s": 28.03,
+          "e": 28.772
+        },
+        {
+          "w": "until",
+          "s": 28.772,
+          "e": 29.184
+        },
+        {
+          "w": "the",
+          "s": 29.184,
+          "e": 29.432
+        },
+        {
+          "w": "last",
+          "s": 29.432,
+          "e": 29.762
+        },
+        {
+          "w": "moment.",
+          "s": 29.762,
+          "e": 30.339
+        }
+      ]
+    },
+    {
+      "text": "The safety brief called for a distance of four thousand feet, upwind.",
+      "start": 30.559,
+      "end": 34.66,
+      "words": [
+        {
+          "w": "The",
+          "s": 30.559,
+          "e": 30.768
+        },
+        {
+          "w": "safety",
+          "s": 30.768,
+          "e": 31.185
+        },
+        {
+          "w": "brief",
+          "s": 31.185,
+          "e": 31.532
+        },
+        {
+          "w": "called",
+          "s": 31.532,
+          "e": 31.949
+        },
+        {
+          "w": "for",
+          "s": 31.949,
+          "e": 32.158
+        },
+        {
+          "w": "a",
+          "s": 32.158,
+          "e": 32.297
+        },
+        {
+          "w": "distance",
+          "s": 32.297,
+          "e": 32.853
+        },
+        {
+          "w": "of",
+          "s": 32.853,
+          "e": 32.992
+        },
+        {
+          "w": "four",
+          "s": 32.992,
+          "e": 33.27
+        },
+        {
+          "w": "thousand",
+          "s": 33.27,
+          "e": 33.826
+        },
+        {
+          "w": "feet,",
+          "s": 33.826,
+          "e": 34.174
+        },
+        {
+          "w": "upwind.",
+          "s": 34.174,
+          "e": 34.66
+        }
+      ]
+    },
+    {
+      "text": "Then they fired.",
+      "start": 34.88,
+      "end": 35.886,
+      "words": [
+        {
+          "w": "Then",
+          "s": 34.88,
+          "e": 35.167
+        },
+        {
+          "w": "they",
+          "s": 35.167,
+          "e": 35.455
+        },
+        {
+          "w": "fired.",
+          "s": 35.455,
+          "e": 35.886
+        }
+      ]
+    },
+    {
+      "text": "The charges went off together in the biggest blast Hurlburt Field had ever set off.",
+      "start": 36.106,
+      "end": 40.854,
+      "words": [
+        {
+          "w": "The",
+          "s": 36.106,
+          "e": 36.312
+        },
+        {
+          "w": "charges",
+          "s": 36.312,
+          "e": 36.794
+        },
+        {
+          "w": "went",
+          "s": 36.794,
+          "e": 37.069
+        },
+        {
+          "w": "off",
+          "s": 37.069,
+          "e": 37.276
+        },
+        {
+          "w": "together",
+          "s": 37.276,
+          "e": 37.826
+        },
+        {
+          "w": "in",
+          "s": 37.826,
+          "e": 37.964
+        },
+        {
+          "w": "the",
+          "s": 37.964,
+          "e": 38.17
+        },
+        {
+          "w": "biggest",
+          "s": 38.17,
+          "e": 38.652
+        },
+        {
+          "w": "blast",
+          "s": 38.652,
+          "e": 38.996
+        },
+        {
+          "w": "Hurlburt",
+          "s": 38.996,
+          "e": 39.547
+        },
+        {
+          "w": "Field",
+          "s": 39.547,
+          "e": 39.891
+        },
+        {
+          "w": "had",
+          "s": 39.891,
+          "e": 40.097
+        },
+        {
+          "w": "ever",
+          "s": 40.097,
+          "e": 40.373
+        },
+        {
+          "w": "set",
+          "s": 40.373,
+          "e": 40.579
+        },
+        {
+          "w": "off.",
+          "s": 40.579,
+          "e": 40.854
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 41.07
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.013
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261129-08/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261129-08-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261129-08/ccf-20261129-08.mp4"
 }

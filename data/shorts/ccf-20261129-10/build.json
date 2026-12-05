@@ -1,7 +1,491 @@
 {
   "short_id": "ccf-20261129-10",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-29T21:05:58Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 187 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"0ff8d1e5ee05488b3735b9c46388f32e\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T13:40:17Z",
+  "duration": 27.449,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "A drone was screaming in at four hundred sixty knots, a thousand feet above the sea.",
+      "start": 0.05,
+      "end": 5.429,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.202
+        },
+        {
+          "w": "drone",
+          "s": 0.202,
+          "e": 0.58
+        },
+        {
+          "w": "was",
+          "s": 0.58,
+          "e": 0.808
+        },
+        {
+          "w": "screaming",
+          "s": 0.808,
+          "e": 1.489
+        },
+        {
+          "w": "in",
+          "s": 1.489,
+          "e": 1.641
+        },
+        {
+          "w": "at",
+          "s": 1.641,
+          "e": 1.793
+        },
+        {
+          "w": "four",
+          "s": 1.793,
+          "e": 2.096
+        },
+        {
+          "w": "hundred",
+          "s": 2.096,
+          "e": 2.626
+        },
+        {
+          "w": "sixty",
+          "s": 2.626,
+          "e": 3.005
+        },
+        {
+          "w": "knots,",
+          "s": 3.005,
+          "e": 3.459
+        },
+        {
+          "w": "a",
+          "s": 3.459,
+          "e": 3.611
+        },
+        {
+          "w": "thousand",
+          "s": 3.611,
+          "e": 4.217
+        },
+        {
+          "w": "feet",
+          "s": 4.217,
+          "e": 4.52
+        },
+        {
+          "w": "above",
+          "s": 4.52,
+          "e": 4.899
+        },
+        {
+          "w": "the",
+          "s": 4.899,
+          "e": 5.126
+        },
+        {
+          "w": "sea.",
+          "s": 5.126,
+          "e": 5.429
+        }
+      ]
+    },
+    {
+      "text": "It was a target, launched by a Peruvian frigate to act like an incoming cruise missile.",
+      "start": 5.649,
+      "end": 10.858,
+      "words": [
+        {
+          "w": "It",
+          "s": 5.649,
+          "e": 5.79
+        },
+        {
+          "w": "was",
+          "s": 5.79,
+          "e": 6.001
+        },
+        {
+          "w": "a",
+          "s": 6.001,
+          "e": 6.142
+        },
+        {
+          "w": "target,",
+          "s": 6.142,
+          "e": 6.635
+        },
+        {
+          "w": "launched",
+          "s": 6.635,
+          "e": 7.198
+        },
+        {
+          "w": "by",
+          "s": 7.198,
+          "e": 7.338
+        },
+        {
+          "w": "a",
+          "s": 7.338,
+          "e": 7.479
+        },
+        {
+          "w": "Peruvian",
+          "s": 7.479,
+          "e": 8.042
+        },
+        {
+          "w": "frigate",
+          "s": 8.042,
+          "e": 8.535
+        },
+        {
+          "w": "to",
+          "s": 8.535,
+          "e": 8.676
+        },
+        {
+          "w": "act",
+          "s": 8.676,
+          "e": 8.887
+        },
+        {
+          "w": "like",
+          "s": 8.887,
+          "e": 9.169
+        },
+        {
+          "w": "an",
+          "s": 9.169,
+          "e": 9.309
+        },
+        {
+          "w": "incoming",
+          "s": 9.309,
+          "e": 9.873
+        },
+        {
+          "w": "cruise",
+          "s": 9.873,
+          "e": 10.295
+        },
+        {
+          "w": "missile.",
+          "s": 10.295,
+          "e": 10.858
+        }
+      ]
+    },
+    {
+      "text": "Aboard the destroyer USS Chafee, the combat center tracked it.",
+      "start": 11.078,
+      "end": 14.981,
+      "words": [
+        {
+          "w": "Aboard",
+          "s": 11.078,
+          "e": 11.52
+        },
+        {
+          "w": "the",
+          "s": 11.52,
+          "e": 11.741
+        },
+        {
+          "w": "destroyer",
+          "s": 11.741,
+          "e": 12.403
+        },
+        {
+          "w": "USS",
+          "s": 12.403,
+          "e": 12.624
+        },
+        {
+          "w": "Chafee,",
+          "s": 12.624,
+          "e": 13.14
+        },
+        {
+          "w": "the",
+          "s": 13.14,
+          "e": 13.361
+        },
+        {
+          "w": "combat",
+          "s": 13.361,
+          "e": 13.803
+        },
+        {
+          "w": "center",
+          "s": 13.803,
+          "e": 14.244
+        },
+        {
+          "w": "tracked",
+          "s": 14.244,
+          "e": 14.76
+        },
+        {
+          "w": "it.",
+          "s": 14.76,
+          "e": 14.981
+        }
+      ]
+    },
+    {
+      "text": "Each hatch on this deck covers a missile, ready to fire.",
+      "start": 15.201,
+      "end": 18.472,
+      "words": [
+        {
+          "w": "Each",
+          "s": 15.201,
+          "e": 15.479
+        },
+        {
+          "w": "hatch",
+          "s": 15.479,
+          "e": 15.827
+        },
+        {
+          "w": "on",
+          "s": 15.827,
+          "e": 15.966
+        },
+        {
+          "w": "this",
+          "s": 15.966,
+          "e": 16.245
+        },
+        {
+          "w": "deck",
+          "s": 16.245,
+          "e": 16.523
+        },
+        {
+          "w": "covers",
+          "s": 16.523,
+          "e": 16.941
+        },
+        {
+          "w": "a",
+          "s": 16.941,
+          "e": 17.08
+        },
+        {
+          "w": "missile,",
+          "s": 17.08,
+          "e": 17.637
+        },
+        {
+          "w": "ready",
+          "s": 17.637,
+          "e": 17.985
+        },
+        {
+          "w": "to",
+          "s": 17.985,
+          "e": 18.124
+        },
+        {
+          "w": "fire.",
+          "s": 18.124,
+          "e": 18.472
+        }
+      ]
+    },
+    {
+      "text": "Then the SM-2 went.",
+      "start": 18.692,
+      "end": 20.147,
+      "words": [
+        {
+          "w": "Then",
+          "s": 18.692,
+          "e": 19.056
+        },
+        {
+          "w": "the",
+          "s": 19.056,
+          "e": 19.328
+        },
+        {
+          "w": "SM-2",
+          "s": 19.328,
+          "e": 19.692
+        },
+        {
+          "w": "went.",
+          "s": 19.692,
+          "e": 20.147
+        }
+      ]
+    },
+    {
+      "text": "It leaned over and raced off toward the drone.",
+      "start": 20.367,
+      "end": 22.91,
+      "words": [
+        {
+          "w": "It",
+          "s": 20.367,
+          "e": 20.501
+        },
+        {
+          "w": "leaned",
+          "s": 20.501,
+          "e": 20.902
+        },
+        {
+          "w": "over",
+          "s": 20.902,
+          "e": 21.17
+        },
+        {
+          "w": "and",
+          "s": 21.17,
+          "e": 21.371
+        },
+        {
+          "w": "raced",
+          "s": 21.371,
+          "e": 21.705
+        },
+        {
+          "w": "off",
+          "s": 21.705,
+          "e": 21.906
+        },
+        {
+          "w": "toward",
+          "s": 21.906,
+          "e": 22.308
+        },
+        {
+          "w": "the",
+          "s": 22.308,
+          "e": 22.508
+        },
+        {
+          "w": "drone.",
+          "s": 22.508,
+          "e": 22.91
+        }
+      ]
+    },
+    {
+      "text": "Chafee's SM-2 caught the drone and destroyed it over the Pacific.",
+      "start": 23.13,
+      "end": 27.249,
+      "words": [
+        {
+          "w": "Chafee's",
+          "s": 23.13,
+          "e": 23.729
+        },
+        {
+          "w": "SM-2",
+          "s": 23.729,
+          "e": 24.029
+        },
+        {
+          "w": "caught",
+          "s": 24.029,
+          "e": 24.478
+        },
+        {
+          "w": "the",
+          "s": 24.478,
+          "e": 24.703
+        },
+        {
+          "w": "drone",
+          "s": 24.703,
+          "e": 25.077
+        },
+        {
+          "w": "and",
+          "s": 25.077,
+          "e": 25.302
+        },
+        {
+          "w": "destroyed",
+          "s": 25.302,
+          "e": 25.976
+        },
+        {
+          "w": "it",
+          "s": 25.976,
+          "e": 26.125
+        },
+        {
+          "w": "over",
+          "s": 26.125,
+          "e": 26.425
+        },
+        {
+          "w": "the",
+          "s": 26.425,
+          "e": 26.65
+        },
+        {
+          "w": "Pacific.",
+          "s": 26.65,
+          "e": 27.249
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 27.43
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.016
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.18
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.4
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261129-10/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261129-10-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261129-10/ccf-20261129-10.mp4"
 }

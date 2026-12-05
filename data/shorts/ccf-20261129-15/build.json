@@ -1,7 +1,402 @@
 {
   "short_id": "ccf-20261129-15",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-29T21:35:12Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 143 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"864d4c8010ca0667af1c4fb913d03a68\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T13:35:26Z",
+  "duration": 20.98,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "A destroyer fired a missile straight up out of its own deck.",
+      "start": 0.05,
+      "end": 3.246,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.175
+        },
+        {
+          "w": "destroyer",
+          "s": 0.175,
+          "e": 0.739
+        },
+        {
+          "w": "fired",
+          "s": 0.739,
+          "e": 1.053
+        },
+        {
+          "w": "a",
+          "s": 1.053,
+          "e": 1.178
+        },
+        {
+          "w": "missile",
+          "s": 1.178,
+          "e": 1.617
+        },
+        {
+          "w": "straight",
+          "s": 1.617,
+          "e": 2.118
+        },
+        {
+          "w": "up",
+          "s": 2.118,
+          "e": 2.243
+        },
+        {
+          "w": "out",
+          "s": 2.243,
+          "e": 2.431
+        },
+        {
+          "w": "of",
+          "s": 2.431,
+          "e": 2.556
+        },
+        {
+          "w": "its",
+          "s": 2.556,
+          "e": 2.744
+        },
+        {
+          "w": "own",
+          "s": 2.744,
+          "e": 2.932
+        },
+        {
+          "w": "deck.",
+          "s": 2.932,
+          "e": 3.246
+        }
+      ]
+    },
+    {
+      "text": "This was USS Chung-Hoon, launching an SM-2 during Rim of the Pacific off Hawaii.",
+      "start": 3.466,
+      "end": 9.23,
+      "words": [
+        {
+          "w": "This",
+          "s": 3.466,
+          "e": 3.81
+        },
+        {
+          "w": "was",
+          "s": 3.81,
+          "e": 4.068
+        },
+        {
+          "w": "USS",
+          "s": 4.068,
+          "e": 4.326
+        },
+        {
+          "w": "Chung-Hoon,",
+          "s": 4.326,
+          "e": 5.272
+        },
+        {
+          "w": "launching",
+          "s": 5.272,
+          "e": 6.047
+        },
+        {
+          "w": "an",
+          "s": 6.047,
+          "e": 6.219
+        },
+        {
+          "w": "SM-2",
+          "s": 6.219,
+          "e": 6.563
+        },
+        {
+          "w": "during",
+          "s": 6.563,
+          "e": 7.079
+        },
+        {
+          "w": "Rim",
+          "s": 7.079,
+          "e": 7.337
+        },
+        {
+          "w": "of",
+          "s": 7.337,
+          "e": 7.509
+        },
+        {
+          "w": "the",
+          "s": 7.509,
+          "e": 7.767
+        },
+        {
+          "w": "Pacific",
+          "s": 7.767,
+          "e": 8.37
+        },
+        {
+          "w": "off",
+          "s": 8.37,
+          "e": 8.628
+        },
+        {
+          "w": "Hawaii.",
+          "s": 8.628,
+          "e": 9.23
+        }
+      ]
+    },
+    {
+      "text": "Its missiles wait in cells under the deck, each one fired straight up through its own hatch.",
+      "start": 9.45,
+      "end": 14.732,
+      "words": [
+        {
+          "w": "Its",
+          "s": 9.45,
+          "e": 9.659
+        },
+        {
+          "w": "missiles",
+          "s": 9.659,
+          "e": 10.215
+        },
+        {
+          "w": "wait",
+          "s": 10.215,
+          "e": 10.492
+        },
+        {
+          "w": "in",
+          "s": 10.492,
+          "e": 10.631
+        },
+        {
+          "w": "cells",
+          "s": 10.631,
+          "e": 10.979
+        },
+        {
+          "w": "under",
+          "s": 10.979,
+          "e": 11.326
+        },
+        {
+          "w": "the",
+          "s": 11.326,
+          "e": 11.535
+        },
+        {
+          "w": "deck,",
+          "s": 11.535,
+          "e": 11.882
+        },
+        {
+          "w": "each",
+          "s": 11.882,
+          "e": 12.16
+        },
+        {
+          "w": "one",
+          "s": 12.16,
+          "e": 12.369
+        },
+        {
+          "w": "fired",
+          "s": 12.369,
+          "e": 12.716
+        },
+        {
+          "w": "straight",
+          "s": 12.716,
+          "e": 13.272
+        },
+        {
+          "w": "up",
+          "s": 13.272,
+          "e": 13.411
+        },
+        {
+          "w": "through",
+          "s": 13.411,
+          "e": 13.898
+        },
+        {
+          "w": "its",
+          "s": 13.898,
+          "e": 14.106
+        },
+        {
+          "w": "own",
+          "s": 14.106,
+          "e": 14.315
+        },
+        {
+          "w": "hatch.",
+          "s": 14.315,
+          "e": 14.732
+        }
+      ]
+    },
+    {
+      "text": "The same day, its five inch gun fired too.",
+      "start": 14.952,
+      "end": 17.619,
+      "words": [
+        {
+          "w": "The",
+          "s": 14.952,
+          "e": 15.187
+        },
+        {
+          "w": "same",
+          "s": 15.187,
+          "e": 15.501
+        },
+        {
+          "w": "day,",
+          "s": 15.501,
+          "e": 15.814
+        },
+        {
+          "w": "its",
+          "s": 15.814,
+          "e": 16.05
+        },
+        {
+          "w": "five",
+          "s": 16.05,
+          "e": 16.364
+        },
+        {
+          "w": "inch",
+          "s": 16.364,
+          "e": 16.677
+        },
+        {
+          "w": "gun",
+          "s": 16.677,
+          "e": 16.913
+        },
+        {
+          "w": "fired",
+          "s": 16.913,
+          "e": 17.305
+        },
+        {
+          "w": "too.",
+          "s": 17.305,
+          "e": 17.619
+        }
+      ]
+    },
+    {
+      "text": "The SM-2 tore out of the deck and climbed away.",
+      "start": 17.839,
+      "end": 20.78,
+      "words": [
+        {
+          "w": "The",
+          "s": 17.839,
+          "e": 18.071
+        },
+        {
+          "w": "SM-2",
+          "s": 18.071,
+          "e": 18.381
+        },
+        {
+          "w": "tore",
+          "s": 18.381,
+          "e": 18.69
+        },
+        {
+          "w": "out",
+          "s": 18.69,
+          "e": 18.922
+        },
+        {
+          "w": "of",
+          "s": 18.922,
+          "e": 19.077
+        },
+        {
+          "w": "the",
+          "s": 19.077,
+          "e": 19.31
+        },
+        {
+          "w": "deck",
+          "s": 19.31,
+          "e": 19.619
+        },
+        {
+          "w": "and",
+          "s": 19.619,
+          "e": 19.851
+        },
+        {
+          "w": "climbed",
+          "s": 19.851,
+          "e": 20.393
+        },
+        {
+          "w": "away.",
+          "s": 20.393,
+          "e": 20.78
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 21.0
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.02
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261129-15/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261129-15-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261129-15/ccf-20261129-15.mp4"
 }

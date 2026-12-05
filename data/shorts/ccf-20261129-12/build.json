@@ -1,7 +1,531 @@
 {
   "short_id": "ccf-20261129-12",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-29T21:14:14Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 226 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"3354256df51e0c783bf4a0d0fae5ca2e\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T13:38:12Z",
+  "duration": 35.582,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "An unarmed ICBM, leaving its silo at night.",
+      "start": 0.05,
+      "end": 3.155,
+      "words": [
+        {
+          "w": "An",
+          "s": 0.05,
+          "e": 0.222
+        },
+        {
+          "w": "unarmed",
+          "s": 0.222,
+          "e": 0.826
+        },
+        {
+          "w": "ICBM,",
+          "s": 0.826,
+          "e": 1.257
+        },
+        {
+          "w": "leaving",
+          "s": 1.257,
+          "e": 1.861
+        },
+        {
+          "w": "its",
+          "s": 1.861,
+          "e": 2.12
+        },
+        {
+          "w": "silo",
+          "s": 2.12,
+          "e": 2.465
+        },
+        {
+          "w": "at",
+          "s": 2.465,
+          "e": 2.637
+        },
+        {
+          "w": "night.",
+          "s": 2.637,
+          "e": 3.155
+        }
+      ]
+    },
+    {
+      "text": "It was a Minuteman III from the 91st Missile Wing at Minot Air Force Base, North Dakota.",
+      "start": 3.375,
+      "end": 9.826,
+      "words": [
+        {
+          "w": "It",
+          "s": 3.375,
+          "e": 3.552
+        },
+        {
+          "w": "was",
+          "s": 3.552,
+          "e": 3.817
+        },
+        {
+          "w": "a",
+          "s": 3.817,
+          "e": 3.994
+        },
+        {
+          "w": "Minuteman",
+          "s": 3.994,
+          "e": 4.789
+        },
+        {
+          "w": "III",
+          "s": 4.789,
+          "e": 5.054
+        },
+        {
+          "w": "from",
+          "s": 5.054,
+          "e": 5.407
+        },
+        {
+          "w": "the",
+          "s": 5.407,
+          "e": 5.673
+        },
+        {
+          "w": "91st",
+          "s": 5.673,
+          "e": 6.026
+        },
+        {
+          "w": "Missile",
+          "s": 6.026,
+          "e": 6.645
+        },
+        {
+          "w": "Wing",
+          "s": 6.645,
+          "e": 6.998
+        },
+        {
+          "w": "at",
+          "s": 6.998,
+          "e": 7.175
+        },
+        {
+          "w": "Minot",
+          "s": 7.175,
+          "e": 7.617
+        },
+        {
+          "w": "Air",
+          "s": 7.617,
+          "e": 7.882
+        },
+        {
+          "w": "Force",
+          "s": 7.882,
+          "e": 8.324
+        },
+        {
+          "w": "Base,",
+          "s": 8.324,
+          "e": 8.766
+        },
+        {
+          "w": "North",
+          "s": 8.766,
+          "e": 9.207
+        },
+        {
+          "w": "Dakota.",
+          "s": 9.207,
+          "e": 9.826
+        }
+      ]
+    },
+    {
+      "text": "First, the heavy launcher door slid open.",
+      "start": 10.046,
+      "end": 12.528,
+      "words": [
+        {
+          "w": "First,",
+          "s": 10.046,
+          "e": 10.472
+        },
+        {
+          "w": "the",
+          "s": 10.472,
+          "e": 10.684
+        },
+        {
+          "w": "heavy",
+          "s": 10.684,
+          "e": 11.039
+        },
+        {
+          "w": "launcher",
+          "s": 11.039,
+          "e": 11.606
+        },
+        {
+          "w": "door",
+          "s": 11.606,
+          "e": 11.89
+        },
+        {
+          "w": "slid",
+          "s": 11.89,
+          "e": 12.174
+        },
+        {
+          "w": "open.",
+          "s": 12.174,
+          "e": 12.528
+        }
+      ]
+    },
+    {
+      "text": "Instead of a warhead it carried a test reentry vehicle. Launches like this check the missile's accuracy and reliability.",
+      "start": 12.748,
+      "end": 20.44,
+      "words": [
+        {
+          "w": "Instead",
+          "s": 12.748,
+          "e": 13.266
+        },
+        {
+          "w": "of",
+          "s": 13.266,
+          "e": 13.414
+        },
+        {
+          "w": "a",
+          "s": 13.414,
+          "e": 13.562
+        },
+        {
+          "w": "warhead",
+          "s": 13.562,
+          "e": 14.08
+        },
+        {
+          "w": "it",
+          "s": 14.08,
+          "e": 14.228
+        },
+        {
+          "w": "carried",
+          "s": 14.228,
+          "e": 14.745
+        },
+        {
+          "w": "a",
+          "s": 14.745,
+          "e": 14.893
+        },
+        {
+          "w": "test",
+          "s": 14.893,
+          "e": 15.189
+        },
+        {
+          "w": "reentry",
+          "s": 15.189,
+          "e": 15.707
+        },
+        {
+          "w": "vehicle.",
+          "s": 15.707,
+          "e": 16.299
+        },
+        {
+          "w": "Launches",
+          "s": 16.299,
+          "e": 16.89
+        },
+        {
+          "w": "like",
+          "s": 16.89,
+          "e": 17.186
+        },
+        {
+          "w": "this",
+          "s": 17.186,
+          "e": 17.482
+        },
+        {
+          "w": "check",
+          "s": 17.482,
+          "e": 17.852
+        },
+        {
+          "w": "the",
+          "s": 17.852,
+          "e": 18.074
+        },
+        {
+          "w": "missile's",
+          "s": 18.074,
+          "e": 18.739
+        },
+        {
+          "w": "accuracy",
+          "s": 18.739,
+          "e": 19.331
+        },
+        {
+          "w": "and",
+          "s": 19.331,
+          "e": 19.553
+        },
+        {
+          "w": "reliability.",
+          "s": 19.553,
+          "e": 20.44
+        }
+      ]
+    },
+    {
+      "text": "It left Vandenberg Air Force Base at one minute past eleven.",
+      "start": 20.66,
+      "end": 24.598,
+      "words": [
+        {
+          "w": "It",
+          "s": 20.66,
+          "e": 20.818
+        },
+        {
+          "w": "left",
+          "s": 20.818,
+          "e": 21.133
+        },
+        {
+          "w": "Vandenberg",
+          "s": 21.133,
+          "e": 21.92
+        },
+        {
+          "w": "Air",
+          "s": 21.92,
+          "e": 22.156
+        },
+        {
+          "w": "Force",
+          "s": 22.156,
+          "e": 22.55
+        },
+        {
+          "w": "Base",
+          "s": 22.55,
+          "e": 22.865
+        },
+        {
+          "w": "at",
+          "s": 22.865,
+          "e": 23.023
+        },
+        {
+          "w": "one",
+          "s": 23.023,
+          "e": 23.259
+        },
+        {
+          "w": "minute",
+          "s": 23.259,
+          "e": 23.731
+        },
+        {
+          "w": "past",
+          "s": 23.731,
+          "e": 24.046
+        },
+        {
+          "w": "eleven.",
+          "s": 24.046,
+          "e": 24.598
+        }
+      ]
+    },
+    {
+      "text": "Tracking cameras followed it up into the dark.",
+      "start": 24.818,
+      "end": 27.343,
+      "words": [
+        {
+          "w": "Tracking",
+          "s": 24.818,
+          "e": 25.336
+        },
+        {
+          "w": "cameras",
+          "s": 25.336,
+          "e": 25.789
+        },
+        {
+          "w": "followed",
+          "s": 25.789,
+          "e": 26.307
+        },
+        {
+          "w": "it",
+          "s": 26.307,
+          "e": 26.437
+        },
+        {
+          "w": "up",
+          "s": 26.437,
+          "e": 26.566
+        },
+        {
+          "w": "into",
+          "s": 26.566,
+          "e": 26.825
+        },
+        {
+          "w": "the",
+          "s": 26.825,
+          "e": 27.02
+        },
+        {
+          "w": "dark.",
+          "s": 27.02,
+          "e": 27.343
+        }
+      ]
+    },
+    {
+      "text": "Its test reentry vehicle traveled about 4,200 miles to Kwajalein Atoll in the Marshall Islands.",
+      "start": 27.563,
+      "end": 35.382,
+      "words": [
+        {
+          "w": "Its",
+          "s": 27.563,
+          "e": 27.853
+        },
+        {
+          "w": "test",
+          "s": 27.853,
+          "e": 28.239
+        },
+        {
+          "w": "reentry",
+          "s": 28.239,
+          "e": 28.915
+        },
+        {
+          "w": "vehicle",
+          "s": 28.915,
+          "e": 29.591
+        },
+        {
+          "w": "traveled",
+          "s": 29.591,
+          "e": 30.363
+        },
+        {
+          "w": "about",
+          "s": 30.363,
+          "e": 30.845
+        },
+        {
+          "w": "4,200",
+          "s": 30.845,
+          "e": 31.328
+        },
+        {
+          "w": "miles",
+          "s": 31.328,
+          "e": 31.811
+        },
+        {
+          "w": "to",
+          "s": 31.811,
+          "e": 32.004
+        },
+        {
+          "w": "Kwajalein",
+          "s": 32.004,
+          "e": 32.873
+        },
+        {
+          "w": "Atoll",
+          "s": 32.873,
+          "e": 33.355
+        },
+        {
+          "w": "in",
+          "s": 33.355,
+          "e": 33.548
+        },
+        {
+          "w": "the",
+          "s": 33.548,
+          "e": 33.838
+        },
+        {
+          "w": "Marshall",
+          "s": 33.838,
+          "e": 34.61
+        },
+        {
+          "w": "Islands.",
+          "s": 34.61,
+          "e": 35.382
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 35.6
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.018
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261129-12/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261129-12-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261129-12/ccf-20261129-12.mp4"
 }

@@ -1,7 +1,569 @@
 {
   "short_id": "ccf-20261129-09",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-29T21:00:27Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 238 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"273965e9a210a161db929600b1d397cf\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T13:41:17Z",
+  "duration": 35.508,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "A Navy warship fired a missile at a falling American satellite.",
+      "start": 0.05,
+      "end": 3.991,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.191
+        },
+        {
+          "w": "Navy",
+          "s": 0.191,
+          "e": 0.472
+        },
+        {
+          "w": "warship",
+          "s": 0.472,
+          "e": 0.965
+        },
+        {
+          "w": "fired",
+          "s": 0.965,
+          "e": 1.317
+        },
+        {
+          "w": "a",
+          "s": 1.317,
+          "e": 1.457
+        },
+        {
+          "w": "missile",
+          "s": 1.457,
+          "e": 1.95
+        },
+        {
+          "w": "at",
+          "s": 1.95,
+          "e": 2.091
+        },
+        {
+          "w": "a",
+          "s": 2.091,
+          "e": 2.231
+        },
+        {
+          "w": "falling",
+          "s": 2.231,
+          "e": 2.724
+        },
+        {
+          "w": "American",
+          "s": 2.724,
+          "e": 3.287
+        },
+        {
+          "w": "satellite.",
+          "s": 3.287,
+          "e": 3.991
+        }
+      ]
+    },
+    {
+      "text": "The satellite had failed, and it was coming down with about a thousand pounds of hydrazine fuel.",
+      "start": 4.211,
+      "end": 10.246,
+      "words": [
+        {
+          "w": "The",
+          "s": 4.211,
+          "e": 4.434
+        },
+        {
+          "w": "satellite",
+          "s": 4.434,
+          "e": 5.105
+        },
+        {
+          "w": "had",
+          "s": 5.105,
+          "e": 5.328
+        },
+        {
+          "w": "failed,",
+          "s": 5.328,
+          "e": 5.85
+        },
+        {
+          "w": "and",
+          "s": 5.85,
+          "e": 6.073
+        },
+        {
+          "w": "it",
+          "s": 6.073,
+          "e": 6.222
+        },
+        {
+          "w": "was",
+          "s": 6.222,
+          "e": 6.446
+        },
+        {
+          "w": "coming",
+          "s": 6.446,
+          "e": 6.893
+        },
+        {
+          "w": "down",
+          "s": 6.893,
+          "e": 7.191
+        },
+        {
+          "w": "with",
+          "s": 7.191,
+          "e": 7.489
+        },
+        {
+          "w": "about",
+          "s": 7.489,
+          "e": 7.862
+        },
+        {
+          "w": "a",
+          "s": 7.862,
+          "e": 8.011
+        },
+        {
+          "w": "thousand",
+          "s": 8.011,
+          "e": 8.607
+        },
+        {
+          "w": "pounds",
+          "s": 8.607,
+          "e": 9.054
+        },
+        {
+          "w": "of",
+          "s": 9.054,
+          "e": 9.203
+        },
+        {
+          "w": "hydrazine",
+          "s": 9.203,
+          "e": 9.874
+        },
+        {
+          "w": "fuel.",
+          "s": 9.874,
+          "e": 10.246
+        }
+      ]
+    },
+    {
+      "text": "The Pentagon called it a hazardous fuel that could pose a danger to people on Earth.",
+      "start": 10.466,
+      "end": 15.771,
+      "words": [
+        {
+          "w": "The",
+          "s": 10.466,
+          "e": 10.69
+        },
+        {
+          "w": "Pentagon",
+          "s": 10.69,
+          "e": 11.288
+        },
+        {
+          "w": "called",
+          "s": 11.288,
+          "e": 11.736
+        },
+        {
+          "w": "it",
+          "s": 11.736,
+          "e": 11.886
+        },
+        {
+          "w": "a",
+          "s": 11.886,
+          "e": 12.035
+        },
+        {
+          "w": "hazardous",
+          "s": 12.035,
+          "e": 12.708
+        },
+        {
+          "w": "fuel",
+          "s": 12.708,
+          "e": 13.007
+        },
+        {
+          "w": "that",
+          "s": 13.007,
+          "e": 13.305
+        },
+        {
+          "w": "could",
+          "s": 13.305,
+          "e": 13.679
+        },
+        {
+          "w": "pose",
+          "s": 13.679,
+          "e": 13.978
+        },
+        {
+          "w": "a",
+          "s": 13.978,
+          "e": 14.127
+        },
+        {
+          "w": "danger",
+          "s": 14.127,
+          "e": 14.576
+        },
+        {
+          "w": "to",
+          "s": 14.576,
+          "e": 14.725
+        },
+        {
+          "w": "people",
+          "s": 14.725,
+          "e": 15.173
+        },
+        {
+          "w": "on",
+          "s": 15.173,
+          "e": 15.323
+        },
+        {
+          "w": "Earth.",
+          "s": 15.323,
+          "e": 15.771
+        }
+      ]
+    },
+    {
+      "text": "So the cruiser USS Lake Erie fired a single modified SM-3, a missile that destroys its target by ramming it.",
+      "start": 15.991,
+      "end": 24.524,
+      "words": [
+        {
+          "w": "So",
+          "s": 15.991,
+          "e": 16.179
+        },
+        {
+          "w": "the",
+          "s": 16.179,
+          "e": 16.46
+        },
+        {
+          "w": "cruiser",
+          "s": 16.46,
+          "e": 17.116
+        },
+        {
+          "w": "USS",
+          "s": 17.116,
+          "e": 17.398
+        },
+        {
+          "w": "Lake",
+          "s": 17.398,
+          "e": 17.773
+        },
+        {
+          "w": "Erie",
+          "s": 17.773,
+          "e": 18.148
+        },
+        {
+          "w": "fired",
+          "s": 18.148,
+          "e": 18.617
+        },
+        {
+          "w": "a",
+          "s": 18.617,
+          "e": 18.804
+        },
+        {
+          "w": "single",
+          "s": 18.804,
+          "e": 19.367
+        },
+        {
+          "w": "modified",
+          "s": 19.367,
+          "e": 20.117
+        },
+        {
+          "w": "SM-3,",
+          "s": 20.117,
+          "e": 20.586
+        },
+        {
+          "w": "a",
+          "s": 20.586,
+          "e": 20.773
+        },
+        {
+          "w": "missile",
+          "s": 20.773,
+          "e": 21.43
+        },
+        {
+          "w": "that",
+          "s": 21.43,
+          "e": 21.805
+        },
+        {
+          "w": "destroys",
+          "s": 21.805,
+          "e": 22.555
+        },
+        {
+          "w": "its",
+          "s": 22.555,
+          "e": 22.836
+        },
+        {
+          "w": "target",
+          "s": 22.836,
+          "e": 23.399
+        },
+        {
+          "w": "by",
+          "s": 23.399,
+          "e": 23.586
+        },
+        {
+          "w": "ramming",
+          "s": 23.586,
+          "e": 24.243
+        },
+        {
+          "w": "it.",
+          "s": 24.243,
+          "e": 24.524
+        }
+      ]
+    },
+    {
+      "text": "The satellite was doing over seventeen thousand miles an hour, a hundred fifty three miles up.",
+      "start": 24.744,
+      "end": 30.953,
+      "words": [
+        {
+          "w": "The",
+          "s": 24.744,
+          "e": 24.977
+        },
+        {
+          "w": "satellite",
+          "s": 24.977,
+          "e": 25.675
+        },
+        {
+          "w": "was",
+          "s": 25.675,
+          "e": 25.908
+        },
+        {
+          "w": "doing",
+          "s": 25.908,
+          "e": 26.296
+        },
+        {
+          "w": "over",
+          "s": 26.296,
+          "e": 26.607
+        },
+        {
+          "w": "seventeen",
+          "s": 26.607,
+          "e": 27.305
+        },
+        {
+          "w": "thousand",
+          "s": 27.305,
+          "e": 27.926
+        },
+        {
+          "w": "miles",
+          "s": 27.926,
+          "e": 28.314
+        },
+        {
+          "w": "an",
+          "s": 28.314,
+          "e": 28.469
+        },
+        {
+          "w": "hour,",
+          "s": 28.469,
+          "e": 28.858
+        },
+        {
+          "w": "a",
+          "s": 28.858,
+          "e": 29.013
+        },
+        {
+          "w": "hundred",
+          "s": 29.013,
+          "e": 29.556
+        },
+        {
+          "w": "fifty",
+          "s": 29.556,
+          "e": 29.944
+        },
+        {
+          "w": "three",
+          "s": 29.944,
+          "e": 30.332
+        },
+        {
+          "w": "miles",
+          "s": 30.332,
+          "e": 30.72
+        },
+        {
+          "w": "up.",
+          "s": 30.72,
+          "e": 30.953
+        }
+      ]
+    },
+    {
+      "text": "The missile hit the satellite and turned it into a spreading cloud of debris.",
+      "start": 31.173,
+      "end": 35.308,
+      "words": [
+        {
+          "w": "The",
+          "s": 31.173,
+          "e": 31.364
+        },
+        {
+          "w": "missile",
+          "s": 31.364,
+          "e": 31.809
+        },
+        {
+          "w": "hit",
+          "s": 31.809,
+          "e": 32.0
+        },
+        {
+          "w": "the",
+          "s": 32.0,
+          "e": 32.191
+        },
+        {
+          "w": "satellite",
+          "s": 32.191,
+          "e": 32.764
+        },
+        {
+          "w": "and",
+          "s": 32.764,
+          "e": 32.955
+        },
+        {
+          "w": "turned",
+          "s": 32.955,
+          "e": 33.336
+        },
+        {
+          "w": "it",
+          "s": 33.336,
+          "e": 33.463
+        },
+        {
+          "w": "into",
+          "s": 33.463,
+          "e": 33.718
+        },
+        {
+          "w": "a",
+          "s": 33.718,
+          "e": 33.845
+        },
+        {
+          "w": "spreading",
+          "s": 33.845,
+          "e": 34.418
+        },
+        {
+          "w": "cloud",
+          "s": 34.418,
+          "e": 34.736
+        },
+        {
+          "w": "of",
+          "s": 34.736,
+          "e": 34.863
+        },
+        {
+          "w": "debris.",
+          "s": 34.863,
+          "e": 35.308
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 35.53
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.025
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261129-09/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261129-09-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261129-09/ccf-20261129-09.mp4"
 }

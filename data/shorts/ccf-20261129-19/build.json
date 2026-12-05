@@ -1,7 +1,499 @@
 {
   "short_id": "ccf-20261129-19",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T01:11:13Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 190 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"7fc045f84725573b0a8e1246762cf3cd\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T13:31:57Z",
+  "duration": 28.413,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "A Marine helicopter fired a missile at sea.",
+      "start": 0.05,
+      "end": 2.57,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.183
+        },
+        {
+          "w": "Marine",
+          "s": 0.183,
+          "e": 0.581
+        },
+        {
+          "w": "helicopter",
+          "s": 0.581,
+          "e": 1.244
+        },
+        {
+          "w": "fired",
+          "s": 1.244,
+          "e": 1.576
+        },
+        {
+          "w": "a",
+          "s": 1.576,
+          "e": 1.708
+        },
+        {
+          "w": "missile",
+          "s": 1.708,
+          "e": 2.172
+        },
+        {
+          "w": "at",
+          "s": 2.172,
+          "e": 2.305
+        },
+        {
+          "w": "sea.",
+          "s": 2.305,
+          "e": 2.57
+        }
+      ]
+    },
+    {
+      "text": "It was an AH-1Z Viper, flying forty miles out from Okinawa.",
+      "start": 2.79,
+      "end": 7.617,
+      "words": [
+        {
+          "w": "It",
+          "s": 2.79,
+          "e": 2.987
+        },
+        {
+          "w": "was",
+          "s": 2.987,
+          "e": 3.283
+        },
+        {
+          "w": "an",
+          "s": 3.283,
+          "e": 3.48
+        },
+        {
+          "w": "AH-1Z",
+          "s": 3.48,
+          "e": 3.973
+        },
+        {
+          "w": "Viper,",
+          "s": 3.973,
+          "e": 4.564
+        },
+        {
+          "w": "flying",
+          "s": 4.564,
+          "e": 5.155
+        },
+        {
+          "w": "forty",
+          "s": 5.155,
+          "e": 5.647
+        },
+        {
+          "w": "miles",
+          "s": 5.647,
+          "e": 6.14
+        },
+        {
+          "w": "out",
+          "s": 6.14,
+          "e": 6.435
+        },
+        {
+          "w": "from",
+          "s": 6.435,
+          "e": 6.829
+        },
+        {
+          "w": "Okinawa.",
+          "s": 6.829,
+          "e": 7.617
+        }
+      ]
+    },
+    {
+      "text": "The target was a towed boat, standing in for a fast attack craft that could rush a warship.",
+      "start": 7.837,
+      "end": 13.236,
+      "words": [
+        {
+          "w": "The",
+          "s": 7.837,
+          "e": 8.048
+        },
+        {
+          "w": "target",
+          "s": 8.048,
+          "e": 8.468
+        },
+        {
+          "w": "was",
+          "s": 8.468,
+          "e": 8.679
+        },
+        {
+          "w": "a",
+          "s": 8.679,
+          "e": 8.819
+        },
+        {
+          "w": "towed",
+          "s": 8.819,
+          "e": 9.17
+        },
+        {
+          "w": "boat,",
+          "s": 9.17,
+          "e": 9.52
+        },
+        {
+          "w": "standing",
+          "s": 9.52,
+          "e": 10.081
+        },
+        {
+          "w": "in",
+          "s": 10.081,
+          "e": 10.221
+        },
+        {
+          "w": "for",
+          "s": 10.221,
+          "e": 10.432
+        },
+        {
+          "w": "a",
+          "s": 10.432,
+          "e": 10.572
+        },
+        {
+          "w": "fast",
+          "s": 10.572,
+          "e": 10.852
+        },
+        {
+          "w": "attack",
+          "s": 10.852,
+          "e": 11.273
+        },
+        {
+          "w": "craft",
+          "s": 11.273,
+          "e": 11.623
+        },
+        {
+          "w": "that",
+          "s": 11.623,
+          "e": 11.904
+        },
+        {
+          "w": "could",
+          "s": 11.904,
+          "e": 12.254
+        },
+        {
+          "w": "rush",
+          "s": 12.254,
+          "e": 12.535
+        },
+        {
+          "w": "a",
+          "s": 12.535,
+          "e": 12.675
+        },
+        {
+          "w": "warship.",
+          "s": 12.675,
+          "e": 13.236
+        }
+      ]
+    },
+    {
+      "text": "JAGM is fire and forget. Once it leaves the rail, it guides itself to the target.",
+      "start": 13.456,
+      "end": 18.592,
+      "words": [
+        {
+          "w": "JAGM",
+          "s": 13.456,
+          "e": 13.767
+        },
+        {
+          "w": "is",
+          "s": 13.767,
+          "e": 13.923
+        },
+        {
+          "w": "fire",
+          "s": 13.923,
+          "e": 14.234
+        },
+        {
+          "w": "and",
+          "s": 14.234,
+          "e": 14.468
+        },
+        {
+          "w": "forget.",
+          "s": 14.468,
+          "e": 15.013
+        },
+        {
+          "w": "Once",
+          "s": 15.013,
+          "e": 15.324
+        },
+        {
+          "w": "it",
+          "s": 15.324,
+          "e": 15.479
+        },
+        {
+          "w": "leaves",
+          "s": 15.479,
+          "e": 15.946
+        },
+        {
+          "w": "the",
+          "s": 15.946,
+          "e": 16.18
+        },
+        {
+          "w": "rail,",
+          "s": 16.18,
+          "e": 16.569
+        },
+        {
+          "w": "it",
+          "s": 16.569,
+          "e": 16.725
+        },
+        {
+          "w": "guides",
+          "s": 16.725,
+          "e": 17.192
+        },
+        {
+          "w": "itself",
+          "s": 17.192,
+          "e": 17.659
+        },
+        {
+          "w": "to",
+          "s": 17.659,
+          "e": 17.814
+        },
+        {
+          "w": "the",
+          "s": 17.814,
+          "e": 18.048
+        },
+        {
+          "w": "target.",
+          "s": 18.048,
+          "e": 18.592
+        }
+      ]
+    },
+    {
+      "text": "It was the first live JAGM fired from an AH-1Z in the Indo-Pacific.",
+      "start": 18.812,
+      "end": 23.847,
+      "words": [
+        {
+          "w": "It",
+          "s": 18.812,
+          "e": 18.996
+        },
+        {
+          "w": "was",
+          "s": 18.996,
+          "e": 19.27
+        },
+        {
+          "w": "the",
+          "s": 19.27,
+          "e": 19.545
+        },
+        {
+          "w": "first",
+          "s": 19.545,
+          "e": 20.003
+        },
+        {
+          "w": "live",
+          "s": 20.003,
+          "e": 20.369
+        },
+        {
+          "w": "JAGM",
+          "s": 20.369,
+          "e": 20.735
+        },
+        {
+          "w": "fired",
+          "s": 20.735,
+          "e": 21.193
+        },
+        {
+          "w": "from",
+          "s": 21.193,
+          "e": 21.559
+        },
+        {
+          "w": "an",
+          "s": 21.559,
+          "e": 21.742
+        },
+        {
+          "w": "AH-1Z",
+          "s": 21.742,
+          "e": 22.2
+        },
+        {
+          "w": "in",
+          "s": 22.2,
+          "e": 22.383
+        },
+        {
+          "w": "the",
+          "s": 22.383,
+          "e": 22.657
+        },
+        {
+          "w": "Indo-Pacific.",
+          "s": 22.657,
+          "e": 23.847
+        }
+      ]
+    },
+    {
+      "text": "The missile slammed into the towed target in a burst of fire and spray.",
+      "start": 24.067,
+      "end": 28.213,
+      "words": [
+        {
+          "w": "The",
+          "s": 24.067,
+          "e": 24.278
+        },
+        {
+          "w": "missile",
+          "s": 24.278,
+          "e": 24.77
+        },
+        {
+          "w": "slammed",
+          "s": 24.77,
+          "e": 25.262
+        },
+        {
+          "w": "into",
+          "s": 25.262,
+          "e": 25.543
+        },
+        {
+          "w": "the",
+          "s": 25.543,
+          "e": 25.754
+        },
+        {
+          "w": "towed",
+          "s": 25.754,
+          "e": 26.105
+        },
+        {
+          "w": "target",
+          "s": 26.105,
+          "e": 26.527
+        },
+        {
+          "w": "in",
+          "s": 26.527,
+          "e": 26.667
+        },
+        {
+          "w": "a",
+          "s": 26.667,
+          "e": 26.808
+        },
+        {
+          "w": "burst",
+          "s": 26.808,
+          "e": 27.159
+        },
+        {
+          "w": "of",
+          "s": 27.159,
+          "e": 27.3
+        },
+        {
+          "w": "fire",
+          "s": 27.3,
+          "e": 27.581
+        },
+        {
+          "w": "and",
+          "s": 27.581,
+          "e": 27.791
+        },
+        {
+          "w": "spray.",
+          "s": 27.791,
+          "e": 28.213
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 28.43
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.02
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261129-19/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261129-19-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261129-19/ccf-20261129-19.mp4"
 }

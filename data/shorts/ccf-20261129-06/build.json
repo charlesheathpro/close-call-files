@@ -1,7 +1,561 @@
 {
   "short_id": "ccf-20261129-06",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-29T17:59:32Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 215 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"b002986029355bd2904e2f5d4bd2b423\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T13:43:58Z",
+  "duration": 33.241,
+  "source_resolution": "1216x884",
+  "timeline": [
+    {
+      "text": "NASA set this fire in space on purpose.",
+      "start": 0.05,
+      "end": 2.679,
+      "words": [
+        {
+          "w": "NASA",
+          "s": 0.05,
+          "e": 0.379
+        },
+        {
+          "w": "set",
+          "s": 0.379,
+          "e": 0.625
+        },
+        {
+          "w": "this",
+          "s": 0.625,
+          "e": 0.954
+        },
+        {
+          "w": "fire",
+          "s": 0.954,
+          "e": 1.282
+        },
+        {
+          "w": "in",
+          "s": 1.282,
+          "e": 1.447
+        },
+        {
+          "w": "space",
+          "s": 1.447,
+          "e": 1.858
+        },
+        {
+          "w": "on",
+          "s": 1.858,
+          "e": 2.022
+        },
+        {
+          "w": "purpose.",
+          "s": 2.022,
+          "e": 2.679
+        }
+      ]
+    },
+    {
+      "text": "The fuel was a slab of Plexiglas, burned in an experiment called Saffire five.",
+      "start": 2.899,
+      "end": 7.997,
+      "words": [
+        {
+          "w": "The",
+          "s": 2.899,
+          "e": 3.131
+        },
+        {
+          "w": "fuel",
+          "s": 3.131,
+          "e": 3.44
+        },
+        {
+          "w": "was",
+          "s": 3.44,
+          "e": 3.672
+        },
+        {
+          "w": "a",
+          "s": 3.672,
+          "e": 3.826
+        },
+        {
+          "w": "slab",
+          "s": 3.826,
+          "e": 4.135
+        },
+        {
+          "w": "of",
+          "s": 4.135,
+          "e": 4.29
+        },
+        {
+          "w": "Plexiglas,",
+          "s": 4.29,
+          "e": 5.062
+        },
+        {
+          "w": "burned",
+          "s": 5.062,
+          "e": 5.525
+        },
+        {
+          "w": "in",
+          "s": 5.525,
+          "e": 5.68
+        },
+        {
+          "w": "an",
+          "s": 5.68,
+          "e": 5.834
+        },
+        {
+          "w": "experiment",
+          "s": 5.834,
+          "e": 6.607
+        },
+        {
+          "w": "called",
+          "s": 6.607,
+          "e": 7.07
+        },
+        {
+          "w": "Saffire",
+          "s": 7.07,
+          "e": 7.611
+        },
+        {
+          "w": "five.",
+          "s": 7.611,
+          "e": 7.997
+        }
+      ]
+    },
+    {
+      "text": "Engineers built thin ribs into the sample to see how flame behaves on small shapes.",
+      "start": 8.217,
+      "end": 13.768,
+      "words": [
+        {
+          "w": "Engineers",
+          "s": 8.217,
+          "e": 8.941
+        },
+        {
+          "w": "built",
+          "s": 8.941,
+          "e": 9.343
+        },
+        {
+          "w": "thin",
+          "s": 9.343,
+          "e": 9.665
+        },
+        {
+          "w": "ribs",
+          "s": 9.665,
+          "e": 9.987
+        },
+        {
+          "w": "into",
+          "s": 9.987,
+          "e": 10.309
+        },
+        {
+          "w": "the",
+          "s": 10.309,
+          "e": 10.55
+        },
+        {
+          "w": "sample",
+          "s": 10.55,
+          "e": 11.033
+        },
+        {
+          "w": "to",
+          "s": 11.033,
+          "e": 11.194
+        },
+        {
+          "w": "see",
+          "s": 11.194,
+          "e": 11.435
+        },
+        {
+          "w": "how",
+          "s": 11.435,
+          "e": 11.676
+        },
+        {
+          "w": "flame",
+          "s": 11.676,
+          "e": 12.079
+        },
+        {
+          "w": "behaves",
+          "s": 12.079,
+          "e": 12.642
+        },
+        {
+          "w": "on",
+          "s": 12.642,
+          "e": 12.803
+        },
+        {
+          "w": "small",
+          "s": 12.803,
+          "e": 13.205
+        },
+        {
+          "w": "shapes.",
+          "s": 13.205,
+          "e": 13.768
+        }
+      ]
+    },
+    {
+      "text": "On Earth, hot air rises and pulls a flame upward. In orbit, nothing rises, so fire spreads its own way.",
+      "start": 13.988,
+      "end": 21.327,
+      "words": [
+        {
+          "w": "On",
+          "s": 13.988,
+          "e": 14.161
+        },
+        {
+          "w": "Earth,",
+          "s": 14.161,
+          "e": 14.679
+        },
+        {
+          "w": "hot",
+          "s": 14.679,
+          "e": 14.938
+        },
+        {
+          "w": "air",
+          "s": 14.938,
+          "e": 15.197
+        },
+        {
+          "w": "rises",
+          "s": 15.197,
+          "e": 15.629
+        },
+        {
+          "w": "and",
+          "s": 15.629,
+          "e": 15.888
+        },
+        {
+          "w": "pulls",
+          "s": 15.888,
+          "e": 16.319
+        },
+        {
+          "w": "a",
+          "s": 16.319,
+          "e": 16.492
+        },
+        {
+          "w": "flame",
+          "s": 16.492,
+          "e": 16.924
+        },
+        {
+          "w": "upward.",
+          "s": 16.924,
+          "e": 17.528
+        },
+        {
+          "w": "In",
+          "s": 17.528,
+          "e": 17.701
+        },
+        {
+          "w": "orbit,",
+          "s": 17.701,
+          "e": 18.219
+        },
+        {
+          "w": "nothing",
+          "s": 18.219,
+          "e": 18.823
+        },
+        {
+          "w": "rises,",
+          "s": 18.823,
+          "e": 19.341
+        },
+        {
+          "w": "so",
+          "s": 19.341,
+          "e": 19.514
+        },
+        {
+          "w": "fire",
+          "s": 19.514,
+          "e": 19.859
+        },
+        {
+          "w": "spreads",
+          "s": 19.859,
+          "e": 20.464
+        },
+        {
+          "w": "its",
+          "s": 20.464,
+          "e": 20.723
+        },
+        {
+          "w": "own",
+          "s": 20.723,
+          "e": 20.982
+        },
+        {
+          "w": "way.",
+          "s": 20.982,
+          "e": 21.327
+        }
+      ]
+    },
+    {
+      "text": "Saffire was a series of six of these fire experiments.",
+      "start": 21.547,
+      "end": 24.936,
+      "words": [
+        {
+          "w": "Saffire",
+          "s": 21.547,
+          "e": 22.063
+        },
+        {
+          "w": "was",
+          "s": 22.063,
+          "e": 22.284
+        },
+        {
+          "w": "a",
+          "s": 22.284,
+          "e": 22.431
+        },
+        {
+          "w": "series",
+          "s": 22.431,
+          "e": 22.873
+        },
+        {
+          "w": "of",
+          "s": 22.873,
+          "e": 23.02
+        },
+        {
+          "w": "six",
+          "s": 23.02,
+          "e": 23.241
+        },
+        {
+          "w": "of",
+          "s": 23.241,
+          "e": 23.389
+        },
+        {
+          "w": "these",
+          "s": 23.389,
+          "e": 23.757
+        },
+        {
+          "w": "fire",
+          "s": 23.757,
+          "e": 24.052
+        },
+        {
+          "w": "experiments.",
+          "s": 24.052,
+          "e": 24.936
+        }
+      ]
+    },
+    {
+      "text": "The final set burned inside a Cygnus cargo ship.",
+      "start": 25.156,
+      "end": 28.133,
+      "words": [
+        {
+          "w": "The",
+          "s": 25.156,
+          "e": 25.373
+        },
+        {
+          "w": "final",
+          "s": 25.373,
+          "e": 25.737
+        },
+        {
+          "w": "set",
+          "s": 25.737,
+          "e": 25.954
+        },
+        {
+          "w": "burned",
+          "s": 25.954,
+          "e": 26.39
+        },
+        {
+          "w": "inside",
+          "s": 26.39,
+          "e": 26.826
+        },
+        {
+          "w": "a",
+          "s": 26.826,
+          "e": 26.971
+        },
+        {
+          "w": "Cygnus",
+          "s": 26.971,
+          "e": 27.407
+        },
+        {
+          "w": "cargo",
+          "s": 27.407,
+          "e": 27.77
+        },
+        {
+          "w": "ship.",
+          "s": 27.77,
+          "e": 28.133
+        }
+      ]
+    },
+    {
+      "text": "The flames grew and burned faster on the thin ribs than on the thicker sample.",
+      "start": 28.353,
+      "end": 33.041,
+      "words": [
+        {
+          "w": "The",
+          "s": 28.353,
+          "e": 28.573
+        },
+        {
+          "w": "flames",
+          "s": 28.573,
+          "e": 29.012
+        },
+        {
+          "w": "grew",
+          "s": 29.012,
+          "e": 29.305
+        },
+        {
+          "w": "and",
+          "s": 29.305,
+          "e": 29.525
+        },
+        {
+          "w": "burned",
+          "s": 29.525,
+          "e": 29.965
+        },
+        {
+          "w": "faster",
+          "s": 29.965,
+          "e": 30.404
+        },
+        {
+          "w": "on",
+          "s": 30.404,
+          "e": 30.551
+        },
+        {
+          "w": "the",
+          "s": 30.551,
+          "e": 30.77
+        },
+        {
+          "w": "thin",
+          "s": 30.77,
+          "e": 31.063
+        },
+        {
+          "w": "ribs",
+          "s": 31.063,
+          "e": 31.356
+        },
+        {
+          "w": "than",
+          "s": 31.356,
+          "e": 31.649
+        },
+        {
+          "w": "on",
+          "s": 31.649,
+          "e": 31.796
+        },
+        {
+          "w": "the",
+          "s": 31.796,
+          "e": 32.016
+        },
+        {
+          "w": "thicker",
+          "s": 32.016,
+          "e": 32.528
+        },
+        {
+          "w": "sample.",
+          "s": 32.528,
+          "e": 33.041
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 33.23
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.008
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.19
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261129-06/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261129-06-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261129-06/ccf-20261129-06.mp4"
 }
