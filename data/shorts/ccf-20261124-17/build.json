@@ -1,7 +1,904 @@
 {
   "short_id": "ccf-20261124-17",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T17:11:33Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 425 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"e3c14ba0ece84277bde057c10c012a8c\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T22:03:43Z",
+  "duration": 65.549,
+  "source_resolution": "640x480",
+  "timeline": [
+    {
+      "text": "Spacewalks kept wearing astronauts out. This was Gemini's last chance to get one right.",
+      "start": 0.05,
+      "end": 5.67,
+      "words": [
+        {
+          "w": "Spacewalks",
+          "s": 0.05,
+          "e": 0.81
+        },
+        {
+          "w": "kept",
+          "s": 0.81,
+          "e": 1.113
+        },
+        {
+          "w": "wearing",
+          "s": 1.113,
+          "e": 1.645
+        },
+        {
+          "w": "astronauts",
+          "s": 1.645,
+          "e": 2.404
+        },
+        {
+          "w": "out.",
+          "s": 2.404,
+          "e": 2.708
+        },
+        {
+          "w": "This",
+          "s": 2.708,
+          "e": 3.012
+        },
+        {
+          "w": "was",
+          "s": 3.012,
+          "e": 3.24
+        },
+        {
+          "w": "Gemini's",
+          "s": 3.24,
+          "e": 3.848
+        },
+        {
+          "w": "last",
+          "s": 3.848,
+          "e": 4.151
+        },
+        {
+          "w": "chance",
+          "s": 4.151,
+          "e": 4.607
+        },
+        {
+          "w": "to",
+          "s": 4.607,
+          "e": 4.759
+        },
+        {
+          "w": "get",
+          "s": 4.759,
+          "e": 4.987
+        },
+        {
+          "w": "one",
+          "s": 4.987,
+          "e": 5.215
+        },
+        {
+          "w": "right.",
+          "s": 5.215,
+          "e": 5.67
+        }
+      ]
+    },
+    {
+      "text": "November 1966. Jim Lovell and Buzz Aldrin launched on Gemini 12, the final Gemini flight.",
+      "start": 5.89,
+      "end": 13.97,
+      "words": [
+        {
+          "w": "November",
+          "s": 5.89,
+          "e": 6.752
+        },
+        {
+          "w": "1966.",
+          "s": 6.752,
+          "e": 7.291
+        },
+        {
+          "w": "Jim",
+          "s": 7.291,
+          "e": 7.614
+        },
+        {
+          "w": "Lovell",
+          "s": 7.614,
+          "e": 8.26
+        },
+        {
+          "w": "and",
+          "s": 8.26,
+          "e": 8.584
+        },
+        {
+          "w": "Buzz",
+          "s": 8.584,
+          "e": 9.015
+        },
+        {
+          "w": "Aldrin",
+          "s": 9.015,
+          "e": 9.661
+        },
+        {
+          "w": "launched",
+          "s": 9.661,
+          "e": 10.523
+        },
+        {
+          "w": "on",
+          "s": 10.523,
+          "e": 10.738
+        },
+        {
+          "w": "Gemini",
+          "s": 10.738,
+          "e": 11.385
+        },
+        {
+          "w": "12,",
+          "s": 11.385,
+          "e": 11.708
+        },
+        {
+          "w": "the",
+          "s": 11.708,
+          "e": 12.031
+        },
+        {
+          "w": "final",
+          "s": 12.031,
+          "e": 12.57
+        },
+        {
+          "w": "Gemini",
+          "s": 12.57,
+          "e": 13.216
+        },
+        {
+          "w": "flight.",
+          "s": 13.216,
+          "e": 13.97
+        }
+      ]
+    },
+    {
+      "text": "Closing on their target rocket, the crew reported erratic radar readings.",
+      "start": 14.19,
+      "end": 18.888,
+      "words": [
+        {
+          "w": "Closing",
+          "s": 14.19,
+          "e": 14.712
+        },
+        {
+          "w": "on",
+          "s": 14.712,
+          "e": 14.861
+        },
+        {
+          "w": "their",
+          "s": 14.861,
+          "e": 15.234
+        },
+        {
+          "w": "target",
+          "s": 15.234,
+          "e": 15.682
+        },
+        {
+          "w": "rocket,",
+          "s": 15.682,
+          "e": 16.204
+        },
+        {
+          "w": "the",
+          "s": 16.204,
+          "e": 16.427
+        },
+        {
+          "w": "crew",
+          "s": 16.427,
+          "e": 16.726
+        },
+        {
+          "w": "reported",
+          "s": 16.726,
+          "e": 17.322
+        },
+        {
+          "w": "erratic",
+          "s": 17.322,
+          "e": 17.844
+        },
+        {
+          "w": "radar",
+          "s": 17.844,
+          "e": 18.217
+        },
+        {
+          "w": "readings.",
+          "s": 18.217,
+          "e": 18.888
+        }
+      ]
+    },
+    {
+      "text": "So Aldrin bent over his charts and worked out the distances and burns by hand.",
+      "start": 19.108,
+      "end": 24.148,
+      "words": [
+        {
+          "w": "So",
+          "s": 19.108,
+          "e": 19.266
+        },
+        {
+          "w": "Aldrin",
+          "s": 19.266,
+          "e": 19.738
+        },
+        {
+          "w": "bent",
+          "s": 19.738,
+          "e": 20.053
+        },
+        {
+          "w": "over",
+          "s": 20.053,
+          "e": 20.368
+        },
+        {
+          "w": "his",
+          "s": 20.368,
+          "e": 20.604
+        },
+        {
+          "w": "charts",
+          "s": 20.604,
+          "e": 21.077
+        },
+        {
+          "w": "and",
+          "s": 21.077,
+          "e": 21.313
+        },
+        {
+          "w": "worked",
+          "s": 21.313,
+          "e": 21.786
+        },
+        {
+          "w": "out",
+          "s": 21.786,
+          "e": 22.022
+        },
+        {
+          "w": "the",
+          "s": 22.022,
+          "e": 22.258
+        },
+        {
+          "w": "distances",
+          "s": 22.258,
+          "e": 22.967
+        },
+        {
+          "w": "and",
+          "s": 22.967,
+          "e": 23.203
+        },
+        {
+          "w": "burns",
+          "s": 23.203,
+          "e": 23.597
+        },
+        {
+          "w": "by",
+          "s": 23.597,
+          "e": 23.755
+        },
+        {
+          "w": "hand.",
+          "s": 23.755,
+          "e": 24.148
+        }
+      ]
+    },
+    {
+      "text": "He had written his doctoral thesis on exactly this, rendezvous.",
+      "start": 24.368,
+      "end": 28.305,
+      "words": [
+        {
+          "w": "He",
+          "s": 24.368,
+          "e": 24.514
+        },
+        {
+          "w": "had",
+          "s": 24.514,
+          "e": 24.733
+        },
+        {
+          "w": "written",
+          "s": 24.733,
+          "e": 25.243
+        },
+        {
+          "w": "his",
+          "s": 25.243,
+          "e": 25.462
+        },
+        {
+          "w": "doctoral",
+          "s": 25.462,
+          "e": 26.045
+        },
+        {
+          "w": "thesis",
+          "s": 26.045,
+          "e": 26.483
+        },
+        {
+          "w": "on",
+          "s": 26.483,
+          "e": 26.628
+        },
+        {
+          "w": "exactly",
+          "s": 26.628,
+          "e": 27.139
+        },
+        {
+          "w": "this,",
+          "s": 27.139,
+          "e": 27.503
+        },
+        {
+          "w": "rendezvous.",
+          "s": 27.503,
+          "e": 28.305
+        }
+      ]
+    },
+    {
+      "text": "Lovell brought Gemini 12 right alongside the target.",
+      "start": 28.525,
+      "end": 32.191,
+      "words": [
+        {
+          "w": "Lovell",
+          "s": 28.525,
+          "e": 29.014
+        },
+        {
+          "w": "brought",
+          "s": 29.014,
+          "e": 29.584
+        },
+        {
+          "w": "Gemini",
+          "s": 29.584,
+          "e": 30.073
+        },
+        {
+          "w": "12",
+          "s": 30.073,
+          "e": 30.236
+        },
+        {
+          "w": "right",
+          "s": 30.236,
+          "e": 30.643
+        },
+        {
+          "w": "alongside",
+          "s": 30.643,
+          "e": 31.376
+        },
+        {
+          "w": "the",
+          "s": 31.376,
+          "e": 31.621
+        },
+        {
+          "w": "target.",
+          "s": 31.621,
+          "e": 32.191
+        }
+      ]
+    },
+    {
+      "text": "Then came the spacewalk. Aldrin used handrails, foot restraints and a waist tether to stay in place.",
+      "start": 32.411,
+      "end": 38.701,
+      "words": [
+        {
+          "w": "Then",
+          "s": 32.411,
+          "e": 32.707
+        },
+        {
+          "w": "came",
+          "s": 32.707,
+          "e": 33.003
+        },
+        {
+          "w": "the",
+          "s": 33.003,
+          "e": 33.225
+        },
+        {
+          "w": "spacewalk.",
+          "s": 33.225,
+          "e": 33.965
+        },
+        {
+          "w": "Aldrin",
+          "s": 33.965,
+          "e": 34.409
+        },
+        {
+          "w": "used",
+          "s": 34.409,
+          "e": 34.705
+        },
+        {
+          "w": "handrails,",
+          "s": 34.705,
+          "e": 35.445
+        },
+        {
+          "w": "foot",
+          "s": 35.445,
+          "e": 35.741
+        },
+        {
+          "w": "restraints",
+          "s": 35.741,
+          "e": 36.481
+        },
+        {
+          "w": "and",
+          "s": 36.481,
+          "e": 36.703
+        },
+        {
+          "w": "a",
+          "s": 36.703,
+          "e": 36.851
+        },
+        {
+          "w": "waist",
+          "s": 36.851,
+          "e": 37.221
+        },
+        {
+          "w": "tether",
+          "s": 37.221,
+          "e": 37.665
+        },
+        {
+          "w": "to",
+          "s": 37.665,
+          "e": 37.813
+        },
+        {
+          "w": "stay",
+          "s": 37.813,
+          "e": 38.109
+        },
+        {
+          "w": "in",
+          "s": 38.109,
+          "e": 38.257
+        },
+        {
+          "w": "place.",
+          "s": 38.257,
+          "e": 38.701
+        }
+      ]
+    },
+    {
+      "text": "In weightlessness, every push sends your body the other way. Earlier spacewalkers burned huge energy just holding still.",
+      "start": 38.921,
+      "end": 46.819,
+      "words": [
+        {
+          "w": "In",
+          "s": 38.921,
+          "e": 39.074
+        },
+        {
+          "w": "weightlessness,",
+          "s": 39.074,
+          "e": 40.225
+        },
+        {
+          "w": "every",
+          "s": 40.225,
+          "e": 40.608
+        },
+        {
+          "w": "push",
+          "s": 40.608,
+          "e": 40.915
+        },
+        {
+          "w": "sends",
+          "s": 40.915,
+          "e": 41.298
+        },
+        {
+          "w": "your",
+          "s": 41.298,
+          "e": 41.605
+        },
+        {
+          "w": "body",
+          "s": 41.605,
+          "e": 41.912
+        },
+        {
+          "w": "the",
+          "s": 41.912,
+          "e": 42.142
+        },
+        {
+          "w": "other",
+          "s": 42.142,
+          "e": 42.525
+        },
+        {
+          "w": "way.",
+          "s": 42.525,
+          "e": 42.832
+        },
+        {
+          "w": "Earlier",
+          "s": 42.832,
+          "e": 43.369
+        },
+        {
+          "w": "spacewalkers",
+          "s": 43.369,
+          "e": 44.289
+        },
+        {
+          "w": "burned",
+          "s": 44.289,
+          "e": 44.749
+        },
+        {
+          "w": "huge",
+          "s": 44.749,
+          "e": 45.056
+        },
+        {
+          "w": "energy",
+          "s": 45.056,
+          "e": 45.516
+        },
+        {
+          "w": "just",
+          "s": 45.516,
+          "e": 45.823
+        },
+        {
+          "w": "holding",
+          "s": 45.823,
+          "e": 46.359
+        },
+        {
+          "w": "still.",
+          "s": 46.359,
+          "e": 46.819
+        }
+      ]
+    },
+    {
+      "text": "Doctors on the ground watched his heartbeat. It stayed mostly below one hundred twenty.",
+      "start": 47.039,
+      "end": 52.693,
+      "words": [
+        {
+          "w": "Doctors",
+          "s": 47.039,
+          "e": 47.574
+        },
+        {
+          "w": "on",
+          "s": 47.574,
+          "e": 47.727
+        },
+        {
+          "w": "the",
+          "s": 47.727,
+          "e": 47.956
+        },
+        {
+          "w": "ground",
+          "s": 47.956,
+          "e": 48.415
+        },
+        {
+          "w": "watched",
+          "s": 48.415,
+          "e": 48.949
+        },
+        {
+          "w": "his",
+          "s": 48.949,
+          "e": 49.179
+        },
+        {
+          "w": "heartbeat.",
+          "s": 49.179,
+          "e": 49.943
+        },
+        {
+          "w": "It",
+          "s": 49.943,
+          "e": 50.095
+        },
+        {
+          "w": "stayed",
+          "s": 50.095,
+          "e": 50.554
+        },
+        {
+          "w": "mostly",
+          "s": 50.554,
+          "e": 51.012
+        },
+        {
+          "w": "below",
+          "s": 51.012,
+          "e": 51.394
+        },
+        {
+          "w": "one",
+          "s": 51.394,
+          "e": 51.623
+        },
+        {
+          "w": "hundred",
+          "s": 51.623,
+          "e": 52.158
+        },
+        {
+          "w": "twenty.",
+          "s": 52.158,
+          "e": 52.693
+        }
+      ]
+    },
+    {
+      "text": "He worked through nineteen tasks, then called his workstation clear.",
+      "start": 52.913,
+      "end": 56.959,
+      "words": [
+        {
+          "w": "He",
+          "s": 52.913,
+          "e": 53.05
+        },
+        {
+          "w": "worked",
+          "s": 53.05,
+          "e": 53.461
+        },
+        {
+          "w": "through",
+          "s": 53.461,
+          "e": 53.941
+        },
+        {
+          "w": "nineteen",
+          "s": 53.941,
+          "e": 54.49
+        },
+        {
+          "w": "tasks,",
+          "s": 54.49,
+          "e": 54.901
+        },
+        {
+          "w": "then",
+          "s": 54.901,
+          "e": 55.176
+        },
+        {
+          "w": "called",
+          "s": 55.176,
+          "e": 55.587
+        },
+        {
+          "w": "his",
+          "s": 55.587,
+          "e": 55.793
+        },
+        {
+          "w": "workstation",
+          "s": 55.793,
+          "e": 56.547
+        },
+        {
+          "w": "clear.",
+          "s": 56.547,
+          "e": 56.959
+        }
+      ]
+    },
+    {
+      "text": "Aldrin set a record of two hours and nine minutes of tethered spacewalk, and Gemini 12 splashed down beside the carrier Wasp.",
+      "start": 57.179,
+      "end": 65.349,
+      "words": [
+        {
+          "w": "Aldrin",
+          "s": 57.179,
+          "e": 57.645
+        },
+        {
+          "w": "set",
+          "s": 57.645,
+          "e": 57.879
+        },
+        {
+          "w": "a",
+          "s": 57.879,
+          "e": 58.035
+        },
+        {
+          "w": "record",
+          "s": 58.035,
+          "e": 58.501
+        },
+        {
+          "w": "of",
+          "s": 58.501,
+          "e": 58.657
+        },
+        {
+          "w": "two",
+          "s": 58.657,
+          "e": 58.89
+        },
+        {
+          "w": "hours",
+          "s": 58.89,
+          "e": 59.28
+        },
+        {
+          "w": "and",
+          "s": 59.28,
+          "e": 59.513
+        },
+        {
+          "w": "nine",
+          "s": 59.513,
+          "e": 59.824
+        },
+        {
+          "w": "minutes",
+          "s": 59.824,
+          "e": 60.369
+        },
+        {
+          "w": "of",
+          "s": 60.369,
+          "e": 60.524
+        },
+        {
+          "w": "tethered",
+          "s": 60.524,
+          "e": 61.147
+        },
+        {
+          "w": "spacewalk,",
+          "s": 61.147,
+          "e": 61.925
+        },
+        {
+          "w": "and",
+          "s": 61.925,
+          "e": 62.159
+        },
+        {
+          "w": "Gemini",
+          "s": 62.159,
+          "e": 62.625
+        },
+        {
+          "w": "12",
+          "s": 62.625,
+          "e": 62.781
+        },
+        {
+          "w": "splashed",
+          "s": 62.781,
+          "e": 63.403
+        },
+        {
+          "w": "down",
+          "s": 63.403,
+          "e": 63.715
+        },
+        {
+          "w": "beside",
+          "s": 63.715,
+          "e": 64.182
+        },
+        {
+          "w": "the",
+          "s": 64.182,
+          "e": 64.415
+        },
+        {
+          "w": "carrier",
+          "s": 64.415,
+          "e": 64.96
+        },
+        {
+          "w": "Wasp.",
+          "s": 64.96,
+          "e": 65.349
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 65.57
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.017
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-17/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-17-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-17/ccf-20261124-17.mp4"
 }

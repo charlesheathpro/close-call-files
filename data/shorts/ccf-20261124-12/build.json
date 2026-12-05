@@ -1,7 +1,785 @@
 {
   "short_id": "ccf-20261124-12",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T15:53:43Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 323 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"2d7ade50f0c16347cbd16917fc6cbbfe\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T22:20:15Z",
+  "duration": 48.14,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Up in orbit, a signal said his heat shield had come loose.",
+      "start": 0.05,
+      "end": 3.566,
+      "words": [
+        {
+          "w": "Up",
+          "s": 0.05,
+          "e": 0.197
+        },
+        {
+          "w": "in",
+          "s": 0.197,
+          "e": 0.343
+        },
+        {
+          "w": "orbit,",
+          "s": 0.343,
+          "e": 0.783
+        },
+        {
+          "w": "a",
+          "s": 0.783,
+          "e": 0.929
+        },
+        {
+          "w": "signal",
+          "s": 0.929,
+          "e": 1.369
+        },
+        {
+          "w": "said",
+          "s": 1.369,
+          "e": 1.662
+        },
+        {
+          "w": "his",
+          "s": 1.662,
+          "e": 1.881
+        },
+        {
+          "w": "heat",
+          "s": 1.881,
+          "e": 2.174
+        },
+        {
+          "w": "shield",
+          "s": 2.174,
+          "e": 2.614
+        },
+        {
+          "w": "had",
+          "s": 2.614,
+          "e": 2.834
+        },
+        {
+          "w": "come",
+          "s": 2.834,
+          "e": 3.127
+        },
+        {
+          "w": "loose.",
+          "s": 3.127,
+          "e": 3.566
+        }
+      ]
+    },
+    {
+      "text": "February 20th, 1962. John Glenn was flying Friendship 7.",
+      "start": 3.786,
+      "end": 9.582,
+      "words": [
+        {
+          "w": "February",
+          "s": 3.786,
+          "e": 4.752
+        },
+        {
+          "w": "20th,",
+          "s": 4.752,
+          "e": 5.356
+        },
+        {
+          "w": "1962.",
+          "s": 5.356,
+          "e": 5.959
+        },
+        {
+          "w": "John",
+          "s": 5.959,
+          "e": 6.442
+        },
+        {
+          "w": "Glenn",
+          "s": 6.442,
+          "e": 7.046
+        },
+        {
+          "w": "was",
+          "s": 7.046,
+          "e": 7.408
+        },
+        {
+          "w": "flying",
+          "s": 7.408,
+          "e": 8.133
+        },
+        {
+          "w": "Friendship",
+          "s": 8.133,
+          "e": 9.34
+        },
+        {
+          "w": "7.",
+          "s": 9.34,
+          "e": 9.582
+        }
+      ]
+    },
+    {
+      "text": "First, a fault in the automatic control system made the capsule yaw, so Glenn flew it by hand.",
+      "start": 9.802,
+      "end": 16.096,
+      "words": [
+        {
+          "w": "First,",
+          "s": 9.802,
+          "e": 10.286
+        },
+        {
+          "w": "a",
+          "s": 10.286,
+          "e": 10.447
+        },
+        {
+          "w": "fault",
+          "s": 10.447,
+          "e": 10.851
+        },
+        {
+          "w": "in",
+          "s": 10.851,
+          "e": 11.012
+        },
+        {
+          "w": "the",
+          "s": 11.012,
+          "e": 11.254
+        },
+        {
+          "w": "automatic",
+          "s": 11.254,
+          "e": 11.98
+        },
+        {
+          "w": "control",
+          "s": 11.98,
+          "e": 12.545
+        },
+        {
+          "w": "system",
+          "s": 12.545,
+          "e": 13.03
+        },
+        {
+          "w": "made",
+          "s": 13.03,
+          "e": 13.352
+        },
+        {
+          "w": "the",
+          "s": 13.352,
+          "e": 13.594
+        },
+        {
+          "w": "capsule",
+          "s": 13.594,
+          "e": 14.159
+        },
+        {
+          "w": "yaw,",
+          "s": 14.159,
+          "e": 14.482
+        },
+        {
+          "w": "so",
+          "s": 14.482,
+          "e": 14.644
+        },
+        {
+          "w": "Glenn",
+          "s": 14.644,
+          "e": 15.047
+        },
+        {
+          "w": "flew",
+          "s": 15.047,
+          "e": 15.37
+        },
+        {
+          "w": "it",
+          "s": 15.37,
+          "e": 15.531
+        },
+        {
+          "w": "by",
+          "s": 15.531,
+          "e": 15.693
+        },
+        {
+          "w": "hand.",
+          "s": 15.693,
+          "e": 16.096
+        }
+      ]
+    },
+    {
+      "text": "Then ground stations picked up a chilling signal. The heat shield seemed to have come loose.",
+      "start": 16.316,
+      "end": 21.478,
+      "words": [
+        {
+          "w": "Then",
+          "s": 16.316,
+          "e": 16.581
+        },
+        {
+          "w": "ground",
+          "s": 16.581,
+          "e": 16.978
+        },
+        {
+          "w": "stations",
+          "s": 16.978,
+          "e": 17.507
+        },
+        {
+          "w": "picked",
+          "s": 17.507,
+          "e": 17.904
+        },
+        {
+          "w": "up",
+          "s": 17.904,
+          "e": 18.037
+        },
+        {
+          "w": "a",
+          "s": 18.037,
+          "e": 18.169
+        },
+        {
+          "w": "chilling",
+          "s": 18.169,
+          "e": 18.699
+        },
+        {
+          "w": "signal.",
+          "s": 18.699,
+          "e": 19.162
+        },
+        {
+          "w": "The",
+          "s": 19.162,
+          "e": 19.36
+        },
+        {
+          "w": "heat",
+          "s": 19.36,
+          "e": 19.625
+        },
+        {
+          "w": "shield",
+          "s": 19.625,
+          "e": 20.022
+        },
+        {
+          "w": "seemed",
+          "s": 20.022,
+          "e": 20.419
+        },
+        {
+          "w": "to",
+          "s": 20.419,
+          "e": 20.552
+        },
+        {
+          "w": "have",
+          "s": 20.552,
+          "e": 20.816
+        },
+        {
+          "w": "come",
+          "s": 20.816,
+          "e": 21.081
+        },
+        {
+          "w": "loose.",
+          "s": 21.081,
+          "e": 21.478
+        }
+      ]
+    },
+    {
+      "text": "Could the signal be wrong? There was no way to tell.",
+      "start": 21.698,
+      "end": 24.597,
+      "words": [
+        {
+          "w": "Could",
+          "s": 21.698,
+          "e": 22.043
+        },
+        {
+          "w": "the",
+          "s": 22.043,
+          "e": 22.25
+        },
+        {
+          "w": "signal",
+          "s": 22.25,
+          "e": 22.664
+        },
+        {
+          "w": "be",
+          "s": 22.664,
+          "e": 22.802
+        },
+        {
+          "w": "wrong?",
+          "s": 22.802,
+          "e": 23.216
+        },
+        {
+          "w": "There",
+          "s": 23.216,
+          "e": 23.562
+        },
+        {
+          "w": "was",
+          "s": 23.562,
+          "e": 23.769
+        },
+        {
+          "w": "no",
+          "s": 23.769,
+          "e": 23.907
+        },
+        {
+          "w": "way",
+          "s": 23.907,
+          "e": 24.114
+        },
+        {
+          "w": "to",
+          "s": 24.114,
+          "e": 24.252
+        },
+        {
+          "w": "tell.",
+          "s": 24.252,
+          "e": 24.597
+        }
+      ]
+    },
+    {
+      "text": "If it was true, he could die in the three thousand degree heat of reentry.",
+      "start": 24.817,
+      "end": 29.069,
+      "words": [
+        {
+          "w": "If",
+          "s": 24.817,
+          "e": 24.959
+        },
+        {
+          "w": "it",
+          "s": 24.959,
+          "e": 25.1
+        },
+        {
+          "w": "was",
+          "s": 25.1,
+          "e": 25.313
+        },
+        {
+          "w": "true,",
+          "s": 25.313,
+          "e": 25.667
+        },
+        {
+          "w": "he",
+          "s": 25.667,
+          "e": 25.809
+        },
+        {
+          "w": "could",
+          "s": 25.809,
+          "e": 26.163
+        },
+        {
+          "w": "die",
+          "s": 26.163,
+          "e": 26.376
+        },
+        {
+          "w": "in",
+          "s": 26.376,
+          "e": 26.518
+        },
+        {
+          "w": "the",
+          "s": 26.518,
+          "e": 26.73
+        },
+        {
+          "w": "three",
+          "s": 26.73,
+          "e": 27.084
+        },
+        {
+          "w": "thousand",
+          "s": 27.084,
+          "e": 27.651
+        },
+        {
+          "w": "degree",
+          "s": 27.651,
+          "e": 28.077
+        },
+        {
+          "w": "heat",
+          "s": 28.077,
+          "e": 28.36
+        },
+        {
+          "w": "of",
+          "s": 28.36,
+          "e": 28.502
+        },
+        {
+          "w": "reentry.",
+          "s": 28.502,
+          "e": 29.069
+        }
+      ]
+    },
+    {
+      "text": "The retro rockets were strapped over the shield. Left on after firing, their straps might hold it in place.",
+      "start": 29.289,
+      "end": 35.943,
+      "words": [
+        {
+          "w": "The",
+          "s": 29.289,
+          "e": 29.513
+        },
+        {
+          "w": "retro",
+          "s": 29.513,
+          "e": 29.887
+        },
+        {
+          "w": "rockets",
+          "s": 29.887,
+          "e": 30.41
+        },
+        {
+          "w": "were",
+          "s": 30.41,
+          "e": 30.709
+        },
+        {
+          "w": "strapped",
+          "s": 30.709,
+          "e": 31.307
+        },
+        {
+          "w": "over",
+          "s": 31.307,
+          "e": 31.606
+        },
+        {
+          "w": "the",
+          "s": 31.606,
+          "e": 31.831
+        },
+        {
+          "w": "shield.",
+          "s": 31.831,
+          "e": 32.354
+        },
+        {
+          "w": "Left",
+          "s": 32.354,
+          "e": 32.653
+        },
+        {
+          "w": "on",
+          "s": 32.653,
+          "e": 32.803
+        },
+        {
+          "w": "after",
+          "s": 32.803,
+          "e": 33.177
+        },
+        {
+          "w": "firing,",
+          "s": 33.177,
+          "e": 33.7
+        },
+        {
+          "w": "their",
+          "s": 33.7,
+          "e": 34.074
+        },
+        {
+          "w": "straps",
+          "s": 34.074,
+          "e": 34.522
+        },
+        {
+          "w": "might",
+          "s": 34.522,
+          "e": 34.896
+        },
+        {
+          "w": "hold",
+          "s": 34.896,
+          "e": 35.195
+        },
+        {
+          "w": "it",
+          "s": 35.195,
+          "e": 35.345
+        },
+        {
+          "w": "in",
+          "s": 35.345,
+          "e": 35.494
+        },
+        {
+          "w": "place.",
+          "s": 35.494,
+          "e": 35.943
+        }
+      ]
+    },
+    {
+      "text": "As he plunged back in, the heat of reentry cut off all voice contact.",
+      "start": 36.163,
+      "end": 40.776,
+      "words": [
+        {
+          "w": "As",
+          "s": 36.163,
+          "e": 36.328
+        },
+        {
+          "w": "he",
+          "s": 36.328,
+          "e": 36.493
+        },
+        {
+          "w": "plunged",
+          "s": 36.493,
+          "e": 37.069
+        },
+        {
+          "w": "back",
+          "s": 37.069,
+          "e": 37.399
+        },
+        {
+          "w": "in,",
+          "s": 37.399,
+          "e": 37.646
+        },
+        {
+          "w": "the",
+          "s": 37.646,
+          "e": 37.893
+        },
+        {
+          "w": "heat",
+          "s": 37.893,
+          "e": 38.223
+        },
+        {
+          "w": "of",
+          "s": 38.223,
+          "e": 38.387
+        },
+        {
+          "w": "reentry",
+          "s": 38.387,
+          "e": 38.964
+        },
+        {
+          "w": "cut",
+          "s": 38.964,
+          "e": 39.211
+        },
+        {
+          "w": "off",
+          "s": 39.211,
+          "e": 39.458
+        },
+        {
+          "w": "all",
+          "s": 39.458,
+          "e": 39.705
+        },
+        {
+          "w": "voice",
+          "s": 39.705,
+          "e": 40.117
+        },
+        {
+          "w": "contact.",
+          "s": 40.117,
+          "e": 40.776
+        }
+      ]
+    },
+    {
+      "text": "Friendship 7 came through, and after four hours and fifty six minutes the destroyer Noa picked up John Glenn.",
+      "start": 40.996,
+      "end": 47.94,
+      "words": [
+        {
+          "w": "Friendship",
+          "s": 40.996,
+          "e": 41.751
+        },
+        {
+          "w": "7",
+          "s": 41.751,
+          "e": 41.902
+        },
+        {
+          "w": "came",
+          "s": 41.902,
+          "e": 42.204
+        },
+        {
+          "w": "through,",
+          "s": 42.204,
+          "e": 42.808
+        },
+        {
+          "w": "and",
+          "s": 42.808,
+          "e": 43.034
+        },
+        {
+          "w": "after",
+          "s": 43.034,
+          "e": 43.411
+        },
+        {
+          "w": "four",
+          "s": 43.411,
+          "e": 43.713
+        },
+        {
+          "w": "hours",
+          "s": 43.713,
+          "e": 44.091
+        },
+        {
+          "w": "and",
+          "s": 44.091,
+          "e": 44.317
+        },
+        {
+          "w": "fifty",
+          "s": 44.317,
+          "e": 44.694
+        },
+        {
+          "w": "six",
+          "s": 44.694,
+          "e": 44.921
+        },
+        {
+          "w": "minutes",
+          "s": 44.921,
+          "e": 45.449
+        },
+        {
+          "w": "the",
+          "s": 45.449,
+          "e": 45.675
+        },
+        {
+          "w": "destroyer",
+          "s": 45.675,
+          "e": 46.355
+        },
+        {
+          "w": "Noa",
+          "s": 46.355,
+          "e": 46.581
+        },
+        {
+          "w": "picked",
+          "s": 46.581,
+          "e": 47.034
+        },
+        {
+          "w": "up",
+          "s": 47.034,
+          "e": 47.185
+        },
+        {
+          "w": "John",
+          "s": 47.185,
+          "e": 47.487
+        },
+        {
+          "w": "Glenn.",
+          "s": 47.487,
+          "e": 47.94
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 48.17
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.027
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-12/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-12-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-12/ccf-20261124-12.mp4"
 }

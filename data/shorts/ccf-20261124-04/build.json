@@ -1,7 +1,601 @@
 {
   "short_id": "ccf-20261124-04",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T09:21:46Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 243 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"68999d0acfacea1078b25f9fbab81e34\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T22:39:44Z",
+  "duration": 37.102,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "Two astronauts were sealed in their capsule, waiting on a rocket that never made it to orbit.",
+      "start": 0.05,
+      "end": 5.527,
+      "words": [
+        {
+          "w": "Two",
+          "s": 0.05,
+          "e": 0.261
+        },
+        {
+          "w": "astronauts",
+          "s": 0.261,
+          "e": 0.963
+        },
+        {
+          "w": "were",
+          "s": 0.963,
+          "e": 1.244
+        },
+        {
+          "w": "sealed",
+          "s": 1.244,
+          "e": 1.665
+        },
+        {
+          "w": "in",
+          "s": 1.665,
+          "e": 1.805
+        },
+        {
+          "w": "their",
+          "s": 1.805,
+          "e": 2.156
+        },
+        {
+          "w": "capsule,",
+          "s": 2.156,
+          "e": 2.718
+        },
+        {
+          "w": "waiting",
+          "s": 2.718,
+          "e": 3.21
+        },
+        {
+          "w": "on",
+          "s": 3.21,
+          "e": 3.35
+        },
+        {
+          "w": "a",
+          "s": 3.35,
+          "e": 3.491
+        },
+        {
+          "w": "rocket",
+          "s": 3.491,
+          "e": 3.912
+        },
+        {
+          "w": "that",
+          "s": 3.912,
+          "e": 4.193
+        },
+        {
+          "w": "never",
+          "s": 4.193,
+          "e": 4.544
+        },
+        {
+          "w": "made",
+          "s": 4.544,
+          "e": 4.825
+        },
+        {
+          "w": "it",
+          "s": 4.825,
+          "e": 4.965
+        },
+        {
+          "w": "to",
+          "s": 4.965,
+          "e": 5.106
+        },
+        {
+          "w": "orbit.",
+          "s": 5.106,
+          "e": 5.527
+        }
+      ]
+    },
+    {
+      "text": "October 1965. Gemini 6 was going to chase down and dock with an Agena target.",
+      "start": 5.747,
+      "end": 12.808,
+      "words": [
+        {
+          "w": "October",
+          "s": 5.747,
+          "e": 6.519
+        },
+        {
+          "w": "1965.",
+          "s": 6.519,
+          "e": 7.071
+        },
+        {
+          "w": "Gemini",
+          "s": 7.071,
+          "e": 7.733
+        },
+        {
+          "w": "6",
+          "s": 7.733,
+          "e": 7.954
+        },
+        {
+          "w": "was",
+          "s": 7.954,
+          "e": 8.285
+        },
+        {
+          "w": "going",
+          "s": 8.285,
+          "e": 8.836
+        },
+        {
+          "w": "to",
+          "s": 8.836,
+          "e": 9.057
+        },
+        {
+          "w": "chase",
+          "s": 9.057,
+          "e": 9.609
+        },
+        {
+          "w": "down",
+          "s": 9.609,
+          "e": 10.05
+        },
+        {
+          "w": "and",
+          "s": 10.05,
+          "e": 10.381
+        },
+        {
+          "w": "dock",
+          "s": 10.381,
+          "e": 10.822
+        },
+        {
+          "w": "with",
+          "s": 10.822,
+          "e": 11.264
+        },
+        {
+          "w": "an",
+          "s": 11.264,
+          "e": 11.484
+        },
+        {
+          "w": "Agena",
+          "s": 11.484,
+          "e": 12.036
+        },
+        {
+          "w": "target.",
+          "s": 12.036,
+          "e": 12.808
+        }
+      ]
+    },
+    {
+      "text": "Wally Schirra and Tom Stafford were already in their spacecraft on the pad.",
+      "start": 13.028,
+      "end": 17.588,
+      "words": [
+        {
+          "w": "Wally",
+          "s": 13.028,
+          "e": 13.39
+        },
+        {
+          "w": "Schirra",
+          "s": 13.39,
+          "e": 13.897
+        },
+        {
+          "w": "and",
+          "s": 13.897,
+          "e": 14.114
+        },
+        {
+          "w": "Tom",
+          "s": 14.114,
+          "e": 14.331
+        },
+        {
+          "w": "Stafford",
+          "s": 14.331,
+          "e": 14.91
+        },
+        {
+          "w": "were",
+          "s": 14.91,
+          "e": 15.2
+        },
+        {
+          "w": "already",
+          "s": 15.2,
+          "e": 15.706
+        },
+        {
+          "w": "in",
+          "s": 15.706,
+          "e": 15.851
+        },
+        {
+          "w": "their",
+          "s": 15.851,
+          "e": 16.213
+        },
+        {
+          "w": "spacecraft",
+          "s": 16.213,
+          "e": 16.937
+        },
+        {
+          "w": "on",
+          "s": 16.937,
+          "e": 17.081
+        },
+        {
+          "w": "the",
+          "s": 17.081,
+          "e": 17.298
+        },
+        {
+          "w": "pad.",
+          "s": 17.298,
+          "e": 17.588
+        }
+      ]
+    },
+    {
+      "text": "A few miles away, the Agena lifted off on top of an Atlas booster.",
+      "start": 17.808,
+      "end": 22.379,
+      "words": [
+        {
+          "w": "A",
+          "s": 17.808,
+          "e": 17.977
+        },
+        {
+          "w": "few",
+          "s": 17.977,
+          "e": 18.231
+        },
+        {
+          "w": "miles",
+          "s": 18.231,
+          "e": 18.654
+        },
+        {
+          "w": "away,",
+          "s": 18.654,
+          "e": 19.078
+        },
+        {
+          "w": "the",
+          "s": 19.078,
+          "e": 19.331
+        },
+        {
+          "w": "Agena",
+          "s": 19.331,
+          "e": 19.755
+        },
+        {
+          "w": "lifted",
+          "s": 19.755,
+          "e": 20.263
+        },
+        {
+          "w": "off",
+          "s": 20.263,
+          "e": 20.516
+        },
+        {
+          "w": "on",
+          "s": 20.516,
+          "e": 20.686
+        },
+        {
+          "w": "top",
+          "s": 20.686,
+          "e": 20.94
+        },
+        {
+          "w": "of",
+          "s": 20.94,
+          "e": 21.109
+        },
+        {
+          "w": "an",
+          "s": 21.109,
+          "e": 21.278
+        },
+        {
+          "w": "Atlas",
+          "s": 21.278,
+          "e": 21.701
+        },
+        {
+          "w": "booster.",
+          "s": 21.701,
+          "e": 22.379
+        }
+      ]
+    },
+    {
+      "text": "The Agena had to reach orbit first, so the Gemini could launch behind it and catch up.",
+      "start": 22.599,
+      "end": 28.032,
+      "words": [
+        {
+          "w": "The",
+          "s": 22.599,
+          "e": 22.831
+        },
+        {
+          "w": "Agena",
+          "s": 22.831,
+          "e": 23.22
+        },
+        {
+          "w": "had",
+          "s": 23.22,
+          "e": 23.452
+        },
+        {
+          "w": "to",
+          "s": 23.452,
+          "e": 23.608
+        },
+        {
+          "w": "reach",
+          "s": 23.608,
+          "e": 23.996
+        },
+        {
+          "w": "orbit",
+          "s": 23.996,
+          "e": 24.384
+        },
+        {
+          "w": "first,",
+          "s": 24.384,
+          "e": 24.85
+        },
+        {
+          "w": "so",
+          "s": 24.85,
+          "e": 25.005
+        },
+        {
+          "w": "the",
+          "s": 25.005,
+          "e": 25.238
+        },
+        {
+          "w": "Gemini",
+          "s": 25.238,
+          "e": 25.703
+        },
+        {
+          "w": "could",
+          "s": 25.703,
+          "e": 26.091
+        },
+        {
+          "w": "launch",
+          "s": 26.091,
+          "e": 26.557
+        },
+        {
+          "w": "behind",
+          "s": 26.557,
+          "e": 27.023
+        },
+        {
+          "w": "it",
+          "s": 27.023,
+          "e": 27.178
+        },
+        {
+          "w": "and",
+          "s": 27.178,
+          "e": 27.411
+        },
+        {
+          "w": "catch",
+          "s": 27.411,
+          "e": 27.799
+        },
+        {
+          "w": "up.",
+          "s": 27.799,
+          "e": 28.032
+        }
+      ]
+    },
+    {
+      "text": "About six minutes into the flight, the telemetry signals were lost.",
+      "start": 28.252,
+      "end": 32.166,
+      "words": [
+        {
+          "w": "About",
+          "s": 28.252,
+          "e": 28.595
+        },
+        {
+          "w": "six",
+          "s": 28.595,
+          "e": 28.801
+        },
+        {
+          "w": "minutes",
+          "s": 28.801,
+          "e": 29.282
+        },
+        {
+          "w": "into",
+          "s": 29.282,
+          "e": 29.557
+        },
+        {
+          "w": "the",
+          "s": 29.557,
+          "e": 29.763
+        },
+        {
+          "w": "flight,",
+          "s": 29.763,
+          "e": 30.243
+        },
+        {
+          "w": "the",
+          "s": 30.243,
+          "e": 30.449
+        },
+        {
+          "w": "telemetry",
+          "s": 30.449,
+          "e": 31.067
+        },
+        {
+          "w": "signals",
+          "s": 31.067,
+          "e": 31.548
+        },
+        {
+          "w": "were",
+          "s": 31.548,
+          "e": 31.823
+        },
+        {
+          "w": "lost.",
+          "s": 31.823,
+          "e": 32.166
+        }
+      ]
+    },
+    {
+      "text": "The Agena never reached orbit, and the Gemini 6 launch was scrubbed.",
+      "start": 32.386,
+      "end": 36.902,
+      "words": [
+        {
+          "w": "The",
+          "s": 32.386,
+          "e": 32.62
+        },
+        {
+          "w": "Agena",
+          "s": 32.62,
+          "e": 33.009
+        },
+        {
+          "w": "never",
+          "s": 33.009,
+          "e": 33.398
+        },
+        {
+          "w": "reached",
+          "s": 33.398,
+          "e": 33.943
+        },
+        {
+          "w": "orbit,",
+          "s": 33.943,
+          "e": 34.41
+        },
+        {
+          "w": "and",
+          "s": 34.41,
+          "e": 34.644
+        },
+        {
+          "w": "the",
+          "s": 34.644,
+          "e": 34.878
+        },
+        {
+          "w": "Gemini",
+          "s": 34.878,
+          "e": 35.345
+        },
+        {
+          "w": "6",
+          "s": 35.345,
+          "e": 35.5
+        },
+        {
+          "w": "launch",
+          "s": 35.5,
+          "e": 35.968
+        },
+        {
+          "w": "was",
+          "s": 35.968,
+          "e": 36.201
+        },
+        {
+          "w": "scrubbed.",
+          "s": 36.201,
+          "e": 36.902
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 37.1
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.002
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-04/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-04-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-04/ccf-20261124-04.mp4"
 }

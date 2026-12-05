@@ -1,7 +1,589 @@
 {
   "short_id": "ccf-20261124-13",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T16:00:35Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 229 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"69d427df87ac14b646d2ac12f50d5708\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T22:18:09Z",
+  "duration": 35.142,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This is a car being driven flat out, on the Moon.",
+      "start": 0.05,
+      "end": 3.112,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.356
+        },
+        {
+          "w": "is",
+          "s": 0.356,
+          "e": 0.509
+        },
+        {
+          "w": "a",
+          "s": 0.509,
+          "e": 0.662
+        },
+        {
+          "w": "car",
+          "s": 0.662,
+          "e": 0.892
+        },
+        {
+          "w": "being",
+          "s": 0.892,
+          "e": 1.275
+        },
+        {
+          "w": "driven",
+          "s": 1.275,
+          "e": 1.734
+        },
+        {
+          "w": "flat",
+          "s": 1.734,
+          "e": 2.04
+        },
+        {
+          "w": "out,",
+          "s": 2.04,
+          "e": 2.346
+        },
+        {
+          "w": "on",
+          "s": 2.346,
+          "e": 2.499
+        },
+        {
+          "w": "the",
+          "s": 2.499,
+          "e": 2.729
+        },
+        {
+          "w": "Moon.",
+          "s": 2.729,
+          "e": 3.112
+        }
+      ]
+    },
+    {
+      "text": "Apollo 16, April 1972. Charlie Duke filmed while John Young put the rover through a full test.",
+      "start": 3.332,
+      "end": 11.454,
+      "words": [
+        {
+          "w": "Apollo",
+          "s": 3.332,
+          "e": 3.949
+        },
+        {
+          "w": "16,",
+          "s": 3.949,
+          "e": 4.257
+        },
+        {
+          "w": "April",
+          "s": 4.257,
+          "e": 4.771
+        },
+        {
+          "w": "1972.",
+          "s": 4.771,
+          "e": 5.285
+        },
+        {
+          "w": "Charlie",
+          "s": 5.285,
+          "e": 6.005
+        },
+        {
+          "w": "Duke",
+          "s": 6.005,
+          "e": 6.416
+        },
+        {
+          "w": "filmed",
+          "s": 6.416,
+          "e": 7.033
+        },
+        {
+          "w": "while",
+          "s": 7.033,
+          "e": 7.547
+        },
+        {
+          "w": "John",
+          "s": 7.547,
+          "e": 7.958
+        },
+        {
+          "w": "Young",
+          "s": 7.958,
+          "e": 8.473
+        },
+        {
+          "w": "put",
+          "s": 8.473,
+          "e": 8.781
+        },
+        {
+          "w": "the",
+          "s": 8.781,
+          "e": 9.089
+        },
+        {
+          "w": "rover",
+          "s": 9.089,
+          "e": 9.604
+        },
+        {
+          "w": "through",
+          "s": 9.604,
+          "e": 10.323
+        },
+        {
+          "w": "a",
+          "s": 10.323,
+          "e": 10.529
+        },
+        {
+          "w": "full",
+          "s": 10.529,
+          "e": 10.94
+        },
+        {
+          "w": "test.",
+          "s": 10.94,
+          "e": 11.454
+        }
+      ]
+    },
+    {
+      "text": "Young threw it into sharp turns. At one point it had about two wheels on the ground.",
+      "start": 11.674,
+      "end": 16.854,
+      "words": [
+        {
+          "w": "Young",
+          "s": 11.674,
+          "e": 12.055
+        },
+        {
+          "w": "threw",
+          "s": 12.055,
+          "e": 12.436
+        },
+        {
+          "w": "it",
+          "s": 12.436,
+          "e": 12.588
+        },
+        {
+          "w": "into",
+          "s": 12.588,
+          "e": 12.893
+        },
+        {
+          "w": "sharp",
+          "s": 12.893,
+          "e": 13.274
+        },
+        {
+          "w": "turns.",
+          "s": 13.274,
+          "e": 13.731
+        },
+        {
+          "w": "At",
+          "s": 13.731,
+          "e": 13.883
+        },
+        {
+          "w": "one",
+          "s": 13.883,
+          "e": 14.112
+        },
+        {
+          "w": "point",
+          "s": 14.112,
+          "e": 14.493
+        },
+        {
+          "w": "it",
+          "s": 14.493,
+          "e": 14.645
+        },
+        {
+          "w": "had",
+          "s": 14.645,
+          "e": 14.874
+        },
+        {
+          "w": "about",
+          "s": 14.874,
+          "e": 15.255
+        },
+        {
+          "w": "two",
+          "s": 15.255,
+          "e": 15.483
+        },
+        {
+          "w": "wheels",
+          "s": 15.483,
+          "e": 15.94
+        },
+        {
+          "w": "on",
+          "s": 15.94,
+          "e": 16.093
+        },
+        {
+          "w": "the",
+          "s": 16.093,
+          "e": 16.321
+        },
+        {
+          "w": "ground.",
+          "s": 16.321,
+          "e": 16.854
+        }
+      ]
+    },
+    {
+      "text": "In one sixth gravity, every bump sends the rover airborne, and with no air, dust flies in long clean arcs.",
+      "start": 17.074,
+      "end": 24.559,
+      "words": [
+        {
+          "w": "In",
+          "s": 17.074,
+          "e": 17.246
+        },
+        {
+          "w": "one",
+          "s": 17.246,
+          "e": 17.505
+        },
+        {
+          "w": "sixth",
+          "s": 17.505,
+          "e": 17.935
+        },
+        {
+          "w": "gravity,",
+          "s": 17.935,
+          "e": 18.623
+        },
+        {
+          "w": "every",
+          "s": 18.623,
+          "e": 19.053
+        },
+        {
+          "w": "bump",
+          "s": 19.053,
+          "e": 19.397
+        },
+        {
+          "w": "sends",
+          "s": 19.397,
+          "e": 19.827
+        },
+        {
+          "w": "the",
+          "s": 19.827,
+          "e": 20.085
+        },
+        {
+          "w": "rover",
+          "s": 20.085,
+          "e": 20.516
+        },
+        {
+          "w": "airborne,",
+          "s": 20.516,
+          "e": 21.29
+        },
+        {
+          "w": "and",
+          "s": 21.29,
+          "e": 21.548
+        },
+        {
+          "w": "with",
+          "s": 21.548,
+          "e": 21.892
+        },
+        {
+          "w": "no",
+          "s": 21.892,
+          "e": 22.064
+        },
+        {
+          "w": "air,",
+          "s": 22.064,
+          "e": 22.408
+        },
+        {
+          "w": "dust",
+          "s": 22.408,
+          "e": 22.752
+        },
+        {
+          "w": "flies",
+          "s": 22.752,
+          "e": 23.183
+        },
+        {
+          "w": "in",
+          "s": 23.183,
+          "e": 23.355
+        },
+        {
+          "w": "long",
+          "s": 23.355,
+          "e": 23.699
+        },
+        {
+          "w": "clean",
+          "s": 23.699,
+          "e": 24.129
+        },
+        {
+          "w": "arcs.",
+          "s": 24.129,
+          "e": 24.559
+        }
+      ]
+    },
+    {
+      "text": "Duke called out a big rooster tail at all four wheels.",
+      "start": 24.779,
+      "end": 28.168,
+      "words": [
+        {
+          "w": "Duke",
+          "s": 24.779,
+          "e": 25.08
+        },
+        {
+          "w": "called",
+          "s": 25.08,
+          "e": 25.532
+        },
+        {
+          "w": "out",
+          "s": 25.532,
+          "e": 25.758
+        },
+        {
+          "w": "a",
+          "s": 25.758,
+          "e": 25.909
+        },
+        {
+          "w": "big",
+          "s": 25.909,
+          "e": 26.135
+        },
+        {
+          "w": "rooster",
+          "s": 26.135,
+          "e": 26.662
+        },
+        {
+          "w": "tail",
+          "s": 26.662,
+          "e": 26.963
+        },
+        {
+          "w": "at",
+          "s": 26.963,
+          "e": 27.114
+        },
+        {
+          "w": "all",
+          "s": 27.114,
+          "e": 27.34
+        },
+        {
+          "w": "four",
+          "s": 27.34,
+          "e": 27.641
+        },
+        {
+          "w": "wheels.",
+          "s": 27.641,
+          "e": 28.168
+        }
+      ]
+    },
+    {
+      "text": "The rover came through its Grand Prix, and Young and Duke drove it back to base to close out their first moonwalk.",
+      "start": 28.388,
+      "end": 34.942,
+      "words": [
+        {
+          "w": "The",
+          "s": 28.388,
+          "e": 28.6
+        },
+        {
+          "w": "rover",
+          "s": 28.6,
+          "e": 28.952
+        },
+        {
+          "w": "came",
+          "s": 28.952,
+          "e": 29.234
+        },
+        {
+          "w": "through",
+          "s": 29.234,
+          "e": 29.727
+        },
+        {
+          "w": "its",
+          "s": 29.727,
+          "e": 29.939
+        },
+        {
+          "w": "Grand",
+          "s": 29.939,
+          "e": 30.291
+        },
+        {
+          "w": "Prix,",
+          "s": 30.291,
+          "e": 30.643
+        },
+        {
+          "w": "and",
+          "s": 30.643,
+          "e": 30.855
+        },
+        {
+          "w": "Young",
+          "s": 30.855,
+          "e": 31.207
+        },
+        {
+          "w": "and",
+          "s": 31.207,
+          "e": 31.419
+        },
+        {
+          "w": "Duke",
+          "s": 31.419,
+          "e": 31.7
+        },
+        {
+          "w": "drove",
+          "s": 31.7,
+          "e": 32.053
+        },
+        {
+          "w": "it",
+          "s": 32.053,
+          "e": 32.194
+        },
+        {
+          "w": "back",
+          "s": 32.194,
+          "e": 32.476
+        },
+        {
+          "w": "to",
+          "s": 32.476,
+          "e": 32.617
+        },
+        {
+          "w": "base",
+          "s": 32.617,
+          "e": 32.899
+        },
+        {
+          "w": "to",
+          "s": 32.899,
+          "e": 33.039
+        },
+        {
+          "w": "close",
+          "s": 33.039,
+          "e": 33.392
+        },
+        {
+          "w": "out",
+          "s": 33.392,
+          "e": 33.603
+        },
+        {
+          "w": "their",
+          "s": 33.603,
+          "e": 33.956
+        },
+        {
+          "w": "first",
+          "s": 33.956,
+          "e": 34.308
+        },
+        {
+          "w": "moonwalk.",
+          "s": 34.308,
+          "e": 34.942
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 35.13
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.009
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.19
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-13/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-13-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-13/ccf-20261124-13.mp4"
 }

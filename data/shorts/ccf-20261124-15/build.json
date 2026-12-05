@@ -1,7 +1,936 @@
 {
   "short_id": "ccf-20261124-15",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T17:00:34Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 410 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"29a75d6952b05ebf3c2e17e10e2af85a\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T22:11:26Z",
+  "duration": 63.115,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Docked in orbit, their spacecraft started to roll, and it would not stop.",
+      "start": 0.05,
+      "end": 4.332,
+      "words": [
+        {
+          "w": "Docked",
+          "s": 0.05,
+          "e": 0.471
+        },
+        {
+          "w": "in",
+          "s": 0.471,
+          "e": 0.612
+        },
+        {
+          "w": "orbit,",
+          "s": 0.612,
+          "e": 1.033
+        },
+        {
+          "w": "their",
+          "s": 1.033,
+          "e": 1.384
+        },
+        {
+          "w": "spacecraft",
+          "s": 1.384,
+          "e": 2.086
+        },
+        {
+          "w": "started",
+          "s": 2.086,
+          "e": 2.577
+        },
+        {
+          "w": "to",
+          "s": 2.577,
+          "e": 2.717
+        },
+        {
+          "w": "roll,",
+          "s": 2.717,
+          "e": 3.068
+        },
+        {
+          "w": "and",
+          "s": 3.068,
+          "e": 3.279
+        },
+        {
+          "w": "it",
+          "s": 3.279,
+          "e": 3.419
+        },
+        {
+          "w": "would",
+          "s": 3.419,
+          "e": 3.77
+        },
+        {
+          "w": "not",
+          "s": 3.77,
+          "e": 3.981
+        },
+        {
+          "w": "stop.",
+          "s": 3.981,
+          "e": 4.332
+        }
+      ]
+    },
+    {
+      "text": "March 16th, 1966. Neil Armstrong and David Scott launched on Gemini 8.",
+      "start": 4.552,
+      "end": 11.465,
+      "words": [
+        {
+          "w": "March",
+          "s": 4.552,
+          "e": 5.138
+        },
+        {
+          "w": "16th,",
+          "s": 5.138,
+          "e": 5.723
+        },
+        {
+          "w": "1966.",
+          "s": 5.723,
+          "e": 6.309
+        },
+        {
+          "w": "Neil",
+          "s": 6.309,
+          "e": 6.778
+        },
+        {
+          "w": "Armstrong",
+          "s": 6.778,
+          "e": 7.832
+        },
+        {
+          "w": "and",
+          "s": 7.832,
+          "e": 8.184
+        },
+        {
+          "w": "David",
+          "s": 8.184,
+          "e": 8.77
+        },
+        {
+          "w": "Scott",
+          "s": 8.77,
+          "e": 9.356
+        },
+        {
+          "w": "launched",
+          "s": 9.356,
+          "e": 10.293
+        },
+        {
+          "w": "on",
+          "s": 10.293,
+          "e": 10.527
+        },
+        {
+          "w": "Gemini",
+          "s": 10.527,
+          "e": 11.23
+        },
+        {
+          "w": "8.",
+          "s": 11.23,
+          "e": 11.465
+        }
+      ]
+    },
+    {
+      "text": "They caught an Agena target rocket and made the first docking in space.",
+      "start": 11.685,
+      "end": 16.337,
+      "words": [
+        {
+          "w": "They",
+          "s": 11.685,
+          "e": 12.0
+        },
+        {
+          "w": "caught",
+          "s": 12.0,
+          "e": 12.473
+        },
+        {
+          "w": "an",
+          "s": 12.473,
+          "e": 12.631
+        },
+        {
+          "w": "Agena",
+          "s": 12.631,
+          "e": 13.025
+        },
+        {
+          "w": "target",
+          "s": 13.025,
+          "e": 13.498
+        },
+        {
+          "w": "rocket",
+          "s": 13.498,
+          "e": 13.972
+        },
+        {
+          "w": "and",
+          "s": 13.972,
+          "e": 14.208
+        },
+        {
+          "w": "made",
+          "s": 14.208,
+          "e": 14.523
+        },
+        {
+          "w": "the",
+          "s": 14.523,
+          "e": 14.76
+        },
+        {
+          "w": "first",
+          "s": 14.76,
+          "e": 15.154
+        },
+        {
+          "w": "docking",
+          "s": 15.154,
+          "e": 15.706
+        },
+        {
+          "w": "in",
+          "s": 15.706,
+          "e": 15.864
+        },
+        {
+          "w": "space.",
+          "s": 15.864,
+          "e": 16.337
+        }
+      ]
+    },
+    {
+      "text": "Then, seven hours after liftoff, the joined pair began to yaw and roll.",
+      "start": 16.557,
+      "end": 21.354,
+      "words": [
+        {
+          "w": "Then,",
+          "s": 16.557,
+          "e": 16.964
+        },
+        {
+          "w": "seven",
+          "s": 16.964,
+          "e": 17.37
+        },
+        {
+          "w": "hours",
+          "s": 17.37,
+          "e": 17.777
+        },
+        {
+          "w": "after",
+          "s": 17.777,
+          "e": 18.183
+        },
+        {
+          "w": "liftoff,",
+          "s": 18.183,
+          "e": 18.834
+        },
+        {
+          "w": "the",
+          "s": 18.834,
+          "e": 19.078
+        },
+        {
+          "w": "joined",
+          "s": 19.078,
+          "e": 19.566
+        },
+        {
+          "w": "pair",
+          "s": 19.566,
+          "e": 19.891
+        },
+        {
+          "w": "began",
+          "s": 19.891,
+          "e": 20.297
+        },
+        {
+          "w": "to",
+          "s": 20.297,
+          "e": 20.46
+        },
+        {
+          "w": "yaw",
+          "s": 20.46,
+          "e": 20.704
+        },
+        {
+          "w": "and",
+          "s": 20.704,
+          "e": 20.948
+        },
+        {
+          "w": "roll.",
+          "s": 20.948,
+          "e": 21.354
+        }
+      ]
+    },
+    {
+      "text": "The crew shut down the Agena's controls. The trouble was not in the Agena.",
+      "start": 21.575,
+      "end": 26.577,
+      "words": [
+        {
+          "w": "The",
+          "s": 21.575,
+          "e": 21.821
+        },
+        {
+          "w": "crew",
+          "s": 21.821,
+          "e": 22.149
+        },
+        {
+          "w": "shut",
+          "s": 22.149,
+          "e": 22.477
+        },
+        {
+          "w": "down",
+          "s": 22.477,
+          "e": 22.805
+        },
+        {
+          "w": "the",
+          "s": 22.805,
+          "e": 23.051
+        },
+        {
+          "w": "Agena's",
+          "s": 23.051,
+          "e": 23.625
+        },
+        {
+          "w": "controls.",
+          "s": 23.625,
+          "e": 24.363
+        },
+        {
+          "w": "The",
+          "s": 24.363,
+          "e": 24.609
+        },
+        {
+          "w": "trouble",
+          "s": 24.609,
+          "e": 25.183
+        },
+        {
+          "w": "was",
+          "s": 25.183,
+          "e": 25.429
+        },
+        {
+          "w": "not",
+          "s": 25.429,
+          "e": 25.675
+        },
+        {
+          "w": "in",
+          "s": 25.675,
+          "e": 25.839
+        },
+        {
+          "w": "the",
+          "s": 25.839,
+          "e": 26.085
+        },
+        {
+          "w": "Agena.",
+          "s": 26.085,
+          "e": 26.577
+        }
+      ]
+    },
+    {
+      "text": "Armstrong undocked. The spin got worse, building to about one turn every second.",
+      "start": 26.797,
+      "end": 32.474,
+      "words": [
+        {
+          "w": "Armstrong",
+          "s": 26.797,
+          "e": 27.549
+        },
+        {
+          "w": "undocked.",
+          "s": 27.549,
+          "e": 28.3
+        },
+        {
+          "w": "The",
+          "s": 28.3,
+          "e": 28.551
+        },
+        {
+          "w": "spin",
+          "s": 28.551,
+          "e": 28.884
+        },
+        {
+          "w": "got",
+          "s": 28.884,
+          "e": 29.135
+        },
+        {
+          "w": "worse,",
+          "s": 29.135,
+          "e": 29.636
+        },
+        {
+          "w": "building",
+          "s": 29.636,
+          "e": 30.304
+        },
+        {
+          "w": "to",
+          "s": 30.304,
+          "e": 30.471
+        },
+        {
+          "w": "about",
+          "s": 30.471,
+          "e": 30.888
+        },
+        {
+          "w": "one",
+          "s": 30.888,
+          "e": 31.139
+        },
+        {
+          "w": "turn",
+          "s": 31.139,
+          "e": 31.472
+        },
+        {
+          "w": "every",
+          "s": 31.472,
+          "e": 31.89
+        },
+        {
+          "w": "second.",
+          "s": 31.89,
+          "e": 32.474
+        }
+      ]
+    },
+    {
+      "text": "He fired the thrusters saved for reentry, and slowly took back control.",
+      "start": 32.694,
+      "end": 37.15,
+      "words": [
+        {
+          "w": "He",
+          "s": 32.694,
+          "e": 32.843
+        },
+        {
+          "w": "fired",
+          "s": 32.843,
+          "e": 33.214
+        },
+        {
+          "w": "the",
+          "s": 33.214,
+          "e": 33.437
+        },
+        {
+          "w": "thrusters",
+          "s": 33.437,
+          "e": 34.105
+        },
+        {
+          "w": "saved",
+          "s": 34.105,
+          "e": 34.477
+        },
+        {
+          "w": "for",
+          "s": 34.477,
+          "e": 34.699
+        },
+        {
+          "w": "reentry,",
+          "s": 34.699,
+          "e": 35.294
+        },
+        {
+          "w": "and",
+          "s": 35.294,
+          "e": 35.516
+        },
+        {
+          "w": "slowly",
+          "s": 35.516,
+          "e": 35.962
+        },
+        {
+          "w": "took",
+          "s": 35.962,
+          "e": 36.259
+        },
+        {
+          "w": "back",
+          "s": 36.259,
+          "e": 36.556
+        },
+        {
+          "w": "control.",
+          "s": 36.556,
+          "e": 37.15
+        }
+      ]
+    },
+    {
+      "text": "But those thrusters burn the fuel needed to get home. The fuel readings were too low, so the flight was cut short.",
+      "start": 37.37,
+      "end": 44.407,
+      "words": [
+        {
+          "w": "But",
+          "s": 37.37,
+          "e": 37.597
+        },
+        {
+          "w": "those",
+          "s": 37.597,
+          "e": 37.976
+        },
+        {
+          "w": "thrusters",
+          "s": 37.976,
+          "e": 38.657
+        },
+        {
+          "w": "burn",
+          "s": 38.657,
+          "e": 38.959
+        },
+        {
+          "w": "the",
+          "s": 38.959,
+          "e": 39.186
+        },
+        {
+          "w": "fuel",
+          "s": 39.186,
+          "e": 39.489
+        },
+        {
+          "w": "needed",
+          "s": 39.489,
+          "e": 39.943
+        },
+        {
+          "w": "to",
+          "s": 39.943,
+          "e": 40.094
+        },
+        {
+          "w": "get",
+          "s": 40.094,
+          "e": 40.321
+        },
+        {
+          "w": "home.",
+          "s": 40.321,
+          "e": 40.7
+        },
+        {
+          "w": "The",
+          "s": 40.7,
+          "e": 40.927
+        },
+        {
+          "w": "fuel",
+          "s": 40.927,
+          "e": 41.229
+        },
+        {
+          "w": "readings",
+          "s": 41.229,
+          "e": 41.835
+        },
+        {
+          "w": "were",
+          "s": 41.835,
+          "e": 42.137
+        },
+        {
+          "w": "too",
+          "s": 42.137,
+          "e": 42.364
+        },
+        {
+          "w": "low,",
+          "s": 42.364,
+          "e": 42.667
+        },
+        {
+          "w": "so",
+          "s": 42.667,
+          "e": 42.818
+        },
+        {
+          "w": "the",
+          "s": 42.818,
+          "e": 43.045
+        },
+        {
+          "w": "flight",
+          "s": 43.045,
+          "e": 43.499
+        },
+        {
+          "w": "was",
+          "s": 43.499,
+          "e": 43.726
+        },
+        {
+          "w": "cut",
+          "s": 43.726,
+          "e": 43.953
+        },
+        {
+          "w": "short.",
+          "s": 43.953,
+          "e": 44.407
+        }
+      ]
+    },
+    {
+      "text": "The destroyer Mason turned for an emergency zone in the Pacific, making thirty knots.",
+      "start": 44.627,
+      "end": 50.101,
+      "words": [
+        {
+          "w": "The",
+          "s": 44.627,
+          "e": 44.855
+        },
+        {
+          "w": "destroyer",
+          "s": 44.855,
+          "e": 45.54
+        },
+        {
+          "w": "Mason",
+          "s": 45.54,
+          "e": 45.92
+        },
+        {
+          "w": "turned",
+          "s": 45.92,
+          "e": 46.376
+        },
+        {
+          "w": "for",
+          "s": 46.376,
+          "e": 46.604
+        },
+        {
+          "w": "an",
+          "s": 46.604,
+          "e": 46.756
+        },
+        {
+          "w": "emergency",
+          "s": 46.756,
+          "e": 47.44
+        },
+        {
+          "w": "zone",
+          "s": 47.44,
+          "e": 47.744
+        },
+        {
+          "w": "in",
+          "s": 47.744,
+          "e": 47.896
+        },
+        {
+          "w": "the",
+          "s": 47.896,
+          "e": 48.124
+        },
+        {
+          "w": "Pacific,",
+          "s": 48.124,
+          "e": 48.732
+        },
+        {
+          "w": "making",
+          "s": 48.732,
+          "e": 49.189
+        },
+        {
+          "w": "thirty",
+          "s": 49.189,
+          "e": 49.645
+        },
+        {
+          "w": "knots.",
+          "s": 49.645,
+          "e": 50.101
+        }
+      ]
+    },
+    {
+      "text": "A search plane spotted the capsule under its parachute three miles away.",
+      "start": 50.321,
+      "end": 54.73,
+      "words": [
+        {
+          "w": "A",
+          "s": 50.321,
+          "e": 50.463
+        },
+        {
+          "w": "search",
+          "s": 50.463,
+          "e": 50.89
+        },
+        {
+          "w": "plane",
+          "s": 50.89,
+          "e": 51.245
+        },
+        {
+          "w": "spotted",
+          "s": 51.245,
+          "e": 51.743
+        },
+        {
+          "w": "the",
+          "s": 51.743,
+          "e": 51.957
+        },
+        {
+          "w": "capsule",
+          "s": 51.957,
+          "e": 52.454
+        },
+        {
+          "w": "under",
+          "s": 52.454,
+          "e": 52.81
+        },
+        {
+          "w": "its",
+          "s": 52.81,
+          "e": 53.023
+        },
+        {
+          "w": "parachute",
+          "s": 53.023,
+          "e": 53.663
+        },
+        {
+          "w": "three",
+          "s": 53.663,
+          "e": 54.019
+        },
+        {
+          "w": "miles",
+          "s": 54.019,
+          "e": 54.375
+        },
+        {
+          "w": "away.",
+          "s": 54.375,
+          "e": 54.73
+        }
+      ]
+    },
+    {
+      "text": "Rescue swimmers went into the water beside it.",
+      "start": 54.95,
+      "end": 57.686,
+      "words": [
+        {
+          "w": "Rescue",
+          "s": 54.95,
+          "e": 55.371
+        },
+        {
+          "w": "swimmers",
+          "s": 55.371,
+          "e": 55.932
+        },
+        {
+          "w": "went",
+          "s": 55.932,
+          "e": 56.213
+        },
+        {
+          "w": "into",
+          "s": 56.213,
+          "e": 56.493
+        },
+        {
+          "w": "the",
+          "s": 56.493,
+          "e": 56.704
+        },
+        {
+          "w": "water",
+          "s": 56.704,
+          "e": 57.055
+        },
+        {
+          "w": "beside",
+          "s": 57.055,
+          "e": 57.476
+        },
+        {
+          "w": "it.",
+          "s": 57.476,
+          "e": 57.686
+        }
+      ]
+    },
+    {
+      "text": "The Mason took Armstrong, Scott and their spacecraft aboard, both in good shape.",
+      "start": 57.906,
+      "end": 62.915,
+      "words": [
+        {
+          "w": "The",
+          "s": 57.906,
+          "e": 58.127
+        },
+        {
+          "w": "Mason",
+          "s": 58.127,
+          "e": 58.495
+        },
+        {
+          "w": "took",
+          "s": 58.495,
+          "e": 58.79
+        },
+        {
+          "w": "Armstrong,",
+          "s": 58.79,
+          "e": 59.527
+        },
+        {
+          "w": "Scott",
+          "s": 59.527,
+          "e": 59.895
+        },
+        {
+          "w": "and",
+          "s": 59.895,
+          "e": 60.116
+        },
+        {
+          "w": "their",
+          "s": 60.116,
+          "e": 60.484
+        },
+        {
+          "w": "spacecraft",
+          "s": 60.484,
+          "e": 61.221
+        },
+        {
+          "w": "aboard,",
+          "s": 61.221,
+          "e": 61.737
+        },
+        {
+          "w": "both",
+          "s": 61.737,
+          "e": 62.031
+        },
+        {
+          "w": "in",
+          "s": 62.031,
+          "e": 62.179
+        },
+        {
+          "w": "good",
+          "s": 62.179,
+          "e": 62.473
+        },
+        {
+          "w": "shape.",
+          "s": 62.473,
+          "e": 62.915
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 63.13
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.018
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-15/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-15-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-15/ccf-20261124-15.mp4"
 }

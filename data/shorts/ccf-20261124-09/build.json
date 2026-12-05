@@ -1,7 +1,902 @@
 {
   "short_id": "ccf-20261124-09",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T14:17:39Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 401 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"9486e411d629aa8ff1b50736d0b8e125\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T22:27:28Z",
+  "duration": 61.465,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "The Moon was right below them, and their landing was almost called off.",
+      "start": 0.05,
+      "end": 4.289,
+      "words": [
+        {
+          "w": "The",
+          "s": 0.05,
+          "e": 0.266
+        },
+        {
+          "w": "Moon",
+          "s": 0.266,
+          "e": 0.553
+        },
+        {
+          "w": "was",
+          "s": 0.553,
+          "e": 0.769
+        },
+        {
+          "w": "right",
+          "s": 0.769,
+          "e": 1.128
+        },
+        {
+          "w": "below",
+          "s": 1.128,
+          "e": 1.487
+        },
+        {
+          "w": "them,",
+          "s": 1.487,
+          "e": 1.846
+        },
+        {
+          "w": "and",
+          "s": 1.846,
+          "e": 2.062
+        },
+        {
+          "w": "their",
+          "s": 2.062,
+          "e": 2.421
+        },
+        {
+          "w": "landing",
+          "s": 2.421,
+          "e": 2.924
+        },
+        {
+          "w": "was",
+          "s": 2.924,
+          "e": 3.14
+        },
+        {
+          "w": "almost",
+          "s": 3.14,
+          "e": 3.571
+        },
+        {
+          "w": "called",
+          "s": 3.571,
+          "e": 4.002
+        },
+        {
+          "w": "off.",
+          "s": 4.002,
+          "e": 4.289
+        }
+      ]
+    },
+    {
+      "text": "April 1972. On Apollo 16, John Young and Charlie Duke had just undocked their lunar module.",
+      "start": 4.509,
+      "end": 12.753,
+      "words": [
+        {
+          "w": "April",
+          "s": 4.509,
+          "e": 5.052
+        },
+        {
+          "w": "1972.",
+          "s": 5.052,
+          "e": 5.594
+        },
+        {
+          "w": "On",
+          "s": 5.594,
+          "e": 5.811
+        },
+        {
+          "w": "Apollo",
+          "s": 5.811,
+          "e": 6.462
+        },
+        {
+          "w": "16,",
+          "s": 6.462,
+          "e": 6.787
+        },
+        {
+          "w": "John",
+          "s": 6.787,
+          "e": 7.221
+        },
+        {
+          "w": "Young",
+          "s": 7.221,
+          "e": 7.763
+        },
+        {
+          "w": "and",
+          "s": 7.763,
+          "e": 8.089
+        },
+        {
+          "w": "Charlie",
+          "s": 8.089,
+          "e": 8.848
+        },
+        {
+          "w": "Duke",
+          "s": 8.848,
+          "e": 9.282
+        },
+        {
+          "w": "had",
+          "s": 9.282,
+          "e": 9.607
+        },
+        {
+          "w": "just",
+          "s": 9.607,
+          "e": 10.041
+        },
+        {
+          "w": "undocked",
+          "s": 10.041,
+          "e": 10.909
+        },
+        {
+          "w": "their",
+          "s": 10.909,
+          "e": 11.451
+        },
+        {
+          "w": "lunar",
+          "s": 11.451,
+          "e": 11.994
+        },
+        {
+          "w": "module.",
+          "s": 11.994,
+          "e": 12.753
+        }
+      ]
+    },
+    {
+      "text": "Ken Mattingly, alone in the command module, was about to fire its main engine.",
+      "start": 12.973,
+      "end": 18.444,
+      "words": [
+        {
+          "w": "Ken",
+          "s": 12.973,
+          "e": 13.225
+        },
+        {
+          "w": "Mattingly,",
+          "s": 13.225,
+          "e": 14.067
+        },
+        {
+          "w": "alone",
+          "s": 14.067,
+          "e": 14.488
+        },
+        {
+          "w": "in",
+          "s": 14.488,
+          "e": 14.656
+        },
+        {
+          "w": "the",
+          "s": 14.656,
+          "e": 14.909
+        },
+        {
+          "w": "command",
+          "s": 14.909,
+          "e": 15.498
+        },
+        {
+          "w": "module,",
+          "s": 15.498,
+          "e": 16.087
+        },
+        {
+          "w": "was",
+          "s": 16.087,
+          "e": 16.339
+        },
+        {
+          "w": "about",
+          "s": 16.339,
+          "e": 16.76
+        },
+        {
+          "w": "to",
+          "s": 16.76,
+          "e": 16.929
+        },
+        {
+          "w": "fire",
+          "s": 16.929,
+          "e": 17.265
+        },
+        {
+          "w": "its",
+          "s": 17.265,
+          "e": 17.518
+        },
+        {
+          "w": "main",
+          "s": 17.518,
+          "e": 17.854
+        },
+        {
+          "w": "engine.",
+          "s": 17.854,
+          "e": 18.444
+        }
+      ]
+    },
+    {
+      "text": "Getting ready, he found oscillations in the engine's backup control system. Following mission rules, he did not burn.",
+      "start": 18.664,
+      "end": 26.32,
+      "words": [
+        {
+          "w": "Getting",
+          "s": 18.664,
+          "e": 19.2
+        },
+        {
+          "w": "ready,",
+          "s": 19.2,
+          "e": 19.659
+        },
+        {
+          "w": "he",
+          "s": 19.659,
+          "e": 19.812
+        },
+        {
+          "w": "found",
+          "s": 19.812,
+          "e": 20.195
+        },
+        {
+          "w": "oscillations",
+          "s": 20.195,
+          "e": 21.114
+        },
+        {
+          "w": "in",
+          "s": 21.114,
+          "e": 21.267
+        },
+        {
+          "w": "the",
+          "s": 21.267,
+          "e": 21.496
+        },
+        {
+          "w": "engine's",
+          "s": 21.496,
+          "e": 22.109
+        },
+        {
+          "w": "backup",
+          "s": 22.109,
+          "e": 22.568
+        },
+        {
+          "w": "control",
+          "s": 22.568,
+          "e": 23.104
+        },
+        {
+          "w": "system.",
+          "s": 23.104,
+          "e": 23.64
+        },
+        {
+          "w": "Following",
+          "s": 23.64,
+          "e": 24.329
+        },
+        {
+          "w": "mission",
+          "s": 24.329,
+          "e": 24.865
+        },
+        {
+          "w": "rules,",
+          "s": 24.865,
+          "e": 25.324
+        },
+        {
+          "w": "he",
+          "s": 25.324,
+          "e": 25.477
+        },
+        {
+          "w": "did",
+          "s": 25.477,
+          "e": 25.707
+        },
+        {
+          "w": "not",
+          "s": 25.707,
+          "e": 25.937
+        },
+        {
+          "w": "burn.",
+          "s": 25.937,
+          "e": 26.32
+        }
+      ]
+    },
+    {
+      "text": "That engine was the one they needed to leave lunar orbit and get home, so nobody could guess about it.",
+      "start": 26.54,
+      "end": 32.309,
+      "words": [
+        {
+          "w": "That",
+          "s": 26.54,
+          "e": 26.818
+        },
+        {
+          "w": "engine",
+          "s": 26.818,
+          "e": 27.235
+        },
+        {
+          "w": "was",
+          "s": 27.235,
+          "e": 27.443
+        },
+        {
+          "w": "the",
+          "s": 27.443,
+          "e": 27.652
+        },
+        {
+          "w": "one",
+          "s": 27.652,
+          "e": 27.86
+        },
+        {
+          "w": "they",
+          "s": 27.86,
+          "e": 28.138
+        },
+        {
+          "w": "needed",
+          "s": 28.138,
+          "e": 28.556
+        },
+        {
+          "w": "to",
+          "s": 28.556,
+          "e": 28.695
+        },
+        {
+          "w": "leave",
+          "s": 28.695,
+          "e": 29.042
+        },
+        {
+          "w": "lunar",
+          "s": 29.042,
+          "e": 29.39
+        },
+        {
+          "w": "orbit",
+          "s": 29.39,
+          "e": 29.737
+        },
+        {
+          "w": "and",
+          "s": 29.737,
+          "e": 29.946
+        },
+        {
+          "w": "get",
+          "s": 29.946,
+          "e": 30.154
+        },
+        {
+          "w": "home,",
+          "s": 30.154,
+          "e": 30.502
+        },
+        {
+          "w": "so",
+          "s": 30.502,
+          "e": 30.641
+        },
+        {
+          "w": "nobody",
+          "s": 30.641,
+          "e": 31.058
+        },
+        {
+          "w": "could",
+          "s": 31.058,
+          "e": 31.406
+        },
+        {
+          "w": "guess",
+          "s": 31.406,
+          "e": 31.753
+        },
+        {
+          "w": "about",
+          "s": 31.753,
+          "e": 32.101
+        },
+        {
+          "w": "it.",
+          "s": 32.101,
+          "e": 32.309
+        }
+      ]
+    },
+    {
+      "text": "The two spacecraft stayed close, ready to dock if needed. The chances for a landing looked pretty slim.",
+      "start": 32.529,
+      "end": 39.024,
+      "words": [
+        {
+          "w": "The",
+          "s": 32.529,
+          "e": 32.753
+        },
+        {
+          "w": "two",
+          "s": 32.753,
+          "e": 32.977
+        },
+        {
+          "w": "spacecraft",
+          "s": 32.977,
+          "e": 33.724
+        },
+        {
+          "w": "stayed",
+          "s": 33.724,
+          "e": 34.172
+        },
+        {
+          "w": "close,",
+          "s": 34.172,
+          "e": 34.62
+        },
+        {
+          "w": "ready",
+          "s": 34.62,
+          "e": 34.993
+        },
+        {
+          "w": "to",
+          "s": 34.993,
+          "e": 35.142
+        },
+        {
+          "w": "dock",
+          "s": 35.142,
+          "e": 35.441
+        },
+        {
+          "w": "if",
+          "s": 35.441,
+          "e": 35.59
+        },
+        {
+          "w": "needed.",
+          "s": 35.59,
+          "e": 36.112
+        },
+        {
+          "w": "The",
+          "s": 36.112,
+          "e": 36.336
+        },
+        {
+          "w": "chances",
+          "s": 36.336,
+          "e": 36.859
+        },
+        {
+          "w": "for",
+          "s": 36.859,
+          "e": 37.083
+        },
+        {
+          "w": "a",
+          "s": 37.083,
+          "e": 37.232
+        },
+        {
+          "w": "landing",
+          "s": 37.232,
+          "e": 37.755
+        },
+        {
+          "w": "looked",
+          "s": 37.755,
+          "e": 38.203
+        },
+        {
+          "w": "pretty",
+          "s": 38.203,
+          "e": 38.65
+        },
+        {
+          "w": "slim.",
+          "s": 38.65,
+          "e": 39.024
+        }
+      ]
+    },
+    {
+      "text": "Teams in Houston, Massachusetts and Southern California worked the problem and ran simulator tests.",
+      "start": 39.244,
+      "end": 45.904,
+      "words": [
+        {
+          "w": "Teams",
+          "s": 39.244,
+          "e": 39.631
+        },
+        {
+          "w": "in",
+          "s": 39.631,
+          "e": 39.786
+        },
+        {
+          "w": "Houston,",
+          "s": 39.786,
+          "e": 40.405
+        },
+        {
+          "w": "Massachusetts",
+          "s": 40.405,
+          "e": 41.412
+        },
+        {
+          "w": "and",
+          "s": 41.412,
+          "e": 41.644
+        },
+        {
+          "w": "Southern",
+          "s": 41.644,
+          "e": 42.264
+        },
+        {
+          "w": "California",
+          "s": 42.264,
+          "e": 43.039
+        },
+        {
+          "w": "worked",
+          "s": 43.039,
+          "e": 43.503
+        },
+        {
+          "w": "the",
+          "s": 43.503,
+          "e": 43.736
+        },
+        {
+          "w": "problem",
+          "s": 43.736,
+          "e": 44.278
+        },
+        {
+          "w": "and",
+          "s": 44.278,
+          "e": 44.51
+        },
+        {
+          "w": "ran",
+          "s": 44.51,
+          "e": 44.742
+        },
+        {
+          "w": "simulator",
+          "s": 44.742,
+          "e": 45.439
+        },
+        {
+          "w": "tests.",
+          "s": 45.439,
+          "e": 45.904
+        }
+      ]
+    },
+    {
+      "text": "The tests showed that with the engine on, the oscillations would do no harm.",
+      "start": 46.124,
+      "end": 50.687,
+      "words": [
+        {
+          "w": "The",
+          "s": 46.124,
+          "e": 46.341
+        },
+        {
+          "w": "tests",
+          "s": 46.341,
+          "e": 46.703
+        },
+        {
+          "w": "showed",
+          "s": 46.703,
+          "e": 47.138
+        },
+        {
+          "w": "that",
+          "s": 47.138,
+          "e": 47.428
+        },
+        {
+          "w": "with",
+          "s": 47.428,
+          "e": 47.717
+        },
+        {
+          "w": "the",
+          "s": 47.717,
+          "e": 47.935
+        },
+        {
+          "w": "engine",
+          "s": 47.935,
+          "e": 48.369
+        },
+        {
+          "w": "on,",
+          "s": 48.369,
+          "e": 48.586
+        },
+        {
+          "w": "the",
+          "s": 48.586,
+          "e": 48.804
+        },
+        {
+          "w": "oscillations",
+          "s": 48.804,
+          "e": 49.673
+        },
+        {
+          "w": "would",
+          "s": 49.673,
+          "e": 50.035
+        },
+        {
+          "w": "do",
+          "s": 50.035,
+          "e": 50.18
+        },
+        {
+          "w": "no",
+          "s": 50.18,
+          "e": 50.325
+        },
+        {
+          "w": "harm.",
+          "s": 50.325,
+          "e": 50.687
+        }
+      ]
+    },
+    {
+      "text": "On revolution sixteen, Young and Duke got a go for another try.",
+      "start": 50.907,
+      "end": 55.043,
+      "words": [
+        {
+          "w": "On",
+          "s": 50.907,
+          "e": 51.063
+        },
+        {
+          "w": "revolution",
+          "s": 51.063,
+          "e": 51.843
+        },
+        {
+          "w": "sixteen,",
+          "s": 51.843,
+          "e": 52.468
+        },
+        {
+          "w": "Young",
+          "s": 52.468,
+          "e": 52.858
+        },
+        {
+          "w": "and",
+          "s": 52.858,
+          "e": 53.092
+        },
+        {
+          "w": "Duke",
+          "s": 53.092,
+          "e": 53.404
+        },
+        {
+          "w": "got",
+          "s": 53.404,
+          "e": 53.638
+        },
+        {
+          "w": "a",
+          "s": 53.638,
+          "e": 53.794
+        },
+        {
+          "w": "go",
+          "s": 53.794,
+          "e": 53.95
+        },
+        {
+          "w": "for",
+          "s": 53.95,
+          "e": 54.184
+        },
+        {
+          "w": "another",
+          "s": 54.184,
+          "e": 54.731
+        },
+        {
+          "w": "try.",
+          "s": 54.731,
+          "e": 55.043
+        }
+      ]
+    },
+    {
+      "text": "Young and Duke landed on the Descartes plateau after a near abort that lasted six hours.",
+      "start": 55.263,
+      "end": 61.265,
+      "words": [
+        {
+          "w": "Young",
+          "s": 55.263,
+          "e": 55.668
+        },
+        {
+          "w": "and",
+          "s": 55.668,
+          "e": 55.912
+        },
+        {
+          "w": "Duke",
+          "s": 55.912,
+          "e": 56.236
+        },
+        {
+          "w": "landed",
+          "s": 56.236,
+          "e": 56.723
+        },
+        {
+          "w": "on",
+          "s": 56.723,
+          "e": 56.885
+        },
+        {
+          "w": "the",
+          "s": 56.885,
+          "e": 57.128
+        },
+        {
+          "w": "Descartes",
+          "s": 57.128,
+          "e": 57.858
+        },
+        {
+          "w": "plateau",
+          "s": 57.858,
+          "e": 58.426
+        },
+        {
+          "w": "after",
+          "s": 58.426,
+          "e": 58.832
+        },
+        {
+          "w": "a",
+          "s": 58.832,
+          "e": 58.994
+        },
+        {
+          "w": "near",
+          "s": 58.994,
+          "e": 59.318
+        },
+        {
+          "w": "abort",
+          "s": 59.318,
+          "e": 59.724
+        },
+        {
+          "w": "that",
+          "s": 59.724,
+          "e": 60.049
+        },
+        {
+          "w": "lasted",
+          "s": 60.049,
+          "e": 60.535
+        },
+        {
+          "w": "six",
+          "s": 60.535,
+          "e": 60.779
+        },
+        {
+          "w": "hours.",
+          "s": 60.779,
+          "e": 61.265
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 61.47
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.001
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-09/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-09-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-09/ccf-20261124-09.mp4"
 }

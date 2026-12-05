@@ -1,7 +1,882 @@
 {
   "short_id": "ccf-20261124-06",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T13:38:17Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 398 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"d0b4983b862b1960123a42b7bc024bfd\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T22:33:15Z",
+  "duration": 59.924,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "About a minute after launch, America's first space station lost its shield.",
+      "start": 0.05,
+      "end": 4.476,
+      "words": [
+        {
+          "w": "About",
+          "s": 0.05,
+          "e": 0.39
+        },
+        {
+          "w": "a",
+          "s": 0.39,
+          "e": 0.527
+        },
+        {
+          "w": "minute",
+          "s": 0.527,
+          "e": 0.935
+        },
+        {
+          "w": "after",
+          "s": 0.935,
+          "e": 1.276
+        },
+        {
+          "w": "launch,",
+          "s": 1.276,
+          "e": 1.752
+        },
+        {
+          "w": "America's",
+          "s": 1.752,
+          "e": 2.365
+        },
+        {
+          "w": "first",
+          "s": 2.365,
+          "e": 2.706
+        },
+        {
+          "w": "space",
+          "s": 2.706,
+          "e": 3.046
+        },
+        {
+          "w": "station",
+          "s": 3.046,
+          "e": 3.523
+        },
+        {
+          "w": "lost",
+          "s": 3.523,
+          "e": 3.795
+        },
+        {
+          "w": "its",
+          "s": 3.795,
+          "e": 3.999
+        },
+        {
+          "w": "shield.",
+          "s": 3.999,
+          "e": 4.476
+        }
+      ]
+    },
+    {
+      "text": "This was Skylab, launched with no one aboard on May fourteenth, 1973.",
+      "start": 4.696,
+      "end": 10.719,
+      "words": [
+        {
+          "w": "This",
+          "s": 4.696,
+          "e": 5.111
+        },
+        {
+          "w": "was",
+          "s": 5.111,
+          "e": 5.423
+        },
+        {
+          "w": "Skylab,",
+          "s": 5.423,
+          "e": 6.15
+        },
+        {
+          "w": "launched",
+          "s": 6.15,
+          "e": 6.981
+        },
+        {
+          "w": "with",
+          "s": 6.981,
+          "e": 7.396
+        },
+        {
+          "w": "no",
+          "s": 7.396,
+          "e": 7.604
+        },
+        {
+          "w": "one",
+          "s": 7.604,
+          "e": 7.915
+        },
+        {
+          "w": "aboard",
+          "s": 7.915,
+          "e": 8.538
+        },
+        {
+          "w": "on",
+          "s": 8.538,
+          "e": 8.746
+        },
+        {
+          "w": "May",
+          "s": 8.746,
+          "e": 9.058
+        },
+        {
+          "w": "fourteenth,",
+          "s": 9.058,
+          "e": 10.2
+        },
+        {
+          "w": "1973.",
+          "s": 10.2,
+          "e": 10.719
+        }
+      ]
+    },
+    {
+      "text": "Clouds hid it from the tracking cameras. Telemetry showed the meteoroid shield had come out early, and a solar wing was sending almost no power.",
+      "start": 10.939,
+      "end": 20.211,
+      "words": [
+        {
+          "w": "Clouds",
+          "s": 10.939,
+          "e": 11.399
+        },
+        {
+          "w": "hid",
+          "s": 11.399,
+          "e": 11.629
+        },
+        {
+          "w": "it",
+          "s": 11.629,
+          "e": 11.782
+        },
+        {
+          "w": "from",
+          "s": 11.782,
+          "e": 12.089
+        },
+        {
+          "w": "the",
+          "s": 12.089,
+          "e": 12.318
+        },
+        {
+          "w": "tracking",
+          "s": 12.318,
+          "e": 12.931
+        },
+        {
+          "w": "cameras.",
+          "s": 12.931,
+          "e": 13.544
+        },
+        {
+          "w": "Telemetry",
+          "s": 13.544,
+          "e": 14.234
+        },
+        {
+          "w": "showed",
+          "s": 14.234,
+          "e": 14.694
+        },
+        {
+          "w": "the",
+          "s": 14.694,
+          "e": 14.924
+        },
+        {
+          "w": "meteoroid",
+          "s": 14.924,
+          "e": 15.613
+        },
+        {
+          "w": "shield",
+          "s": 15.613,
+          "e": 16.073
+        },
+        {
+          "w": "had",
+          "s": 16.073,
+          "e": 16.303
+        },
+        {
+          "w": "come",
+          "s": 16.303,
+          "e": 16.61
+        },
+        {
+          "w": "out",
+          "s": 16.61,
+          "e": 16.84
+        },
+        {
+          "w": "early,",
+          "s": 16.84,
+          "e": 17.299
+        },
+        {
+          "w": "and",
+          "s": 17.299,
+          "e": 17.529
+        },
+        {
+          "w": "a",
+          "s": 17.529,
+          "e": 17.682
+        },
+        {
+          "w": "solar",
+          "s": 17.682,
+          "e": 18.066
+        },
+        {
+          "w": "wing",
+          "s": 18.066,
+          "e": 18.372
+        },
+        {
+          "w": "was",
+          "s": 18.372,
+          "e": 18.602
+        },
+        {
+          "w": "sending",
+          "s": 18.602,
+          "e": 19.138
+        },
+        {
+          "w": "almost",
+          "s": 19.138,
+          "e": 19.598
+        },
+        {
+          "w": "no",
+          "s": 19.598,
+          "e": 19.751
+        },
+        {
+          "w": "power.",
+          "s": 19.751,
+          "e": 20.211
+        }
+      ]
+    },
+    {
+      "text": "In the first orbit, the temperature inside started rising fast.",
+      "start": 20.431,
+      "end": 24.464,
+      "words": [
+        {
+          "w": "In",
+          "s": 20.431,
+          "e": 20.581
+        },
+        {
+          "w": "the",
+          "s": 20.581,
+          "e": 20.805
+        },
+        {
+          "w": "first",
+          "s": 20.805,
+          "e": 21.178
+        },
+        {
+          "w": "orbit,",
+          "s": 21.178,
+          "e": 21.626
+        },
+        {
+          "w": "the",
+          "s": 21.626,
+          "e": 21.85
+        },
+        {
+          "w": "temperature",
+          "s": 21.85,
+          "e": 22.672
+        },
+        {
+          "w": "inside",
+          "s": 22.672,
+          "e": 23.12
+        },
+        {
+          "w": "started",
+          "s": 23.12,
+          "e": 23.643
+        },
+        {
+          "w": "rising",
+          "s": 23.643,
+          "e": 24.091
+        },
+        {
+          "w": "fast.",
+          "s": 24.091,
+          "e": 24.464
+        }
+      ]
+    },
+    {
+      "text": "In space there is no air to carry heat away, so a sunlit wall just keeps getting hotter.",
+      "start": 24.684,
+      "end": 30.157,
+      "words": [
+        {
+          "w": "In",
+          "s": 24.684,
+          "e": 24.836
+        },
+        {
+          "w": "space",
+          "s": 24.836,
+          "e": 25.216
+        },
+        {
+          "w": "there",
+          "s": 25.216,
+          "e": 25.596
+        },
+        {
+          "w": "is",
+          "s": 25.596,
+          "e": 25.748
+        },
+        {
+          "w": "no",
+          "s": 25.748,
+          "e": 25.9
+        },
+        {
+          "w": "air",
+          "s": 25.9,
+          "e": 26.128
+        },
+        {
+          "w": "to",
+          "s": 26.128,
+          "e": 26.28
+        },
+        {
+          "w": "carry",
+          "s": 26.28,
+          "e": 26.66
+        },
+        {
+          "w": "heat",
+          "s": 26.66,
+          "e": 26.964
+        },
+        {
+          "w": "away,",
+          "s": 26.964,
+          "e": 27.344
+        },
+        {
+          "w": "so",
+          "s": 27.344,
+          "e": 27.497
+        },
+        {
+          "w": "a",
+          "s": 27.497,
+          "e": 27.649
+        },
+        {
+          "w": "sunlit",
+          "s": 27.649,
+          "e": 28.105
+        },
+        {
+          "w": "wall",
+          "s": 28.105,
+          "e": 28.409
+        },
+        {
+          "w": "just",
+          "s": 28.409,
+          "e": 28.713
+        },
+        {
+          "w": "keeps",
+          "s": 28.713,
+          "e": 29.093
+        },
+        {
+          "w": "getting",
+          "s": 29.093,
+          "e": 29.625
+        },
+        {
+          "w": "hotter.",
+          "s": 29.625,
+          "e": 30.157
+        }
+      ]
+    },
+    {
+      "text": "The crew launch went on indefinite hold. The whole Skylab program was at stake.",
+      "start": 30.377,
+      "end": 35.453,
+      "words": [
+        {
+          "w": "The",
+          "s": 30.377,
+          "e": 30.607
+        },
+        {
+          "w": "crew",
+          "s": 30.607,
+          "e": 30.915
+        },
+        {
+          "w": "launch",
+          "s": 30.915,
+          "e": 31.377
+        },
+        {
+          "w": "went",
+          "s": 31.377,
+          "e": 31.684
+        },
+        {
+          "w": "on",
+          "s": 31.684,
+          "e": 31.838
+        },
+        {
+          "w": "indefinite",
+          "s": 31.838,
+          "e": 32.607
+        },
+        {
+          "w": "hold.",
+          "s": 32.607,
+          "e": 32.992
+        },
+        {
+          "w": "The",
+          "s": 32.992,
+          "e": 33.223
+        },
+        {
+          "w": "whole",
+          "s": 33.223,
+          "e": 33.607
+        },
+        {
+          "w": "Skylab",
+          "s": 33.607,
+          "e": 34.069
+        },
+        {
+          "w": "program",
+          "s": 34.069,
+          "e": 34.607
+        },
+        {
+          "w": "was",
+          "s": 34.607,
+          "e": 34.838
+        },
+        {
+          "w": "at",
+          "s": 34.838,
+          "e": 34.992
+        },
+        {
+          "w": "stake.",
+          "s": 34.992,
+          "e": 35.453
+        }
+      ]
+    },
+    {
+      "text": "Engineers built and tested emergency sunshades, and picked a folding parasol.",
+      "start": 35.673,
+      "end": 40.801,
+      "words": [
+        {
+          "w": "Engineers",
+          "s": 35.673,
+          "e": 36.352
+        },
+        {
+          "w": "built",
+          "s": 36.352,
+          "e": 36.729
+        },
+        {
+          "w": "and",
+          "s": 36.729,
+          "e": 36.955
+        },
+        {
+          "w": "tested",
+          "s": 36.955,
+          "e": 37.408
+        },
+        {
+          "w": "emergency",
+          "s": 37.408,
+          "e": 38.086
+        },
+        {
+          "w": "sunshades,",
+          "s": 38.086,
+          "e": 38.841
+        },
+        {
+          "w": "and",
+          "s": 38.841,
+          "e": 39.067
+        },
+        {
+          "w": "picked",
+          "s": 39.067,
+          "e": 39.519
+        },
+        {
+          "w": "a",
+          "s": 39.519,
+          "e": 39.67
+        },
+        {
+          "w": "folding",
+          "s": 39.67,
+          "e": 40.198
+        },
+        {
+          "w": "parasol.",
+          "s": 40.198,
+          "e": 40.801
+        }
+      ]
+    },
+    {
+      "text": "Eleven days after Skylab, Pete Conrad's crew flew up and circled it. Where the shield should be was bare gold.",
+      "start": 41.021,
+      "end": 48.148,
+      "words": [
+        {
+          "w": "Eleven",
+          "s": 41.021,
+          "e": 41.491
+        },
+        {
+          "w": "days",
+          "s": 41.491,
+          "e": 41.804
+        },
+        {
+          "w": "after",
+          "s": 41.804,
+          "e": 42.196
+        },
+        {
+          "w": "Skylab,",
+          "s": 42.196,
+          "e": 42.744
+        },
+        {
+          "w": "Pete",
+          "s": 42.744,
+          "e": 43.058
+        },
+        {
+          "w": "Conrad's",
+          "s": 43.058,
+          "e": 43.684
+        },
+        {
+          "w": "crew",
+          "s": 43.684,
+          "e": 43.997
+        },
+        {
+          "w": "flew",
+          "s": 43.997,
+          "e": 44.311
+        },
+        {
+          "w": "up",
+          "s": 44.311,
+          "e": 44.467
+        },
+        {
+          "w": "and",
+          "s": 44.467,
+          "e": 44.702
+        },
+        {
+          "w": "circled",
+          "s": 44.702,
+          "e": 45.251
+        },
+        {
+          "w": "it.",
+          "s": 45.251,
+          "e": 45.486
+        },
+        {
+          "w": "Where",
+          "s": 45.486,
+          "e": 45.877
+        },
+        {
+          "w": "the",
+          "s": 45.877,
+          "e": 46.112
+        },
+        {
+          "w": "shield",
+          "s": 46.112,
+          "e": 46.582
+        },
+        {
+          "w": "should",
+          "s": 46.582,
+          "e": 47.052
+        },
+        {
+          "w": "be",
+          "s": 47.052,
+          "e": 47.209
+        },
+        {
+          "w": "was",
+          "s": 47.209,
+          "e": 47.444
+        },
+        {
+          "w": "bare",
+          "s": 47.444,
+          "e": 47.757
+        },
+        {
+          "w": "gold.",
+          "s": 47.757,
+          "e": 48.148
+        }
+      ]
+    },
+    {
+      "text": "From inside, they pushed the parasol out through a small science airlock. It took about four hours.",
+      "start": 48.368,
+      "end": 54.424,
+      "words": [
+        {
+          "w": "From",
+          "s": 48.368,
+          "e": 48.657
+        },
+        {
+          "w": "inside,",
+          "s": 48.657,
+          "e": 49.161
+        },
+        {
+          "w": "they",
+          "s": 49.161,
+          "e": 49.45
+        },
+        {
+          "w": "pushed",
+          "s": 49.45,
+          "e": 49.882
+        },
+        {
+          "w": "the",
+          "s": 49.882,
+          "e": 50.099
+        },
+        {
+          "w": "parasol",
+          "s": 50.099,
+          "e": 50.603
+        },
+        {
+          "w": "out",
+          "s": 50.603,
+          "e": 50.82
+        },
+        {
+          "w": "through",
+          "s": 50.82,
+          "e": 51.324
+        },
+        {
+          "w": "a",
+          "s": 51.324,
+          "e": 51.468
+        },
+        {
+          "w": "small",
+          "s": 51.468,
+          "e": 51.829
+        },
+        {
+          "w": "science",
+          "s": 51.829,
+          "e": 52.334
+        },
+        {
+          "w": "airlock.",
+          "s": 52.334,
+          "e": 52.91
+        },
+        {
+          "w": "It",
+          "s": 52.91,
+          "e": 53.054
+        },
+        {
+          "w": "took",
+          "s": 53.054,
+          "e": 53.343
+        },
+        {
+          "w": "about",
+          "s": 53.343,
+          "e": 53.703
+        },
+        {
+          "w": "four",
+          "s": 53.703,
+          "e": 53.992
+        },
+        {
+          "w": "hours.",
+          "s": 53.992,
+          "e": 54.424
+        }
+      ]
+    },
+    {
+      "text": "Under the parasol, the temperature inside Skylab settled in the mid seventies.",
+      "start": 54.644,
+      "end": 59.724,
+      "words": [
+        {
+          "w": "Under",
+          "s": 54.644,
+          "e": 55.023
+        },
+        {
+          "w": "the",
+          "s": 55.023,
+          "e": 55.251
+        },
+        {
+          "w": "parasol,",
+          "s": 55.251,
+          "e": 55.857
+        },
+        {
+          "w": "the",
+          "s": 55.857,
+          "e": 56.085
+        },
+        {
+          "w": "temperature",
+          "s": 56.085,
+          "e": 56.919
+        },
+        {
+          "w": "inside",
+          "s": 56.919,
+          "e": 57.373
+        },
+        {
+          "w": "Skylab",
+          "s": 57.373,
+          "e": 57.828
+        },
+        {
+          "w": "settled",
+          "s": 57.828,
+          "e": 58.359
+        },
+        {
+          "w": "in",
+          "s": 58.359,
+          "e": 58.511
+        },
+        {
+          "w": "the",
+          "s": 58.511,
+          "e": 58.738
+        },
+        {
+          "w": "mid",
+          "s": 58.738,
+          "e": 58.966
+        },
+        {
+          "w": "seventies.",
+          "s": 58.966,
+          "e": 59.724
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 59.93
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.009
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-06/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-06-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-06/ccf-20261124-06.mp4"
 }

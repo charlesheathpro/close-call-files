@@ -1,7 +1,1031 @@
 {
   "short_id": "ccf-20261124-18",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T17:20:58Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 458 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"078dd3cf461f352886620f48714cd02d\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T22:01:01Z",
+  "duration": 68.726,
+  "source_resolution": "854x480",
+  "timeline": [
+    {
+      "text": "He came down far off target, and it took forty five minutes to find him.",
+      "start": 0.05,
+      "end": 4.471,
+      "words": [
+        {
+          "w": "He",
+          "s": 0.05,
+          "e": 0.202
+        },
+        {
+          "w": "came",
+          "s": 0.202,
+          "e": 0.507
+        },
+        {
+          "w": "down",
+          "s": 0.507,
+          "e": 0.812
+        },
+        {
+          "w": "far",
+          "s": 0.812,
+          "e": 1.041
+        },
+        {
+          "w": "off",
+          "s": 1.041,
+          "e": 1.27
+        },
+        {
+          "w": "target,",
+          "s": 1.27,
+          "e": 1.803
+        },
+        {
+          "w": "and",
+          "s": 1.803,
+          "e": 2.032
+        },
+        {
+          "w": "it",
+          "s": 2.032,
+          "e": 2.185
+        },
+        {
+          "w": "took",
+          "s": 2.185,
+          "e": 2.489
+        },
+        {
+          "w": "forty",
+          "s": 2.489,
+          "e": 2.871
+        },
+        {
+          "w": "five",
+          "s": 2.871,
+          "e": 3.176
+        },
+        {
+          "w": "minutes",
+          "s": 3.176,
+          "e": 3.709
+        },
+        {
+          "w": "to",
+          "s": 3.709,
+          "e": 3.862
+        },
+        {
+          "w": "find",
+          "s": 3.862,
+          "e": 4.167
+        },
+        {
+          "w": "him.",
+          "s": 4.167,
+          "e": 4.471
+        }
+      ]
+    },
+    {
+      "text": "1962. Scott Carpenter rode Aurora 7 into orbit, the second American to circle the Earth.",
+      "start": 4.691,
+      "end": 12.428,
+      "words": [
+        {
+          "w": "1962.",
+          "s": 4.691,
+          "e": 5.207
+        },
+        {
+          "w": "Scott",
+          "s": 5.207,
+          "e": 5.723
+        },
+        {
+          "w": "Carpenter",
+          "s": 5.723,
+          "e": 6.651
+        },
+        {
+          "w": "rode",
+          "s": 6.651,
+          "e": 7.064
+        },
+        {
+          "w": "Aurora",
+          "s": 7.064,
+          "e": 7.683
+        },
+        {
+          "w": "7",
+          "s": 7.683,
+          "e": 7.889
+        },
+        {
+          "w": "into",
+          "s": 7.889,
+          "e": 8.302
+        },
+        {
+          "w": "orbit,",
+          "s": 8.302,
+          "e": 8.921
+        },
+        {
+          "w": "the",
+          "s": 8.921,
+          "e": 9.23
+        },
+        {
+          "w": "second",
+          "s": 9.23,
+          "e": 9.849
+        },
+        {
+          "w": "American",
+          "s": 9.849,
+          "e": 10.674
+        },
+        {
+          "w": "to",
+          "s": 10.674,
+          "e": 10.881
+        },
+        {
+          "w": "circle",
+          "s": 10.881,
+          "e": 11.499
+        },
+        {
+          "w": "the",
+          "s": 11.499,
+          "e": 11.809
+        },
+        {
+          "w": "Earth.",
+          "s": 11.809,
+          "e": 12.428
+        }
+      ]
+    },
+    {
+      "text": "Soon the horizon scanner, the sensor that keeps the capsule lined up with the planet, malfunctioned.",
+      "start": 12.648,
+      "end": 19.026,
+      "words": [
+        {
+          "w": "Soon",
+          "s": 12.648,
+          "e": 12.948
+        },
+        {
+          "w": "the",
+          "s": 12.948,
+          "e": 13.173
+        },
+        {
+          "w": "horizon",
+          "s": 13.173,
+          "e": 13.698
+        },
+        {
+          "w": "scanner,",
+          "s": 13.698,
+          "e": 14.299
+        },
+        {
+          "w": "the",
+          "s": 14.299,
+          "e": 14.524
+        },
+        {
+          "w": "sensor",
+          "s": 14.524,
+          "e": 14.974
+        },
+        {
+          "w": "that",
+          "s": 14.974,
+          "e": 15.274
+        },
+        {
+          "w": "keeps",
+          "s": 15.274,
+          "e": 15.649
+        },
+        {
+          "w": "the",
+          "s": 15.649,
+          "e": 15.874
+        },
+        {
+          "w": "capsule",
+          "s": 15.874,
+          "e": 16.399
+        },
+        {
+          "w": "lined",
+          "s": 16.399,
+          "e": 16.775
+        },
+        {
+          "w": "up",
+          "s": 16.775,
+          "e": 16.925
+        },
+        {
+          "w": "with",
+          "s": 16.925,
+          "e": 17.225
+        },
+        {
+          "w": "the",
+          "s": 17.225,
+          "e": 17.45
+        },
+        {
+          "w": "planet,",
+          "s": 17.45,
+          "e": 17.975
+        },
+        {
+          "w": "malfunctioned.",
+          "s": 17.975,
+          "e": 19.026
+        }
+      ]
+    },
+    {
+      "text": "His fuel for steering ran down faster than the ground expected.",
+      "start": 19.246,
+      "end": 23.227,
+      "words": [
+        {
+          "w": "His",
+          "s": 19.246,
+          "e": 19.471
+        },
+        {
+          "w": "fuel",
+          "s": 19.471,
+          "e": 19.771
+        },
+        {
+          "w": "for",
+          "s": 19.771,
+          "e": 19.997
+        },
+        {
+          "w": "steering",
+          "s": 19.997,
+          "e": 20.598
+        },
+        {
+          "w": "ran",
+          "s": 20.598,
+          "e": 20.823
+        },
+        {
+          "w": "down",
+          "s": 20.823,
+          "e": 21.124
+        },
+        {
+          "w": "faster",
+          "s": 21.124,
+          "e": 21.575
+        },
+        {
+          "w": "than",
+          "s": 21.575,
+          "e": 21.875
+        },
+        {
+          "w": "the",
+          "s": 21.875,
+          "e": 22.101
+        },
+        {
+          "w": "ground",
+          "s": 22.101,
+          "e": 22.551
+        },
+        {
+          "w": "expected.",
+          "s": 22.551,
+          "e": 23.227
+        }
+      ]
+    },
+    {
+      "text": "The cabin heated up, and sweat got into his eyes.",
+      "start": 23.447,
+      "end": 26.491,
+      "words": [
+        {
+          "w": "The",
+          "s": 23.447,
+          "e": 23.676
+        },
+        {
+          "w": "cabin",
+          "s": 23.676,
+          "e": 24.056
+        },
+        {
+          "w": "heated",
+          "s": 24.056,
+          "e": 24.513
+        },
+        {
+          "w": "up,",
+          "s": 24.513,
+          "e": 24.741
+        },
+        {
+          "w": "and",
+          "s": 24.741,
+          "e": 24.969
+        },
+        {
+          "w": "sweat",
+          "s": 24.969,
+          "e": 25.35
+        },
+        {
+          "w": "got",
+          "s": 25.35,
+          "e": 25.578
+        },
+        {
+          "w": "into",
+          "s": 25.578,
+          "e": 25.882
+        },
+        {
+          "w": "his",
+          "s": 25.882,
+          "e": 26.111
+        },
+        {
+          "w": "eyes.",
+          "s": 26.111,
+          "e": 26.491
+        }
+      ]
+    },
+    {
+      "text": "Then the timer for his retro rockets failed. He had to fire them by hand.",
+      "start": 26.711,
+      "end": 31.297,
+      "words": [
+        {
+          "w": "Then",
+          "s": 26.711,
+          "e": 27.022
+        },
+        {
+          "w": "the",
+          "s": 27.022,
+          "e": 27.255
+        },
+        {
+          "w": "timer",
+          "s": 27.255,
+          "e": 27.644
+        },
+        {
+          "w": "for",
+          "s": 27.644,
+          "e": 27.877
+        },
+        {
+          "w": "his",
+          "s": 27.877,
+          "e": 28.11
+        },
+        {
+          "w": "retro",
+          "s": 28.11,
+          "e": 28.499
+        },
+        {
+          "w": "rockets",
+          "s": 28.499,
+          "e": 29.043
+        },
+        {
+          "w": "failed.",
+          "s": 29.043,
+          "e": 29.587
+        },
+        {
+          "w": "He",
+          "s": 29.587,
+          "e": 29.743
+        },
+        {
+          "w": "had",
+          "s": 29.743,
+          "e": 29.976
+        },
+        {
+          "w": "to",
+          "s": 29.976,
+          "e": 30.131
+        },
+        {
+          "w": "fire",
+          "s": 30.131,
+          "e": 30.442
+        },
+        {
+          "w": "them",
+          "s": 30.442,
+          "e": 30.753
+        },
+        {
+          "w": "by",
+          "s": 30.753,
+          "e": 30.909
+        },
+        {
+          "w": "hand.",
+          "s": 30.909,
+          "e": 31.297
+        }
+      ]
+    },
+    {
+      "text": "At five miles per second, every three seconds of delay puts you fifteen miles further down range.",
+      "start": 31.517,
+      "end": 37.824,
+      "words": [
+        {
+          "w": "At",
+          "s": 31.517,
+          "e": 31.673
+        },
+        {
+          "w": "five",
+          "s": 31.673,
+          "e": 31.984
+        },
+        {
+          "w": "miles",
+          "s": 31.984,
+          "e": 32.374
+        },
+        {
+          "w": "per",
+          "s": 32.374,
+          "e": 32.607
+        },
+        {
+          "w": "second,",
+          "s": 32.607,
+          "e": 33.152
+        },
+        {
+          "w": "every",
+          "s": 33.152,
+          "e": 33.542
+        },
+        {
+          "w": "three",
+          "s": 33.542,
+          "e": 33.931
+        },
+        {
+          "w": "seconds",
+          "s": 33.931,
+          "e": 34.476
+        },
+        {
+          "w": "of",
+          "s": 34.476,
+          "e": 34.632
+        },
+        {
+          "w": "delay",
+          "s": 34.632,
+          "e": 35.021
+        },
+        {
+          "w": "puts",
+          "s": 35.021,
+          "e": 35.333
+        },
+        {
+          "w": "you",
+          "s": 35.333,
+          "e": 35.566
+        },
+        {
+          "w": "fifteen",
+          "s": 35.566,
+          "e": 36.111
+        },
+        {
+          "w": "miles",
+          "s": 36.111,
+          "e": 36.501
+        },
+        {
+          "w": "further",
+          "s": 36.501,
+          "e": 37.046
+        },
+        {
+          "w": "down",
+          "s": 37.046,
+          "e": 37.357
+        },
+        {
+          "w": "range.",
+          "s": 37.357,
+          "e": 37.824
+        }
+      ]
+    },
+    {
+      "text": "Coming back in, he spent the last of his fuel steering, and the capsule swung through almost a full circle.",
+      "start": 38.044,
+      "end": 44.764,
+      "words": [
+        {
+          "w": "Coming",
+          "s": 38.044,
+          "e": 38.497
+        },
+        {
+          "w": "back",
+          "s": 38.497,
+          "e": 38.799
+        },
+        {
+          "w": "in,",
+          "s": 38.799,
+          "e": 39.026
+        },
+        {
+          "w": "he",
+          "s": 39.026,
+          "e": 39.177
+        },
+        {
+          "w": "spent",
+          "s": 39.177,
+          "e": 39.554
+        },
+        {
+          "w": "the",
+          "s": 39.554,
+          "e": 39.781
+        },
+        {
+          "w": "last",
+          "s": 39.781,
+          "e": 40.083
+        },
+        {
+          "w": "of",
+          "s": 40.083,
+          "e": 40.234
+        },
+        {
+          "w": "his",
+          "s": 40.234,
+          "e": 40.461
+        },
+        {
+          "w": "fuel",
+          "s": 40.461,
+          "e": 40.763
+        },
+        {
+          "w": "steering,",
+          "s": 40.763,
+          "e": 41.442
+        },
+        {
+          "w": "and",
+          "s": 41.442,
+          "e": 41.669
+        },
+        {
+          "w": "the",
+          "s": 41.669,
+          "e": 41.895
+        },
+        {
+          "w": "capsule",
+          "s": 41.895,
+          "e": 42.424
+        },
+        {
+          "w": "swung",
+          "s": 42.424,
+          "e": 42.801
+        },
+        {
+          "w": "through",
+          "s": 42.801,
+          "e": 43.33
+        },
+        {
+          "w": "almost",
+          "s": 43.33,
+          "e": 43.783
+        },
+        {
+          "w": "a",
+          "s": 43.783,
+          "e": 43.934
+        },
+        {
+          "w": "full",
+          "s": 43.934,
+          "e": 44.236
+        },
+        {
+          "w": "circle.",
+          "s": 44.236,
+          "e": 44.764
+        }
+      ]
+    },
+    {
+      "text": "He popped the drogue chute early, at twenty six thousand feet, and the swinging came under control.",
+      "start": 44.984,
+      "end": 51.063,
+      "words": [
+        {
+          "w": "He",
+          "s": 44.984,
+          "e": 45.131
+        },
+        {
+          "w": "popped",
+          "s": 45.131,
+          "e": 45.57
+        },
+        {
+          "w": "the",
+          "s": 45.57,
+          "e": 45.79
+        },
+        {
+          "w": "drogue",
+          "s": 45.79,
+          "e": 46.23
+        },
+        {
+          "w": "chute",
+          "s": 46.23,
+          "e": 46.596
+        },
+        {
+          "w": "early,",
+          "s": 46.596,
+          "e": 47.035
+        },
+        {
+          "w": "at",
+          "s": 47.035,
+          "e": 47.182
+        },
+        {
+          "w": "twenty",
+          "s": 47.182,
+          "e": 47.621
+        },
+        {
+          "w": "six",
+          "s": 47.621,
+          "e": 47.841
+        },
+        {
+          "w": "thousand",
+          "s": 47.841,
+          "e": 48.427
+        },
+        {
+          "w": "feet,",
+          "s": 48.427,
+          "e": 48.793
+        },
+        {
+          "w": "and",
+          "s": 48.793,
+          "e": 49.013
+        },
+        {
+          "w": "the",
+          "s": 49.013,
+          "e": 49.232
+        },
+        {
+          "w": "swinging",
+          "s": 49.232,
+          "e": 49.818
+        },
+        {
+          "w": "came",
+          "s": 49.818,
+          "e": 50.111
+        },
+        {
+          "w": "under",
+          "s": 50.111,
+          "e": 50.477
+        },
+        {
+          "w": "control.",
+          "s": 50.477,
+          "e": 51.063
+        }
+      ]
+    },
+    {
+      "text": "Gus Grissom radioed that he had overshot, and recovery teams were on their way.",
+      "start": 51.283,
+      "end": 56.323,
+      "words": [
+        {
+          "w": "Gus",
+          "s": 51.283,
+          "e": 51.512
+        },
+        {
+          "w": "Grissom",
+          "s": 51.512,
+          "e": 52.047
+        },
+        {
+          "w": "radioed",
+          "s": 52.047,
+          "e": 52.581
+        },
+        {
+          "w": "that",
+          "s": 52.581,
+          "e": 52.887
+        },
+        {
+          "w": "he",
+          "s": 52.887,
+          "e": 53.039
+        },
+        {
+          "w": "had",
+          "s": 53.039,
+          "e": 53.269
+        },
+        {
+          "w": "overshot,",
+          "s": 53.269,
+          "e": 53.956
+        },
+        {
+          "w": "and",
+          "s": 53.956,
+          "e": 54.185
+        },
+        {
+          "w": "recovery",
+          "s": 54.185,
+          "e": 54.796
+        },
+        {
+          "w": "teams",
+          "s": 54.796,
+          "e": 55.177
+        },
+        {
+          "w": "were",
+          "s": 55.177,
+          "e": 55.483
+        },
+        {
+          "w": "on",
+          "s": 55.483,
+          "e": 55.636
+        },
+        {
+          "w": "their",
+          "s": 55.636,
+          "e": 56.017
+        },
+        {
+          "w": "way.",
+          "s": 56.017,
+          "e": 56.323
+        }
+      ]
+    },
+    {
+      "text": "About forty five minutes after splashdown, planes from the carrier Intrepid spotted him.",
+      "start": 56.543,
+      "end": 61.944,
+      "words": [
+        {
+          "w": "About",
+          "s": 56.543,
+          "e": 56.898
+        },
+        {
+          "w": "forty",
+          "s": 56.898,
+          "e": 57.254
+        },
+        {
+          "w": "five",
+          "s": 57.254,
+          "e": 57.538
+        },
+        {
+          "w": "minutes",
+          "s": 57.538,
+          "e": 58.035
+        },
+        {
+          "w": "after",
+          "s": 58.035,
+          "e": 58.391
+        },
+        {
+          "w": "splashdown,",
+          "s": 58.391,
+          "e": 59.173
+        },
+        {
+          "w": "planes",
+          "s": 59.173,
+          "e": 59.599
+        },
+        {
+          "w": "from",
+          "s": 59.599,
+          "e": 59.883
+        },
+        {
+          "w": "the",
+          "s": 59.883,
+          "e": 60.097
+        },
+        {
+          "w": "carrier",
+          "s": 60.097,
+          "e": 60.594
+        },
+        {
+          "w": "Intrepid",
+          "s": 60.594,
+          "e": 61.163
+        },
+        {
+          "w": "spotted",
+          "s": 61.163,
+          "e": 61.66
+        },
+        {
+          "w": "him.",
+          "s": 61.66,
+          "e": 61.944
+        }
+      ]
+    },
+    {
+      "text": "Rescue swimmers jumped in to secure the capsule, and Scott Carpenter arrived safely aboard Intrepid.",
+      "start": 62.164,
+      "end": 68.526,
+      "words": [
+        {
+          "w": "Rescue",
+          "s": 62.164,
+          "e": 62.608
+        },
+        {
+          "w": "swimmers",
+          "s": 62.608,
+          "e": 63.2
+        },
+        {
+          "w": "jumped",
+          "s": 63.2,
+          "e": 63.644
+        },
+        {
+          "w": "in",
+          "s": 63.644,
+          "e": 63.792
+        },
+        {
+          "w": "to",
+          "s": 63.792,
+          "e": 63.94
+        },
+        {
+          "w": "secure",
+          "s": 63.94,
+          "e": 64.383
+        },
+        {
+          "w": "the",
+          "s": 64.383,
+          "e": 64.605
+        },
+        {
+          "w": "capsule,",
+          "s": 64.605,
+          "e": 65.197
+        },
+        {
+          "w": "and",
+          "s": 65.197,
+          "e": 65.419
+        },
+        {
+          "w": "Scott",
+          "s": 65.419,
+          "e": 65.789
+        },
+        {
+          "w": "Carpenter",
+          "s": 65.789,
+          "e": 66.455
+        },
+        {
+          "w": "arrived",
+          "s": 66.455,
+          "e": 66.972
+        },
+        {
+          "w": "safely",
+          "s": 66.972,
+          "e": 67.416
+        },
+        {
+          "w": "aboard",
+          "s": 67.416,
+          "e": 67.86
+        },
+        {
+          "w": "Intrepid.",
+          "s": 67.86,
+          "e": 68.526
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 68.73
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.007
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-18/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-18-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-18/ccf-20261124-18.mp4"
 }

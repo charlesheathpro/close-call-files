@@ -1,7 +1,867 @@
 {
   "short_id": "ccf-20261124-11",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T15:24:46Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 385 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"398acf8c4d228fc99c08cc73be287097\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T22:22:36Z",
+  "duration": 58.47,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Their lunar module kept signaling abort, and the Moon landing was coming up.",
+      "start": 0.05,
+      "end": 4.606,
+      "words": [
+        {
+          "w": "Their",
+          "s": 0.05,
+          "e": 0.406
+        },
+        {
+          "w": "lunar",
+          "s": 0.406,
+          "e": 0.762
+        },
+        {
+          "w": "module",
+          "s": 0.762,
+          "e": 1.189
+        },
+        {
+          "w": "kept",
+          "s": 1.189,
+          "e": 1.474
+        },
+        {
+          "w": "signaling",
+          "s": 1.474,
+          "e": 2.114
+        },
+        {
+          "w": "abort,",
+          "s": 2.114,
+          "e": 2.542
+        },
+        {
+          "w": "and",
+          "s": 2.542,
+          "e": 2.755
+        },
+        {
+          "w": "the",
+          "s": 2.755,
+          "e": 2.969
+        },
+        {
+          "w": "Moon",
+          "s": 2.969,
+          "e": 3.253
+        },
+        {
+          "w": "landing",
+          "s": 3.253,
+          "e": 3.752
+        },
+        {
+          "w": "was",
+          "s": 3.752,
+          "e": 3.965
+        },
+        {
+          "w": "coming",
+          "s": 3.965,
+          "e": 4.393
+        },
+        {
+          "w": "up.",
+          "s": 4.393,
+          "e": 4.606
+        }
+      ]
+    },
+    {
+      "text": "February 1971. Alan Shepard and Edgar Mitchell had just undocked Apollo 14's lander, Antares.",
+      "start": 4.826,
+      "end": 13.378,
+      "words": [
+        {
+          "w": "February",
+          "s": 4.826,
+          "e": 5.681
+        },
+        {
+          "w": "1971.",
+          "s": 5.681,
+          "e": 6.216
+        },
+        {
+          "w": "Alan",
+          "s": 6.216,
+          "e": 6.643
+        },
+        {
+          "w": "Shepard",
+          "s": 6.643,
+          "e": 7.392
+        },
+        {
+          "w": "and",
+          "s": 7.392,
+          "e": 7.712
+        },
+        {
+          "w": "Edgar",
+          "s": 7.712,
+          "e": 8.247
+        },
+        {
+          "w": "Mitchell",
+          "s": 8.247,
+          "e": 9.102
+        },
+        {
+          "w": "had",
+          "s": 9.102,
+          "e": 9.423
+        },
+        {
+          "w": "just",
+          "s": 9.423,
+          "e": 9.851
+        },
+        {
+          "w": "undocked",
+          "s": 9.851,
+          "e": 10.706
+        },
+        {
+          "w": "Apollo",
+          "s": 10.706,
+          "e": 11.347
+        },
+        {
+          "w": "14's",
+          "s": 11.347,
+          "e": 11.775
+        },
+        {
+          "w": "lander,",
+          "s": 11.775,
+          "e": 12.523
+        },
+        {
+          "w": "Antares.",
+          "s": 12.523,
+          "e": 13.378
+        }
+      ]
+    },
+    {
+      "text": "If that abort signal came during the landing burn, Antares would abort automatically, and the landing would be off.",
+      "start": 13.598,
+      "end": 20.697,
+      "words": [
+        {
+          "w": "If",
+          "s": 13.598,
+          "e": 13.745
+        },
+        {
+          "w": "that",
+          "s": 13.745,
+          "e": 14.037
+        },
+        {
+          "w": "abort",
+          "s": 14.037,
+          "e": 14.403
+        },
+        {
+          "w": "signal",
+          "s": 14.403,
+          "e": 14.843
+        },
+        {
+          "w": "came",
+          "s": 14.843,
+          "e": 15.135
+        },
+        {
+          "w": "during",
+          "s": 15.135,
+          "e": 15.574
+        },
+        {
+          "w": "the",
+          "s": 15.574,
+          "e": 15.794
+        },
+        {
+          "w": "landing",
+          "s": 15.794,
+          "e": 16.306
+        },
+        {
+          "w": "burn,",
+          "s": 16.306,
+          "e": 16.672
+        },
+        {
+          "w": "Antares",
+          "s": 16.672,
+          "e": 17.184
+        },
+        {
+          "w": "would",
+          "s": 17.184,
+          "e": 17.55
+        },
+        {
+          "w": "abort",
+          "s": 17.55,
+          "e": 17.916
+        },
+        {
+          "w": "automatically,",
+          "s": 17.916,
+          "e": 18.941
+        },
+        {
+          "w": "and",
+          "s": 18.941,
+          "e": 19.161
+        },
+        {
+          "w": "the",
+          "s": 19.161,
+          "e": 19.38
+        },
+        {
+          "w": "landing",
+          "s": 19.38,
+          "e": 19.892
+        },
+        {
+          "w": "would",
+          "s": 19.892,
+          "e": 20.258
+        },
+        {
+          "w": "be",
+          "s": 20.258,
+          "e": 20.405
+        },
+        {
+          "w": "off.",
+          "s": 20.405,
+          "e": 20.697
+        }
+      ]
+    },
+    {
+      "text": "Mission Control had two hours, the time of one lunar orbit, to find a solution.",
+      "start": 20.917,
+      "end": 26.305,
+      "words": [
+        {
+          "w": "Mission",
+          "s": 20.917,
+          "e": 21.489
+        },
+        {
+          "w": "Control",
+          "s": 21.489,
+          "e": 22.06
+        },
+        {
+          "w": "had",
+          "s": 22.06,
+          "e": 22.305
+        },
+        {
+          "w": "two",
+          "s": 22.305,
+          "e": 22.55
+        },
+        {
+          "w": "hours,",
+          "s": 22.55,
+          "e": 23.04
+        },
+        {
+          "w": "the",
+          "s": 23.04,
+          "e": 23.285
+        },
+        {
+          "w": "time",
+          "s": 23.285,
+          "e": 23.611
+        },
+        {
+          "w": "of",
+          "s": 23.611,
+          "e": 23.774
+        },
+        {
+          "w": "one",
+          "s": 23.774,
+          "e": 24.019
+        },
+        {
+          "w": "lunar",
+          "s": 24.019,
+          "e": 24.427
+        },
+        {
+          "w": "orbit,",
+          "s": 24.427,
+          "e": 24.917
+        },
+        {
+          "w": "to",
+          "s": 24.917,
+          "e": 25.081
+        },
+        {
+          "w": "find",
+          "s": 25.081,
+          "e": 25.407
+        },
+        {
+          "w": "a",
+          "s": 25.407,
+          "e": 25.57
+        },
+        {
+          "w": "solution.",
+          "s": 25.57,
+          "e": 26.305
+        }
+      ]
+    },
+    {
+      "text": "Flight controller Dick Thorson traced it to a loose particle in the abort button.",
+      "start": 26.525,
+      "end": 31.391,
+      "words": [
+        {
+          "w": "Flight",
+          "s": 26.525,
+          "e": 26.948
+        },
+        {
+          "w": "controller",
+          "s": 26.948,
+          "e": 27.653
+        },
+        {
+          "w": "Dick",
+          "s": 27.653,
+          "e": 27.935
+        },
+        {
+          "w": "Thorson",
+          "s": 27.935,
+          "e": 28.429
+        },
+        {
+          "w": "traced",
+          "s": 28.429,
+          "e": 28.852
+        },
+        {
+          "w": "it",
+          "s": 28.852,
+          "e": 28.993
+        },
+        {
+          "w": "to",
+          "s": 28.993,
+          "e": 29.134
+        },
+        {
+          "w": "a",
+          "s": 29.134,
+          "e": 29.275
+        },
+        {
+          "w": "loose",
+          "s": 29.275,
+          "e": 29.628
+        },
+        {
+          "w": "particle",
+          "s": 29.628,
+          "e": 30.192
+        },
+        {
+          "w": "in",
+          "s": 30.192,
+          "e": 30.333
+        },
+        {
+          "w": "the",
+          "s": 30.333,
+          "e": 30.544
+        },
+        {
+          "w": "abort",
+          "s": 30.544,
+          "e": 30.897
+        },
+        {
+          "w": "button.",
+          "s": 30.897,
+          "e": 31.391
+        }
+      ]
+    },
+    {
+      "text": "One loose speck in a switch can fake a signal.",
+      "start": 31.611,
+      "end": 34.196,
+      "words": [
+        {
+          "w": "One",
+          "s": 31.611,
+          "e": 31.81
+        },
+        {
+          "w": "loose",
+          "s": 31.81,
+          "e": 32.141
+        },
+        {
+          "w": "speck",
+          "s": 32.141,
+          "e": 32.473
+        },
+        {
+          "w": "in",
+          "s": 32.473,
+          "e": 32.605
+        },
+        {
+          "w": "a",
+          "s": 32.605,
+          "e": 32.738
+        },
+        {
+          "w": "switch",
+          "s": 32.738,
+          "e": 33.136
+        },
+        {
+          "w": "can",
+          "s": 33.136,
+          "e": 33.334
+        },
+        {
+          "w": "fake",
+          "s": 33.334,
+          "e": 33.6
+        },
+        {
+          "w": "a",
+          "s": 33.6,
+          "e": 33.732
+        },
+        {
+          "w": "signal.",
+          "s": 33.732,
+          "e": 34.196
+        }
+      ]
+    },
+    {
+      "text": "Working against time at MIT, a programmer reprogrammed the lander's computer to ignore the false signal.",
+      "start": 34.416,
+      "end": 41.369,
+      "words": [
+        {
+          "w": "Working",
+          "s": 34.416,
+          "e": 34.957
+        },
+        {
+          "w": "against",
+          "s": 34.957,
+          "e": 35.498
+        },
+        {
+          "w": "time",
+          "s": 35.498,
+          "e": 35.807
+        },
+        {
+          "w": "at",
+          "s": 35.807,
+          "e": 35.961
+        },
+        {
+          "w": "MIT,",
+          "s": 35.961,
+          "e": 36.27
+        },
+        {
+          "w": "a",
+          "s": 36.27,
+          "e": 36.425
+        },
+        {
+          "w": "programmer",
+          "s": 36.425,
+          "e": 37.197
+        },
+        {
+          "w": "reprogrammed",
+          "s": 37.197,
+          "e": 38.124
+        },
+        {
+          "w": "the",
+          "s": 38.124,
+          "e": 38.356
+        },
+        {
+          "w": "lander's",
+          "s": 38.356,
+          "e": 38.974
+        },
+        {
+          "w": "computer",
+          "s": 38.974,
+          "e": 39.592
+        },
+        {
+          "w": "to",
+          "s": 39.592,
+          "e": 39.747
+        },
+        {
+          "w": "ignore",
+          "s": 39.747,
+          "e": 40.21
+        },
+        {
+          "w": "the",
+          "s": 40.21,
+          "e": 40.442
+        },
+        {
+          "w": "false",
+          "s": 40.442,
+          "e": 40.828
+        },
+        {
+          "w": "signal.",
+          "s": 40.828,
+          "e": 41.369
+        }
+      ]
+    },
+    {
+      "text": "The new program was checked in a simulator at Cape Kennedy, then sent up to the crew.",
+      "start": 41.589,
+      "end": 46.59,
+      "words": [
+        {
+          "w": "The",
+          "s": 41.589,
+          "e": 41.803
+        },
+        {
+          "w": "new",
+          "s": 41.803,
+          "e": 42.018
+        },
+        {
+          "w": "program",
+          "s": 42.018,
+          "e": 42.518
+        },
+        {
+          "w": "was",
+          "s": 42.518,
+          "e": 42.732
+        },
+        {
+          "w": "checked",
+          "s": 42.732,
+          "e": 43.232
+        },
+        {
+          "w": "in",
+          "s": 43.232,
+          "e": 43.375
+        },
+        {
+          "w": "a",
+          "s": 43.375,
+          "e": 43.518
+        },
+        {
+          "w": "simulator",
+          "s": 43.518,
+          "e": 44.161
+        },
+        {
+          "w": "at",
+          "s": 44.161,
+          "e": 44.304
+        },
+        {
+          "w": "Cape",
+          "s": 44.304,
+          "e": 44.59
+        },
+        {
+          "w": "Kennedy,",
+          "s": 44.59,
+          "e": 45.161
+        },
+        {
+          "w": "then",
+          "s": 45.161,
+          "e": 45.447
+        },
+        {
+          "w": "sent",
+          "s": 45.447,
+          "e": 45.733
+        },
+        {
+          "w": "up",
+          "s": 45.733,
+          "e": 45.876
+        },
+        {
+          "w": "to",
+          "s": 45.876,
+          "e": 46.019
+        },
+        {
+          "w": "the",
+          "s": 46.019,
+          "e": 46.233
+        },
+        {
+          "w": "crew.",
+          "s": 46.233,
+          "e": 46.59
+        }
+      ]
+    },
+    {
+      "text": "Less than ten miles above the surface, they swept across the landing site.",
+      "start": 46.81,
+      "end": 51.195,
+      "words": [
+        {
+          "w": "Less",
+          "s": 46.81,
+          "e": 47.093
+        },
+        {
+          "w": "than",
+          "s": 47.093,
+          "e": 47.376
+        },
+        {
+          "w": "ten",
+          "s": 47.376,
+          "e": 47.588
+        },
+        {
+          "w": "miles",
+          "s": 47.588,
+          "e": 47.942
+        },
+        {
+          "w": "above",
+          "s": 47.942,
+          "e": 48.296
+        },
+        {
+          "w": "the",
+          "s": 48.296,
+          "e": 48.508
+        },
+        {
+          "w": "surface,",
+          "s": 48.508,
+          "e": 49.073
+        },
+        {
+          "w": "they",
+          "s": 49.073,
+          "e": 49.356
+        },
+        {
+          "w": "swept",
+          "s": 49.356,
+          "e": 49.71
+        },
+        {
+          "w": "across",
+          "s": 49.71,
+          "e": 50.134
+        },
+        {
+          "w": "the",
+          "s": 50.134,
+          "e": 50.346
+        },
+        {
+          "w": "landing",
+          "s": 50.346,
+          "e": 50.841
+        },
+        {
+          "w": "site.",
+          "s": 50.841,
+          "e": 51.195
+        }
+      ]
+    },
+    {
+      "text": "Antares landed at Fra Mauro, and Alan Shepard, America's first man in space, stepped onto the Moon.",
+      "start": 51.415,
+      "end": 58.27,
+      "words": [
+        {
+          "w": "Antares",
+          "s": 51.415,
+          "e": 51.993
+        },
+        {
+          "w": "landed",
+          "s": 51.993,
+          "e": 52.489
+        },
+        {
+          "w": "at",
+          "s": 52.489,
+          "e": 52.654
+        },
+        {
+          "w": "Fra",
+          "s": 52.654,
+          "e": 52.902
+        },
+        {
+          "w": "Mauro,",
+          "s": 52.902,
+          "e": 53.397
+        },
+        {
+          "w": "and",
+          "s": 53.397,
+          "e": 53.645
+        },
+        {
+          "w": "Alan",
+          "s": 53.645,
+          "e": 53.975
+        },
+        {
+          "w": "Shepard,",
+          "s": 53.975,
+          "e": 54.636
+        },
+        {
+          "w": "America's",
+          "s": 54.636,
+          "e": 55.379
+        },
+        {
+          "w": "first",
+          "s": 55.379,
+          "e": 55.792
+        },
+        {
+          "w": "man",
+          "s": 55.792,
+          "e": 56.04
+        },
+        {
+          "w": "in",
+          "s": 56.04,
+          "e": 56.205
+        },
+        {
+          "w": "space,",
+          "s": 56.205,
+          "e": 56.701
+        },
+        {
+          "w": "stepped",
+          "s": 56.701,
+          "e": 57.279
+        },
+        {
+          "w": "onto",
+          "s": 57.279,
+          "e": 57.609
+        },
+        {
+          "w": "the",
+          "s": 57.609,
+          "e": 57.857
+        },
+        {
+          "w": "Moon.",
+          "s": 57.857,
+          "e": 58.27
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 58.47
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.003
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-11/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-11-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-11/ccf-20261124-11.mp4"
 }

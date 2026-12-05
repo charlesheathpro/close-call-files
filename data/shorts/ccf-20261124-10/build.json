@@ -1,7 +1,882 @@
 {
   "short_id": "ccf-20261124-10",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T14:57:44Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 394 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"5c3095e59da2e51fcac13d614e17641a\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T22:25:22Z",
+  "duration": 58.674,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Their steering thrusters were failing, and NASA started getting a rescue ready.",
+      "start": 0.05,
+      "end": 4.669,
+      "words": [
+        {
+          "w": "Their",
+          "s": 0.05,
+          "e": 0.385
+        },
+        {
+          "w": "steering",
+          "s": 0.385,
+          "e": 0.92
+        },
+        {
+          "w": "thrusters",
+          "s": 0.92,
+          "e": 1.523
+        },
+        {
+          "w": "were",
+          "s": 1.523,
+          "e": 1.79
+        },
+        {
+          "w": "failing,",
+          "s": 1.79,
+          "e": 2.326
+        },
+        {
+          "w": "and",
+          "s": 2.326,
+          "e": 2.527
+        },
+        {
+          "w": "NASA",
+          "s": 2.527,
+          "e": 2.795
+        },
+        {
+          "w": "started",
+          "s": 2.795,
+          "e": 3.263
+        },
+        {
+          "w": "getting",
+          "s": 3.263,
+          "e": 3.732
+        },
+        {
+          "w": "a",
+          "s": 3.732,
+          "e": 3.866
+        },
+        {
+          "w": "rescue",
+          "s": 3.866,
+          "e": 4.267
+        },
+        {
+          "w": "ready.",
+          "s": 4.267,
+          "e": 4.669
+        }
+      ]
+    },
+    {
+      "text": "July 1973. Alan Bean, Owen Garriott and Jack Lousma launched for the longest spaceflight yet.",
+      "start": 4.889,
+      "end": 12.69,
+      "words": [
+        {
+          "w": "July",
+          "s": 4.889,
+          "e": 5.284
+        },
+        {
+          "w": "1973.",
+          "s": 5.284,
+          "e": 5.778
+        },
+        {
+          "w": "Alan",
+          "s": 5.778,
+          "e": 6.173
+        },
+        {
+          "w": "Bean,",
+          "s": 6.173,
+          "e": 6.666
+        },
+        {
+          "w": "Owen",
+          "s": 6.666,
+          "e": 7.061
+        },
+        {
+          "w": "Garriott",
+          "s": 7.061,
+          "e": 7.851
+        },
+        {
+          "w": "and",
+          "s": 7.851,
+          "e": 8.148
+        },
+        {
+          "w": "Jack",
+          "s": 8.148,
+          "e": 8.543
+        },
+        {
+          "w": "Lousma",
+          "s": 8.543,
+          "e": 9.135
+        },
+        {
+          "w": "launched",
+          "s": 9.135,
+          "e": 9.925
+        },
+        {
+          "w": "for",
+          "s": 9.925,
+          "e": 10.222
+        },
+        {
+          "w": "the",
+          "s": 10.222,
+          "e": 10.518
+        },
+        {
+          "w": "longest",
+          "s": 10.518,
+          "e": 11.209
+        },
+        {
+          "w": "spaceflight",
+          "s": 11.209,
+          "e": 12.295
+        },
+        {
+          "w": "yet.",
+          "s": 12.295,
+          "e": 12.69
+        }
+      ]
+    },
+    {
+      "text": "Almost eight hours after liftoff, they caught up with the Skylab space station and docked.",
+      "start": 12.91,
+      "end": 18.292,
+      "words": [
+        {
+          "w": "Almost",
+          "s": 12.91,
+          "e": 13.335
+        },
+        {
+          "w": "eight",
+          "s": 13.335,
+          "e": 13.689
+        },
+        {
+          "w": "hours",
+          "s": 13.689,
+          "e": 14.043
+        },
+        {
+          "w": "after",
+          "s": 14.043,
+          "e": 14.397
+        },
+        {
+          "w": "liftoff,",
+          "s": 14.397,
+          "e": 14.964
+        },
+        {
+          "w": "they",
+          "s": 14.964,
+          "e": 15.247
+        },
+        {
+          "w": "caught",
+          "s": 15.247,
+          "e": 15.672
+        },
+        {
+          "w": "up",
+          "s": 15.672,
+          "e": 15.813
+        },
+        {
+          "w": "with",
+          "s": 15.813,
+          "e": 16.097
+        },
+        {
+          "w": "the",
+          "s": 16.097,
+          "e": 16.309
+        },
+        {
+          "w": "Skylab",
+          "s": 16.309,
+          "e": 16.734
+        },
+        {
+          "w": "space",
+          "s": 16.734,
+          "e": 17.088
+        },
+        {
+          "w": "station",
+          "s": 17.088,
+          "e": 17.583
+        },
+        {
+          "w": "and",
+          "s": 17.583,
+          "e": 17.796
+        },
+        {
+          "w": "docked.",
+          "s": 17.796,
+          "e": 18.292
+        }
+      ]
+    },
+    {
+      "text": "But an oxidizer leak had shown up in one of the thruster quads on their Apollo command module.",
+      "start": 18.512,
+      "end": 24.367,
+      "words": [
+        {
+          "w": "But",
+          "s": 18.512,
+          "e": 18.74
+        },
+        {
+          "w": "an",
+          "s": 18.74,
+          "e": 18.892
+        },
+        {
+          "w": "oxidizer",
+          "s": 18.892,
+          "e": 19.5
+        },
+        {
+          "w": "leak",
+          "s": 19.5,
+          "e": 19.804
+        },
+        {
+          "w": "had",
+          "s": 19.804,
+          "e": 20.033
+        },
+        {
+          "w": "shown",
+          "s": 20.033,
+          "e": 20.413
+        },
+        {
+          "w": "up",
+          "s": 20.413,
+          "e": 20.565
+        },
+        {
+          "w": "in",
+          "s": 20.565,
+          "e": 20.717
+        },
+        {
+          "w": "one",
+          "s": 20.717,
+          "e": 20.945
+        },
+        {
+          "w": "of",
+          "s": 20.945,
+          "e": 21.097
+        },
+        {
+          "w": "the",
+          "s": 21.097,
+          "e": 21.325
+        },
+        {
+          "w": "thruster",
+          "s": 21.325,
+          "e": 21.934
+        },
+        {
+          "w": "quads",
+          "s": 21.934,
+          "e": 22.314
+        },
+        {
+          "w": "on",
+          "s": 22.314,
+          "e": 22.466
+        },
+        {
+          "w": "their",
+          "s": 22.466,
+          "e": 22.846
+        },
+        {
+          "w": "Apollo",
+          "s": 22.846,
+          "e": 23.303
+        },
+        {
+          "w": "command",
+          "s": 23.303,
+          "e": 23.835
+        },
+        {
+          "w": "module.",
+          "s": 23.835,
+          "e": 24.367
+        }
+      ]
+    },
+    {
+      "text": "On mission day six, a second thruster quad indicated failure.",
+      "start": 24.587,
+      "end": 28.771,
+      "words": [
+        {
+          "w": "On",
+          "s": 24.587,
+          "e": 24.745
+        },
+        {
+          "w": "mission",
+          "s": 24.745,
+          "e": 25.298
+        },
+        {
+          "w": "day",
+          "s": 25.298,
+          "e": 25.535
+        },
+        {
+          "w": "six,",
+          "s": 25.535,
+          "e": 25.85
+        },
+        {
+          "w": "a",
+          "s": 25.85,
+          "e": 26.008
+        },
+        {
+          "w": "second",
+          "s": 26.008,
+          "e": 26.482
+        },
+        {
+          "w": "thruster",
+          "s": 26.482,
+          "e": 27.113
+        },
+        {
+          "w": "quad",
+          "s": 27.113,
+          "e": 27.429
+        },
+        {
+          "w": "indicated",
+          "s": 27.429,
+          "e": 28.139
+        },
+        {
+          "w": "failure.",
+          "s": 28.139,
+          "e": 28.771
+        }
+      ]
+    },
+    {
+      "text": "Those thrusters aim the capsule. Lose too many, and holding it steady for the fall home gets harder.",
+      "start": 28.991,
+      "end": 35.358,
+      "words": [
+        {
+          "w": "Those",
+          "s": 28.991,
+          "e": 29.374
+        },
+        {
+          "w": "thrusters",
+          "s": 29.374,
+          "e": 30.065
+        },
+        {
+          "w": "aim",
+          "s": 30.065,
+          "e": 30.295
+        },
+        {
+          "w": "the",
+          "s": 30.295,
+          "e": 30.525
+        },
+        {
+          "w": "capsule.",
+          "s": 30.525,
+          "e": 31.139
+        },
+        {
+          "w": "Lose",
+          "s": 31.139,
+          "e": 31.446
+        },
+        {
+          "w": "too",
+          "s": 31.446,
+          "e": 31.676
+        },
+        {
+          "w": "many,",
+          "s": 31.676,
+          "e": 32.059
+        },
+        {
+          "w": "and",
+          "s": 32.059,
+          "e": 32.29
+        },
+        {
+          "w": "holding",
+          "s": 32.29,
+          "e": 32.827
+        },
+        {
+          "w": "it",
+          "s": 32.827,
+          "e": 32.98
+        },
+        {
+          "w": "steady",
+          "s": 32.98,
+          "e": 33.44
+        },
+        {
+          "w": "for",
+          "s": 33.44,
+          "e": 33.67
+        },
+        {
+          "w": "the",
+          "s": 33.67,
+          "e": 33.901
+        },
+        {
+          "w": "fall",
+          "s": 33.901,
+          "e": 34.207
+        },
+        {
+          "w": "home",
+          "s": 34.207,
+          "e": 34.514
+        },
+        {
+          "w": "gets",
+          "s": 34.514,
+          "e": 34.821
+        },
+        {
+          "w": "harder.",
+          "s": 34.821,
+          "e": 35.358
+        }
+      ]
+    },
+    {
+      "text": "As a precaution, rescue plans were set in motion, and work on a rescue vehicle was sped up.",
+      "start": 35.578,
+      "end": 41.553,
+      "words": [
+        {
+          "w": "As",
+          "s": 35.578,
+          "e": 35.735
+        },
+        {
+          "w": "a",
+          "s": 35.735,
+          "e": 35.893
+        },
+        {
+          "w": "precaution,",
+          "s": 35.893,
+          "e": 36.757
+        },
+        {
+          "w": "rescue",
+          "s": 36.757,
+          "e": 37.229
+        },
+        {
+          "w": "plans",
+          "s": 37.229,
+          "e": 37.622
+        },
+        {
+          "w": "were",
+          "s": 37.622,
+          "e": 37.937
+        },
+        {
+          "w": "set",
+          "s": 37.937,
+          "e": 38.173
+        },
+        {
+          "w": "in",
+          "s": 38.173,
+          "e": 38.33
+        },
+        {
+          "w": "motion,",
+          "s": 38.33,
+          "e": 38.88
+        },
+        {
+          "w": "and",
+          "s": 38.88,
+          "e": 39.116
+        },
+        {
+          "w": "work",
+          "s": 39.116,
+          "e": 39.431
+        },
+        {
+          "w": "on",
+          "s": 39.431,
+          "e": 39.588
+        },
+        {
+          "w": "a",
+          "s": 39.588,
+          "e": 39.745
+        },
+        {
+          "w": "rescue",
+          "s": 39.745,
+          "e": 40.217
+        },
+        {
+          "w": "vehicle",
+          "s": 40.217,
+          "e": 40.767
+        },
+        {
+          "w": "was",
+          "s": 40.767,
+          "e": 41.003
+        },
+        {
+          "w": "sped",
+          "s": 41.003,
+          "e": 41.318
+        },
+        {
+          "w": "up.",
+          "s": 41.318,
+          "e": 41.553
+        }
+      ]
+    },
+    {
+      "text": "Analysis showed the capsule's backup control modes were more than adequate to come home.",
+      "start": 41.773,
+      "end": 47.157,
+      "words": [
+        {
+          "w": "Analysis",
+          "s": 41.773,
+          "e": 42.348
+        },
+        {
+          "w": "showed",
+          "s": 42.348,
+          "e": 42.778
+        },
+        {
+          "w": "the",
+          "s": 42.778,
+          "e": 42.994
+        },
+        {
+          "w": "capsule's",
+          "s": 42.994,
+          "e": 43.64
+        },
+        {
+          "w": "backup",
+          "s": 43.64,
+          "e": 44.07
+        },
+        {
+          "w": "control",
+          "s": 44.07,
+          "e": 44.573
+        },
+        {
+          "w": "modes",
+          "s": 44.573,
+          "e": 44.932
+        },
+        {
+          "w": "were",
+          "s": 44.932,
+          "e": 45.219
+        },
+        {
+          "w": "more",
+          "s": 45.219,
+          "e": 45.506
+        },
+        {
+          "w": "than",
+          "s": 45.506,
+          "e": 45.793
+        },
+        {
+          "w": "adequate",
+          "s": 45.793,
+          "e": 46.367
+        },
+        {
+          "w": "to",
+          "s": 46.367,
+          "e": 46.511
+        },
+        {
+          "w": "come",
+          "s": 46.511,
+          "e": 46.798
+        },
+        {
+          "w": "home.",
+          "s": 46.798,
+          "e": 47.157
+        }
+      ]
+    },
+    {
+      "text": "By mid September, it was clear the rescue would not be flown.",
+      "start": 47.377,
+      "end": 51.012,
+      "words": [
+        {
+          "w": "By",
+          "s": 47.377,
+          "e": 47.522
+        },
+        {
+          "w": "mid",
+          "s": 47.522,
+          "e": 47.74
+        },
+        {
+          "w": "September,",
+          "s": 47.74,
+          "e": 48.467
+        },
+        {
+          "w": "it",
+          "s": 48.467,
+          "e": 48.613
+        },
+        {
+          "w": "was",
+          "s": 48.613,
+          "e": 48.831
+        },
+        {
+          "w": "clear",
+          "s": 48.831,
+          "e": 49.195
+        },
+        {
+          "w": "the",
+          "s": 49.195,
+          "e": 49.413
+        },
+        {
+          "w": "rescue",
+          "s": 49.413,
+          "e": 49.849
+        },
+        {
+          "w": "would",
+          "s": 49.849,
+          "e": 50.213
+        },
+        {
+          "w": "not",
+          "s": 50.213,
+          "e": 50.431
+        },
+        {
+          "w": "be",
+          "s": 50.431,
+          "e": 50.576
+        },
+        {
+          "w": "flown.",
+          "s": 50.576,
+          "e": 51.012
+        }
+      ]
+    },
+    {
+      "text": "After two months in space, the crew splashed down off Southern California, and the rescue mission was never needed.",
+      "start": 51.232,
+      "end": 58.474,
+      "words": [
+        {
+          "w": "After",
+          "s": 51.232,
+          "e": 51.606
+        },
+        {
+          "w": "two",
+          "s": 51.606,
+          "e": 51.83
+        },
+        {
+          "w": "months",
+          "s": 51.83,
+          "e": 52.278
+        },
+        {
+          "w": "in",
+          "s": 52.278,
+          "e": 52.427
+        },
+        {
+          "w": "space,",
+          "s": 52.427,
+          "e": 52.875
+        },
+        {
+          "w": "the",
+          "s": 52.875,
+          "e": 53.099
+        },
+        {
+          "w": "crew",
+          "s": 53.099,
+          "e": 53.397
+        },
+        {
+          "w": "splashed",
+          "s": 53.397,
+          "e": 53.995
+        },
+        {
+          "w": "down",
+          "s": 53.995,
+          "e": 54.293
+        },
+        {
+          "w": "off",
+          "s": 54.293,
+          "e": 54.517
+        },
+        {
+          "w": "Southern",
+          "s": 54.517,
+          "e": 55.114
+        },
+        {
+          "w": "California,",
+          "s": 55.114,
+          "e": 55.936
+        },
+        {
+          "w": "and",
+          "s": 55.936,
+          "e": 56.16
+        },
+        {
+          "w": "the",
+          "s": 56.16,
+          "e": 56.384
+        },
+        {
+          "w": "rescue",
+          "s": 56.384,
+          "e": 56.832
+        },
+        {
+          "w": "mission",
+          "s": 56.832,
+          "e": 57.354
+        },
+        {
+          "w": "was",
+          "s": 57.354,
+          "e": 57.578
+        },
+        {
+          "w": "never",
+          "s": 57.578,
+          "e": 57.951
+        },
+        {
+          "w": "needed.",
+          "s": 57.951,
+          "e": 58.474
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 58.7
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.026
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-10/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-10-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-10/ccf-20261124-10.mp4"
 }

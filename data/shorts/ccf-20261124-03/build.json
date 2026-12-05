@@ -1,7 +1,616 @@
 {
   "short_id": "ccf-20261124-03",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T09:21:45Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 267 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"86f8ae9493c4526534088ad7956f9cfe\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T22:41:39Z",
+  "duration": 42.891,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "Right after launch, their new power system started failing. They were supposed to stay up for eight days.",
+      "start": 0.05,
+      "end": 6.499,
+      "words": [
+        {
+          "w": "Right",
+          "s": 0.05,
+          "e": 0.416
+        },
+        {
+          "w": "after",
+          "s": 0.416,
+          "e": 0.783
+        },
+        {
+          "w": "launch,",
+          "s": 0.783,
+          "e": 1.296
+        },
+        {
+          "w": "their",
+          "s": 1.296,
+          "e": 1.662
+        },
+        {
+          "w": "new",
+          "s": 1.662,
+          "e": 1.882
+        },
+        {
+          "w": "power",
+          "s": 1.882,
+          "e": 2.248
+        },
+        {
+          "w": "system",
+          "s": 2.248,
+          "e": 2.688
+        },
+        {
+          "w": "started",
+          "s": 2.688,
+          "e": 3.201
+        },
+        {
+          "w": "failing.",
+          "s": 3.201,
+          "e": 3.787
+        },
+        {
+          "w": "They",
+          "s": 3.787,
+          "e": 4.08
+        },
+        {
+          "w": "were",
+          "s": 4.08,
+          "e": 4.373
+        },
+        {
+          "w": "supposed",
+          "s": 4.373,
+          "e": 4.96
+        },
+        {
+          "w": "to",
+          "s": 4.96,
+          "e": 5.106
+        },
+        {
+          "w": "stay",
+          "s": 5.106,
+          "e": 5.399
+        },
+        {
+          "w": "up",
+          "s": 5.399,
+          "e": 5.546
+        },
+        {
+          "w": "for",
+          "s": 5.546,
+          "e": 5.766
+        },
+        {
+          "w": "eight",
+          "s": 5.766,
+          "e": 6.132
+        },
+        {
+          "w": "days.",
+          "s": 6.132,
+          "e": 6.499
+        }
+      ]
+    },
+    {
+      "text": "This was Gemini 5 in August 1965, the first real endurance test, with Gordon Cooper and Pete Conrad aboard.",
+      "start": 6.719,
+      "end": 16.317,
+      "words": [
+        {
+          "w": "This",
+          "s": 6.719,
+          "e": 7.145
+        },
+        {
+          "w": "was",
+          "s": 7.145,
+          "e": 7.465
+        },
+        {
+          "w": "Gemini",
+          "s": 7.465,
+          "e": 8.105
+        },
+        {
+          "w": "5",
+          "s": 8.105,
+          "e": 8.318
+        },
+        {
+          "w": "in",
+          "s": 8.318,
+          "e": 8.532
+        },
+        {
+          "w": "August",
+          "s": 8.532,
+          "e": 9.172
+        },
+        {
+          "w": "1965,",
+          "s": 9.172,
+          "e": 9.705
+        },
+        {
+          "w": "the",
+          "s": 9.705,
+          "e": 10.025
+        },
+        {
+          "w": "first",
+          "s": 10.025,
+          "e": 10.558
+        },
+        {
+          "w": "real",
+          "s": 10.558,
+          "e": 10.985
+        },
+        {
+          "w": "endurance",
+          "s": 10.985,
+          "e": 11.945
+        },
+        {
+          "w": "test,",
+          "s": 11.945,
+          "e": 12.478
+        },
+        {
+          "w": "with",
+          "s": 12.478,
+          "e": 12.904
+        },
+        {
+          "w": "Gordon",
+          "s": 12.904,
+          "e": 13.544
+        },
+        {
+          "w": "Cooper",
+          "s": 13.544,
+          "e": 14.184
+        },
+        {
+          "w": "and",
+          "s": 14.184,
+          "e": 14.504
+        },
+        {
+          "w": "Pete",
+          "s": 14.504,
+          "e": 14.931
+        },
+        {
+          "w": "Conrad",
+          "s": 14.931,
+          "e": 15.571
+        },
+        {
+          "w": "aboard.",
+          "s": 15.571,
+          "e": 16.317
+        }
+      ]
+    },
+    {
+      "text": "The new system was fuel cells, which make electricity by combining hydrogen and oxygen.",
+      "start": 16.537,
+      "end": 22.741,
+      "words": [
+        {
+          "w": "The",
+          "s": 16.537,
+          "e": 16.789
+        },
+        {
+          "w": "new",
+          "s": 16.789,
+          "e": 17.04
+        },
+        {
+          "w": "system",
+          "s": 17.04,
+          "e": 17.543
+        },
+        {
+          "w": "was",
+          "s": 17.543,
+          "e": 17.795
+        },
+        {
+          "w": "fuel",
+          "s": 17.795,
+          "e": 18.13
+        },
+        {
+          "w": "cells,",
+          "s": 18.13,
+          "e": 18.633
+        },
+        {
+          "w": "which",
+          "s": 18.633,
+          "e": 19.052
+        },
+        {
+          "w": "make",
+          "s": 19.052,
+          "e": 19.388
+        },
+        {
+          "w": "electricity",
+          "s": 19.388,
+          "e": 20.31
+        },
+        {
+          "w": "by",
+          "s": 20.31,
+          "e": 20.477
+        },
+        {
+          "w": "combining",
+          "s": 20.477,
+          "e": 21.232
+        },
+        {
+          "w": "hydrogen",
+          "s": 21.232,
+          "e": 21.903
+        },
+        {
+          "w": "and",
+          "s": 21.903,
+          "e": 22.154
+        },
+        {
+          "w": "oxygen.",
+          "s": 22.154,
+          "e": 22.741
+        }
+      ]
+    },
+    {
+      "text": "Back home, the headlines read Ailing Gemini 5, and Fuel Troubles Cripple Gemini.",
+      "start": 22.961,
+      "end": 28.643,
+      "words": [
+        {
+          "w": "Back",
+          "s": 22.961,
+          "e": 23.295
+        },
+        {
+          "w": "home,",
+          "s": 23.295,
+          "e": 23.713
+        },
+        {
+          "w": "the",
+          "s": 23.713,
+          "e": 23.964
+        },
+        {
+          "w": "headlines",
+          "s": 23.964,
+          "e": 24.716
+        },
+        {
+          "w": "read",
+          "s": 24.716,
+          "e": 25.05
+        },
+        {
+          "w": "Ailing",
+          "s": 25.05,
+          "e": 25.551
+        },
+        {
+          "w": "Gemini",
+          "s": 25.551,
+          "e": 26.052
+        },
+        {
+          "w": "5,",
+          "s": 26.052,
+          "e": 26.22
+        },
+        {
+          "w": "and",
+          "s": 26.22,
+          "e": 26.47
+        },
+        {
+          "w": "Fuel",
+          "s": 26.47,
+          "e": 26.804
+        },
+        {
+          "w": "Troubles",
+          "s": 26.804,
+          "e": 27.473
+        },
+        {
+          "w": "Cripple",
+          "s": 27.473,
+          "e": 28.058
+        },
+        {
+          "w": "Gemini.",
+          "s": 28.058,
+          "e": 28.643
+        }
+      ]
+    },
+    {
+      "text": "Flight director Chris Kraft decided to keep going, one day at a time.",
+      "start": 28.863,
+      "end": 33.147,
+      "words": [
+        {
+          "w": "Flight",
+          "s": 28.863,
+          "e": 29.306
+        },
+        {
+          "w": "director",
+          "s": 29.306,
+          "e": 29.897
+        },
+        {
+          "w": "Chris",
+          "s": 29.897,
+          "e": 30.266
+        },
+        {
+          "w": "Kraft",
+          "s": 30.266,
+          "e": 30.635
+        },
+        {
+          "w": "decided",
+          "s": 30.635,
+          "e": 31.152
+        },
+        {
+          "w": "to",
+          "s": 31.152,
+          "e": 31.3
+        },
+        {
+          "w": "keep",
+          "s": 31.3,
+          "e": 31.596
+        },
+        {
+          "w": "going,",
+          "s": 31.596,
+          "e": 32.039
+        },
+        {
+          "w": "one",
+          "s": 32.039,
+          "e": 32.26
+        },
+        {
+          "w": "day",
+          "s": 32.26,
+          "e": 32.482
+        },
+        {
+          "w": "at",
+          "s": 32.482,
+          "e": 32.63
+        },
+        {
+          "w": "a",
+          "s": 32.63,
+          "e": 32.777
+        },
+        {
+          "w": "time.",
+          "s": 32.777,
+          "e": 33.147
+        }
+      ]
+    },
+    {
+      "text": "Recovery ships stood by around the world, in case it came down early.",
+      "start": 33.367,
+      "end": 37.652,
+      "words": [
+        {
+          "w": "Recovery",
+          "s": 33.367,
+          "e": 33.968
+        },
+        {
+          "w": "ships",
+          "s": 33.968,
+          "e": 34.344
+        },
+        {
+          "w": "stood",
+          "s": 34.344,
+          "e": 34.72
+        },
+        {
+          "w": "by",
+          "s": 34.72,
+          "e": 34.87
+        },
+        {
+          "w": "around",
+          "s": 34.87,
+          "e": 35.321
+        },
+        {
+          "w": "the",
+          "s": 35.321,
+          "e": 35.547
+        },
+        {
+          "w": "world,",
+          "s": 35.547,
+          "e": 35.998
+        },
+        {
+          "w": "in",
+          "s": 35.998,
+          "e": 36.148
+        },
+        {
+          "w": "case",
+          "s": 36.148,
+          "e": 36.449
+        },
+        {
+          "w": "it",
+          "s": 36.449,
+          "e": 36.6
+        },
+        {
+          "w": "came",
+          "s": 36.6,
+          "e": 36.9
+        },
+        {
+          "w": "down",
+          "s": 36.9,
+          "e": 37.201
+        },
+        {
+          "w": "early.",
+          "s": 37.201,
+          "e": 37.652
+        }
+      ]
+    },
+    {
+      "text": "Gemini 5 flew its full eight days and splashed down. Mission complete.",
+      "start": 37.872,
+      "end": 42.691,
+      "words": [
+        {
+          "w": "Gemini",
+          "s": 37.872,
+          "e": 38.354
+        },
+        {
+          "w": "5",
+          "s": 38.354,
+          "e": 38.515
+        },
+        {
+          "w": "flew",
+          "s": 38.515,
+          "e": 38.836
+        },
+        {
+          "w": "its",
+          "s": 38.836,
+          "e": 39.077
+        },
+        {
+          "w": "full",
+          "s": 39.077,
+          "e": 39.398
+        },
+        {
+          "w": "eight",
+          "s": 39.398,
+          "e": 39.8
+        },
+        {
+          "w": "days",
+          "s": 39.8,
+          "e": 40.121
+        },
+        {
+          "w": "and",
+          "s": 40.121,
+          "e": 40.362
+        },
+        {
+          "w": "splashed",
+          "s": 40.362,
+          "e": 41.004
+        },
+        {
+          "w": "down.",
+          "s": 41.004,
+          "e": 41.406
+        },
+        {
+          "w": "Mission",
+          "s": 41.406,
+          "e": 41.968
+        },
+        {
+          "w": "complete.",
+          "s": 41.968,
+          "e": 42.691
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 42.9
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.009
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-03/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-03-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-03/ccf-20261124-03.mp4"
 }

@@ -1,7 +1,954 @@
 {
   "short_id": "ccf-20261124-16",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T17:06:57Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 397 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"3a4eb283ba8c6bb177a03207906caa7d\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T22:06:06Z",
+  "duration": 57.425,
+  "source_resolution": "854x480",
+  "timeline": [
+    {
+      "text": "A space shuttle popped a wheelie on a desert runway.",
+      "start": 0.05,
+      "end": 2.94,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.176
+        },
+        {
+          "w": "space",
+          "s": 0.176,
+          "e": 0.49
+        },
+        {
+          "w": "shuttle",
+          "s": 0.49,
+          "e": 0.93
+        },
+        {
+          "w": "popped",
+          "s": 0.93,
+          "e": 1.307
+        },
+        {
+          "w": "a",
+          "s": 1.307,
+          "e": 1.432
+        },
+        {
+          "w": "wheelie",
+          "s": 1.432,
+          "e": 1.872
+        },
+        {
+          "w": "on",
+          "s": 1.872,
+          "e": 1.998
+        },
+        {
+          "w": "a",
+          "s": 1.998,
+          "e": 2.123
+        },
+        {
+          "w": "desert",
+          "s": 2.123,
+          "e": 2.5
+        },
+        {
+          "w": "runway.",
+          "s": 2.5,
+          "e": 2.94
+        }
+      ]
+    },
+    {
+      "text": "March 1982. Columbia launched on the third shuttle flight, with Jack Lousma and Gordon Fullerton.",
+      "start": 3.16,
+      "end": 10.665,
+      "words": [
+        {
+          "w": "March",
+          "s": 3.16,
+          "e": 3.612
+        },
+        {
+          "w": "1982.",
+          "s": 3.612,
+          "e": 4.064
+        },
+        {
+          "w": "Columbia",
+          "s": 4.064,
+          "e": 4.788
+        },
+        {
+          "w": "launched",
+          "s": 4.788,
+          "e": 5.511
+        },
+        {
+          "w": "on",
+          "s": 5.511,
+          "e": 5.692
+        },
+        {
+          "w": "the",
+          "s": 5.692,
+          "e": 5.963
+        },
+        {
+          "w": "third",
+          "s": 5.963,
+          "e": 6.415
+        },
+        {
+          "w": "shuttle",
+          "s": 6.415,
+          "e": 7.048
+        },
+        {
+          "w": "flight,",
+          "s": 7.048,
+          "e": 7.681
+        },
+        {
+          "w": "with",
+          "s": 7.681,
+          "e": 8.043
+        },
+        {
+          "w": "Jack",
+          "s": 8.043,
+          "e": 8.404
+        },
+        {
+          "w": "Lousma",
+          "s": 8.404,
+          "e": 8.947
+        },
+        {
+          "w": "and",
+          "s": 8.947,
+          "e": 9.218
+        },
+        {
+          "w": "Gordon",
+          "s": 9.218,
+          "e": 9.761
+        },
+        {
+          "w": "Fullerton.",
+          "s": 9.761,
+          "e": 10.665
+        }
+      ]
+    },
+    {
+      "text": "On day two they saw a problem. Tiles were missing in front of the windshield.",
+      "start": 10.885,
+      "end": 15.458,
+      "words": [
+        {
+          "w": "On",
+          "s": 10.885,
+          "e": 11.028
+        },
+        {
+          "w": "day",
+          "s": 11.028,
+          "e": 11.242
+        },
+        {
+          "w": "two",
+          "s": 11.242,
+          "e": 11.457
+        },
+        {
+          "w": "they",
+          "s": 11.457,
+          "e": 11.742
+        },
+        {
+          "w": "saw",
+          "s": 11.742,
+          "e": 11.957
+        },
+        {
+          "w": "a",
+          "s": 11.957,
+          "e": 12.1
+        },
+        {
+          "w": "problem.",
+          "s": 12.1,
+          "e": 12.671
+        },
+        {
+          "w": "Tiles",
+          "s": 12.671,
+          "e": 13.029
+        },
+        {
+          "w": "were",
+          "s": 13.029,
+          "e": 13.314
+        },
+        {
+          "w": "missing",
+          "s": 13.314,
+          "e": 13.815
+        },
+        {
+          "w": "in",
+          "s": 13.815,
+          "e": 13.958
+        },
+        {
+          "w": "front",
+          "s": 13.958,
+          "e": 14.315
+        },
+        {
+          "w": "of",
+          "s": 14.315,
+          "e": 14.458
+        },
+        {
+          "w": "the",
+          "s": 14.458,
+          "e": 14.672
+        },
+        {
+          "w": "windshield.",
+          "s": 14.672,
+          "e": 15.458
+        }
+      ]
+    },
+    {
+      "text": "Those tiles shield the shuttle from the heat of reentry, so every gap matters.",
+      "start": 15.678,
+      "end": 20.427,
+      "words": [
+        {
+          "w": "Those",
+          "s": 15.678,
+          "e": 16.043
+        },
+        {
+          "w": "tiles",
+          "s": 16.043,
+          "e": 16.409
+        },
+        {
+          "w": "shield",
+          "s": 16.409,
+          "e": 16.847
+        },
+        {
+          "w": "the",
+          "s": 16.847,
+          "e": 17.066
+        },
+        {
+          "w": "shuttle",
+          "s": 17.066,
+          "e": 17.578
+        },
+        {
+          "w": "from",
+          "s": 17.578,
+          "e": 17.87
+        },
+        {
+          "w": "the",
+          "s": 17.87,
+          "e": 18.089
+        },
+        {
+          "w": "heat",
+          "s": 18.089,
+          "e": 18.381
+        },
+        {
+          "w": "of",
+          "s": 18.381,
+          "e": 18.527
+        },
+        {
+          "w": "reentry,",
+          "s": 18.527,
+          "e": 19.112
+        },
+        {
+          "w": "so",
+          "s": 19.112,
+          "e": 19.258
+        },
+        {
+          "w": "every",
+          "s": 19.258,
+          "e": 19.623
+        },
+        {
+          "w": "gap",
+          "s": 19.623,
+          "e": 19.842
+        },
+        {
+          "w": "matters.",
+          "s": 19.842,
+          "e": 20.427
+        }
+      ]
+    },
+    {
+      "text": "They swung the robot arm around for a better look and found more missing.",
+      "start": 20.647,
+      "end": 24.824,
+      "words": [
+        {
+          "w": "They",
+          "s": 20.647,
+          "e": 20.921
+        },
+        {
+          "w": "swung",
+          "s": 20.921,
+          "e": 21.263
+        },
+        {
+          "w": "the",
+          "s": 21.263,
+          "e": 21.468
+        },
+        {
+          "w": "robot",
+          "s": 21.468,
+          "e": 21.811
+        },
+        {
+          "w": "arm",
+          "s": 21.811,
+          "e": 22.016
+        },
+        {
+          "w": "around",
+          "s": 22.016,
+          "e": 22.427
+        },
+        {
+          "w": "for",
+          "s": 22.427,
+          "e": 22.633
+        },
+        {
+          "w": "a",
+          "s": 22.633,
+          "e": 22.77
+        },
+        {
+          "w": "better",
+          "s": 22.77,
+          "e": 23.18
+        },
+        {
+          "w": "look",
+          "s": 23.18,
+          "e": 23.454
+        },
+        {
+          "w": "and",
+          "s": 23.454,
+          "e": 23.66
+        },
+        {
+          "w": "found",
+          "s": 23.66,
+          "e": 24.002
+        },
+        {
+          "w": "more",
+          "s": 24.002,
+          "e": 24.276
+        },
+        {
+          "w": "missing.",
+          "s": 24.276,
+          "e": 24.824
+        }
+      ]
+    },
+    {
+      "text": "When it was time to come home, Mission Control waved them off for a day.",
+      "start": 25.044,
+      "end": 29.127,
+      "words": [
+        {
+          "w": "When",
+          "s": 25.044,
+          "e": 25.321
+        },
+        {
+          "w": "it",
+          "s": 25.321,
+          "e": 25.459
+        },
+        {
+          "w": "was",
+          "s": 25.459,
+          "e": 25.667
+        },
+        {
+          "w": "time",
+          "s": 25.667,
+          "e": 25.944
+        },
+        {
+          "w": "to",
+          "s": 25.944,
+          "e": 26.082
+        },
+        {
+          "w": "come",
+          "s": 26.082,
+          "e": 26.359
+        },
+        {
+          "w": "home,",
+          "s": 26.359,
+          "e": 26.705
+        },
+        {
+          "w": "Mission",
+          "s": 26.705,
+          "e": 27.189
+        },
+        {
+          "w": "Control",
+          "s": 27.189,
+          "e": 27.674
+        },
+        {
+          "w": "waved",
+          "s": 27.674,
+          "e": 28.02
+        },
+        {
+          "w": "them",
+          "s": 28.02,
+          "e": 28.297
+        },
+        {
+          "w": "off",
+          "s": 28.297,
+          "e": 28.505
+        },
+        {
+          "w": "for",
+          "s": 28.505,
+          "e": 28.712
+        },
+        {
+          "w": "a",
+          "s": 28.712,
+          "e": 28.851
+        },
+        {
+          "w": "day.",
+          "s": 28.851,
+          "e": 29.127
+        }
+      ]
+    },
+    {
+      "text": "Then Columbia fell from twenty five times the speed of sound to a stop in about half an hour.",
+      "start": 29.347,
+      "end": 35.125,
+      "words": [
+        {
+          "w": "Then",
+          "s": 29.347,
+          "e": 29.652
+        },
+        {
+          "w": "Columbia",
+          "s": 29.652,
+          "e": 30.26
+        },
+        {
+          "w": "fell",
+          "s": 30.26,
+          "e": 30.564
+        },
+        {
+          "w": "from",
+          "s": 30.564,
+          "e": 30.868
+        },
+        {
+          "w": "twenty",
+          "s": 30.868,
+          "e": 31.324
+        },
+        {
+          "w": "five",
+          "s": 31.324,
+          "e": 31.628
+        },
+        {
+          "w": "times",
+          "s": 31.628,
+          "e": 32.008
+        },
+        {
+          "w": "the",
+          "s": 32.008,
+          "e": 32.236
+        },
+        {
+          "w": "speed",
+          "s": 32.236,
+          "e": 32.616
+        },
+        {
+          "w": "of",
+          "s": 32.616,
+          "e": 32.768
+        },
+        {
+          "w": "sound",
+          "s": 32.768,
+          "e": 33.149
+        },
+        {
+          "w": "to",
+          "s": 33.149,
+          "e": 33.301
+        },
+        {
+          "w": "a",
+          "s": 33.301,
+          "e": 33.453
+        },
+        {
+          "w": "stop",
+          "s": 33.453,
+          "e": 33.757
+        },
+        {
+          "w": "in",
+          "s": 33.757,
+          "e": 33.909
+        },
+        {
+          "w": "about",
+          "s": 33.909,
+          "e": 34.289
+        },
+        {
+          "w": "half",
+          "s": 34.289,
+          "e": 34.593
+        },
+        {
+          "w": "an",
+          "s": 34.593,
+          "e": 34.745
+        },
+        {
+          "w": "hour.",
+          "s": 34.745,
+          "e": 35.125
+        }
+      ]
+    },
+    {
+      "text": "A strong westerly wind pushed them sideways. Crabbing into it hid the runway from view.",
+      "start": 35.345,
+      "end": 40.936,
+      "words": [
+        {
+          "w": "A",
+          "s": 35.345,
+          "e": 35.496
+        },
+        {
+          "w": "strong",
+          "s": 35.496,
+          "e": 35.949
+        },
+        {
+          "w": "westerly",
+          "s": 35.949,
+          "e": 36.554
+        },
+        {
+          "w": "wind",
+          "s": 36.554,
+          "e": 36.856
+        },
+        {
+          "w": "pushed",
+          "s": 36.856,
+          "e": 37.309
+        },
+        {
+          "w": "them",
+          "s": 37.309,
+          "e": 37.612
+        },
+        {
+          "w": "sideways.",
+          "s": 37.612,
+          "e": 38.291
+        },
+        {
+          "w": "Crabbing",
+          "s": 38.291,
+          "e": 38.896
+        },
+        {
+          "w": "into",
+          "s": 38.896,
+          "e": 39.198
+        },
+        {
+          "w": "it",
+          "s": 39.198,
+          "e": 39.349
+        },
+        {
+          "w": "hid",
+          "s": 39.349,
+          "e": 39.576
+        },
+        {
+          "w": "the",
+          "s": 39.576,
+          "e": 39.802
+        },
+        {
+          "w": "runway",
+          "s": 39.802,
+          "e": 40.256
+        },
+        {
+          "w": "from",
+          "s": 40.256,
+          "e": 40.558
+        },
+        {
+          "w": "view.",
+          "s": 40.558,
+          "e": 40.936
+        }
+      ]
+    },
+    {
+      "text": "They aimed for a rectangle marked on the white sand.",
+      "start": 41.156,
+      "end": 44.069,
+      "words": [
+        {
+          "w": "They",
+          "s": 41.156,
+          "e": 41.421
+        },
+        {
+          "w": "aimed",
+          "s": 41.421,
+          "e": 41.752
+        },
+        {
+          "w": "for",
+          "s": 41.752,
+          "e": 41.95
+        },
+        {
+          "w": "a",
+          "s": 41.95,
+          "e": 42.083
+        },
+        {
+          "w": "rectangle",
+          "s": 42.083,
+          "e": 42.678
+        },
+        {
+          "w": "marked",
+          "s": 42.678,
+          "e": 43.076
+        },
+        {
+          "w": "on",
+          "s": 43.076,
+          "e": 43.208
+        },
+        {
+          "w": "the",
+          "s": 43.208,
+          "e": 43.407
+        },
+        {
+          "w": "white",
+          "s": 43.407,
+          "e": 43.738
+        },
+        {
+          "w": "sand.",
+          "s": 43.738,
+          "e": 44.069
+        }
+      ]
+    },
+    {
+      "text": "The nose wheel came down too fast. Holding it up, the pilot over rotated, and the nose popped back into the air.",
+      "start": 44.289,
+      "end": 51.767,
+      "words": [
+        {
+          "w": "The",
+          "s": 44.289,
+          "e": 44.535
+        },
+        {
+          "w": "nose",
+          "s": 44.535,
+          "e": 44.864
+        },
+        {
+          "w": "wheel",
+          "s": 44.864,
+          "e": 45.275
+        },
+        {
+          "w": "came",
+          "s": 45.275,
+          "e": 45.604
+        },
+        {
+          "w": "down",
+          "s": 45.604,
+          "e": 45.932
+        },
+        {
+          "w": "too",
+          "s": 45.932,
+          "e": 46.179
+        },
+        {
+          "w": "fast.",
+          "s": 46.179,
+          "e": 46.59
+        },
+        {
+          "w": "Holding",
+          "s": 46.59,
+          "e": 47.165
+        },
+        {
+          "w": "it",
+          "s": 47.165,
+          "e": 47.329
+        },
+        {
+          "w": "up,",
+          "s": 47.329,
+          "e": 47.576
+        },
+        {
+          "w": "the",
+          "s": 47.576,
+          "e": 47.823
+        },
+        {
+          "w": "pilot",
+          "s": 47.823,
+          "e": 48.233
+        },
+        {
+          "w": "over",
+          "s": 48.233,
+          "e": 48.562
+        },
+        {
+          "w": "rotated,",
+          "s": 48.562,
+          "e": 49.22
+        },
+        {
+          "w": "and",
+          "s": 49.22,
+          "e": 49.466
+        },
+        {
+          "w": "the",
+          "s": 49.466,
+          "e": 49.713
+        },
+        {
+          "w": "nose",
+          "s": 49.713,
+          "e": 50.041
+        },
+        {
+          "w": "popped",
+          "s": 50.041,
+          "e": 50.534
+        },
+        {
+          "w": "back",
+          "s": 50.534,
+          "e": 50.863
+        },
+        {
+          "w": "into",
+          "s": 50.863,
+          "e": 51.192
+        },
+        {
+          "w": "the",
+          "s": 51.192,
+          "e": 51.438
+        },
+        {
+          "w": "air.",
+          "s": 51.438,
+          "e": 51.767
+        }
+      ]
+    },
+    {
+      "text": "Columbia settled back down and rolled out smoothly at White Sands, with no harm done.",
+      "start": 51.987,
+      "end": 57.225,
+      "words": [
+        {
+          "w": "Columbia",
+          "s": 51.987,
+          "e": 52.577
+        },
+        {
+          "w": "settled",
+          "s": 52.577,
+          "e": 53.094
+        },
+        {
+          "w": "back",
+          "s": 53.094,
+          "e": 53.389
+        },
+        {
+          "w": "down",
+          "s": 53.389,
+          "e": 53.684
+        },
+        {
+          "w": "and",
+          "s": 53.684,
+          "e": 53.905
+        },
+        {
+          "w": "rolled",
+          "s": 53.905,
+          "e": 54.348
+        },
+        {
+          "w": "out",
+          "s": 54.348,
+          "e": 54.569
+        },
+        {
+          "w": "smoothly",
+          "s": 54.569,
+          "e": 55.16
+        },
+        {
+          "w": "at",
+          "s": 55.16,
+          "e": 55.307
+        },
+        {
+          "w": "White",
+          "s": 55.307,
+          "e": 55.676
+        },
+        {
+          "w": "Sands,",
+          "s": 55.676,
+          "e": 56.119
+        },
+        {
+          "w": "with",
+          "s": 56.119,
+          "e": 56.414
+        },
+        {
+          "w": "no",
+          "s": 56.414,
+          "e": 56.561
+        },
+        {
+          "w": "harm",
+          "s": 56.561,
+          "e": 56.856
+        },
+        {
+          "w": "done.",
+          "s": 56.856,
+          "e": 57.225
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 57.43
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.008
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-16/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-16-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-16/ccf-20261124-16.mp4"
 }

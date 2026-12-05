@@ -1,7 +1,499 @@
 {
   "short_id": "ccf-20261124-08",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T13:44:15Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 213 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"8e35976d582e4ab32897d0e24f7c2ef0\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T22:28:24Z",
+  "duration": 32.582,
+  "source_resolution": "1024x768",
+  "timeline": [
+    {
+      "text": "Cameras under a lander, filming its rocket engine blast the surface of the Moon.",
+      "start": 0.05,
+      "end": 5.001,
+      "words": [
+        {
+          "w": "Cameras",
+          "s": 0.05,
+          "e": 0.56
+        },
+        {
+          "w": "under",
+          "s": 0.56,
+          "e": 0.924
+        },
+        {
+          "w": "a",
+          "s": 0.924,
+          "e": 1.069
+        },
+        {
+          "w": "lander,",
+          "s": 1.069,
+          "e": 1.579
+        },
+        {
+          "w": "filming",
+          "s": 1.579,
+          "e": 2.089
+        },
+        {
+          "w": "its",
+          "s": 2.089,
+          "e": 2.307
+        },
+        {
+          "w": "rocket",
+          "s": 2.307,
+          "e": 2.744
+        },
+        {
+          "w": "engine",
+          "s": 2.744,
+          "e": 3.181
+        },
+        {
+          "w": "blast",
+          "s": 3.181,
+          "e": 3.545
+        },
+        {
+          "w": "the",
+          "s": 3.545,
+          "e": 3.763
+        },
+        {
+          "w": "surface",
+          "s": 3.763,
+          "e": 4.273
+        },
+        {
+          "w": "of",
+          "s": 4.273,
+          "e": 4.419
+        },
+        {
+          "w": "the",
+          "s": 4.419,
+          "e": 4.637
+        },
+        {
+          "w": "Moon.",
+          "s": 4.637,
+          "e": 5.001
+        }
+      ]
+    },
+    {
+      "text": "This is Firefly's Blue Ghost, coming down in March 2025 with ten NASA instruments aboard.",
+      "start": 5.221,
+      "end": 12.736,
+      "words": [
+        {
+          "w": "This",
+          "s": 5.221,
+          "e": 5.622
+        },
+        {
+          "w": "is",
+          "s": 5.622,
+          "e": 5.822
+        },
+        {
+          "w": "Firefly's",
+          "s": 5.822,
+          "e": 6.724
+        },
+        {
+          "w": "Blue",
+          "s": 6.724,
+          "e": 7.125
+        },
+        {
+          "w": "Ghost,",
+          "s": 7.125,
+          "e": 7.726
+        },
+        {
+          "w": "coming",
+          "s": 7.726,
+          "e": 8.327
+        },
+        {
+          "w": "down",
+          "s": 8.327,
+          "e": 8.728
+        },
+        {
+          "w": "in",
+          "s": 8.728,
+          "e": 8.928
+        },
+        {
+          "w": "March",
+          "s": 8.928,
+          "e": 9.429
+        },
+        {
+          "w": "2025",
+          "s": 9.429,
+          "e": 9.83
+        },
+        {
+          "w": "with",
+          "s": 9.83,
+          "e": 10.231
+        },
+        {
+          "w": "ten",
+          "s": 10.231,
+          "e": 10.532
+        },
+        {
+          "w": "NASA",
+          "s": 10.532,
+          "e": 10.932
+        },
+        {
+          "w": "instruments",
+          "s": 10.932,
+          "e": 12.035
+        },
+        {
+          "w": "aboard.",
+          "s": 12.035,
+          "e": 12.736
+        }
+      ]
+    },
+    {
+      "text": "Four NASA cameras snapped eight pictures a second as it dropped from about twenty six meters.",
+      "start": 12.956,
+      "end": 18.981,
+      "words": [
+        {
+          "w": "Four",
+          "s": 12.956,
+          "e": 13.261
+        },
+        {
+          "w": "NASA",
+          "s": 13.261,
+          "e": 13.566
+        },
+        {
+          "w": "cameras",
+          "s": 13.566,
+          "e": 14.1
+        },
+        {
+          "w": "snapped",
+          "s": 14.1,
+          "e": 14.634
+        },
+        {
+          "w": "eight",
+          "s": 14.634,
+          "e": 15.015
+        },
+        {
+          "w": "pictures",
+          "s": 15.015,
+          "e": 15.625
+        },
+        {
+          "w": "a",
+          "s": 15.625,
+          "e": 15.778
+        },
+        {
+          "w": "second",
+          "s": 15.778,
+          "e": 16.235
+        },
+        {
+          "w": "as",
+          "s": 16.235,
+          "e": 16.388
+        },
+        {
+          "w": "it",
+          "s": 16.388,
+          "e": 16.54
+        },
+        {
+          "w": "dropped",
+          "s": 16.54,
+          "e": 17.074
+        },
+        {
+          "w": "from",
+          "s": 17.074,
+          "e": 17.379
+        },
+        {
+          "w": "about",
+          "s": 17.379,
+          "e": 17.76
+        },
+        {
+          "w": "twenty",
+          "s": 17.76,
+          "e": 18.218
+        },
+        {
+          "w": "six",
+          "s": 18.218,
+          "e": 18.447
+        },
+        {
+          "w": "meters.",
+          "s": 18.447,
+          "e": 18.981
+        }
+      ]
+    },
+    {
+      "text": "With no air on the Moon, exhaust throws the dust outward at high speed.",
+      "start": 19.201,
+      "end": 23.791,
+      "words": [
+        {
+          "w": "With",
+          "s": 19.201,
+          "e": 19.517
+        },
+        {
+          "w": "no",
+          "s": 19.517,
+          "e": 19.675
+        },
+        {
+          "w": "air",
+          "s": 19.675,
+          "e": 19.913
+        },
+        {
+          "w": "on",
+          "s": 19.913,
+          "e": 20.071
+        },
+        {
+          "w": "the",
+          "s": 20.071,
+          "e": 20.309
+        },
+        {
+          "w": "Moon,",
+          "s": 20.309,
+          "e": 20.704
+        },
+        {
+          "w": "exhaust",
+          "s": 20.704,
+          "e": 21.258
+        },
+        {
+          "w": "throws",
+          "s": 21.258,
+          "e": 21.733
+        },
+        {
+          "w": "the",
+          "s": 21.733,
+          "e": 21.971
+        },
+        {
+          "w": "dust",
+          "s": 21.971,
+          "e": 22.287
+        },
+        {
+          "w": "outward",
+          "s": 22.287,
+          "e": 22.841
+        },
+        {
+          "w": "at",
+          "s": 22.841,
+          "e": 23.0
+        },
+        {
+          "w": "high",
+          "s": 23.0,
+          "e": 23.316
+        },
+        {
+          "w": "speed.",
+          "s": 23.316,
+          "e": 23.791
+        }
+      ]
+    },
+    {
+      "text": "Below three meters, the dust swallowed the view.",
+      "start": 24.011,
+      "end": 26.805,
+      "words": [
+        {
+          "w": "Below",
+          "s": 24.011,
+          "e": 24.352
+        },
+        {
+          "w": "three",
+          "s": 24.352,
+          "e": 24.692
+        },
+        {
+          "w": "meters,",
+          "s": 24.692,
+          "e": 25.169
+        },
+        {
+          "w": "the",
+          "s": 25.169,
+          "e": 25.374
+        },
+        {
+          "w": "dust",
+          "s": 25.374,
+          "e": 25.646
+        },
+        {
+          "w": "swallowed",
+          "s": 25.646,
+          "e": 26.26
+        },
+        {
+          "w": "the",
+          "s": 26.26,
+          "e": 26.464
+        },
+        {
+          "w": "view.",
+          "s": 26.464,
+          "e": 26.805
+        }
+      ]
+    },
+    {
+      "text": "Blue Ghost landed successfully near Mons Latreille, in the Moon's Mare Crisium basin.",
+      "start": 27.025,
+      "end": 32.382,
+      "words": [
+        {
+          "w": "Blue",
+          "s": 27.025,
+          "e": 27.318
+        },
+        {
+          "w": "Ghost",
+          "s": 27.318,
+          "e": 27.685
+        },
+        {
+          "w": "landed",
+          "s": 27.685,
+          "e": 28.126
+        },
+        {
+          "w": "successfully",
+          "s": 28.126,
+          "e": 29.006
+        },
+        {
+          "w": "near",
+          "s": 29.006,
+          "e": 29.3
+        },
+        {
+          "w": "Mons",
+          "s": 29.3,
+          "e": 29.593
+        },
+        {
+          "w": "Latreille,",
+          "s": 29.593,
+          "e": 30.327
+        },
+        {
+          "w": "in",
+          "s": 30.327,
+          "e": 30.474
+        },
+        {
+          "w": "the",
+          "s": 30.474,
+          "e": 30.694
+        },
+        {
+          "w": "Moon's",
+          "s": 30.694,
+          "e": 31.134
+        },
+        {
+          "w": "Mare",
+          "s": 31.134,
+          "e": 31.428
+        },
+        {
+          "w": "Crisium",
+          "s": 31.428,
+          "e": 31.941
+        },
+        {
+          "w": "basin.",
+          "s": 31.941,
+          "e": 32.382
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 32.6
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.018
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.5
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-08/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-08-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-08/ccf-20261124-08.mp4"
 }
