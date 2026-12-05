@@ -1,7 +1,514 @@
 {
   "short_id": "ccf-20261129-27",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T05:01:45Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 211 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"59dcff54a3fc48585b34c9fbf2f13b13\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T11:24:23Z",
+  "duration": 31.103,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "A missile just blew a flying target apart.",
+      "start": 0.05,
+      "end": 2.42,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.178
+        },
+        {
+          "w": "missile",
+          "s": 0.178,
+          "e": 0.627
+        },
+        {
+          "w": "just",
+          "s": 0.627,
+          "e": 0.883
+        },
+        {
+          "w": "blew",
+          "s": 0.883,
+          "e": 1.139
+        },
+        {
+          "w": "a",
+          "s": 1.139,
+          "e": 1.267
+        },
+        {
+          "w": "flying",
+          "s": 1.267,
+          "e": 1.652
+        },
+        {
+          "w": "target",
+          "s": 1.652,
+          "e": 2.036
+        },
+        {
+          "w": "apart.",
+          "s": 2.036,
+          "e": 2.42
+        }
+      ]
+    },
+    {
+      "text": "It was fired from IM-SHORAD, an Army air defense system, during operational testing at White Sands Missile Range.",
+      "start": 2.64,
+      "end": 10.676,
+      "words": [
+        {
+          "w": "It",
+          "s": 2.64,
+          "e": 2.808
+        },
+        {
+          "w": "was",
+          "s": 2.808,
+          "e": 3.059
+        },
+        {
+          "w": "fired",
+          "s": 3.059,
+          "e": 3.477
+        },
+        {
+          "w": "from",
+          "s": 3.477,
+          "e": 3.812
+        },
+        {
+          "w": "IM-SHORAD,",
+          "s": 3.812,
+          "e": 4.649
+        },
+        {
+          "w": "an",
+          "s": 4.649,
+          "e": 4.817
+        },
+        {
+          "w": "Army",
+          "s": 4.817,
+          "e": 5.152
+        },
+        {
+          "w": "air",
+          "s": 5.152,
+          "e": 5.403
+        },
+        {
+          "w": "defense",
+          "s": 5.403,
+          "e": 5.989
+        },
+        {
+          "w": "system,",
+          "s": 5.989,
+          "e": 6.575
+        },
+        {
+          "w": "during",
+          "s": 6.575,
+          "e": 7.077
+        },
+        {
+          "w": "operational",
+          "s": 7.077,
+          "e": 7.998
+        },
+        {
+          "w": "testing",
+          "s": 7.998,
+          "e": 8.584
+        },
+        {
+          "w": "at",
+          "s": 8.584,
+          "e": 8.751
+        },
+        {
+          "w": "White",
+          "s": 8.751,
+          "e": 9.17
+        },
+        {
+          "w": "Sands",
+          "s": 9.17,
+          "e": 9.588
+        },
+        {
+          "w": "Missile",
+          "s": 9.588,
+          "e": 10.174
+        },
+        {
+          "w": "Range.",
+          "s": 10.174,
+          "e": 10.676
+        }
+      ]
+    },
+    {
+      "text": "It puts air defense missiles on an eight wheeled Stryker, so the defense can keep up with the troops it protects.",
+      "start": 10.896,
+      "end": 17.455,
+      "words": [
+        {
+          "w": "It",
+          "s": 10.896,
+          "e": 11.037
+        },
+        {
+          "w": "puts",
+          "s": 11.037,
+          "e": 11.319
+        },
+        {
+          "w": "air",
+          "s": 11.319,
+          "e": 11.531
+        },
+        {
+          "w": "defense",
+          "s": 11.531,
+          "e": 12.025
+        },
+        {
+          "w": "missiles",
+          "s": 12.025,
+          "e": 12.589
+        },
+        {
+          "w": "on",
+          "s": 12.589,
+          "e": 12.73
+        },
+        {
+          "w": "an",
+          "s": 12.73,
+          "e": 12.871
+        },
+        {
+          "w": "eight",
+          "s": 12.871,
+          "e": 13.223
+        },
+        {
+          "w": "wheeled",
+          "s": 13.223,
+          "e": 13.717
+        },
+        {
+          "w": "Stryker,",
+          "s": 13.717,
+          "e": 14.281
+        },
+        {
+          "w": "so",
+          "s": 14.281,
+          "e": 14.422
+        },
+        {
+          "w": "the",
+          "s": 14.422,
+          "e": 14.634
+        },
+        {
+          "w": "defense",
+          "s": 14.634,
+          "e": 15.127
+        },
+        {
+          "w": "can",
+          "s": 15.127,
+          "e": 15.339
+        },
+        {
+          "w": "keep",
+          "s": 15.339,
+          "e": 15.621
+        },
+        {
+          "w": "up",
+          "s": 15.621,
+          "e": 15.762
+        },
+        {
+          "w": "with",
+          "s": 15.762,
+          "e": 16.044
+        },
+        {
+          "w": "the",
+          "s": 16.044,
+          "e": 16.256
+        },
+        {
+          "w": "troops",
+          "s": 16.256,
+          "e": 16.679
+        },
+        {
+          "w": "it",
+          "s": 16.679,
+          "e": 16.82
+        },
+        {
+          "w": "protects.",
+          "s": 16.82,
+          "e": 17.455
+        }
+      ]
+    },
+    {
+      "text": "Range tracking cameras followed the missiles from launch, all the way out to the targets.",
+      "start": 17.675,
+      "end": 22.904,
+      "words": [
+        {
+          "w": "Range",
+          "s": 17.675,
+          "e": 18.023
+        },
+        {
+          "w": "tracking",
+          "s": 18.023,
+          "e": 18.581
+        },
+        {
+          "w": "cameras",
+          "s": 18.581,
+          "e": 19.069
+        },
+        {
+          "w": "followed",
+          "s": 19.069,
+          "e": 19.627
+        },
+        {
+          "w": "the",
+          "s": 19.627,
+          "e": 19.836
+        },
+        {
+          "w": "missiles",
+          "s": 19.836,
+          "e": 20.394
+        },
+        {
+          "w": "from",
+          "s": 20.394,
+          "e": 20.673
+        },
+        {
+          "w": "launch,",
+          "s": 20.673,
+          "e": 21.161
+        },
+        {
+          "w": "all",
+          "s": 21.161,
+          "e": 21.37
+        },
+        {
+          "w": "the",
+          "s": 21.37,
+          "e": 21.579
+        },
+        {
+          "w": "way",
+          "s": 21.579,
+          "e": 21.788
+        },
+        {
+          "w": "out",
+          "s": 21.788,
+          "e": 21.997
+        },
+        {
+          "w": "to",
+          "s": 21.997,
+          "e": 22.137
+        },
+        {
+          "w": "the",
+          "s": 22.137,
+          "e": 22.346
+        },
+        {
+          "w": "targets.",
+          "s": 22.346,
+          "e": 22.904
+        }
+      ]
+    },
+    {
+      "text": "One shot after another, the targets came apart in the sky.",
+      "start": 23.124,
+      "end": 26.926,
+      "words": [
+        {
+          "w": "One",
+          "s": 23.124,
+          "e": 23.361
+        },
+        {
+          "w": "shot",
+          "s": 23.361,
+          "e": 23.678
+        },
+        {
+          "w": "after",
+          "s": 23.678,
+          "e": 24.074
+        },
+        {
+          "w": "another,",
+          "s": 24.074,
+          "e": 24.708
+        },
+        {
+          "w": "the",
+          "s": 24.708,
+          "e": 24.946
+        },
+        {
+          "w": "targets",
+          "s": 24.946,
+          "e": 25.5
+        },
+        {
+          "w": "came",
+          "s": 25.5,
+          "e": 25.817
+        },
+        {
+          "w": "apart",
+          "s": 25.817,
+          "e": 26.213
+        },
+        {
+          "w": "in",
+          "s": 26.213,
+          "e": 26.372
+        },
+        {
+          "w": "the",
+          "s": 26.372,
+          "e": 26.609
+        },
+        {
+          "w": "sky.",
+          "s": 26.609,
+          "e": 26.926
+        }
+      ]
+    },
+    {
+      "text": "The missiles tore the flying targets apart over White Sands.",
+      "start": 27.146,
+      "end": 30.903,
+      "words": [
+        {
+          "w": "The",
+          "s": 27.146,
+          "e": 27.367
+        },
+        {
+          "w": "missiles",
+          "s": 27.367,
+          "e": 27.956
+        },
+        {
+          "w": "tore",
+          "s": 27.956,
+          "e": 28.251
+        },
+        {
+          "w": "the",
+          "s": 28.251,
+          "e": 28.472
+        },
+        {
+          "w": "flying",
+          "s": 28.472,
+          "e": 28.914
+        },
+        {
+          "w": "targets",
+          "s": 28.914,
+          "e": 29.429
+        },
+        {
+          "w": "apart",
+          "s": 29.429,
+          "e": 29.798
+        },
+        {
+          "w": "over",
+          "s": 29.798,
+          "e": 30.092
+        },
+        {
+          "w": "White",
+          "s": 30.092,
+          "e": 30.461
+        },
+        {
+          "w": "Sands.",
+          "s": 30.461,
+          "e": 30.903
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 31.13
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.03
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261129-27/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261129-27-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261129-27/ccf-20261129-27.mp4"
 }

@@ -1,7 +1,534 @@
 {
   "short_id": "ccf-20261129-31",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T05:07:01Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 229 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"9664b3dea624d9b89e8c96a2ed9fa1f3\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T11:20:10Z",
+  "duration": 37.136,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This Falcon 9 lifted six military satellites off the Florida coast.",
+      "start": 0.05,
+      "end": 4.831,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.38
+        },
+        {
+          "w": "Falcon",
+          "s": 0.38,
+          "e": 0.874
+        },
+        {
+          "w": "9",
+          "s": 0.874,
+          "e": 1.039
+        },
+        {
+          "w": "lifted",
+          "s": 1.039,
+          "e": 1.534
+        },
+        {
+          "w": "six",
+          "s": 1.534,
+          "e": 1.781
+        },
+        {
+          "w": "military",
+          "s": 1.781,
+          "e": 2.441
+        },
+        {
+          "w": "satellites",
+          "s": 2.441,
+          "e": 3.265
+        },
+        {
+          "w": "off",
+          "s": 3.265,
+          "e": 3.512
+        },
+        {
+          "w": "the",
+          "s": 3.512,
+          "e": 3.76
+        },
+        {
+          "w": "Florida",
+          "s": 3.76,
+          "e": 4.337
+        },
+        {
+          "w": "coast.",
+          "s": 4.337,
+          "e": 4.831
+        }
+      ]
+    },
+    {
+      "text": "It launched from Space Launch Complex 40, at Cape Canaveral Space Force Station, on February fourteenth, 2024.",
+      "start": 5.051,
+      "end": 13.747,
+      "words": [
+        {
+          "w": "It",
+          "s": 5.051,
+          "e": 5.236
+        },
+        {
+          "w": "launched",
+          "s": 5.236,
+          "e": 5.977
+        },
+        {
+          "w": "from",
+          "s": 5.977,
+          "e": 6.347
+        },
+        {
+          "w": "Space",
+          "s": 6.347,
+          "e": 6.809
+        },
+        {
+          "w": "Launch",
+          "s": 6.809,
+          "e": 7.364
+        },
+        {
+          "w": "Complex",
+          "s": 7.364,
+          "e": 8.012
+        },
+        {
+          "w": "40,",
+          "s": 8.012,
+          "e": 8.289
+        },
+        {
+          "w": "at",
+          "s": 8.289,
+          "e": 8.474
+        },
+        {
+          "w": "Cape",
+          "s": 8.474,
+          "e": 8.844
+        },
+        {
+          "w": "Canaveral",
+          "s": 8.844,
+          "e": 9.677
+        },
+        {
+          "w": "Space",
+          "s": 9.677,
+          "e": 10.14
+        },
+        {
+          "w": "Force",
+          "s": 10.14,
+          "e": 10.602
+        },
+        {
+          "w": "Station,",
+          "s": 10.602,
+          "e": 11.342
+        },
+        {
+          "w": "on",
+          "s": 11.342,
+          "e": 11.527
+        },
+        {
+          "w": "February",
+          "s": 11.527,
+          "e": 12.267
+        },
+        {
+          "w": "fourteenth,",
+          "s": 12.267,
+          "e": 13.285
+        },
+        {
+          "w": "2024.",
+          "s": 13.285,
+          "e": 13.747
+        }
+      ]
+    },
+    {
+      "text": "The mission, USSF-124, carried two satellites for the Missile Defense Agency and four for the Space Development Agency.",
+      "start": 13.967,
+      "end": 22.828,
+      "words": [
+        {
+          "w": "The",
+          "s": 13.967,
+          "e": 14.228
+        },
+        {
+          "w": "mission,",
+          "s": 14.228,
+          "e": 14.923
+        },
+        {
+          "w": "USSF-124,",
+          "s": 14.923,
+          "e": 15.705
+        },
+        {
+          "w": "carried",
+          "s": 15.705,
+          "e": 16.313
+        },
+        {
+          "w": "two",
+          "s": 16.313,
+          "e": 16.573
+        },
+        {
+          "w": "satellites",
+          "s": 16.573,
+          "e": 17.442
+        },
+        {
+          "w": "for",
+          "s": 17.442,
+          "e": 17.703
+        },
+        {
+          "w": "the",
+          "s": 17.703,
+          "e": 17.963
+        },
+        {
+          "w": "Missile",
+          "s": 17.963,
+          "e": 18.571
+        },
+        {
+          "w": "Defense",
+          "s": 18.571,
+          "e": 19.179
+        },
+        {
+          "w": "Agency",
+          "s": 19.179,
+          "e": 19.7
+        },
+        {
+          "w": "and",
+          "s": 19.7,
+          "e": 19.961
+        },
+        {
+          "w": "four",
+          "s": 19.961,
+          "e": 20.309
+        },
+        {
+          "w": "for",
+          "s": 20.309,
+          "e": 20.569
+        },
+        {
+          "w": "the",
+          "s": 20.569,
+          "e": 20.83
+        },
+        {
+          "w": "Space",
+          "s": 20.83,
+          "e": 21.264
+        },
+        {
+          "w": "Development",
+          "s": 21.264,
+          "e": 22.22
+        },
+        {
+          "w": "Agency.",
+          "s": 22.22,
+          "e": 22.828
+        }
+      ]
+    },
+    {
+      "text": "A few minutes into flight, the first stage drops away and the second stage lights to finish the climb.",
+      "start": 23.048,
+      "end": 29.006,
+      "words": [
+        {
+          "w": "A",
+          "s": 23.048,
+          "e": 23.188
+        },
+        {
+          "w": "few",
+          "s": 23.188,
+          "e": 23.398
+        },
+        {
+          "w": "minutes",
+          "s": 23.398,
+          "e": 23.889
+        },
+        {
+          "w": "into",
+          "s": 23.889,
+          "e": 24.169
+        },
+        {
+          "w": "flight,",
+          "s": 24.169,
+          "e": 24.66
+        },
+        {
+          "w": "the",
+          "s": 24.66,
+          "e": 24.87
+        },
+        {
+          "w": "first",
+          "s": 24.87,
+          "e": 25.221
+        },
+        {
+          "w": "stage",
+          "s": 25.221,
+          "e": 25.571
+        },
+        {
+          "w": "drops",
+          "s": 25.571,
+          "e": 25.922
+        },
+        {
+          "w": "away",
+          "s": 25.922,
+          "e": 26.202
+        },
+        {
+          "w": "and",
+          "s": 26.202,
+          "e": 26.412
+        },
+        {
+          "w": "the",
+          "s": 26.412,
+          "e": 26.623
+        },
+        {
+          "w": "second",
+          "s": 26.623,
+          "e": 27.043
+        },
+        {
+          "w": "stage",
+          "s": 27.043,
+          "e": 27.394
+        },
+        {
+          "w": "lights",
+          "s": 27.394,
+          "e": 27.814
+        },
+        {
+          "w": "to",
+          "s": 27.814,
+          "e": 27.955
+        },
+        {
+          "w": "finish",
+          "s": 27.955,
+          "e": 28.375
+        },
+        {
+          "w": "the",
+          "s": 28.375,
+          "e": 28.585
+        },
+        {
+          "w": "climb.",
+          "s": 28.585,
+          "e": 29.006
+        }
+      ]
+    },
+    {
+      "text": "The exhaust left this twisting trail, high above the Cape.",
+      "start": 29.226,
+      "end": 32.734,
+      "words": [
+        {
+          "w": "The",
+          "s": 29.226,
+          "e": 29.441
+        },
+        {
+          "w": "exhaust",
+          "s": 29.441,
+          "e": 29.942
+        },
+        {
+          "w": "left",
+          "s": 29.942,
+          "e": 30.228
+        },
+        {
+          "w": "this",
+          "s": 30.228,
+          "e": 30.515
+        },
+        {
+          "w": "twisting",
+          "s": 30.515,
+          "e": 31.087
+        },
+        {
+          "w": "trail,",
+          "s": 31.087,
+          "e": 31.517
+        },
+        {
+          "w": "high",
+          "s": 31.517,
+          "e": 31.803
+        },
+        {
+          "w": "above",
+          "s": 31.803,
+          "e": 32.161
+        },
+        {
+          "w": "the",
+          "s": 32.161,
+          "e": 32.376
+        },
+        {
+          "w": "Cape.",
+          "s": 32.376,
+          "e": 32.734
+        }
+      ]
+    },
+    {
+      "text": "The Falcon 9 sent all six satellites on their way to orbit.",
+      "start": 32.954,
+      "end": 36.936,
+      "words": [
+        {
+          "w": "The",
+          "s": 32.954,
+          "e": 33.197
+        },
+        {
+          "w": "Falcon",
+          "s": 33.197,
+          "e": 33.685
+        },
+        {
+          "w": "9",
+          "s": 33.685,
+          "e": 33.848
+        },
+        {
+          "w": "sent",
+          "s": 33.848,
+          "e": 34.173
+        },
+        {
+          "w": "all",
+          "s": 34.173,
+          "e": 34.417
+        },
+        {
+          "w": "six",
+          "s": 34.417,
+          "e": 34.661
+        },
+        {
+          "w": "satellites",
+          "s": 34.661,
+          "e": 35.473
+        },
+        {
+          "w": "on",
+          "s": 35.473,
+          "e": 35.636
+        },
+        {
+          "w": "their",
+          "s": 35.636,
+          "e": 36.042
+        },
+        {
+          "w": "way",
+          "s": 36.042,
+          "e": 36.286
+        },
+        {
+          "w": "to",
+          "s": 36.286,
+          "e": 36.449
+        },
+        {
+          "w": "orbit.",
+          "s": 36.449,
+          "e": 36.936
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 37.13
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.003
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261129-31/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261129-31-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261129-31/ccf-20261129-31.mp4"
 }

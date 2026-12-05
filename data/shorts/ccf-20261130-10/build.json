@@ -1,9 +1,9 @@
 {
   "short_id": "ccf-20261130-10",
-  "revision": 1,
+  "revision": 2,
   "status": "ok",
-  "built_at": "2026-12-05T11:02:34Z",
-  "duration": 40.244,
+  "built_at": "2026-12-05T11:15:45Z",
+  "duration": 39.094,
   "source_resolution": "1920x1080",
   "timeline": [
     {
@@ -484,114 +484,99 @@
       ]
     },
     {
-      "text": "It confirmed the first flight of a powered aircraft on another planet, and Ingenuity went on to fly nearly fifty times.",
+      "text": "It confirmed the first powered flight on another planet, and Ingenuity went on to fly dozens more times.",
       "start": 32.142,
-      "end": 40.044,
+      "end": 38.894,
       "words": [
         {
           "w": "It",
           "s": 32.142,
-          "e": 32.3
+          "e": 32.297
         },
         {
           "w": "confirmed",
-          "s": 32.3,
-          "e": 33.011
+          "s": 32.297,
+          "e": 32.996
         },
         {
           "w": "the",
-          "s": 33.011,
-          "e": 33.248
+          "s": 32.996,
+          "e": 33.228
         },
         {
           "w": "first",
-          "s": 33.248,
-          "e": 33.643
-        },
-        {
-          "w": "flight",
-          "s": 33.643,
-          "e": 34.117
-        },
-        {
-          "w": "of",
-          "s": 34.117,
-          "e": 34.276
-        },
-        {
-          "w": "a",
-          "s": 34.276,
-          "e": 34.434
+          "s": 33.228,
+          "e": 33.616
         },
         {
           "w": "powered",
-          "s": 34.434,
-          "e": 34.987
+          "s": 33.616,
+          "e": 34.16
         },
         {
-          "w": "aircraft",
-          "s": 34.987,
-          "e": 35.619
+          "w": "flight",
+          "s": 34.16,
+          "e": 34.625
         },
         {
           "w": "on",
-          "s": 35.619,
-          "e": 35.777
+          "s": 34.625,
+          "e": 34.781
         },
         {
           "w": "another",
-          "s": 35.777,
-          "e": 36.33
+          "s": 34.781,
+          "e": 35.324
         },
         {
           "w": "planet,",
-          "s": 36.33,
-          "e": 36.883
+          "s": 35.324,
+          "e": 35.867
         },
         {
           "w": "and",
-          "s": 36.883,
-          "e": 37.12
+          "s": 35.867,
+          "e": 36.1
         },
         {
           "w": "Ingenuity",
-          "s": 37.12,
-          "e": 37.832
+          "s": 36.1,
+          "e": 36.798
         },
         {
           "w": "went",
-          "s": 37.832,
-          "e": 38.148
+          "s": 36.798,
+          "e": 37.109
         },
         {
           "w": "on",
-          "s": 38.148,
-          "e": 38.306
+          "s": 37.109,
+          "e": 37.264
         },
         {
           "w": "to",
-          "s": 38.306,
-          "e": 38.464
+          "s": 37.264,
+          "e": 37.419
         },
         {
           "w": "fly",
-          "s": 38.464,
-          "e": 38.701
+          "s": 37.419,
+          "e": 37.652
         },
         {
-          "w": "nearly",
-          "s": 38.701,
-          "e": 39.175
+          "w": "dozens",
+          "s": 37.652,
+          "e": 38.118
         },
         {
-          "w": "fifty",
-          "s": 39.175,
-          "e": 39.57
+          "w": "more",
+          "s": 38.118,
+          "e": 38.428
         },
         {
           "w": "times.",
-          "s": 39.57,
-          "e": 40.044
+          "s": 38.428,
+          "e": 38.894
         }
       ]
     }
@@ -603,15 +588,15 @@
     },
     "duration": {
       "ok": true,
-      "value": 40.27
+      "value": 39.1
     },
     "av_sync": {
       "ok": true,
-      "value": 0.022
+      "value": 0.006
     },
     "fits_narration": {
       "ok": true,
-      "value": 0.22
+      "value": 0.21
     },
     "loudness": {
       "ok": true,
@@ -641,6 +626,6 @@
   },
   "failed_checks": [],
   "render_sheet": "data/shorts/ccf-20261130-10/render_sheet.jpg",
-  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-10-r1.mp4",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-10-r2.mp4",
   "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-10/ccf-20261130-10.mp4"
 }

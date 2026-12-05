@@ -1,7 +1,487 @@
 {
   "short_id": "ccf-20261130-02",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T08:50:38Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 201 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"7339015876ba569f63a9595e65bcb7df\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T11:17:51Z",
+  "duration": 30.747,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "A prototype missile tore off its stand at Vandenberg.",
+      "start": 0.05,
+      "end": 3.071,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.181
+        },
+        {
+          "w": "prototype",
+          "s": 0.181,
+          "e": 0.772
+        },
+        {
+          "w": "missile",
+          "s": 0.772,
+          "e": 1.232
+        },
+        {
+          "w": "tore",
+          "s": 1.232,
+          "e": 1.495
+        },
+        {
+          "w": "off",
+          "s": 1.495,
+          "e": 1.692
+        },
+        {
+          "w": "its",
+          "s": 1.692,
+          "e": 1.889
+        },
+        {
+          "w": "stand",
+          "s": 1.889,
+          "e": 2.217
+        },
+        {
+          "w": "at",
+          "s": 2.217,
+          "e": 2.349
+        },
+        {
+          "w": "Vandenberg.",
+          "s": 2.349,
+          "e": 3.071
+        }
+      ]
+    },
+    {
+      "text": "December twelfth, 2019. The Air Force and the Strategic Capabilities Office were testing a new ground-launched ballistic missile.",
+      "start": 3.291,
+      "end": 13.011,
+      "words": [
+        {
+          "w": "December",
+          "s": 3.291,
+          "e": 3.979
+        },
+        {
+          "w": "twelfth,",
+          "s": 3.979,
+          "e": 4.667
+        },
+        {
+          "w": "2019.",
+          "s": 4.667,
+          "e": 5.098
+        },
+        {
+          "w": "The",
+          "s": 5.098,
+          "e": 5.356
+        },
+        {
+          "w": "Air",
+          "s": 5.356,
+          "e": 5.614
+        },
+        {
+          "w": "Force",
+          "s": 5.614,
+          "e": 6.044
+        },
+        {
+          "w": "and",
+          "s": 6.044,
+          "e": 6.302
+        },
+        {
+          "w": "the",
+          "s": 6.302,
+          "e": 6.56
+        },
+        {
+          "w": "Strategic",
+          "s": 6.56,
+          "e": 7.334
+        },
+        {
+          "w": "Capabilities",
+          "s": 7.334,
+          "e": 8.366
+        },
+        {
+          "w": "Office",
+          "s": 8.366,
+          "e": 8.882
+        },
+        {
+          "w": "were",
+          "s": 8.882,
+          "e": 9.226
+        },
+        {
+          "w": "testing",
+          "s": 9.226,
+          "e": 9.829
+        },
+        {
+          "w": "a",
+          "s": 9.829,
+          "e": 10.001
+        },
+        {
+          "w": "new",
+          "s": 10.001,
+          "e": 10.259
+        },
+        {
+          "w": "ground-launched",
+          "s": 10.259,
+          "e": 11.549
+        },
+        {
+          "w": "ballistic",
+          "s": 11.549,
+          "e": 12.323
+        },
+        {
+          "w": "missile.",
+          "s": 12.323,
+          "e": 13.011
+        }
+      ]
+    },
+    {
+      "text": "A ballistic missile burns hard on the way up, then coasts the rest of the way on a long arc, like a thrown stone.",
+      "start": 13.231,
+      "end": 20.463,
+      "words": [
+        {
+          "w": "A",
+          "s": 13.231,
+          "e": 13.387
+        },
+        {
+          "w": "ballistic",
+          "s": 13.387,
+          "e": 14.087
+        },
+        {
+          "w": "missile",
+          "s": 14.087,
+          "e": 14.631
+        },
+        {
+          "w": "burns",
+          "s": 14.631,
+          "e": 15.02
+        },
+        {
+          "w": "hard",
+          "s": 15.02,
+          "e": 15.331
+        },
+        {
+          "w": "on",
+          "s": 15.331,
+          "e": 15.486
+        },
+        {
+          "w": "the",
+          "s": 15.486,
+          "e": 15.72
+        },
+        {
+          "w": "way",
+          "s": 15.72,
+          "e": 15.953
+        },
+        {
+          "w": "up,",
+          "s": 15.953,
+          "e": 16.186
+        },
+        {
+          "w": "then",
+          "s": 16.186,
+          "e": 16.497
+        },
+        {
+          "w": "coasts",
+          "s": 16.497,
+          "e": 16.964
+        },
+        {
+          "w": "the",
+          "s": 16.964,
+          "e": 17.197
+        },
+        {
+          "w": "rest",
+          "s": 17.197,
+          "e": 17.508
+        },
+        {
+          "w": "of",
+          "s": 17.508,
+          "e": 17.664
+        },
+        {
+          "w": "the",
+          "s": 17.664,
+          "e": 17.897
+        },
+        {
+          "w": "way",
+          "s": 17.897,
+          "e": 18.13
+        },
+        {
+          "w": "on",
+          "s": 18.13,
+          "e": 18.286
+        },
+        {
+          "w": "a",
+          "s": 18.286,
+          "e": 18.441
+        },
+        {
+          "w": "long",
+          "s": 18.441,
+          "e": 18.752
+        },
+        {
+          "w": "arc,",
+          "s": 18.752,
+          "e": 19.063
+        },
+        {
+          "w": "like",
+          "s": 19.063,
+          "e": 19.375
+        },
+        {
+          "w": "a",
+          "s": 19.375,
+          "e": 19.53
+        },
+        {
+          "w": "thrown",
+          "s": 19.53,
+          "e": 19.997
+        },
+        {
+          "w": "stone.",
+          "s": 19.997,
+          "e": 20.463
+        }
+      ]
+    },
+    {
+      "text": "Long range cameras followed it as it pitched over toward the sea.",
+      "start": 20.683,
+      "end": 24.54,
+      "words": [
+        {
+          "w": "Long",
+          "s": 20.683,
+          "e": 20.969
+        },
+        {
+          "w": "range",
+          "s": 20.969,
+          "e": 21.326
+        },
+        {
+          "w": "cameras",
+          "s": 21.326,
+          "e": 21.826
+        },
+        {
+          "w": "followed",
+          "s": 21.826,
+          "e": 22.397
+        },
+        {
+          "w": "it",
+          "s": 22.397,
+          "e": 22.54
+        },
+        {
+          "w": "as",
+          "s": 22.54,
+          "e": 22.683
+        },
+        {
+          "w": "it",
+          "s": 22.683,
+          "e": 22.826
+        },
+        {
+          "w": "pitched",
+          "s": 22.826,
+          "e": 23.326
+        },
+        {
+          "w": "over",
+          "s": 23.326,
+          "e": 23.611
+        },
+        {
+          "w": "toward",
+          "s": 23.611,
+          "e": 24.04
+        },
+        {
+          "w": "the",
+          "s": 24.04,
+          "e": 24.254
+        },
+        {
+          "w": "sea.",
+          "s": 24.254,
+          "e": 24.54
+        }
+      ]
+    },
+    {
+      "text": "The test missile ended its flight in the open ocean, more than five hundred kilometers away.",
+      "start": 24.76,
+      "end": 30.547,
+      "words": [
+        {
+          "w": "The",
+          "s": 24.76,
+          "e": 24.985
+        },
+        {
+          "w": "test",
+          "s": 24.985,
+          "e": 25.286
+        },
+        {
+          "w": "missile",
+          "s": 25.286,
+          "e": 25.812
+        },
+        {
+          "w": "ended",
+          "s": 25.812,
+          "e": 26.188
+        },
+        {
+          "w": "its",
+          "s": 26.188,
+          "e": 26.413
+        },
+        {
+          "w": "flight",
+          "s": 26.413,
+          "e": 26.864
+        },
+        {
+          "w": "in",
+          "s": 26.864,
+          "e": 27.015
+        },
+        {
+          "w": "the",
+          "s": 27.015,
+          "e": 27.24
+        },
+        {
+          "w": "open",
+          "s": 27.24,
+          "e": 27.541
+        },
+        {
+          "w": "ocean,",
+          "s": 27.541,
+          "e": 27.992
+        },
+        {
+          "w": "more",
+          "s": 27.992,
+          "e": 28.293
+        },
+        {
+          "w": "than",
+          "s": 28.293,
+          "e": 28.593
+        },
+        {
+          "w": "five",
+          "s": 28.593,
+          "e": 28.894
+        },
+        {
+          "w": "hundred",
+          "s": 28.894,
+          "e": 29.42
+        },
+        {
+          "w": "kilometers",
+          "s": 29.42,
+          "e": 30.172
+        },
+        {
+          "w": "away.",
+          "s": 30.172,
+          "e": 30.547
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 30.77
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.02
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-02/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-02-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-02/ccf-20261130-02.mp4"
 }

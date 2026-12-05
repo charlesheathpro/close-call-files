@@ -1,7 +1,539 @@
 {
   "short_id": "ccf-20261129-26",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T04:53:37Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 231 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"00388a6031415a4006175f23d3474211\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T11:25:31Z",
+  "duration": 38.603,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This missile left the deck so hard the camera went blind.",
+      "start": 0.05,
+      "end": 3.609,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.353
+        },
+        {
+          "w": "missile",
+          "s": 0.353,
+          "e": 0.883
+        },
+        {
+          "w": "left",
+          "s": 0.883,
+          "e": 1.186
+        },
+        {
+          "w": "the",
+          "s": 1.186,
+          "e": 1.413
+        },
+        {
+          "w": "deck",
+          "s": 1.413,
+          "e": 1.716
+        },
+        {
+          "w": "so",
+          "s": 1.716,
+          "e": 1.867
+        },
+        {
+          "w": "hard",
+          "s": 1.867,
+          "e": 2.17
+        },
+        {
+          "w": "the",
+          "s": 2.17,
+          "e": 2.398
+        },
+        {
+          "w": "camera",
+          "s": 2.398,
+          "e": 2.852
+        },
+        {
+          "w": "went",
+          "s": 2.852,
+          "e": 3.155
+        },
+        {
+          "w": "blind.",
+          "s": 3.155,
+          "e": 3.609
+        }
+      ]
+    },
+    {
+      "text": "The ship was the destroyer USS Bulkeley, in the Atlantic, on May twentieth, 2025.",
+      "start": 3.829,
+      "end": 10.73,
+      "words": [
+        {
+          "w": "The",
+          "s": 3.829,
+          "e": 4.134
+        },
+        {
+          "w": "ship",
+          "s": 4.134,
+          "e": 4.54
+        },
+        {
+          "w": "was",
+          "s": 4.54,
+          "e": 4.844
+        },
+        {
+          "w": "the",
+          "s": 4.844,
+          "e": 5.149
+        },
+        {
+          "w": "destroyer",
+          "s": 5.149,
+          "e": 6.062
+        },
+        {
+          "w": "USS",
+          "s": 6.062,
+          "e": 6.366
+        },
+        {
+          "w": "Bulkeley,",
+          "s": 6.366,
+          "e": 7.28
+        },
+        {
+          "w": "in",
+          "s": 7.28,
+          "e": 7.483
+        },
+        {
+          "w": "the",
+          "s": 7.483,
+          "e": 7.787
+        },
+        {
+          "w": "Atlantic,",
+          "s": 7.787,
+          "e": 8.701
+        },
+        {
+          "w": "on",
+          "s": 8.701,
+          "e": 8.904
+        },
+        {
+          "w": "May",
+          "s": 8.904,
+          "e": 9.208
+        },
+        {
+          "w": "twentieth,",
+          "s": 9.208,
+          "e": 10.223
+        },
+        {
+          "w": "2025.",
+          "s": 10.223,
+          "e": 10.73
+        }
+      ]
+    },
+    {
+      "text": "It fired a Standard Missile 3 at a medium range ballistic missile target, during the NATO exercise Formidable Shield.",
+      "start": 10.95,
+      "end": 19.094,
+      "words": [
+        {
+          "w": "It",
+          "s": 10.95,
+          "e": 11.11
+        },
+        {
+          "w": "fired",
+          "s": 11.11,
+          "e": 11.509
+        },
+        {
+          "w": "a",
+          "s": 11.509,
+          "e": 11.669
+        },
+        {
+          "w": "Standard",
+          "s": 11.669,
+          "e": 12.308
+        },
+        {
+          "w": "Missile",
+          "s": 12.308,
+          "e": 12.867
+        },
+        {
+          "w": "3",
+          "s": 12.867,
+          "e": 13.026
+        },
+        {
+          "w": "at",
+          "s": 13.026,
+          "e": 13.186
+        },
+        {
+          "w": "a",
+          "s": 13.186,
+          "e": 13.346
+        },
+        {
+          "w": "medium",
+          "s": 13.346,
+          "e": 13.825
+        },
+        {
+          "w": "range",
+          "s": 13.825,
+          "e": 14.224
+        },
+        {
+          "w": "ballistic",
+          "s": 14.224,
+          "e": 14.942
+        },
+        {
+          "w": "missile",
+          "s": 14.942,
+          "e": 15.501
+        },
+        {
+          "w": "target,",
+          "s": 15.501,
+          "e": 16.06
+        },
+        {
+          "w": "during",
+          "s": 16.06,
+          "e": 16.539
+        },
+        {
+          "w": "the",
+          "s": 16.539,
+          "e": 16.779
+        },
+        {
+          "w": "NATO",
+          "s": 16.779,
+          "e": 17.098
+        },
+        {
+          "w": "exercise",
+          "s": 17.098,
+          "e": 17.737
+        },
+        {
+          "w": "Formidable",
+          "s": 17.737,
+          "e": 18.535
+        },
+        {
+          "w": "Shield.",
+          "s": 18.535,
+          "e": 19.094
+        }
+      ]
+    },
+    {
+      "text": "An SM-3 carries no explosive warhead. It destroys its target by hitting it head on, high above the atmosphere.",
+      "start": 19.314,
+      "end": 27.31,
+      "words": [
+        {
+          "w": "An",
+          "s": 19.314,
+          "e": 19.488
+        },
+        {
+          "w": "SM-3",
+          "s": 19.488,
+          "e": 19.836
+        },
+        {
+          "w": "carries",
+          "s": 19.836,
+          "e": 20.444
+        },
+        {
+          "w": "no",
+          "s": 20.444,
+          "e": 20.618
+        },
+        {
+          "w": "explosive",
+          "s": 20.618,
+          "e": 21.4
+        },
+        {
+          "w": "warhead.",
+          "s": 21.4,
+          "e": 22.095
+        },
+        {
+          "w": "It",
+          "s": 22.095,
+          "e": 22.269
+        },
+        {
+          "w": "destroys",
+          "s": 22.269,
+          "e": 22.964
+        },
+        {
+          "w": "its",
+          "s": 22.964,
+          "e": 23.225
+        },
+        {
+          "w": "target",
+          "s": 23.225,
+          "e": 23.747
+        },
+        {
+          "w": "by",
+          "s": 23.747,
+          "e": 23.92
+        },
+        {
+          "w": "hitting",
+          "s": 23.92,
+          "e": 24.529
+        },
+        {
+          "w": "it",
+          "s": 24.529,
+          "e": 24.703
+        },
+        {
+          "w": "head",
+          "s": 24.703,
+          "e": 25.05
+        },
+        {
+          "w": "on,",
+          "s": 25.05,
+          "e": 25.311
+        },
+        {
+          "w": "high",
+          "s": 25.311,
+          "e": 25.659
+        },
+        {
+          "w": "above",
+          "s": 25.659,
+          "e": 26.093
+        },
+        {
+          "w": "the",
+          "s": 26.093,
+          "e": 26.354
+        },
+        {
+          "w": "atmosphere.",
+          "s": 26.354,
+          "e": 27.31
+        }
+      ]
+    },
+    {
+      "text": "Back on deck, small fires were still burning on the launcher.",
+      "start": 27.53,
+      "end": 31.119,
+      "words": [
+        {
+          "w": "Back",
+          "s": 27.53,
+          "e": 27.812
+        },
+        {
+          "w": "on",
+          "s": 27.812,
+          "e": 27.952
+        },
+        {
+          "w": "deck,",
+          "s": 27.952,
+          "e": 28.304
+        },
+        {
+          "w": "small",
+          "s": 28.304,
+          "e": 28.656
+        },
+        {
+          "w": "fires",
+          "s": 28.656,
+          "e": 29.008
+        },
+        {
+          "w": "were",
+          "s": 29.008,
+          "e": 29.29
+        },
+        {
+          "w": "still",
+          "s": 29.29,
+          "e": 29.642
+        },
+        {
+          "w": "burning",
+          "s": 29.642,
+          "e": 30.134
+        },
+        {
+          "w": "on",
+          "s": 30.134,
+          "e": 30.275
+        },
+        {
+          "w": "the",
+          "s": 30.275,
+          "e": 30.486
+        },
+        {
+          "w": "launcher.",
+          "s": 30.486,
+          "e": 31.119
+        }
+      ]
+    },
+    {
+      "text": "Bulkeley and USS Thomas Hudner successfully engaged the ballistic missile target with an SM-3.",
+      "start": 31.339,
+      "end": 38.403,
+      "words": [
+        {
+          "w": "Bulkeley",
+          "s": 31.339,
+          "e": 32.037
+        },
+        {
+          "w": "and",
+          "s": 32.037,
+          "e": 32.299
+        },
+        {
+          "w": "USS",
+          "s": 32.299,
+          "e": 32.56
+        },
+        {
+          "w": "Thomas",
+          "s": 32.56,
+          "e": 33.083
+        },
+        {
+          "w": "Hudner",
+          "s": 33.083,
+          "e": 33.607
+        },
+        {
+          "w": "successfully",
+          "s": 33.607,
+          "e": 34.653
+        },
+        {
+          "w": "engaged",
+          "s": 34.653,
+          "e": 35.263
+        },
+        {
+          "w": "the",
+          "s": 35.263,
+          "e": 35.525
+        },
+        {
+          "w": "ballistic",
+          "s": 35.525,
+          "e": 36.31
+        },
+        {
+          "w": "missile",
+          "s": 36.31,
+          "e": 36.92
+        },
+        {
+          "w": "target",
+          "s": 36.92,
+          "e": 37.443
+        },
+        {
+          "w": "with",
+          "s": 37.443,
+          "e": 37.792
+        },
+        {
+          "w": "an",
+          "s": 37.792,
+          "e": 37.967
+        },
+        {
+          "w": "SM-3.",
+          "s": 37.967,
+          "e": 38.403
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 38.6
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.003
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261129-26/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261129-26-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261129-26/ccf-20261129-26.mp4"
 }

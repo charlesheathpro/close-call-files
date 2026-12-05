@@ -1,7 +1,524 @@
 {
   "short_id": "ccf-20261129-20",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T01:11:28Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 219 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"d0a6fcf0e90de7bfde6e579202e11a3f\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T11:32:33Z",
+  "duration": 35.071,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "NASA fired this rocket engine at up to one hundred eleven percent power.",
+      "start": 0.05,
+      "end": 4.769,
+      "words": [
+        {
+          "w": "NASA",
+          "s": 0.05,
+          "e": 0.365
+        },
+        {
+          "w": "fired",
+          "s": 0.365,
+          "e": 0.758
+        },
+        {
+          "w": "this",
+          "s": 0.758,
+          "e": 1.073
+        },
+        {
+          "w": "rocket",
+          "s": 1.073,
+          "e": 1.544
+        },
+        {
+          "w": "engine",
+          "s": 1.544,
+          "e": 2.016
+        },
+        {
+          "w": "at",
+          "s": 2.016,
+          "e": 2.174
+        },
+        {
+          "w": "up",
+          "s": 2.174,
+          "e": 2.331
+        },
+        {
+          "w": "to",
+          "s": 2.331,
+          "e": 2.488
+        },
+        {
+          "w": "one",
+          "s": 2.488,
+          "e": 2.724
+        },
+        {
+          "w": "hundred",
+          "s": 2.724,
+          "e": 3.275
+        },
+        {
+          "w": "eleven",
+          "s": 3.275,
+          "e": 3.747
+        },
+        {
+          "w": "percent",
+          "s": 3.747,
+          "e": 4.297
+        },
+        {
+          "w": "power.",
+          "s": 4.297,
+          "e": 4.769
+        }
+      ]
+    },
+    {
+      "text": "It was RS-25 engine number zero five two five, on the Fred Haise Test Stand at Stennis Space Center.",
+      "start": 4.989,
+      "end": 12.778,
+      "words": [
+        {
+          "w": "It",
+          "s": 4.989,
+          "e": 5.179
+        },
+        {
+          "w": "was",
+          "s": 5.179,
+          "e": 5.464
+        },
+        {
+          "w": "RS-25",
+          "s": 5.464,
+          "e": 5.939
+        },
+        {
+          "w": "engine",
+          "s": 5.939,
+          "e": 6.509
+        },
+        {
+          "w": "number",
+          "s": 6.509,
+          "e": 7.079
+        },
+        {
+          "w": "zero",
+          "s": 7.079,
+          "e": 7.459
+        },
+        {
+          "w": "five",
+          "s": 7.459,
+          "e": 7.839
+        },
+        {
+          "w": "two",
+          "s": 7.839,
+          "e": 8.124
+        },
+        {
+          "w": "five,",
+          "s": 8.124,
+          "e": 8.599
+        },
+        {
+          "w": "on",
+          "s": 8.599,
+          "e": 8.788
+        },
+        {
+          "w": "the",
+          "s": 8.788,
+          "e": 9.073
+        },
+        {
+          "w": "Fred",
+          "s": 9.073,
+          "e": 9.453
+        },
+        {
+          "w": "Haise",
+          "s": 9.453,
+          "e": 9.928
+        },
+        {
+          "w": "Test",
+          "s": 9.928,
+          "e": 10.308
+        },
+        {
+          "w": "Stand",
+          "s": 10.308,
+          "e": 10.783
+        },
+        {
+          "w": "at",
+          "s": 10.783,
+          "e": 10.973
+        },
+        {
+          "w": "Stennis",
+          "s": 10.973,
+          "e": 11.638
+        },
+        {
+          "w": "Space",
+          "s": 11.638,
+          "e": 12.113
+        },
+        {
+          "w": "Center.",
+          "s": 12.113,
+          "e": 12.778
+        }
+      ]
+    },
+    {
+      "text": "The RS-25 burns liquid hydrogen and liquid oxygen, and four of them help launch NASA's Space Launch System.",
+      "start": 12.998,
+      "end": 21.212,
+      "words": [
+        {
+          "w": "The",
+          "s": 12.998,
+          "e": 13.271
+        },
+        {
+          "w": "RS-25",
+          "s": 13.271,
+          "e": 13.728
+        },
+        {
+          "w": "burns",
+          "s": 13.728,
+          "e": 14.184
+        },
+        {
+          "w": "liquid",
+          "s": 14.184,
+          "e": 14.732
+        },
+        {
+          "w": "hydrogen",
+          "s": 14.732,
+          "e": 15.462
+        },
+        {
+          "w": "and",
+          "s": 15.462,
+          "e": 15.736
+        },
+        {
+          "w": "liquid",
+          "s": 15.736,
+          "e": 16.283
+        },
+        {
+          "w": "oxygen,",
+          "s": 16.283,
+          "e": 16.922
+        },
+        {
+          "w": "and",
+          "s": 16.922,
+          "e": 17.196
+        },
+        {
+          "w": "four",
+          "s": 17.196,
+          "e": 17.561
+        },
+        {
+          "w": "of",
+          "s": 17.561,
+          "e": 17.743
+        },
+        {
+          "w": "them",
+          "s": 17.743,
+          "e": 18.109
+        },
+        {
+          "w": "help",
+          "s": 18.109,
+          "e": 18.474
+        },
+        {
+          "w": "launch",
+          "s": 18.474,
+          "e": 19.021
+        },
+        {
+          "w": "NASA's",
+          "s": 19.021,
+          "e": 19.569
+        },
+        {
+          "w": "Space",
+          "s": 19.569,
+          "e": 20.025
+        },
+        {
+          "w": "Launch",
+          "s": 20.025,
+          "e": 20.573
+        },
+        {
+          "w": "System.",
+          "s": 20.573,
+          "e": 21.212
+        }
+      ]
+    },
+    {
+      "text": "Operators kept it burning for about eight and a half minutes, five hundred seconds.",
+      "start": 21.432,
+      "end": 26.417,
+      "words": [
+        {
+          "w": "Operators",
+          "s": 21.432,
+          "e": 22.064
+        },
+        {
+          "w": "kept",
+          "s": 22.064,
+          "e": 22.344
+        },
+        {
+          "w": "it",
+          "s": 22.344,
+          "e": 22.485
+        },
+        {
+          "w": "burning",
+          "s": 22.485,
+          "e": 22.976
+        },
+        {
+          "w": "for",
+          "s": 22.976,
+          "e": 23.187
+        },
+        {
+          "w": "about",
+          "s": 23.187,
+          "e": 23.538
+        },
+        {
+          "w": "eight",
+          "s": 23.538,
+          "e": 23.889
+        },
+        {
+          "w": "and",
+          "s": 23.889,
+          "e": 24.1
+        },
+        {
+          "w": "a",
+          "s": 24.1,
+          "e": 24.24
+        },
+        {
+          "w": "half",
+          "s": 24.24,
+          "e": 24.521
+        },
+        {
+          "w": "minutes,",
+          "s": 24.521,
+          "e": 25.083
+        },
+        {
+          "w": "five",
+          "s": 25.083,
+          "e": 25.364
+        },
+        {
+          "w": "hundred",
+          "s": 25.364,
+          "e": 25.856
+        },
+        {
+          "w": "seconds.",
+          "s": 25.856,
+          "e": 26.417
+        }
+      ]
+    },
+    {
+      "text": "Then the engine shut down.",
+      "start": 26.637,
+      "end": 28.164,
+      "words": [
+        {
+          "w": "Then",
+          "s": 26.637,
+          "e": 26.915
+        },
+        {
+          "w": "the",
+          "s": 26.915,
+          "e": 27.123
+        },
+        {
+          "w": "engine",
+          "s": 27.123,
+          "e": 27.54
+        },
+        {
+          "w": "shut",
+          "s": 27.54,
+          "e": 27.817
+        },
+        {
+          "w": "down.",
+          "s": 27.817,
+          "e": 28.164
+        }
+      ]
+    },
+    {
+      "text": "The hot fire completed the fourth test series, clearing the way to build new RS-25 engines.",
+      "start": 28.384,
+      "end": 34.871,
+      "words": [
+        {
+          "w": "The",
+          "s": 28.384,
+          "e": 28.64
+        },
+        {
+          "w": "hot",
+          "s": 28.64,
+          "e": 28.896
+        },
+        {
+          "w": "fire",
+          "s": 28.896,
+          "e": 29.238
+        },
+        {
+          "w": "completed",
+          "s": 29.238,
+          "e": 30.006
+        },
+        {
+          "w": "the",
+          "s": 30.006,
+          "e": 30.262
+        },
+        {
+          "w": "fourth",
+          "s": 30.262,
+          "e": 30.774
+        },
+        {
+          "w": "test",
+          "s": 30.774,
+          "e": 31.115
+        },
+        {
+          "w": "series,",
+          "s": 31.115,
+          "e": 31.713
+        },
+        {
+          "w": "clearing",
+          "s": 31.713,
+          "e": 32.396
+        },
+        {
+          "w": "the",
+          "s": 32.396,
+          "e": 32.652
+        },
+        {
+          "w": "way",
+          "s": 32.652,
+          "e": 32.908
+        },
+        {
+          "w": "to",
+          "s": 32.908,
+          "e": 33.079
+        },
+        {
+          "w": "build",
+          "s": 33.079,
+          "e": 33.505
+        },
+        {
+          "w": "new",
+          "s": 33.505,
+          "e": 33.761
+        },
+        {
+          "w": "RS-25",
+          "s": 33.761,
+          "e": 34.188
+        },
+        {
+          "w": "engines.",
+          "s": 34.188,
+          "e": 34.871
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 35.1
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.029
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261129-20/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261129-20-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261129-20/ccf-20261129-20.mp4"
 }

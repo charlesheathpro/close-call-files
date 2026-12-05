@@ -1,7 +1,579 @@
 {
   "short_id": "ccf-20261129-29",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T05:01:46Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 248 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"b1e67de592da6127dc10319fa8180c22\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T11:22:16Z",
+  "duration": 39.704,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This rocket climbed into a twilight sky with a satellite that watches for missile launches.",
+      "start": 0.05,
+      "end": 5.916,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.347
+        },
+        {
+          "w": "rocket",
+          "s": 0.347,
+          "e": 0.793
+        },
+        {
+          "w": "climbed",
+          "s": 0.793,
+          "e": 1.312
+        },
+        {
+          "w": "into",
+          "s": 1.312,
+          "e": 1.609
+        },
+        {
+          "w": "a",
+          "s": 1.609,
+          "e": 1.758
+        },
+        {
+          "w": "twilight",
+          "s": 1.758,
+          "e": 2.352
+        },
+        {
+          "w": "sky",
+          "s": 2.352,
+          "e": 2.575
+        },
+        {
+          "w": "with",
+          "s": 2.575,
+          "e": 2.872
+        },
+        {
+          "w": "a",
+          "s": 2.872,
+          "e": 3.02
+        },
+        {
+          "w": "satellite",
+          "s": 3.02,
+          "e": 3.689
+        },
+        {
+          "w": "that",
+          "s": 3.689,
+          "e": 3.986
+        },
+        {
+          "w": "watches",
+          "s": 3.986,
+          "e": 4.505
+        },
+        {
+          "w": "for",
+          "s": 4.505,
+          "e": 4.728
+        },
+        {
+          "w": "missile",
+          "s": 4.728,
+          "e": 5.248
+        },
+        {
+          "w": "launches.",
+          "s": 5.248,
+          "e": 5.916
+        }
+      ]
+    },
+    {
+      "text": "It was a United Launch Alliance Atlas V, flying in its 421 version.",
+      "start": 6.136,
+      "end": 11.849,
+      "words": [
+        {
+          "w": "It",
+          "s": 6.136,
+          "e": 6.34
+        },
+        {
+          "w": "was",
+          "s": 6.34,
+          "e": 6.646
+        },
+        {
+          "w": "a",
+          "s": 6.646,
+          "e": 6.85
+        },
+        {
+          "w": "United",
+          "s": 6.85,
+          "e": 7.463
+        },
+        {
+          "w": "Launch",
+          "s": 7.463,
+          "e": 8.075
+        },
+        {
+          "w": "Alliance",
+          "s": 8.075,
+          "e": 8.891
+        },
+        {
+          "w": "Atlas",
+          "s": 8.891,
+          "e": 9.401
+        },
+        {
+          "w": "V,",
+          "s": 9.401,
+          "e": 9.605
+        },
+        {
+          "w": "flying",
+          "s": 9.605,
+          "e": 10.217
+        },
+        {
+          "w": "in",
+          "s": 10.217,
+          "e": 10.421
+        },
+        {
+          "w": "its",
+          "s": 10.421,
+          "e": 10.727
+        },
+        {
+          "w": "421",
+          "s": 10.727,
+          "e": 11.033
+        },
+        {
+          "w": "version.",
+          "s": 11.033,
+          "e": 11.849
+        }
+      ]
+    },
+    {
+      "text": "On board was the sixth Space Based Infrared System satellite, known as SBIRS GEO six.",
+      "start": 12.069,
+      "end": 18.19,
+      "words": [
+        {
+          "w": "On",
+          "s": 12.069,
+          "e": 12.242
+        },
+        {
+          "w": "board",
+          "s": 12.242,
+          "e": 12.673
+        },
+        {
+          "w": "was",
+          "s": 12.673,
+          "e": 12.931
+        },
+        {
+          "w": "the",
+          "s": 12.931,
+          "e": 13.19
+        },
+        {
+          "w": "sixth",
+          "s": 13.19,
+          "e": 13.621
+        },
+        {
+          "w": "Space",
+          "s": 13.621,
+          "e": 14.052
+        },
+        {
+          "w": "Based",
+          "s": 14.052,
+          "e": 14.483
+        },
+        {
+          "w": "Infrared",
+          "s": 14.483,
+          "e": 15.173
+        },
+        {
+          "w": "System",
+          "s": 15.173,
+          "e": 15.69
+        },
+        {
+          "w": "satellite,",
+          "s": 15.69,
+          "e": 16.552
+        },
+        {
+          "w": "known",
+          "s": 16.552,
+          "e": 16.983
+        },
+        {
+          "w": "as",
+          "s": 16.983,
+          "e": 17.156
+        },
+        {
+          "w": "SBIRS",
+          "s": 17.156,
+          "e": 17.587
+        },
+        {
+          "w": "GEO",
+          "s": 17.587,
+          "e": 17.845
+        },
+        {
+          "w": "six.",
+          "s": 17.845,
+          "e": 18.19
+        }
+      ]
+    },
+    {
+      "text": "From high orbit, SBIRS satellites watch for the infrared heat of missile launches across the Earth.",
+      "start": 18.41,
+      "end": 24.962,
+      "words": [
+        {
+          "w": "From",
+          "s": 18.41,
+          "e": 18.722
+        },
+        {
+          "w": "high",
+          "s": 18.722,
+          "e": 19.034
+        },
+        {
+          "w": "orbit,",
+          "s": 19.034,
+          "e": 19.502
+        },
+        {
+          "w": "SBIRS",
+          "s": 19.502,
+          "e": 19.892
+        },
+        {
+          "w": "satellites",
+          "s": 19.892,
+          "e": 20.672
+        },
+        {
+          "w": "watch",
+          "s": 20.672,
+          "e": 21.062
+        },
+        {
+          "w": "for",
+          "s": 21.062,
+          "e": 21.296
+        },
+        {
+          "w": "the",
+          "s": 21.296,
+          "e": 21.53
+        },
+        {
+          "w": "infrared",
+          "s": 21.53,
+          "e": 22.154
+        },
+        {
+          "w": "heat",
+          "s": 22.154,
+          "e": 22.466
+        },
+        {
+          "w": "of",
+          "s": 22.466,
+          "e": 22.622
+        },
+        {
+          "w": "missile",
+          "s": 22.622,
+          "e": 23.168
+        },
+        {
+          "w": "launches",
+          "s": 23.168,
+          "e": 23.792
+        },
+        {
+          "w": "across",
+          "s": 23.792,
+          "e": 24.26
+        },
+        {
+          "w": "the",
+          "s": 24.26,
+          "e": 24.494
+        },
+        {
+          "w": "Earth.",
+          "s": 24.494,
+          "e": 24.962
+        }
+      ]
+    },
+    {
+      "text": "The 421 version flies with two solid rocket boosters strapped to its side. They burn out in the first minutes of flight.",
+      "start": 25.182,
+      "end": 33.902,
+      "words": [
+        {
+          "w": "The",
+          "s": 25.182,
+          "e": 25.447
+        },
+        {
+          "w": "421",
+          "s": 25.447,
+          "e": 25.711
+        },
+        {
+          "w": "version",
+          "s": 25.711,
+          "e": 26.327
+        },
+        {
+          "w": "flies",
+          "s": 26.327,
+          "e": 26.768
+        },
+        {
+          "w": "with",
+          "s": 26.768,
+          "e": 27.12
+        },
+        {
+          "w": "two",
+          "s": 27.12,
+          "e": 27.384
+        },
+        {
+          "w": "solid",
+          "s": 27.384,
+          "e": 27.825
+        },
+        {
+          "w": "rocket",
+          "s": 27.825,
+          "e": 28.353
+        },
+        {
+          "w": "boosters",
+          "s": 28.353,
+          "e": 29.058
+        },
+        {
+          "w": "strapped",
+          "s": 29.058,
+          "e": 29.762
+        },
+        {
+          "w": "to",
+          "s": 29.762,
+          "e": 29.938
+        },
+        {
+          "w": "its",
+          "s": 29.938,
+          "e": 30.203
+        },
+        {
+          "w": "side.",
+          "s": 30.203,
+          "e": 30.643
+        },
+        {
+          "w": "They",
+          "s": 30.643,
+          "e": 30.995
+        },
+        {
+          "w": "burn",
+          "s": 30.995,
+          "e": 31.348
+        },
+        {
+          "w": "out",
+          "s": 31.348,
+          "e": 31.612
+        },
+        {
+          "w": "in",
+          "s": 31.612,
+          "e": 31.788
+        },
+        {
+          "w": "the",
+          "s": 31.788,
+          "e": 32.052
+        },
+        {
+          "w": "first",
+          "s": 32.052,
+          "e": 32.493
+        },
+        {
+          "w": "minutes",
+          "s": 32.493,
+          "e": 33.109
+        },
+        {
+          "w": "of",
+          "s": 33.109,
+          "e": 33.285
+        },
+        {
+          "w": "flight.",
+          "s": 33.285,
+          "e": 33.902
+        }
+      ]
+    },
+    {
+      "text": "The Atlas V carried the sixth SBIRS satellite up and away across the twilight sky.",
+      "start": 34.122,
+      "end": 39.504,
+      "words": [
+        {
+          "w": "The",
+          "s": 34.122,
+          "e": 34.356
+        },
+        {
+          "w": "Atlas",
+          "s": 34.356,
+          "e": 34.746
+        },
+        {
+          "w": "V",
+          "s": 34.746,
+          "e": 34.902
+        },
+        {
+          "w": "carried",
+          "s": 34.902,
+          "e": 35.448
+        },
+        {
+          "w": "the",
+          "s": 35.448,
+          "e": 35.682
+        },
+        {
+          "w": "sixth",
+          "s": 35.682,
+          "e": 36.072
+        },
+        {
+          "w": "SBIRS",
+          "s": 36.072,
+          "e": 36.462
+        },
+        {
+          "w": "satellite",
+          "s": 36.462,
+          "e": 37.164
+        },
+        {
+          "w": "up",
+          "s": 37.164,
+          "e": 37.32
+        },
+        {
+          "w": "and",
+          "s": 37.32,
+          "e": 37.554
+        },
+        {
+          "w": "away",
+          "s": 37.554,
+          "e": 37.866
+        },
+        {
+          "w": "across",
+          "s": 37.866,
+          "e": 38.334
+        },
+        {
+          "w": "the",
+          "s": 38.334,
+          "e": 38.568
+        },
+        {
+          "w": "twilight",
+          "s": 38.568,
+          "e": 39.192
+        },
+        {
+          "w": "sky.",
+          "s": 39.192,
+          "e": 39.504
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 39.7
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.004
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261129-29/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261129-29-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261129-29/ccf-20261129-29.mp4"
 }

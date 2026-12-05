@@ -1,7 +1,497 @@
 {
   "short_id": "ccf-20261129-22",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T01:21:48Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 223 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"75895fc1292ee7386a89ffcad4399d4c\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T11:29:59Z",
+  "duration": 38.138,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "These stealth jets took off for a show of force over Korea, after a North Korean missile launch.",
+      "start": 0.05,
+      "end": 5.806,
+      "words": [
+        {
+          "w": "These",
+          "s": 0.05,
+          "e": 0.405
+        },
+        {
+          "w": "stealth",
+          "s": 0.405,
+          "e": 0.903
+        },
+        {
+          "w": "jets",
+          "s": 0.903,
+          "e": 1.187
+        },
+        {
+          "w": "took",
+          "s": 1.187,
+          "e": 1.471
+        },
+        {
+          "w": "off",
+          "s": 1.471,
+          "e": 1.685
+        },
+        {
+          "w": "for",
+          "s": 1.685,
+          "e": 1.898
+        },
+        {
+          "w": "a",
+          "s": 1.898,
+          "e": 2.04
+        },
+        {
+          "w": "show",
+          "s": 2.04,
+          "e": 2.324
+        },
+        {
+          "w": "of",
+          "s": 2.324,
+          "e": 2.466
+        },
+        {
+          "w": "force",
+          "s": 2.466,
+          "e": 2.822
+        },
+        {
+          "w": "over",
+          "s": 2.822,
+          "e": 3.106
+        },
+        {
+          "w": "Korea,",
+          "s": 3.106,
+          "e": 3.532
+        },
+        {
+          "w": "after",
+          "s": 3.532,
+          "e": 3.888
+        },
+        {
+          "w": "a",
+          "s": 3.888,
+          "e": 4.03
+        },
+        {
+          "w": "North",
+          "s": 4.03,
+          "e": 4.385
+        },
+        {
+          "w": "Korean",
+          "s": 4.385,
+          "e": 4.811
+        },
+        {
+          "w": "missile",
+          "s": 4.811,
+          "e": 5.309
+        },
+        {
+          "w": "launch.",
+          "s": 5.309,
+          "e": 5.806
+        }
+      ]
+    },
+    {
+      "text": "They were Marine F-35Bs of squadron VMFA-121, launching from Marine Corps Air Station Iwakuni, Japan.",
+      "start": 6.026,
+      "end": 15.97,
+      "words": [
+        {
+          "w": "They",
+          "s": 6.026,
+          "e": 6.484
+        },
+        {
+          "w": "were",
+          "s": 6.484,
+          "e": 6.941
+        },
+        {
+          "w": "Marine",
+          "s": 6.941,
+          "e": 7.626
+        },
+        {
+          "w": "F-35Bs",
+          "s": 7.626,
+          "e": 8.312
+        },
+        {
+          "w": "of",
+          "s": 8.312,
+          "e": 8.541
+        },
+        {
+          "w": "squadron",
+          "s": 8.541,
+          "e": 9.455
+        },
+        {
+          "w": "VMFA-121,",
+          "s": 9.455,
+          "e": 10.484
+        },
+        {
+          "w": "launching",
+          "s": 10.484,
+          "e": 11.512
+        },
+        {
+          "w": "from",
+          "s": 11.512,
+          "e": 11.97
+        },
+        {
+          "w": "Marine",
+          "s": 11.97,
+          "e": 12.655
+        },
+        {
+          "w": "Corps",
+          "s": 12.655,
+          "e": 13.227
+        },
+        {
+          "w": "Air",
+          "s": 13.227,
+          "e": 13.57
+        },
+        {
+          "w": "Station",
+          "s": 13.57,
+          "e": 14.37
+        },
+        {
+          "w": "Iwakuni,",
+          "s": 14.37,
+          "e": 15.284
+        },
+        {
+          "w": "Japan.",
+          "s": 15.284,
+          "e": 15.97
+        }
+      ]
+    },
+    {
+      "text": "They joined U.S. Air Force, Japanese and South Korean jets in one sequenced mission.",
+      "start": 16.19,
+      "end": 22.287,
+      "words": [
+        {
+          "w": "They",
+          "s": 16.19,
+          "e": 16.533
+        },
+        {
+          "w": "joined",
+          "s": 16.533,
+          "e": 17.049
+        },
+        {
+          "w": "U.S.",
+          "s": 17.049,
+          "e": 17.392
+        },
+        {
+          "w": "Air",
+          "s": 17.392,
+          "e": 17.65
+        },
+        {
+          "w": "Force,",
+          "s": 17.65,
+          "e": 18.165
+        },
+        {
+          "w": "Japanese",
+          "s": 18.165,
+          "e": 18.852
+        },
+        {
+          "w": "and",
+          "s": 18.852,
+          "e": 19.11
+        },
+        {
+          "w": "South",
+          "s": 19.11,
+          "e": 19.539
+        },
+        {
+          "w": "Korean",
+          "s": 19.539,
+          "e": 20.054
+        },
+        {
+          "w": "jets",
+          "s": 20.054,
+          "e": 20.398
+        },
+        {
+          "w": "in",
+          "s": 20.398,
+          "e": 20.569
+        },
+        {
+          "w": "one",
+          "s": 20.569,
+          "e": 20.827
+        },
+        {
+          "w": "sequenced",
+          "s": 20.827,
+          "e": 21.6
+        },
+        {
+          "w": "mission.",
+          "s": 21.6,
+          "e": 22.287
+        }
+      ]
+    },
+    {
+      "text": "The F-35B is the short takeoff, vertical landing version, built to fly from short runways and small ships.",
+      "start": 22.507,
+      "end": 30.762,
+      "words": [
+        {
+          "w": "The",
+          "s": 22.507,
+          "e": 22.785
+        },
+        {
+          "w": "F-35B",
+          "s": 22.785,
+          "e": 23.249
+        },
+        {
+          "w": "is",
+          "s": 23.249,
+          "e": 23.434
+        },
+        {
+          "w": "the",
+          "s": 23.434,
+          "e": 23.713
+        },
+        {
+          "w": "short",
+          "s": 23.713,
+          "e": 24.176
+        },
+        {
+          "w": "takeoff,",
+          "s": 24.176,
+          "e": 24.919
+        },
+        {
+          "w": "vertical",
+          "s": 24.919,
+          "e": 25.661
+        },
+        {
+          "w": "landing",
+          "s": 25.661,
+          "e": 26.31
+        },
+        {
+          "w": "version,",
+          "s": 26.31,
+          "e": 27.052
+        },
+        {
+          "w": "built",
+          "s": 27.052,
+          "e": 27.516
+        },
+        {
+          "w": "to",
+          "s": 27.516,
+          "e": 27.701
+        },
+        {
+          "w": "fly",
+          "s": 27.701,
+          "e": 27.98
+        },
+        {
+          "w": "from",
+          "s": 27.98,
+          "e": 28.351
+        },
+        {
+          "w": "short",
+          "s": 28.351,
+          "e": 28.814
+        },
+        {
+          "w": "runways",
+          "s": 28.814,
+          "e": 29.464
+        },
+        {
+          "w": "and",
+          "s": 29.464,
+          "e": 29.742
+        },
+        {
+          "w": "small",
+          "s": 29.742,
+          "e": 30.206
+        },
+        {
+          "w": "ships.",
+          "s": 30.206,
+          "e": 30.762
+        }
+      ]
+    },
+    {
+      "text": "The F-35Bs lifted off from Iwakuni and flew the show of force over the Korean peninsula.",
+      "start": 30.982,
+      "end": 37.938,
+      "words": [
+        {
+          "w": "The",
+          "s": 30.982,
+          "e": 31.268
+        },
+        {
+          "w": "F-35Bs",
+          "s": 31.268,
+          "e": 31.84
+        },
+        {
+          "w": "lifted",
+          "s": 31.84,
+          "e": 32.412
+        },
+        {
+          "w": "off",
+          "s": 32.412,
+          "e": 32.697
+        },
+        {
+          "w": "from",
+          "s": 32.697,
+          "e": 33.079
+        },
+        {
+          "w": "Iwakuni",
+          "s": 33.079,
+          "e": 33.746
+        },
+        {
+          "w": "and",
+          "s": 33.746,
+          "e": 34.031
+        },
+        {
+          "w": "flew",
+          "s": 34.031,
+          "e": 34.413
+        },
+        {
+          "w": "the",
+          "s": 34.413,
+          "e": 34.698
+        },
+        {
+          "w": "show",
+          "s": 34.698,
+          "e": 35.079
+        },
+        {
+          "w": "of",
+          "s": 35.079,
+          "e": 35.27
+        },
+        {
+          "w": "force",
+          "s": 35.27,
+          "e": 35.746
+        },
+        {
+          "w": "over",
+          "s": 35.746,
+          "e": 36.128
+        },
+        {
+          "w": "the",
+          "s": 36.128,
+          "e": 36.413
+        },
+        {
+          "w": "Korean",
+          "s": 36.413,
+          "e": 36.985
+        },
+        {
+          "w": "peninsula.",
+          "s": 36.985,
+          "e": 37.938
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 38.17
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.028
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261129-22/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261129-22-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261129-22/ccf-20261129-22.mp4"
 }

@@ -1,7 +1,437 @@
 {
   "short_id": "ccf-20261129-28",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T05:01:45Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 165 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"f93c322cdb063eb145bf728f6d3c9d26\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T11:23:17Z",
+  "duration": 28.308,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "That white streak is a live missile this F-16 just fired.",
+      "start": 0.05,
+      "end": 4.019,
+      "words": [
+        {
+          "w": "That",
+          "s": 0.05,
+          "e": 0.381
+        },
+        {
+          "w": "white",
+          "s": 0.381,
+          "e": 0.794
+        },
+        {
+          "w": "streak",
+          "s": 0.794,
+          "e": 1.29
+        },
+        {
+          "w": "is",
+          "s": 1.29,
+          "e": 1.456
+        },
+        {
+          "w": "a",
+          "s": 1.456,
+          "e": 1.621
+        },
+        {
+          "w": "live",
+          "s": 1.621,
+          "e": 1.952
+        },
+        {
+          "w": "missile",
+          "s": 1.952,
+          "e": 2.53
+        },
+        {
+          "w": "this",
+          "s": 2.53,
+          "e": 2.861
+        },
+        {
+          "w": "F-16",
+          "s": 2.861,
+          "e": 3.192
+        },
+        {
+          "w": "just",
+          "s": 3.192,
+          "e": 3.523
+        },
+        {
+          "w": "fired.",
+          "s": 3.523,
+          "e": 4.019
+        }
+      ]
+    },
+    {
+      "text": "The pilot flew with the New Jersey Air National Guard, on May thirteenth, 2015.",
+      "start": 4.239,
+      "end": 10.177,
+      "words": [
+        {
+          "w": "The",
+          "s": 4.239,
+          "e": 4.509
+        },
+        {
+          "w": "pilot",
+          "s": 4.509,
+          "e": 4.958
+        },
+        {
+          "w": "flew",
+          "s": 4.958,
+          "e": 5.318
+        },
+        {
+          "w": "with",
+          "s": 5.318,
+          "e": 5.678
+        },
+        {
+          "w": "the",
+          "s": 5.678,
+          "e": 5.948
+        },
+        {
+          "w": "New",
+          "s": 5.948,
+          "e": 6.218
+        },
+        {
+          "w": "Jersey",
+          "s": 6.218,
+          "e": 6.758
+        },
+        {
+          "w": "Air",
+          "s": 6.758,
+          "e": 7.028
+        },
+        {
+          "w": "National",
+          "s": 7.028,
+          "e": 7.747
+        },
+        {
+          "w": "Guard,",
+          "s": 7.747,
+          "e": 8.287
+        },
+        {
+          "w": "on",
+          "s": 8.287,
+          "e": 8.467
+        },
+        {
+          "w": "May",
+          "s": 8.467,
+          "e": 8.737
+        },
+        {
+          "w": "thirteenth,",
+          "s": 8.737,
+          "e": 9.727
+        },
+        {
+          "w": "2015.",
+          "s": 9.727,
+          "e": 10.177
+        }
+      ]
+    },
+    {
+      "text": "It was an AIM-120 AMRAAM, fired at a small drone during an Air Force evaluation called Combat Archer.",
+      "start": 10.397,
+      "end": 18.484,
+      "words": [
+        {
+          "w": "It",
+          "s": 10.397,
+          "e": 10.587
+        },
+        {
+          "w": "was",
+          "s": 10.587,
+          "e": 10.872
+        },
+        {
+          "w": "an",
+          "s": 10.872,
+          "e": 11.063
+        },
+        {
+          "w": "AIM-120",
+          "s": 11.063,
+          "e": 11.729
+        },
+        {
+          "w": "AMRAAM,",
+          "s": 11.729,
+          "e": 12.395
+        },
+        {
+          "w": "fired",
+          "s": 12.395,
+          "e": 12.87
+        },
+        {
+          "w": "at",
+          "s": 12.87,
+          "e": 13.061
+        },
+        {
+          "w": "a",
+          "s": 13.061,
+          "e": 13.251
+        },
+        {
+          "w": "small",
+          "s": 13.251,
+          "e": 13.727
+        },
+        {
+          "w": "drone",
+          "s": 13.727,
+          "e": 14.202
+        },
+        {
+          "w": "during",
+          "s": 14.202,
+          "e": 14.773
+        },
+        {
+          "w": "an",
+          "s": 14.773,
+          "e": 14.964
+        },
+        {
+          "w": "Air",
+          "s": 14.964,
+          "e": 15.249
+        },
+        {
+          "w": "Force",
+          "s": 15.249,
+          "e": 15.725
+        },
+        {
+          "w": "evaluation",
+          "s": 15.725,
+          "e": 16.676
+        },
+        {
+          "w": "called",
+          "s": 16.676,
+          "e": 17.247
+        },
+        {
+          "w": "Combat",
+          "s": 17.247,
+          "e": 17.818
+        },
+        {
+          "w": "Archer.",
+          "s": 17.818,
+          "e": 18.484
+        }
+      ]
+    },
+    {
+      "text": "An AMRAAM carries its own radar, so the pilot can fire and turn away.",
+      "start": 18.704,
+      "end": 23.268,
+      "words": [
+        {
+          "w": "An",
+          "s": 18.704,
+          "e": 18.867
+        },
+        {
+          "w": "AMRAAM",
+          "s": 18.867,
+          "e": 19.356
+        },
+        {
+          "w": "carries",
+          "s": 19.356,
+          "e": 19.927
+        },
+        {
+          "w": "its",
+          "s": 19.927,
+          "e": 20.171
+        },
+        {
+          "w": "own",
+          "s": 20.171,
+          "e": 20.416
+        },
+        {
+          "w": "radar,",
+          "s": 20.416,
+          "e": 20.905
+        },
+        {
+          "w": "so",
+          "s": 20.905,
+          "e": 21.068
+        },
+        {
+          "w": "the",
+          "s": 21.068,
+          "e": 21.312
+        },
+        {
+          "w": "pilot",
+          "s": 21.312,
+          "e": 21.72
+        },
+        {
+          "w": "can",
+          "s": 21.72,
+          "e": 21.964
+        },
+        {
+          "w": "fire",
+          "s": 21.964,
+          "e": 22.29
+        },
+        {
+          "w": "and",
+          "s": 22.29,
+          "e": 22.535
+        },
+        {
+          "w": "turn",
+          "s": 22.535,
+          "e": 22.861
+        },
+        {
+          "w": "away.",
+          "s": 22.861,
+          "e": 23.268
+        }
+      ]
+    },
+    {
+      "text": "The AMRAAM raced away from the F-16, out toward its drone target.",
+      "start": 23.488,
+      "end": 28.108,
+      "words": [
+        {
+          "w": "The",
+          "s": 23.488,
+          "e": 23.745
+        },
+        {
+          "w": "AMRAAM",
+          "s": 23.745,
+          "e": 24.258
+        },
+        {
+          "w": "raced",
+          "s": 24.258,
+          "e": 24.686
+        },
+        {
+          "w": "away",
+          "s": 24.686,
+          "e": 25.028
+        },
+        {
+          "w": "from",
+          "s": 25.028,
+          "e": 25.37
+        },
+        {
+          "w": "the",
+          "s": 25.37,
+          "e": 25.627
+        },
+        {
+          "w": "F-16,",
+          "s": 25.627,
+          "e": 26.055
+        },
+        {
+          "w": "out",
+          "s": 26.055,
+          "e": 26.311
+        },
+        {
+          "w": "toward",
+          "s": 26.311,
+          "e": 26.824
+        },
+        {
+          "w": "its",
+          "s": 26.824,
+          "e": 27.081
+        },
+        {
+          "w": "drone",
+          "s": 27.081,
+          "e": 27.509
+        },
+        {
+          "w": "target.",
+          "s": 27.509,
+          "e": 28.108
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 28.33
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.025
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261129-28/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261129-28-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261129-28/ccf-20261129-28.mp4"
 }

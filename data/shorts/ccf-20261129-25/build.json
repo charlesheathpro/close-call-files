@@ -1,7 +1,300 @@
 {
   "short_id": "ccf-20261129-25",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T04:53:36Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 110 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"e0a605000276e28fb9ba29fe7cf1135f\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T11:26:11Z",
+  "duration": 17.619,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "A ship killing missile just blasted off this deck.",
+      "start": 0.05,
+      "end": 2.95,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.185
+        },
+        {
+          "w": "ship",
+          "s": 0.185,
+          "e": 0.455
+        },
+        {
+          "w": "killing",
+          "s": 0.455,
+          "e": 0.927
+        },
+        {
+          "w": "missile",
+          "s": 0.927,
+          "e": 1.399
+        },
+        {
+          "w": "just",
+          "s": 1.399,
+          "e": 1.668
+        },
+        {
+          "w": "blasted",
+          "s": 1.668,
+          "e": 2.141
+        },
+        {
+          "w": "off",
+          "s": 2.141,
+          "e": 2.343
+        },
+        {
+          "w": "this",
+          "s": 2.343,
+          "e": 2.613
+        },
+        {
+          "w": "deck.",
+          "s": 2.613,
+          "e": 2.95
+        }
+      ]
+    },
+    {
+      "text": "USS Gabrielle Giffords fired it in the Philippine Sea, October first, 2019.",
+      "start": 3.17,
+      "end": 9.597,
+      "words": [
+        {
+          "w": "USS",
+          "s": 3.17,
+          "e": 3.471
+        },
+        {
+          "w": "Gabrielle",
+          "s": 3.471,
+          "e": 4.375
+        },
+        {
+          "w": "Giffords",
+          "s": 4.375,
+          "e": 5.178
+        },
+        {
+          "w": "fired",
+          "s": 5.178,
+          "e": 5.681
+        },
+        {
+          "w": "it",
+          "s": 5.681,
+          "e": 5.881
+        },
+        {
+          "w": "in",
+          "s": 5.881,
+          "e": 6.082
+        },
+        {
+          "w": "the",
+          "s": 6.082,
+          "e": 6.384
+        },
+        {
+          "w": "Philippine",
+          "s": 6.384,
+          "e": 7.388
+        },
+        {
+          "w": "Sea,",
+          "s": 7.388,
+          "e": 7.79
+        },
+        {
+          "w": "October",
+          "s": 7.79,
+          "e": 8.493
+        },
+        {
+          "w": "first,",
+          "s": 8.493,
+          "e": 9.095
+        },
+        {
+          "w": "2019.",
+          "s": 9.095,
+          "e": 9.597
+        }
+      ]
+    },
+    {
+      "text": "A Naval Strike Missile is built to find and destroy enemy ships.",
+      "start": 9.817,
+      "end": 13.937,
+      "words": [
+        {
+          "w": "A",
+          "s": 9.817,
+          "e": 9.97
+        },
+        {
+          "w": "Naval",
+          "s": 9.97,
+          "e": 10.351
+        },
+        {
+          "w": "Strike",
+          "s": 10.351,
+          "e": 10.809
+        },
+        {
+          "w": "Missile",
+          "s": 10.809,
+          "e": 11.343
+        },
+        {
+          "w": "is",
+          "s": 11.343,
+          "e": 11.496
+        },
+        {
+          "w": "built",
+          "s": 11.496,
+          "e": 11.877
+        },
+        {
+          "w": "to",
+          "s": 11.877,
+          "e": 12.03
+        },
+        {
+          "w": "find",
+          "s": 12.03,
+          "e": 12.335
+        },
+        {
+          "w": "and",
+          "s": 12.335,
+          "e": 12.564
+        },
+        {
+          "w": "destroy",
+          "s": 12.564,
+          "e": 13.098
+        },
+        {
+          "w": "enemy",
+          "s": 13.098,
+          "e": 13.479
+        },
+        {
+          "w": "ships.",
+          "s": 13.479,
+          "e": 13.937
+        }
+      ]
+    },
+    {
+      "text": "The missile tore away and streaked off toward the horizon.",
+      "start": 14.157,
+      "end": 17.419,
+      "words": [
+        {
+          "w": "The",
+          "s": 14.157,
+          "e": 14.357
+        },
+        {
+          "w": "missile",
+          "s": 14.357,
+          "e": 14.823
+        },
+        {
+          "w": "tore",
+          "s": 14.823,
+          "e": 15.089
+        },
+        {
+          "w": "away",
+          "s": 15.089,
+          "e": 15.355
+        },
+        {
+          "w": "and",
+          "s": 15.355,
+          "e": 15.555
+        },
+        {
+          "w": "streaked",
+          "s": 15.555,
+          "e": 16.087
+        },
+        {
+          "w": "off",
+          "s": 16.087,
+          "e": 16.287
+        },
+        {
+          "w": "toward",
+          "s": 16.287,
+          "e": 16.686
+        },
+        {
+          "w": "the",
+          "s": 16.686,
+          "e": 16.886
+        },
+        {
+          "w": "horizon.",
+          "s": 16.886,
+          "e": 17.419
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 17.63
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.014
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261129-25/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261129-25-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261129-25/ccf-20261129-25.mp4"
 }
