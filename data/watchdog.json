@@ -1,23 +1,23 @@
 {
- "at": "2026-12-04T23:32:00Z",
+ "at": "2026-12-05T02:54:38Z",
  "healthy": false,
  "numbers": {
-  "passed": 43,
-  "needs_build": 0,
-  "needs_qa": 0,
-  "build_failed": 282,
-  "uploaded": 335,
-  "dropped": 124,
-  "scheduled_next_48h": 4,
-  "scheduled_dec05_mt": 1
+  "dropped": 148,
+  "uploaded": 346,
+  "passed": 57,
+  "build_failed": 236,
+  "scheduled_next_48h": 11,
+  "scheduled_by_mt_day": {
+   "2026-12-03": 4,
+   "2026-12-04": 10,
+   "2026-12-05": 10,
+   "2026-12-06": 1
+  }
  },
- "note": "ElevenLabs still at 0 credits. Switched the narrator to Kokoro am_michael (ElevenLabs block kept as voice.elevenlabs_backup in config/channel.json). 48 Kokoro rebuilds this run, all OK after the shot-share fix; QA passed 19, dropped 20, fixed and rebuilt 3. The YouTube daily cap lifts 2026-12-05T02:28Z, and the 43 passed Shorts cover Dec 5 to Dec 8.",
+ "note": "YouTube's daily upload cap lifted at 02:28Z and the upload watcher posted 10 at 02:40Z, filling Dec 5 MT. Dec 6 MT has 1 so far; the next 10 go out when the cap reopens about 02:40Z Dec 6. Supply is ample (passed Shorts cover about 5 days), so no editor pass was needed. QA this run: 49 reviewed, 25 passed (one after a sourcing fix and rebuild), 24 dropped. Narrator is still Kokoro (ElevenLabs at 0 credits); scheduled builds keep draining the build_failed backlog 16 per run.",
  "fixed": [
-  "voice engine switched to Kokoro (321 builds were blocked on the ElevenLabs quota)",
-  "build.py: proportional shot-share fallback when one short shot breaks equal shares (Kokoro reads a little slower)",
-  "build.py: scheduled builds now retry ElevenLabs-quota failures, newest first, 16 per run, so the backlog drains on its own; triggers/build-ids emptied",
-  "Control Room: 5 of 6 datasets refreshed and read back (summary upload was blocked by a permission check this run)"
+  "QA fixed ccf-20261203-16 (two unsourced lines), rebuilt and passed r2"
  ],
- "todo_next_run": "QA the Kokoro builds landing every 2 h (ccf-20261203-29 and older). If no upload lands after 02:28Z Dec 5, push date > triggers/upload. To go back to Brian once credits are added, copy voice.elevenlabs_backup over the voice block.",
- "needs_charles": "The narrator is now Kokoro instead of ElevenLabs Brian, because ElevenLabs is at 0 credits. Add credits if you want Brian back."
+ "todo_next_run": "QA the next Kokoro backlog builds (ccf-20261202-22 and older). Dec 6 MT fills when the cap reopens; if no upload lands after about 03:00Z Dec 6, push date > triggers/upload.",
+ "needs_charles": "Narrator is Kokoro instead of ElevenLabs Brian until ElevenLabs credits are added. The binding limit on output is YouTube's 10-uploads-a-day cap on this channel, not supply."
 }
