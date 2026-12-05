@@ -2,16 +2,16 @@
   "at": "2026-12-05T18:49:52Z",
   "healthy": false,
   "numbers": {
-    "dropped": 258,
+    "dropped": 261,
     "uploaded": 346,
-    "passed": 113,
+    "passed": 124,
     "build_failed": 69,
-    "needs_qa": 14,
+    "needs_qa": 0,
     "scheduled_next_48h": 7,
     "scheduled_by_mt_day_future": {
       "2026-12-05": 6,
       "2026-12-06": 1
     }
   },
-  "note": "Only gap is Dec 6 MT, caused by YouTube's daily uploadLimitExceeded cap active until about 02:42Z Dec 6; the upload run on watch fills Dec 6 when it lifts. Supply is ample (passed queue covers about 10 days at the cap), so no editor pass. Harvest running now, builds, uploads and stats landing; no repeated build error in 24 h; no auth or upload_error alerts. QA this run: 30 reviewed, 19 passed (2 after fixes), 11 dropped."
+  "note": "Only gap is Dec 6 MT, caused by YouTube's daily uploadLimitExceeded cap active until about 02:42Z Dec 6; the upload run on watch fills Dec 6 when it lifts. Supply is ample (passed queue covers about 10 days at the cap), so no editor pass. Harvest running now, builds, uploads and stats landing; no repeated build error in 24 h; no auth or upload_error alerts. QA this run: 44 reviewed, 30 passed (2 after fixes), 14 dropped."
 }
