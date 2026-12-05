@@ -1,7 +1,730 @@
 {
   "short_id": "ccf-20261124-26",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-25T05:00:09Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 312 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"b275b9b6172df637efcbe03375b8ae0c\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T19:42:37Z",
+  "duration": 47.225,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This rocket was sending a lander to the Moon's south pole.",
+      "start": 0.05,
+      "end": 3.289,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.314
+        },
+        {
+          "w": "rocket",
+          "s": 0.314,
+          "e": 0.711
+        },
+        {
+          "w": "was",
+          "s": 0.711,
+          "e": 0.909
+        },
+        {
+          "w": "sending",
+          "s": 0.909,
+          "e": 1.372
+        },
+        {
+          "w": "a",
+          "s": 1.372,
+          "e": 1.504
+        },
+        {
+          "w": "lander",
+          "s": 1.504,
+          "e": 1.901
+        },
+        {
+          "w": "to",
+          "s": 1.901,
+          "e": 2.033
+        },
+        {
+          "w": "the",
+          "s": 2.033,
+          "e": 2.231
+        },
+        {
+          "w": "Moon's",
+          "s": 2.231,
+          "e": 2.628
+        },
+        {
+          "w": "south",
+          "s": 2.628,
+          "e": 2.958
+        },
+        {
+          "w": "pole.",
+          "s": 2.958,
+          "e": 3.289
+        }
+      ]
+    },
+    {
+      "text": "A Falcon 9 lifted off from Launch Complex 39A at Kennedy at seven sixteen at night, February twenty-sixth, 2025.",
+      "start": 3.509,
+      "end": 13.077,
+      "words": [
+        {
+          "w": "A",
+          "s": 3.509,
+          "e": 3.708
+        },
+        {
+          "w": "Falcon",
+          "s": 3.708,
+          "e": 4.306
+        },
+        {
+          "w": "9",
+          "s": 4.306,
+          "e": 4.505
+        },
+        {
+          "w": "lifted",
+          "s": 4.505,
+          "e": 5.103
+        },
+        {
+          "w": "off",
+          "s": 5.103,
+          "e": 5.402
+        },
+        {
+          "w": "from",
+          "s": 5.402,
+          "e": 5.801
+        },
+        {
+          "w": "Launch",
+          "s": 5.801,
+          "e": 6.399
+        },
+        {
+          "w": "Complex",
+          "s": 6.399,
+          "e": 7.097
+        },
+        {
+          "w": "39A",
+          "s": 7.097,
+          "e": 7.396
+        },
+        {
+          "w": "at",
+          "s": 7.396,
+          "e": 7.595
+        },
+        {
+          "w": "Kennedy",
+          "s": 7.595,
+          "e": 8.293
+        },
+        {
+          "w": "at",
+          "s": 8.293,
+          "e": 8.492
+        },
+        {
+          "w": "seven",
+          "s": 8.492,
+          "e": 8.99
+        },
+        {
+          "w": "sixteen",
+          "s": 8.99,
+          "e": 9.688
+        },
+        {
+          "w": "at",
+          "s": 9.688,
+          "e": 9.887
+        },
+        {
+          "w": "night,",
+          "s": 9.887,
+          "e": 10.485
+        },
+        {
+          "w": "February",
+          "s": 10.485,
+          "e": 11.283
+        },
+        {
+          "w": "twenty-sixth,",
+          "s": 11.283,
+          "e": 12.578
+        },
+        {
+          "w": "2025.",
+          "s": 12.578,
+          "e": 13.077
+        }
+      ]
+    },
+    {
+      "text": "On top was Athena, a lander from Intuitive Machines, carrying NASA science and a drill.",
+      "start": 13.297,
+      "end": 19.737,
+      "words": [
+        {
+          "w": "On",
+          "s": 13.297,
+          "e": 13.468
+        },
+        {
+          "w": "top",
+          "s": 13.468,
+          "e": 13.726
+        },
+        {
+          "w": "was",
+          "s": 13.726,
+          "e": 13.984
+        },
+        {
+          "w": "Athena,",
+          "s": 13.984,
+          "e": 14.585
+        },
+        {
+          "w": "a",
+          "s": 14.585,
+          "e": 14.756
+        },
+        {
+          "w": "lander",
+          "s": 14.756,
+          "e": 15.272
+        },
+        {
+          "w": "from",
+          "s": 15.272,
+          "e": 15.615
+        },
+        {
+          "w": "Intuitive",
+          "s": 15.615,
+          "e": 16.388
+        },
+        {
+          "w": "Machines,",
+          "s": 16.388,
+          "e": 17.161
+        },
+        {
+          "w": "carrying",
+          "s": 17.161,
+          "e": 17.848
+        },
+        {
+          "w": "NASA",
+          "s": 17.848,
+          "e": 18.191
+        },
+        {
+          "w": "science",
+          "s": 18.191,
+          "e": 18.792
+        },
+        {
+          "w": "and",
+          "s": 18.792,
+          "e": 19.05
+        },
+        {
+          "w": "a",
+          "s": 19.05,
+          "e": 19.222
+        },
+        {
+          "w": "drill.",
+          "s": 19.222,
+          "e": 19.737
+        }
+      ]
+    },
+    {
+      "text": "The nine engines light first, and clamps hold the rocket down for a moment while computers check every one.",
+      "start": 19.957,
+      "end": 26.436,
+      "words": [
+        {
+          "w": "The",
+          "s": 19.957,
+          "e": 20.173
+        },
+        {
+          "w": "nine",
+          "s": 20.173,
+          "e": 20.461
+        },
+        {
+          "w": "engines",
+          "s": 20.461,
+          "e": 20.965
+        },
+        {
+          "w": "light",
+          "s": 20.965,
+          "e": 21.325
+        },
+        {
+          "w": "first,",
+          "s": 21.325,
+          "e": 21.757
+        },
+        {
+          "w": "and",
+          "s": 21.757,
+          "e": 21.973
+        },
+        {
+          "w": "clamps",
+          "s": 21.973,
+          "e": 22.405
+        },
+        {
+          "w": "hold",
+          "s": 22.405,
+          "e": 22.693
+        },
+        {
+          "w": "the",
+          "s": 22.693,
+          "e": 22.909
+        },
+        {
+          "w": "rocket",
+          "s": 22.909,
+          "e": 23.341
+        },
+        {
+          "w": "down",
+          "s": 23.341,
+          "e": 23.629
+        },
+        {
+          "w": "for",
+          "s": 23.629,
+          "e": 23.845
+        },
+        {
+          "w": "a",
+          "s": 23.845,
+          "e": 23.989
+        },
+        {
+          "w": "moment",
+          "s": 23.989,
+          "e": 24.421
+        },
+        {
+          "w": "while",
+          "s": 24.421,
+          "e": 24.781
+        },
+        {
+          "w": "computers",
+          "s": 24.781,
+          "e": 25.429
+        },
+        {
+          "w": "check",
+          "s": 25.429,
+          "e": 25.789
+        },
+        {
+          "w": "every",
+          "s": 25.789,
+          "e": 26.148
+        },
+        {
+          "w": "one.",
+          "s": 26.148,
+          "e": 26.436
+        }
+      ]
+    },
+    {
+      "text": "Then the clamps let go, and the steam cloud swallowed the pad.",
+      "start": 26.656,
+      "end": 30.426,
+      "words": [
+        {
+          "w": "Then",
+          "s": 26.656,
+          "e": 26.952
+        },
+        {
+          "w": "the",
+          "s": 26.952,
+          "e": 27.174
+        },
+        {
+          "w": "clamps",
+          "s": 27.174,
+          "e": 27.617
+        },
+        {
+          "w": "let",
+          "s": 27.617,
+          "e": 27.839
+        },
+        {
+          "w": "go,",
+          "s": 27.839,
+          "e": 28.061
+        },
+        {
+          "w": "and",
+          "s": 28.061,
+          "e": 28.282
+        },
+        {
+          "w": "the",
+          "s": 28.282,
+          "e": 28.504
+        },
+        {
+          "w": "steam",
+          "s": 28.504,
+          "e": 28.874
+        },
+        {
+          "w": "cloud",
+          "s": 28.874,
+          "e": 29.243
+        },
+        {
+          "w": "swallowed",
+          "s": 29.243,
+          "e": 29.908
+        },
+        {
+          "w": "the",
+          "s": 29.908,
+          "e": 30.13
+        },
+        {
+          "w": "pad.",
+          "s": 30.13,
+          "e": 30.426
+        }
+      ]
+    },
+    {
+      "text": "Trackers followed the flame as it climbed into the night.",
+      "start": 30.646,
+      "end": 33.648,
+      "words": [
+        {
+          "w": "Trackers",
+          "s": 30.646,
+          "e": 31.146
+        },
+        {
+          "w": "followed",
+          "s": 31.146,
+          "e": 31.646
+        },
+        {
+          "w": "the",
+          "s": 31.646,
+          "e": 31.834
+        },
+        {
+          "w": "flame",
+          "s": 31.834,
+          "e": 32.147
+        },
+        {
+          "w": "as",
+          "s": 32.147,
+          "e": 32.272
+        },
+        {
+          "w": "it",
+          "s": 32.272,
+          "e": 32.397
+        },
+        {
+          "w": "climbed",
+          "s": 32.397,
+          "e": 32.835
+        },
+        {
+          "w": "into",
+          "s": 32.835,
+          "e": 33.085
+        },
+        {
+          "w": "the",
+          "s": 33.085,
+          "e": 33.273
+        },
+        {
+          "w": "night.",
+          "s": 33.273,
+          "e": 33.648
+        }
+      ]
+    },
+    {
+      "text": "Long-range cameras watched the engines burn far downrange.",
+      "start": 33.868,
+      "end": 37.751,
+      "words": [
+        {
+          "w": "Long-range",
+          "s": 33.868,
+          "e": 34.629
+        },
+        {
+          "w": "cameras",
+          "s": 34.629,
+          "e": 35.162
+        },
+        {
+          "w": "watched",
+          "s": 35.162,
+          "e": 35.695
+        },
+        {
+          "w": "the",
+          "s": 35.695,
+          "e": 35.923
+        },
+        {
+          "w": "engines",
+          "s": 35.923,
+          "e": 36.456
+        },
+        {
+          "w": "burn",
+          "s": 36.456,
+          "e": 36.761
+        },
+        {
+          "w": "far",
+          "s": 36.761,
+          "e": 36.989
+        },
+        {
+          "w": "downrange.",
+          "s": 36.989,
+          "e": 37.751
+        }
+      ]
+    },
+    {
+      "text": "Eight days later, Athena reached the Moon.",
+      "start": 37.971,
+      "end": 40.479,
+      "words": [
+        {
+          "w": "Eight",
+          "s": 37.971,
+          "e": 38.319
+        },
+        {
+          "w": "days",
+          "s": 38.319,
+          "e": 38.598
+        },
+        {
+          "w": "later,",
+          "s": 38.598,
+          "e": 39.016
+        },
+        {
+          "w": "Athena",
+          "s": 39.016,
+          "e": 39.434
+        },
+        {
+          "w": "reached",
+          "s": 39.434,
+          "e": 39.922
+        },
+        {
+          "w": "the",
+          "s": 39.922,
+          "e": 40.131
+        },
+        {
+          "w": "Moon.",
+          "s": 40.131,
+          "e": 40.479
+        }
+      ]
+    },
+    {
+      "text": "On March sixth it touched down in a crater near the south pole, on its side, and the mission ended early.",
+      "start": 40.699,
+      "end": 47.025,
+      "words": [
+        {
+          "w": "On",
+          "s": 40.699,
+          "e": 40.846
+        },
+        {
+          "w": "March",
+          "s": 40.846,
+          "e": 41.214
+        },
+        {
+          "w": "sixth",
+          "s": 41.214,
+          "e": 41.582
+        },
+        {
+          "w": "it",
+          "s": 41.582,
+          "e": 41.729
+        },
+        {
+          "w": "touched",
+          "s": 41.729,
+          "e": 42.244
+        },
+        {
+          "w": "down",
+          "s": 42.244,
+          "e": 42.538
+        },
+        {
+          "w": "in",
+          "s": 42.538,
+          "e": 42.685
+        },
+        {
+          "w": "a",
+          "s": 42.685,
+          "e": 42.832
+        },
+        {
+          "w": "crater",
+          "s": 42.832,
+          "e": 43.274
+        },
+        {
+          "w": "near",
+          "s": 43.274,
+          "e": 43.568
+        },
+        {
+          "w": "the",
+          "s": 43.568,
+          "e": 43.789
+        },
+        {
+          "w": "south",
+          "s": 43.789,
+          "e": 44.157
+        },
+        {
+          "w": "pole,",
+          "s": 44.157,
+          "e": 44.524
+        },
+        {
+          "w": "on",
+          "s": 44.524,
+          "e": 44.671
+        },
+        {
+          "w": "its",
+          "s": 44.671,
+          "e": 44.892
+        },
+        {
+          "w": "side,",
+          "s": 44.892,
+          "e": 45.26
+        },
+        {
+          "w": "and",
+          "s": 45.26,
+          "e": 45.481
+        },
+        {
+          "w": "the",
+          "s": 45.481,
+          "e": 45.701
+        },
+        {
+          "w": "mission",
+          "s": 45.701,
+          "e": 46.216
+        },
+        {
+          "w": "ended",
+          "s": 46.216,
+          "e": 46.584
+        },
+        {
+          "w": "early.",
+          "s": 46.584,
+          "e": 47.025
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 47.23
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.008
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-26/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-26-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-26/ccf-20261124-26.mp4"
 }

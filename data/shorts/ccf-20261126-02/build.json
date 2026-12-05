@@ -1,7 +1,865 @@
 {
   "short_id": "ccf-20261126-02",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-26T12:54:33Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 359 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"d6b2f54e67714beff8be8922d3f8d590\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T19:27:42Z",
+  "duration": 51.981,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "A woman on this cruise ship had a stroke, and fog kept help away all night.",
+      "start": 0.05,
+      "end": 4.424,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.191
+        },
+        {
+          "w": "woman",
+          "s": 0.191,
+          "e": 0.544
+        },
+        {
+          "w": "on",
+          "s": 0.544,
+          "e": 0.685
+        },
+        {
+          "w": "this",
+          "s": 0.685,
+          "e": 0.967
+        },
+        {
+          "w": "cruise",
+          "s": 0.967,
+          "e": 1.391
+        },
+        {
+          "w": "ship",
+          "s": 1.391,
+          "e": 1.673
+        },
+        {
+          "w": "had",
+          "s": 1.673,
+          "e": 1.884
+        },
+        {
+          "w": "a",
+          "s": 1.884,
+          "e": 2.025
+        },
+        {
+          "w": "stroke,",
+          "s": 2.025,
+          "e": 2.519
+        },
+        {
+          "w": "and",
+          "s": 2.519,
+          "e": 2.731
+        },
+        {
+          "w": "fog",
+          "s": 2.731,
+          "e": 2.943
+        },
+        {
+          "w": "kept",
+          "s": 2.943,
+          "e": 3.225
+        },
+        {
+          "w": "help",
+          "s": 3.225,
+          "e": 3.507
+        },
+        {
+          "w": "away",
+          "s": 3.507,
+          "e": 3.789
+        },
+        {
+          "w": "all",
+          "s": 3.789,
+          "e": 4.001
+        },
+        {
+          "w": "night.",
+          "s": 4.001,
+          "e": 4.424
+        }
+      ]
+    },
+    {
+      "text": "The Carnival Pride was fifteen miles east of Charleston, South Carolina.",
+      "start": 4.644,
+      "end": 9.213,
+      "words": [
+        {
+          "w": "The",
+          "s": 4.644,
+          "e": 4.865
+        },
+        {
+          "w": "Carnival",
+          "s": 4.865,
+          "e": 5.455
+        },
+        {
+          "w": "Pride",
+          "s": 5.455,
+          "e": 5.823
+        },
+        {
+          "w": "was",
+          "s": 5.823,
+          "e": 6.044
+        },
+        {
+          "w": "fifteen",
+          "s": 6.044,
+          "e": 6.56
+        },
+        {
+          "w": "miles",
+          "s": 6.56,
+          "e": 6.929
+        },
+        {
+          "w": "east",
+          "s": 6.929,
+          "e": 7.223
+        },
+        {
+          "w": "of",
+          "s": 7.223,
+          "e": 7.371
+        },
+        {
+          "w": "Charleston,",
+          "s": 7.371,
+          "e": 8.181
+        },
+        {
+          "w": "South",
+          "s": 8.181,
+          "e": 8.55
+        },
+        {
+          "w": "Carolina.",
+          "s": 8.55,
+          "e": 9.213
+        }
+      ]
+    },
+    {
+      "text": "The Coast Guard got the call at six twenty seven in the evening. Heavy fog that night pushed the launch to seven the next morning.",
+      "start": 9.433,
+      "end": 17.021,
+      "words": [
+        {
+          "w": "The",
+          "s": 9.433,
+          "e": 9.648
+        },
+        {
+          "w": "Coast",
+          "s": 9.648,
+          "e": 10.006
+        },
+        {
+          "w": "Guard",
+          "s": 10.006,
+          "e": 10.363
+        },
+        {
+          "w": "got",
+          "s": 10.363,
+          "e": 10.578
+        },
+        {
+          "w": "the",
+          "s": 10.578,
+          "e": 10.793
+        },
+        {
+          "w": "call",
+          "s": 10.793,
+          "e": 11.079
+        },
+        {
+          "w": "at",
+          "s": 11.079,
+          "e": 11.223
+        },
+        {
+          "w": "six",
+          "s": 11.223,
+          "e": 11.437
+        },
+        {
+          "w": "twenty",
+          "s": 11.437,
+          "e": 11.867
+        },
+        {
+          "w": "seven",
+          "s": 11.867,
+          "e": 12.225
+        },
+        {
+          "w": "in",
+          "s": 12.225,
+          "e": 12.368
+        },
+        {
+          "w": "the",
+          "s": 12.368,
+          "e": 12.583
+        },
+        {
+          "w": "evening.",
+          "s": 12.583,
+          "e": 13.155
+        },
+        {
+          "w": "Heavy",
+          "s": 13.155,
+          "e": 13.513
+        },
+        {
+          "w": "fog",
+          "s": 13.513,
+          "e": 13.728
+        },
+        {
+          "w": "that",
+          "s": 13.728,
+          "e": 14.014
+        },
+        {
+          "w": "night",
+          "s": 14.014,
+          "e": 14.372
+        },
+        {
+          "w": "pushed",
+          "s": 14.372,
+          "e": 14.802
+        },
+        {
+          "w": "the",
+          "s": 14.802,
+          "e": 15.017
+        },
+        {
+          "w": "launch",
+          "s": 15.017,
+          "e": 15.446
+        },
+        {
+          "w": "to",
+          "s": 15.446,
+          "e": 15.589
+        },
+        {
+          "w": "seven",
+          "s": 15.589,
+          "e": 15.947
+        },
+        {
+          "w": "the",
+          "s": 15.947,
+          "e": 16.162
+        },
+        {
+          "w": "next",
+          "s": 16.162,
+          "e": 16.448
+        },
+        {
+          "w": "morning.",
+          "s": 16.448,
+          "e": 17.021
+        }
+      ]
+    },
+    {
+      "text": "Then an MH-65 Dolphin from Air Station Savannah lowered its rescue swimmer toward the ship.",
+      "start": 17.241,
+      "end": 24.147,
+      "words": [
+        {
+          "w": "Then",
+          "s": 17.241,
+          "e": 17.6
+        },
+        {
+          "w": "an",
+          "s": 17.6,
+          "e": 17.779
+        },
+        {
+          "w": "MH-65",
+          "s": 17.779,
+          "e": 18.228
+        },
+        {
+          "w": "Dolphin",
+          "s": 18.228,
+          "e": 18.855
+        },
+        {
+          "w": "from",
+          "s": 18.855,
+          "e": 19.214
+        },
+        {
+          "w": "Air",
+          "s": 19.214,
+          "e": 19.483
+        },
+        {
+          "w": "Station",
+          "s": 19.483,
+          "e": 20.111
+        },
+        {
+          "w": "Savannah",
+          "s": 20.111,
+          "e": 20.829
+        },
+        {
+          "w": "lowered",
+          "s": 20.829,
+          "e": 21.457
+        },
+        {
+          "w": "its",
+          "s": 21.457,
+          "e": 21.726
+        },
+        {
+          "w": "rescue",
+          "s": 21.726,
+          "e": 22.264
+        },
+        {
+          "w": "swimmer",
+          "s": 22.264,
+          "e": 22.892
+        },
+        {
+          "w": "toward",
+          "s": 22.892,
+          "e": 23.43
+        },
+        {
+          "w": "the",
+          "s": 23.43,
+          "e": 23.699
+        },
+        {
+          "w": "ship.",
+          "s": 23.699,
+          "e": 24.147
+        }
+      ]
+    },
+    {
+      "text": "There is nowhere for a helicopter to land on most cruise ships, so everything rides the cable. The swimmer, the basket, and the patient.",
+      "start": 24.367,
+      "end": 32.894,
+      "words": [
+        {
+          "w": "There",
+          "s": 24.367,
+          "e": 24.741
+        },
+        {
+          "w": "is",
+          "s": 24.741,
+          "e": 24.891
+        },
+        {
+          "w": "nowhere",
+          "s": 24.891,
+          "e": 25.414
+        },
+        {
+          "w": "for",
+          "s": 25.414,
+          "e": 25.639
+        },
+        {
+          "w": "a",
+          "s": 25.639,
+          "e": 25.788
+        },
+        {
+          "w": "helicopter",
+          "s": 25.788,
+          "e": 26.536
+        },
+        {
+          "w": "to",
+          "s": 26.536,
+          "e": 26.686
+        },
+        {
+          "w": "land",
+          "s": 26.686,
+          "e": 26.985
+        },
+        {
+          "w": "on",
+          "s": 26.985,
+          "e": 27.135
+        },
+        {
+          "w": "most",
+          "s": 27.135,
+          "e": 27.434
+        },
+        {
+          "w": "cruise",
+          "s": 27.434,
+          "e": 27.883
+        },
+        {
+          "w": "ships,",
+          "s": 27.883,
+          "e": 28.331
+        },
+        {
+          "w": "so",
+          "s": 28.331,
+          "e": 28.481
+        },
+        {
+          "w": "everything",
+          "s": 28.481,
+          "e": 29.229
+        },
+        {
+          "w": "rides",
+          "s": 29.229,
+          "e": 29.603
+        },
+        {
+          "w": "the",
+          "s": 29.603,
+          "e": 29.827
+        },
+        {
+          "w": "cable.",
+          "s": 29.827,
+          "e": 30.276
+        },
+        {
+          "w": "The",
+          "s": 30.276,
+          "e": 30.5
+        },
+        {
+          "w": "swimmer,",
+          "s": 30.5,
+          "e": 31.099
+        },
+        {
+          "w": "the",
+          "s": 31.099,
+          "e": 31.323
+        },
+        {
+          "w": "basket,",
+          "s": 31.323,
+          "e": 31.847
+        },
+        {
+          "w": "and",
+          "s": 31.847,
+          "e": 32.071
+        },
+        {
+          "w": "the",
+          "s": 32.071,
+          "e": 32.296
+        },
+        {
+          "w": "patient.",
+          "s": 32.296,
+          "e": 32.894
+        }
+      ]
+    },
+    {
+      "text": "Two people came up from the deck: the woman, and a nurse from the ship.",
+      "start": 33.114,
+      "end": 37.142,
+      "words": [
+        {
+          "w": "Two",
+          "s": 33.114,
+          "e": 33.322
+        },
+        {
+          "w": "people",
+          "s": 33.322,
+          "e": 33.739
+        },
+        {
+          "w": "came",
+          "s": 33.739,
+          "e": 34.017
+        },
+        {
+          "w": "up",
+          "s": 34.017,
+          "e": 34.156
+        },
+        {
+          "w": "from",
+          "s": 34.156,
+          "e": 34.433
+        },
+        {
+          "w": "the",
+          "s": 34.433,
+          "e": 34.642
+        },
+        {
+          "w": "deck:",
+          "s": 34.642,
+          "e": 34.989
+        },
+        {
+          "w": "the",
+          "s": 34.989,
+          "e": 35.197
+        },
+        {
+          "w": "woman,",
+          "s": 35.197,
+          "e": 35.614
+        },
+        {
+          "w": "and",
+          "s": 35.614,
+          "e": 35.822
+        },
+        {
+          "w": "a",
+          "s": 35.822,
+          "e": 35.961
+        },
+        {
+          "w": "nurse",
+          "s": 35.961,
+          "e": 36.308
+        },
+        {
+          "w": "from",
+          "s": 36.308,
+          "e": 36.586
+        },
+        {
+          "w": "the",
+          "s": 36.586,
+          "e": 36.795
+        },
+        {
+          "w": "ship.",
+          "s": 36.795,
+          "e": 37.142
+        }
+      ]
+    },
+    {
+      "text": "A litter rose past the top deck and swung in toward the cabin door.",
+      "start": 37.362,
+      "end": 41.55,
+      "words": [
+        {
+          "w": "A",
+          "s": 37.362,
+          "e": 37.514
+        },
+        {
+          "w": "litter",
+          "s": 37.514,
+          "e": 37.971
+        },
+        {
+          "w": "rose",
+          "s": 37.971,
+          "e": 38.276
+        },
+        {
+          "w": "past",
+          "s": 38.276,
+          "e": 38.58
+        },
+        {
+          "w": "the",
+          "s": 38.58,
+          "e": 38.809
+        },
+        {
+          "w": "top",
+          "s": 38.809,
+          "e": 39.037
+        },
+        {
+          "w": "deck",
+          "s": 39.037,
+          "e": 39.342
+        },
+        {
+          "w": "and",
+          "s": 39.342,
+          "e": 39.57
+        },
+        {
+          "w": "swung",
+          "s": 39.57,
+          "e": 39.951
+        },
+        {
+          "w": "in",
+          "s": 39.951,
+          "e": 40.103
+        },
+        {
+          "w": "toward",
+          "s": 40.103,
+          "e": 40.56
+        },
+        {
+          "w": "the",
+          "s": 40.56,
+          "e": 40.788
+        },
+        {
+          "w": "cabin",
+          "s": 40.788,
+          "e": 41.169
+        },
+        {
+          "w": "door.",
+          "s": 41.169,
+          "e": 41.55
+        }
+      ]
+    },
+    {
+      "text": "Last, the swimmer rode the cable back up over open water.",
+      "start": 41.77,
+      "end": 45.271,
+      "words": [
+        {
+          "w": "Last,",
+          "s": 41.77,
+          "e": 42.142
+        },
+        {
+          "w": "the",
+          "s": 42.142,
+          "e": 42.366
+        },
+        {
+          "w": "swimmer",
+          "s": 42.366,
+          "e": 42.887
+        },
+        {
+          "w": "rode",
+          "s": 42.887,
+          "e": 43.185
+        },
+        {
+          "w": "the",
+          "s": 43.185,
+          "e": 43.409
+        },
+        {
+          "w": "cable",
+          "s": 43.409,
+          "e": 43.781
+        },
+        {
+          "w": "back",
+          "s": 43.781,
+          "e": 44.079
+        },
+        {
+          "w": "up",
+          "s": 44.079,
+          "e": 44.228
+        },
+        {
+          "w": "over",
+          "s": 44.228,
+          "e": 44.526
+        },
+        {
+          "w": "open",
+          "s": 44.526,
+          "e": 44.824
+        },
+        {
+          "w": "water.",
+          "s": 44.824,
+          "e": 45.271
+        }
+      ]
+    },
+    {
+      "text": "Both were flown to Roper St. Francis Hospital, and the woman was reported to be in stable condition.",
+      "start": 45.491,
+      "end": 51.781,
+      "words": [
+        {
+          "w": "Both",
+          "s": 45.491,
+          "e": 45.794
+        },
+        {
+          "w": "were",
+          "s": 45.794,
+          "e": 46.097
+        },
+        {
+          "w": "flown",
+          "s": 46.097,
+          "e": 46.476
+        },
+        {
+          "w": "to",
+          "s": 46.476,
+          "e": 46.628
+        },
+        {
+          "w": "Roper",
+          "s": 46.628,
+          "e": 47.006
+        },
+        {
+          "w": "St.",
+          "s": 47.006,
+          "e": 47.234
+        },
+        {
+          "w": "Francis",
+          "s": 47.234,
+          "e": 47.764
+        },
+        {
+          "w": "Hospital,",
+          "s": 47.764,
+          "e": 48.446
+        },
+        {
+          "w": "and",
+          "s": 48.446,
+          "e": 48.674
+        },
+        {
+          "w": "the",
+          "s": 48.674,
+          "e": 48.901
+        },
+        {
+          "w": "woman",
+          "s": 48.901,
+          "e": 49.28
+        },
+        {
+          "w": "was",
+          "s": 49.28,
+          "e": 49.507
+        },
+        {
+          "w": "reported",
+          "s": 49.507,
+          "e": 50.114
+        },
+        {
+          "w": "to",
+          "s": 50.114,
+          "e": 50.265
+        },
+        {
+          "w": "be",
+          "s": 50.265,
+          "e": 50.417
+        },
+        {
+          "w": "in",
+          "s": 50.417,
+          "e": 50.568
+        },
+        {
+          "w": "stable",
+          "s": 50.568,
+          "e": 51.023
+        },
+        {
+          "w": "condition.",
+          "s": 51.023,
+          "e": 51.781
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 52.0
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.019
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261126-02/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261126-02-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261126-02/ccf-20261126-02.mp4"
 }

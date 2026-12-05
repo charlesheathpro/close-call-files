@@ -1,7 +1,741 @@
 {
   "short_id": "ccf-20261126-04",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-26T17:03:23Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 305 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"7b70ba8360d05ac3d09c86286dbb1980\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T19:21:57Z",
+  "duration": 45.912,
+  "source_resolution": "654x480",
+  "timeline": [
+    {
+      "text": "This ring has to inflate around a spacecraft while it hits the air of another planet faster than sound.",
+      "start": 0.05,
+      "end": 6.342,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.343
+        },
+        {
+          "w": "ring",
+          "s": 0.343,
+          "e": 0.635
+        },
+        {
+          "w": "has",
+          "s": 0.635,
+          "e": 0.855
+        },
+        {
+          "w": "to",
+          "s": 0.855,
+          "e": 1.001
+        },
+        {
+          "w": "inflate",
+          "s": 1.001,
+          "e": 1.513
+        },
+        {
+          "w": "around",
+          "s": 1.513,
+          "e": 1.952
+        },
+        {
+          "w": "a",
+          "s": 1.952,
+          "e": 2.099
+        },
+        {
+          "w": "spacecraft",
+          "s": 2.099,
+          "e": 2.83
+        },
+        {
+          "w": "while",
+          "s": 2.83,
+          "e": 3.196
+        },
+        {
+          "w": "it",
+          "s": 3.196,
+          "e": 3.343
+        },
+        {
+          "w": "hits",
+          "s": 3.343,
+          "e": 3.635
+        },
+        {
+          "w": "the",
+          "s": 3.635,
+          "e": 3.855
+        },
+        {
+          "w": "air",
+          "s": 3.855,
+          "e": 4.074
+        },
+        {
+          "w": "of",
+          "s": 4.074,
+          "e": 4.221
+        },
+        {
+          "w": "another",
+          "s": 4.221,
+          "e": 4.733
+        },
+        {
+          "w": "planet",
+          "s": 4.733,
+          "e": 5.172
+        },
+        {
+          "w": "faster",
+          "s": 5.172,
+          "e": 5.611
+        },
+        {
+          "w": "than",
+          "s": 5.611,
+          "e": 5.903
+        },
+        {
+          "w": "sound.",
+          "s": 5.903,
+          "e": 6.342
+        }
+      ]
+    },
+    {
+      "text": "Engineers at NASA's Jet Propulsion Laboratory built it for future landers headed to Mars.",
+      "start": 6.562,
+      "end": 12.819,
+      "words": [
+        {
+          "w": "Engineers",
+          "s": 6.562,
+          "e": 7.303
+        },
+        {
+          "w": "at",
+          "s": 7.303,
+          "e": 7.468
+        },
+        {
+          "w": "NASA's",
+          "s": 7.468,
+          "e": 7.962
+        },
+        {
+          "w": "Jet",
+          "s": 7.962,
+          "e": 8.209
+        },
+        {
+          "w": "Propulsion",
+          "s": 8.209,
+          "e": 9.032
+        },
+        {
+          "w": "Laboratory",
+          "s": 9.032,
+          "e": 9.856
+        },
+        {
+          "w": "built",
+          "s": 9.856,
+          "e": 10.267
+        },
+        {
+          "w": "it",
+          "s": 10.267,
+          "e": 10.432
+        },
+        {
+          "w": "for",
+          "s": 10.432,
+          "e": 10.679
+        },
+        {
+          "w": "future",
+          "s": 10.679,
+          "e": 11.173
+        },
+        {
+          "w": "landers",
+          "s": 11.173,
+          "e": 11.749
+        },
+        {
+          "w": "headed",
+          "s": 11.749,
+          "e": 12.243
+        },
+        {
+          "w": "to",
+          "s": 12.243,
+          "e": 12.408
+        },
+        {
+          "w": "Mars.",
+          "s": 12.408,
+          "e": 12.819
+        }
+      ]
+    },
+    {
+      "text": "To test it here on Earth, they mounted it on a tower riding a rocket sled, in the desert at China Lake, California.",
+      "start": 13.039,
+      "end": 20.599,
+      "words": [
+        {
+          "w": "To",
+          "s": 13.039,
+          "e": 13.198
+        },
+        {
+          "w": "test",
+          "s": 13.198,
+          "e": 13.517
+        },
+        {
+          "w": "it",
+          "s": 13.517,
+          "e": 13.676
+        },
+        {
+          "w": "here",
+          "s": 13.676,
+          "e": 13.994
+        },
+        {
+          "w": "on",
+          "s": 13.994,
+          "e": 14.153
+        },
+        {
+          "w": "Earth,",
+          "s": 14.153,
+          "e": 14.631
+        },
+        {
+          "w": "they",
+          "s": 14.631,
+          "e": 14.949
+        },
+        {
+          "w": "mounted",
+          "s": 14.949,
+          "e": 15.506
+        },
+        {
+          "w": "it",
+          "s": 15.506,
+          "e": 15.665
+        },
+        {
+          "w": "on",
+          "s": 15.665,
+          "e": 15.825
+        },
+        {
+          "w": "a",
+          "s": 15.825,
+          "e": 15.984
+        },
+        {
+          "w": "tower",
+          "s": 15.984,
+          "e": 16.382
+        },
+        {
+          "w": "riding",
+          "s": 16.382,
+          "e": 16.859
+        },
+        {
+          "w": "a",
+          "s": 16.859,
+          "e": 17.018
+        },
+        {
+          "w": "rocket",
+          "s": 17.018,
+          "e": 17.496
+        },
+        {
+          "w": "sled,",
+          "s": 17.496,
+          "e": 17.894
+        },
+        {
+          "w": "in",
+          "s": 17.894,
+          "e": 18.053
+        },
+        {
+          "w": "the",
+          "s": 18.053,
+          "e": 18.292
+        },
+        {
+          "w": "desert",
+          "s": 18.292,
+          "e": 18.769
+        },
+        {
+          "w": "at",
+          "s": 18.769,
+          "e": 18.928
+        },
+        {
+          "w": "China",
+          "s": 18.928,
+          "e": 19.326
+        },
+        {
+          "w": "Lake,",
+          "s": 19.326,
+          "e": 19.724
+        },
+        {
+          "w": "California.",
+          "s": 19.724,
+          "e": 20.599
+        }
+      ]
+    },
+    {
+      "text": "Mars air is so thin that a parachute alone struggles to slow a heavy lander. A wide inflated ring makes the spacecraft bigger, so it catches more of that thin air.",
+      "start": 20.819,
+      "end": 31.857,
+      "words": [
+        {
+          "w": "Mars",
+          "s": 20.819,
+          "e": 21.144
+        },
+        {
+          "w": "air",
+          "s": 21.144,
+          "e": 21.387
+        },
+        {
+          "w": "is",
+          "s": 21.387,
+          "e": 21.55
+        },
+        {
+          "w": "so",
+          "s": 21.55,
+          "e": 21.712
+        },
+        {
+          "w": "thin",
+          "s": 21.712,
+          "e": 22.037
+        },
+        {
+          "w": "that",
+          "s": 22.037,
+          "e": 22.361
+        },
+        {
+          "w": "a",
+          "s": 22.361,
+          "e": 22.524
+        },
+        {
+          "w": "parachute",
+          "s": 22.524,
+          "e": 23.254
+        },
+        {
+          "w": "alone",
+          "s": 23.254,
+          "e": 23.66
+        },
+        {
+          "w": "struggles",
+          "s": 23.66,
+          "e": 24.39
+        },
+        {
+          "w": "to",
+          "s": 24.39,
+          "e": 24.553
+        },
+        {
+          "w": "slow",
+          "s": 24.553,
+          "e": 24.877
+        },
+        {
+          "w": "a",
+          "s": 24.877,
+          "e": 25.04
+        },
+        {
+          "w": "heavy",
+          "s": 25.04,
+          "e": 25.446
+        },
+        {
+          "w": "lander.",
+          "s": 25.446,
+          "e": 26.014
+        },
+        {
+          "w": "A",
+          "s": 26.014,
+          "e": 26.176
+        },
+        {
+          "w": "wide",
+          "s": 26.176,
+          "e": 26.501
+        },
+        {
+          "w": "inflated",
+          "s": 26.501,
+          "e": 27.15
+        },
+        {
+          "w": "ring",
+          "s": 27.15,
+          "e": 27.475
+        },
+        {
+          "w": "makes",
+          "s": 27.475,
+          "e": 27.88
+        },
+        {
+          "w": "the",
+          "s": 27.88,
+          "e": 28.124
+        },
+        {
+          "w": "spacecraft",
+          "s": 28.124,
+          "e": 28.935
+        },
+        {
+          "w": "bigger,",
+          "s": 28.935,
+          "e": 29.504
+        },
+        {
+          "w": "so",
+          "s": 29.504,
+          "e": 29.666
+        },
+        {
+          "w": "it",
+          "s": 29.666,
+          "e": 29.828
+        },
+        {
+          "w": "catches",
+          "s": 29.828,
+          "e": 30.396
+        },
+        {
+          "w": "more",
+          "s": 30.396,
+          "e": 30.721
+        },
+        {
+          "w": "of",
+          "s": 30.721,
+          "e": 30.883
+        },
+        {
+          "w": "that",
+          "s": 30.883,
+          "e": 31.208
+        },
+        {
+          "w": "thin",
+          "s": 31.208,
+          "e": 31.533
+        },
+        {
+          "w": "air.",
+          "s": 31.533,
+          "e": 31.857
+        }
+      ]
+    },
+    {
+      "text": "A high-speed camera filmed the whole inflation, slowed way down.",
+      "start": 32.077,
+      "end": 36.012,
+      "words": [
+        {
+          "w": "A",
+          "s": 32.077,
+          "e": 32.218
+        },
+        {
+          "w": "high-speed",
+          "s": 32.218,
+          "e": 32.921
+        },
+        {
+          "w": "camera",
+          "s": 32.921,
+          "e": 33.342
+        },
+        {
+          "w": "filmed",
+          "s": 33.342,
+          "e": 33.764
+        },
+        {
+          "w": "the",
+          "s": 33.764,
+          "e": 33.975
+        },
+        {
+          "w": "whole",
+          "s": 33.975,
+          "e": 34.326
+        },
+        {
+          "w": "inflation,",
+          "s": 34.326,
+          "e": 35.029
+        },
+        {
+          "w": "slowed",
+          "s": 35.029,
+          "e": 35.45
+        },
+        {
+          "w": "way",
+          "s": 35.45,
+          "e": 35.661
+        },
+        {
+          "w": "down.",
+          "s": 35.661,
+          "e": 36.012
+        }
+      ]
+    },
+    {
+      "text": "Watch the edge swell, ripple, and pull tight.",
+      "start": 36.232,
+      "end": 38.834,
+      "words": [
+        {
+          "w": "Watch",
+          "s": 36.232,
+          "e": 36.575
+        },
+        {
+          "w": "the",
+          "s": 36.575,
+          "e": 36.78
+        },
+        {
+          "w": "edge",
+          "s": 36.78,
+          "e": 37.054
+        },
+        {
+          "w": "swell,",
+          "s": 37.054,
+          "e": 37.465
+        },
+        {
+          "w": "ripple,",
+          "s": 37.465,
+          "e": 37.944
+        },
+        {
+          "w": "and",
+          "s": 37.944,
+          "e": 38.15
+        },
+        {
+          "w": "pull",
+          "s": 38.15,
+          "e": 38.423
+        },
+        {
+          "w": "tight.",
+          "s": 38.423,
+          "e": 38.834
+        }
+      ]
+    },
+    {
+      "text": "The ring filled all the way around the disk and held its shape as the rocket sled roared off down the track.",
+      "start": 39.054,
+      "end": 45.712,
+      "words": [
+        {
+          "w": "The",
+          "s": 39.054,
+          "e": 39.284
+        },
+        {
+          "w": "ring",
+          "s": 39.284,
+          "e": 39.59
+        },
+        {
+          "w": "filled",
+          "s": 39.59,
+          "e": 40.049
+        },
+        {
+          "w": "all",
+          "s": 40.049,
+          "e": 40.279
+        },
+        {
+          "w": "the",
+          "s": 40.279,
+          "e": 40.508
+        },
+        {
+          "w": "way",
+          "s": 40.508,
+          "e": 40.738
+        },
+        {
+          "w": "around",
+          "s": 40.738,
+          "e": 41.197
+        },
+        {
+          "w": "the",
+          "s": 41.197,
+          "e": 41.427
+        },
+        {
+          "w": "disk",
+          "s": 41.427,
+          "e": 41.733
+        },
+        {
+          "w": "and",
+          "s": 41.733,
+          "e": 41.962
+        },
+        {
+          "w": "held",
+          "s": 41.962,
+          "e": 42.268
+        },
+        {
+          "w": "its",
+          "s": 42.268,
+          "e": 42.498
+        },
+        {
+          "w": "shape",
+          "s": 42.498,
+          "e": 42.881
+        },
+        {
+          "w": "as",
+          "s": 42.881,
+          "e": 43.034
+        },
+        {
+          "w": "the",
+          "s": 43.034,
+          "e": 43.263
+        },
+        {
+          "w": "rocket",
+          "s": 43.263,
+          "e": 43.722
+        },
+        {
+          "w": "sled",
+          "s": 43.722,
+          "e": 44.028
+        },
+        {
+          "w": "roared",
+          "s": 44.028,
+          "e": 44.488
+        },
+        {
+          "w": "off",
+          "s": 44.488,
+          "e": 44.717
+        },
+        {
+          "w": "down",
+          "s": 44.717,
+          "e": 45.023
+        },
+        {
+          "w": "the",
+          "s": 45.023,
+          "e": 45.253
+        },
+        {
+          "w": "track.",
+          "s": 45.253,
+          "e": 45.712
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 45.93
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.021
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261126-04/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261126-04-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261126-04/ccf-20261126-04.mp4"
 }

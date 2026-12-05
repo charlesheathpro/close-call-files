@@ -1,7 +1,728 @@
 {
   "short_id": "ccf-20261125-01",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-25T08:54:56Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 311 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"535f2706d23830131c95a3705cc11afa\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T19:39:28Z",
+  "duration": 47.928,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "This is an explosion on the Sun, caught by five telescopes at once.",
+      "start": 0.05,
+      "end": 4.564,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.378
+        },
+        {
+          "w": "is",
+          "s": 0.378,
+          "e": 0.542
+        },
+        {
+          "w": "an",
+          "s": 0.542,
+          "e": 0.707
+        },
+        {
+          "w": "explosion",
+          "s": 0.707,
+          "e": 1.445
+        },
+        {
+          "w": "on",
+          "s": 1.445,
+          "e": 1.609
+        },
+        {
+          "w": "the",
+          "s": 1.609,
+          "e": 1.856
+        },
+        {
+          "w": "Sun,",
+          "s": 1.856,
+          "e": 2.184
+        },
+        {
+          "w": "caught",
+          "s": 2.184,
+          "e": 2.676
+        },
+        {
+          "w": "by",
+          "s": 2.676,
+          "e": 2.84
+        },
+        {
+          "w": "five",
+          "s": 2.84,
+          "e": 3.169
+        },
+        {
+          "w": "telescopes",
+          "s": 3.169,
+          "e": 3.989
+        },
+        {
+          "w": "at",
+          "s": 3.989,
+          "e": 4.153
+        },
+        {
+          "w": "once.",
+          "s": 4.153,
+          "e": 4.564
+        }
+      ]
+    },
+    {
+      "text": "On March twenty-ninth, 2014, the Sun fired off an X-class flare.",
+      "start": 4.784,
+      "end": 10.159,
+      "words": [
+        {
+          "w": "On",
+          "s": 4.784,
+          "e": 4.983
+        },
+        {
+          "w": "March",
+          "s": 4.983,
+          "e": 5.481
+        },
+        {
+          "w": "twenty-ninth,",
+          "s": 5.481,
+          "e": 6.774
+        },
+        {
+          "w": "2014,",
+          "s": 6.774,
+          "e": 7.272
+        },
+        {
+          "w": "the",
+          "s": 7.272,
+          "e": 7.571
+        },
+        {
+          "w": "Sun",
+          "s": 7.571,
+          "e": 7.869
+        },
+        {
+          "w": "fired",
+          "s": 7.869,
+          "e": 8.367
+        },
+        {
+          "w": "off",
+          "s": 8.367,
+          "e": 8.666
+        },
+        {
+          "w": "an",
+          "s": 8.666,
+          "e": 8.865
+        },
+        {
+          "w": "X-class",
+          "s": 8.865,
+          "e": 9.561
+        },
+        {
+          "w": "flare.",
+          "s": 9.561,
+          "e": 10.159
+        }
+      ]
+    },
+    {
+      "text": "X-class is the top of the scale, the most intense kind of flare.",
+      "start": 10.379,
+      "end": 14.35,
+      "words": [
+        {
+          "w": "X-class",
+          "s": 10.379,
+          "e": 10.913
+        },
+        {
+          "w": "is",
+          "s": 10.913,
+          "e": 11.066
+        },
+        {
+          "w": "the",
+          "s": 11.066,
+          "e": 11.295
+        },
+        {
+          "w": "top",
+          "s": 11.295,
+          "e": 11.524
+        },
+        {
+          "w": "of",
+          "s": 11.524,
+          "e": 11.677
+        },
+        {
+          "w": "the",
+          "s": 11.677,
+          "e": 11.906
+        },
+        {
+          "w": "scale,",
+          "s": 11.906,
+          "e": 12.364
+        },
+        {
+          "w": "the",
+          "s": 12.364,
+          "e": 12.593
+        },
+        {
+          "w": "most",
+          "s": 12.593,
+          "e": 12.899
+        },
+        {
+          "w": "intense",
+          "s": 12.899,
+          "e": 13.433
+        },
+        {
+          "w": "kind",
+          "s": 13.433,
+          "e": 13.739
+        },
+        {
+          "w": "of",
+          "s": 13.739,
+          "e": 13.892
+        },
+        {
+          "w": "flare.",
+          "s": 13.892,
+          "e": 14.35
+        }
+      ]
+    },
+    {
+      "text": "Flares like this can cause radio blackouts near Earth, cutting into airplane, ship and military communications.",
+      "start": 14.57,
+      "end": 22.068,
+      "words": [
+        {
+          "w": "Flares",
+          "s": 14.57,
+          "e": 15.038
+        },
+        {
+          "w": "like",
+          "s": 15.038,
+          "e": 15.351
+        },
+        {
+          "w": "this",
+          "s": 15.351,
+          "e": 15.663
+        },
+        {
+          "w": "can",
+          "s": 15.663,
+          "e": 15.898
+        },
+        {
+          "w": "cause",
+          "s": 15.898,
+          "e": 16.288
+        },
+        {
+          "w": "radio",
+          "s": 16.288,
+          "e": 16.679
+        },
+        {
+          "w": "blackouts",
+          "s": 16.679,
+          "e": 17.382
+        },
+        {
+          "w": "near",
+          "s": 17.382,
+          "e": 17.694
+        },
+        {
+          "w": "Earth,",
+          "s": 17.694,
+          "e": 18.163
+        },
+        {
+          "w": "cutting",
+          "s": 18.163,
+          "e": 18.71
+        },
+        {
+          "w": "into",
+          "s": 18.71,
+          "e": 19.022
+        },
+        {
+          "w": "airplane,",
+          "s": 19.022,
+          "e": 19.725
+        },
+        {
+          "w": "ship",
+          "s": 19.725,
+          "e": 20.037
+        },
+        {
+          "w": "and",
+          "s": 20.037,
+          "e": 20.272
+        },
+        {
+          "w": "military",
+          "s": 20.272,
+          "e": 20.897
+        },
+        {
+          "w": "communications.",
+          "s": 20.897,
+          "e": 22.068
+        }
+      ]
+    },
+    {
+      "text": "NASA's IRIS spacecraft had been aimed at this exact spot, hoping to catch one. It was the first X-class flare it ever saw.",
+      "start": 22.288,
+      "end": 30.606,
+      "words": [
+        {
+          "w": "NASA's",
+          "s": 22.288,
+          "e": 22.787
+        },
+        {
+          "w": "IRIS",
+          "s": 22.787,
+          "e": 23.12
+        },
+        {
+          "w": "spacecraft",
+          "s": 23.12,
+          "e": 23.952
+        },
+        {
+          "w": "had",
+          "s": 23.952,
+          "e": 24.201
+        },
+        {
+          "w": "been",
+          "s": 24.201,
+          "e": 24.534
+        },
+        {
+          "w": "aimed",
+          "s": 24.534,
+          "e": 24.95
+        },
+        {
+          "w": "at",
+          "s": 24.95,
+          "e": 25.116
+        },
+        {
+          "w": "this",
+          "s": 25.116,
+          "e": 25.449
+        },
+        {
+          "w": "exact",
+          "s": 25.449,
+          "e": 25.865
+        },
+        {
+          "w": "spot,",
+          "s": 25.865,
+          "e": 26.281
+        },
+        {
+          "w": "hoping",
+          "s": 26.281,
+          "e": 26.78
+        },
+        {
+          "w": "to",
+          "s": 26.78,
+          "e": 26.946
+        },
+        {
+          "w": "catch",
+          "s": 26.946,
+          "e": 27.362
+        },
+        {
+          "w": "one.",
+          "s": 27.362,
+          "e": 27.695
+        },
+        {
+          "w": "It",
+          "s": 27.695,
+          "e": 27.861
+        },
+        {
+          "w": "was",
+          "s": 27.861,
+          "e": 28.111
+        },
+        {
+          "w": "the",
+          "s": 28.111,
+          "e": 28.36
+        },
+        {
+          "w": "first",
+          "s": 28.36,
+          "e": 28.776
+        },
+        {
+          "w": "X-class",
+          "s": 28.776,
+          "e": 29.358
+        },
+        {
+          "w": "flare",
+          "s": 29.358,
+          "e": 29.774
+        },
+        {
+          "w": "it",
+          "s": 29.774,
+          "e": 29.941
+        },
+        {
+          "w": "ever",
+          "s": 29.941,
+          "e": 30.273
+        },
+        {
+          "w": "saw.",
+          "s": 30.273,
+          "e": 30.606
+        }
+      ]
+    },
+    {
+      "text": "Another spacecraft tracked the flare's material rising more than three thousand miles above the surface.",
+      "start": 30.826,
+      "end": 37.335,
+      "words": [
+        {
+          "w": "Another",
+          "s": 30.826,
+          "e": 31.332
+        },
+        {
+          "w": "spacecraft",
+          "s": 31.332,
+          "e": 32.055
+        },
+        {
+          "w": "tracked",
+          "s": 32.055,
+          "e": 32.562
+        },
+        {
+          "w": "the",
+          "s": 32.562,
+          "e": 32.779
+        },
+        {
+          "w": "flare's",
+          "s": 32.779,
+          "e": 33.285
+        },
+        {
+          "w": "material",
+          "s": 33.285,
+          "e": 33.864
+        },
+        {
+          "w": "rising",
+          "s": 33.864,
+          "e": 34.298
+        },
+        {
+          "w": "more",
+          "s": 34.298,
+          "e": 34.587
+        },
+        {
+          "w": "than",
+          "s": 34.587,
+          "e": 34.876
+        },
+        {
+          "w": "three",
+          "s": 34.876,
+          "e": 35.238
+        },
+        {
+          "w": "thousand",
+          "s": 35.238,
+          "e": 35.817
+        },
+        {
+          "w": "miles",
+          "s": 35.817,
+          "e": 36.178
+        },
+        {
+          "w": "above",
+          "s": 36.178,
+          "e": 36.54
+        },
+        {
+          "w": "the",
+          "s": 36.54,
+          "e": 36.757
+        },
+        {
+          "w": "surface.",
+          "s": 36.757,
+          "e": 37.335
+        }
+      ]
+    },
+    {
+      "text": "And in New Mexico, a ground telescope got lucky. The flare hit at the best time of day to watch.",
+      "start": 37.555,
+      "end": 44.023,
+      "words": [
+        {
+          "w": "And",
+          "s": 37.555,
+          "e": 37.804
+        },
+        {
+          "w": "in",
+          "s": 37.804,
+          "e": 37.97
+        },
+        {
+          "w": "New",
+          "s": 37.97,
+          "e": 38.219
+        },
+        {
+          "w": "Mexico,",
+          "s": 38.219,
+          "e": 38.799
+        },
+        {
+          "w": "a",
+          "s": 38.799,
+          "e": 38.965
+        },
+        {
+          "w": "ground",
+          "s": 38.965,
+          "e": 39.462
+        },
+        {
+          "w": "telescope",
+          "s": 39.462,
+          "e": 40.209
+        },
+        {
+          "w": "got",
+          "s": 40.209,
+          "e": 40.457
+        },
+        {
+          "w": "lucky.",
+          "s": 40.457,
+          "e": 40.955
+        },
+        {
+          "w": "The",
+          "s": 40.955,
+          "e": 41.204
+        },
+        {
+          "w": "flare",
+          "s": 41.204,
+          "e": 41.618
+        },
+        {
+          "w": "hit",
+          "s": 41.618,
+          "e": 41.867
+        },
+        {
+          "w": "at",
+          "s": 41.867,
+          "e": 42.033
+        },
+        {
+          "w": "the",
+          "s": 42.033,
+          "e": 42.281
+        },
+        {
+          "w": "best",
+          "s": 42.281,
+          "e": 42.613
+        },
+        {
+          "w": "time",
+          "s": 42.613,
+          "e": 42.945
+        },
+        {
+          "w": "of",
+          "s": 42.945,
+          "e": 43.111
+        },
+        {
+          "w": "day",
+          "s": 43.111,
+          "e": 43.359
+        },
+        {
+          "w": "to",
+          "s": 43.359,
+          "e": 43.525
+        },
+        {
+          "w": "watch.",
+          "s": 43.525,
+          "e": 44.023
+        }
+      ]
+    },
+    {
+      "text": "It went down as the best observed solar flare of all time.",
+      "start": 44.243,
+      "end": 47.728,
+      "words": [
+        {
+          "w": "It",
+          "s": 44.243,
+          "e": 44.391
+        },
+        {
+          "w": "went",
+          "s": 44.391,
+          "e": 44.688
+        },
+        {
+          "w": "down",
+          "s": 44.688,
+          "e": 44.984
+        },
+        {
+          "w": "as",
+          "s": 44.984,
+          "e": 45.133
+        },
+        {
+          "w": "the",
+          "s": 45.133,
+          "e": 45.355
+        },
+        {
+          "w": "best",
+          "s": 45.355,
+          "e": 45.652
+        },
+        {
+          "w": "observed",
+          "s": 45.652,
+          "e": 46.245
+        },
+        {
+          "w": "solar",
+          "s": 46.245,
+          "e": 46.616
+        },
+        {
+          "w": "flare",
+          "s": 46.616,
+          "e": 46.987
+        },
+        {
+          "w": "of",
+          "s": 46.987,
+          "e": 47.135
+        },
+        {
+          "w": "all",
+          "s": 47.135,
+          "e": 47.358
+        },
+        {
+          "w": "time.",
+          "s": 47.358,
+          "e": 47.728
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 47.93
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.005
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261125-01/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261125-01-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261125-01/ccf-20261125-01.mp4"
 }

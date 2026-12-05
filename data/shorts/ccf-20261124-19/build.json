@@ -1,7 +1,517 @@
 {
   "short_id": "ccf-20261124-19",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T17:33:48Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 220 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"eb9292508a172cde11106c01367f9260\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T19:58:32Z",
+  "duration": 32.083,
+  "source_resolution": "640x480",
+  "timeline": [
+    {
+      "text": "Their docking target showed up in orbit with its jaws hanging open.",
+      "start": 0.05,
+      "end": 4.286,
+      "words": [
+        {
+          "w": "Their",
+          "s": 0.05,
+          "e": 0.428
+        },
+        {
+          "w": "docking",
+          "s": 0.428,
+          "e": 0.958
+        },
+        {
+          "w": "target",
+          "s": 0.958,
+          "e": 1.412
+        },
+        {
+          "w": "showed",
+          "s": 1.412,
+          "e": 1.865
+        },
+        {
+          "w": "up",
+          "s": 1.865,
+          "e": 2.017
+        },
+        {
+          "w": "in",
+          "s": 2.017,
+          "e": 2.168
+        },
+        {
+          "w": "orbit",
+          "s": 2.168,
+          "e": 2.546
+        },
+        {
+          "w": "with",
+          "s": 2.546,
+          "e": 2.849
+        },
+        {
+          "w": "its",
+          "s": 2.849,
+          "e": 3.076
+        },
+        {
+          "w": "jaws",
+          "s": 3.076,
+          "e": 3.378
+        },
+        {
+          "w": "hanging",
+          "s": 3.378,
+          "e": 3.908
+        },
+        {
+          "w": "open.",
+          "s": 3.908,
+          "e": 4.286
+        }
+      ]
+    },
+    {
+      "text": "On Gemini 9, an Atlas rocket failed to put the first target, an Agena, into orbit, so a substitute was launched.",
+      "start": 4.506,
+      "end": 12.99,
+      "words": [
+        {
+          "w": "On",
+          "s": 4.506,
+          "e": 4.688
+        },
+        {
+          "w": "Gemini",
+          "s": 4.688,
+          "e": 5.236
+        },
+        {
+          "w": "9,",
+          "s": 5.236,
+          "e": 5.418
+        },
+        {
+          "w": "an",
+          "s": 5.418,
+          "e": 5.601
+        },
+        {
+          "w": "Atlas",
+          "s": 5.601,
+          "e": 6.057
+        },
+        {
+          "w": "rocket",
+          "s": 6.057,
+          "e": 6.604
+        },
+        {
+          "w": "failed",
+          "s": 6.604,
+          "e": 7.152
+        },
+        {
+          "w": "to",
+          "s": 7.152,
+          "e": 7.334
+        },
+        {
+          "w": "put",
+          "s": 7.334,
+          "e": 7.608
+        },
+        {
+          "w": "the",
+          "s": 7.608,
+          "e": 7.881
+        },
+        {
+          "w": "first",
+          "s": 7.881,
+          "e": 8.338
+        },
+        {
+          "w": "target,",
+          "s": 8.338,
+          "e": 8.976
+        },
+        {
+          "w": "an",
+          "s": 8.976,
+          "e": 9.159
+        },
+        {
+          "w": "Agena,",
+          "s": 9.159,
+          "e": 9.706
+        },
+        {
+          "w": "into",
+          "s": 9.706,
+          "e": 10.071
+        },
+        {
+          "w": "orbit,",
+          "s": 10.071,
+          "e": 10.618
+        },
+        {
+          "w": "so",
+          "s": 10.618,
+          "e": 10.801
+        },
+        {
+          "w": "a",
+          "s": 10.801,
+          "e": 10.983
+        },
+        {
+          "w": "substitute",
+          "s": 10.983,
+          "e": 11.896
+        },
+        {
+          "w": "was",
+          "s": 11.896,
+          "e": 12.169
+        },
+        {
+          "w": "launched.",
+          "s": 12.169,
+          "e": 12.99
+        }
+      ]
+    },
+    {
+      "text": "A shroud protects the docking end during launch and should split away in orbit. This one failed to separate.",
+      "start": 13.21,
+      "end": 19.594,
+      "words": [
+        {
+          "w": "A",
+          "s": 13.21,
+          "e": 13.351
+        },
+        {
+          "w": "shroud",
+          "s": 13.351,
+          "e": 13.772
+        },
+        {
+          "w": "protects",
+          "s": 13.772,
+          "e": 14.333
+        },
+        {
+          "w": "the",
+          "s": 14.333,
+          "e": 14.543
+        },
+        {
+          "w": "docking",
+          "s": 14.543,
+          "e": 15.034
+        },
+        {
+          "w": "end",
+          "s": 15.034,
+          "e": 15.245
+        },
+        {
+          "w": "during",
+          "s": 15.245,
+          "e": 15.665
+        },
+        {
+          "w": "launch",
+          "s": 15.665,
+          "e": 16.086
+        },
+        {
+          "w": "and",
+          "s": 16.086,
+          "e": 16.297
+        },
+        {
+          "w": "should",
+          "s": 16.297,
+          "e": 16.718
+        },
+        {
+          "w": "split",
+          "s": 16.718,
+          "e": 17.068
+        },
+        {
+          "w": "away",
+          "s": 17.068,
+          "e": 17.349
+        },
+        {
+          "w": "in",
+          "s": 17.349,
+          "e": 17.489
+        },
+        {
+          "w": "orbit.",
+          "s": 17.489,
+          "e": 17.91
+        },
+        {
+          "w": "This",
+          "s": 17.91,
+          "e": 18.191
+        },
+        {
+          "w": "one",
+          "s": 18.191,
+          "e": 18.401
+        },
+        {
+          "w": "failed",
+          "s": 18.401,
+          "e": 18.822
+        },
+        {
+          "w": "to",
+          "s": 18.822,
+          "e": 18.962
+        },
+        {
+          "w": "separate.",
+          "s": 18.962,
+          "e": 19.594
+        }
+      ]
+    },
+    {
+      "text": "The astronauts quickly named it the angry alligator. Docking had to be canceled.",
+      "start": 19.814,
+      "end": 24.685,
+      "words": [
+        {
+          "w": "The",
+          "s": 19.814,
+          "e": 20.029
+        },
+        {
+          "w": "astronauts",
+          "s": 20.029,
+          "e": 20.745
+        },
+        {
+          "w": "quickly",
+          "s": 20.745,
+          "e": 21.246
+        },
+        {
+          "w": "named",
+          "s": 21.246,
+          "e": 21.605
+        },
+        {
+          "w": "it",
+          "s": 21.605,
+          "e": 21.748
+        },
+        {
+          "w": "the",
+          "s": 21.748,
+          "e": 21.963
+        },
+        {
+          "w": "angry",
+          "s": 21.963,
+          "e": 22.321
+        },
+        {
+          "w": "alligator.",
+          "s": 22.321,
+          "e": 23.037
+        },
+        {
+          "w": "Docking",
+          "s": 23.037,
+          "e": 23.539
+        },
+        {
+          "w": "had",
+          "s": 23.539,
+          "e": 23.754
+        },
+        {
+          "w": "to",
+          "s": 23.754,
+          "e": 23.897
+        },
+        {
+          "w": "be",
+          "s": 23.897,
+          "e": 24.04
+        },
+        {
+          "w": "canceled.",
+          "s": 24.04,
+          "e": 24.685
+        }
+      ]
+    },
+    {
+      "text": "The flight plan was revised on the spot, and the crew practiced rendezvous with the angry alligator two more times.",
+      "start": 24.905,
+      "end": 31.883,
+      "words": [
+        {
+          "w": "The",
+          "s": 24.905,
+          "e": 25.123
+        },
+        {
+          "w": "flight",
+          "s": 25.123,
+          "e": 25.559
+        },
+        {
+          "w": "plan",
+          "s": 25.559,
+          "e": 25.85
+        },
+        {
+          "w": "was",
+          "s": 25.85,
+          "e": 26.068
+        },
+        {
+          "w": "revised",
+          "s": 26.068,
+          "e": 26.577
+        },
+        {
+          "w": "on",
+          "s": 26.577,
+          "e": 26.722
+        },
+        {
+          "w": "the",
+          "s": 26.722,
+          "e": 26.94
+        },
+        {
+          "w": "spot,",
+          "s": 26.94,
+          "e": 27.304
+        },
+        {
+          "w": "and",
+          "s": 27.304,
+          "e": 27.522
+        },
+        {
+          "w": "the",
+          "s": 27.522,
+          "e": 27.74
+        },
+        {
+          "w": "crew",
+          "s": 27.74,
+          "e": 28.031
+        },
+        {
+          "w": "practiced",
+          "s": 28.031,
+          "e": 28.685
+        },
+        {
+          "w": "rendezvous",
+          "s": 28.685,
+          "e": 29.412
+        },
+        {
+          "w": "with",
+          "s": 29.412,
+          "e": 29.703
+        },
+        {
+          "w": "the",
+          "s": 29.703,
+          "e": 29.921
+        },
+        {
+          "w": "angry",
+          "s": 29.921,
+          "e": 30.284
+        },
+        {
+          "w": "alligator",
+          "s": 30.284,
+          "e": 30.938
+        },
+        {
+          "w": "two",
+          "s": 30.938,
+          "e": 31.156
+        },
+        {
+          "w": "more",
+          "s": 31.156,
+          "e": 31.447
+        },
+        {
+          "w": "times.",
+          "s": 31.447,
+          "e": 31.883
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 32.1
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.017
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-19/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-19-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-19/ccf-20261124-19.mp4"
 }

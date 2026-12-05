@@ -1,7 +1,773 @@
 {
   "short_id": "ccf-20261126-06",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-26T17:03:25Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 317 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"142ae01c3f49f14606cd8752f44f1501\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T19:17:27Z",
+  "duration": 46.046,
+  "source_resolution": "854x480",
+  "timeline": [
+    {
+      "text": "A hundred and fifteen miles out at sea, this litter swung down toward a rolling dive boat.",
+      "start": 0.05,
+      "end": 5.519,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.194
+        },
+        {
+          "w": "hundred",
+          "s": 0.194,
+          "e": 0.698
+        },
+        {
+          "w": "and",
+          "s": 0.698,
+          "e": 0.913
+        },
+        {
+          "w": "fifteen",
+          "s": 0.913,
+          "e": 1.417
+        },
+        {
+          "w": "miles",
+          "s": 1.417,
+          "e": 1.777
+        },
+        {
+          "w": "out",
+          "s": 1.777,
+          "e": 1.993
+        },
+        {
+          "w": "at",
+          "s": 1.993,
+          "e": 2.137
+        },
+        {
+          "w": "sea,",
+          "s": 2.137,
+          "e": 2.425
+        },
+        {
+          "w": "this",
+          "s": 2.425,
+          "e": 2.712
+        },
+        {
+          "w": "litter",
+          "s": 2.712,
+          "e": 3.144
+        },
+        {
+          "w": "swung",
+          "s": 3.144,
+          "e": 3.504
+        },
+        {
+          "w": "down",
+          "s": 3.504,
+          "e": 3.792
+        },
+        {
+          "w": "toward",
+          "s": 3.792,
+          "e": 4.224
+        },
+        {
+          "w": "a",
+          "s": 4.224,
+          "e": 4.367
+        },
+        {
+          "w": "rolling",
+          "s": 4.367,
+          "e": 4.871
+        },
+        {
+          "w": "dive",
+          "s": 4.871,
+          "e": 5.159
+        },
+        {
+          "w": "boat.",
+          "s": 5.159,
+          "e": 5.519
+        }
+      ]
+    },
+    {
+      "text": "A fifty-seven-year-old man had come up from a free dive with a snorkel, and his breathing was labored.",
+      "start": 5.739,
+      "end": 11.937,
+      "words": [
+        {
+          "w": "A",
+          "s": 5.739,
+          "e": 5.88
+        },
+        {
+          "w": "fifty-seven-year-old",
+          "s": 5.88,
+          "e": 7.288
+        },
+        {
+          "w": "man",
+          "s": 7.288,
+          "e": 7.5
+        },
+        {
+          "w": "had",
+          "s": 7.5,
+          "e": 7.711
+        },
+        {
+          "w": "come",
+          "s": 7.711,
+          "e": 7.993
+        },
+        {
+          "w": "up",
+          "s": 7.993,
+          "e": 8.134
+        },
+        {
+          "w": "from",
+          "s": 8.134,
+          "e": 8.415
+        },
+        {
+          "w": "a",
+          "s": 8.415,
+          "e": 8.556
+        },
+        {
+          "w": "free",
+          "s": 8.556,
+          "e": 8.838
+        },
+        {
+          "w": "dive",
+          "s": 8.838,
+          "e": 9.12
+        },
+        {
+          "w": "with",
+          "s": 9.12,
+          "e": 9.402
+        },
+        {
+          "w": "a",
+          "s": 9.402,
+          "e": 9.542
+        },
+        {
+          "w": "snorkel,",
+          "s": 9.542,
+          "e": 10.106
+        },
+        {
+          "w": "and",
+          "s": 10.106,
+          "e": 10.317
+        },
+        {
+          "w": "his",
+          "s": 10.317,
+          "e": 10.529
+        },
+        {
+          "w": "breathing",
+          "s": 10.529,
+          "e": 11.163
+        },
+        {
+          "w": "was",
+          "s": 11.163,
+          "e": 11.374
+        },
+        {
+          "w": "labored.",
+          "s": 11.374,
+          "e": 11.937
+        }
+      ]
+    },
+    {
+      "text": "A paramedic on board gave him oxygen while they waited for help.",
+      "start": 12.157,
+      "end": 16.293,
+      "words": [
+        {
+          "w": "A",
+          "s": 12.157,
+          "e": 12.311
+        },
+        {
+          "w": "paramedic",
+          "s": 12.311,
+          "e": 13.0
+        },
+        {
+          "w": "on",
+          "s": 13.0,
+          "e": 13.153
+        },
+        {
+          "w": "board",
+          "s": 13.153,
+          "e": 13.536
+        },
+        {
+          "w": "gave",
+          "s": 13.536,
+          "e": 13.842
+        },
+        {
+          "w": "him",
+          "s": 13.842,
+          "e": 14.072
+        },
+        {
+          "w": "oxygen",
+          "s": 14.072,
+          "e": 14.532
+        },
+        {
+          "w": "while",
+          "s": 14.532,
+          "e": 14.915
+        },
+        {
+          "w": "they",
+          "s": 14.915,
+          "e": 15.221
+        },
+        {
+          "w": "waited",
+          "s": 15.221,
+          "e": 15.681
+        },
+        {
+          "w": "for",
+          "s": 15.681,
+          "e": 15.91
+        },
+        {
+          "w": "help.",
+          "s": 15.91,
+          "e": 16.293
+        }
+      ]
+    },
+    {
+      "text": "A Jayhawk crew from Coast Guard Sector San Diego flew out over open ocean to reach them.",
+      "start": 16.513,
+      "end": 22.505,
+      "words": [
+        {
+          "w": "A",
+          "s": 16.513,
+          "e": 16.678
+        },
+        {
+          "w": "Jayhawk",
+          "s": 16.678,
+          "e": 17.252
+        },
+        {
+          "w": "crew",
+          "s": 17.252,
+          "e": 17.58
+        },
+        {
+          "w": "from",
+          "s": 17.58,
+          "e": 17.909
+        },
+        {
+          "w": "Coast",
+          "s": 17.909,
+          "e": 18.319
+        },
+        {
+          "w": "Guard",
+          "s": 18.319,
+          "e": 18.73
+        },
+        {
+          "w": "Sector",
+          "s": 18.73,
+          "e": 19.222
+        },
+        {
+          "w": "San",
+          "s": 19.222,
+          "e": 19.468
+        },
+        {
+          "w": "Diego",
+          "s": 19.468,
+          "e": 19.879
+        },
+        {
+          "w": "flew",
+          "s": 19.879,
+          "e": 20.207
+        },
+        {
+          "w": "out",
+          "s": 20.207,
+          "e": 20.453
+        },
+        {
+          "w": "over",
+          "s": 20.453,
+          "e": 20.781
+        },
+        {
+          "w": "open",
+          "s": 20.781,
+          "e": 21.11
+        },
+        {
+          "w": "ocean",
+          "s": 21.11,
+          "e": 21.52
+        },
+        {
+          "w": "to",
+          "s": 21.52,
+          "e": 21.684
+        },
+        {
+          "w": "reach",
+          "s": 21.684,
+          "e": 22.095
+        },
+        {
+          "w": "them.",
+          "s": 22.095,
+          "e": 22.505
+        }
+      ]
+    },
+    {
+      "text": "A rescue litter keeps a patient lying flat and strapped in, so he can be lifted without having to hold on.",
+      "start": 22.725,
+      "end": 29.212,
+      "words": [
+        {
+          "w": "A",
+          "s": 22.725,
+          "e": 22.873
+        },
+        {
+          "w": "rescue",
+          "s": 22.873,
+          "e": 23.315
+        },
+        {
+          "w": "litter",
+          "s": 23.315,
+          "e": 23.757
+        },
+        {
+          "w": "keeps",
+          "s": 23.757,
+          "e": 24.126
+        },
+        {
+          "w": "a",
+          "s": 24.126,
+          "e": 24.273
+        },
+        {
+          "w": "patient",
+          "s": 24.273,
+          "e": 24.789
+        },
+        {
+          "w": "lying",
+          "s": 24.789,
+          "e": 25.158
+        },
+        {
+          "w": "flat",
+          "s": 25.158,
+          "e": 25.453
+        },
+        {
+          "w": "and",
+          "s": 25.453,
+          "e": 25.674
+        },
+        {
+          "w": "strapped",
+          "s": 25.674,
+          "e": 26.264
+        },
+        {
+          "w": "in,",
+          "s": 26.264,
+          "e": 26.485
+        },
+        {
+          "w": "so",
+          "s": 26.485,
+          "e": 26.632
+        },
+        {
+          "w": "he",
+          "s": 26.632,
+          "e": 26.78
+        },
+        {
+          "w": "can",
+          "s": 26.78,
+          "e": 27.001
+        },
+        {
+          "w": "be",
+          "s": 27.001,
+          "e": 27.148
+        },
+        {
+          "w": "lifted",
+          "s": 27.148,
+          "e": 27.59
+        },
+        {
+          "w": "without",
+          "s": 27.59,
+          "e": 28.106
+        },
+        {
+          "w": "having",
+          "s": 28.106,
+          "e": 28.549
+        },
+        {
+          "w": "to",
+          "s": 28.549,
+          "e": 28.696
+        },
+        {
+          "w": "hold",
+          "s": 28.696,
+          "e": 28.991
+        },
+        {
+          "w": "on.",
+          "s": 28.991,
+          "e": 29.212
+        }
+      ]
+    },
+    {
+      "text": "The flight mechanic worked the cable while the boat pushed on through the whitecaps.",
+      "start": 29.432,
+      "end": 33.907,
+      "words": [
+        {
+          "w": "The",
+          "s": 29.432,
+          "e": 29.621
+        },
+        {
+          "w": "flight",
+          "s": 29.621,
+          "e": 29.999
+        },
+        {
+          "w": "mechanic",
+          "s": 29.999,
+          "e": 30.504
+        },
+        {
+          "w": "worked",
+          "s": 30.504,
+          "e": 30.882
+        },
+        {
+          "w": "the",
+          "s": 30.882,
+          "e": 31.071
+        },
+        {
+          "w": "cable",
+          "s": 31.071,
+          "e": 31.386
+        },
+        {
+          "w": "while",
+          "s": 31.386,
+          "e": 31.701
+        },
+        {
+          "w": "the",
+          "s": 31.701,
+          "e": 31.89
+        },
+        {
+          "w": "boat",
+          "s": 31.89,
+          "e": 32.142
+        },
+        {
+          "w": "pushed",
+          "s": 32.142,
+          "e": 32.52
+        },
+        {
+          "w": "on",
+          "s": 32.52,
+          "e": 32.646
+        },
+        {
+          "w": "through",
+          "s": 32.646,
+          "e": 33.088
+        },
+        {
+          "w": "the",
+          "s": 33.088,
+          "e": 33.277
+        },
+        {
+          "w": "whitecaps.",
+          "s": 33.277,
+          "e": 33.907
+        }
+      ]
+    },
+    {
+      "text": "Then the litter came up off the deck and swung in toward the door.",
+      "start": 34.127,
+      "end": 37.684,
+      "words": [
+        {
+          "w": "Then",
+          "s": 34.127,
+          "e": 34.395
+        },
+        {
+          "w": "the",
+          "s": 34.395,
+          "e": 34.597
+        },
+        {
+          "w": "litter",
+          "s": 34.597,
+          "e": 34.999
+        },
+        {
+          "w": "came",
+          "s": 34.999,
+          "e": 35.268
+        },
+        {
+          "w": "up",
+          "s": 35.268,
+          "e": 35.402
+        },
+        {
+          "w": "off",
+          "s": 35.402,
+          "e": 35.603
+        },
+        {
+          "w": "the",
+          "s": 35.603,
+          "e": 35.805
+        },
+        {
+          "w": "deck",
+          "s": 35.805,
+          "e": 36.073
+        },
+        {
+          "w": "and",
+          "s": 36.073,
+          "e": 36.274
+        },
+        {
+          "w": "swung",
+          "s": 36.274,
+          "e": 36.61
+        },
+        {
+          "w": "in",
+          "s": 36.61,
+          "e": 36.744
+        },
+        {
+          "w": "toward",
+          "s": 36.744,
+          "e": 37.147
+        },
+        {
+          "w": "the",
+          "s": 37.147,
+          "e": 37.348
+        },
+        {
+          "w": "door.",
+          "s": 37.348,
+          "e": 37.684
+        }
+      ]
+    },
+    {
+      "text": "The Jayhawk crew hoisted the diver aboard and medically evacuated him, a hundred and fifteen miles from San Diego.",
+      "start": 37.904,
+      "end": 45.846,
+      "words": [
+        {
+          "w": "The",
+          "s": 37.904,
+          "e": 38.149
+        },
+        {
+          "w": "Jayhawk",
+          "s": 38.149,
+          "e": 38.722
+        },
+        {
+          "w": "crew",
+          "s": 38.722,
+          "e": 39.05
+        },
+        {
+          "w": "hoisted",
+          "s": 39.05,
+          "e": 39.623
+        },
+        {
+          "w": "the",
+          "s": 39.623,
+          "e": 39.869
+        },
+        {
+          "w": "diver",
+          "s": 39.869,
+          "e": 40.278
+        },
+        {
+          "w": "aboard",
+          "s": 40.278,
+          "e": 40.769
+        },
+        {
+          "w": "and",
+          "s": 40.769,
+          "e": 41.015
+        },
+        {
+          "w": "medically",
+          "s": 41.015,
+          "e": 41.752
+        },
+        {
+          "w": "evacuated",
+          "s": 41.752,
+          "e": 42.489
+        },
+        {
+          "w": "him,",
+          "s": 42.489,
+          "e": 42.817
+        },
+        {
+          "w": "a",
+          "s": 42.817,
+          "e": 42.98
+        },
+        {
+          "w": "hundred",
+          "s": 42.98,
+          "e": 43.554
+        },
+        {
+          "w": "and",
+          "s": 43.554,
+          "e": 43.799
+        },
+        {
+          "w": "fifteen",
+          "s": 43.799,
+          "e": 44.372
+        },
+        {
+          "w": "miles",
+          "s": 44.372,
+          "e": 44.782
+        },
+        {
+          "w": "from",
+          "s": 44.782,
+          "e": 45.109
+        },
+        {
+          "w": "San",
+          "s": 45.109,
+          "e": 45.355
+        },
+        {
+          "w": "Diego.",
+          "s": 45.355,
+          "e": 45.846
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 46.07
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.02
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261126-06/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261126-06-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261126-06/ccf-20261126-06.mp4"
 }

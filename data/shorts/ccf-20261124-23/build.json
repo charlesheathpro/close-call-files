@@ -1,7 +1,693 @@
 {
   "short_id": "ccf-20261124-23",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-25T01:20:23Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 291 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"82dceb49a473aa1949c660ab71ab85bb\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T19:50:43Z",
+  "duration": 44.099,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "Three people were sitting on top of this rocket as it left Kazakhstan.",
+      "start": 0.05,
+      "end": 4.372,
+      "words": [
+        {
+          "w": "Three",
+          "s": 0.05,
+          "e": 0.423
+        },
+        {
+          "w": "people",
+          "s": 0.423,
+          "e": 0.87
+        },
+        {
+          "w": "were",
+          "s": 0.87,
+          "e": 1.168
+        },
+        {
+          "w": "sitting",
+          "s": 1.168,
+          "e": 1.69
+        },
+        {
+          "w": "on",
+          "s": 1.69,
+          "e": 1.839
+        },
+        {
+          "w": "top",
+          "s": 1.839,
+          "e": 2.062
+        },
+        {
+          "w": "of",
+          "s": 2.062,
+          "e": 2.211
+        },
+        {
+          "w": "this",
+          "s": 2.211,
+          "e": 2.509
+        },
+        {
+          "w": "rocket",
+          "s": 2.509,
+          "e": 2.956
+        },
+        {
+          "w": "as",
+          "s": 2.956,
+          "e": 3.105
+        },
+        {
+          "w": "it",
+          "s": 3.105,
+          "e": 3.254
+        },
+        {
+          "w": "left",
+          "s": 3.254,
+          "e": 3.553
+        },
+        {
+          "w": "Kazakhstan.",
+          "s": 3.553,
+          "e": 4.372
+        }
+      ]
+    },
+    {
+      "text": "NASA astronaut Anil Menon flew with cosmonauts Pyotr Dubrov and Anna Kikina on Soyuz MS-29, on July fourteenth.",
+      "start": 4.592,
+      "end": 14.024,
+      "words": [
+        {
+          "w": "NASA",
+          "s": 4.592,
+          "e": 4.994
+        },
+        {
+          "w": "astronaut",
+          "s": 4.994,
+          "e": 5.897
+        },
+        {
+          "w": "Anil",
+          "s": 5.897,
+          "e": 6.298
+        },
+        {
+          "w": "Menon",
+          "s": 6.298,
+          "e": 6.8
+        },
+        {
+          "w": "flew",
+          "s": 6.8,
+          "e": 7.201
+        },
+        {
+          "w": "with",
+          "s": 7.201,
+          "e": 7.602
+        },
+        {
+          "w": "cosmonauts",
+          "s": 7.602,
+          "e": 8.606
+        },
+        {
+          "w": "Pyotr",
+          "s": 8.606,
+          "e": 9.107
+        },
+        {
+          "w": "Dubrov",
+          "s": 9.107,
+          "e": 9.71
+        },
+        {
+          "w": "and",
+          "s": 9.71,
+          "e": 10.011
+        },
+        {
+          "w": "Anna",
+          "s": 10.011,
+          "e": 10.412
+        },
+        {
+          "w": "Kikina",
+          "s": 10.412,
+          "e": 11.014
+        },
+        {
+          "w": "on",
+          "s": 11.014,
+          "e": 11.215
+        },
+        {
+          "w": "Soyuz",
+          "s": 11.215,
+          "e": 11.716
+        },
+        {
+          "w": "MS-29,",
+          "s": 11.716,
+          "e": 12.318
+        },
+        {
+          "w": "on",
+          "s": 12.318,
+          "e": 12.519
+        },
+        {
+          "w": "July",
+          "s": 12.519,
+          "e": 12.92
+        },
+        {
+          "w": "fourteenth.",
+          "s": 12.92,
+          "e": 14.024
+        }
+      ]
+    },
+    {
+      "text": "The engines lit, and the Soyuz climbed off its pad at the Baikonur Cosmodrome.",
+      "start": 14.244,
+      "end": 19.261,
+      "words": [
+        {
+          "w": "The",
+          "s": 14.244,
+          "e": 14.476
+        },
+        {
+          "w": "engines",
+          "s": 14.476,
+          "e": 15.016
+        },
+        {
+          "w": "lit,",
+          "s": 15.016,
+          "e": 15.325
+        },
+        {
+          "w": "and",
+          "s": 15.325,
+          "e": 15.556
+        },
+        {
+          "w": "the",
+          "s": 15.556,
+          "e": 15.788
+        },
+        {
+          "w": "Soyuz",
+          "s": 15.788,
+          "e": 16.174
+        },
+        {
+          "w": "climbed",
+          "s": 16.174,
+          "e": 16.714
+        },
+        {
+          "w": "off",
+          "s": 16.714,
+          "e": 16.945
+        },
+        {
+          "w": "its",
+          "s": 16.945,
+          "e": 17.177
+        },
+        {
+          "w": "pad",
+          "s": 17.177,
+          "e": 17.409
+        },
+        {
+          "w": "at",
+          "s": 17.409,
+          "e": 17.563
+        },
+        {
+          "w": "the",
+          "s": 17.563,
+          "e": 17.794
+        },
+        {
+          "w": "Baikonur",
+          "s": 17.794,
+          "e": 18.412
+        },
+        {
+          "w": "Cosmodrome.",
+          "s": 18.412,
+          "e": 19.261
+        }
+      ]
+    },
+    {
+      "text": "Within moments it was a streak of fire high in the sky.",
+      "start": 19.481,
+      "end": 22.884,
+      "words": [
+        {
+          "w": "Within",
+          "s": 19.481,
+          "e": 19.935
+        },
+        {
+          "w": "moments",
+          "s": 19.935,
+          "e": 20.464
+        },
+        {
+          "w": "it",
+          "s": 20.464,
+          "e": 20.615
+        },
+        {
+          "w": "was",
+          "s": 20.615,
+          "e": 20.842
+        },
+        {
+          "w": "a",
+          "s": 20.842,
+          "e": 20.994
+        },
+        {
+          "w": "streak",
+          "s": 20.994,
+          "e": 21.447
+        },
+        {
+          "w": "of",
+          "s": 21.447,
+          "e": 21.599
+        },
+        {
+          "w": "fire",
+          "s": 21.599,
+          "e": 21.901
+        },
+        {
+          "w": "high",
+          "s": 21.901,
+          "e": 22.204
+        },
+        {
+          "w": "in",
+          "s": 22.204,
+          "e": 22.355
+        },
+        {
+          "w": "the",
+          "s": 22.355,
+          "e": 22.582
+        },
+        {
+          "w": "sky.",
+          "s": 22.582,
+          "e": 22.884
+        }
+      ]
+    },
+    {
+      "text": "A Soyuz drops its four side boosters together, and they spread apart in a shape called the Korolev cross.",
+      "start": 23.104,
+      "end": 29.622,
+      "words": [
+        {
+          "w": "A",
+          "s": 23.104,
+          "e": 23.251
+        },
+        {
+          "w": "Soyuz",
+          "s": 23.251,
+          "e": 23.617
+        },
+        {
+          "w": "drops",
+          "s": 23.617,
+          "e": 23.983
+        },
+        {
+          "w": "its",
+          "s": 23.983,
+          "e": 24.203
+        },
+        {
+          "w": "four",
+          "s": 24.203,
+          "e": 24.496
+        },
+        {
+          "w": "side",
+          "s": 24.496,
+          "e": 24.789
+        },
+        {
+          "w": "boosters",
+          "s": 24.789,
+          "e": 25.375
+        },
+        {
+          "w": "together,",
+          "s": 25.375,
+          "e": 26.034
+        },
+        {
+          "w": "and",
+          "s": 26.034,
+          "e": 26.254
+        },
+        {
+          "w": "they",
+          "s": 26.254,
+          "e": 26.546
+        },
+        {
+          "w": "spread",
+          "s": 26.546,
+          "e": 26.986
+        },
+        {
+          "w": "apart",
+          "s": 26.986,
+          "e": 27.352
+        },
+        {
+          "w": "in",
+          "s": 27.352,
+          "e": 27.499
+        },
+        {
+          "w": "a",
+          "s": 27.499,
+          "e": 27.645
+        },
+        {
+          "w": "shape",
+          "s": 27.645,
+          "e": 28.011
+        },
+        {
+          "w": "called",
+          "s": 28.011,
+          "e": 28.451
+        },
+        {
+          "w": "the",
+          "s": 28.451,
+          "e": 28.67
+        },
+        {
+          "w": "Korolev",
+          "s": 28.67,
+          "e": 29.183
+        },
+        {
+          "w": "cross.",
+          "s": 29.183,
+          "e": 29.623
+        }
+      ]
+    },
+    {
+      "text": "A camera on the spacecraft looked back at Earth as it climbed toward orbit.",
+      "start": 29.842,
+      "end": 34.145,
+      "words": [
+        {
+          "w": "A",
+          "s": 29.842,
+          "e": 29.979
+        },
+        {
+          "w": "camera",
+          "s": 29.979,
+          "e": 30.389
+        },
+        {
+          "w": "on",
+          "s": 30.389,
+          "e": 30.525
+        },
+        {
+          "w": "the",
+          "s": 30.525,
+          "e": 30.73
+        },
+        {
+          "w": "spacecraft",
+          "s": 30.73,
+          "e": 31.413
+        },
+        {
+          "w": "looked",
+          "s": 31.413,
+          "e": 31.823
+        },
+        {
+          "w": "back",
+          "s": 31.823,
+          "e": 32.096
+        },
+        {
+          "w": "at",
+          "s": 32.096,
+          "e": 32.233
+        },
+        {
+          "w": "Earth",
+          "s": 32.233,
+          "e": 32.574
+        },
+        {
+          "w": "as",
+          "s": 32.574,
+          "e": 32.711
+        },
+        {
+          "w": "it",
+          "s": 32.711,
+          "e": 32.847
+        },
+        {
+          "w": "climbed",
+          "s": 32.847,
+          "e": 33.325
+        },
+        {
+          "w": "toward",
+          "s": 33.325,
+          "e": 33.735
+        },
+        {
+          "w": "orbit.",
+          "s": 33.735,
+          "e": 34.145
+        }
+      ]
+    },
+    {
+      "text": "Then the crew had two orbits to catch the space station.",
+      "start": 34.365,
+      "end": 37.384,
+      "words": [
+        {
+          "w": "Then",
+          "s": 34.365,
+          "e": 34.627
+        },
+        {
+          "w": "the",
+          "s": 34.627,
+          "e": 34.824
+        },
+        {
+          "w": "crew",
+          "s": 34.824,
+          "e": 35.087
+        },
+        {
+          "w": "had",
+          "s": 35.087,
+          "e": 35.284
+        },
+        {
+          "w": "two",
+          "s": 35.284,
+          "e": 35.48
+        },
+        {
+          "w": "orbits",
+          "s": 35.48,
+          "e": 35.874
+        },
+        {
+          "w": "to",
+          "s": 35.874,
+          "e": 36.005
+        },
+        {
+          "w": "catch",
+          "s": 36.005,
+          "e": 36.334
+        },
+        {
+          "w": "the",
+          "s": 36.334,
+          "e": 36.53
+        },
+        {
+          "w": "space",
+          "s": 36.53,
+          "e": 36.859
+        },
+        {
+          "w": "station.",
+          "s": 36.859,
+          "e": 37.384
+        }
+      ]
+    },
+    {
+      "text": "Soyuz MS-29 docked to the International Space Station the same day, with all three aboard.",
+      "start": 37.604,
+      "end": 43.899,
+      "words": [
+        {
+          "w": "Soyuz",
+          "s": 37.604,
+          "e": 38.018
+        },
+        {
+          "w": "MS-29",
+          "s": 38.018,
+          "e": 38.432
+        },
+        {
+          "w": "docked",
+          "s": 38.432,
+          "e": 38.929
+        },
+        {
+          "w": "to",
+          "s": 38.929,
+          "e": 39.095
+        },
+        {
+          "w": "the",
+          "s": 39.095,
+          "e": 39.343
+        },
+        {
+          "w": "International",
+          "s": 39.343,
+          "e": 40.42
+        },
+        {
+          "w": "Space",
+          "s": 40.42,
+          "e": 40.834
+        },
+        {
+          "w": "Station",
+          "s": 40.834,
+          "e": 41.414
+        },
+        {
+          "w": "the",
+          "s": 41.414,
+          "e": 41.663
+        },
+        {
+          "w": "same",
+          "s": 41.663,
+          "e": 41.994
+        },
+        {
+          "w": "day,",
+          "s": 41.994,
+          "e": 42.325
+        },
+        {
+          "w": "with",
+          "s": 42.325,
+          "e": 42.657
+        },
+        {
+          "w": "all",
+          "s": 42.657,
+          "e": 42.905
+        },
+        {
+          "w": "three",
+          "s": 42.905,
+          "e": 43.319
+        },
+        {
+          "w": "aboard.",
+          "s": 43.319,
+          "e": 43.899
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 44.1
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.001
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.4
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-23/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-23-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-23/ccf-20261124-23.mp4"
 }

@@ -1,7 +1,820 @@
 {
   "short_id": "ccf-20261124-25",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-25T04:59:34Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 337 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"8452376577c1a9768b83e8aebe55aa81\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T19:45:11Z",
+  "duration": 51.123,
+  "source_resolution": "960x540",
+  "timeline": [
+    {
+      "text": "Six hundred sixty gallons of water, dropped on a forest fire in a single pass.",
+      "start": 0.05,
+      "end": 5.368,
+      "words": [
+        {
+          "w": "Six",
+          "s": 0.05,
+          "e": 0.292
+        },
+        {
+          "w": "hundred",
+          "s": 0.292,
+          "e": 0.856
+        },
+        {
+          "w": "sixty",
+          "s": 0.856,
+          "e": 1.259
+        },
+        {
+          "w": "gallons",
+          "s": 1.259,
+          "e": 1.823
+        },
+        {
+          "w": "of",
+          "s": 1.823,
+          "e": 1.984
+        },
+        {
+          "w": "water,",
+          "s": 1.984,
+          "e": 2.467
+        },
+        {
+          "w": "dropped",
+          "s": 2.467,
+          "e": 3.031
+        },
+        {
+          "w": "on",
+          "s": 3.031,
+          "e": 3.193
+        },
+        {
+          "w": "a",
+          "s": 3.193,
+          "e": 3.354
+        },
+        {
+          "w": "forest",
+          "s": 3.354,
+          "e": 3.837
+        },
+        {
+          "w": "fire",
+          "s": 3.837,
+          "e": 4.16
+        },
+        {
+          "w": "in",
+          "s": 4.16,
+          "e": 4.321
+        },
+        {
+          "w": "a",
+          "s": 4.321,
+          "e": 4.482
+        },
+        {
+          "w": "single",
+          "s": 4.482,
+          "e": 4.965
+        },
+        {
+          "w": "pass.",
+          "s": 4.965,
+          "e": 5.368
+        }
+      ]
+    },
+    {
+      "text": "In July 2012, wildfires were burning across Arkansas, and the state forestry commission needed help.",
+      "start": 5.588,
+      "end": 13.354,
+      "words": [
+        {
+          "w": "In",
+          "s": 5.588,
+          "e": 5.769
+        },
+        {
+          "w": "July",
+          "s": 5.769,
+          "e": 6.13
+        },
+        {
+          "w": "2012,",
+          "s": 6.13,
+          "e": 6.582
+        },
+        {
+          "w": "wildfires",
+          "s": 6.582,
+          "e": 7.394
+        },
+        {
+          "w": "were",
+          "s": 7.394,
+          "e": 7.756
+        },
+        {
+          "w": "burning",
+          "s": 7.756,
+          "e": 8.388
+        },
+        {
+          "w": "across",
+          "s": 8.388,
+          "e": 8.929
+        },
+        {
+          "w": "Arkansas,",
+          "s": 8.929,
+          "e": 9.742
+        },
+        {
+          "w": "and",
+          "s": 9.742,
+          "e": 10.013
+        },
+        {
+          "w": "the",
+          "s": 10.013,
+          "e": 10.284
+        },
+        {
+          "w": "state",
+          "s": 10.284,
+          "e": 10.736
+        },
+        {
+          "w": "forestry",
+          "s": 10.736,
+          "e": 11.458
+        },
+        {
+          "w": "commission",
+          "s": 11.458,
+          "e": 12.361
+        },
+        {
+          "w": "needed",
+          "s": 12.361,
+          "e": 12.903
+        },
+        {
+          "w": "help.",
+          "s": 12.903,
+          "e": 13.354
+        }
+      ]
+    },
+    {
+      "text": "Early on the Fourth of July, the Army National Guard staged two UH-60 Black Hawks in Hot Springs.",
+      "start": 13.574,
+      "end": 20.477,
+      "words": [
+        {
+          "w": "Early",
+          "s": 13.574,
+          "e": 14.006
+        },
+        {
+          "w": "on",
+          "s": 14.006,
+          "e": 14.178
+        },
+        {
+          "w": "the",
+          "s": 14.178,
+          "e": 14.437
+        },
+        {
+          "w": "Fourth",
+          "s": 14.437,
+          "e": 14.955
+        },
+        {
+          "w": "of",
+          "s": 14.955,
+          "e": 15.127
+        },
+        {
+          "w": "July,",
+          "s": 15.127,
+          "e": 15.559
+        },
+        {
+          "w": "the",
+          "s": 15.559,
+          "e": 15.818
+        },
+        {
+          "w": "Army",
+          "s": 15.818,
+          "e": 16.163
+        },
+        {
+          "w": "National",
+          "s": 16.163,
+          "e": 16.853
+        },
+        {
+          "w": "Guard",
+          "s": 16.853,
+          "e": 17.284
+        },
+        {
+          "w": "staged",
+          "s": 17.284,
+          "e": 17.802
+        },
+        {
+          "w": "two",
+          "s": 17.802,
+          "e": 18.061
+        },
+        {
+          "w": "UH-60",
+          "s": 18.061,
+          "e": 18.492
+        },
+        {
+          "w": "Black",
+          "s": 18.492,
+          "e": 18.924
+        },
+        {
+          "w": "Hawks",
+          "s": 18.924,
+          "e": 19.355
+        },
+        {
+          "w": "in",
+          "s": 19.355,
+          "e": 19.528
+        },
+        {
+          "w": "Hot",
+          "s": 19.528,
+          "e": 19.787
+        },
+        {
+          "w": "Springs.",
+          "s": 19.787,
+          "e": 20.477
+        }
+      ]
+    },
+    {
+      "text": "Each one flew with a bucket hanging on a long line below it.",
+      "start": 20.697,
+      "end": 24.104,
+      "words": [
+        {
+          "w": "Each",
+          "s": 20.697,
+          "e": 20.97
+        },
+        {
+          "w": "one",
+          "s": 20.97,
+          "e": 21.174
+        },
+        {
+          "w": "flew",
+          "s": 21.174,
+          "e": 21.446
+        },
+        {
+          "w": "with",
+          "s": 21.446,
+          "e": 21.719
+        },
+        {
+          "w": "a",
+          "s": 21.719,
+          "e": 21.855
+        },
+        {
+          "w": "bucket",
+          "s": 21.855,
+          "e": 22.264
+        },
+        {
+          "w": "hanging",
+          "s": 22.264,
+          "e": 22.741
+        },
+        {
+          "w": "on",
+          "s": 22.741,
+          "e": 22.877
+        },
+        {
+          "w": "a",
+          "s": 22.877,
+          "e": 23.013
+        },
+        {
+          "w": "long",
+          "s": 23.013,
+          "e": 23.286
+        },
+        {
+          "w": "line",
+          "s": 23.286,
+          "e": 23.558
+        },
+        {
+          "w": "below",
+          "s": 23.558,
+          "e": 23.899
+        },
+        {
+          "w": "it.",
+          "s": 23.899,
+          "e": 24.104
+        }
+      ]
+    },
+    {
+      "text": "The bucket opens at the bottom when the pilot hits a release, and the whole load falls at once.",
+      "start": 24.324,
+      "end": 29.974,
+      "words": [
+        {
+          "w": "The",
+          "s": 24.324,
+          "e": 24.541
+        },
+        {
+          "w": "bucket",
+          "s": 24.541,
+          "e": 24.976
+        },
+        {
+          "w": "opens",
+          "s": 24.976,
+          "e": 25.338
+        },
+        {
+          "w": "at",
+          "s": 25.338,
+          "e": 25.483
+        },
+        {
+          "w": "the",
+          "s": 25.483,
+          "e": 25.7
+        },
+        {
+          "w": "bottom",
+          "s": 25.7,
+          "e": 26.135
+        },
+        {
+          "w": "when",
+          "s": 26.135,
+          "e": 26.424
+        },
+        {
+          "w": "the",
+          "s": 26.424,
+          "e": 26.642
+        },
+        {
+          "w": "pilot",
+          "s": 26.642,
+          "e": 27.004
+        },
+        {
+          "w": "hits",
+          "s": 27.004,
+          "e": 27.294
+        },
+        {
+          "w": "a",
+          "s": 27.294,
+          "e": 27.439
+        },
+        {
+          "w": "release,",
+          "s": 27.439,
+          "e": 28.018
+        },
+        {
+          "w": "and",
+          "s": 28.018,
+          "e": 28.236
+        },
+        {
+          "w": "the",
+          "s": 28.236,
+          "e": 28.453
+        },
+        {
+          "w": "whole",
+          "s": 28.453,
+          "e": 28.815
+        },
+        {
+          "w": "load",
+          "s": 28.815,
+          "e": 29.105
+        },
+        {
+          "w": "falls",
+          "s": 29.105,
+          "e": 29.467
+        },
+        {
+          "w": "at",
+          "s": 29.467,
+          "e": 29.612
+        },
+        {
+          "w": "once.",
+          "s": 29.612,
+          "e": 29.974
+        }
+      ]
+    },
+    {
+      "text": "The crews flew back and forth along the smoke, pass after pass.",
+      "start": 30.194,
+      "end": 34.195,
+      "words": [
+        {
+          "w": "The",
+          "s": 30.194,
+          "e": 30.425
+        },
+        {
+          "w": "crews",
+          "s": 30.425,
+          "e": 30.81
+        },
+        {
+          "w": "flew",
+          "s": 30.81,
+          "e": 31.117
+        },
+        {
+          "w": "back",
+          "s": 31.117,
+          "e": 31.425
+        },
+        {
+          "w": "and",
+          "s": 31.425,
+          "e": 31.656
+        },
+        {
+          "w": "forth",
+          "s": 31.656,
+          "e": 32.041
+        },
+        {
+          "w": "along",
+          "s": 32.041,
+          "e": 32.425
+        },
+        {
+          "w": "the",
+          "s": 32.425,
+          "e": 32.656
+        },
+        {
+          "w": "smoke,",
+          "s": 32.656,
+          "e": 33.118
+        },
+        {
+          "w": "pass",
+          "s": 33.118,
+          "e": 33.426
+        },
+        {
+          "w": "after",
+          "s": 33.426,
+          "e": 33.81
+        },
+        {
+          "w": "pass.",
+          "s": 33.81,
+          "e": 34.195
+        }
+      ]
+    },
+    {
+      "text": "Some runs went straight over the fire line, into the edge of the plume.",
+      "start": 34.415,
+      "end": 38.609,
+      "words": [
+        {
+          "w": "Some",
+          "s": 34.415,
+          "e": 34.704
+        },
+        {
+          "w": "runs",
+          "s": 34.704,
+          "e": 34.993
+        },
+        {
+          "w": "went",
+          "s": 34.993,
+          "e": 35.283
+        },
+        {
+          "w": "straight",
+          "s": 35.283,
+          "e": 35.861
+        },
+        {
+          "w": "over",
+          "s": 35.861,
+          "e": 36.15
+        },
+        {
+          "w": "the",
+          "s": 36.15,
+          "e": 36.367
+        },
+        {
+          "w": "fire",
+          "s": 36.367,
+          "e": 36.657
+        },
+        {
+          "w": "line,",
+          "s": 36.657,
+          "e": 37.018
+        },
+        {
+          "w": "into",
+          "s": 37.018,
+          "e": 37.307
+        },
+        {
+          "w": "the",
+          "s": 37.307,
+          "e": 37.524
+        },
+        {
+          "w": "edge",
+          "s": 37.524,
+          "e": 37.814
+        },
+        {
+          "w": "of",
+          "s": 37.814,
+          "e": 37.958
+        },
+        {
+          "w": "the",
+          "s": 37.958,
+          "e": 38.175
+        },
+        {
+          "w": "plume.",
+          "s": 38.175,
+          "e": 38.609
+        }
+      ]
+    },
+    {
+      "text": "From the cabin, the crew watched the bucket swing out over the burning pines.",
+      "start": 38.829,
+      "end": 43.125,
+      "words": [
+        {
+          "w": "From",
+          "s": 38.829,
+          "e": 39.098
+        },
+        {
+          "w": "the",
+          "s": 39.098,
+          "e": 39.299
+        },
+        {
+          "w": "cabin,",
+          "s": 39.299,
+          "e": 39.702
+        },
+        {
+          "w": "the",
+          "s": 39.702,
+          "e": 39.903
+        },
+        {
+          "w": "crew",
+          "s": 39.903,
+          "e": 40.172
+        },
+        {
+          "w": "watched",
+          "s": 40.172,
+          "e": 40.641
+        },
+        {
+          "w": "the",
+          "s": 40.641,
+          "e": 40.843
+        },
+        {
+          "w": "bucket",
+          "s": 40.843,
+          "e": 41.246
+        },
+        {
+          "w": "swing",
+          "s": 41.246,
+          "e": 41.581
+        },
+        {
+          "w": "out",
+          "s": 41.581,
+          "e": 41.783
+        },
+        {
+          "w": "over",
+          "s": 41.783,
+          "e": 42.051
+        },
+        {
+          "w": "the",
+          "s": 42.051,
+          "e": 42.252
+        },
+        {
+          "w": "burning",
+          "s": 42.252,
+          "e": 42.722
+        },
+        {
+          "w": "pines.",
+          "s": 42.722,
+          "e": 43.125
+        }
+      ]
+    },
+    {
+      "text": "By then the Guard crews had flown seventy missions and dropped over fifty thousand gallons on fires in five counties.",
+      "start": 43.345,
+      "end": 50.923,
+      "words": [
+        {
+          "w": "By",
+          "s": 43.345,
+          "e": 43.5
+        },
+        {
+          "w": "then",
+          "s": 43.5,
+          "e": 43.809
+        },
+        {
+          "w": "the",
+          "s": 43.809,
+          "e": 44.041
+        },
+        {
+          "w": "Guard",
+          "s": 44.041,
+          "e": 44.428
+        },
+        {
+          "w": "crews",
+          "s": 44.428,
+          "e": 44.814
+        },
+        {
+          "w": "had",
+          "s": 44.814,
+          "e": 45.046
+        },
+        {
+          "w": "flown",
+          "s": 45.046,
+          "e": 45.433
+        },
+        {
+          "w": "seventy",
+          "s": 45.433,
+          "e": 45.974
+        },
+        {
+          "w": "missions",
+          "s": 45.974,
+          "e": 46.593
+        },
+        {
+          "w": "and",
+          "s": 46.593,
+          "e": 46.825
+        },
+        {
+          "w": "dropped",
+          "s": 46.825,
+          "e": 47.366
+        },
+        {
+          "w": "over",
+          "s": 47.366,
+          "e": 47.676
+        },
+        {
+          "w": "fifty",
+          "s": 47.676,
+          "e": 48.062
+        },
+        {
+          "w": "thousand",
+          "s": 48.062,
+          "e": 48.681
+        },
+        {
+          "w": "gallons",
+          "s": 48.681,
+          "e": 49.222
+        },
+        {
+          "w": "on",
+          "s": 49.222,
+          "e": 49.377
+        },
+        {
+          "w": "fires",
+          "s": 49.377,
+          "e": 49.763
+        },
+        {
+          "w": "in",
+          "s": 49.763,
+          "e": 49.918
+        },
+        {
+          "w": "five",
+          "s": 49.918,
+          "e": 50.227
+        },
+        {
+          "w": "counties.",
+          "s": 50.227,
+          "e": 50.923
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 51.13
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.01
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-25/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-25-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-25/ccf-20261124-25.mp4"
 }

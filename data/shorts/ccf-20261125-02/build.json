@@ -1,7 +1,822 @@
 {
   "short_id": "ccf-20261125-02",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-25T20:50:49Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 358 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"6aeb3acd50f989559bf62ea608ab5d92\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T19:37:30Z",
+  "duration": 52.73,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This is a stealth fighter, hanging under a helicopter.",
+      "start": 0.05,
+      "end": 3.126,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.306
+        },
+        {
+          "w": "is",
+          "s": 0.306,
+          "e": 0.434
+        },
+        {
+          "w": "a",
+          "s": 0.434,
+          "e": 0.563
+        },
+        {
+          "w": "stealth",
+          "s": 0.563,
+          "e": 1.011
+        },
+        {
+          "w": "fighter,",
+          "s": 1.011,
+          "e": 1.524
+        },
+        {
+          "w": "hanging",
+          "s": 1.524,
+          "e": 1.972
+        },
+        {
+          "w": "under",
+          "s": 1.972,
+          "e": 2.293
+        },
+        {
+          "w": "a",
+          "s": 2.293,
+          "e": 2.421
+        },
+        {
+          "w": "helicopter.",
+          "s": 2.421,
+          "e": 3.126
+        }
+      ]
+    },
+    {
+      "text": "It was the first F-35B ever built, and the first F-35 to land vertically.",
+      "start": 3.346,
+      "end": 9.477,
+      "words": [
+        {
+          "w": "It",
+          "s": 3.346,
+          "e": 3.55
+        },
+        {
+          "w": "was",
+          "s": 3.55,
+          "e": 3.857
+        },
+        {
+          "w": "the",
+          "s": 3.857,
+          "e": 4.163
+        },
+        {
+          "w": "first",
+          "s": 4.163,
+          "e": 4.674
+        },
+        {
+          "w": "F-35B",
+          "s": 4.674,
+          "e": 5.185
+        },
+        {
+          "w": "ever",
+          "s": 5.185,
+          "e": 5.594
+        },
+        {
+          "w": "built,",
+          "s": 5.594,
+          "e": 6.207
+        },
+        {
+          "w": "and",
+          "s": 6.207,
+          "e": 6.514
+        },
+        {
+          "w": "the",
+          "s": 6.514,
+          "e": 6.82
+        },
+        {
+          "w": "first",
+          "s": 6.82,
+          "e": 7.331
+        },
+        {
+          "w": "F-35",
+          "s": 7.331,
+          "e": 7.74
+        },
+        {
+          "w": "to",
+          "s": 7.74,
+          "e": 7.944
+        },
+        {
+          "w": "land",
+          "s": 7.944,
+          "e": 8.353
+        },
+        {
+          "w": "vertically.",
+          "s": 8.353,
+          "e": 9.477
+        }
+      ]
+    },
+    {
+      "text": "In August 2025, the Marines moved it from Patuxent River, Maryland, to South Carolina.",
+      "start": 9.697,
+      "end": 17.053,
+      "words": [
+        {
+          "w": "In",
+          "s": 9.697,
+          "e": 9.899
+        },
+        {
+          "w": "August",
+          "s": 9.899,
+          "e": 10.503
+        },
+        {
+          "w": "2025,",
+          "s": 10.503,
+          "e": 11.007
+        },
+        {
+          "w": "the",
+          "s": 11.007,
+          "e": 11.31
+        },
+        {
+          "w": "Marines",
+          "s": 11.31,
+          "e": 12.015
+        },
+        {
+          "w": "moved",
+          "s": 12.015,
+          "e": 12.519
+        },
+        {
+          "w": "it",
+          "s": 12.519,
+          "e": 12.72
+        },
+        {
+          "w": "from",
+          "s": 12.72,
+          "e": 13.123
+        },
+        {
+          "w": "Patuxent",
+          "s": 13.123,
+          "e": 13.93
+        },
+        {
+          "w": "River,",
+          "s": 13.93,
+          "e": 14.534
+        },
+        {
+          "w": "Maryland,",
+          "s": 14.534,
+          "e": 15.441
+        },
+        {
+          "w": "to",
+          "s": 15.441,
+          "e": 15.643
+        },
+        {
+          "w": "South",
+          "s": 15.643,
+          "e": 16.146
+        },
+        {
+          "w": "Carolina.",
+          "s": 16.146,
+          "e": 17.053
+        }
+      ]
+    },
+    {
+      "text": "The jet weighed twenty-two thousand pounds. The crew rigged it to a single hook.",
+      "start": 17.273,
+      "end": 21.981,
+      "words": [
+        {
+          "w": "The",
+          "s": 17.273,
+          "e": 17.481
+        },
+        {
+          "w": "jet",
+          "s": 17.481,
+          "e": 17.689
+        },
+        {
+          "w": "weighed",
+          "s": 17.689,
+          "e": 18.173
+        },
+        {
+          "w": "twenty-two",
+          "s": 18.173,
+          "e": 18.866
+        },
+        {
+          "w": "thousand",
+          "s": 18.866,
+          "e": 19.42
+        },
+        {
+          "w": "pounds.",
+          "s": 19.42,
+          "e": 19.904
+        },
+        {
+          "w": "The",
+          "s": 19.904,
+          "e": 20.112
+        },
+        {
+          "w": "crew",
+          "s": 20.112,
+          "e": 20.389
+        },
+        {
+          "w": "rigged",
+          "s": 20.389,
+          "e": 20.804
+        },
+        {
+          "w": "it",
+          "s": 20.804,
+          "e": 20.943
+        },
+        {
+          "w": "to",
+          "s": 20.943,
+          "e": 21.081
+        },
+        {
+          "w": "a",
+          "s": 21.081,
+          "e": 21.22
+        },
+        {
+          "w": "single",
+          "s": 21.22,
+          "e": 21.635
+        },
+        {
+          "w": "hook.",
+          "s": 21.635,
+          "e": 21.981
+        }
+      ]
+    },
+    {
+      "text": "A sling load swings like a pendulum, so the pilots fly slow and smooth, ready to release the hook in an emergency.",
+      "start": 22.201,
+      "end": 29.999,
+      "words": [
+        {
+          "w": "A",
+          "s": 22.201,
+          "e": 22.366
+        },
+        {
+          "w": "sling",
+          "s": 22.366,
+          "e": 22.776
+        },
+        {
+          "w": "load",
+          "s": 22.776,
+          "e": 23.104
+        },
+        {
+          "w": "swings",
+          "s": 23.104,
+          "e": 23.597
+        },
+        {
+          "w": "like",
+          "s": 23.597,
+          "e": 23.925
+        },
+        {
+          "w": "a",
+          "s": 23.925,
+          "e": 24.089
+        },
+        {
+          "w": "pendulum,",
+          "s": 24.089,
+          "e": 24.828
+        },
+        {
+          "w": "so",
+          "s": 24.828,
+          "e": 24.992
+        },
+        {
+          "w": "the",
+          "s": 24.992,
+          "e": 25.238
+        },
+        {
+          "w": "pilots",
+          "s": 25.238,
+          "e": 25.731
+        },
+        {
+          "w": "fly",
+          "s": 25.731,
+          "e": 25.977
+        },
+        {
+          "w": "slow",
+          "s": 25.977,
+          "e": 26.306
+        },
+        {
+          "w": "and",
+          "s": 26.306,
+          "e": 26.552
+        },
+        {
+          "w": "smooth,",
+          "s": 26.552,
+          "e": 27.126
+        },
+        {
+          "w": "ready",
+          "s": 27.126,
+          "e": 27.537
+        },
+        {
+          "w": "to",
+          "s": 27.537,
+          "e": 27.701
+        },
+        {
+          "w": "release",
+          "s": 27.701,
+          "e": 28.275
+        },
+        {
+          "w": "the",
+          "s": 28.275,
+          "e": 28.522
+        },
+        {
+          "w": "hook",
+          "s": 28.522,
+          "e": 28.85
+        },
+        {
+          "w": "in",
+          "s": 28.85,
+          "e": 29.014
+        },
+        {
+          "w": "an",
+          "s": 29.014,
+          "e": 29.178
+        },
+        {
+          "w": "emergency.",
+          "s": 29.178,
+          "e": 29.999
+        }
+      ]
+    },
+    {
+      "text": "A second King Stallion flew along to refuel it on the ground.",
+      "start": 30.219,
+      "end": 33.78,
+      "words": [
+        {
+          "w": "A",
+          "s": 30.219,
+          "e": 30.359
+        },
+        {
+          "w": "second",
+          "s": 30.359,
+          "e": 30.778
+        },
+        {
+          "w": "King",
+          "s": 30.778,
+          "e": 31.057
+        },
+        {
+          "w": "Stallion",
+          "s": 31.057,
+          "e": 31.616
+        },
+        {
+          "w": "flew",
+          "s": 31.616,
+          "e": 31.895
+        },
+        {
+          "w": "along",
+          "s": 31.895,
+          "e": 32.244
+        },
+        {
+          "w": "to",
+          "s": 32.244,
+          "e": 32.384
+        },
+        {
+          "w": "refuel",
+          "s": 32.384,
+          "e": 32.802
+        },
+        {
+          "w": "it",
+          "s": 32.802,
+          "e": 32.942
+        },
+        {
+          "w": "on",
+          "s": 32.942,
+          "e": 33.082
+        },
+        {
+          "w": "the",
+          "s": 33.082,
+          "e": 33.291
+        },
+        {
+          "w": "ground.",
+          "s": 33.291,
+          "e": 33.78
+        }
+      ]
+    },
+    {
+      "text": "Then the route went out over open water.",
+      "start": 34.0,
+      "end": 36.218,
+      "words": [
+        {
+          "w": "Then",
+          "s": 34.0,
+          "e": 34.269
+        },
+        {
+          "w": "the",
+          "s": 34.269,
+          "e": 34.47
+        },
+        {
+          "w": "route",
+          "s": 34.47,
+          "e": 34.807
+        },
+        {
+          "w": "went",
+          "s": 34.807,
+          "e": 35.076
+        },
+        {
+          "w": "out",
+          "s": 35.076,
+          "e": 35.277
+        },
+        {
+          "w": "over",
+          "s": 35.277,
+          "e": 35.546
+        },
+        {
+          "w": "open",
+          "s": 35.546,
+          "e": 35.815
+        },
+        {
+          "w": "water.",
+          "s": 35.815,
+          "e": 36.218
+        }
+      ]
+    },
+    {
+      "text": "A Marine commander said he had never heard of anyone moving one by helicopter.",
+      "start": 36.438,
+      "end": 41.051,
+      "words": [
+        {
+          "w": "A",
+          "s": 36.438,
+          "e": 36.578
+        },
+        {
+          "w": "Marine",
+          "s": 36.578,
+          "e": 36.998
+        },
+        {
+          "w": "commander",
+          "s": 36.998,
+          "e": 37.626
+        },
+        {
+          "w": "said",
+          "s": 37.626,
+          "e": 37.906
+        },
+        {
+          "w": "he",
+          "s": 37.906,
+          "e": 38.046
+        },
+        {
+          "w": "had",
+          "s": 38.046,
+          "e": 38.255
+        },
+        {
+          "w": "never",
+          "s": 38.255,
+          "e": 38.605
+        },
+        {
+          "w": "heard",
+          "s": 38.605,
+          "e": 38.954
+        },
+        {
+          "w": "of",
+          "s": 38.954,
+          "e": 39.094
+        },
+        {
+          "w": "anyone",
+          "s": 39.094,
+          "e": 39.513
+        },
+        {
+          "w": "moving",
+          "s": 39.513,
+          "e": 39.933
+        },
+        {
+          "w": "one",
+          "s": 39.933,
+          "e": 40.142
+        },
+        {
+          "w": "by",
+          "s": 40.142,
+          "e": 40.282
+        },
+        {
+          "w": "helicopter.",
+          "s": 40.282,
+          "e": 41.051
+        }
+      ]
+    },
+    {
+      "text": "The program manager said it finished the lift with power and range to spare.",
+      "start": 41.271,
+      "end": 45.319,
+      "words": [
+        {
+          "w": "The",
+          "s": 41.271,
+          "e": 41.464
+        },
+        {
+          "w": "program",
+          "s": 41.464,
+          "e": 41.913
+        },
+        {
+          "w": "manager",
+          "s": 41.913,
+          "e": 42.363
+        },
+        {
+          "w": "said",
+          "s": 42.363,
+          "e": 42.62
+        },
+        {
+          "w": "it",
+          "s": 42.62,
+          "e": 42.749
+        },
+        {
+          "w": "finished",
+          "s": 42.749,
+          "e": 43.263
+        },
+        {
+          "w": "the",
+          "s": 43.263,
+          "e": 43.455
+        },
+        {
+          "w": "lift",
+          "s": 43.455,
+          "e": 43.712
+        },
+        {
+          "w": "with",
+          "s": 43.712,
+          "e": 43.969
+        },
+        {
+          "w": "power",
+          "s": 43.969,
+          "e": 44.291
+        },
+        {
+          "w": "and",
+          "s": 44.291,
+          "e": 44.483
+        },
+        {
+          "w": "range",
+          "s": 44.483,
+          "e": 44.805
+        },
+        {
+          "w": "to",
+          "s": 44.805,
+          "e": 44.933
+        },
+        {
+          "w": "spare.",
+          "s": 44.933,
+          "e": 45.319
+        }
+      ]
+    },
+    {
+      "text": "The King Stallion delivered the jet to Marine Corps Air Station Beaufort, where it stays on permanent display.",
+      "start": 45.539,
+      "end": 52.53,
+      "words": [
+        {
+          "w": "The",
+          "s": 45.539,
+          "e": 45.764
+        },
+        {
+          "w": "King",
+          "s": 45.764,
+          "e": 46.065
+        },
+        {
+          "w": "Stallion",
+          "s": 46.065,
+          "e": 46.666
+        },
+        {
+          "w": "delivered",
+          "s": 46.666,
+          "e": 47.343
+        },
+        {
+          "w": "the",
+          "s": 47.343,
+          "e": 47.568
+        },
+        {
+          "w": "jet",
+          "s": 47.568,
+          "e": 47.794
+        },
+        {
+          "w": "to",
+          "s": 47.794,
+          "e": 47.944
+        },
+        {
+          "w": "Marine",
+          "s": 47.944,
+          "e": 48.395
+        },
+        {
+          "w": "Corps",
+          "s": 48.395,
+          "e": 48.771
+        },
+        {
+          "w": "Air",
+          "s": 48.771,
+          "e": 48.997
+        },
+        {
+          "w": "Station",
+          "s": 48.997,
+          "e": 49.523
+        },
+        {
+          "w": "Beaufort,",
+          "s": 49.523,
+          "e": 50.199
+        },
+        {
+          "w": "where",
+          "s": 50.199,
+          "e": 50.575
+        },
+        {
+          "w": "it",
+          "s": 50.575,
+          "e": 50.726
+        },
+        {
+          "w": "stays",
+          "s": 50.726,
+          "e": 51.102
+        },
+        {
+          "w": "on",
+          "s": 51.102,
+          "e": 51.252
+        },
+        {
+          "w": "permanent",
+          "s": 51.252,
+          "e": 51.928
+        },
+        {
+          "w": "display.",
+          "s": 51.928,
+          "e": 52.53
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 52.73
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.003
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261125-02/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261125-02-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261125-02/ccf-20261125-02.mp4"
 }

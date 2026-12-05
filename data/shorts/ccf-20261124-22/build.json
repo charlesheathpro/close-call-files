@@ -1,7 +1,640 @@
 {
   "short_id": "ccf-20261124-22",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-25T01:18:20Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 267 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"3b474bc25e7e29e0aaeac802b03b3cb4\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T19:52:49Z",
+  "duration": 36.999,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Floodwater surrounded his home, and he was running out of food.",
+      "start": 0.05,
+      "end": 3.678,
+      "words": [
+        {
+          "w": "Floodwater",
+          "s": 0.05,
+          "e": 0.735
+        },
+        {
+          "w": "surrounded",
+          "s": 0.735,
+          "e": 1.419
+        },
+        {
+          "w": "his",
+          "s": 1.419,
+          "e": 1.624
+        },
+        {
+          "w": "home,",
+          "s": 1.624,
+          "e": 1.967
+        },
+        {
+          "w": "and",
+          "s": 1.967,
+          "e": 2.172
+        },
+        {
+          "w": "he",
+          "s": 2.172,
+          "e": 2.309
+        },
+        {
+          "w": "was",
+          "s": 2.309,
+          "e": 2.514
+        },
+        {
+          "w": "running",
+          "s": 2.514,
+          "e": 2.994
+        },
+        {
+          "w": "out",
+          "s": 2.994,
+          "e": 3.199
+        },
+        {
+          "w": "of",
+          "s": 3.199,
+          "e": 3.336
+        },
+        {
+          "w": "food.",
+          "s": 3.336,
+          "e": 3.678
+        }
+      ]
+    },
+    {
+      "text": "This was Titusville, Florida, on November twenty third, during a flooding crisis.",
+      "start": 3.898,
+      "end": 9.162,
+      "words": [
+        {
+          "w": "This",
+          "s": 3.898,
+          "e": 4.195
+        },
+        {
+          "w": "was",
+          "s": 4.195,
+          "e": 4.417
+        },
+        {
+          "w": "Titusville,",
+          "s": 4.417,
+          "e": 5.233
+        },
+        {
+          "w": "Florida,",
+          "s": 5.233,
+          "e": 5.826
+        },
+        {
+          "w": "on",
+          "s": 5.826,
+          "e": 5.974
+        },
+        {
+          "w": "November",
+          "s": 5.974,
+          "e": 6.567
+        },
+        {
+          "w": "twenty",
+          "s": 6.567,
+          "e": 7.012
+        },
+        {
+          "w": "third,",
+          "s": 7.012,
+          "e": 7.457
+        },
+        {
+          "w": "during",
+          "s": 7.457,
+          "e": 7.902
+        },
+        {
+          "w": "a",
+          "s": 7.902,
+          "e": 8.05
+        },
+        {
+          "w": "flooding",
+          "s": 8.05,
+          "e": 8.643
+        },
+        {
+          "w": "crisis.",
+          "s": 8.643,
+          "e": 9.162
+        }
+      ]
+    },
+    {
+      "text": "Florida Army National Guard soldiers drove through the high water to answer the rescue call.",
+      "start": 9.382,
+      "end": 15.485,
+      "words": [
+        {
+          "w": "Florida",
+          "s": 9.382,
+          "e": 9.93
+        },
+        {
+          "w": "Army",
+          "s": 9.93,
+          "e": 10.243
+        },
+        {
+          "w": "National",
+          "s": 10.243,
+          "e": 10.869
+        },
+        {
+          "w": "Guard",
+          "s": 10.869,
+          "e": 11.26
+        },
+        {
+          "w": "soldiers",
+          "s": 11.26,
+          "e": 11.886
+        },
+        {
+          "w": "drove",
+          "s": 11.886,
+          "e": 12.277
+        },
+        {
+          "w": "through",
+          "s": 12.277,
+          "e": 12.825
+        },
+        {
+          "w": "the",
+          "s": 12.825,
+          "e": 13.059
+        },
+        {
+          "w": "high",
+          "s": 13.059,
+          "e": 13.372
+        },
+        {
+          "w": "water",
+          "s": 13.372,
+          "e": 13.764
+        },
+        {
+          "w": "to",
+          "s": 13.764,
+          "e": 13.92
+        },
+        {
+          "w": "answer",
+          "s": 13.92,
+          "e": 14.39
+        },
+        {
+          "w": "the",
+          "s": 14.39,
+          "e": 14.624
+        },
+        {
+          "w": "rescue",
+          "s": 14.624,
+          "e": 15.094
+        },
+        {
+          "w": "call.",
+          "s": 15.094,
+          "e": 15.485
+        }
+      ]
+    },
+    {
+      "text": "High water trucks sit up on huge tires, so they can push through water that would stall a car.",
+      "start": 15.705,
+      "end": 21.436,
+      "words": [
+        {
+          "w": "High",
+          "s": 15.705,
+          "e": 16.003
+        },
+        {
+          "w": "water",
+          "s": 16.003,
+          "e": 16.375
+        },
+        {
+          "w": "trucks",
+          "s": 16.375,
+          "e": 16.821
+        },
+        {
+          "w": "sit",
+          "s": 16.821,
+          "e": 17.045
+        },
+        {
+          "w": "up",
+          "s": 17.045,
+          "e": 17.194
+        },
+        {
+          "w": "on",
+          "s": 17.194,
+          "e": 17.342
+        },
+        {
+          "w": "huge",
+          "s": 17.342,
+          "e": 17.64
+        },
+        {
+          "w": "tires,",
+          "s": 17.64,
+          "e": 18.087
+        },
+        {
+          "w": "so",
+          "s": 18.087,
+          "e": 18.236
+        },
+        {
+          "w": "they",
+          "s": 18.236,
+          "e": 18.533
+        },
+        {
+          "w": "can",
+          "s": 18.533,
+          "e": 18.757
+        },
+        {
+          "w": "push",
+          "s": 18.757,
+          "e": 19.054
+        },
+        {
+          "w": "through",
+          "s": 19.054,
+          "e": 19.575
+        },
+        {
+          "w": "water",
+          "s": 19.575,
+          "e": 19.948
+        },
+        {
+          "w": "that",
+          "s": 19.948,
+          "e": 20.245
+        },
+        {
+          "w": "would",
+          "s": 20.245,
+          "e": 20.618
+        },
+        {
+          "w": "stall",
+          "s": 20.618,
+          "e": 20.99
+        },
+        {
+          "w": "a",
+          "s": 20.99,
+          "e": 21.139
+        },
+        {
+          "w": "car.",
+          "s": 21.139,
+          "e": 21.436
+        }
+      ]
+    },
+    {
+      "text": "The soldiers carried the elderly man out through the floodwater.",
+      "start": 21.656,
+      "end": 24.93,
+      "words": [
+        {
+          "w": "The",
+          "s": 21.656,
+          "e": 21.835
+        },
+        {
+          "w": "soldiers",
+          "s": 21.835,
+          "e": 22.311
+        },
+        {
+          "w": "carried",
+          "s": 22.311,
+          "e": 22.728
+        },
+        {
+          "w": "the",
+          "s": 22.728,
+          "e": 22.906
+        },
+        {
+          "w": "elderly",
+          "s": 22.906,
+          "e": 23.323
+        },
+        {
+          "w": "man",
+          "s": 23.323,
+          "e": 23.501
+        },
+        {
+          "w": "out",
+          "s": 23.501,
+          "e": 23.68
+        },
+        {
+          "w": "through",
+          "s": 23.68,
+          "e": 24.096
+        },
+        {
+          "w": "the",
+          "s": 24.096,
+          "e": 24.275
+        },
+        {
+          "w": "floodwater.",
+          "s": 24.275,
+          "e": 24.93
+        }
+      ]
+    },
+    {
+      "text": "Then they lifted him into the back of the truck.",
+      "start": 25.15,
+      "end": 27.747,
+      "words": [
+        {
+          "w": "Then",
+          "s": 25.15,
+          "e": 25.416
+        },
+        {
+          "w": "they",
+          "s": 25.416,
+          "e": 25.682
+        },
+        {
+          "w": "lifted",
+          "s": 25.682,
+          "e": 26.082
+        },
+        {
+          "w": "him",
+          "s": 26.082,
+          "e": 26.282
+        },
+        {
+          "w": "into",
+          "s": 26.282,
+          "e": 26.548
+        },
+        {
+          "w": "the",
+          "s": 26.548,
+          "e": 26.748
+        },
+        {
+          "w": "back",
+          "s": 26.748,
+          "e": 27.014
+        },
+        {
+          "w": "of",
+          "s": 27.014,
+          "e": 27.147
+        },
+        {
+          "w": "the",
+          "s": 27.147,
+          "e": 27.347
+        },
+        {
+          "w": "truck.",
+          "s": 27.347,
+          "e": 27.747
+        }
+      ]
+    },
+    {
+      "text": "And then they made one more stop.",
+      "start": 27.967,
+      "end": 29.691,
+      "words": [
+        {
+          "w": "And",
+          "s": 27.967,
+          "e": 28.158
+        },
+        {
+          "w": "then",
+          "s": 28.158,
+          "e": 28.414
+        },
+        {
+          "w": "they",
+          "s": 28.414,
+          "e": 28.669
+        },
+        {
+          "w": "made",
+          "s": 28.669,
+          "e": 28.924
+        },
+        {
+          "w": "one",
+          "s": 28.924,
+          "e": 29.116
+        },
+        {
+          "w": "more",
+          "s": 29.116,
+          "e": 29.371
+        },
+        {
+          "w": "stop.",
+          "s": 29.371,
+          "e": 29.691
+        }
+      ]
+    },
+    {
+      "text": "A grocery store.",
+      "start": 29.911,
+      "end": 31.091,
+      "words": [
+        {
+          "w": "A",
+          "s": 29.911,
+          "e": 30.068
+        },
+        {
+          "w": "grocery",
+          "s": 30.068,
+          "e": 30.619
+        },
+        {
+          "w": "store.",
+          "s": 30.619,
+          "e": 31.091
+        }
+      ]
+    },
+    {
+      "text": "The soldiers took him to a local grocery store and bought his groceries with their own money.",
+      "start": 31.311,
+      "end": 36.799,
+      "words": [
+        {
+          "w": "The",
+          "s": 31.311,
+          "e": 31.522
+        },
+        {
+          "w": "soldiers",
+          "s": 31.522,
+          "e": 32.085
+        },
+        {
+          "w": "took",
+          "s": 32.085,
+          "e": 32.366
+        },
+        {
+          "w": "him",
+          "s": 32.366,
+          "e": 32.577
+        },
+        {
+          "w": "to",
+          "s": 32.577,
+          "e": 32.718
+        },
+        {
+          "w": "a",
+          "s": 32.718,
+          "e": 32.859
+        },
+        {
+          "w": "local",
+          "s": 32.859,
+          "e": 33.211
+        },
+        {
+          "w": "grocery",
+          "s": 33.211,
+          "e": 33.703
+        },
+        {
+          "w": "store",
+          "s": 33.703,
+          "e": 34.055
+        },
+        {
+          "w": "and",
+          "s": 34.055,
+          "e": 34.266
+        },
+        {
+          "w": "bought",
+          "s": 34.266,
+          "e": 34.688
+        },
+        {
+          "w": "his",
+          "s": 34.688,
+          "e": 34.899
+        },
+        {
+          "w": "groceries",
+          "s": 34.899,
+          "e": 35.533
+        },
+        {
+          "w": "with",
+          "s": 35.533,
+          "e": 35.814
+        },
+        {
+          "w": "their",
+          "s": 35.814,
+          "e": 36.166
+        },
+        {
+          "w": "own",
+          "s": 36.166,
+          "e": 36.377
+        },
+        {
+          "w": "money.",
+          "s": 36.377,
+          "e": 36.799
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 37.0
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.001
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-22/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-22-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-22/ccf-20261124-22.mp4"
 }

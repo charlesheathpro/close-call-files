@@ -1,7 +1,788 @@
 {
   "short_id": "ccf-20261124-20",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T17:44:30Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 320 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"561f6fbc780f0b9124f22624f3e49553\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T19:56:44Z",
+  "duration": 46.449,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "On the Moon, a broken fender was spraying them with dust.",
+      "start": 0.05,
+      "end": 3.322,
+      "words": [
+        {
+          "w": "On",
+          "s": 0.05,
+          "e": 0.186
+        },
+        {
+          "w": "the",
+          "s": 0.186,
+          "e": 0.391
+        },
+        {
+          "w": "Moon,",
+          "s": 0.391,
+          "e": 0.732
+        },
+        {
+          "w": "a",
+          "s": 0.732,
+          "e": 0.868
+        },
+        {
+          "w": "broken",
+          "s": 0.868,
+          "e": 1.277
+        },
+        {
+          "w": "fender",
+          "s": 1.277,
+          "e": 1.686
+        },
+        {
+          "w": "was",
+          "s": 1.686,
+          "e": 1.891
+        },
+        {
+          "w": "spraying",
+          "s": 1.891,
+          "e": 2.436
+        },
+        {
+          "w": "them",
+          "s": 2.436,
+          "e": 2.709
+        },
+        {
+          "w": "with",
+          "s": 2.709,
+          "e": 2.981
+        },
+        {
+          "w": "dust.",
+          "s": 2.981,
+          "e": 3.322
+        }
+      ]
+    },
+    {
+      "text": "December 1972. Gene Cernan and Jack Schmitt were driving their rover across the valley of Taurus Littrow.",
+      "start": 3.542,
+      "end": 11.402,
+      "words": [
+        {
+          "w": "December",
+          "s": 3.542,
+          "e": 4.249
+        },
+        {
+          "w": "1972.",
+          "s": 4.249,
+          "e": 4.69
+        },
+        {
+          "w": "Gene",
+          "s": 4.69,
+          "e": 5.043
+        },
+        {
+          "w": "Cernan",
+          "s": 5.043,
+          "e": 5.573
+        },
+        {
+          "w": "and",
+          "s": 5.573,
+          "e": 5.838
+        },
+        {
+          "w": "Jack",
+          "s": 5.838,
+          "e": 6.192
+        },
+        {
+          "w": "Schmitt",
+          "s": 6.192,
+          "e": 6.81
+        },
+        {
+          "w": "were",
+          "s": 6.81,
+          "e": 7.163
+        },
+        {
+          "w": "driving",
+          "s": 7.163,
+          "e": 7.781
+        },
+        {
+          "w": "their",
+          "s": 7.781,
+          "e": 8.223
+        },
+        {
+          "w": "rover",
+          "s": 8.223,
+          "e": 8.664
+        },
+        {
+          "w": "across",
+          "s": 8.664,
+          "e": 9.194
+        },
+        {
+          "w": "the",
+          "s": 9.194,
+          "e": 9.459
+        },
+        {
+          "w": "valley",
+          "s": 9.459,
+          "e": 9.989
+        },
+        {
+          "w": "of",
+          "s": 9.989,
+          "e": 10.166
+        },
+        {
+          "w": "Taurus",
+          "s": 10.166,
+          "e": 10.696
+        },
+        {
+          "w": "Littrow.",
+          "s": 10.696,
+          "e": 11.402
+        }
+      ]
+    },
+    {
+      "text": "Then they broke a rear fender, and the dust thrown up by the wheels began causing trouble.",
+      "start": 11.622,
+      "end": 16.871,
+      "words": [
+        {
+          "w": "Then",
+          "s": 11.622,
+          "e": 11.902
+        },
+        {
+          "w": "they",
+          "s": 11.902,
+          "e": 12.182
+        },
+        {
+          "w": "broke",
+          "s": 12.182,
+          "e": 12.532
+        },
+        {
+          "w": "a",
+          "s": 12.532,
+          "e": 12.672
+        },
+        {
+          "w": "rear",
+          "s": 12.672,
+          "e": 12.952
+        },
+        {
+          "w": "fender,",
+          "s": 12.952,
+          "e": 13.442
+        },
+        {
+          "w": "and",
+          "s": 13.442,
+          "e": 13.652
+        },
+        {
+          "w": "the",
+          "s": 13.652,
+          "e": 13.862
+        },
+        {
+          "w": "dust",
+          "s": 13.862,
+          "e": 14.142
+        },
+        {
+          "w": "thrown",
+          "s": 14.142,
+          "e": 14.561
+        },
+        {
+          "w": "up",
+          "s": 14.561,
+          "e": 14.701
+        },
+        {
+          "w": "by",
+          "s": 14.701,
+          "e": 14.841
+        },
+        {
+          "w": "the",
+          "s": 14.841,
+          "e": 15.051
+        },
+        {
+          "w": "wheels",
+          "s": 15.051,
+          "e": 15.471
+        },
+        {
+          "w": "began",
+          "s": 15.471,
+          "e": 15.821
+        },
+        {
+          "w": "causing",
+          "s": 15.821,
+          "e": 16.311
+        },
+        {
+          "w": "trouble.",
+          "s": 16.311,
+          "e": 16.871
+        }
+      ]
+    },
+    {
+      "text": "Moon dust is fine and clings to everything. On equipment it soaks up sunlight and can make things overheat.",
+      "start": 17.091,
+      "end": 23.983,
+      "words": [
+        {
+          "w": "Moon",
+          "s": 17.091,
+          "e": 17.401
+        },
+        {
+          "w": "dust",
+          "s": 17.401,
+          "e": 17.71
+        },
+        {
+          "w": "is",
+          "s": 17.71,
+          "e": 17.865
+        },
+        {
+          "w": "fine",
+          "s": 17.865,
+          "e": 18.175
+        },
+        {
+          "w": "and",
+          "s": 18.175,
+          "e": 18.407
+        },
+        {
+          "w": "clings",
+          "s": 18.407,
+          "e": 18.872
+        },
+        {
+          "w": "to",
+          "s": 18.872,
+          "e": 19.027
+        },
+        {
+          "w": "everything.",
+          "s": 19.027,
+          "e": 19.879
+        },
+        {
+          "w": "On",
+          "s": 19.879,
+          "e": 20.034
+        },
+        {
+          "w": "equipment",
+          "s": 20.034,
+          "e": 20.731
+        },
+        {
+          "w": "it",
+          "s": 20.731,
+          "e": 20.885
+        },
+        {
+          "w": "soaks",
+          "s": 20.885,
+          "e": 21.273
+        },
+        {
+          "w": "up",
+          "s": 21.273,
+          "e": 21.428
+        },
+        {
+          "w": "sunlight",
+          "s": 21.428,
+          "e": 22.047
+        },
+        {
+          "w": "and",
+          "s": 22.047,
+          "e": 22.279
+        },
+        {
+          "w": "can",
+          "s": 22.279,
+          "e": 22.512
+        },
+        {
+          "w": "make",
+          "s": 22.512,
+          "e": 22.822
+        },
+        {
+          "w": "things",
+          "s": 22.822,
+          "e": 23.286
+        },
+        {
+          "w": "overheat.",
+          "s": 23.286,
+          "e": 23.983
+        }
+      ]
+    },
+    {
+      "text": "And time was short. There are only so many hours of oxygen and water in the backpacks.",
+      "start": 24.203,
+      "end": 29.864,
+      "words": [
+        {
+          "w": "And",
+          "s": 24.203,
+          "e": 24.446
+        },
+        {
+          "w": "time",
+          "s": 24.446,
+          "e": 24.769
+        },
+        {
+          "w": "was",
+          "s": 24.769,
+          "e": 25.012
+        },
+        {
+          "w": "short.",
+          "s": 25.012,
+          "e": 25.497
+        },
+        {
+          "w": "There",
+          "s": 25.497,
+          "e": 25.901
+        },
+        {
+          "w": "are",
+          "s": 25.901,
+          "e": 26.144
+        },
+        {
+          "w": "only",
+          "s": 26.144,
+          "e": 26.467
+        },
+        {
+          "w": "so",
+          "s": 26.467,
+          "e": 26.629
+        },
+        {
+          "w": "many",
+          "s": 26.629,
+          "e": 26.953
+        },
+        {
+          "w": "hours",
+          "s": 26.953,
+          "e": 27.357
+        },
+        {
+          "w": "of",
+          "s": 27.357,
+          "e": 27.519
+        },
+        {
+          "w": "oxygen",
+          "s": 27.519,
+          "e": 28.004
+        },
+        {
+          "w": "and",
+          "s": 28.004,
+          "e": 28.246
+        },
+        {
+          "w": "water",
+          "s": 28.246,
+          "e": 28.651
+        },
+        {
+          "w": "in",
+          "s": 28.651,
+          "e": 28.812
+        },
+        {
+          "w": "the",
+          "s": 28.812,
+          "e": 29.055
+        },
+        {
+          "w": "backpacks.",
+          "s": 29.055,
+          "e": 29.864
+        }
+      ]
+    },
+    {
+      "text": "That night on Earth, Apollo 16 commander John Young worked in a pressure suit on a way to fix it.",
+      "start": 30.084,
+      "end": 36.257,
+      "words": [
+        {
+          "w": "That",
+          "s": 30.084,
+          "e": 30.392
+        },
+        {
+          "w": "night",
+          "s": 30.392,
+          "e": 30.778
+        },
+        {
+          "w": "on",
+          "s": 30.778,
+          "e": 30.932
+        },
+        {
+          "w": "Earth,",
+          "s": 30.932,
+          "e": 31.395
+        },
+        {
+          "w": "Apollo",
+          "s": 31.395,
+          "e": 31.859
+        },
+        {
+          "w": "16",
+          "s": 31.859,
+          "e": 32.013
+        },
+        {
+          "w": "commander",
+          "s": 32.013,
+          "e": 32.707
+        },
+        {
+          "w": "John",
+          "s": 32.707,
+          "e": 33.016
+        },
+        {
+          "w": "Young",
+          "s": 33.016,
+          "e": 33.402
+        },
+        {
+          "w": "worked",
+          "s": 33.402,
+          "e": 33.865
+        },
+        {
+          "w": "in",
+          "s": 33.865,
+          "e": 34.019
+        },
+        {
+          "w": "a",
+          "s": 34.019,
+          "e": 34.174
+        },
+        {
+          "w": "pressure",
+          "s": 34.174,
+          "e": 34.791
+        },
+        {
+          "w": "suit",
+          "s": 34.791,
+          "e": 35.1
+        },
+        {
+          "w": "on",
+          "s": 35.1,
+          "e": 35.254
+        },
+        {
+          "w": "a",
+          "s": 35.254,
+          "e": 35.409
+        },
+        {
+          "w": "way",
+          "s": 35.409,
+          "e": 35.64
+        },
+        {
+          "w": "to",
+          "s": 35.64,
+          "e": 35.794
+        },
+        {
+          "w": "fix",
+          "s": 35.794,
+          "e": 36.026
+        },
+        {
+          "w": "it.",
+          "s": 36.026,
+          "e": 36.257
+        }
+      ]
+    },
+    {
+      "text": "On the Moon, they built a new fender from a folded lunar map and tape, held on with clamps from the lander.",
+      "start": 36.477,
+      "end": 42.997,
+      "words": [
+        {
+          "w": "On",
+          "s": 36.477,
+          "e": 36.626
+        },
+        {
+          "w": "the",
+          "s": 36.626,
+          "e": 36.848
+        },
+        {
+          "w": "Moon,",
+          "s": 36.848,
+          "e": 37.218
+        },
+        {
+          "w": "they",
+          "s": 37.218,
+          "e": 37.515
+        },
+        {
+          "w": "built",
+          "s": 37.515,
+          "e": 37.885
+        },
+        {
+          "w": "a",
+          "s": 37.885,
+          "e": 38.033
+        },
+        {
+          "w": "new",
+          "s": 38.033,
+          "e": 38.256
+        },
+        {
+          "w": "fender",
+          "s": 38.256,
+          "e": 38.7
+        },
+        {
+          "w": "from",
+          "s": 38.7,
+          "e": 38.996
+        },
+        {
+          "w": "a",
+          "s": 38.996,
+          "e": 39.145
+        },
+        {
+          "w": "folded",
+          "s": 39.145,
+          "e": 39.589
+        },
+        {
+          "w": "lunar",
+          "s": 39.589,
+          "e": 39.959
+        },
+        {
+          "w": "map",
+          "s": 39.959,
+          "e": 40.182
+        },
+        {
+          "w": "and",
+          "s": 40.182,
+          "e": 40.404
+        },
+        {
+          "w": "tape,",
+          "s": 40.404,
+          "e": 40.774
+        },
+        {
+          "w": "held",
+          "s": 40.774,
+          "e": 41.071
+        },
+        {
+          "w": "on",
+          "s": 41.071,
+          "e": 41.219
+        },
+        {
+          "w": "with",
+          "s": 41.219,
+          "e": 41.515
+        },
+        {
+          "w": "clamps",
+          "s": 41.515,
+          "e": 41.96
+        },
+        {
+          "w": "from",
+          "s": 41.96,
+          "e": 42.256
+        },
+        {
+          "w": "the",
+          "s": 42.256,
+          "e": 42.478
+        },
+        {
+          "w": "lander.",
+          "s": 42.478,
+          "e": 42.997
+        }
+      ]
+    },
+    {
+      "text": "The map and tape fender held for the rest of the mission.",
+      "start": 43.217,
+      "end": 46.249,
+      "words": [
+        {
+          "w": "The",
+          "s": 43.217,
+          "e": 43.415
+        },
+        {
+          "w": "map",
+          "s": 43.415,
+          "e": 43.612
+        },
+        {
+          "w": "and",
+          "s": 43.612,
+          "e": 43.81
+        },
+        {
+          "w": "tape",
+          "s": 43.81,
+          "e": 44.074
+        },
+        {
+          "w": "fender",
+          "s": 44.074,
+          "e": 44.469
+        },
+        {
+          "w": "held",
+          "s": 44.469,
+          "e": 44.733
+        },
+        {
+          "w": "for",
+          "s": 44.733,
+          "e": 44.931
+        },
+        {
+          "w": "the",
+          "s": 44.931,
+          "e": 45.128
+        },
+        {
+          "w": "rest",
+          "s": 45.128,
+          "e": 45.392
+        },
+        {
+          "w": "of",
+          "s": 45.392,
+          "e": 45.524
+        },
+        {
+          "w": "the",
+          "s": 45.524,
+          "e": 45.721
+        },
+        {
+          "w": "mission.",
+          "s": 45.721,
+          "e": 46.249
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 46.47
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.017
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.8
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-20/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-20-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-20/ccf-20261124-20.mp4"
 }
