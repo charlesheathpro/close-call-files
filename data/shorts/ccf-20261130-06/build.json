@@ -1,8 +1,8 @@
 {
   "short_id": "ccf-20261130-06",
   "revision": 1,
-  "status": "ok",
-  "built_at": "2026-12-05T10:38:54Z",
+  "status": "checks_failed",
+  "built_at": "2026-12-05T11:09:15Z",
   "duration": 47.175,
   "source_resolution": "1920x1080",
   "timeline": [
@@ -529,11 +529,11 @@
         {
           "w": "on",
           "s": 37.535,
-          "e": 37.689
+          "e": 37.688
         },
         {
           "w": "and",
-          "s": 37.689,
+          "s": 37.688,
           "e": 37.919
         },
         {
@@ -564,11 +564,11 @@
         {
           "w": "the",
           "s": 39.759,
-          "e": 39.99
+          "e": 39.989
         },
         {
           "w": "sky.",
-          "s": 39.99,
+          "s": 39.989,
           "e": 40.296
         }
       ]
@@ -636,11 +636,11 @@
         {
           "w": "the",
           "s": 44.653,
-          "e": 44.871
+          "e": 44.87
         },
         {
           "w": "range's",
-          "s": 44.871,
+          "s": 44.87,
           "e": 45.378
         },
         {
@@ -656,11 +656,11 @@
         {
           "w": "to",
           "s": 46.394,
-          "e": 46.54
+          "e": 46.539
         },
         {
           "w": "track.",
-          "s": 46.54,
+          "s": 46.539,
           "e": 46.975
         }
       ]
@@ -700,8 +700,13 @@
       "value": 0.05
     },
     "black_frames": {
-      "ok": true,
-      "value": []
+      "ok": false,
+      "value": [
+        [
+          "38.633333",
+          "39.4"
+        ]
+      ]
     },
     "frozen_frames": {
       "ok": true,
@@ -709,8 +714,10 @@
       "value": []
     }
   },
-  "failed_checks": [],
+  "failed_checks": [
+    "black_frames"
+  ],
   "render_sheet": "data/shorts/ccf-20261130-06/render_sheet.jpg",
-  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-06-r1.mp4",
+  "asset_url": null,
   "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-06/ccf-20261130-06.mp4"
 }
