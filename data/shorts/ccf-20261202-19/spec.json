@@ -37,7 +37,7 @@
   "facts": [
     {
       "claim": "341st Missile Wing SELM at Malmstrom, Sept. 18, 2025, blasting a 100-ton door open",
-      "source_quote": "U.S. Airmen assigned to the 341st Missile wing execute a Simulated Electronic Launch \u2013 Minuteman at Malmstrom Air Force Base, Montana, Sept. 18, 2025. SELM is designed to verify the reliability of the Minuteman III intercontinental ballistic missile system by simulating the first steps of a real-world launch and blasting a 100-ton launcher closure door open."
+      "source_quote": "U.S. Airmen assigned to the 341st Missile wing execute a Simulated Electronic Launch – Minuteman at Malmstrom Air Force Base, Montana, Sept. 18, 2025. SELM is designed to verify the reliability of the Minuteman III intercontinental ballistic missile system by simulating the first steps of a real-world launch and blasting a 100-ton launcher closure door open."
     },
     {
       "claim": "Real launch control center, real launch facilities, real missiles, up to first stage ignition",
@@ -151,5 +151,7 @@
         "crop_x": 0.12
       }
     ]
-  ]
+  ],
+  "status": "dropped",
+  "drop_reason": "QA Dec 5: door blast not visible"
 }
