@@ -1,7 +1,586 @@
 {
   "short_id": "ccf-20261202-19",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T16:59:47Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 237 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"fc9beece507a4c330e7ec9a92f4caab3\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T03:16:40Z",
+  "duration": 36.971,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "These airmen blasted open a hundred ton door over a nuclear missile.",
+      "start": 0.05,
+      "end": 4.575,
+      "words": [
+        {
+          "w": "These",
+          "s": 0.05,
+          "e": 0.433
+        },
+        {
+          "w": "airmen",
+          "s": 0.433,
+          "e": 0.894
+        },
+        {
+          "w": "blasted",
+          "s": 0.894,
+          "e": 1.43
+        },
+        {
+          "w": "open",
+          "s": 1.43,
+          "e": 1.737
+        },
+        {
+          "w": "a",
+          "s": 1.737,
+          "e": 1.891
+        },
+        {
+          "w": "hundred",
+          "s": 1.891,
+          "e": 2.427
+        },
+        {
+          "w": "ton",
+          "s": 2.427,
+          "e": 2.657
+        },
+        {
+          "w": "door",
+          "s": 2.657,
+          "e": 2.964
+        },
+        {
+          "w": "over",
+          "s": 2.964,
+          "e": 3.271
+        },
+        {
+          "w": "a",
+          "s": 3.271,
+          "e": 3.424
+        },
+        {
+          "w": "nuclear",
+          "s": 3.424,
+          "e": 3.961
+        },
+        {
+          "w": "missile.",
+          "s": 3.961,
+          "e": 4.575
+        }
+      ]
+    },
+    {
+      "text": "It was a test at Malmstrom Air Force Base, Montana, in September twenty twenty five.",
+      "start": 4.795,
+      "end": 10.712,
+      "words": [
+        {
+          "w": "It",
+          "s": 4.795,
+          "e": 4.961
+        },
+        {
+          "w": "was",
+          "s": 4.961,
+          "e": 5.211
+        },
+        {
+          "w": "a",
+          "s": 5.211,
+          "e": 5.378
+        },
+        {
+          "w": "test",
+          "s": 5.378,
+          "e": 5.711
+        },
+        {
+          "w": "at",
+          "s": 5.711,
+          "e": 5.878
+        },
+        {
+          "w": "Malmstrom",
+          "s": 5.878,
+          "e": 6.628
+        },
+        {
+          "w": "Air",
+          "s": 6.628,
+          "e": 6.878
+        },
+        {
+          "w": "Force",
+          "s": 6.878,
+          "e": 7.295
+        },
+        {
+          "w": "Base,",
+          "s": 7.295,
+          "e": 7.712
+        },
+        {
+          "w": "Montana,",
+          "s": 7.712,
+          "e": 8.378
+        },
+        {
+          "w": "in",
+          "s": 8.378,
+          "e": 8.545
+        },
+        {
+          "w": "September",
+          "s": 8.545,
+          "e": 9.295
+        },
+        {
+          "w": "twenty",
+          "s": 9.295,
+          "e": 9.795
+        },
+        {
+          "w": "twenty",
+          "s": 9.795,
+          "e": 10.295
+        },
+        {
+          "w": "five.",
+          "s": 10.295,
+          "e": 10.712
+        }
+      ]
+    },
+    {
+      "text": "The crews used a real launch control center, real launch facilities and real missiles.",
+      "start": 10.932,
+      "end": 16.807,
+      "words": [
+        {
+          "w": "The",
+          "s": 10.932,
+          "e": 11.17
+        },
+        {
+          "w": "crews",
+          "s": 11.17,
+          "e": 11.567
+        },
+        {
+          "w": "used",
+          "s": 11.567,
+          "e": 11.885
+        },
+        {
+          "w": "a",
+          "s": 11.885,
+          "e": 12.044
+        },
+        {
+          "w": "real",
+          "s": 12.044,
+          "e": 12.361
+        },
+        {
+          "w": "launch",
+          "s": 12.361,
+          "e": 12.838
+        },
+        {
+          "w": "control",
+          "s": 12.838,
+          "e": 13.393
+        },
+        {
+          "w": "center,",
+          "s": 13.393,
+          "e": 13.949
+        },
+        {
+          "w": "real",
+          "s": 13.949,
+          "e": 14.267
+        },
+        {
+          "w": "launch",
+          "s": 14.267,
+          "e": 14.743
+        },
+        {
+          "w": "facilities",
+          "s": 14.743,
+          "e": 15.537
+        },
+        {
+          "w": "and",
+          "s": 15.537,
+          "e": 15.775
+        },
+        {
+          "w": "real",
+          "s": 15.775,
+          "e": 16.093
+        },
+        {
+          "w": "missiles.",
+          "s": 16.093,
+          "e": 16.807
+        }
+      ]
+    },
+    {
+      "text": "They ran the launch all the way up until first stage ignition.",
+      "start": 17.027,
+      "end": 20.777,
+      "words": [
+        {
+          "w": "They",
+          "s": 17.027,
+          "e": 17.321
+        },
+        {
+          "w": "ran",
+          "s": 17.321,
+          "e": 17.542
+        },
+        {
+          "w": "the",
+          "s": 17.542,
+          "e": 17.762
+        },
+        {
+          "w": "launch",
+          "s": 17.762,
+          "e": 18.203
+        },
+        {
+          "w": "all",
+          "s": 18.203,
+          "e": 18.424
+        },
+        {
+          "w": "the",
+          "s": 18.424,
+          "e": 18.645
+        },
+        {
+          "w": "way",
+          "s": 18.645,
+          "e": 18.865
+        },
+        {
+          "w": "up",
+          "s": 18.865,
+          "e": 19.012
+        },
+        {
+          "w": "until",
+          "s": 19.012,
+          "e": 19.38
+        },
+        {
+          "w": "first",
+          "s": 19.38,
+          "e": 19.747
+        },
+        {
+          "w": "stage",
+          "s": 19.747,
+          "e": 20.115
+        },
+        {
+          "w": "ignition.",
+          "s": 20.115,
+          "e": 20.777
+        }
+      ]
+    },
+    {
+      "text": "In a real launch, that door must clear the silo so the missile can fly.",
+      "start": 20.997,
+      "end": 25.454,
+      "words": [
+        {
+          "w": "In",
+          "s": 20.997,
+          "e": 21.15
+        },
+        {
+          "w": "a",
+          "s": 21.15,
+          "e": 21.304
+        },
+        {
+          "w": "real",
+          "s": 21.304,
+          "e": 21.612
+        },
+        {
+          "w": "launch,",
+          "s": 21.612,
+          "e": 22.15
+        },
+        {
+          "w": "that",
+          "s": 22.15,
+          "e": 22.457
+        },
+        {
+          "w": "door",
+          "s": 22.457,
+          "e": 22.764
+        },
+        {
+          "w": "must",
+          "s": 22.764,
+          "e": 23.072
+        },
+        {
+          "w": "clear",
+          "s": 23.072,
+          "e": 23.456
+        },
+        {
+          "w": "the",
+          "s": 23.456,
+          "e": 23.687
+        },
+        {
+          "w": "silo",
+          "s": 23.687,
+          "e": 23.994
+        },
+        {
+          "w": "so",
+          "s": 23.994,
+          "e": 24.148
+        },
+        {
+          "w": "the",
+          "s": 24.148,
+          "e": 24.378
+        },
+        {
+          "w": "missile",
+          "s": 24.378,
+          "e": 24.916
+        },
+        {
+          "w": "can",
+          "s": 24.916,
+          "e": 25.147
+        },
+        {
+          "w": "fly.",
+          "s": 25.147,
+          "e": 25.454
+        }
+      ]
+    },
+    {
+      "text": "The real flights come later, from Vandenberg in California, out over the Pacific.",
+      "start": 25.674,
+      "end": 31.078,
+      "words": [
+        {
+          "w": "The",
+          "s": 25.674,
+          "e": 25.909
+        },
+        {
+          "w": "real",
+          "s": 25.909,
+          "e": 26.223
+        },
+        {
+          "w": "flights",
+          "s": 26.223,
+          "e": 26.771
+        },
+        {
+          "w": "come",
+          "s": 26.771,
+          "e": 27.084
+        },
+        {
+          "w": "later,",
+          "s": 27.084,
+          "e": 27.554
+        },
+        {
+          "w": "from",
+          "s": 27.554,
+          "e": 27.867
+        },
+        {
+          "w": "Vandenberg",
+          "s": 27.867,
+          "e": 28.65
+        },
+        {
+          "w": "in",
+          "s": 28.65,
+          "e": 28.807
+        },
+        {
+          "w": "California,",
+          "s": 28.807,
+          "e": 29.668
+        },
+        {
+          "w": "out",
+          "s": 29.668,
+          "e": 29.903
+        },
+        {
+          "w": "over",
+          "s": 29.903,
+          "e": 30.216
+        },
+        {
+          "w": "the",
+          "s": 30.216,
+          "e": 30.451
+        },
+        {
+          "w": "Pacific.",
+          "s": 30.451,
+          "e": 31.078
+        }
+      ]
+    },
+    {
+      "text": "The hundred ton door rolled back on command, just as it was designed decades ago.",
+      "start": 31.298,
+      "end": 36.771,
+      "words": [
+        {
+          "w": "The",
+          "s": 31.298,
+          "e": 31.543
+        },
+        {
+          "w": "hundred",
+          "s": 31.543,
+          "e": 32.114
+        },
+        {
+          "w": "ton",
+          "s": 32.114,
+          "e": 32.36
+        },
+        {
+          "w": "door",
+          "s": 32.36,
+          "e": 32.686
+        },
+        {
+          "w": "rolled",
+          "s": 32.686,
+          "e": 33.176
+        },
+        {
+          "w": "back",
+          "s": 33.176,
+          "e": 33.503
+        },
+        {
+          "w": "on",
+          "s": 33.503,
+          "e": 33.667
+        },
+        {
+          "w": "command,",
+          "s": 33.667,
+          "e": 34.32
+        },
+        {
+          "w": "just",
+          "s": 34.32,
+          "e": 34.647
+        },
+        {
+          "w": "as",
+          "s": 34.647,
+          "e": 34.81
+        },
+        {
+          "w": "it",
+          "s": 34.81,
+          "e": 34.974
+        },
+        {
+          "w": "was",
+          "s": 34.974,
+          "e": 35.219
+        },
+        {
+          "w": "designed",
+          "s": 35.219,
+          "e": 35.872
+        },
+        {
+          "w": "decades",
+          "s": 35.872,
+          "e": 36.444
+        },
+        {
+          "w": "ago.",
+          "s": 36.444,
+          "e": 36.771
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 36.97
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.004
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.4
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-19/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-19-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-19/ccf-20261202-19.mp4"
 }

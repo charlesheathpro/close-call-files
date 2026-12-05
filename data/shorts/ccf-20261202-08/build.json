@@ -1,7 +1,499 @@
 {
   "short_id": "ccf-20261202-08",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T09:23:22Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 204 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"26acfea6595b3f94e83f4c116200dc1c\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T03:29:32Z",
+  "duration": 29.149,
+  "source_resolution": "3840x2160",
+  "timeline": [
+    {
+      "text": "This rocket launched blind into a wall of fog.",
+      "start": 0.05,
+      "end": 2.882,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.34
+        },
+        {
+          "w": "rocket",
+          "s": 0.34,
+          "e": 0.776
+        },
+        {
+          "w": "launched",
+          "s": 0.776,
+          "e": 1.357
+        },
+        {
+          "w": "blind",
+          "s": 1.357,
+          "e": 1.72
+        },
+        {
+          "w": "into",
+          "s": 1.72,
+          "e": 2.01
+        },
+        {
+          "w": "a",
+          "s": 2.01,
+          "e": 2.156
+        },
+        {
+          "w": "wall",
+          "s": 2.156,
+          "e": 2.446
+        },
+        {
+          "w": "of",
+          "s": 2.446,
+          "e": 2.591
+        },
+        {
+          "w": "fog.",
+          "s": 2.591,
+          "e": 2.882
+        }
+      ]
+    },
+    {
+      "text": "It is a Falcon 9 at Vandenberg Space Force Base in California, at seven twenty nine in the morning on April second, twenty twenty three.",
+      "start": 3.102,
+      "end": 12.363,
+      "words": [
+        {
+          "w": "It",
+          "s": 3.102,
+          "e": 3.264
+        },
+        {
+          "w": "is",
+          "s": 3.264,
+          "e": 3.427
+        },
+        {
+          "w": "a",
+          "s": 3.427,
+          "e": 3.589
+        },
+        {
+          "w": "Falcon",
+          "s": 3.589,
+          "e": 4.077
+        },
+        {
+          "w": "9",
+          "s": 4.077,
+          "e": 4.239
+        },
+        {
+          "w": "at",
+          "s": 4.239,
+          "e": 4.401
+        },
+        {
+          "w": "Vandenberg",
+          "s": 4.401,
+          "e": 5.214
+        },
+        {
+          "w": "Space",
+          "s": 5.214,
+          "e": 5.62
+        },
+        {
+          "w": "Force",
+          "s": 5.62,
+          "e": 6.026
+        },
+        {
+          "w": "Base",
+          "s": 6.026,
+          "e": 6.351
+        },
+        {
+          "w": "in",
+          "s": 6.351,
+          "e": 6.514
+        },
+        {
+          "w": "California,",
+          "s": 6.514,
+          "e": 7.407
+        },
+        {
+          "w": "at",
+          "s": 7.407,
+          "e": 7.57
+        },
+        {
+          "w": "seven",
+          "s": 7.57,
+          "e": 7.976
+        },
+        {
+          "w": "twenty",
+          "s": 7.976,
+          "e": 8.464
+        },
+        {
+          "w": "nine",
+          "s": 8.464,
+          "e": 8.788
+        },
+        {
+          "w": "in",
+          "s": 8.788,
+          "e": 8.951
+        },
+        {
+          "w": "the",
+          "s": 8.951,
+          "e": 9.195
+        },
+        {
+          "w": "morning",
+          "s": 9.195,
+          "e": 9.763
+        },
+        {
+          "w": "on",
+          "s": 9.763,
+          "e": 9.926
+        },
+        {
+          "w": "April",
+          "s": 9.926,
+          "e": 10.332
+        },
+        {
+          "w": "second,",
+          "s": 10.332,
+          "e": 10.901
+        },
+        {
+          "w": "twenty",
+          "s": 10.901,
+          "e": 11.388
+        },
+        {
+          "w": "twenty",
+          "s": 11.388,
+          "e": 11.876
+        },
+        {
+          "w": "three.",
+          "s": 11.876,
+          "e": 12.363
+        }
+      ]
+    },
+    {
+      "text": "On board were the first satellites of a new military network meant for communication and missile warning.",
+      "start": 12.583,
+      "end": 18.997,
+      "words": [
+        {
+          "w": "On",
+          "s": 12.583,
+          "e": 12.726
+        },
+        {
+          "w": "board",
+          "s": 12.726,
+          "e": 13.082
+        },
+        {
+          "w": "were",
+          "s": 13.082,
+          "e": 13.367
+        },
+        {
+          "w": "the",
+          "s": 13.367,
+          "e": 13.581
+        },
+        {
+          "w": "first",
+          "s": 13.581,
+          "e": 13.937
+        },
+        {
+          "w": "satellites",
+          "s": 13.937,
+          "e": 14.65
+        },
+        {
+          "w": "of",
+          "s": 14.65,
+          "e": 14.792
+        },
+        {
+          "w": "a",
+          "s": 14.792,
+          "e": 14.935
+        },
+        {
+          "w": "new",
+          "s": 14.935,
+          "e": 15.148
+        },
+        {
+          "w": "military",
+          "s": 15.148,
+          "e": 15.719
+        },
+        {
+          "w": "network",
+          "s": 15.719,
+          "e": 16.217
+        },
+        {
+          "w": "meant",
+          "s": 16.217,
+          "e": 16.574
+        },
+        {
+          "w": "for",
+          "s": 16.574,
+          "e": 16.787
+        },
+        {
+          "w": "communication",
+          "s": 16.787,
+          "e": 17.714
+        },
+        {
+          "w": "and",
+          "s": 17.714,
+          "e": 17.928
+        },
+        {
+          "w": "missile",
+          "s": 17.928,
+          "e": 18.426
+        },
+        {
+          "w": "warning.",
+          "s": 18.426,
+          "e": 18.997
+        }
+      ]
+    },
+    {
+      "text": "Launch weather rules care most about wind and lightning.",
+      "start": 19.216,
+      "end": 22.186,
+      "words": [
+        {
+          "w": "Launch",
+          "s": 19.216,
+          "e": 19.588
+        },
+        {
+          "w": "weather",
+          "s": 19.588,
+          "e": 20.021
+        },
+        {
+          "w": "rules",
+          "s": 20.021,
+          "e": 20.33
+        },
+        {
+          "w": "care",
+          "s": 20.33,
+          "e": 20.577
+        },
+        {
+          "w": "most",
+          "s": 20.577,
+          "e": 20.825
+        },
+        {
+          "w": "about",
+          "s": 20.825,
+          "e": 21.134
+        },
+        {
+          "w": "wind",
+          "s": 21.134,
+          "e": 21.381
+        },
+        {
+          "w": "and",
+          "s": 21.381,
+          "e": 21.567
+        },
+        {
+          "w": "lightning.",
+          "s": 21.567,
+          "e": 22.185
+        }
+      ]
+    },
+    {
+      "text": "Minutes later, something came back down through the same fog.",
+      "start": 22.405,
+      "end": 25.804,
+      "words": [
+        {
+          "w": "Minutes",
+          "s": 22.405,
+          "e": 22.863
+        },
+        {
+          "w": "later,",
+          "s": 22.863,
+          "e": 23.255
+        },
+        {
+          "w": "something",
+          "s": 23.255,
+          "e": 23.843
+        },
+        {
+          "w": "came",
+          "s": 23.843,
+          "e": 24.105
+        },
+        {
+          "w": "back",
+          "s": 24.105,
+          "e": 24.366
+        },
+        {
+          "w": "down",
+          "s": 24.366,
+          "e": 24.628
+        },
+        {
+          "w": "through",
+          "s": 24.628,
+          "e": 25.085
+        },
+        {
+          "w": "the",
+          "s": 25.085,
+          "e": 25.281
+        },
+        {
+          "w": "same",
+          "s": 25.281,
+          "e": 25.543
+        },
+        {
+          "w": "fog.",
+          "s": 25.543,
+          "e": 25.804
+        }
+      ]
+    },
+    {
+      "text": "The booster dropped out of the fog and landed upright.",
+      "start": 26.024,
+      "end": 28.949,
+      "words": [
+        {
+          "w": "The",
+          "s": 26.024,
+          "e": 26.219
+        },
+        {
+          "w": "booster",
+          "s": 26.219,
+          "e": 26.674
+        },
+        {
+          "w": "dropped",
+          "s": 26.674,
+          "e": 27.129
+        },
+        {
+          "w": "out",
+          "s": 27.129,
+          "e": 27.324
+        },
+        {
+          "w": "of",
+          "s": 27.324,
+          "e": 27.454
+        },
+        {
+          "w": "the",
+          "s": 27.454,
+          "e": 27.649
+        },
+        {
+          "w": "fog",
+          "s": 27.649,
+          "e": 27.844
+        },
+        {
+          "w": "and",
+          "s": 27.844,
+          "e": 28.039
+        },
+        {
+          "w": "landed",
+          "s": 28.039,
+          "e": 28.429
+        },
+        {
+          "w": "upright.",
+          "s": 28.429,
+          "e": 28.949
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 29.17
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.018
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-08/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-08-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-08/ccf-20261202-08.mp4"
 }

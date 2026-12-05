@@ -1,7 +1,561 @@
 {
   "short_id": "ccf-20261202-13",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T13:27:10Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 224 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"d91915c0a2272e995ea4795b75275527\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T03:23:26Z",
+  "duration": 34.687,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This Atlas V rocket launched straight into a Florida sunrise.",
+      "start": 0.05,
+      "end": 3.931,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.337
+        },
+        {
+          "w": "Atlas",
+          "s": 0.337,
+          "e": 0.697
+        },
+        {
+          "w": "V",
+          "s": 0.697,
+          "e": 0.841
+        },
+        {
+          "w": "rocket",
+          "s": 0.841,
+          "e": 1.272
+        },
+        {
+          "w": "launched",
+          "s": 1.272,
+          "e": 1.847
+        },
+        {
+          "w": "straight",
+          "s": 1.847,
+          "e": 2.422
+        },
+        {
+          "w": "into",
+          "s": 2.422,
+          "e": 2.709
+        },
+        {
+          "w": "a",
+          "s": 2.709,
+          "e": 2.853
+        },
+        {
+          "w": "Florida",
+          "s": 2.853,
+          "e": 3.356
+        },
+        {
+          "w": "sunrise.",
+          "s": 3.356,
+          "e": 3.931
+        }
+      ]
+    },
+    {
+      "text": "It lifted off from Space Launch Complex forty one at Cape Canaveral on July thirtieth, twenty twenty four.",
+      "start": 4.151,
+      "end": 11.137,
+      "words": [
+        {
+          "w": "It",
+          "s": 4.151,
+          "e": 4.308
+        },
+        {
+          "w": "lifted",
+          "s": 4.308,
+          "e": 4.779
+        },
+        {
+          "w": "off",
+          "s": 4.779,
+          "e": 5.015
+        },
+        {
+          "w": "from",
+          "s": 5.015,
+          "e": 5.329
+        },
+        {
+          "w": "Space",
+          "s": 5.329,
+          "e": 5.721
+        },
+        {
+          "w": "Launch",
+          "s": 5.721,
+          "e": 6.192
+        },
+        {
+          "w": "Complex",
+          "s": 6.192,
+          "e": 6.741
+        },
+        {
+          "w": "forty",
+          "s": 6.741,
+          "e": 7.134
+        },
+        {
+          "w": "one",
+          "s": 7.134,
+          "e": 7.369
+        },
+        {
+          "w": "at",
+          "s": 7.369,
+          "e": 7.526
+        },
+        {
+          "w": "Cape",
+          "s": 7.526,
+          "e": 7.84
+        },
+        {
+          "w": "Canaveral",
+          "s": 7.84,
+          "e": 8.547
+        },
+        {
+          "w": "on",
+          "s": 8.547,
+          "e": 8.704
+        },
+        {
+          "w": "July",
+          "s": 8.704,
+          "e": 9.018
+        },
+        {
+          "w": "thirtieth,",
+          "s": 9.018,
+          "e": 9.803
+        },
+        {
+          "w": "twenty",
+          "s": 9.803,
+          "e": 10.274
+        },
+        {
+          "w": "twenty",
+          "s": 10.274,
+          "e": 10.744
+        },
+        {
+          "w": "four.",
+          "s": 10.744,
+          "e": 11.137
+        }
+      ]
+    },
+    {
+      "text": "The mission was USSF fifty one, for the U.S. Space Force.",
+      "start": 11.357,
+      "end": 15.029,
+      "words": [
+        {
+          "w": "The",
+          "s": 11.357,
+          "e": 11.591
+        },
+        {
+          "w": "mission",
+          "s": 11.591,
+          "e": 12.138
+        },
+        {
+          "w": "was",
+          "s": 12.138,
+          "e": 12.373
+        },
+        {
+          "w": "USSF",
+          "s": 12.373,
+          "e": 12.685
+        },
+        {
+          "w": "fifty",
+          "s": 12.685,
+          "e": 13.076
+        },
+        {
+          "w": "one,",
+          "s": 13.076,
+          "e": 13.388
+        },
+        {
+          "w": "for",
+          "s": 13.388,
+          "e": 13.623
+        },
+        {
+          "w": "the",
+          "s": 13.623,
+          "e": 13.857
+        },
+        {
+          "w": "U.S.",
+          "s": 13.857,
+          "e": 14.17
+        },
+        {
+          "w": "Space",
+          "s": 14.17,
+          "e": 14.56
+        },
+        {
+          "w": "Force.",
+          "s": 14.56,
+          "e": 15.029
+        }
+      ]
+    },
+    {
+      "text": "The Atlas V first stage runs on a Russian built RD one eighty engine, burning kerosene and liquid oxygen.",
+      "start": 15.249,
+      "end": 23.242,
+      "words": [
+        {
+          "w": "The",
+          "s": 15.249,
+          "e": 15.518
+        },
+        {
+          "w": "Atlas",
+          "s": 15.518,
+          "e": 15.967
+        },
+        {
+          "w": "V",
+          "s": 15.967,
+          "e": 16.147
+        },
+        {
+          "w": "first",
+          "s": 16.147,
+          "e": 16.596
+        },
+        {
+          "w": "stage",
+          "s": 16.596,
+          "e": 17.045
+        },
+        {
+          "w": "runs",
+          "s": 17.045,
+          "e": 17.404
+        },
+        {
+          "w": "on",
+          "s": 17.404,
+          "e": 17.584
+        },
+        {
+          "w": "a",
+          "s": 17.584,
+          "e": 17.764
+        },
+        {
+          "w": "Russian",
+          "s": 17.764,
+          "e": 18.392
+        },
+        {
+          "w": "built",
+          "s": 18.392,
+          "e": 18.841
+        },
+        {
+          "w": "RD",
+          "s": 18.841,
+          "e": 19.021
+        },
+        {
+          "w": "one",
+          "s": 19.021,
+          "e": 19.29
+        },
+        {
+          "w": "eighty",
+          "s": 19.29,
+          "e": 19.829
+        },
+        {
+          "w": "engine,",
+          "s": 19.829,
+          "e": 20.458
+        },
+        {
+          "w": "burning",
+          "s": 20.458,
+          "e": 21.086
+        },
+        {
+          "w": "kerosene",
+          "s": 21.086,
+          "e": 21.805
+        },
+        {
+          "w": "and",
+          "s": 21.805,
+          "e": 22.074
+        },
+        {
+          "w": "liquid",
+          "s": 22.074,
+          "e": 22.613
+        },
+        {
+          "w": "oxygen.",
+          "s": 22.613,
+          "e": 23.242
+        }
+      ]
+    },
+    {
+      "text": "Then it arced out over the ocean, its exhaust trail catching the early light.",
+      "start": 23.462,
+      "end": 27.994,
+      "words": [
+        {
+          "w": "Then",
+          "s": 23.462,
+          "e": 23.745
+        },
+        {
+          "w": "it",
+          "s": 23.745,
+          "e": 23.887
+        },
+        {
+          "w": "arced",
+          "s": 23.887,
+          "e": 24.241
+        },
+        {
+          "w": "out",
+          "s": 24.241,
+          "e": 24.453
+        },
+        {
+          "w": "over",
+          "s": 24.453,
+          "e": 24.737
+        },
+        {
+          "w": "the",
+          "s": 24.737,
+          "e": 24.949
+        },
+        {
+          "w": "ocean,",
+          "s": 24.949,
+          "e": 25.374
+        },
+        {
+          "w": "its",
+          "s": 25.374,
+          "e": 25.586
+        },
+        {
+          "w": "exhaust",
+          "s": 25.586,
+          "e": 26.082
+        },
+        {
+          "w": "trail",
+          "s": 26.082,
+          "e": 26.436
+        },
+        {
+          "w": "catching",
+          "s": 26.436,
+          "e": 27.003
+        },
+        {
+          "w": "the",
+          "s": 27.003,
+          "e": 27.215
+        },
+        {
+          "w": "early",
+          "s": 27.215,
+          "e": 27.569
+        },
+        {
+          "w": "light.",
+          "s": 27.569,
+          "e": 27.994
+        }
+      ]
+    },
+    {
+      "text": "It is the last major variant of the Atlas family.",
+      "start": 28.214,
+      "end": 31.278,
+      "words": [
+        {
+          "w": "It",
+          "s": 28.214,
+          "e": 28.367
+        },
+        {
+          "w": "is",
+          "s": 28.367,
+          "e": 28.521
+        },
+        {
+          "w": "the",
+          "s": 28.521,
+          "e": 28.75
+        },
+        {
+          "w": "last",
+          "s": 28.75,
+          "e": 29.057
+        },
+        {
+          "w": "major",
+          "s": 29.057,
+          "e": 29.44
+        },
+        {
+          "w": "variant",
+          "s": 29.44,
+          "e": 29.976
+        },
+        {
+          "w": "of",
+          "s": 29.976,
+          "e": 30.129
+        },
+        {
+          "w": "the",
+          "s": 30.129,
+          "e": 30.359
+        },
+        {
+          "w": "Atlas",
+          "s": 30.359,
+          "e": 30.742
+        },
+        {
+          "w": "family.",
+          "s": 30.742,
+          "e": 31.278
+        }
+      ]
+    },
+    {
+      "text": "The Atlas V climbed away carrying USSF fifty one.",
+      "start": 31.498,
+      "end": 34.487,
+      "words": [
+        {
+          "w": "The",
+          "s": 31.498,
+          "e": 31.711
+        },
+        {
+          "w": "Atlas",
+          "s": 31.711,
+          "e": 32.067
+        },
+        {
+          "w": "V",
+          "s": 32.067,
+          "e": 32.21
+        },
+        {
+          "w": "climbed",
+          "s": 32.21,
+          "e": 32.708
+        },
+        {
+          "w": "away",
+          "s": 32.708,
+          "e": 32.993
+        },
+        {
+          "w": "carrying",
+          "s": 32.993,
+          "e": 33.562
+        },
+        {
+          "w": "USSF",
+          "s": 33.562,
+          "e": 33.847
+        },
+        {
+          "w": "fifty",
+          "s": 33.847,
+          "e": 34.203
+        },
+        {
+          "w": "one.",
+          "s": 34.203,
+          "e": 34.487
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 34.7
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.013
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-13/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-13-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-13/ccf-20261202-13.mp4"
 }

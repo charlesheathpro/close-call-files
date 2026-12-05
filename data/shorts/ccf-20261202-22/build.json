@@ -1,7 +1,735 @@
 {
   "short_id": "ccf-20261202-22",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T21:13:40Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 319 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"992dd069c8a0afe39dfea3c925fc026a\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T03:13:44Z",
+  "duration": 48.664,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Hurricane Ian hit this coast with one hundred fifty mile an hour winds.",
+      "start": 0.05,
+      "end": 4.675,
+      "words": [
+        {
+          "w": "Hurricane",
+          "s": 0.05,
+          "e": 0.755
+        },
+        {
+          "w": "Ian",
+          "s": 0.755,
+          "e": 0.991
+        },
+        {
+          "w": "hit",
+          "s": 0.991,
+          "e": 1.226
+        },
+        {
+          "w": "this",
+          "s": 1.226,
+          "e": 1.539
+        },
+        {
+          "w": "coast",
+          "s": 1.539,
+          "e": 1.931
+        },
+        {
+          "w": "with",
+          "s": 1.931,
+          "e": 2.245
+        },
+        {
+          "w": "one",
+          "s": 2.245,
+          "e": 2.48
+        },
+        {
+          "w": "hundred",
+          "s": 2.48,
+          "e": 3.029
+        },
+        {
+          "w": "fifty",
+          "s": 3.029,
+          "e": 3.421
+        },
+        {
+          "w": "mile",
+          "s": 3.421,
+          "e": 3.734
+        },
+        {
+          "w": "an",
+          "s": 3.734,
+          "e": 3.891
+        },
+        {
+          "w": "hour",
+          "s": 3.891,
+          "e": 4.204
+        },
+        {
+          "w": "winds.",
+          "s": 4.204,
+          "e": 4.675
+        }
+      ]
+    },
+    {
+      "text": "It came ashore near Cayo Costa, Florida, on September twenty eighth, as a high end Category Four.",
+      "start": 4.895,
+      "end": 11.827,
+      "words": [
+        {
+          "w": "It",
+          "s": 4.895,
+          "e": 5.064
+        },
+        {
+          "w": "came",
+          "s": 5.064,
+          "e": 5.402
+        },
+        {
+          "w": "ashore",
+          "s": 5.402,
+          "e": 5.909
+        },
+        {
+          "w": "near",
+          "s": 5.909,
+          "e": 6.247
+        },
+        {
+          "w": "Cayo",
+          "s": 6.247,
+          "e": 6.586
+        },
+        {
+          "w": "Costa,",
+          "s": 6.586,
+          "e": 7.093
+        },
+        {
+          "w": "Florida,",
+          "s": 7.093,
+          "e": 7.769
+        },
+        {
+          "w": "on",
+          "s": 7.769,
+          "e": 7.938
+        },
+        {
+          "w": "September",
+          "s": 7.938,
+          "e": 8.699
+        },
+        {
+          "w": "twenty",
+          "s": 8.699,
+          "e": 9.206
+        },
+        {
+          "w": "eighth,",
+          "s": 9.206,
+          "e": 9.798
+        },
+        {
+          "w": "as",
+          "s": 9.798,
+          "e": 9.967
+        },
+        {
+          "w": "a",
+          "s": 9.967,
+          "e": 10.136
+        },
+        {
+          "w": "high",
+          "s": 10.136,
+          "e": 10.475
+        },
+        {
+          "w": "end",
+          "s": 10.475,
+          "e": 10.728
+        },
+        {
+          "w": "Category",
+          "s": 10.728,
+          "e": 11.405
+        },
+        {
+          "w": "Four.",
+          "s": 11.405,
+          "e": 11.827
+        }
+      ]
+    },
+    {
+      "text": "The wind was only the start. Then the sea came in behind it.",
+      "start": 12.047,
+      "end": 15.944,
+      "words": [
+        {
+          "w": "The",
+          "s": 12.047,
+          "e": 12.291
+        },
+        {
+          "w": "wind",
+          "s": 12.291,
+          "e": 12.615
+        },
+        {
+          "w": "was",
+          "s": 12.615,
+          "e": 12.859
+        },
+        {
+          "w": "only",
+          "s": 12.859,
+          "e": 13.184
+        },
+        {
+          "w": "the",
+          "s": 13.184,
+          "e": 13.427
+        },
+        {
+          "w": "start.",
+          "s": 13.427,
+          "e": 13.914
+        },
+        {
+          "w": "Then",
+          "s": 13.914,
+          "e": 14.239
+        },
+        {
+          "w": "the",
+          "s": 14.239,
+          "e": 14.483
+        },
+        {
+          "w": "sea",
+          "s": 14.483,
+          "e": 14.726
+        },
+        {
+          "w": "came",
+          "s": 14.726,
+          "e": 15.051
+        },
+        {
+          "w": "in",
+          "s": 15.051,
+          "e": 15.213
+        },
+        {
+          "w": "behind",
+          "s": 15.213,
+          "e": 15.7
+        },
+        {
+          "w": "it.",
+          "s": 15.7,
+          "e": 15.944
+        }
+      ]
+    },
+    {
+      "text": "Storm surge reached an unprecedented twelve to eighteen feet above ground level.",
+      "start": 16.164,
+      "end": 21.271,
+      "words": [
+        {
+          "w": "Storm",
+          "s": 16.164,
+          "e": 16.534
+        },
+        {
+          "w": "surge",
+          "s": 16.534,
+          "e": 16.904
+        },
+        {
+          "w": "reached",
+          "s": 16.904,
+          "e": 17.422
+        },
+        {
+          "w": "an",
+          "s": 17.422,
+          "e": 17.57
+        },
+        {
+          "w": "unprecedented",
+          "s": 17.57,
+          "e": 18.532
+        },
+        {
+          "w": "twelve",
+          "s": 18.532,
+          "e": 18.976
+        },
+        {
+          "w": "to",
+          "s": 18.976,
+          "e": 19.124
+        },
+        {
+          "w": "eighteen",
+          "s": 19.124,
+          "e": 19.716
+        },
+        {
+          "w": "feet",
+          "s": 19.716,
+          "e": 20.013
+        },
+        {
+          "w": "above",
+          "s": 20.013,
+          "e": 20.383
+        },
+        {
+          "w": "ground",
+          "s": 20.383,
+          "e": 20.827
+        },
+        {
+          "w": "level.",
+          "s": 20.827,
+          "e": 21.271
+        }
+      ]
+    },
+    {
+      "text": "Fort Myers itself recorded a seven point two six foot surge, a record high.",
+      "start": 21.491,
+      "end": 26.602,
+      "words": [
+        {
+          "w": "Fort",
+          "s": 21.491,
+          "e": 21.81
+        },
+        {
+          "w": "Myers",
+          "s": 21.81,
+          "e": 22.21
+        },
+        {
+          "w": "itself",
+          "s": 22.21,
+          "e": 22.689
+        },
+        {
+          "w": "recorded",
+          "s": 22.689,
+          "e": 23.328
+        },
+        {
+          "w": "a",
+          "s": 23.328,
+          "e": 23.487
+        },
+        {
+          "w": "seven",
+          "s": 23.487,
+          "e": 23.887
+        },
+        {
+          "w": "point",
+          "s": 23.887,
+          "e": 24.286
+        },
+        {
+          "w": "two",
+          "s": 24.286,
+          "e": 24.526
+        },
+        {
+          "w": "six",
+          "s": 24.526,
+          "e": 24.765
+        },
+        {
+          "w": "foot",
+          "s": 24.765,
+          "e": 25.085
+        },
+        {
+          "w": "surge,",
+          "s": 25.085,
+          "e": 25.564
+        },
+        {
+          "w": "a",
+          "s": 25.564,
+          "e": 25.724
+        },
+        {
+          "w": "record",
+          "s": 25.724,
+          "e": 26.203
+        },
+        {
+          "w": "high.",
+          "s": 26.203,
+          "e": 26.602
+        }
+      ]
+    },
+    {
+      "text": "Storm surge is seawater shoved onto land by the hurricane's winds, and it can lift houses right off their foundations.",
+      "start": 26.822,
+      "end": 34.725,
+      "words": [
+        {
+          "w": "Storm",
+          "s": 26.822,
+          "e": 27.222
+        },
+        {
+          "w": "surge",
+          "s": 27.222,
+          "e": 27.621
+        },
+        {
+          "w": "is",
+          "s": 27.621,
+          "e": 27.78
+        },
+        {
+          "w": "seawater",
+          "s": 27.78,
+          "e": 28.419
+        },
+        {
+          "w": "shoved",
+          "s": 28.419,
+          "e": 28.898
+        },
+        {
+          "w": "onto",
+          "s": 28.898,
+          "e": 29.217
+        },
+        {
+          "w": "land",
+          "s": 29.217,
+          "e": 29.536
+        },
+        {
+          "w": "by",
+          "s": 29.536,
+          "e": 29.696
+        },
+        {
+          "w": "the",
+          "s": 29.696,
+          "e": 29.936
+        },
+        {
+          "w": "hurricane's",
+          "s": 29.936,
+          "e": 30.814
+        },
+        {
+          "w": "winds,",
+          "s": 30.814,
+          "e": 31.293
+        },
+        {
+          "w": "and",
+          "s": 31.293,
+          "e": 31.532
+        },
+        {
+          "w": "it",
+          "s": 31.532,
+          "e": 31.692
+        },
+        {
+          "w": "can",
+          "s": 31.692,
+          "e": 31.931
+        },
+        {
+          "w": "lift",
+          "s": 31.931,
+          "e": 32.25
+        },
+        {
+          "w": "houses",
+          "s": 32.25,
+          "e": 32.729
+        },
+        {
+          "w": "right",
+          "s": 32.729,
+          "e": 33.129
+        },
+        {
+          "w": "off",
+          "s": 33.129,
+          "e": 33.368
+        },
+        {
+          "w": "their",
+          "s": 33.368,
+          "e": 33.767
+        },
+        {
+          "w": "foundations.",
+          "s": 33.767,
+          "e": 34.725
+        }
+      ]
+    },
+    {
+      "text": "Whole streets ended up buried in beach sand.",
+      "start": 34.945,
+      "end": 37.468,
+      "words": [
+        {
+          "w": "Whole",
+          "s": 34.945,
+          "e": 35.286
+        },
+        {
+          "w": "streets",
+          "s": 35.286,
+          "e": 35.763
+        },
+        {
+          "w": "ended",
+          "s": 35.763,
+          "e": 36.104
+        },
+        {
+          "w": "up",
+          "s": 36.104,
+          "e": 36.241
+        },
+        {
+          "w": "buried",
+          "s": 36.241,
+          "e": 36.65
+        },
+        {
+          "w": "in",
+          "s": 36.65,
+          "e": 36.786
+        },
+        {
+          "w": "beach",
+          "s": 36.786,
+          "e": 37.127
+        },
+        {
+          "w": "sand.",
+          "s": 37.127,
+          "e": 37.468
+        }
+      ]
+    },
+    {
+      "text": "Insured losses were estimated at around forty seven billion dollars.",
+      "start": 37.688,
+      "end": 42.368,
+      "words": [
+        {
+          "w": "Insured",
+          "s": 37.688,
+          "e": 38.244
+        },
+        {
+          "w": "losses",
+          "s": 38.244,
+          "e": 38.72
+        },
+        {
+          "w": "were",
+          "s": 38.72,
+          "e": 39.037
+        },
+        {
+          "w": "estimated",
+          "s": 39.037,
+          "e": 39.751
+        },
+        {
+          "w": "at",
+          "s": 39.751,
+          "e": 39.909
+        },
+        {
+          "w": "around",
+          "s": 39.909,
+          "e": 40.385
+        },
+        {
+          "w": "forty",
+          "s": 40.385,
+          "e": 40.782
+        },
+        {
+          "w": "seven",
+          "s": 40.782,
+          "e": 41.179
+        },
+        {
+          "w": "billion",
+          "s": 41.179,
+          "e": 41.734
+        },
+        {
+          "w": "dollars.",
+          "s": 41.734,
+          "e": 42.368
+        }
+      ]
+    },
+    {
+      "text": "Three days later, a Black Hawk crew flew the coast and filmed everything Ian left behind.",
+      "start": 42.588,
+      "end": 48.464,
+      "words": [
+        {
+          "w": "Three",
+          "s": 42.588,
+          "e": 42.98
+        },
+        {
+          "w": "days",
+          "s": 42.98,
+          "e": 43.294
+        },
+        {
+          "w": "later,",
+          "s": 43.294,
+          "e": 43.764
+        },
+        {
+          "w": "a",
+          "s": 43.764,
+          "e": 43.92
+        },
+        {
+          "w": "Black",
+          "s": 43.92,
+          "e": 44.312
+        },
+        {
+          "w": "Hawk",
+          "s": 44.312,
+          "e": 44.625
+        },
+        {
+          "w": "crew",
+          "s": 44.625,
+          "e": 44.939
+        },
+        {
+          "w": "flew",
+          "s": 44.939,
+          "e": 45.252
+        },
+        {
+          "w": "the",
+          "s": 45.252,
+          "e": 45.487
+        },
+        {
+          "w": "coast",
+          "s": 45.487,
+          "e": 45.879
+        },
+        {
+          "w": "and",
+          "s": 45.879,
+          "e": 46.114
+        },
+        {
+          "w": "filmed",
+          "s": 46.114,
+          "e": 46.584
+        },
+        {
+          "w": "everything",
+          "s": 46.584,
+          "e": 47.367
+        },
+        {
+          "w": "Ian",
+          "s": 47.367,
+          "e": 47.602
+        },
+        {
+          "w": "left",
+          "s": 47.602,
+          "e": 47.916
+        },
+        {
+          "w": "behind.",
+          "s": 47.916,
+          "e": 48.464
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 48.67
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.002
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-22/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-22-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-22/ccf-20261202-22.mp4"
 }

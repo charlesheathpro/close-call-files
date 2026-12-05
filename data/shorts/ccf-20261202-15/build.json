@@ -1,7 +1,646 @@
 {
   "short_id": "ccf-20261202-15",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T13:59:54Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 271 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"511757730ec9f0dfe4cd73a33b2fa854\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T03:21:15Z",
+  "duration": 40.665,
+  "source_resolution": "3840x2160",
+  "timeline": [
+    {
+      "text": "These Marines set off a charge with only a steel shield between them and the fireball.",
+      "start": 0.05,
+      "end": 5.308,
+      "words": [
+        {
+          "w": "These",
+          "s": 0.05,
+          "e": 0.41
+        },
+        {
+          "w": "Marines",
+          "s": 0.41,
+          "e": 0.914
+        },
+        {
+          "w": "set",
+          "s": 0.914,
+          "e": 1.13
+        },
+        {
+          "w": "off",
+          "s": 1.13,
+          "e": 1.347
+        },
+        {
+          "w": "a",
+          "s": 1.347,
+          "e": 1.491
+        },
+        {
+          "w": "charge",
+          "s": 1.491,
+          "e": 1.923
+        },
+        {
+          "w": "with",
+          "s": 1.923,
+          "e": 2.211
+        },
+        {
+          "w": "only",
+          "s": 2.211,
+          "e": 2.499
+        },
+        {
+          "w": "a",
+          "s": 2.499,
+          "e": 2.643
+        },
+        {
+          "w": "steel",
+          "s": 2.643,
+          "e": 3.003
+        },
+        {
+          "w": "shield",
+          "s": 3.003,
+          "e": 3.435
+        },
+        {
+          "w": "between",
+          "s": 3.435,
+          "e": 3.94
+        },
+        {
+          "w": "them",
+          "s": 3.94,
+          "e": 4.228
+        },
+        {
+          "w": "and",
+          "s": 4.228,
+          "e": 4.444
+        },
+        {
+          "w": "the",
+          "s": 4.444,
+          "e": 4.66
+        },
+        {
+          "w": "fireball.",
+          "s": 4.66,
+          "e": 5.308
+        }
+      ]
+    },
+    {
+      "text": "They are combat engineers with the 31st Marine Expeditionary Unit, on a demolition range at Camp Hansen, Okinawa.",
+      "start": 5.528,
+      "end": 13.905,
+      "words": [
+        {
+          "w": "They",
+          "s": 5.528,
+          "e": 5.874
+        },
+        {
+          "w": "are",
+          "s": 5.874,
+          "e": 6.133
+        },
+        {
+          "w": "combat",
+          "s": 6.133,
+          "e": 6.651
+        },
+        {
+          "w": "engineers",
+          "s": 6.651,
+          "e": 7.428
+        },
+        {
+          "w": "with",
+          "s": 7.428,
+          "e": 7.773
+        },
+        {
+          "w": "the",
+          "s": 7.773,
+          "e": 8.033
+        },
+        {
+          "w": "31st",
+          "s": 8.033,
+          "e": 8.378
+        },
+        {
+          "w": "Marine",
+          "s": 8.378,
+          "e": 8.896
+        },
+        {
+          "w": "Expeditionary",
+          "s": 8.896,
+          "e": 10.019
+        },
+        {
+          "w": "Unit,",
+          "s": 10.019,
+          "e": 10.45
+        },
+        {
+          "w": "on",
+          "s": 10.45,
+          "e": 10.623
+        },
+        {
+          "w": "a",
+          "s": 10.623,
+          "e": 10.796
+        },
+        {
+          "w": "demolition",
+          "s": 10.796,
+          "e": 11.659
+        },
+        {
+          "w": "range",
+          "s": 11.659,
+          "e": 12.091
+        },
+        {
+          "w": "at",
+          "s": 12.091,
+          "e": 12.264
+        },
+        {
+          "w": "Camp",
+          "s": 12.264,
+          "e": 12.609
+        },
+        {
+          "w": "Hansen,",
+          "s": 12.609,
+          "e": 13.214
+        },
+        {
+          "w": "Okinawa.",
+          "s": 13.214,
+          "e": 13.905
+        }
+      ]
+    },
+    {
+      "text": "It was October eighth, twenty twenty four, and they worked through charge after charge.",
+      "start": 14.125,
+      "end": 19.382,
+      "words": [
+        {
+          "w": "It",
+          "s": 14.125,
+          "e": 14.267
+        },
+        {
+          "w": "was",
+          "s": 14.267,
+          "e": 14.48
+        },
+        {
+          "w": "October",
+          "s": 14.48,
+          "e": 14.977
+        },
+        {
+          "w": "eighth,",
+          "s": 14.977,
+          "e": 15.474
+        },
+        {
+          "w": "twenty",
+          "s": 15.474,
+          "e": 15.901
+        },
+        {
+          "w": "twenty",
+          "s": 15.901,
+          "e": 16.327
+        },
+        {
+          "w": "four,",
+          "s": 16.327,
+          "e": 16.682
+        },
+        {
+          "w": "and",
+          "s": 16.682,
+          "e": 16.895
+        },
+        {
+          "w": "they",
+          "s": 16.895,
+          "e": 17.179
+        },
+        {
+          "w": "worked",
+          "s": 17.179,
+          "e": 17.606
+        },
+        {
+          "w": "through",
+          "s": 17.606,
+          "e": 18.103
+        },
+        {
+          "w": "charge",
+          "s": 18.103,
+          "e": 18.529
+        },
+        {
+          "w": "after",
+          "s": 18.529,
+          "e": 18.884
+        },
+        {
+          "w": "charge.",
+          "s": 18.884,
+          "e": 19.382
+        }
+      ]
+    },
+    {
+      "text": "Engineers train with factory made charges and ones they build themselves, to open a path for their own troops or close one to the enemy.",
+      "start": 19.602,
+      "end": 28.46,
+      "words": [
+        {
+          "w": "Engineers",
+          "s": 19.602,
+          "e": 20.307
+        },
+        {
+          "w": "train",
+          "s": 20.307,
+          "e": 20.699
+        },
+        {
+          "w": "with",
+          "s": 20.699,
+          "e": 21.013
+        },
+        {
+          "w": "factory",
+          "s": 21.013,
+          "e": 21.561
+        },
+        {
+          "w": "made",
+          "s": 21.561,
+          "e": 21.875
+        },
+        {
+          "w": "charges",
+          "s": 21.875,
+          "e": 22.424
+        },
+        {
+          "w": "and",
+          "s": 22.424,
+          "e": 22.659
+        },
+        {
+          "w": "ones",
+          "s": 22.659,
+          "e": 22.972
+        },
+        {
+          "w": "they",
+          "s": 22.972,
+          "e": 23.286
+        },
+        {
+          "w": "build",
+          "s": 23.286,
+          "e": 23.678
+        },
+        {
+          "w": "themselves,",
+          "s": 23.678,
+          "e": 24.54
+        },
+        {
+          "w": "to",
+          "s": 24.54,
+          "e": 24.697
+        },
+        {
+          "w": "open",
+          "s": 24.697,
+          "e": 25.01
+        },
+        {
+          "w": "a",
+          "s": 25.01,
+          "e": 25.167
+        },
+        {
+          "w": "path",
+          "s": 25.167,
+          "e": 25.481
+        },
+        {
+          "w": "for",
+          "s": 25.481,
+          "e": 25.716
+        },
+        {
+          "w": "their",
+          "s": 25.716,
+          "e": 26.108
+        },
+        {
+          "w": "own",
+          "s": 26.108,
+          "e": 26.343
+        },
+        {
+          "w": "troops",
+          "s": 26.343,
+          "e": 26.813
+        },
+        {
+          "w": "or",
+          "s": 26.813,
+          "e": 26.97
+        },
+        {
+          "w": "close",
+          "s": 26.97,
+          "e": 27.362
+        },
+        {
+          "w": "one",
+          "s": 27.362,
+          "e": 27.597
+        },
+        {
+          "w": "to",
+          "s": 27.597,
+          "e": 27.754
+        },
+        {
+          "w": "the",
+          "s": 27.754,
+          "e": 27.989
+        },
+        {
+          "w": "enemy.",
+          "s": 27.989,
+          "e": 28.46
+        }
+      ]
+    },
+    {
+      "text": "Some went up in black smoke. Others went up in a ball of fire.",
+      "start": 28.68,
+      "end": 32.527,
+      "words": [
+        {
+          "w": "Some",
+          "s": 28.68,
+          "e": 28.987
+        },
+        {
+          "w": "went",
+          "s": 28.987,
+          "e": 29.295
+        },
+        {
+          "w": "up",
+          "s": 29.295,
+          "e": 29.449
+        },
+        {
+          "w": "in",
+          "s": 29.449,
+          "e": 29.603
+        },
+        {
+          "w": "black",
+          "s": 29.603,
+          "e": 29.988
+        },
+        {
+          "w": "smoke.",
+          "s": 29.988,
+          "e": 30.449
+        },
+        {
+          "w": "Others",
+          "s": 30.449,
+          "e": 30.911
+        },
+        {
+          "w": "went",
+          "s": 30.911,
+          "e": 31.219
+        },
+        {
+          "w": "up",
+          "s": 31.219,
+          "e": 31.373
+        },
+        {
+          "w": "in",
+          "s": 31.373,
+          "e": 31.526
+        },
+        {
+          "w": "a",
+          "s": 31.526,
+          "e": 31.68
+        },
+        {
+          "w": "ball",
+          "s": 31.68,
+          "e": 31.988
+        },
+        {
+          "w": "of",
+          "s": 31.988,
+          "e": 32.142
+        },
+        {
+          "w": "fire.",
+          "s": 32.142,
+          "e": 32.527
+        }
+      ]
+    },
+    {
+      "text": "Then teams blasted through doors behind a shield.",
+      "start": 32.747,
+      "end": 35.632,
+      "words": [
+        {
+          "w": "Then",
+          "s": 32.747,
+          "e": 33.015
+        },
+        {
+          "w": "teams",
+          "s": 33.015,
+          "e": 33.35
+        },
+        {
+          "w": "blasted",
+          "s": 33.35,
+          "e": 33.82
+        },
+        {
+          "w": "through",
+          "s": 33.82,
+          "e": 34.29
+        },
+        {
+          "w": "doors",
+          "s": 34.29,
+          "e": 34.625
+        },
+        {
+          "w": "behind",
+          "s": 34.625,
+          "e": 35.028
+        },
+        {
+          "w": "a",
+          "s": 35.028,
+          "e": 35.162
+        },
+        {
+          "w": "shield.",
+          "s": 35.162,
+          "e": 35.632
+        }
+      ]
+    },
+    {
+      "text": "The charges went off, and the engineers walked out from behind their shields.",
+      "start": 35.852,
+      "end": 40.465,
+      "words": [
+        {
+          "w": "The",
+          "s": 35.852,
+          "e": 36.064
+        },
+        {
+          "w": "charges",
+          "s": 36.064,
+          "e": 36.561
+        },
+        {
+          "w": "went",
+          "s": 36.561,
+          "e": 36.845
+        },
+        {
+          "w": "off,",
+          "s": 36.845,
+          "e": 37.129
+        },
+        {
+          "w": "and",
+          "s": 37.129,
+          "e": 37.342
+        },
+        {
+          "w": "the",
+          "s": 37.342,
+          "e": 37.555
+        },
+        {
+          "w": "engineers",
+          "s": 37.555,
+          "e": 38.194
+        },
+        {
+          "w": "walked",
+          "s": 38.194,
+          "e": 38.62
+        },
+        {
+          "w": "out",
+          "s": 38.62,
+          "e": 38.833
+        },
+        {
+          "w": "from",
+          "s": 38.833,
+          "e": 39.117
+        },
+        {
+          "w": "behind",
+          "s": 39.117,
+          "e": 39.542
+        },
+        {
+          "w": "their",
+          "s": 39.542,
+          "e": 39.897
+        },
+        {
+          "w": "shields.",
+          "s": 39.897,
+          "e": 40.465
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 40.67
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.002
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-15/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-15-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-15/ccf-20261202-15.mp4"
 }

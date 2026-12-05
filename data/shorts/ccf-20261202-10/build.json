@@ -1,7 +1,817 @@
 {
   "short_id": "ccf-20261202-10",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T13:08:56Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 337 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"e439f784a8080319504631d0ebd25899\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T03:27:16Z",
+  "duration": 48.928,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "This small plane came down in a South Carolina marsh, with two people on board.",
+      "start": 0.05,
+      "end": 5.214,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.363
+        },
+        {
+          "w": "small",
+          "s": 0.363,
+          "e": 0.754
+        },
+        {
+          "w": "plane",
+          "s": 0.754,
+          "e": 1.145
+        },
+        {
+          "w": "came",
+          "s": 1.145,
+          "e": 1.458
+        },
+        {
+          "w": "down",
+          "s": 1.458,
+          "e": 1.771
+        },
+        {
+          "w": "in",
+          "s": 1.771,
+          "e": 1.928
+        },
+        {
+          "w": "a",
+          "s": 1.928,
+          "e": 2.084
+        },
+        {
+          "w": "South",
+          "s": 2.084,
+          "e": 2.476
+        },
+        {
+          "w": "Carolina",
+          "s": 2.476,
+          "e": 3.102
+        },
+        {
+          "w": "marsh,",
+          "s": 3.102,
+          "e": 3.571
+        },
+        {
+          "w": "with",
+          "s": 3.571,
+          "e": 3.884
+        },
+        {
+          "w": "two",
+          "s": 3.884,
+          "e": 4.119
+        },
+        {
+          "w": "people",
+          "s": 4.119,
+          "e": 4.588
+        },
+        {
+          "w": "on",
+          "s": 4.588,
+          "e": 4.745
+        },
+        {
+          "w": "board.",
+          "s": 4.745,
+          "e": 5.214
+        }
+      ]
+    },
+    {
+      "text": "It happened near the Little Black River on December seventh, twenty twenty four.",
+      "start": 5.434,
+      "end": 10.042,
+      "words": [
+        {
+          "w": "It",
+          "s": 5.434,
+          "e": 5.57
+        },
+        {
+          "w": "happened",
+          "s": 5.57,
+          "e": 6.112
+        },
+        {
+          "w": "near",
+          "s": 6.112,
+          "e": 6.383
+        },
+        {
+          "w": "the",
+          "s": 6.383,
+          "e": 6.586
+        },
+        {
+          "w": "Little",
+          "s": 6.586,
+          "e": 6.993
+        },
+        {
+          "w": "Black",
+          "s": 6.993,
+          "e": 7.332
+        },
+        {
+          "w": "River",
+          "s": 7.332,
+          "e": 7.671
+        },
+        {
+          "w": "on",
+          "s": 7.671,
+          "e": 7.806
+        },
+        {
+          "w": "December",
+          "s": 7.806,
+          "e": 8.348
+        },
+        {
+          "w": "seventh,",
+          "s": 8.348,
+          "e": 8.89
+        },
+        {
+          "w": "twenty",
+          "s": 8.89,
+          "e": 9.297
+        },
+        {
+          "w": "twenty",
+          "s": 9.297,
+          "e": 9.703
+        },
+        {
+          "w": "four.",
+          "s": 9.703,
+          "e": 10.042
+        }
+      ]
+    },
+    {
+      "text": "The plane was disabled, and the two people flying it put it down in the marsh grass.",
+      "start": 10.262,
+      "end": 15.438,
+      "words": [
+        {
+          "w": "The",
+          "s": 10.262,
+          "e": 10.491
+        },
+        {
+          "w": "plane",
+          "s": 10.491,
+          "e": 10.871
+        },
+        {
+          "w": "was",
+          "s": 10.871,
+          "e": 11.1
+        },
+        {
+          "w": "disabled,",
+          "s": 11.1,
+          "e": 11.785
+        },
+        {
+          "w": "and",
+          "s": 11.785,
+          "e": 12.013
+        },
+        {
+          "w": "the",
+          "s": 12.013,
+          "e": 12.241
+        },
+        {
+          "w": "two",
+          "s": 12.241,
+          "e": 12.47
+        },
+        {
+          "w": "people",
+          "s": 12.47,
+          "e": 12.926
+        },
+        {
+          "w": "flying",
+          "s": 12.926,
+          "e": 13.383
+        },
+        {
+          "w": "it",
+          "s": 13.383,
+          "e": 13.535
+        },
+        {
+          "w": "put",
+          "s": 13.535,
+          "e": 13.764
+        },
+        {
+          "w": "it",
+          "s": 13.764,
+          "e": 13.916
+        },
+        {
+          "w": "down",
+          "s": 13.916,
+          "e": 14.22
+        },
+        {
+          "w": "in",
+          "s": 14.22,
+          "e": 14.372
+        },
+        {
+          "w": "the",
+          "s": 14.372,
+          "e": 14.601
+        },
+        {
+          "w": "marsh",
+          "s": 14.601,
+          "e": 14.981
+        },
+        {
+          "w": "grass.",
+          "s": 14.981,
+          "e": 15.438
+        }
+      ]
+    },
+    {
+      "text": "A helicopter crew from Coast Guard Air Station Savannah arrived overhead.",
+      "start": 15.658,
+      "end": 20.309,
+      "words": [
+        {
+          "w": "A",
+          "s": 15.658,
+          "e": 15.803
+        },
+        {
+          "w": "helicopter",
+          "s": 15.803,
+          "e": 16.53
+        },
+        {
+          "w": "crew",
+          "s": 16.53,
+          "e": 16.821
+        },
+        {
+          "w": "from",
+          "s": 16.821,
+          "e": 17.112
+        },
+        {
+          "w": "Coast",
+          "s": 17.112,
+          "e": 17.475
+        },
+        {
+          "w": "Guard",
+          "s": 17.475,
+          "e": 17.838
+        },
+        {
+          "w": "Air",
+          "s": 17.838,
+          "e": 18.056
+        },
+        {
+          "w": "Station",
+          "s": 18.056,
+          "e": 18.565
+        },
+        {
+          "w": "Savannah",
+          "s": 18.565,
+          "e": 19.146
+        },
+        {
+          "w": "arrived",
+          "s": 19.146,
+          "e": 19.655
+        },
+        {
+          "w": "overhead.",
+          "s": 19.655,
+          "e": 20.309
+        }
+      ]
+    },
+    {
+      "text": "First, the rescue swimmer rode the cable down into the grass.",
+      "start": 20.529,
+      "end": 24.124,
+      "words": [
+        {
+          "w": "First,",
+          "s": 20.529,
+          "e": 20.952
+        },
+        {
+          "w": "the",
+          "s": 20.952,
+          "e": 21.164
+        },
+        {
+          "w": "rescue",
+          "s": 21.164,
+          "e": 21.587
+        },
+        {
+          "w": "swimmer",
+          "s": 21.587,
+          "e": 22.08
+        },
+        {
+          "w": "rode",
+          "s": 22.08,
+          "e": 22.362
+        },
+        {
+          "w": "the",
+          "s": 22.362,
+          "e": 22.573
+        },
+        {
+          "w": "cable",
+          "s": 22.573,
+          "e": 22.926
+        },
+        {
+          "w": "down",
+          "s": 22.926,
+          "e": 23.208
+        },
+        {
+          "w": "into",
+          "s": 23.208,
+          "e": 23.49
+        },
+        {
+          "w": "the",
+          "s": 23.49,
+          "e": 23.701
+        },
+        {
+          "w": "grass.",
+          "s": 23.701,
+          "e": 24.124
+        }
+      ]
+    },
+    {
+      "text": "There is nowhere to land in soft marsh, so the crew lowers a rescue basket on the hoist and lifts people up one at a time.",
+      "start": 24.344,
+      "end": 32.291,
+      "words": [
+        {
+          "w": "There",
+          "s": 24.344,
+          "e": 24.745
+        },
+        {
+          "w": "is",
+          "s": 24.745,
+          "e": 24.906
+        },
+        {
+          "w": "nowhere",
+          "s": 24.906,
+          "e": 25.468
+        },
+        {
+          "w": "to",
+          "s": 25.468,
+          "e": 25.629
+        },
+        {
+          "w": "land",
+          "s": 25.629,
+          "e": 25.95
+        },
+        {
+          "w": "in",
+          "s": 25.95,
+          "e": 26.11
+        },
+        {
+          "w": "soft",
+          "s": 26.11,
+          "e": 26.431
+        },
+        {
+          "w": "marsh,",
+          "s": 26.431,
+          "e": 26.913
+        },
+        {
+          "w": "so",
+          "s": 26.913,
+          "e": 27.073
+        },
+        {
+          "w": "the",
+          "s": 27.073,
+          "e": 27.314
+        },
+        {
+          "w": "crew",
+          "s": 27.314,
+          "e": 27.635
+        },
+        {
+          "w": "lowers",
+          "s": 27.635,
+          "e": 28.117
+        },
+        {
+          "w": "a",
+          "s": 28.117,
+          "e": 28.278
+        },
+        {
+          "w": "rescue",
+          "s": 28.278,
+          "e": 28.759
+        },
+        {
+          "w": "basket",
+          "s": 28.759,
+          "e": 29.241
+        },
+        {
+          "w": "on",
+          "s": 29.241,
+          "e": 29.401
+        },
+        {
+          "w": "the",
+          "s": 29.401,
+          "e": 29.642
+        },
+        {
+          "w": "hoist",
+          "s": 29.642,
+          "e": 30.044
+        },
+        {
+          "w": "and",
+          "s": 30.044,
+          "e": 30.284
+        },
+        {
+          "w": "lifts",
+          "s": 30.284,
+          "e": 30.686
+        },
+        {
+          "w": "people",
+          "s": 30.686,
+          "e": 31.167
+        },
+        {
+          "w": "up",
+          "s": 31.167,
+          "e": 31.328
+        },
+        {
+          "w": "one",
+          "s": 31.328,
+          "e": 31.569
+        },
+        {
+          "w": "at",
+          "s": 31.569,
+          "e": 31.729
+        },
+        {
+          "w": "a",
+          "s": 31.729,
+          "e": 31.89
+        },
+        {
+          "w": "time.",
+          "s": 31.89,
+          "e": 32.291
+        }
+      ]
+    },
+    {
+      "text": "The first person climbed in, and the basket came up through the rotor wash.",
+      "start": 32.511,
+      "end": 36.926,
+      "words": [
+        {
+          "w": "The",
+          "s": 32.511,
+          "e": 32.725
+        },
+        {
+          "w": "first",
+          "s": 32.725,
+          "e": 33.081
+        },
+        {
+          "w": "person",
+          "s": 33.081,
+          "e": 33.508
+        },
+        {
+          "w": "climbed",
+          "s": 33.508,
+          "e": 34.006
+        },
+        {
+          "w": "in,",
+          "s": 34.006,
+          "e": 34.22
+        },
+        {
+          "w": "and",
+          "s": 34.22,
+          "e": 34.434
+        },
+        {
+          "w": "the",
+          "s": 34.434,
+          "e": 34.647
+        },
+        {
+          "w": "basket",
+          "s": 34.647,
+          "e": 35.075
+        },
+        {
+          "w": "came",
+          "s": 35.075,
+          "e": 35.359
+        },
+        {
+          "w": "up",
+          "s": 35.359,
+          "e": 35.502
+        },
+        {
+          "w": "through",
+          "s": 35.502,
+          "e": 36.0
+        },
+        {
+          "w": "the",
+          "s": 36.0,
+          "e": 36.214
+        },
+        {
+          "w": "rotor",
+          "s": 36.214,
+          "e": 36.57
+        },
+        {
+          "w": "wash.",
+          "s": 36.57,
+          "e": 36.926
+        }
+      ]
+    },
+    {
+      "text": "Then the basket went back down for the second.",
+      "start": 37.146,
+      "end": 39.496,
+      "words": [
+        {
+          "w": "Then",
+          "s": 37.146,
+          "e": 37.393
+        },
+        {
+          "w": "the",
+          "s": 37.393,
+          "e": 37.579
+        },
+        {
+          "w": "basket",
+          "s": 37.579,
+          "e": 37.95
+        },
+        {
+          "w": "went",
+          "s": 37.95,
+          "e": 38.197
+        },
+        {
+          "w": "back",
+          "s": 38.197,
+          "e": 38.445
+        },
+        {
+          "w": "down",
+          "s": 38.445,
+          "e": 38.692
+        },
+        {
+          "w": "for",
+          "s": 38.692,
+          "e": 38.877
+        },
+        {
+          "w": "the",
+          "s": 38.877,
+          "e": 39.063
+        },
+        {
+          "w": "second.",
+          "s": 39.063,
+          "e": 39.496
+        }
+      ]
+    },
+    {
+      "text": "Last, the crew reeled the swimmer back up.",
+      "start": 39.716,
+      "end": 41.872,
+      "words": [
+        {
+          "w": "Last,",
+          "s": 39.716,
+          "e": 40.024
+        },
+        {
+          "w": "the",
+          "s": 40.024,
+          "e": 40.209
+        },
+        {
+          "w": "crew",
+          "s": 40.209,
+          "e": 40.455
+        },
+        {
+          "w": "reeled",
+          "s": 40.455,
+          "e": 40.825
+        },
+        {
+          "w": "the",
+          "s": 40.825,
+          "e": 41.01
+        },
+        {
+          "w": "swimmer",
+          "s": 41.01,
+          "e": 41.441
+        },
+        {
+          "w": "back",
+          "s": 41.441,
+          "e": 41.687
+        },
+        {
+          "w": "up.",
+          "s": 41.687,
+          "e": 41.872
+        }
+      ]
+    },
+    {
+      "text": "Both were flown to Savannah Hilton Head International Airport with no reported medical concerns.",
+      "start": 42.092,
+      "end": 48.728,
+      "words": [
+        {
+          "w": "Both",
+          "s": 42.092,
+          "e": 42.412
+        },
+        {
+          "w": "were",
+          "s": 42.412,
+          "e": 42.732
+        },
+        {
+          "w": "flown",
+          "s": 42.732,
+          "e": 43.132
+        },
+        {
+          "w": "to",
+          "s": 43.132,
+          "e": 43.291
+        },
+        {
+          "w": "Savannah",
+          "s": 43.291,
+          "e": 43.931
+        },
+        {
+          "w": "Hilton",
+          "s": 43.931,
+          "e": 44.411
+        },
+        {
+          "w": "Head",
+          "s": 44.411,
+          "e": 44.731
+        },
+        {
+          "w": "International",
+          "s": 44.731,
+          "e": 45.77
+        },
+        {
+          "w": "Airport",
+          "s": 45.77,
+          "e": 46.329
+        },
+        {
+          "w": "with",
+          "s": 46.329,
+          "e": 46.649
+        },
+        {
+          "w": "no",
+          "s": 46.649,
+          "e": 46.809
+        },
+        {
+          "w": "reported",
+          "s": 46.809,
+          "e": 47.449
+        },
+        {
+          "w": "medical",
+          "s": 47.449,
+          "e": 48.008
+        },
+        {
+          "w": "concerns.",
+          "s": 48.008,
+          "e": 48.728
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 48.93
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.005
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-10/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-10-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-10/ccf-20261202-10.mp4"
 }

@@ -1,7 +1,524 @@
 {
   "short_id": "ccf-20261202-20",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T17:06:33Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 202 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"e59cc907b3477269000f70dc7ceb8e96\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T03:15:34Z",
+  "duration": 29.55,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "This A-10 came in low over a cracked old airstrip in Poland.",
+      "start": 0.05,
+      "end": 3.931,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.361
+        },
+        {
+          "w": "A-10",
+          "s": 0.361,
+          "e": 0.671
+        },
+        {
+          "w": "came",
+          "s": 0.671,
+          "e": 0.982
+        },
+        {
+          "w": "in",
+          "s": 0.982,
+          "e": 1.137
+        },
+        {
+          "w": "low",
+          "s": 1.137,
+          "e": 1.37
+        },
+        {
+          "w": "over",
+          "s": 1.37,
+          "e": 1.68
+        },
+        {
+          "w": "a",
+          "s": 1.68,
+          "e": 1.835
+        },
+        {
+          "w": "cracked",
+          "s": 1.835,
+          "e": 2.379
+        },
+        {
+          "w": "old",
+          "s": 2.379,
+          "e": 2.612
+        },
+        {
+          "w": "airstrip",
+          "s": 2.612,
+          "e": 3.233
+        },
+        {
+          "w": "in",
+          "s": 3.233,
+          "e": 3.388
+        },
+        {
+          "w": "Poland.",
+          "s": 3.388,
+          "e": 3.931
+        }
+      ]
+    },
+    {
+      "text": "Fifty Second Fighter Wing pilots were practicing austere landings, far from any air base.",
+      "start": 4.151,
+      "end": 9.991,
+      "words": [
+        {
+          "w": "Fifty",
+          "s": 4.151,
+          "e": 4.536
+        },
+        {
+          "w": "Second",
+          "s": 4.536,
+          "e": 4.997
+        },
+        {
+          "w": "Fighter",
+          "s": 4.997,
+          "e": 5.534
+        },
+        {
+          "w": "Wing",
+          "s": 5.534,
+          "e": 5.842
+        },
+        {
+          "w": "pilots",
+          "s": 5.842,
+          "e": 6.303
+        },
+        {
+          "w": "were",
+          "s": 6.303,
+          "e": 6.61
+        },
+        {
+          "w": "practicing",
+          "s": 6.61,
+          "e": 7.379
+        },
+        {
+          "w": "austere",
+          "s": 7.379,
+          "e": 7.916
+        },
+        {
+          "w": "landings,",
+          "s": 7.916,
+          "e": 8.608
+        },
+        {
+          "w": "far",
+          "s": 8.608,
+          "e": 8.838
+        },
+        {
+          "w": "from",
+          "s": 8.838,
+          "e": 9.146
+        },
+        {
+          "w": "any",
+          "s": 9.146,
+          "e": 9.376
+        },
+        {
+          "w": "air",
+          "s": 9.376,
+          "e": 9.607
+        },
+        {
+          "w": "base.",
+          "s": 9.607,
+          "e": 9.991
+        }
+      ]
+    },
+    {
+      "text": "The A-10 was built for rough fields. Its engines sit high, away from loose gravel, and its landing gear is tough.",
+      "start": 10.211,
+      "end": 18.077,
+      "words": [
+        {
+          "w": "The",
+          "s": 10.211,
+          "e": 10.465
+        },
+        {
+          "w": "A-10",
+          "s": 10.465,
+          "e": 10.803
+        },
+        {
+          "w": "was",
+          "s": 10.803,
+          "e": 11.057
+        },
+        {
+          "w": "built",
+          "s": 11.057,
+          "e": 11.48
+        },
+        {
+          "w": "for",
+          "s": 11.48,
+          "e": 11.733
+        },
+        {
+          "w": "rough",
+          "s": 11.733,
+          "e": 12.156
+        },
+        {
+          "w": "fields.",
+          "s": 12.156,
+          "e": 12.748
+        },
+        {
+          "w": "Its",
+          "s": 12.748,
+          "e": 13.002
+        },
+        {
+          "w": "engines",
+          "s": 13.002,
+          "e": 13.594
+        },
+        {
+          "w": "sit",
+          "s": 13.594,
+          "e": 13.848
+        },
+        {
+          "w": "high,",
+          "s": 13.848,
+          "e": 14.271
+        },
+        {
+          "w": "away",
+          "s": 14.271,
+          "e": 14.609
+        },
+        {
+          "w": "from",
+          "s": 14.609,
+          "e": 14.948
+        },
+        {
+          "w": "loose",
+          "s": 14.948,
+          "e": 15.371
+        },
+        {
+          "w": "gravel,",
+          "s": 15.371,
+          "e": 15.963
+        },
+        {
+          "w": "and",
+          "s": 15.963,
+          "e": 16.216
+        },
+        {
+          "w": "its",
+          "s": 16.216,
+          "e": 16.47
+        },
+        {
+          "w": "landing",
+          "s": 16.47,
+          "e": 17.062
+        },
+        {
+          "w": "gear",
+          "s": 17.062,
+          "e": 17.401
+        },
+        {
+          "w": "is",
+          "s": 17.401,
+          "e": 17.57
+        },
+        {
+          "w": "tough.",
+          "s": 17.57,
+          "e": 18.077
+        }
+      ]
+    },
+    {
+      "text": "The pilots brought it in over the trees and set it down on the broken concrete.",
+      "start": 18.297,
+      "end": 22.9,
+      "words": [
+        {
+          "w": "The",
+          "s": 18.297,
+          "e": 18.513
+        },
+        {
+          "w": "pilots",
+          "s": 18.513,
+          "e": 18.945
+        },
+        {
+          "w": "brought",
+          "s": 18.945,
+          "e": 19.448
+        },
+        {
+          "w": "it",
+          "s": 19.448,
+          "e": 19.592
+        },
+        {
+          "w": "in",
+          "s": 19.592,
+          "e": 19.736
+        },
+        {
+          "w": "over",
+          "s": 19.736,
+          "e": 20.023
+        },
+        {
+          "w": "the",
+          "s": 20.023,
+          "e": 20.239
+        },
+        {
+          "w": "trees",
+          "s": 20.239,
+          "e": 20.599
+        },
+        {
+          "w": "and",
+          "s": 20.599,
+          "e": 20.815
+        },
+        {
+          "w": "set",
+          "s": 20.815,
+          "e": 21.03
+        },
+        {
+          "w": "it",
+          "s": 21.03,
+          "e": 21.174
+        },
+        {
+          "w": "down",
+          "s": 21.174,
+          "e": 21.462
+        },
+        {
+          "w": "on",
+          "s": 21.462,
+          "e": 21.606
+        },
+        {
+          "w": "the",
+          "s": 21.606,
+          "e": 21.821
+        },
+        {
+          "w": "broken",
+          "s": 21.821,
+          "e": 22.253
+        },
+        {
+          "w": "concrete.",
+          "s": 22.253,
+          "e": 22.9
+        }
+      ]
+    },
+    {
+      "text": "Then they swung back around and flew out again.",
+      "start": 23.12,
+      "end": 25.348,
+      "words": [
+        {
+          "w": "Then",
+          "s": 23.12,
+          "e": 23.349
+        },
+        {
+          "w": "they",
+          "s": 23.349,
+          "e": 23.577
+        },
+        {
+          "w": "swung",
+          "s": 23.577,
+          "e": 23.863
+        },
+        {
+          "w": "back",
+          "s": 23.863,
+          "e": 24.091
+        },
+        {
+          "w": "around",
+          "s": 24.091,
+          "e": 24.434
+        },
+        {
+          "w": "and",
+          "s": 24.434,
+          "e": 24.605
+        },
+        {
+          "w": "flew",
+          "s": 24.605,
+          "e": 24.834
+        },
+        {
+          "w": "out",
+          "s": 24.834,
+          "e": 25.005
+        },
+        {
+          "w": "again.",
+          "s": 25.005,
+          "e": 25.348
+        }
+      ]
+    },
+    {
+      "text": "The A-10s landed on the cracked strip and took off from it again.",
+      "start": 25.568,
+      "end": 29.35,
+      "words": [
+        {
+          "w": "The",
+          "s": 25.568,
+          "e": 25.782
+        },
+        {
+          "w": "A-10s",
+          "s": 25.782,
+          "e": 26.139
+        },
+        {
+          "w": "landed",
+          "s": 26.139,
+          "e": 26.567
+        },
+        {
+          "w": "on",
+          "s": 26.567,
+          "e": 26.71
+        },
+        {
+          "w": "the",
+          "s": 26.71,
+          "e": 26.924
+        },
+        {
+          "w": "cracked",
+          "s": 26.924,
+          "e": 27.423
+        },
+        {
+          "w": "strip",
+          "s": 27.423,
+          "e": 27.78
+        },
+        {
+          "w": "and",
+          "s": 27.78,
+          "e": 27.994
+        },
+        {
+          "w": "took",
+          "s": 27.994,
+          "e": 28.28
+        },
+        {
+          "w": "off",
+          "s": 28.28,
+          "e": 28.494
+        },
+        {
+          "w": "from",
+          "s": 28.494,
+          "e": 28.779
+        },
+        {
+          "w": "it",
+          "s": 28.779,
+          "e": 28.922
+        },
+        {
+          "w": "again.",
+          "s": 28.922,
+          "e": 29.35
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 29.57
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.016
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-20/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-20-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-20/ccf-20261202-20.mp4"
 }

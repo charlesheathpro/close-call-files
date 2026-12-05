@@ -1,7 +1,656 @@
 {
   "short_id": "ccf-20261202-09",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T13:08:51Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 267 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"86702f9d43fa18d821e538e956fbeef7\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T03:28:21Z",
+  "duration": 38.989,
+  "source_resolution": "1024x576",
+  "timeline": [
+    {
+      "text": "This Coast Guard plane had a landing gear problem, and nearly five hours of flying before it could come home.",
+      "start": 0.05,
+      "end": 6.849,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.349
+        },
+        {
+          "w": "Coast",
+          "s": 0.349,
+          "e": 0.722
+        },
+        {
+          "w": "Guard",
+          "s": 0.722,
+          "e": 1.096
+        },
+        {
+          "w": "plane",
+          "s": 1.096,
+          "e": 1.47
+        },
+        {
+          "w": "had",
+          "s": 1.47,
+          "e": 1.694
+        },
+        {
+          "w": "a",
+          "s": 1.694,
+          "e": 1.843
+        },
+        {
+          "w": "landing",
+          "s": 1.843,
+          "e": 2.366
+        },
+        {
+          "w": "gear",
+          "s": 2.366,
+          "e": 2.665
+        },
+        {
+          "w": "problem,",
+          "s": 2.665,
+          "e": 3.263
+        },
+        {
+          "w": "and",
+          "s": 3.263,
+          "e": 3.487
+        },
+        {
+          "w": "nearly",
+          "s": 3.487,
+          "e": 3.935
+        },
+        {
+          "w": "five",
+          "s": 3.935,
+          "e": 4.234
+        },
+        {
+          "w": "hours",
+          "s": 4.234,
+          "e": 4.608
+        },
+        {
+          "w": "of",
+          "s": 4.608,
+          "e": 4.757
+        },
+        {
+          "w": "flying",
+          "s": 4.757,
+          "e": 5.205
+        },
+        {
+          "w": "before",
+          "s": 5.205,
+          "e": 5.654
+        },
+        {
+          "w": "it",
+          "s": 5.654,
+          "e": 5.803
+        },
+        {
+          "w": "could",
+          "s": 5.803,
+          "e": 6.177
+        },
+        {
+          "w": "come",
+          "s": 6.177,
+          "e": 6.476
+        },
+        {
+          "w": "home.",
+          "s": 6.476,
+          "e": 6.849
+        }
+      ]
+    },
+    {
+      "text": "It is an HC-130J Hercules out of Elizabeth City.",
+      "start": 7.069,
+      "end": 11.234,
+      "words": [
+        {
+          "w": "It",
+          "s": 7.069,
+          "e": 7.277
+        },
+        {
+          "w": "is",
+          "s": 7.277,
+          "e": 7.486
+        },
+        {
+          "w": "an",
+          "s": 7.486,
+          "e": 7.694
+        },
+        {
+          "w": "HC-130J",
+          "s": 7.694,
+          "e": 8.423
+        },
+        {
+          "w": "Hercules",
+          "s": 8.423,
+          "e": 9.256
+        },
+        {
+          "w": "out",
+          "s": 9.256,
+          "e": 9.568
+        },
+        {
+          "w": "of",
+          "s": 9.568,
+          "e": 9.776
+        },
+        {
+          "w": "Elizabeth",
+          "s": 9.776,
+          "e": 10.714
+        },
+        {
+          "w": "City.",
+          "s": 10.714,
+          "e": 11.234
+        }
+      ]
+    },
+    {
+      "text": "It took off at nine forty in the morning on October seventh, twenty nineteen.",
+      "start": 11.454,
+      "end": 15.976,
+      "words": [
+        {
+          "w": "It",
+          "s": 11.454,
+          "e": 11.595
+        },
+        {
+          "w": "took",
+          "s": 11.595,
+          "e": 11.878
+        },
+        {
+          "w": "off",
+          "s": 11.878,
+          "e": 12.09
+        },
+        {
+          "w": "at",
+          "s": 12.09,
+          "e": 12.231
+        },
+        {
+          "w": "nine",
+          "s": 12.231,
+          "e": 12.514
+        },
+        {
+          "w": "forty",
+          "s": 12.514,
+          "e": 12.867
+        },
+        {
+          "w": "in",
+          "s": 12.867,
+          "e": 13.009
+        },
+        {
+          "w": "the",
+          "s": 13.009,
+          "e": 13.221
+        },
+        {
+          "w": "morning",
+          "s": 13.221,
+          "e": 13.715
+        },
+        {
+          "w": "on",
+          "s": 13.715,
+          "e": 13.857
+        },
+        {
+          "w": "October",
+          "s": 13.857,
+          "e": 14.351
+        },
+        {
+          "w": "seventh,",
+          "s": 14.351,
+          "e": 14.916
+        },
+        {
+          "w": "twenty",
+          "s": 14.916,
+          "e": 15.34
+        },
+        {
+          "w": "nineteen.",
+          "s": 15.34,
+          "e": 15.976
+        }
+      ]
+    },
+    {
+      "text": "At ten forty eight, the crew found a mechanical issue with the landing gear.",
+      "start": 16.196,
+      "end": 20.761,
+      "words": [
+        {
+          "w": "At",
+          "s": 16.196,
+          "e": 16.339
+        },
+        {
+          "w": "ten",
+          "s": 16.339,
+          "e": 16.553
+        },
+        {
+          "w": "forty",
+          "s": 16.553,
+          "e": 16.909
+        },
+        {
+          "w": "eight,",
+          "s": 16.909,
+          "e": 17.337
+        },
+        {
+          "w": "the",
+          "s": 17.337,
+          "e": 17.551
+        },
+        {
+          "w": "crew",
+          "s": 17.551,
+          "e": 17.837
+        },
+        {
+          "w": "found",
+          "s": 17.837,
+          "e": 18.193
+        },
+        {
+          "w": "a",
+          "s": 18.193,
+          "e": 18.336
+        },
+        {
+          "w": "mechanical",
+          "s": 18.336,
+          "e": 19.049
+        },
+        {
+          "w": "issue",
+          "s": 19.049,
+          "e": 19.406
+        },
+        {
+          "w": "with",
+          "s": 19.406,
+          "e": 19.691
+        },
+        {
+          "w": "the",
+          "s": 19.691,
+          "e": 19.905
+        },
+        {
+          "w": "landing",
+          "s": 19.905,
+          "e": 20.404
+        },
+        {
+          "w": "gear.",
+          "s": 20.404,
+          "e": 20.761
+        }
+      ]
+    },
+    {
+      "text": "A Hercules can stay in the air for many hours, which gives a crew time to work a problem before it ever has to touch the runway.",
+      "start": 20.981,
+      "end": 28.75,
+      "words": [
+        {
+          "w": "A",
+          "s": 20.981,
+          "e": 21.129
+        },
+        {
+          "w": "Hercules",
+          "s": 21.129,
+          "e": 21.721
+        },
+        {
+          "w": "can",
+          "s": 21.721,
+          "e": 21.943
+        },
+        {
+          "w": "stay",
+          "s": 21.943,
+          "e": 22.239
+        },
+        {
+          "w": "in",
+          "s": 22.239,
+          "e": 22.386
+        },
+        {
+          "w": "the",
+          "s": 22.386,
+          "e": 22.608
+        },
+        {
+          "w": "air",
+          "s": 22.608,
+          "e": 22.83
+        },
+        {
+          "w": "for",
+          "s": 22.83,
+          "e": 23.052
+        },
+        {
+          "w": "many",
+          "s": 23.052,
+          "e": 23.348
+        },
+        {
+          "w": "hours,",
+          "s": 23.348,
+          "e": 23.792
+        },
+        {
+          "w": "which",
+          "s": 23.792,
+          "e": 24.162
+        },
+        {
+          "w": "gives",
+          "s": 24.162,
+          "e": 24.532
+        },
+        {
+          "w": "a",
+          "s": 24.532,
+          "e": 24.68
+        },
+        {
+          "w": "crew",
+          "s": 24.68,
+          "e": 24.976
+        },
+        {
+          "w": "time",
+          "s": 24.976,
+          "e": 25.272
+        },
+        {
+          "w": "to",
+          "s": 25.272,
+          "e": 25.42
+        },
+        {
+          "w": "work",
+          "s": 25.42,
+          "e": 25.716
+        },
+        {
+          "w": "a",
+          "s": 25.716,
+          "e": 25.864
+        },
+        {
+          "w": "problem",
+          "s": 25.864,
+          "e": 26.382
+        },
+        {
+          "w": "before",
+          "s": 26.382,
+          "e": 26.826
+        },
+        {
+          "w": "it",
+          "s": 26.826,
+          "e": 26.974
+        },
+        {
+          "w": "ever",
+          "s": 26.974,
+          "e": 27.27
+        },
+        {
+          "w": "has",
+          "s": 27.27,
+          "e": 27.492
+        },
+        {
+          "w": "to",
+          "s": 27.492,
+          "e": 27.64
+        },
+        {
+          "w": "touch",
+          "s": 27.64,
+          "e": 28.01
+        },
+        {
+          "w": "the",
+          "s": 28.01,
+          "e": 28.232
+        },
+        {
+          "w": "runway.",
+          "s": 28.232,
+          "e": 28.75
+        }
+      ]
+    },
+    {
+      "text": "Around three thirty that afternoon, it came in, with crash trucks waiting beside the runway.",
+      "start": 28.97,
+      "end": 34.673,
+      "words": [
+        {
+          "w": "Around",
+          "s": 28.97,
+          "e": 29.408
+        },
+        {
+          "w": "three",
+          "s": 29.408,
+          "e": 29.774
+        },
+        {
+          "w": "thirty",
+          "s": 29.774,
+          "e": 30.213
+        },
+        {
+          "w": "that",
+          "s": 30.213,
+          "e": 30.505
+        },
+        {
+          "w": "afternoon,",
+          "s": 30.505,
+          "e": 31.236
+        },
+        {
+          "w": "it",
+          "s": 31.236,
+          "e": 31.383
+        },
+        {
+          "w": "came",
+          "s": 31.383,
+          "e": 31.675
+        },
+        {
+          "w": "in,",
+          "s": 31.675,
+          "e": 31.894
+        },
+        {
+          "w": "with",
+          "s": 31.894,
+          "e": 32.187
+        },
+        {
+          "w": "crash",
+          "s": 32.187,
+          "e": 32.553
+        },
+        {
+          "w": "trucks",
+          "s": 32.553,
+          "e": 32.991
+        },
+        {
+          "w": "waiting",
+          "s": 32.991,
+          "e": 33.503
+        },
+        {
+          "w": "beside",
+          "s": 33.503,
+          "e": 33.942
+        },
+        {
+          "w": "the",
+          "s": 33.942,
+          "e": 34.161
+        },
+        {
+          "w": "runway.",
+          "s": 34.161,
+          "e": 34.673
+        }
+      ]
+    },
+    {
+      "text": "The Hercules touched down and landed safely at the air station.",
+      "start": 34.893,
+      "end": 38.789,
+      "words": [
+        {
+          "w": "The",
+          "s": 34.893,
+          "e": 35.114
+        },
+        {
+          "w": "Hercules",
+          "s": 35.114,
+          "e": 35.702
+        },
+        {
+          "w": "touched",
+          "s": 35.702,
+          "e": 36.216
+        },
+        {
+          "w": "down",
+          "s": 36.216,
+          "e": 36.51
+        },
+        {
+          "w": "and",
+          "s": 36.51,
+          "e": 36.731
+        },
+        {
+          "w": "landed",
+          "s": 36.731,
+          "e": 37.172
+        },
+        {
+          "w": "safely",
+          "s": 37.172,
+          "e": 37.613
+        },
+        {
+          "w": "at",
+          "s": 37.613,
+          "e": 37.76
+        },
+        {
+          "w": "the",
+          "s": 37.76,
+          "e": 37.98
+        },
+        {
+          "w": "air",
+          "s": 37.98,
+          "e": 38.201
+        },
+        {
+          "w": "station.",
+          "s": 38.201,
+          "e": 38.789
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 39.0
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.011
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-09/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-09-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-09/ccf-20261202-09.mp4"
 }

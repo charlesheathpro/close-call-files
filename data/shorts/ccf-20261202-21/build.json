@@ -1,7 +1,574 @@
 {
   "short_id": "ccf-20261202-21",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T17:06:33Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 216 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"8554cfd4c228531a906a229616a607ec\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T03:14:38Z",
+  "duration": 32.35,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "In this bomb squad drill, a jet of water blasted a suitcase bomb open.",
+      "start": 0.05,
+      "end": 4.896,
+      "words": [
+        {
+          "w": "In",
+          "s": 0.05,
+          "e": 0.214
+        },
+        {
+          "w": "this",
+          "s": 0.214,
+          "e": 0.543
+        },
+        {
+          "w": "bomb",
+          "s": 0.543,
+          "e": 0.871
+        },
+        {
+          "w": "squad",
+          "s": 0.871,
+          "e": 1.282
+        },
+        {
+          "w": "drill,",
+          "s": 1.282,
+          "e": 1.775
+        },
+        {
+          "w": "a",
+          "s": 1.775,
+          "e": 1.939
+        },
+        {
+          "w": "jet",
+          "s": 1.939,
+          "e": 2.185
+        },
+        {
+          "w": "of",
+          "s": 2.185,
+          "e": 2.35
+        },
+        {
+          "w": "water",
+          "s": 2.35,
+          "e": 2.76
+        },
+        {
+          "w": "blasted",
+          "s": 2.76,
+          "e": 3.335
+        },
+        {
+          "w": "a",
+          "s": 3.335,
+          "e": 3.499
+        },
+        {
+          "w": "suitcase",
+          "s": 3.499,
+          "e": 4.157
+        },
+        {
+          "w": "bomb",
+          "s": 4.157,
+          "e": 4.485
+        },
+        {
+          "w": "open.",
+          "s": 4.485,
+          "e": 4.896
+        }
+      ]
+    },
+    {
+      "text": "A Marine in a bomb suit had walked out to it and set a disruptor beside it.",
+      "start": 5.116,
+      "end": 9.607,
+      "words": [
+        {
+          "w": "A",
+          "s": 5.116,
+          "e": 5.261
+        },
+        {
+          "w": "Marine",
+          "s": 5.261,
+          "e": 5.695
+        },
+        {
+          "w": "in",
+          "s": 5.695,
+          "e": 5.84
+        },
+        {
+          "w": "a",
+          "s": 5.84,
+          "e": 5.985
+        },
+        {
+          "w": "bomb",
+          "s": 5.985,
+          "e": 6.275
+        },
+        {
+          "w": "suit",
+          "s": 6.275,
+          "e": 6.565
+        },
+        {
+          "w": "had",
+          "s": 6.565,
+          "e": 6.782
+        },
+        {
+          "w": "walked",
+          "s": 6.782,
+          "e": 7.217
+        },
+        {
+          "w": "out",
+          "s": 7.217,
+          "e": 7.434
+        },
+        {
+          "w": "to",
+          "s": 7.434,
+          "e": 7.579
+        },
+        {
+          "w": "it",
+          "s": 7.579,
+          "e": 7.724
+        },
+        {
+          "w": "and",
+          "s": 7.724,
+          "e": 7.941
+        },
+        {
+          "w": "set",
+          "s": 7.941,
+          "e": 8.158
+        },
+        {
+          "w": "a",
+          "s": 8.158,
+          "e": 8.303
+        },
+        {
+          "w": "disruptor",
+          "s": 8.303,
+          "e": 8.955
+        },
+        {
+          "w": "beside",
+          "s": 8.955,
+          "e": 9.39
+        },
+        {
+          "w": "it.",
+          "s": 9.39,
+          "e": 9.607
+        }
+      ]
+    },
+    {
+      "text": "It was joint training for Marine Wing Support Squadron one seventy one and the Royal Thai Air Force.",
+      "start": 9.827,
+      "end": 16.333,
+      "words": [
+        {
+          "w": "It",
+          "s": 9.827,
+          "e": 9.984
+        },
+        {
+          "w": "was",
+          "s": 9.984,
+          "e": 10.219
+        },
+        {
+          "w": "joint",
+          "s": 10.219,
+          "e": 10.611
+        },
+        {
+          "w": "training",
+          "s": 10.611,
+          "e": 11.238
+        },
+        {
+          "w": "for",
+          "s": 11.238,
+          "e": 11.473
+        },
+        {
+          "w": "Marine",
+          "s": 11.473,
+          "e": 11.944
+        },
+        {
+          "w": "Wing",
+          "s": 11.944,
+          "e": 12.257
+        },
+        {
+          "w": "Support",
+          "s": 12.257,
+          "e": 12.806
+        },
+        {
+          "w": "Squadron",
+          "s": 12.806,
+          "e": 13.433
+        },
+        {
+          "w": "one",
+          "s": 13.433,
+          "e": 13.668
+        },
+        {
+          "w": "seventy",
+          "s": 13.668,
+          "e": 14.217
+        },
+        {
+          "w": "one",
+          "s": 14.217,
+          "e": 14.452
+        },
+        {
+          "w": "and",
+          "s": 14.452,
+          "e": 14.687
+        },
+        {
+          "w": "the",
+          "s": 14.687,
+          "e": 14.922
+        },
+        {
+          "w": "Royal",
+          "s": 14.922,
+          "e": 15.314
+        },
+        {
+          "w": "Thai",
+          "s": 15.314,
+          "e": 15.627
+        },
+        {
+          "w": "Air",
+          "s": 15.627,
+          "e": 15.863
+        },
+        {
+          "w": "Force.",
+          "s": 15.863,
+          "e": 16.333
+        }
+      ]
+    },
+    {
+      "text": "A disruptor fires a jet of water hard enough to tear a bomb apart before it can go off.",
+      "start": 16.553,
+      "end": 22.252,
+      "words": [
+        {
+          "w": "A",
+          "s": 16.553,
+          "e": 16.711
+        },
+        {
+          "w": "disruptor",
+          "s": 16.711,
+          "e": 17.424
+        },
+        {
+          "w": "fires",
+          "s": 17.424,
+          "e": 17.819
+        },
+        {
+          "w": "a",
+          "s": 17.819,
+          "e": 17.978
+        },
+        {
+          "w": "jet",
+          "s": 17.978,
+          "e": 18.215
+        },
+        {
+          "w": "of",
+          "s": 18.215,
+          "e": 18.374
+        },
+        {
+          "w": "water",
+          "s": 18.374,
+          "e": 18.769
+        },
+        {
+          "w": "hard",
+          "s": 18.769,
+          "e": 19.086
+        },
+        {
+          "w": "enough",
+          "s": 19.086,
+          "e": 19.561
+        },
+        {
+          "w": "to",
+          "s": 19.561,
+          "e": 19.719
+        },
+        {
+          "w": "tear",
+          "s": 19.719,
+          "e": 20.036
+        },
+        {
+          "w": "a",
+          "s": 20.036,
+          "e": 20.194
+        },
+        {
+          "w": "bomb",
+          "s": 20.194,
+          "e": 20.511
+        },
+        {
+          "w": "apart",
+          "s": 20.511,
+          "e": 20.907
+        },
+        {
+          "w": "before",
+          "s": 20.907,
+          "e": 21.382
+        },
+        {
+          "w": "it",
+          "s": 21.382,
+          "e": 21.54
+        },
+        {
+          "w": "can",
+          "s": 21.54,
+          "e": 21.777
+        },
+        {
+          "w": "go",
+          "s": 21.777,
+          "e": 21.936
+        },
+        {
+          "w": "off.",
+          "s": 21.936,
+          "e": 22.252
+        }
+      ]
+    },
+    {
+      "text": "Then came the second job. Piece together what was left, like evidence.",
+      "start": 22.472,
+      "end": 26.677,
+      "words": [
+        {
+          "w": "Then",
+          "s": 22.472,
+          "e": 22.757
+        },
+        {
+          "w": "came",
+          "s": 22.757,
+          "e": 23.042
+        },
+        {
+          "w": "the",
+          "s": 23.042,
+          "e": 23.256
+        },
+        {
+          "w": "second",
+          "s": 23.256,
+          "e": 23.684
+        },
+        {
+          "w": "job.",
+          "s": 23.684,
+          "e": 23.969
+        },
+        {
+          "w": "Piece",
+          "s": 23.969,
+          "e": 24.325
+        },
+        {
+          "w": "together",
+          "s": 24.325,
+          "e": 24.895
+        },
+        {
+          "w": "what",
+          "s": 24.895,
+          "e": 25.18
+        },
+        {
+          "w": "was",
+          "s": 25.18,
+          "e": 25.394
+        },
+        {
+          "w": "left,",
+          "s": 25.394,
+          "e": 25.75
+        },
+        {
+          "w": "like",
+          "s": 25.75,
+          "e": 26.035
+        },
+        {
+          "w": "evidence.",
+          "s": 26.035,
+          "e": 26.677
+        }
+      ]
+    },
+    {
+      "text": "The fake bomb was torn open, and the team gathered its pieces for the investigation.",
+      "start": 26.897,
+      "end": 32.15,
+      "words": [
+        {
+          "w": "The",
+          "s": 26.897,
+          "e": 27.122
+        },
+        {
+          "w": "fake",
+          "s": 27.122,
+          "e": 27.422
+        },
+        {
+          "w": "bomb",
+          "s": 27.422,
+          "e": 27.722
+        },
+        {
+          "w": "was",
+          "s": 27.722,
+          "e": 27.947
+        },
+        {
+          "w": "torn",
+          "s": 27.947,
+          "e": 28.248
+        },
+        {
+          "w": "open,",
+          "s": 28.248,
+          "e": 28.623
+        },
+        {
+          "w": "and",
+          "s": 28.623,
+          "e": 28.848
+        },
+        {
+          "w": "the",
+          "s": 28.848,
+          "e": 29.073
+        },
+        {
+          "w": "team",
+          "s": 29.073,
+          "e": 29.373
+        },
+        {
+          "w": "gathered",
+          "s": 29.373,
+          "e": 29.974
+        },
+        {
+          "w": "its",
+          "s": 29.974,
+          "e": 30.199
+        },
+        {
+          "w": "pieces",
+          "s": 30.199,
+          "e": 30.649
+        },
+        {
+          "w": "for",
+          "s": 30.649,
+          "e": 30.874
+        },
+        {
+          "w": "the",
+          "s": 30.874,
+          "e": 31.1
+        },
+        {
+          "w": "investigation.",
+          "s": 31.1,
+          "e": 32.15
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 32.37
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.016
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-21/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-21-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-21/ccf-20261202-21.mp4"
 }

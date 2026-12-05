@@ -1,7 +1,374 @@
 {
   "short_id": "ccf-20261202-12",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T13:15:00Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 143 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"61b89be858367c22aa507b57e4449efd\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T03:24:17Z",
+  "duration": 21.427,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Army engineers taped explosives to trees. Then this.",
+      "start": 0.05,
+      "end": 3.786,
+      "words": [
+        {
+          "w": "Army",
+          "s": 0.05,
+          "e": 0.382
+        },
+        {
+          "w": "engineers",
+          "s": 0.382,
+          "e": 1.129
+        },
+        {
+          "w": "taped",
+          "s": 1.129,
+          "e": 1.544
+        },
+        {
+          "w": "explosives",
+          "s": 1.544,
+          "e": 2.374
+        },
+        {
+          "w": "to",
+          "s": 2.374,
+          "e": 2.54
+        },
+        {
+          "w": "trees.",
+          "s": 2.54,
+          "e": 3.039
+        },
+        {
+          "w": "Then",
+          "s": 3.039,
+          "e": 3.371
+        },
+        {
+          "w": "this.",
+          "s": 3.371,
+          "e": 3.786
+        }
+      ]
+    },
+    {
+      "text": "These are Minnesota Guard engineers at Camp Ripley.",
+      "start": 4.006,
+      "end": 7.211,
+      "words": [
+        {
+          "w": "These",
+          "s": 4.006,
+          "e": 4.37
+        },
+        {
+          "w": "are",
+          "s": 4.37,
+          "e": 4.589
+        },
+        {
+          "w": "Minnesota",
+          "s": 4.589,
+          "e": 5.244
+        },
+        {
+          "w": "Guard",
+          "s": 5.244,
+          "e": 5.609
+        },
+        {
+          "w": "engineers",
+          "s": 5.609,
+          "e": 6.264
+        },
+        {
+          "w": "at",
+          "s": 6.264,
+          "e": 6.41
+        },
+        {
+          "w": "Camp",
+          "s": 6.41,
+          "e": 6.701
+        },
+        {
+          "w": "Ripley.",
+          "s": 6.701,
+          "e": 7.211
+        }
+      ]
+    },
+    {
+      "text": "They wrapped charges around the tree trunks.",
+      "start": 7.431,
+      "end": 9.627,
+      "words": [
+        {
+          "w": "They",
+          "s": 7.431,
+          "e": 7.663
+        },
+        {
+          "w": "wrapped",
+          "s": 7.663,
+          "e": 8.067
+        },
+        {
+          "w": "charges",
+          "s": 8.067,
+          "e": 8.471
+        },
+        {
+          "w": "around",
+          "s": 8.471,
+          "e": 8.818
+        },
+        {
+          "w": "the",
+          "s": 8.818,
+          "e": 8.991
+        },
+        {
+          "w": "tree",
+          "s": 8.991,
+          "e": 9.223
+        },
+        {
+          "w": "trunks.",
+          "s": 9.223,
+          "e": 9.627
+        }
+      ]
+    },
+    {
+      "text": "Cutting charges like these drop trees and clear obstacles out of the way.",
+      "start": 9.847,
+      "end": 14.517,
+      "words": [
+        {
+          "w": "Cutting",
+          "s": 9.847,
+          "e": 10.383
+        },
+        {
+          "w": "charges",
+          "s": 10.383,
+          "e": 10.919
+        },
+        {
+          "w": "like",
+          "s": 10.919,
+          "e": 11.225
+        },
+        {
+          "w": "these",
+          "s": 11.225,
+          "e": 11.608
+        },
+        {
+          "w": "drop",
+          "s": 11.608,
+          "e": 11.914
+        },
+        {
+          "w": "trees",
+          "s": 11.914,
+          "e": 12.297
+        },
+        {
+          "w": "and",
+          "s": 12.297,
+          "e": 12.527
+        },
+        {
+          "w": "clear",
+          "s": 12.527,
+          "e": 12.909
+        },
+        {
+          "w": "obstacles",
+          "s": 12.909,
+          "e": 13.598
+        },
+        {
+          "w": "out",
+          "s": 13.598,
+          "e": 13.828
+        },
+        {
+          "w": "of",
+          "s": 13.828,
+          "e": 13.981
+        },
+        {
+          "w": "the",
+          "s": 13.981,
+          "e": 14.211
+        },
+        {
+          "w": "way.",
+          "s": 14.211,
+          "e": 14.517
+        }
+      ]
+    },
+    {
+      "text": "The area was marked for large charges.",
+      "start": 14.737,
+      "end": 17.183,
+      "words": [
+        {
+          "w": "The",
+          "s": 14.737,
+          "e": 14.966
+        },
+        {
+          "w": "area",
+          "s": 14.966,
+          "e": 15.272
+        },
+        {
+          "w": "was",
+          "s": 15.272,
+          "e": 15.501
+        },
+        {
+          "w": "marked",
+          "s": 15.501,
+          "e": 15.96
+        },
+        {
+          "w": "for",
+          "s": 15.96,
+          "e": 16.189
+        },
+        {
+          "w": "large",
+          "s": 16.189,
+          "e": 16.571
+        },
+        {
+          "w": "charges.",
+          "s": 16.571,
+          "e": 17.183
+        }
+      ]
+    },
+    {
+      "text": "Everyone got down, the charges went off, and the range went on.",
+      "start": 17.403,
+      "end": 21.227,
+      "words": [
+        {
+          "w": "Everyone",
+          "s": 17.403,
+          "e": 17.991
+        },
+        {
+          "w": "got",
+          "s": 17.991,
+          "e": 18.212
+        },
+        {
+          "w": "down,",
+          "s": 18.212,
+          "e": 18.579
+        },
+        {
+          "w": "the",
+          "s": 18.579,
+          "e": 18.8
+        },
+        {
+          "w": "charges",
+          "s": 18.8,
+          "e": 19.315
+        },
+        {
+          "w": "went",
+          "s": 19.315,
+          "e": 19.609
+        },
+        {
+          "w": "off,",
+          "s": 19.609,
+          "e": 19.903
+        },
+        {
+          "w": "and",
+          "s": 19.903,
+          "e": 20.123
+        },
+        {
+          "w": "the",
+          "s": 20.123,
+          "e": 20.344
+        },
+        {
+          "w": "range",
+          "s": 20.344,
+          "e": 20.712
+        },
+        {
+          "w": "went",
+          "s": 20.712,
+          "e": 21.006
+        },
+        {
+          "w": "on.",
+          "s": 21.006,
+          "e": 21.227
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 21.43
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.006
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-12/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-12-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-12/ccf-20261202-12.mp4"
 }
