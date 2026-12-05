@@ -1,7 +1,504 @@
 {
   "short_id": "ccf-20261126-14",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-27T01:35:05Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 224 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"c5147d2c895bc00927a7b465c73e751c\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T18:38:37Z",
+  "duration": 32.682,
+  "source_resolution": "1024x576",
+  "timeline": [
+    {
+      "text": "A target missile was screaming in over the Pacific, and this launcher in Alaska fired back.",
+      "start": 0.05,
+      "end": 5.854,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.201
+        },
+        {
+          "w": "target",
+          "s": 0.201,
+          "e": 0.653
+        },
+        {
+          "w": "missile",
+          "s": 0.653,
+          "e": 1.181
+        },
+        {
+          "w": "was",
+          "s": 1.181,
+          "e": 1.407
+        },
+        {
+          "w": "screaming",
+          "s": 1.407,
+          "e": 2.085
+        },
+        {
+          "w": "in",
+          "s": 2.085,
+          "e": 2.236
+        },
+        {
+          "w": "over",
+          "s": 2.236,
+          "e": 2.538
+        },
+        {
+          "w": "the",
+          "s": 2.538,
+          "e": 2.764
+        },
+        {
+          "w": "Pacific,",
+          "s": 2.764,
+          "e": 3.367
+        },
+        {
+          "w": "and",
+          "s": 3.367,
+          "e": 3.593
+        },
+        {
+          "w": "this",
+          "s": 3.593,
+          "e": 3.894
+        },
+        {
+          "w": "launcher",
+          "s": 3.894,
+          "e": 4.497
+        },
+        {
+          "w": "in",
+          "s": 4.497,
+          "e": 4.648
+        },
+        {
+          "w": "Alaska",
+          "s": 4.648,
+          "e": 5.1
+        },
+        {
+          "w": "fired",
+          "s": 5.1,
+          "e": 5.477
+        },
+        {
+          "w": "back.",
+          "s": 5.477,
+          "e": 5.854
+        }
+      ]
+    },
+    {
+      "text": "It started with an Air Force C-17, which dropped a medium-range target missile out over the ocean.",
+      "start": 6.074,
+      "end": 12.7,
+      "words": [
+        {
+          "w": "It",
+          "s": 6.074,
+          "e": 6.234
+        },
+        {
+          "w": "started",
+          "s": 6.234,
+          "e": 6.793
+        },
+        {
+          "w": "with",
+          "s": 6.793,
+          "e": 7.112
+        },
+        {
+          "w": "an",
+          "s": 7.112,
+          "e": 7.272
+        },
+        {
+          "w": "Air",
+          "s": 7.272,
+          "e": 7.511
+        },
+        {
+          "w": "Force",
+          "s": 7.511,
+          "e": 7.91
+        },
+        {
+          "w": "C-17,",
+          "s": 7.91,
+          "e": 8.309
+        },
+        {
+          "w": "which",
+          "s": 8.309,
+          "e": 8.709
+        },
+        {
+          "w": "dropped",
+          "s": 8.709,
+          "e": 9.267
+        },
+        {
+          "w": "a",
+          "s": 9.267,
+          "e": 9.427
+        },
+        {
+          "w": "medium-range",
+          "s": 9.427,
+          "e": 10.385
+        },
+        {
+          "w": "target",
+          "s": 10.385,
+          "e": 10.864
+        },
+        {
+          "w": "missile",
+          "s": 10.864,
+          "e": 11.423
+        },
+        {
+          "w": "out",
+          "s": 11.423,
+          "e": 11.662
+        },
+        {
+          "w": "over",
+          "s": 11.662,
+          "e": 11.981
+        },
+        {
+          "w": "the",
+          "s": 11.981,
+          "e": 12.221
+        },
+        {
+          "w": "ocean.",
+          "s": 12.221,
+          "e": 12.7
+        }
+      ]
+    },
+    {
+      "text": "It fell under parachutes, then its rocket motor lit.",
+      "start": 12.92,
+      "end": 16.014,
+      "words": [
+        {
+          "w": "It",
+          "s": 12.92,
+          "e": 13.061
+        },
+        {
+          "w": "fell",
+          "s": 13.061,
+          "e": 13.342
+        },
+        {
+          "w": "under",
+          "s": 13.342,
+          "e": 13.693
+        },
+        {
+          "w": "parachutes,",
+          "s": 13.693,
+          "e": 14.467
+        },
+        {
+          "w": "then",
+          "s": 14.467,
+          "e": 14.748
+        },
+        {
+          "w": "its",
+          "s": 14.748,
+          "e": 14.959
+        },
+        {
+          "w": "rocket",
+          "s": 14.959,
+          "e": 15.381
+        },
+        {
+          "w": "motor",
+          "s": 15.381,
+          "e": 15.733
+        },
+        {
+          "w": "lit.",
+          "s": 15.733,
+          "e": 16.014
+        }
+      ]
+    },
+    {
+      "text": "In Kodiak, Alaska, a THAAD launcher fired an interceptor into the night.",
+      "start": 16.234,
+      "end": 21.156,
+      "words": [
+        {
+          "w": "In",
+          "s": 16.234,
+          "e": 16.393
+        },
+        {
+          "w": "Kodiak,",
+          "s": 16.393,
+          "e": 16.948
+        },
+        {
+          "w": "Alaska,",
+          "s": 16.948,
+          "e": 17.504
+        },
+        {
+          "w": "a",
+          "s": 17.504,
+          "e": 17.663
+        },
+        {
+          "w": "THAAD",
+          "s": 17.663,
+          "e": 18.06
+        },
+        {
+          "w": "launcher",
+          "s": 18.06,
+          "e": 18.695
+        },
+        {
+          "w": "fired",
+          "s": 18.695,
+          "e": 19.092
+        },
+        {
+          "w": "an",
+          "s": 19.092,
+          "e": 19.251
+        },
+        {
+          "w": "interceptor",
+          "s": 19.251,
+          "e": 20.124
+        },
+        {
+          "w": "into",
+          "s": 20.124,
+          "e": 20.442
+        },
+        {
+          "w": "the",
+          "s": 20.442,
+          "e": 20.68
+        },
+        {
+          "w": "night.",
+          "s": 20.68,
+          "e": 21.156
+        }
+      ]
+    },
+    {
+      "text": "THAAD carries no explosive warhead. It destroys its target by slamming straight into it.",
+      "start": 21.376,
+      "end": 27.002,
+      "words": [
+        {
+          "w": "THAAD",
+          "s": 21.376,
+          "e": 21.751
+        },
+        {
+          "w": "carries",
+          "s": 21.751,
+          "e": 22.276
+        },
+        {
+          "w": "no",
+          "s": 22.276,
+          "e": 22.426
+        },
+        {
+          "w": "explosive",
+          "s": 22.426,
+          "e": 23.102
+        },
+        {
+          "w": "warhead.",
+          "s": 23.102,
+          "e": 23.702
+        },
+        {
+          "w": "It",
+          "s": 23.702,
+          "e": 23.852
+        },
+        {
+          "w": "destroys",
+          "s": 23.852,
+          "e": 24.452
+        },
+        {
+          "w": "its",
+          "s": 24.452,
+          "e": 24.677
+        },
+        {
+          "w": "target",
+          "s": 24.677,
+          "e": 25.127
+        },
+        {
+          "w": "by",
+          "s": 25.127,
+          "e": 25.277
+        },
+        {
+          "w": "slamming",
+          "s": 25.277,
+          "e": 25.877
+        },
+        {
+          "w": "straight",
+          "s": 25.877,
+          "e": 26.477
+        },
+        {
+          "w": "into",
+          "s": 26.477,
+          "e": 26.777
+        },
+        {
+          "w": "it.",
+          "s": 26.777,
+          "e": 27.002
+        }
+      ]
+    },
+    {
+      "text": "THAAD detected, tracked and intercepted the target in a successful missile defense test.",
+      "start": 27.222,
+      "end": 32.482,
+      "words": [
+        {
+          "w": "THAAD",
+          "s": 27.222,
+          "e": 27.564
+        },
+        {
+          "w": "detected,",
+          "s": 27.564,
+          "e": 28.179
+        },
+        {
+          "w": "tracked",
+          "s": 28.179,
+          "e": 28.657
+        },
+        {
+          "w": "and",
+          "s": 28.657,
+          "e": 28.862
+        },
+        {
+          "w": "intercepted",
+          "s": 28.862,
+          "e": 29.613
+        },
+        {
+          "w": "the",
+          "s": 29.613,
+          "e": 29.818
+        },
+        {
+          "w": "target",
+          "s": 29.818,
+          "e": 30.228
+        },
+        {
+          "w": "in",
+          "s": 30.228,
+          "e": 30.364
+        },
+        {
+          "w": "a",
+          "s": 30.364,
+          "e": 30.501
+        },
+        {
+          "w": "successful",
+          "s": 30.501,
+          "e": 31.184
+        },
+        {
+          "w": "missile",
+          "s": 31.184,
+          "e": 31.662
+        },
+        {
+          "w": "defense",
+          "s": 31.662,
+          "e": 32.14
+        },
+        {
+          "w": "test.",
+          "s": 32.14,
+          "e": 32.482
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 32.7
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.018
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261126-14/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261126-14-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261126-14/ccf-20261126-14.mp4"
 }

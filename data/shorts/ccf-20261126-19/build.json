@@ -1,7 +1,494 @@
 {
   "short_id": "ccf-20261126-19",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-27T05:28:54Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 189 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"1ab2732a21cad3800805252e4e66dc3b\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T18:33:12Z",
+  "duration": 27.106,
+  "source_resolution": "1024x576",
+  "timeline": [
+    {
+      "text": "Marines blew this door off its frame with a charge built around water.",
+      "start": 0.05,
+      "end": 4.473,
+      "words": [
+        {
+          "w": "Marines",
+          "s": 0.05,
+          "e": 0.575
+        },
+        {
+          "w": "blew",
+          "s": 0.575,
+          "e": 0.875
+        },
+        {
+          "w": "this",
+          "s": 0.875,
+          "e": 1.174
+        },
+        {
+          "w": "door",
+          "s": 1.174,
+          "e": 1.474
+        },
+        {
+          "w": "off",
+          "s": 1.474,
+          "e": 1.699
+        },
+        {
+          "w": "its",
+          "s": 1.699,
+          "e": 1.924
+        },
+        {
+          "w": "frame",
+          "s": 1.924,
+          "e": 2.299
+        },
+        {
+          "w": "with",
+          "s": 2.299,
+          "e": 2.599
+        },
+        {
+          "w": "a",
+          "s": 2.599,
+          "e": 2.749
+        },
+        {
+          "w": "charge",
+          "s": 2.749,
+          "e": 3.198
+        },
+        {
+          "w": "built",
+          "s": 3.198,
+          "e": 3.573
+        },
+        {
+          "w": "around",
+          "s": 3.573,
+          "e": 4.023
+        },
+        {
+          "w": "water.",
+          "s": 4.023,
+          "e": 4.473
+        }
+      ]
+    },
+    {
+      "text": "This was the Methods of Entry School at Marine Corps Base Quantico, Virginia.",
+      "start": 4.693,
+      "end": 9.723,
+      "words": [
+        {
+          "w": "This",
+          "s": 4.693,
+          "e": 5.002
+        },
+        {
+          "w": "was",
+          "s": 5.002,
+          "e": 5.234
+        },
+        {
+          "w": "the",
+          "s": 5.234,
+          "e": 5.467
+        },
+        {
+          "w": "Methods",
+          "s": 5.467,
+          "e": 6.008
+        },
+        {
+          "w": "of",
+          "s": 6.008,
+          "e": 6.163
+        },
+        {
+          "w": "Entry",
+          "s": 6.163,
+          "e": 6.55
+        },
+        {
+          "w": "School",
+          "s": 6.55,
+          "e": 7.014
+        },
+        {
+          "w": "at",
+          "s": 7.014,
+          "e": 7.169
+        },
+        {
+          "w": "Marine",
+          "s": 7.169,
+          "e": 7.633
+        },
+        {
+          "w": "Corps",
+          "s": 7.633,
+          "e": 8.02
+        },
+        {
+          "w": "Base",
+          "s": 8.02,
+          "e": 8.33
+        },
+        {
+          "w": "Quantico,",
+          "s": 8.33,
+          "e": 9.026
+        },
+        {
+          "w": "Virginia.",
+          "s": 9.026,
+          "e": 9.723
+        }
+      ]
+    },
+    {
+      "text": "They set the charge on a pole against the door and stacked up behind a shield.",
+      "start": 9.943,
+      "end": 14.514,
+      "words": [
+        {
+          "w": "They",
+          "s": 9.943,
+          "e": 10.224
+        },
+        {
+          "w": "set",
+          "s": 10.224,
+          "e": 10.435
+        },
+        {
+          "w": "the",
+          "s": 10.435,
+          "e": 10.646
+        },
+        {
+          "w": "charge",
+          "s": 10.646,
+          "e": 11.068
+        },
+        {
+          "w": "on",
+          "s": 11.068,
+          "e": 11.209
+        },
+        {
+          "w": "a",
+          "s": 11.209,
+          "e": 11.349
+        },
+        {
+          "w": "pole",
+          "s": 11.349,
+          "e": 11.631
+        },
+        {
+          "w": "against",
+          "s": 11.631,
+          "e": 12.123
+        },
+        {
+          "w": "the",
+          "s": 12.123,
+          "e": 12.334
+        },
+        {
+          "w": "door",
+          "s": 12.334,
+          "e": 12.615
+        },
+        {
+          "w": "and",
+          "s": 12.615,
+          "e": 12.826
+        },
+        {
+          "w": "stacked",
+          "s": 12.826,
+          "e": 13.319
+        },
+        {
+          "w": "up",
+          "s": 13.319,
+          "e": 13.459
+        },
+        {
+          "w": "behind",
+          "s": 13.459,
+          "e": 13.881
+        },
+        {
+          "w": "a",
+          "s": 13.881,
+          "e": 14.022
+        },
+        {
+          "w": "shield.",
+          "s": 14.022,
+          "e": 14.514
+        }
+      ]
+    },
+    {
+      "text": "Water does not compress, so the blast pushes across the whole door at once.",
+      "start": 14.734,
+      "end": 19.439,
+      "words": [
+        {
+          "w": "Water",
+          "s": 14.734,
+          "e": 15.114
+        },
+        {
+          "w": "does",
+          "s": 15.114,
+          "e": 15.417
+        },
+        {
+          "w": "not",
+          "s": 15.417,
+          "e": 15.645
+        },
+        {
+          "w": "compress,",
+          "s": 15.645,
+          "e": 16.328
+        },
+        {
+          "w": "so",
+          "s": 16.328,
+          "e": 16.48
+        },
+        {
+          "w": "the",
+          "s": 16.48,
+          "e": 16.707
+        },
+        {
+          "w": "blast",
+          "s": 16.707,
+          "e": 17.087
+        },
+        {
+          "w": "pushes",
+          "s": 17.087,
+          "e": 17.542
+        },
+        {
+          "w": "across",
+          "s": 17.542,
+          "e": 17.997
+        },
+        {
+          "w": "the",
+          "s": 17.997,
+          "e": 18.225
+        },
+        {
+          "w": "whole",
+          "s": 18.225,
+          "e": 18.604
+        },
+        {
+          "w": "door",
+          "s": 18.604,
+          "e": 18.908
+        },
+        {
+          "w": "at",
+          "s": 18.908,
+          "e": 19.06
+        },
+        {
+          "w": "once.",
+          "s": 19.06,
+          "e": 19.439
+        }
+      ]
+    },
+    {
+      "text": "Then the stack moved through the smoke and into the building.",
+      "start": 19.659,
+      "end": 22.807,
+      "words": [
+        {
+          "w": "Then",
+          "s": 19.659,
+          "e": 19.906
+        },
+        {
+          "w": "the",
+          "s": 19.906,
+          "e": 20.091
+        },
+        {
+          "w": "stack",
+          "s": 20.091,
+          "e": 20.4
+        },
+        {
+          "w": "moved",
+          "s": 20.4,
+          "e": 20.708
+        },
+        {
+          "w": "through",
+          "s": 20.708,
+          "e": 21.14
+        },
+        {
+          "w": "the",
+          "s": 21.14,
+          "e": 21.326
+        },
+        {
+          "w": "smoke",
+          "s": 21.326,
+          "e": 21.634
+        },
+        {
+          "w": "and",
+          "s": 21.634,
+          "e": 21.819
+        },
+        {
+          "w": "into",
+          "s": 21.819,
+          "e": 22.066
+        },
+        {
+          "w": "the",
+          "s": 22.066,
+          "e": 22.251
+        },
+        {
+          "w": "building.",
+          "s": 22.251,
+          "e": 22.807
+        }
+      ]
+    },
+    {
+      "text": "The water charges blew the doors open, and the Marines went in.",
+      "start": 23.027,
+      "end": 26.906,
+      "words": [
+        {
+          "w": "The",
+          "s": 23.027,
+          "e": 23.251
+        },
+        {
+          "w": "water",
+          "s": 23.251,
+          "e": 23.624
+        },
+        {
+          "w": "charges",
+          "s": 23.624,
+          "e": 24.146
+        },
+        {
+          "w": "blew",
+          "s": 24.146,
+          "e": 24.444
+        },
+        {
+          "w": "the",
+          "s": 24.444,
+          "e": 24.668
+        },
+        {
+          "w": "doors",
+          "s": 24.668,
+          "e": 25.041
+        },
+        {
+          "w": "open,",
+          "s": 25.041,
+          "e": 25.414
+        },
+        {
+          "w": "and",
+          "s": 25.414,
+          "e": 25.638
+        },
+        {
+          "w": "the",
+          "s": 25.638,
+          "e": 25.862
+        },
+        {
+          "w": "Marines",
+          "s": 25.862,
+          "e": 26.384
+        },
+        {
+          "w": "went",
+          "s": 26.384,
+          "e": 26.682
+        },
+        {
+          "w": "in.",
+          "s": 26.682,
+          "e": 26.906
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 27.13
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.027
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261126-19/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261126-19-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261126-19/ccf-20261126-19.mp4"
 }

@@ -1,7 +1,673 @@
 {
   "short_id": "ccf-20261126-09",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-27T01:05:11Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 272 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"28370f01d3459364c73ec79d8a35e145\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T18:44:36Z",
+  "duration": 38.946,
+  "source_resolution": "1024x576",
+  "timeline": [
+    {
+      "text": "Explosives were strapped to this target boat. A laser on a Navy ship set them off.",
+      "start": 0.05,
+      "end": 5.174,
+      "words": [
+        {
+          "w": "Explosives",
+          "s": 0.05,
+          "e": 0.793
+        },
+        {
+          "w": "were",
+          "s": 0.793,
+          "e": 1.09
+        },
+        {
+          "w": "strapped",
+          "s": 1.09,
+          "e": 1.684
+        },
+        {
+          "w": "to",
+          "s": 1.684,
+          "e": 1.832
+        },
+        {
+          "w": "this",
+          "s": 1.832,
+          "e": 2.129
+        },
+        {
+          "w": "target",
+          "s": 2.129,
+          "e": 2.575
+        },
+        {
+          "w": "boat.",
+          "s": 2.575,
+          "e": 2.946
+        },
+        {
+          "w": "A",
+          "s": 2.946,
+          "e": 3.095
+        },
+        {
+          "w": "laser",
+          "s": 3.095,
+          "e": 3.466
+        },
+        {
+          "w": "on",
+          "s": 3.466,
+          "e": 3.615
+        },
+        {
+          "w": "a",
+          "s": 3.615,
+          "e": 3.763
+        },
+        {
+          "w": "Navy",
+          "s": 3.763,
+          "e": 4.06
+        },
+        {
+          "w": "ship",
+          "s": 4.06,
+          "e": 4.357
+        },
+        {
+          "w": "set",
+          "s": 4.357,
+          "e": 4.58
+        },
+        {
+          "w": "them",
+          "s": 4.58,
+          "e": 4.877
+        },
+        {
+          "w": "off.",
+          "s": 4.877,
+          "e": 5.174
+        }
+      ]
+    },
+    {
+      "text": "In 2014, USS Ponce took the Navy's first working laser weapon into the Persian Gulf.",
+      "start": 5.394,
+      "end": 11.822,
+      "words": [
+        {
+          "w": "In",
+          "s": 5.394,
+          "e": 5.578
+        },
+        {
+          "w": "2014,",
+          "s": 5.578,
+          "e": 6.037
+        },
+        {
+          "w": "USS",
+          "s": 6.037,
+          "e": 6.312
+        },
+        {
+          "w": "Ponce",
+          "s": 6.312,
+          "e": 6.771
+        },
+        {
+          "w": "took",
+          "s": 6.771,
+          "e": 7.139
+        },
+        {
+          "w": "the",
+          "s": 7.139,
+          "e": 7.414
+        },
+        {
+          "w": "Navy's",
+          "s": 7.414,
+          "e": 7.965
+        },
+        {
+          "w": "first",
+          "s": 7.965,
+          "e": 8.424
+        },
+        {
+          "w": "working",
+          "s": 8.424,
+          "e": 9.067
+        },
+        {
+          "w": "laser",
+          "s": 9.067,
+          "e": 9.526
+        },
+        {
+          "w": "weapon",
+          "s": 9.526,
+          "e": 10.077
+        },
+        {
+          "w": "into",
+          "s": 10.077,
+          "e": 10.445
+        },
+        {
+          "w": "the",
+          "s": 10.445,
+          "e": 10.72
+        },
+        {
+          "w": "Persian",
+          "s": 10.72,
+          "e": 11.363
+        },
+        {
+          "w": "Gulf.",
+          "s": 11.363,
+          "e": 11.822
+        }
+      ]
+    },
+    {
+      "text": "For three months, sailors aimed it at small boats racing toward the ship.",
+      "start": 12.042,
+      "end": 16.515,
+      "words": [
+        {
+          "w": "For",
+          "s": 12.042,
+          "e": 12.262
+        },
+        {
+          "w": "three",
+          "s": 12.262,
+          "e": 12.629
+        },
+        {
+          "w": "months,",
+          "s": 12.629,
+          "e": 13.142
+        },
+        {
+          "w": "sailors",
+          "s": 13.142,
+          "e": 13.655
+        },
+        {
+          "w": "aimed",
+          "s": 13.655,
+          "e": 14.022
+        },
+        {
+          "w": "it",
+          "s": 14.022,
+          "e": 14.169
+        },
+        {
+          "w": "at",
+          "s": 14.169,
+          "e": 14.315
+        },
+        {
+          "w": "small",
+          "s": 14.315,
+          "e": 14.682
+        },
+        {
+          "w": "boats",
+          "s": 14.682,
+          "e": 15.049
+        },
+        {
+          "w": "racing",
+          "s": 15.049,
+          "e": 15.489
+        },
+        {
+          "w": "toward",
+          "s": 15.489,
+          "e": 15.929
+        },
+        {
+          "w": "the",
+          "s": 15.929,
+          "e": 16.149
+        },
+        {
+          "w": "ship.",
+          "s": 16.149,
+          "e": 16.515
+        }
+      ]
+    },
+    {
+      "text": "There is no shell. The beam heats one spot until it burns through.",
+      "start": 16.735,
+      "end": 20.701,
+      "words": [
+        {
+          "w": "There",
+          "s": 16.735,
+          "e": 17.103
+        },
+        {
+          "w": "is",
+          "s": 17.103,
+          "e": 17.25
+        },
+        {
+          "w": "no",
+          "s": 17.25,
+          "e": 17.396
+        },
+        {
+          "w": "shell.",
+          "s": 17.396,
+          "e": 17.837
+        },
+        {
+          "w": "The",
+          "s": 17.837,
+          "e": 18.057
+        },
+        {
+          "w": "beam",
+          "s": 18.057,
+          "e": 18.351
+        },
+        {
+          "w": "heats",
+          "s": 18.351,
+          "e": 18.718
+        },
+        {
+          "w": "one",
+          "s": 18.718,
+          "e": 18.939
+        },
+        {
+          "w": "spot",
+          "s": 18.939,
+          "e": 19.232
+        },
+        {
+          "w": "until",
+          "s": 19.232,
+          "e": 19.599
+        },
+        {
+          "w": "it",
+          "s": 19.599,
+          "e": 19.746
+        },
+        {
+          "w": "burns",
+          "s": 19.746,
+          "e": 20.114
+        },
+        {
+          "w": "through.",
+          "s": 20.114,
+          "e": 20.701
+        }
+      ]
+    },
+    {
+      "text": "The operators steered it with a controller built like a video game.",
+      "start": 20.921,
+      "end": 24.627,
+      "words": [
+        {
+          "w": "The",
+          "s": 20.921,
+          "e": 21.113
+        },
+        {
+          "w": "operators",
+          "s": 21.113,
+          "e": 21.688
+        },
+        {
+          "w": "steered",
+          "s": 21.688,
+          "e": 22.135
+        },
+        {
+          "w": "it",
+          "s": 22.135,
+          "e": 22.263
+        },
+        {
+          "w": "with",
+          "s": 22.263,
+          "e": 22.519
+        },
+        {
+          "w": "a",
+          "s": 22.519,
+          "e": 22.646
+        },
+        {
+          "w": "controller",
+          "s": 22.646,
+          "e": 23.285
+        },
+        {
+          "w": "built",
+          "s": 23.285,
+          "e": 23.605
+        },
+        {
+          "w": "like",
+          "s": 23.605,
+          "e": 23.861
+        },
+        {
+          "w": "a",
+          "s": 23.861,
+          "e": 23.988
+        },
+        {
+          "w": "video",
+          "s": 23.988,
+          "e": 24.308
+        },
+        {
+          "w": "game.",
+          "s": 24.308,
+          "e": 24.627
+        }
+      ]
+    },
+    {
+      "text": "Each shot cost less than a dollar. A missile for the same job can cost millions.",
+      "start": 24.847,
+      "end": 29.886,
+      "words": [
+        {
+          "w": "Each",
+          "s": 24.847,
+          "e": 25.148
+        },
+        {
+          "w": "shot",
+          "s": 25.148,
+          "e": 25.449
+        },
+        {
+          "w": "cost",
+          "s": 25.449,
+          "e": 25.75
+        },
+        {
+          "w": "less",
+          "s": 25.75,
+          "e": 26.051
+        },
+        {
+          "w": "than",
+          "s": 26.051,
+          "e": 26.352
+        },
+        {
+          "w": "a",
+          "s": 26.352,
+          "e": 26.502
+        },
+        {
+          "w": "dollar.",
+          "s": 26.502,
+          "e": 27.028
+        },
+        {
+          "w": "A",
+          "s": 27.028,
+          "e": 27.179
+        },
+        {
+          "w": "missile",
+          "s": 27.179,
+          "e": 27.705
+        },
+        {
+          "w": "for",
+          "s": 27.705,
+          "e": 27.931
+        },
+        {
+          "w": "the",
+          "s": 27.931,
+          "e": 28.157
+        },
+        {
+          "w": "same",
+          "s": 28.157,
+          "e": 28.457
+        },
+        {
+          "w": "job",
+          "s": 28.457,
+          "e": 28.683
+        },
+        {
+          "w": "can",
+          "s": 28.683,
+          "e": 28.909
+        },
+        {
+          "w": "cost",
+          "s": 28.909,
+          "e": 29.21
+        },
+        {
+          "w": "millions.",
+          "s": 29.21,
+          "e": 29.886
+        }
+      ]
+    },
+    {
+      "text": "Then they turned it on a Scan Eagle drone flying overhead.",
+      "start": 30.106,
+      "end": 33.438,
+      "words": [
+        {
+          "w": "Then",
+          "s": 30.106,
+          "e": 30.378
+        },
+        {
+          "w": "they",
+          "s": 30.378,
+          "e": 30.65
+        },
+        {
+          "w": "turned",
+          "s": 30.65,
+          "e": 31.058
+        },
+        {
+          "w": "it",
+          "s": 31.058,
+          "e": 31.194
+        },
+        {
+          "w": "on",
+          "s": 31.194,
+          "e": 31.33
+        },
+        {
+          "w": "a",
+          "s": 31.33,
+          "e": 31.466
+        },
+        {
+          "w": "Scan",
+          "s": 31.466,
+          "e": 31.738
+        },
+        {
+          "w": "Eagle",
+          "s": 31.738,
+          "e": 32.078
+        },
+        {
+          "w": "drone",
+          "s": 32.078,
+          "e": 32.418
+        },
+        {
+          "w": "flying",
+          "s": 32.418,
+          "e": 32.826
+        },
+        {
+          "w": "overhead.",
+          "s": 32.826,
+          "e": 33.438
+        }
+      ]
+    },
+    {
+      "text": "The laser shot the drone out of the sky, and sailors said the weapon worked flawlessly.",
+      "start": 33.658,
+      "end": 38.746,
+      "words": [
+        {
+          "w": "The",
+          "s": 33.658,
+          "e": 33.87
+        },
+        {
+          "w": "laser",
+          "s": 33.87,
+          "e": 34.223
+        },
+        {
+          "w": "shot",
+          "s": 34.223,
+          "e": 34.506
+        },
+        {
+          "w": "the",
+          "s": 34.506,
+          "e": 34.718
+        },
+        {
+          "w": "drone",
+          "s": 34.718,
+          "e": 35.071
+        },
+        {
+          "w": "out",
+          "s": 35.071,
+          "e": 35.283
+        },
+        {
+          "w": "of",
+          "s": 35.283,
+          "e": 35.424
+        },
+        {
+          "w": "the",
+          "s": 35.424,
+          "e": 35.636
+        },
+        {
+          "w": "sky,",
+          "s": 35.636,
+          "e": 35.919
+        },
+        {
+          "w": "and",
+          "s": 35.919,
+          "e": 36.131
+        },
+        {
+          "w": "sailors",
+          "s": 36.131,
+          "e": 36.626
+        },
+        {
+          "w": "said",
+          "s": 36.626,
+          "e": 36.909
+        },
+        {
+          "w": "the",
+          "s": 36.909,
+          "e": 37.121
+        },
+        {
+          "w": "weapon",
+          "s": 37.121,
+          "e": 37.545
+        },
+        {
+          "w": "worked",
+          "s": 37.545,
+          "e": 37.969
+        },
+        {
+          "w": "flawlessly.",
+          "s": 37.969,
+          "e": 38.746
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 38.97
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.02
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.4
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261126-09/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261126-09-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261126-09/ccf-20261126-09.mp4"
 }

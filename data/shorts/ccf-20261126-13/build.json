@@ -1,7 +1,534 @@
 {
   "short_id": "ccf-20261126-13",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-27T01:17:20Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 208 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"b874fb188ad2c929c31ceec702b8a006\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T18:39:58Z",
+  "duration": 31.022,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This F-16 is racing down the runway to snag a steel cable with its tailhook.",
+      "start": 0.05,
+      "end": 5.345,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.386
+        },
+        {
+          "w": "F-16",
+          "s": 0.386,
+          "e": 0.722
+        },
+        {
+          "w": "is",
+          "s": 0.722,
+          "e": 0.89
+        },
+        {
+          "w": "racing",
+          "s": 0.89,
+          "e": 1.395
+        },
+        {
+          "w": "down",
+          "s": 1.395,
+          "e": 1.731
+        },
+        {
+          "w": "the",
+          "s": 1.731,
+          "e": 1.983
+        },
+        {
+          "w": "runway",
+          "s": 1.983,
+          "e": 2.487
+        },
+        {
+          "w": "to",
+          "s": 2.487,
+          "e": 2.656
+        },
+        {
+          "w": "snag",
+          "s": 2.656,
+          "e": 2.992
+        },
+        {
+          "w": "a",
+          "s": 2.992,
+          "e": 3.16
+        },
+        {
+          "w": "steel",
+          "s": 3.16,
+          "e": 3.58
+        },
+        {
+          "w": "cable",
+          "s": 3.58,
+          "e": 4.0
+        },
+        {
+          "w": "with",
+          "s": 4.0,
+          "e": 4.336
+        },
+        {
+          "w": "its",
+          "s": 4.336,
+          "e": 4.589
+        },
+        {
+          "w": "tailhook.",
+          "s": 4.589,
+          "e": 5.345
+        }
+      ]
+    },
+    {
+      "text": "In an emergency landing, a cable like this is what slows the jet down.",
+      "start": 5.565,
+      "end": 10.222,
+      "words": [
+        {
+          "w": "In",
+          "s": 5.565,
+          "e": 5.726
+        },
+        {
+          "w": "an",
+          "s": 5.726,
+          "e": 5.886
+        },
+        {
+          "w": "emergency",
+          "s": 5.886,
+          "e": 6.609
+        },
+        {
+          "w": "landing,",
+          "s": 6.609,
+          "e": 7.251
+        },
+        {
+          "w": "a",
+          "s": 7.251,
+          "e": 7.412
+        },
+        {
+          "w": "cable",
+          "s": 7.412,
+          "e": 7.813
+        },
+        {
+          "w": "like",
+          "s": 7.813,
+          "e": 8.135
+        },
+        {
+          "w": "this",
+          "s": 8.135,
+          "e": 8.456
+        },
+        {
+          "w": "is",
+          "s": 8.456,
+          "e": 8.616
+        },
+        {
+          "w": "what",
+          "s": 8.616,
+          "e": 8.937
+        },
+        {
+          "w": "slows",
+          "s": 8.937,
+          "e": 9.339
+        },
+        {
+          "w": "the",
+          "s": 9.339,
+          "e": 9.58
+        },
+        {
+          "w": "jet",
+          "s": 9.58,
+          "e": 9.821
+        },
+        {
+          "w": "down.",
+          "s": 9.821,
+          "e": 10.222
+        }
+      ]
+    },
+    {
+      "text": "The cable runs to big brake drums beside the runway, which pay it out and soak up the jet's speed.",
+      "start": 10.442,
+      "end": 16.491,
+      "words": [
+        {
+          "w": "The",
+          "s": 10.442,
+          "e": 10.672
+        },
+        {
+          "w": "cable",
+          "s": 10.672,
+          "e": 11.055
+        },
+        {
+          "w": "runs",
+          "s": 11.055,
+          "e": 11.361
+        },
+        {
+          "w": "to",
+          "s": 11.361,
+          "e": 11.514
+        },
+        {
+          "w": "big",
+          "s": 11.514,
+          "e": 11.744
+        },
+        {
+          "w": "brake",
+          "s": 11.744,
+          "e": 12.127
+        },
+        {
+          "w": "drums",
+          "s": 12.127,
+          "e": 12.509
+        },
+        {
+          "w": "beside",
+          "s": 12.509,
+          "e": 12.969
+        },
+        {
+          "w": "the",
+          "s": 12.969,
+          "e": 13.198
+        },
+        {
+          "w": "runway,",
+          "s": 13.198,
+          "e": 13.734
+        },
+        {
+          "w": "which",
+          "s": 13.734,
+          "e": 14.117
+        },
+        {
+          "w": "pay",
+          "s": 14.117,
+          "e": 14.347
+        },
+        {
+          "w": "it",
+          "s": 14.347,
+          "e": 14.5
+        },
+        {
+          "w": "out",
+          "s": 14.5,
+          "e": 14.73
+        },
+        {
+          "w": "and",
+          "s": 14.73,
+          "e": 14.959
+        },
+        {
+          "w": "soak",
+          "s": 14.959,
+          "e": 15.266
+        },
+        {
+          "w": "up",
+          "s": 15.266,
+          "e": 15.419
+        },
+        {
+          "w": "the",
+          "s": 15.419,
+          "e": 15.648
+        },
+        {
+          "w": "jet's",
+          "s": 15.648,
+          "e": 16.031
+        },
+        {
+          "w": "speed.",
+          "s": 16.031,
+          "e": 16.491
+        }
+      ]
+    },
+    {
+      "text": "It was the first successful test since the inner runways reopened in October.",
+      "start": 16.711,
+      "end": 21.508,
+      "words": [
+        {
+          "w": "It",
+          "s": 16.711,
+          "e": 16.858
+        },
+        {
+          "w": "was",
+          "s": 16.858,
+          "e": 17.08
+        },
+        {
+          "w": "the",
+          "s": 17.08,
+          "e": 17.301
+        },
+        {
+          "w": "first",
+          "s": 17.301,
+          "e": 17.67
+        },
+        {
+          "w": "successful",
+          "s": 17.67,
+          "e": 18.408
+        },
+        {
+          "w": "test",
+          "s": 18.408,
+          "e": 18.703
+        },
+        {
+          "w": "since",
+          "s": 18.703,
+          "e": 19.072
+        },
+        {
+          "w": "the",
+          "s": 19.072,
+          "e": 19.294
+        },
+        {
+          "w": "inner",
+          "s": 19.294,
+          "e": 19.663
+        },
+        {
+          "w": "runways",
+          "s": 19.663,
+          "e": 20.179
+        },
+        {
+          "w": "reopened",
+          "s": 20.179,
+          "e": 20.77
+        },
+        {
+          "w": "in",
+          "s": 20.77,
+          "e": 20.917
+        },
+        {
+          "w": "October.",
+          "s": 20.917,
+          "e": 21.508
+        }
+      ]
+    },
+    {
+      "text": "Then crews hauled the cable back into place for the next jet.",
+      "start": 21.728,
+      "end": 25.075,
+      "words": [
+        {
+          "w": "Then",
+          "s": 21.728,
+          "e": 21.996
+        },
+        {
+          "w": "crews",
+          "s": 21.996,
+          "e": 22.33
+        },
+        {
+          "w": "hauled",
+          "s": 22.33,
+          "e": 22.732
+        },
+        {
+          "w": "the",
+          "s": 22.732,
+          "e": 22.933
+        },
+        {
+          "w": "cable",
+          "s": 22.933,
+          "e": 23.267
+        },
+        {
+          "w": "back",
+          "s": 23.267,
+          "e": 23.535
+        },
+        {
+          "w": "into",
+          "s": 23.535,
+          "e": 23.803
+        },
+        {
+          "w": "place",
+          "s": 23.803,
+          "e": 24.138
+        },
+        {
+          "w": "for",
+          "s": 24.138,
+          "e": 24.339
+        },
+        {
+          "w": "the",
+          "s": 24.339,
+          "e": 24.539
+        },
+        {
+          "w": "next",
+          "s": 24.539,
+          "e": 24.807
+        },
+        {
+          "w": "jet.",
+          "s": 24.807,
+          "e": 25.075
+        }
+      ]
+    },
+    {
+      "text": "The F-16s hooked the cable, and the barrier passed its first successful certification.",
+      "start": 25.295,
+      "end": 30.822,
+      "words": [
+        {
+          "w": "The",
+          "s": 25.295,
+          "e": 25.519
+        },
+        {
+          "w": "F-16s",
+          "s": 25.519,
+          "e": 25.892
+        },
+        {
+          "w": "hooked",
+          "s": 25.892,
+          "e": 26.341
+        },
+        {
+          "w": "the",
+          "s": 26.341,
+          "e": 26.565
+        },
+        {
+          "w": "cable,",
+          "s": 26.565,
+          "e": 27.013
+        },
+        {
+          "w": "and",
+          "s": 27.013,
+          "e": 27.237
+        },
+        {
+          "w": "the",
+          "s": 27.237,
+          "e": 27.461
+        },
+        {
+          "w": "barrier",
+          "s": 27.461,
+          "e": 27.984
+        },
+        {
+          "w": "passed",
+          "s": 27.984,
+          "e": 28.432
+        },
+        {
+          "w": "its",
+          "s": 28.432,
+          "e": 28.656
+        },
+        {
+          "w": "first",
+          "s": 28.656,
+          "e": 29.029
+        },
+        {
+          "w": "successful",
+          "s": 29.029,
+          "e": 29.776
+        },
+        {
+          "w": "certification.",
+          "s": 29.776,
+          "e": 30.822
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 31.03
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.011
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.5
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261126-13/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261126-13-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261126-13/ccf-20261126-13.mp4"
 }

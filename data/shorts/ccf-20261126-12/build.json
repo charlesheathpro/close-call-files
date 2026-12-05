@@ -1,7 +1,756 @@
 {
   "short_id": "ccf-20261126-12",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-27T01:17:19Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 294 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"44670ccd454326c0e1ab8254f3e488bb\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T18:41:12Z",
+  "duration": 45.745,
+  "source_resolution": "1024x576",
+  "timeline": [
+    {
+      "text": "This spy plane is touching down, and a car is racing down the runway right behind it.",
+      "start": 0.05,
+      "end": 5.481,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.36
+        },
+        {
+          "w": "spy",
+          "s": 0.36,
+          "e": 0.593
+        },
+        {
+          "w": "plane",
+          "s": 0.593,
+          "e": 0.981
+        },
+        {
+          "w": "is",
+          "s": 0.981,
+          "e": 1.136
+        },
+        {
+          "w": "touching",
+          "s": 1.136,
+          "e": 1.757
+        },
+        {
+          "w": "down,",
+          "s": 1.757,
+          "e": 2.145
+        },
+        {
+          "w": "and",
+          "s": 2.145,
+          "e": 2.378
+        },
+        {
+          "w": "a",
+          "s": 2.378,
+          "e": 2.533
+        },
+        {
+          "w": "car",
+          "s": 2.533,
+          "e": 2.766
+        },
+        {
+          "w": "is",
+          "s": 2.766,
+          "e": 2.921
+        },
+        {
+          "w": "racing",
+          "s": 2.921,
+          "e": 3.386
+        },
+        {
+          "w": "down",
+          "s": 3.386,
+          "e": 3.697
+        },
+        {
+          "w": "the",
+          "s": 3.697,
+          "e": 3.929
+        },
+        {
+          "w": "runway",
+          "s": 3.929,
+          "e": 4.395
+        },
+        {
+          "w": "right",
+          "s": 4.395,
+          "e": 4.783
+        },
+        {
+          "w": "behind",
+          "s": 4.783,
+          "e": 5.248
+        },
+        {
+          "w": "it.",
+          "s": 5.248,
+          "e": 5.481
+        }
+      ]
+    },
+    {
+      "text": "The U-2 Dragon Lady flies so high its pilot wears a pressure suit, and that suit limits how far the pilot can move and see.",
+      "start": 5.701,
+      "end": 13.933,
+      "words": [
+        {
+          "w": "The",
+          "s": 5.701,
+          "e": 5.948
+        },
+        {
+          "w": "U-2",
+          "s": 5.948,
+          "e": 6.195
+        },
+        {
+          "w": "Dragon",
+          "s": 6.195,
+          "e": 6.689
+        },
+        {
+          "w": "Lady",
+          "s": 6.689,
+          "e": 7.018
+        },
+        {
+          "w": "flies",
+          "s": 7.018,
+          "e": 7.43
+        },
+        {
+          "w": "so",
+          "s": 7.43,
+          "e": 7.594
+        },
+        {
+          "w": "high",
+          "s": 7.594,
+          "e": 7.924
+        },
+        {
+          "w": "its",
+          "s": 7.924,
+          "e": 8.171
+        },
+        {
+          "w": "pilot",
+          "s": 8.171,
+          "e": 8.582
+        },
+        {
+          "w": "wears",
+          "s": 8.582,
+          "e": 8.994
+        },
+        {
+          "w": "a",
+          "s": 8.994,
+          "e": 9.159
+        },
+        {
+          "w": "pressure",
+          "s": 9.159,
+          "e": 9.817
+        },
+        {
+          "w": "suit,",
+          "s": 9.817,
+          "e": 10.229
+        },
+        {
+          "w": "and",
+          "s": 10.229,
+          "e": 10.476
+        },
+        {
+          "w": "that",
+          "s": 10.476,
+          "e": 10.805
+        },
+        {
+          "w": "suit",
+          "s": 10.805,
+          "e": 11.134
+        },
+        {
+          "w": "limits",
+          "s": 11.134,
+          "e": 11.628
+        },
+        {
+          "w": "how",
+          "s": 11.628,
+          "e": 11.875
+        },
+        {
+          "w": "far",
+          "s": 11.875,
+          "e": 12.122
+        },
+        {
+          "w": "the",
+          "s": 12.122,
+          "e": 12.369
+        },
+        {
+          "w": "pilot",
+          "s": 12.369,
+          "e": 12.781
+        },
+        {
+          "w": "can",
+          "s": 12.781,
+          "e": 13.028
+        },
+        {
+          "w": "move",
+          "s": 13.028,
+          "e": 13.357
+        },
+        {
+          "w": "and",
+          "s": 13.357,
+          "e": 13.604
+        },
+        {
+          "w": "see.",
+          "s": 13.604,
+          "e": 13.933
+        }
+      ]
+    },
+    {
+      "text": "So a former U-2 pilot drives a chase car under the landing jet.",
+      "start": 14.153,
+      "end": 18.449,
+      "words": [
+        {
+          "w": "So",
+          "s": 14.153,
+          "e": 14.315
+        },
+        {
+          "w": "a",
+          "s": 14.315,
+          "e": 14.477
+        },
+        {
+          "w": "former",
+          "s": 14.477,
+          "e": 14.964
+        },
+        {
+          "w": "U-2",
+          "s": 14.964,
+          "e": 15.207
+        },
+        {
+          "w": "pilot",
+          "s": 15.207,
+          "e": 15.612
+        },
+        {
+          "w": "drives",
+          "s": 15.612,
+          "e": 16.098
+        },
+        {
+          "w": "a",
+          "s": 16.098,
+          "e": 16.26
+        },
+        {
+          "w": "chase",
+          "s": 16.26,
+          "e": 16.666
+        },
+        {
+          "w": "car",
+          "s": 16.666,
+          "e": 16.909
+        },
+        {
+          "w": "under",
+          "s": 16.909,
+          "e": 17.314
+        },
+        {
+          "w": "the",
+          "s": 17.314,
+          "e": 17.557
+        },
+        {
+          "w": "landing",
+          "s": 17.557,
+          "e": 18.124
+        },
+        {
+          "w": "jet.",
+          "s": 18.124,
+          "e": 18.449
+        }
+      ]
+    },
+    {
+      "text": "Over the radio, the driver becomes a second pair of eyes and ears for the pilot.",
+      "start": 18.669,
+      "end": 23.66,
+      "words": [
+        {
+          "w": "Over",
+          "s": 18.669,
+          "e": 18.971
+        },
+        {
+          "w": "the",
+          "s": 18.971,
+          "e": 19.198
+        },
+        {
+          "w": "radio,",
+          "s": 19.198,
+          "e": 19.652
+        },
+        {
+          "w": "the",
+          "s": 19.652,
+          "e": 19.879
+        },
+        {
+          "w": "driver",
+          "s": 19.879,
+          "e": 20.332
+        },
+        {
+          "w": "becomes",
+          "s": 20.332,
+          "e": 20.862
+        },
+        {
+          "w": "a",
+          "s": 20.862,
+          "e": 21.013
+        },
+        {
+          "w": "second",
+          "s": 21.013,
+          "e": 21.467
+        },
+        {
+          "w": "pair",
+          "s": 21.467,
+          "e": 21.769
+        },
+        {
+          "w": "of",
+          "s": 21.769,
+          "e": 21.921
+        },
+        {
+          "w": "eyes",
+          "s": 21.921,
+          "e": 22.223
+        },
+        {
+          "w": "and",
+          "s": 22.223,
+          "e": 22.45
+        },
+        {
+          "w": "ears",
+          "s": 22.45,
+          "e": 22.752
+        },
+        {
+          "w": "for",
+          "s": 22.752,
+          "e": 22.979
+        },
+        {
+          "w": "the",
+          "s": 22.979,
+          "e": 23.206
+        },
+        {
+          "w": "pilot.",
+          "s": 23.206,
+          "e": 23.66
+        }
+      ]
+    },
+    {
+      "text": "The U-2 balances on two main wheels under its body. Small outrigger wheels called pogos drop away on takeoff.",
+      "start": 23.88,
+      "end": 31.969,
+      "words": [
+        {
+          "w": "The",
+          "s": 23.88,
+          "e": 24.147
+        },
+        {
+          "w": "U-2",
+          "s": 24.147,
+          "e": 24.413
+        },
+        {
+          "w": "balances",
+          "s": 24.413,
+          "e": 25.124
+        },
+        {
+          "w": "on",
+          "s": 25.124,
+          "e": 25.302
+        },
+        {
+          "w": "two",
+          "s": 25.302,
+          "e": 25.569
+        },
+        {
+          "w": "main",
+          "s": 25.569,
+          "e": 25.924
+        },
+        {
+          "w": "wheels",
+          "s": 25.924,
+          "e": 26.458
+        },
+        {
+          "w": "under",
+          "s": 26.458,
+          "e": 26.902
+        },
+        {
+          "w": "its",
+          "s": 26.902,
+          "e": 27.169
+        },
+        {
+          "w": "body.",
+          "s": 27.169,
+          "e": 27.613
+        },
+        {
+          "w": "Small",
+          "s": 27.613,
+          "e": 28.058
+        },
+        {
+          "w": "outrigger",
+          "s": 28.058,
+          "e": 28.858
+        },
+        {
+          "w": "wheels",
+          "s": 28.858,
+          "e": 29.391
+        },
+        {
+          "w": "called",
+          "s": 29.391,
+          "e": 29.924
+        },
+        {
+          "w": "pogos",
+          "s": 29.924,
+          "e": 30.369
+        },
+        {
+          "w": "drop",
+          "s": 30.369,
+          "e": 30.724
+        },
+        {
+          "w": "away",
+          "s": 30.724,
+          "e": 31.08
+        },
+        {
+          "w": "on",
+          "s": 31.08,
+          "e": 31.258
+        },
+        {
+          "w": "takeoff.",
+          "s": 31.258,
+          "e": 31.969
+        }
+      ]
+    },
+    {
+      "text": "So when it stops, a wingtip settles onto the runway, and the ground crew runs out to put the pogos back in.",
+      "start": 32.189,
+      "end": 39.012,
+      "words": [
+        {
+          "w": "So",
+          "s": 32.189,
+          "e": 32.346
+        },
+        {
+          "w": "when",
+          "s": 32.346,
+          "e": 32.659
+        },
+        {
+          "w": "it",
+          "s": 32.659,
+          "e": 32.816
+        },
+        {
+          "w": "stops,",
+          "s": 32.816,
+          "e": 33.287
+        },
+        {
+          "w": "a",
+          "s": 33.287,
+          "e": 33.444
+        },
+        {
+          "w": "wingtip",
+          "s": 33.444,
+          "e": 33.993
+        },
+        {
+          "w": "settles",
+          "s": 33.993,
+          "e": 34.542
+        },
+        {
+          "w": "onto",
+          "s": 34.542,
+          "e": 34.855
+        },
+        {
+          "w": "the",
+          "s": 34.855,
+          "e": 35.091
+        },
+        {
+          "w": "runway,",
+          "s": 35.091,
+          "e": 35.64
+        },
+        {
+          "w": "and",
+          "s": 35.64,
+          "e": 35.875
+        },
+        {
+          "w": "the",
+          "s": 35.875,
+          "e": 36.11
+        },
+        {
+          "w": "ground",
+          "s": 36.11,
+          "e": 36.581
+        },
+        {
+          "w": "crew",
+          "s": 36.581,
+          "e": 36.895
+        },
+        {
+          "w": "runs",
+          "s": 36.895,
+          "e": 37.208
+        },
+        {
+          "w": "out",
+          "s": 37.208,
+          "e": 37.444
+        },
+        {
+          "w": "to",
+          "s": 37.444,
+          "e": 37.601
+        },
+        {
+          "w": "put",
+          "s": 37.601,
+          "e": 37.836
+        },
+        {
+          "w": "the",
+          "s": 37.836,
+          "e": 38.071
+        },
+        {
+          "w": "pogos",
+          "s": 38.071,
+          "e": 38.463
+        },
+        {
+          "w": "back",
+          "s": 38.463,
+          "e": 38.777
+        },
+        {
+          "w": "in.",
+          "s": 38.777,
+          "e": 39.012
+        }
+      ]
+    },
+    {
+      "text": "The U-2 landed safely, the crew fitted its pogos, and the chase car followed it off the runway.",
+      "start": 39.232,
+      "end": 45.545,
+      "words": [
+        {
+          "w": "The",
+          "s": 39.232,
+          "e": 39.475
+        },
+        {
+          "w": "U-2",
+          "s": 39.475,
+          "e": 39.718
+        },
+        {
+          "w": "landed",
+          "s": 39.718,
+          "e": 40.204
+        },
+        {
+          "w": "safely,",
+          "s": 40.204,
+          "e": 40.77
+        },
+        {
+          "w": "the",
+          "s": 40.77,
+          "e": 41.013
+        },
+        {
+          "w": "crew",
+          "s": 41.013,
+          "e": 41.337
+        },
+        {
+          "w": "fitted",
+          "s": 41.337,
+          "e": 41.822
+        },
+        {
+          "w": "its",
+          "s": 41.822,
+          "e": 42.065
+        },
+        {
+          "w": "pogos,",
+          "s": 42.065,
+          "e": 42.551
+        },
+        {
+          "w": "and",
+          "s": 42.551,
+          "e": 42.794
+        },
+        {
+          "w": "the",
+          "s": 42.794,
+          "e": 43.036
+        },
+        {
+          "w": "chase",
+          "s": 43.036,
+          "e": 43.441
+        },
+        {
+          "w": "car",
+          "s": 43.441,
+          "e": 43.684
+        },
+        {
+          "w": "followed",
+          "s": 43.684,
+          "e": 44.331
+        },
+        {
+          "w": "it",
+          "s": 44.331,
+          "e": 44.493
+        },
+        {
+          "w": "off",
+          "s": 44.493,
+          "e": 44.736
+        },
+        {
+          "w": "the",
+          "s": 44.736,
+          "e": 44.979
+        },
+        {
+          "w": "runway.",
+          "s": 44.979,
+          "e": 45.545
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 45.77
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.021
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261126-12/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261126-12-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261126-12/ccf-20261126-12.mp4"
 }

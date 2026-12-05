@@ -1,7 +1,584 @@
 {
   "short_id": "ccf-20261126-15",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-27T01:35:06Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 262 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"fad99998063bf1c5ebba7813feb410fa\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T18:37:43Z",
+  "duration": 37.905,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "These cargo planes are landing on bare dirt, then taking off inside their own dust storm.",
+      "start": 0.05,
+      "end": 5.841,
+      "words": [
+        {
+          "w": "These",
+          "s": 0.05,
+          "e": 0.441
+        },
+        {
+          "w": "cargo",
+          "s": 0.441,
+          "e": 0.833
+        },
+        {
+          "w": "planes",
+          "s": 0.833,
+          "e": 1.302
+        },
+        {
+          "w": "are",
+          "s": 1.302,
+          "e": 1.537
+        },
+        {
+          "w": "landing",
+          "s": 1.537,
+          "e": 2.085
+        },
+        {
+          "w": "on",
+          "s": 2.085,
+          "e": 2.241
+        },
+        {
+          "w": "bare",
+          "s": 2.241,
+          "e": 2.554
+        },
+        {
+          "w": "dirt,",
+          "s": 2.554,
+          "e": 2.945
+        },
+        {
+          "w": "then",
+          "s": 2.945,
+          "e": 3.258
+        },
+        {
+          "w": "taking",
+          "s": 3.258,
+          "e": 3.728
+        },
+        {
+          "w": "off",
+          "s": 3.728,
+          "e": 3.963
+        },
+        {
+          "w": "inside",
+          "s": 3.963,
+          "e": 4.432
+        },
+        {
+          "w": "their",
+          "s": 4.432,
+          "e": 4.824
+        },
+        {
+          "w": "own",
+          "s": 4.824,
+          "e": 5.058
+        },
+        {
+          "w": "dust",
+          "s": 5.058,
+          "e": 5.371
+        },
+        {
+          "w": "storm.",
+          "s": 5.371,
+          "e": 5.841
+        }
+      ]
+    },
+    {
+      "text": "Air Force and Marine Corps C-130 crews brought them down on Hubbard Landing Zone at Fort Huachuca, Arizona.",
+      "start": 6.061,
+      "end": 14.201,
+      "words": [
+        {
+          "w": "Air",
+          "s": 6.061,
+          "e": 6.332
+        },
+        {
+          "w": "Force",
+          "s": 6.332,
+          "e": 6.784
+        },
+        {
+          "w": "and",
+          "s": 6.784,
+          "e": 7.056
+        },
+        {
+          "w": "Marine",
+          "s": 7.056,
+          "e": 7.599
+        },
+        {
+          "w": "Corps",
+          "s": 7.599,
+          "e": 8.051
+        },
+        {
+          "w": "C-130",
+          "s": 8.051,
+          "e": 8.503
+        },
+        {
+          "w": "crews",
+          "s": 8.503,
+          "e": 8.955
+        },
+        {
+          "w": "brought",
+          "s": 8.955,
+          "e": 9.588
+        },
+        {
+          "w": "them",
+          "s": 9.588,
+          "e": 9.95
+        },
+        {
+          "w": "down",
+          "s": 9.95,
+          "e": 10.312
+        },
+        {
+          "w": "on",
+          "s": 10.312,
+          "e": 10.493
+        },
+        {
+          "w": "Hubbard",
+          "s": 10.493,
+          "e": 11.126
+        },
+        {
+          "w": "Landing",
+          "s": 11.126,
+          "e": 11.759
+        },
+        {
+          "w": "Zone",
+          "s": 11.759,
+          "e": 12.121
+        },
+        {
+          "w": "at",
+          "s": 12.121,
+          "e": 12.302
+        },
+        {
+          "w": "Fort",
+          "s": 12.302,
+          "e": 12.664
+        },
+        {
+          "w": "Huachuca,",
+          "s": 12.664,
+          "e": 13.478
+        },
+        {
+          "w": "Arizona.",
+          "s": 13.478,
+          "e": 14.201
+        }
+      ]
+    },
+    {
+      "text": "A C-130 can stop short on rough ground because its propellers reverse pitch and push air forward, like a brake.",
+      "start": 14.421,
+      "end": 21.922,
+      "words": [
+        {
+          "w": "A",
+          "s": 14.421,
+          "e": 14.581
+        },
+        {
+          "w": "C-130",
+          "s": 14.581,
+          "e": 14.98
+        },
+        {
+          "w": "can",
+          "s": 14.98,
+          "e": 15.219
+        },
+        {
+          "w": "stop",
+          "s": 15.219,
+          "e": 15.538
+        },
+        {
+          "w": "short",
+          "s": 15.538,
+          "e": 15.937
+        },
+        {
+          "w": "on",
+          "s": 15.937,
+          "e": 16.097
+        },
+        {
+          "w": "rough",
+          "s": 16.097,
+          "e": 16.496
+        },
+        {
+          "w": "ground",
+          "s": 16.496,
+          "e": 16.975
+        },
+        {
+          "w": "because",
+          "s": 16.975,
+          "e": 17.533
+        },
+        {
+          "w": "its",
+          "s": 17.533,
+          "e": 17.773
+        },
+        {
+          "w": "propellers",
+          "s": 17.773,
+          "e": 18.571
+        },
+        {
+          "w": "reverse",
+          "s": 18.571,
+          "e": 19.129
+        },
+        {
+          "w": "pitch",
+          "s": 19.129,
+          "e": 19.528
+        },
+        {
+          "w": "and",
+          "s": 19.528,
+          "e": 19.768
+        },
+        {
+          "w": "push",
+          "s": 19.768,
+          "e": 20.087
+        },
+        {
+          "w": "air",
+          "s": 20.087,
+          "e": 20.326
+        },
+        {
+          "w": "forward,",
+          "s": 20.326,
+          "e": 20.965
+        },
+        {
+          "w": "like",
+          "s": 20.965,
+          "e": 21.284
+        },
+        {
+          "w": "a",
+          "s": 21.284,
+          "e": 21.444
+        },
+        {
+          "w": "brake.",
+          "s": 21.444,
+          "e": 21.922
+        }
+      ]
+    },
+    {
+      "text": "The crews were students in the Advanced Tactics Aircrew Course, which has trained airlift crews since nineteen eighty-three.",
+      "start": 22.142,
+      "end": 29.277,
+      "words": [
+        {
+          "w": "The",
+          "s": 22.142,
+          "e": 22.342
+        },
+        {
+          "w": "crews",
+          "s": 22.342,
+          "e": 22.676
+        },
+        {
+          "w": "were",
+          "s": 22.676,
+          "e": 22.943
+        },
+        {
+          "w": "students",
+          "s": 22.943,
+          "e": 23.476
+        },
+        {
+          "w": "in",
+          "s": 23.476,
+          "e": 23.609
+        },
+        {
+          "w": "the",
+          "s": 23.609,
+          "e": 23.809
+        },
+        {
+          "w": "Advanced",
+          "s": 23.809,
+          "e": 24.343
+        },
+        {
+          "w": "Tactics",
+          "s": 24.343,
+          "e": 24.81
+        },
+        {
+          "w": "Aircrew",
+          "s": 24.81,
+          "e": 25.276
+        },
+        {
+          "w": "Course,",
+          "s": 25.276,
+          "e": 25.743
+        },
+        {
+          "w": "which",
+          "s": 25.743,
+          "e": 26.076
+        },
+        {
+          "w": "has",
+          "s": 26.076,
+          "e": 26.276
+        },
+        {
+          "w": "trained",
+          "s": 26.276,
+          "e": 26.743
+        },
+        {
+          "w": "airlift",
+          "s": 26.743,
+          "e": 27.21
+        },
+        {
+          "w": "crews",
+          "s": 27.21,
+          "e": 27.543
+        },
+        {
+          "w": "since",
+          "s": 27.543,
+          "e": 27.877
+        },
+        {
+          "w": "nineteen",
+          "s": 27.877,
+          "e": 28.41
+        },
+        {
+          "w": "eighty-three.",
+          "s": 28.41,
+          "e": 29.277
+        }
+      ]
+    },
+    {
+      "text": "Then they went to full power, straight back into the dust.",
+      "start": 29.497,
+      "end": 32.543,
+      "words": [
+        {
+          "w": "Then",
+          "s": 29.497,
+          "e": 29.751
+        },
+        {
+          "w": "they",
+          "s": 29.751,
+          "e": 30.005
+        },
+        {
+          "w": "went",
+          "s": 30.005,
+          "e": 30.259
+        },
+        {
+          "w": "to",
+          "s": 30.259,
+          "e": 30.385
+        },
+        {
+          "w": "full",
+          "s": 30.385,
+          "e": 30.639
+        },
+        {
+          "w": "power,",
+          "s": 30.639,
+          "e": 31.02
+        },
+        {
+          "w": "straight",
+          "s": 31.02,
+          "e": 31.528
+        },
+        {
+          "w": "back",
+          "s": 31.528,
+          "e": 31.782
+        },
+        {
+          "w": "into",
+          "s": 31.782,
+          "e": 32.035
+        },
+        {
+          "w": "the",
+          "s": 32.035,
+          "e": 32.226
+        },
+        {
+          "w": "dust.",
+          "s": 32.226,
+          "e": 32.543
+        }
+      ]
+    },
+    {
+      "text": "Each Hercules climbed out of the dust cloud and back into the Arizona sky.",
+      "start": 32.763,
+      "end": 37.705,
+      "words": [
+        {
+          "w": "Each",
+          "s": 32.763,
+          "e": 33.087
+        },
+        {
+          "w": "Hercules",
+          "s": 33.087,
+          "e": 33.735
+        },
+        {
+          "w": "climbed",
+          "s": 33.735,
+          "e": 34.302
+        },
+        {
+          "w": "out",
+          "s": 34.302,
+          "e": 34.545
+        },
+        {
+          "w": "of",
+          "s": 34.545,
+          "e": 34.707
+        },
+        {
+          "w": "the",
+          "s": 34.707,
+          "e": 34.95
+        },
+        {
+          "w": "dust",
+          "s": 34.95,
+          "e": 35.274
+        },
+        {
+          "w": "cloud",
+          "s": 35.274,
+          "e": 35.679
+        },
+        {
+          "w": "and",
+          "s": 35.679,
+          "e": 35.922
+        },
+        {
+          "w": "back",
+          "s": 35.922,
+          "e": 36.247
+        },
+        {
+          "w": "into",
+          "s": 36.247,
+          "e": 36.571
+        },
+        {
+          "w": "the",
+          "s": 36.571,
+          "e": 36.814
+        },
+        {
+          "w": "Arizona",
+          "s": 36.814,
+          "e": 37.381
+        },
+        {
+          "w": "sky.",
+          "s": 37.381,
+          "e": 37.705
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 37.9
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.005
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.4
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261126-15/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261126-15-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261126-15/ccf-20261126-15.mp4"
 }

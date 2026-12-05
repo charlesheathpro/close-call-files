@@ -1,7 +1,514 @@
 {
   "short_id": "ccf-20261126-11",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-27T01:05:12Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 219 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"2319041407564c1bb1ce321048186c40\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T18:42:32Z",
+  "duration": 32.177,
+  "source_resolution": "1080x1080",
+  "timeline": [
+    {
+      "text": "This is an Apache helicopter's gunsight, the moment a Hellfire missile arrives.",
+      "start": 0.05,
+      "end": 5.152,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.346
+        },
+        {
+          "w": "is",
+          "s": 0.346,
+          "e": 0.494
+        },
+        {
+          "w": "an",
+          "s": 0.494,
+          "e": 0.641
+        },
+        {
+          "w": "Apache",
+          "s": 0.641,
+          "e": 1.085
+        },
+        {
+          "w": "helicopter's",
+          "s": 1.085,
+          "e": 1.972
+        },
+        {
+          "w": "gunsight,",
+          "s": 1.972,
+          "e": 2.638
+        },
+        {
+          "w": "the",
+          "s": 2.638,
+          "e": 2.86
+        },
+        {
+          "w": "moment",
+          "s": 2.86,
+          "e": 3.303
+        },
+        {
+          "w": "a",
+          "s": 3.303,
+          "e": 3.451
+        },
+        {
+          "w": "Hellfire",
+          "s": 3.451,
+          "e": 4.043
+        },
+        {
+          "w": "missile",
+          "s": 4.043,
+          "e": 4.56
+        },
+        {
+          "w": "arrives.",
+          "s": 4.56,
+          "e": 5.152
+        }
+      ]
+    },
+    {
+      "text": "Soldiers from the 16th Combat Aviation Brigade fired these at Yakima Training Center in Washington.",
+      "start": 5.372,
+      "end": 12.45,
+      "words": [
+        {
+          "w": "Soldiers",
+          "s": 5.372,
+          "e": 6.038
+        },
+        {
+          "w": "from",
+          "s": 6.038,
+          "e": 6.371
+        },
+        {
+          "w": "the",
+          "s": 6.371,
+          "e": 6.621
+        },
+        {
+          "w": "16th",
+          "s": 6.621,
+          "e": 6.954
+        },
+        {
+          "w": "Combat",
+          "s": 6.954,
+          "e": 7.453
+        },
+        {
+          "w": "Aviation",
+          "s": 7.453,
+          "e": 8.12
+        },
+        {
+          "w": "Brigade",
+          "s": 8.12,
+          "e": 8.703
+        },
+        {
+          "w": "fired",
+          "s": 8.703,
+          "e": 9.119
+        },
+        {
+          "w": "these",
+          "s": 9.119,
+          "e": 9.535
+        },
+        {
+          "w": "at",
+          "s": 9.535,
+          "e": 9.702
+        },
+        {
+          "w": "Yakima",
+          "s": 9.702,
+          "e": 10.202
+        },
+        {
+          "w": "Training",
+          "s": 10.202,
+          "e": 10.868
+        },
+        {
+          "w": "Center",
+          "s": 10.868,
+          "e": 11.368
+        },
+        {
+          "w": "in",
+          "s": 11.368,
+          "e": 11.534
+        },
+        {
+          "w": "Washington.",
+          "s": 11.534,
+          "e": 12.45
+        }
+      ]
+    },
+    {
+      "text": "The Apache hangs low, and the missile leaves in a burst of smoke.",
+      "start": 12.67,
+      "end": 16.553,
+      "words": [
+        {
+          "w": "The",
+          "s": 12.67,
+          "e": 12.886
+        },
+        {
+          "w": "Apache",
+          "s": 12.886,
+          "e": 13.317
+        },
+        {
+          "w": "hangs",
+          "s": 13.317,
+          "e": 13.677
+        },
+        {
+          "w": "low,",
+          "s": 13.677,
+          "e": 13.964
+        },
+        {
+          "w": "and",
+          "s": 13.964,
+          "e": 14.18
+        },
+        {
+          "w": "the",
+          "s": 14.18,
+          "e": 14.396
+        },
+        {
+          "w": "missile",
+          "s": 14.396,
+          "e": 14.899
+        },
+        {
+          "w": "leaves",
+          "s": 14.899,
+          "e": 15.331
+        },
+        {
+          "w": "in",
+          "s": 15.331,
+          "e": 15.475
+        },
+        {
+          "w": "a",
+          "s": 15.475,
+          "e": 15.618
+        },
+        {
+          "w": "burst",
+          "s": 15.618,
+          "e": 15.978
+        },
+        {
+          "w": "of",
+          "s": 15.978,
+          "e": 16.122
+        },
+        {
+          "w": "smoke.",
+          "s": 16.122,
+          "e": 16.553
+        }
+      ]
+    },
+    {
+      "text": "A Hellfire rides a laser. The crew holds a laser spot on the target, and the missile steers itself to that spot.",
+      "start": 16.773,
+      "end": 24.05,
+      "words": [
+        {
+          "w": "A",
+          "s": 16.773,
+          "e": 16.928
+        },
+        {
+          "w": "Hellfire",
+          "s": 16.928,
+          "e": 17.547
+        },
+        {
+          "w": "rides",
+          "s": 17.547,
+          "e": 17.934
+        },
+        {
+          "w": "a",
+          "s": 17.934,
+          "e": 18.089
+        },
+        {
+          "w": "laser.",
+          "s": 18.089,
+          "e": 18.554
+        },
+        {
+          "w": "The",
+          "s": 18.554,
+          "e": 18.786
+        },
+        {
+          "w": "crew",
+          "s": 18.786,
+          "e": 19.096
+        },
+        {
+          "w": "holds",
+          "s": 19.096,
+          "e": 19.483
+        },
+        {
+          "w": "a",
+          "s": 19.483,
+          "e": 19.638
+        },
+        {
+          "w": "laser",
+          "s": 19.638,
+          "e": 20.025
+        },
+        {
+          "w": "spot",
+          "s": 20.025,
+          "e": 20.334
+        },
+        {
+          "w": "on",
+          "s": 20.334,
+          "e": 20.489
+        },
+        {
+          "w": "the",
+          "s": 20.489,
+          "e": 20.721
+        },
+        {
+          "w": "target,",
+          "s": 20.721,
+          "e": 21.263
+        },
+        {
+          "w": "and",
+          "s": 21.263,
+          "e": 21.495
+        },
+        {
+          "w": "the",
+          "s": 21.495,
+          "e": 21.728
+        },
+        {
+          "w": "missile",
+          "s": 21.728,
+          "e": 22.27
+        },
+        {
+          "w": "steers",
+          "s": 22.27,
+          "e": 22.734
+        },
+        {
+          "w": "itself",
+          "s": 22.734,
+          "e": 23.199
+        },
+        {
+          "w": "to",
+          "s": 23.199,
+          "e": 23.353
+        },
+        {
+          "w": "that",
+          "s": 23.353,
+          "e": 23.663
+        },
+        {
+          "w": "spot.",
+          "s": 23.663,
+          "e": 24.05
+        }
+      ]
+    },
+    {
+      "text": "One target after another vanished into smoke and fire.",
+      "start": 24.27,
+      "end": 27.796,
+      "words": [
+        {
+          "w": "One",
+          "s": 24.27,
+          "e": 24.5
+        },
+        {
+          "w": "target",
+          "s": 24.5,
+          "e": 24.96
+        },
+        {
+          "w": "after",
+          "s": 24.96,
+          "e": 25.343
+        },
+        {
+          "w": "another",
+          "s": 25.343,
+          "e": 25.88
+        },
+        {
+          "w": "vanished",
+          "s": 25.88,
+          "e": 26.493
+        },
+        {
+          "w": "into",
+          "s": 26.493,
+          "e": 26.8
+        },
+        {
+          "w": "smoke",
+          "s": 26.8,
+          "e": 27.183
+        },
+        {
+          "w": "and",
+          "s": 27.183,
+          "e": 27.413
+        },
+        {
+          "w": "fire.",
+          "s": 27.413,
+          "e": 27.796
+        }
+      ]
+    },
+    {
+      "text": "The missiles struck their targets and left the range wrapped in smoke.",
+      "start": 28.016,
+      "end": 31.977,
+      "words": [
+        {
+          "w": "The",
+          "s": 28.016,
+          "e": 28.218
+        },
+        {
+          "w": "missiles",
+          "s": 28.218,
+          "e": 28.755
+        },
+        {
+          "w": "struck",
+          "s": 28.755,
+          "e": 29.158
+        },
+        {
+          "w": "their",
+          "s": 29.158,
+          "e": 29.493
+        },
+        {
+          "w": "targets",
+          "s": 29.493,
+          "e": 29.963
+        },
+        {
+          "w": "and",
+          "s": 29.963,
+          "e": 30.165
+        },
+        {
+          "w": "left",
+          "s": 30.165,
+          "e": 30.433
+        },
+        {
+          "w": "the",
+          "s": 30.433,
+          "e": 30.634
+        },
+        {
+          "w": "range",
+          "s": 30.634,
+          "e": 30.97
+        },
+        {
+          "w": "wrapped",
+          "s": 30.97,
+          "e": 31.44
+        },
+        {
+          "w": "in",
+          "s": 31.44,
+          "e": 31.574
+        },
+        {
+          "w": "smoke.",
+          "s": 31.574,
+          "e": 31.977
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 32.17
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.01
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.19
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.6
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261126-11/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261126-11-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261126-11/ccf-20261126-11.mp4"
 }

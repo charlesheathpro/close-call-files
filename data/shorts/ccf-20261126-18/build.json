@@ -1,7 +1,437 @@
 {
   "short_id": "ccf-20261126-18",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-27T05:20:32Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 161 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"0d5fd701c2741e3a8a34db33cdad08a9\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T18:34:04Z",
+  "duration": 24.549,
+  "source_resolution": "1024x576",
+  "timeline": [
+    {
+      "text": "This is an Air Force bomb squad setting off a stack of blasting caps.",
+      "start": 0.05,
+      "end": 4.433,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.358
+        },
+        {
+          "w": "is",
+          "s": 0.358,
+          "e": 0.511
+        },
+        {
+          "w": "an",
+          "s": 0.511,
+          "e": 0.665
+        },
+        {
+          "w": "Air",
+          "s": 0.665,
+          "e": 0.896
+        },
+        {
+          "w": "Force",
+          "s": 0.896,
+          "e": 1.28
+        },
+        {
+          "w": "bomb",
+          "s": 1.28,
+          "e": 1.588
+        },
+        {
+          "w": "squad",
+          "s": 1.588,
+          "e": 1.973
+        },
+        {
+          "w": "setting",
+          "s": 1.973,
+          "e": 2.511
+        },
+        {
+          "w": "off",
+          "s": 2.511,
+          "e": 2.742
+        },
+        {
+          "w": "a",
+          "s": 2.742,
+          "e": 2.895
+        },
+        {
+          "w": "stack",
+          "s": 2.895,
+          "e": 3.28
+        },
+        {
+          "w": "of",
+          "s": 3.28,
+          "e": 3.434
+        },
+        {
+          "w": "blasting",
+          "s": 3.434,
+          "e": 4.049
+        },
+        {
+          "w": "caps.",
+          "s": 4.049,
+          "e": 4.434
+        }
+      ]
+    },
+    {
+      "text": "The crew drove out on Ali Al Salem Air Base, Kuwait, with cans marked explosive.",
+      "start": 4.653,
+      "end": 10.31,
+      "words": [
+        {
+          "w": "The",
+          "s": 4.653,
+          "e": 4.911
+        },
+        {
+          "w": "crew",
+          "s": 4.911,
+          "e": 5.253
+        },
+        {
+          "w": "drove",
+          "s": 5.253,
+          "e": 5.682
+        },
+        {
+          "w": "out",
+          "s": 5.682,
+          "e": 5.939
+        },
+        {
+          "w": "on",
+          "s": 5.939,
+          "e": 6.111
+        },
+        {
+          "w": "Ali",
+          "s": 6.111,
+          "e": 6.368
+        },
+        {
+          "w": "Al",
+          "s": 6.368,
+          "e": 6.539
+        },
+        {
+          "w": "Salem",
+          "s": 6.539,
+          "e": 6.968
+        },
+        {
+          "w": "Air",
+          "s": 6.968,
+          "e": 7.225
+        },
+        {
+          "w": "Base,",
+          "s": 7.225,
+          "e": 7.653
+        },
+        {
+          "w": "Kuwait,",
+          "s": 7.653,
+          "e": 8.253
+        },
+        {
+          "w": "with",
+          "s": 8.253,
+          "e": 8.596
+        },
+        {
+          "w": "cans",
+          "s": 8.596,
+          "e": 8.939
+        },
+        {
+          "w": "marked",
+          "s": 8.939,
+          "e": 9.453
+        },
+        {
+          "w": "explosive.",
+          "s": 9.453,
+          "e": 10.31
+        }
+      ]
+    },
+    {
+      "text": "Each red cap is a detonator, built to set off bigger charges.",
+      "start": 10.53,
+      "end": 14.744,
+      "words": [
+        {
+          "w": "Each",
+          "s": 10.53,
+          "e": 10.861
+        },
+        {
+          "w": "red",
+          "s": 10.861,
+          "e": 11.109
+        },
+        {
+          "w": "cap",
+          "s": 11.109,
+          "e": 11.356
+        },
+        {
+          "w": "is",
+          "s": 11.356,
+          "e": 11.522
+        },
+        {
+          "w": "a",
+          "s": 11.522,
+          "e": 11.687
+        },
+        {
+          "w": "detonator,",
+          "s": 11.687,
+          "e": 12.513
+        },
+        {
+          "w": "built",
+          "s": 12.513,
+          "e": 12.926
+        },
+        {
+          "w": "to",
+          "s": 12.926,
+          "e": 13.092
+        },
+        {
+          "w": "set",
+          "s": 13.092,
+          "e": 13.339
+        },
+        {
+          "w": "off",
+          "s": 13.339,
+          "e": 13.587
+        },
+        {
+          "w": "bigger",
+          "s": 13.587,
+          "e": 14.083
+        },
+        {
+          "w": "charges.",
+          "s": 14.083,
+          "e": 14.744
+        }
+      ]
+    },
+    {
+      "text": "They packed the caps tight, taped them down, and pulled back as the sun went down.",
+      "start": 14.964,
+      "end": 19.59,
+      "words": [
+        {
+          "w": "They",
+          "s": 14.964,
+          "e": 15.24
+        },
+        {
+          "w": "packed",
+          "s": 15.24,
+          "e": 15.655
+        },
+        {
+          "w": "the",
+          "s": 15.655,
+          "e": 15.862
+        },
+        {
+          "w": "caps",
+          "s": 15.862,
+          "e": 16.138
+        },
+        {
+          "w": "tight,",
+          "s": 16.138,
+          "e": 16.552
+        },
+        {
+          "w": "taped",
+          "s": 16.552,
+          "e": 16.897
+        },
+        {
+          "w": "them",
+          "s": 16.897,
+          "e": 17.174
+        },
+        {
+          "w": "down,",
+          "s": 17.174,
+          "e": 17.519
+        },
+        {
+          "w": "and",
+          "s": 17.519,
+          "e": 17.726
+        },
+        {
+          "w": "pulled",
+          "s": 17.726,
+          "e": 18.14
+        },
+        {
+          "w": "back",
+          "s": 18.14,
+          "e": 18.416
+        },
+        {
+          "w": "as",
+          "s": 18.416,
+          "e": 18.555
+        },
+        {
+          "w": "the",
+          "s": 18.555,
+          "e": 18.762
+        },
+        {
+          "w": "sun",
+          "s": 18.762,
+          "e": 18.969
+        },
+        {
+          "w": "went",
+          "s": 18.969,
+          "e": 19.245
+        },
+        {
+          "w": "down.",
+          "s": 19.245,
+          "e": 19.59
+        }
+      ]
+    },
+    {
+      "text": "The EOD flight finished its controlled detonation in a burst of sparks.",
+      "start": 19.81,
+      "end": 24.349,
+      "words": [
+        {
+          "w": "The",
+          "s": 19.81,
+          "e": 20.034
+        },
+        {
+          "w": "EOD",
+          "s": 20.034,
+          "e": 20.257
+        },
+        {
+          "w": "flight",
+          "s": 20.257,
+          "e": 20.703
+        },
+        {
+          "w": "finished",
+          "s": 20.703,
+          "e": 21.298
+        },
+        {
+          "w": "its",
+          "s": 21.298,
+          "e": 21.522
+        },
+        {
+          "w": "controlled",
+          "s": 21.522,
+          "e": 22.266
+        },
+        {
+          "w": "detonation",
+          "s": 22.266,
+          "e": 23.01
+        },
+        {
+          "w": "in",
+          "s": 23.01,
+          "e": 23.159
+        },
+        {
+          "w": "a",
+          "s": 23.159,
+          "e": 23.307
+        },
+        {
+          "w": "burst",
+          "s": 23.307,
+          "e": 23.68
+        },
+        {
+          "w": "of",
+          "s": 23.68,
+          "e": 23.828
+        },
+        {
+          "w": "sparks.",
+          "s": 23.828,
+          "e": 24.349
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 24.57
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.018
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.4
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261126-18/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261126-18-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261126-18/ccf-20261126-18.mp4"
 }

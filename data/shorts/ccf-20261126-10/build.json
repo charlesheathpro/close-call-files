@@ -1,7 +1,529 @@
 {
   "short_id": "ccf-20261126-10",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-27T01:05:11Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 227 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"dfa0d3f5e60c11872c7e71d4dd54a9d8\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T18:43:32Z",
+  "duration": 34.342,
+  "source_resolution": "1024x576",
+  "timeline": [
+    {
+      "text": "This C-130 Hercules is spitting out burning flares from both sides at once.",
+      "start": 0.05,
+      "end": 5.474,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.394
+        },
+        {
+          "w": "C-130",
+          "s": 0.394,
+          "e": 0.825
+        },
+        {
+          "w": "Hercules",
+          "s": 0.825,
+          "e": 1.513
+        },
+        {
+          "w": "is",
+          "s": 1.513,
+          "e": 1.686
+        },
+        {
+          "w": "spitting",
+          "s": 1.686,
+          "e": 2.374
+        },
+        {
+          "w": "out",
+          "s": 2.374,
+          "e": 2.633
+        },
+        {
+          "w": "burning",
+          "s": 2.633,
+          "e": 3.235
+        },
+        {
+          "w": "flares",
+          "s": 3.235,
+          "e": 3.752
+        },
+        {
+          "w": "from",
+          "s": 3.752,
+          "e": 4.096
+        },
+        {
+          "w": "both",
+          "s": 4.096,
+          "e": 4.44
+        },
+        {
+          "w": "sides",
+          "s": 4.44,
+          "e": 4.871
+        },
+        {
+          "w": "at",
+          "s": 4.871,
+          "e": 5.043
+        },
+        {
+          "w": "once.",
+          "s": 5.043,
+          "e": 5.474
+        }
+      ]
+    },
+    {
+      "text": "It belongs to the Wyoming Air National Guard's 153rd Airlift Wing, flying over Camp Guernsey.",
+      "start": 5.694,
+      "end": 12.924,
+      "words": [
+        {
+          "w": "It",
+          "s": 5.694,
+          "e": 5.877
+        },
+        {
+          "w": "belongs",
+          "s": 5.877,
+          "e": 6.517
+        },
+        {
+          "w": "to",
+          "s": 6.517,
+          "e": 6.7
+        },
+        {
+          "w": "the",
+          "s": 6.7,
+          "e": 6.975
+        },
+        {
+          "w": "Wyoming",
+          "s": 6.975,
+          "e": 7.615
+        },
+        {
+          "w": "Air",
+          "s": 7.615,
+          "e": 7.89
+        },
+        {
+          "w": "National",
+          "s": 7.89,
+          "e": 8.622
+        },
+        {
+          "w": "Guard's",
+          "s": 8.622,
+          "e": 9.263
+        },
+        {
+          "w": "153rd",
+          "s": 9.263,
+          "e": 9.72
+        },
+        {
+          "w": "Airlift",
+          "s": 9.72,
+          "e": 10.361
+        },
+        {
+          "w": "Wing,",
+          "s": 10.361,
+          "e": 10.819
+        },
+        {
+          "w": "flying",
+          "s": 10.819,
+          "e": 11.368
+        },
+        {
+          "w": "over",
+          "s": 11.368,
+          "e": 11.734
+        },
+        {
+          "w": "Camp",
+          "s": 11.734,
+          "e": 12.1
+        },
+        {
+          "w": "Guernsey.",
+          "s": 12.1,
+          "e": 12.924
+        }
+      ]
+    },
+    {
+      "text": "A flare burns hotter than the plane's engines, so a heat-seeking missile chases the flare instead of the aircraft.",
+      "start": 13.144,
+      "end": 19.958,
+      "words": [
+        {
+          "w": "A",
+          "s": 13.144,
+          "e": 13.283
+        },
+        {
+          "w": "flare",
+          "s": 13.283,
+          "e": 13.63
+        },
+        {
+          "w": "burns",
+          "s": 13.63,
+          "e": 13.978
+        },
+        {
+          "w": "hotter",
+          "s": 13.978,
+          "e": 14.395
+        },
+        {
+          "w": "than",
+          "s": 14.395,
+          "e": 14.673
+        },
+        {
+          "w": "the",
+          "s": 14.673,
+          "e": 14.882
+        },
+        {
+          "w": "plane's",
+          "s": 14.882,
+          "e": 15.369
+        },
+        {
+          "w": "engines,",
+          "s": 15.369,
+          "e": 15.925
+        },
+        {
+          "w": "so",
+          "s": 15.925,
+          "e": 16.064
+        },
+        {
+          "w": "a",
+          "s": 16.064,
+          "e": 16.203
+        },
+        {
+          "w": "heat-seeking",
+          "s": 16.203,
+          "e": 17.038
+        },
+        {
+          "w": "missile",
+          "s": 17.038,
+          "e": 17.524
+        },
+        {
+          "w": "chases",
+          "s": 17.524,
+          "e": 17.942
+        },
+        {
+          "w": "the",
+          "s": 17.942,
+          "e": 18.15
+        },
+        {
+          "w": "flare",
+          "s": 18.15,
+          "e": 18.498
+        },
+        {
+          "w": "instead",
+          "s": 18.498,
+          "e": 18.985
+        },
+        {
+          "w": "of",
+          "s": 18.985,
+          "e": 19.124
+        },
+        {
+          "w": "the",
+          "s": 19.124,
+          "e": 19.332
+        },
+        {
+          "w": "aircraft.",
+          "s": 19.332,
+          "e": 19.958
+        }
+      ]
+    },
+    {
+      "text": "The crew fired them in bursts, then rolled the big plane into a hard bank.",
+      "start": 20.178,
+      "end": 24.945,
+      "words": [
+        {
+          "w": "The",
+          "s": 20.178,
+          "e": 20.412
+        },
+        {
+          "w": "crew",
+          "s": 20.412,
+          "e": 20.725
+        },
+        {
+          "w": "fired",
+          "s": 20.725,
+          "e": 21.116
+        },
+        {
+          "w": "them",
+          "s": 21.116,
+          "e": 21.428
+        },
+        {
+          "w": "in",
+          "s": 21.428,
+          "e": 21.585
+        },
+        {
+          "w": "bursts,",
+          "s": 21.585,
+          "e": 22.132
+        },
+        {
+          "w": "then",
+          "s": 22.132,
+          "e": 22.444
+        },
+        {
+          "w": "rolled",
+          "s": 22.444,
+          "e": 22.913
+        },
+        {
+          "w": "the",
+          "s": 22.913,
+          "e": 23.147
+        },
+        {
+          "w": "big",
+          "s": 23.147,
+          "e": 23.382
+        },
+        {
+          "w": "plane",
+          "s": 23.382,
+          "e": 23.773
+        },
+        {
+          "w": "into",
+          "s": 23.773,
+          "e": 24.085
+        },
+        {
+          "w": "a",
+          "s": 24.085,
+          "e": 24.241
+        },
+        {
+          "w": "hard",
+          "s": 24.241,
+          "e": 24.554
+        },
+        {
+          "w": "bank.",
+          "s": 24.554,
+          "e": 24.945
+        }
+      ]
+    },
+    {
+      "text": "It was a training mission, flown at sunset on September twenty-fourth, twenty nineteen.",
+      "start": 25.165,
+      "end": 30.347,
+      "words": [
+        {
+          "w": "It",
+          "s": 25.165,
+          "e": 25.301
+        },
+        {
+          "w": "was",
+          "s": 25.301,
+          "e": 25.506
+        },
+        {
+          "w": "a",
+          "s": 25.506,
+          "e": 25.642
+        },
+        {
+          "w": "training",
+          "s": 25.642,
+          "e": 26.187
+        },
+        {
+          "w": "mission,",
+          "s": 26.187,
+          "e": 26.733
+        },
+        {
+          "w": "flown",
+          "s": 26.733,
+          "e": 27.074
+        },
+        {
+          "w": "at",
+          "s": 27.074,
+          "e": 27.21
+        },
+        {
+          "w": "sunset",
+          "s": 27.21,
+          "e": 27.619
+        },
+        {
+          "w": "on",
+          "s": 27.619,
+          "e": 27.756
+        },
+        {
+          "w": "September",
+          "s": 27.756,
+          "e": 28.369
+        },
+        {
+          "w": "twenty-fourth,",
+          "s": 28.369,
+          "e": 29.324
+        },
+        {
+          "w": "twenty",
+          "s": 29.324,
+          "e": 29.733
+        },
+        {
+          "w": "nineteen.",
+          "s": 29.733,
+          "e": 30.347
+        }
+      ]
+    },
+    {
+      "text": "Then the Hercules flew on into the sunset over Camp Guernsey.",
+      "start": 30.567,
+      "end": 34.142,
+      "words": [
+        {
+          "w": "Then",
+          "s": 30.567,
+          "e": 30.847
+        },
+        {
+          "w": "the",
+          "s": 30.847,
+          "e": 31.058
+        },
+        {
+          "w": "Hercules",
+          "s": 31.058,
+          "e": 31.618
+        },
+        {
+          "w": "flew",
+          "s": 31.618,
+          "e": 31.899
+        },
+        {
+          "w": "on",
+          "s": 31.899,
+          "e": 32.039
+        },
+        {
+          "w": "into",
+          "s": 32.039,
+          "e": 32.319
+        },
+        {
+          "w": "the",
+          "s": 32.319,
+          "e": 32.53
+        },
+        {
+          "w": "sunset",
+          "s": 32.53,
+          "e": 32.95
+        },
+        {
+          "w": "over",
+          "s": 32.95,
+          "e": 33.23
+        },
+        {
+          "w": "Camp",
+          "s": 33.23,
+          "e": 33.511
+        },
+        {
+          "w": "Guernsey.",
+          "s": 33.511,
+          "e": 34.142
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 34.37
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.025
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261126-10/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261126-10-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261126-10/ccf-20261126-10.mp4"
 }

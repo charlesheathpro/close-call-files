@@ -1,7 +1,549 @@
 {
   "short_id": "ccf-20261126-16",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-27T05:20:31Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 206 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"afdfb68508e71bc31b04a7f58a0f46a0\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T18:36:08Z",
+  "duration": 29.914,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "A spinning tower of smoke rose off a Nevada wildfire, and a Black Hawk flew right past it.",
+      "start": 0.05,
+      "end": 5.895,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.204
+        },
+        {
+          "w": "spinning",
+          "s": 0.204,
+          "e": 0.819
+        },
+        {
+          "w": "tower",
+          "s": 0.819,
+          "e": 1.204
+        },
+        {
+          "w": "of",
+          "s": 1.204,
+          "e": 1.357
+        },
+        {
+          "w": "smoke",
+          "s": 1.357,
+          "e": 1.742
+        },
+        {
+          "w": "rose",
+          "s": 1.742,
+          "e": 2.05
+        },
+        {
+          "w": "off",
+          "s": 2.05,
+          "e": 2.28
+        },
+        {
+          "w": "a",
+          "s": 2.28,
+          "e": 2.434
+        },
+        {
+          "w": "Nevada",
+          "s": 2.434,
+          "e": 2.896
+        },
+        {
+          "w": "wildfire,",
+          "s": 2.896,
+          "e": 3.588
+        },
+        {
+          "w": "and",
+          "s": 3.588,
+          "e": 3.818
+        },
+        {
+          "w": "a",
+          "s": 3.818,
+          "e": 3.972
+        },
+        {
+          "w": "Black",
+          "s": 3.972,
+          "e": 4.357
+        },
+        {
+          "w": "Hawk",
+          "s": 4.357,
+          "e": 4.664
+        },
+        {
+          "w": "flew",
+          "s": 4.664,
+          "e": 4.972
+        },
+        {
+          "w": "right",
+          "s": 4.972,
+          "e": 5.356
+        },
+        {
+          "w": "past",
+          "s": 5.356,
+          "e": 5.664
+        },
+        {
+          "w": "it.",
+          "s": 5.664,
+          "e": 5.895
+        }
+      ]
+    },
+    {
+      "text": "A day earlier, the Nevada Guard crew dipped its bucket into Pyramid Lake.",
+      "start": 6.115,
+      "end": 10.523,
+      "words": [
+        {
+          "w": "A",
+          "s": 6.115,
+          "e": 6.257
+        },
+        {
+          "w": "day",
+          "s": 6.257,
+          "e": 6.47
+        },
+        {
+          "w": "earlier,",
+          "s": 6.47,
+          "e": 7.039
+        },
+        {
+          "w": "the",
+          "s": 7.039,
+          "e": 7.252
+        },
+        {
+          "w": "Nevada",
+          "s": 7.252,
+          "e": 7.679
+        },
+        {
+          "w": "Guard",
+          "s": 7.679,
+          "e": 8.034
+        },
+        {
+          "w": "crew",
+          "s": 8.034,
+          "e": 8.319
+        },
+        {
+          "w": "dipped",
+          "s": 8.319,
+          "e": 8.745
+        },
+        {
+          "w": "its",
+          "s": 8.745,
+          "e": 8.959
+        },
+        {
+          "w": "bucket",
+          "s": 8.959,
+          "e": 9.385
+        },
+        {
+          "w": "into",
+          "s": 9.385,
+          "e": 9.67
+        },
+        {
+          "w": "Pyramid",
+          "s": 9.67,
+          "e": 10.167
+        },
+        {
+          "w": "Lake.",
+          "s": 10.167,
+          "e": 10.523
+        }
+      ]
+    },
+    {
+      "text": "The bucket fills in seconds, then a valve opens it over the flames.",
+      "start": 10.743,
+      "end": 14.993,
+      "words": [
+        {
+          "w": "The",
+          "s": 10.743,
+          "e": 10.97
+        },
+        {
+          "w": "bucket",
+          "s": 10.97,
+          "e": 11.426
+        },
+        {
+          "w": "fills",
+          "s": 11.426,
+          "e": 11.805
+        },
+        {
+          "w": "in",
+          "s": 11.805,
+          "e": 11.957
+        },
+        {
+          "w": "seconds,",
+          "s": 11.957,
+          "e": 12.564
+        },
+        {
+          "w": "then",
+          "s": 12.564,
+          "e": 12.868
+        },
+        {
+          "w": "a",
+          "s": 12.868,
+          "e": 13.019
+        },
+        {
+          "w": "valve",
+          "s": 13.019,
+          "e": 13.399
+        },
+        {
+          "w": "opens",
+          "s": 13.399,
+          "e": 13.778
+        },
+        {
+          "w": "it",
+          "s": 13.778,
+          "e": 13.93
+        },
+        {
+          "w": "over",
+          "s": 13.93,
+          "e": 14.234
+        },
+        {
+          "w": "the",
+          "s": 14.234,
+          "e": 14.461
+        },
+        {
+          "w": "flames.",
+          "s": 14.461,
+          "e": 14.993
+        }
+      ]
+    },
+    {
+      "text": "The next day they flew the Bug Fire near Stead, with flames racing through the brush.",
+      "start": 15.213,
+      "end": 20.128,
+      "words": [
+        {
+          "w": "The",
+          "s": 15.213,
+          "e": 15.423
+        },
+        {
+          "w": "next",
+          "s": 15.423,
+          "e": 15.704
+        },
+        {
+          "w": "day",
+          "s": 15.704,
+          "e": 15.915
+        },
+        {
+          "w": "they",
+          "s": 15.915,
+          "e": 16.196
+        },
+        {
+          "w": "flew",
+          "s": 16.196,
+          "e": 16.477
+        },
+        {
+          "w": "the",
+          "s": 16.477,
+          "e": 16.687
+        },
+        {
+          "w": "Bug",
+          "s": 16.687,
+          "e": 16.898
+        },
+        {
+          "w": "Fire",
+          "s": 16.898,
+          "e": 17.179
+        },
+        {
+          "w": "near",
+          "s": 17.179,
+          "e": 17.46
+        },
+        {
+          "w": "Stead,",
+          "s": 17.46,
+          "e": 17.881
+        },
+        {
+          "w": "with",
+          "s": 17.881,
+          "e": 18.162
+        },
+        {
+          "w": "flames",
+          "s": 18.162,
+          "e": 18.583
+        },
+        {
+          "w": "racing",
+          "s": 18.583,
+          "e": 19.004
+        },
+        {
+          "w": "through",
+          "s": 19.004,
+          "e": 19.496
+        },
+        {
+          "w": "the",
+          "s": 19.496,
+          "e": 19.706
+        },
+        {
+          "w": "brush.",
+          "s": 19.706,
+          "e": 20.128
+        }
+      ]
+    },
+    {
+      "text": "Each drop cools hot spots and slows the fire for the crews on the ground.",
+      "start": 20.348,
+      "end": 24.921,
+      "words": [
+        {
+          "w": "Each",
+          "s": 20.348,
+          "e": 20.658
+        },
+        {
+          "w": "drop",
+          "s": 20.658,
+          "e": 20.968
+        },
+        {
+          "w": "cools",
+          "s": 20.968,
+          "e": 21.355
+        },
+        {
+          "w": "hot",
+          "s": 21.355,
+          "e": 21.588
+        },
+        {
+          "w": "spots",
+          "s": 21.588,
+          "e": 21.975
+        },
+        {
+          "w": "and",
+          "s": 21.975,
+          "e": 22.208
+        },
+        {
+          "w": "slows",
+          "s": 22.208,
+          "e": 22.595
+        },
+        {
+          "w": "the",
+          "s": 22.595,
+          "e": 22.828
+        },
+        {
+          "w": "fire",
+          "s": 22.828,
+          "e": 23.138
+        },
+        {
+          "w": "for",
+          "s": 23.138,
+          "e": 23.371
+        },
+        {
+          "w": "the",
+          "s": 23.371,
+          "e": 23.603
+        },
+        {
+          "w": "crews",
+          "s": 23.603,
+          "e": 23.991
+        },
+        {
+          "w": "on",
+          "s": 23.991,
+          "e": 24.146
+        },
+        {
+          "w": "the",
+          "s": 24.146,
+          "e": 24.378
+        },
+        {
+          "w": "ground.",
+          "s": 24.378,
+          "e": 24.921
+        }
+      ]
+    },
+    {
+      "text": "The Nevada Guard Black Hawk crews hit the Bug Fire with water from the air.",
+      "start": 25.141,
+      "end": 29.714,
+      "words": [
+        {
+          "w": "The",
+          "s": 25.141,
+          "e": 25.366
+        },
+        {
+          "w": "Nevada",
+          "s": 25.366,
+          "e": 25.815
+        },
+        {
+          "w": "Guard",
+          "s": 25.815,
+          "e": 26.19
+        },
+        {
+          "w": "Black",
+          "s": 26.19,
+          "e": 26.565
+        },
+        {
+          "w": "Hawk",
+          "s": 26.565,
+          "e": 26.865
+        },
+        {
+          "w": "crews",
+          "s": 26.865,
+          "e": 27.24
+        },
+        {
+          "w": "hit",
+          "s": 27.24,
+          "e": 27.465
+        },
+        {
+          "w": "the",
+          "s": 27.465,
+          "e": 27.689
+        },
+        {
+          "w": "Bug",
+          "s": 27.689,
+          "e": 27.914
+        },
+        {
+          "w": "Fire",
+          "s": 27.914,
+          "e": 28.214
+        },
+        {
+          "w": "with",
+          "s": 28.214,
+          "e": 28.514
+        },
+        {
+          "w": "water",
+          "s": 28.514,
+          "e": 28.889
+        },
+        {
+          "w": "from",
+          "s": 28.889,
+          "e": 29.189
+        },
+        {
+          "w": "the",
+          "s": 29.189,
+          "e": 29.414
+        },
+        {
+          "w": "air.",
+          "s": 29.414,
+          "e": 29.714
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 29.93
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.019
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261126-16/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261126-16-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261126-16/ccf-20261126-16.mp4"
 }

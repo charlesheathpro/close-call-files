@@ -1,7 +1,778 @@
 {
   "short_id": "ccf-20261126-08",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-26T21:05:25Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 329 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"f57f63b5d642a348776a6aa4c6641376\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T18:46:46Z",
+  "duration": 49.826,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "A cruise ship was trapped in Antarctic pack ice, and this icebreaker was the one sent to break it out.",
+      "start": 0.05,
+      "end": 6.126,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.195
+        },
+        {
+          "w": "cruise",
+          "s": 0.195,
+          "e": 0.629
+        },
+        {
+          "w": "ship",
+          "s": 0.629,
+          "e": 0.918
+        },
+        {
+          "w": "was",
+          "s": 0.918,
+          "e": 1.135
+        },
+        {
+          "w": "trapped",
+          "s": 1.135,
+          "e": 1.641
+        },
+        {
+          "w": "in",
+          "s": 1.641,
+          "e": 1.786
+        },
+        {
+          "w": "Antarctic",
+          "s": 1.786,
+          "e": 2.437
+        },
+        {
+          "w": "pack",
+          "s": 2.437,
+          "e": 2.727
+        },
+        {
+          "w": "ice,",
+          "s": 2.727,
+          "e": 3.016
+        },
+        {
+          "w": "and",
+          "s": 3.016,
+          "e": 3.233
+        },
+        {
+          "w": "this",
+          "s": 3.233,
+          "e": 3.522
+        },
+        {
+          "w": "icebreaker",
+          "s": 3.522,
+          "e": 4.246
+        },
+        {
+          "w": "was",
+          "s": 4.246,
+          "e": 4.463
+        },
+        {
+          "w": "the",
+          "s": 4.463,
+          "e": 4.68
+        },
+        {
+          "w": "one",
+          "s": 4.68,
+          "e": 4.897
+        },
+        {
+          "w": "sent",
+          "s": 4.897,
+          "e": 5.186
+        },
+        {
+          "w": "to",
+          "s": 5.186,
+          "e": 5.331
+        },
+        {
+          "w": "break",
+          "s": 5.331,
+          "e": 5.692
+        },
+        {
+          "w": "it",
+          "s": 5.692,
+          "e": 5.837
+        },
+        {
+          "w": "out.",
+          "s": 5.837,
+          "e": 6.126
+        }
+      ]
+    },
+    {
+      "text": "The Australian-owned Scenic Eclipse II ran into denser ice than expected, about eight nautical miles from McMurdo Station.",
+      "start": 6.346,
+      "end": 15.818,
+      "words": [
+        {
+          "w": "The",
+          "s": 6.346,
+          "e": 6.617
+        },
+        {
+          "w": "Australian-owned",
+          "s": 6.617,
+          "e": 8.06
+        },
+        {
+          "w": "Scenic",
+          "s": 8.06,
+          "e": 8.602
+        },
+        {
+          "w": "Eclipse",
+          "s": 8.602,
+          "e": 9.233
+        },
+        {
+          "w": "II",
+          "s": 9.233,
+          "e": 9.413
+        },
+        {
+          "w": "ran",
+          "s": 9.413,
+          "e": 9.684
+        },
+        {
+          "w": "into",
+          "s": 9.684,
+          "e": 10.045
+        },
+        {
+          "w": "denser",
+          "s": 10.045,
+          "e": 10.586
+        },
+        {
+          "w": "ice",
+          "s": 10.586,
+          "e": 10.857
+        },
+        {
+          "w": "than",
+          "s": 10.857,
+          "e": 11.218
+        },
+        {
+          "w": "expected,",
+          "s": 11.218,
+          "e": 12.029
+        },
+        {
+          "w": "about",
+          "s": 12.029,
+          "e": 12.48
+        },
+        {
+          "w": "eight",
+          "s": 12.48,
+          "e": 12.932
+        },
+        {
+          "w": "nautical",
+          "s": 12.932,
+          "e": 13.653
+        },
+        {
+          "w": "miles",
+          "s": 13.653,
+          "e": 14.104
+        },
+        {
+          "w": "from",
+          "s": 14.104,
+          "e": 14.465
+        },
+        {
+          "w": "McMurdo",
+          "s": 14.465,
+          "e": 15.096
+        },
+        {
+          "w": "Station.",
+          "s": 15.096,
+          "e": 15.818
+        }
+      ]
+    },
+    {
+      "text": "At around eleven at night, its crew called the Coast Guard Cutter Polar Star for help.",
+      "start": 16.038,
+      "end": 21.151,
+      "words": [
+        {
+          "w": "At",
+          "s": 16.038,
+          "e": 16.182
+        },
+        {
+          "w": "around",
+          "s": 16.182,
+          "e": 16.614
+        },
+        {
+          "w": "eleven",
+          "s": 16.614,
+          "e": 17.046
+        },
+        {
+          "w": "at",
+          "s": 17.046,
+          "e": 17.19
+        },
+        {
+          "w": "night,",
+          "s": 17.19,
+          "e": 17.623
+        },
+        {
+          "w": "its",
+          "s": 17.623,
+          "e": 17.839
+        },
+        {
+          "w": "crew",
+          "s": 17.839,
+          "e": 18.127
+        },
+        {
+          "w": "called",
+          "s": 18.127,
+          "e": 18.559
+        },
+        {
+          "w": "the",
+          "s": 18.559,
+          "e": 18.775
+        },
+        {
+          "w": "Coast",
+          "s": 18.775,
+          "e": 19.135
+        },
+        {
+          "w": "Guard",
+          "s": 19.135,
+          "e": 19.495
+        },
+        {
+          "w": "Cutter",
+          "s": 19.495,
+          "e": 19.927
+        },
+        {
+          "w": "Polar",
+          "s": 19.927,
+          "e": 20.287
+        },
+        {
+          "w": "Star",
+          "s": 20.287,
+          "e": 20.575
+        },
+        {
+          "w": "for",
+          "s": 20.575,
+          "e": 20.791
+        },
+        {
+          "w": "help.",
+          "s": 20.791,
+          "e": 21.152
+        }
+      ]
+    },
+    {
+      "text": "Polar Star is a three hundred ninety-nine foot heavy icebreaker that weighs thirteen thousand five hundred tons.",
+      "start": 21.372,
+      "end": 28.675,
+      "words": [
+        {
+          "w": "Polar",
+          "s": 21.372,
+          "e": 21.748
+        },
+        {
+          "w": "Star",
+          "s": 21.748,
+          "e": 22.049
+        },
+        {
+          "w": "is",
+          "s": 22.049,
+          "e": 22.2
+        },
+        {
+          "w": "a",
+          "s": 22.2,
+          "e": 22.35
+        },
+        {
+          "w": "three",
+          "s": 22.35,
+          "e": 22.727
+        },
+        {
+          "w": "hundred",
+          "s": 22.727,
+          "e": 23.254
+        },
+        {
+          "w": "ninety-nine",
+          "s": 23.254,
+          "e": 24.082
+        },
+        {
+          "w": "foot",
+          "s": 24.082,
+          "e": 24.383
+        },
+        {
+          "w": "heavy",
+          "s": 24.383,
+          "e": 24.76
+        },
+        {
+          "w": "icebreaker",
+          "s": 24.76,
+          "e": 25.512
+        },
+        {
+          "w": "that",
+          "s": 25.512,
+          "e": 25.814
+        },
+        {
+          "w": "weighs",
+          "s": 25.814,
+          "e": 26.265
+        },
+        {
+          "w": "thirteen",
+          "s": 26.265,
+          "e": 26.868
+        },
+        {
+          "w": "thousand",
+          "s": 26.868,
+          "e": 27.47
+        },
+        {
+          "w": "five",
+          "s": 27.47,
+          "e": 27.771
+        },
+        {
+          "w": "hundred",
+          "s": 27.771,
+          "e": 28.298
+        },
+        {
+          "w": "tons.",
+          "s": 28.298,
+          "e": 28.675
+        }
+      ]
+    },
+    {
+      "text": "Its rounded bow rides up onto the ice, and the ship's own weight breaks it apart.",
+      "start": 28.895,
+      "end": 33.744,
+      "words": [
+        {
+          "w": "Its",
+          "s": 28.895,
+          "e": 29.115
+        },
+        {
+          "w": "rounded",
+          "s": 29.115,
+          "e": 29.629
+        },
+        {
+          "w": "bow",
+          "s": 29.629,
+          "e": 29.85
+        },
+        {
+          "w": "rides",
+          "s": 29.85,
+          "e": 30.217
+        },
+        {
+          "w": "up",
+          "s": 30.217,
+          "e": 30.364
+        },
+        {
+          "w": "onto",
+          "s": 30.364,
+          "e": 30.658
+        },
+        {
+          "w": "the",
+          "s": 30.658,
+          "e": 30.879
+        },
+        {
+          "w": "ice,",
+          "s": 30.879,
+          "e": 31.173
+        },
+        {
+          "w": "and",
+          "s": 31.173,
+          "e": 31.393
+        },
+        {
+          "w": "the",
+          "s": 31.393,
+          "e": 31.613
+        },
+        {
+          "w": "ship's",
+          "s": 31.613,
+          "e": 32.054
+        },
+        {
+          "w": "own",
+          "s": 32.054,
+          "e": 32.275
+        },
+        {
+          "w": "weight",
+          "s": 32.275,
+          "e": 32.716
+        },
+        {
+          "w": "breaks",
+          "s": 32.716,
+          "e": 33.156
+        },
+        {
+          "w": "it",
+          "s": 33.156,
+          "e": 33.303
+        },
+        {
+          "w": "apart.",
+          "s": 33.303,
+          "e": 33.744
+        }
+      ]
+    },
+    {
+      "text": "The cutter made two close passes to break up the ice around its hull.",
+      "start": 33.964,
+      "end": 37.982,
+      "words": [
+        {
+          "w": "The",
+          "s": 33.964,
+          "e": 34.18
+        },
+        {
+          "w": "cutter",
+          "s": 34.18,
+          "e": 34.61
+        },
+        {
+          "w": "made",
+          "s": 34.61,
+          "e": 34.897
+        },
+        {
+          "w": "two",
+          "s": 34.897,
+          "e": 35.112
+        },
+        {
+          "w": "close",
+          "s": 35.112,
+          "e": 35.471
+        },
+        {
+          "w": "passes",
+          "s": 35.471,
+          "e": 35.901
+        },
+        {
+          "w": "to",
+          "s": 35.901,
+          "e": 36.045
+        },
+        {
+          "w": "break",
+          "s": 36.045,
+          "e": 36.403
+        },
+        {
+          "w": "up",
+          "s": 36.403,
+          "e": 36.547
+        },
+        {
+          "w": "the",
+          "s": 36.547,
+          "e": 36.762
+        },
+        {
+          "w": "ice",
+          "s": 36.762,
+          "e": 36.977
+        },
+        {
+          "w": "around",
+          "s": 36.977,
+          "e": 37.408
+        },
+        {
+          "w": "its",
+          "s": 37.408,
+          "e": 37.623
+        },
+        {
+          "w": "hull.",
+          "s": 37.623,
+          "e": 37.982
+        }
+      ]
+    },
+    {
+      "text": "The whole job took six hours, on the day Polar Star turned fifty years old.",
+      "start": 38.202,
+      "end": 43.176,
+      "words": [
+        {
+          "w": "The",
+          "s": 38.202,
+          "e": 38.446
+        },
+        {
+          "w": "whole",
+          "s": 38.446,
+          "e": 38.854
+        },
+        {
+          "w": "job",
+          "s": 38.854,
+          "e": 39.099
+        },
+        {
+          "w": "took",
+          "s": 39.099,
+          "e": 39.425
+        },
+        {
+          "w": "six",
+          "s": 39.425,
+          "e": 39.669
+        },
+        {
+          "w": "hours,",
+          "s": 39.669,
+          "e": 40.159
+        },
+        {
+          "w": "on",
+          "s": 40.159,
+          "e": 40.322
+        },
+        {
+          "w": "the",
+          "s": 40.322,
+          "e": 40.567
+        },
+        {
+          "w": "day",
+          "s": 40.567,
+          "e": 40.811
+        },
+        {
+          "w": "Polar",
+          "s": 40.811,
+          "e": 41.219
+        },
+        {
+          "w": "Star",
+          "s": 41.219,
+          "e": 41.545
+        },
+        {
+          "w": "turned",
+          "s": 41.545,
+          "e": 42.034
+        },
+        {
+          "w": "fifty",
+          "s": 42.034,
+          "e": 42.442
+        },
+        {
+          "w": "years",
+          "s": 42.442,
+          "e": 42.85
+        },
+        {
+          "w": "old.",
+          "s": 42.85,
+          "e": 43.176
+        }
+      ]
+    },
+    {
+      "text": "Polar Star broke the cruise ship free and escorted it about four nautical miles to open water.",
+      "start": 43.396,
+      "end": 49.626,
+      "words": [
+        {
+          "w": "Polar",
+          "s": 43.396,
+          "e": 43.796
+        },
+        {
+          "w": "Star",
+          "s": 43.796,
+          "e": 44.115
+        },
+        {
+          "w": "broke",
+          "s": 44.115,
+          "e": 44.514
+        },
+        {
+          "w": "the",
+          "s": 44.514,
+          "e": 44.754
+        },
+        {
+          "w": "cruise",
+          "s": 44.754,
+          "e": 45.233
+        },
+        {
+          "w": "ship",
+          "s": 45.233,
+          "e": 45.553
+        },
+        {
+          "w": "free",
+          "s": 45.553,
+          "e": 45.872
+        },
+        {
+          "w": "and",
+          "s": 45.872,
+          "e": 46.112
+        },
+        {
+          "w": "escorted",
+          "s": 46.112,
+          "e": 46.751
+        },
+        {
+          "w": "it",
+          "s": 46.751,
+          "e": 46.911
+        },
+        {
+          "w": "about",
+          "s": 46.911,
+          "e": 47.31
+        },
+        {
+          "w": "four",
+          "s": 47.31,
+          "e": 47.629
+        },
+        {
+          "w": "nautical",
+          "s": 47.629,
+          "e": 48.268
+        },
+        {
+          "w": "miles",
+          "s": 48.268,
+          "e": 48.668
+        },
+        {
+          "w": "to",
+          "s": 48.668,
+          "e": 48.827
+        },
+        {
+          "w": "open",
+          "s": 48.827,
+          "e": 49.147
+        },
+        {
+          "w": "water.",
+          "s": 49.147,
+          "e": 49.626
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 49.83
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.007
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261126-08/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261126-08-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261126-08/ccf-20261126-08.mp4"
 }

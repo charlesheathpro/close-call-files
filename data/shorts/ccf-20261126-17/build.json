@@ -1,7 +1,539 @@
 {
   "short_id": "ccf-20261126-17",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-27T05:20:32Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 212 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"328a6aa958deb09f0b8fec6dc87ad028\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T18:34:55Z",
+  "duration": 30.545,
+  "source_resolution": "1024x576",
+  "timeline": [
+    {
+      "text": "This soldier just fired a Javelin anti-tank missile from his shoulder.",
+      "start": 0.05,
+      "end": 4.319,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.33
+        },
+        {
+          "w": "soldier",
+          "s": 0.33,
+          "e": 0.82
+        },
+        {
+          "w": "just",
+          "s": 0.82,
+          "e": 1.1
+        },
+        {
+          "w": "fired",
+          "s": 1.1,
+          "e": 1.45
+        },
+        {
+          "w": "a",
+          "s": 1.45,
+          "e": 1.589
+        },
+        {
+          "w": "Javelin",
+          "s": 1.589,
+          "e": 2.079
+        },
+        {
+          "w": "anti-tank",
+          "s": 2.079,
+          "e": 2.709
+        },
+        {
+          "w": "missile",
+          "s": 2.709,
+          "e": 3.199
+        },
+        {
+          "w": "from",
+          "s": 3.199,
+          "e": 3.479
+        },
+        {
+          "w": "his",
+          "s": 3.479,
+          "e": 3.689
+        },
+        {
+          "w": "shoulder.",
+          "s": 3.689,
+          "e": 4.319
+        }
+      ]
+    },
+    {
+      "text": "Soldiers of the 2nd Cavalry Regiment fired them during Saber Strike sixteen near Tapa, Estonia.",
+      "start": 4.539,
+      "end": 11.149,
+      "words": [
+        {
+          "w": "Soldiers",
+          "s": 4.539,
+          "e": 5.191
+        },
+        {
+          "w": "of",
+          "s": 5.191,
+          "e": 5.355
+        },
+        {
+          "w": "the",
+          "s": 5.355,
+          "e": 5.6
+        },
+        {
+          "w": "2nd",
+          "s": 5.6,
+          "e": 5.844
+        },
+        {
+          "w": "Cavalry",
+          "s": 5.844,
+          "e": 6.416
+        },
+        {
+          "w": "Regiment",
+          "s": 6.416,
+          "e": 7.069
+        },
+        {
+          "w": "fired",
+          "s": 7.069,
+          "e": 7.477
+        },
+        {
+          "w": "them",
+          "s": 7.477,
+          "e": 7.803
+        },
+        {
+          "w": "during",
+          "s": 7.803,
+          "e": 8.293
+        },
+        {
+          "w": "Saber",
+          "s": 8.293,
+          "e": 8.701
+        },
+        {
+          "w": "Strike",
+          "s": 8.701,
+          "e": 9.19
+        },
+        {
+          "w": "sixteen",
+          "s": 9.19,
+          "e": 9.762
+        },
+        {
+          "w": "near",
+          "s": 9.762,
+          "e": 10.088
+        },
+        {
+          "w": "Tapa,",
+          "s": 10.088,
+          "e": 10.496
+        },
+        {
+          "w": "Estonia.",
+          "s": 10.496,
+          "e": 11.149
+        }
+      ]
+    },
+    {
+      "text": "A small charge kicks the missile out of the tube, and the main motor lights once it is clear.",
+      "start": 11.369,
+      "end": 16.762,
+      "words": [
+        {
+          "w": "A",
+          "s": 11.369,
+          "e": 11.511
+        },
+        {
+          "w": "small",
+          "s": 11.511,
+          "e": 11.866
+        },
+        {
+          "w": "charge",
+          "s": 11.866,
+          "e": 12.292
+        },
+        {
+          "w": "kicks",
+          "s": 12.292,
+          "e": 12.646
+        },
+        {
+          "w": "the",
+          "s": 12.646,
+          "e": 12.859
+        },
+        {
+          "w": "missile",
+          "s": 12.859,
+          "e": 13.356
+        },
+        {
+          "w": "out",
+          "s": 13.356,
+          "e": 13.569
+        },
+        {
+          "w": "of",
+          "s": 13.569,
+          "e": 13.711
+        },
+        {
+          "w": "the",
+          "s": 13.711,
+          "e": 13.923
+        },
+        {
+          "w": "tube,",
+          "s": 13.923,
+          "e": 14.278
+        },
+        {
+          "w": "and",
+          "s": 14.278,
+          "e": 14.491
+        },
+        {
+          "w": "the",
+          "s": 14.491,
+          "e": 14.704
+        },
+        {
+          "w": "main",
+          "s": 14.704,
+          "e": 14.988
+        },
+        {
+          "w": "motor",
+          "s": 14.988,
+          "e": 15.343
+        },
+        {
+          "w": "lights",
+          "s": 15.343,
+          "e": 15.768
+        },
+        {
+          "w": "once",
+          "s": 15.768,
+          "e": 16.052
+        },
+        {
+          "w": "it",
+          "s": 16.052,
+          "e": 16.194
+        },
+        {
+          "w": "is",
+          "s": 16.194,
+          "e": 16.336
+        },
+        {
+          "w": "clear.",
+          "s": 16.336,
+          "e": 16.762
+        }
+      ]
+    },
+    {
+      "text": "The gunner locks onto the target before firing, and the missile steers itself the rest of the way.",
+      "start": 16.982,
+      "end": 22.575,
+      "words": [
+        {
+          "w": "The",
+          "s": 16.982,
+          "e": 17.189
+        },
+        {
+          "w": "gunner",
+          "s": 17.189,
+          "e": 17.603
+        },
+        {
+          "w": "locks",
+          "s": 17.603,
+          "e": 17.948
+        },
+        {
+          "w": "onto",
+          "s": 17.948,
+          "e": 18.225
+        },
+        {
+          "w": "the",
+          "s": 18.225,
+          "e": 18.432
+        },
+        {
+          "w": "target",
+          "s": 18.432,
+          "e": 18.846
+        },
+        {
+          "w": "before",
+          "s": 18.846,
+          "e": 19.26
+        },
+        {
+          "w": "firing,",
+          "s": 19.26,
+          "e": 19.744
+        },
+        {
+          "w": "and",
+          "s": 19.744,
+          "e": 19.951
+        },
+        {
+          "w": "the",
+          "s": 19.951,
+          "e": 20.158
+        },
+        {
+          "w": "missile",
+          "s": 20.158,
+          "e": 20.642
+        },
+        {
+          "w": "steers",
+          "s": 20.642,
+          "e": 21.056
+        },
+        {
+          "w": "itself",
+          "s": 21.056,
+          "e": 21.47
+        },
+        {
+          "w": "the",
+          "s": 21.47,
+          "e": 21.677
+        },
+        {
+          "w": "rest",
+          "s": 21.677,
+          "e": 21.954
+        },
+        {
+          "w": "of",
+          "s": 21.954,
+          "e": 22.092
+        },
+        {
+          "w": "the",
+          "s": 22.092,
+          "e": 22.299
+        },
+        {
+          "w": "way.",
+          "s": 22.299,
+          "e": 22.575
+        }
+      ]
+    },
+    {
+      "text": "Downrange, the target sat at the edge of the woods.",
+      "start": 22.795,
+      "end": 25.844,
+      "words": [
+        {
+          "w": "Downrange,",
+          "s": 22.795,
+          "e": 23.521
+        },
+        {
+          "w": "the",
+          "s": 23.521,
+          "e": 23.739
+        },
+        {
+          "w": "target",
+          "s": 23.739,
+          "e": 24.174
+        },
+        {
+          "w": "sat",
+          "s": 24.174,
+          "e": 24.392
+        },
+        {
+          "w": "at",
+          "s": 24.392,
+          "e": 24.537
+        },
+        {
+          "w": "the",
+          "s": 24.537,
+          "e": 24.755
+        },
+        {
+          "w": "edge",
+          "s": 24.755,
+          "e": 25.046
+        },
+        {
+          "w": "of",
+          "s": 25.046,
+          "e": 25.191
+        },
+        {
+          "w": "the",
+          "s": 25.191,
+          "e": 25.409
+        },
+        {
+          "w": "woods.",
+          "s": 25.409,
+          "e": 25.844
+        }
+      ]
+    },
+    {
+      "text": "The Javelin found its target and hit it in a burst of fire and smoke.",
+      "start": 26.064,
+      "end": 30.345,
+      "words": [
+        {
+          "w": "The",
+          "s": 26.064,
+          "e": 26.294
+        },
+        {
+          "w": "Javelin",
+          "s": 26.294,
+          "e": 26.829
+        },
+        {
+          "w": "found",
+          "s": 26.829,
+          "e": 27.211
+        },
+        {
+          "w": "its",
+          "s": 27.211,
+          "e": 27.44
+        },
+        {
+          "w": "target",
+          "s": 27.44,
+          "e": 27.899
+        },
+        {
+          "w": "and",
+          "s": 27.899,
+          "e": 28.128
+        },
+        {
+          "w": "hit",
+          "s": 28.128,
+          "e": 28.358
+        },
+        {
+          "w": "it",
+          "s": 28.358,
+          "e": 28.51
+        },
+        {
+          "w": "in",
+          "s": 28.51,
+          "e": 28.663
+        },
+        {
+          "w": "a",
+          "s": 28.663,
+          "e": 28.816
+        },
+        {
+          "w": "burst",
+          "s": 28.816,
+          "e": 29.198
+        },
+        {
+          "w": "of",
+          "s": 29.198,
+          "e": 29.351
+        },
+        {
+          "w": "fire",
+          "s": 29.351,
+          "e": 29.657
+        },
+        {
+          "w": "and",
+          "s": 29.657,
+          "e": 29.886
+        },
+        {
+          "w": "smoke.",
+          "s": 29.886,
+          "e": 30.345
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 30.57
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.021
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261126-17/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261126-17-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261126-17/ccf-20261126-17.mp4"
 }
