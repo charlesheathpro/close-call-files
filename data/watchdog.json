@@ -1,21 +1,22 @@
 {
-  "at": "2026-12-05T10:43:25Z",
+  "at": "2026-12-05T11:08:46Z",
   "healthy": false,
   "numbers": {
-    "dropped": 219,
+    "dropped": 231,
     "uploaded": 346,
-    "passed": 77,
+    "passed": 79,
     "build_failed": 139,
-    "needs_qa": 15,
+    "needs_build": 1,
     "scheduled_by_mt_day_future": {
       "2026-12-05": 10,
       "2026-12-06": 1
     }
   },
-  "note": "Dec 6 MT has 1 scheduled because YouTube's daily upload cap (uploadLimitExceeded) is active until about 02:42Z Dec 6; the hourly upload watcher fills Dec 6 when it lifts. Supply is ample (77 passed waiting), so no editor pass. QA: 40 reviewed, 7 passed, 33 dropped (mostly routine medevac hoists with patients on screen). Harvest, build, upload and stats runs are all landing.",
+  "note": "Dec 6 MT has 1 scheduled because YouTube's daily upload cap (uploadLimitExceeded) is active until about 02:42Z Dec 6; the hourly upload watcher fills Dec 6 when it lifts. Supply is ample (79 passed waiting), so no editor pass. QA: 54 reviewed, 9 passed, 45 dropped, 1 fixed and awaiting rebuild (ccf-20261130-10) (mostly routine medevac hoists with patients on screen). Harvest, build, upload and stats runs are all landing.",
   "fixed": [
-    "QA pass on 40 Shorts",
-    "ccf-20261205-01 card date corrected and rebuilt",
+    "QA pass on 54 Shorts",
+    "ccf-20261205-01 card date corrected, rebuilt and passed",
+    "ccf-20261130-10 outcome corrected, rebuild queued",
     "Control Room refreshed"
   ]
 }
