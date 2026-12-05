@@ -1,7 +1,581 @@
 {
   "short_id": "ccf-20261128-16",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-29T00:55:49Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 242 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"2b0cad9bf5f6c02a03833db66eefc4b3\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T14:34:36Z",
+  "duration": 35.97,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Fifty-caliber rounds kicked up dirt below the open ramp of this Osprey.",
+      "start": 0.05,
+      "end": 4.37,
+      "words": [
+        {
+          "w": "Fifty-caliber",
+          "s": 0.05,
+          "e": 0.986
+        },
+        {
+          "w": "rounds",
+          "s": 0.986,
+          "e": 1.418
+        },
+        {
+          "w": "kicked",
+          "s": 1.418,
+          "e": 1.85
+        },
+        {
+          "w": "up",
+          "s": 1.85,
+          "e": 1.994
+        },
+        {
+          "w": "dirt",
+          "s": 1.994,
+          "e": 2.282
+        },
+        {
+          "w": "below",
+          "s": 2.282,
+          "e": 2.642
+        },
+        {
+          "w": "the",
+          "s": 2.642,
+          "e": 2.858
+        },
+        {
+          "w": "open",
+          "s": 2.858,
+          "e": 3.146
+        },
+        {
+          "w": "ramp",
+          "s": 3.146,
+          "e": 3.434
+        },
+        {
+          "w": "of",
+          "s": 3.434,
+          "e": 3.578
+        },
+        {
+          "w": "this",
+          "s": 3.578,
+          "e": 3.866
+        },
+        {
+          "w": "Osprey.",
+          "s": 3.866,
+          "e": 4.37
+        }
+      ]
+    },
+    {
+      "text": "It was a CV-22B from the Eighth Special Operations Squadron, training over northwest Florida.",
+      "start": 4.59,
+      "end": 11.291,
+      "words": [
+        {
+          "w": "It",
+          "s": 4.59,
+          "e": 4.756
+        },
+        {
+          "w": "was",
+          "s": 4.756,
+          "e": 5.004
+        },
+        {
+          "w": "a",
+          "s": 5.004,
+          "e": 5.169
+        },
+        {
+          "w": "CV-22B",
+          "s": 5.169,
+          "e": 5.666
+        },
+        {
+          "w": "from",
+          "s": 5.666,
+          "e": 5.997
+        },
+        {
+          "w": "the",
+          "s": 5.997,
+          "e": 6.245
+        },
+        {
+          "w": "Eighth",
+          "s": 6.245,
+          "e": 6.741
+        },
+        {
+          "w": "Special",
+          "s": 6.741,
+          "e": 7.32
+        },
+        {
+          "w": "Operations",
+          "s": 7.32,
+          "e": 8.148
+        },
+        {
+          "w": "Squadron,",
+          "s": 8.148,
+          "e": 8.892
+        },
+        {
+          "w": "training",
+          "s": 8.892,
+          "e": 9.554
+        },
+        {
+          "w": "over",
+          "s": 9.554,
+          "e": 9.885
+        },
+        {
+          "w": "northwest",
+          "s": 9.885,
+          "e": 10.63
+        },
+        {
+          "w": "Florida.",
+          "s": 10.63,
+          "e": 11.291
+        }
+      ]
+    },
+    {
+      "text": "On the ground, crews loaded the ammunition and mounted the gun on the ramp.",
+      "start": 11.511,
+      "end": 16.131,
+      "words": [
+        {
+          "w": "On",
+          "s": 11.511,
+          "e": 11.66
+        },
+        {
+          "w": "the",
+          "s": 11.66,
+          "e": 11.884
+        },
+        {
+          "w": "ground,",
+          "s": 11.884,
+          "e": 12.406
+        },
+        {
+          "w": "crews",
+          "s": 12.406,
+          "e": 12.778
+        },
+        {
+          "w": "loaded",
+          "s": 12.778,
+          "e": 13.225
+        },
+        {
+          "w": "the",
+          "s": 13.225,
+          "e": 13.449
+        },
+        {
+          "w": "ammunition",
+          "s": 13.449,
+          "e": 14.194
+        },
+        {
+          "w": "and",
+          "s": 14.194,
+          "e": 14.417
+        },
+        {
+          "w": "mounted",
+          "s": 14.417,
+          "e": 14.939
+        },
+        {
+          "w": "the",
+          "s": 14.939,
+          "e": 15.162
+        },
+        {
+          "w": "gun",
+          "s": 15.162,
+          "e": 15.386
+        },
+        {
+          "w": "on",
+          "s": 15.386,
+          "e": 15.535
+        },
+        {
+          "w": "the",
+          "s": 15.535,
+          "e": 15.759
+        },
+        {
+          "w": "ramp.",
+          "s": 15.759,
+          "e": 16.131
+        }
+      ]
+    },
+    {
+      "text": "An Osprey takes off like a helicopter, then tilts its rotors forward to fly like a plane.",
+      "start": 16.351,
+      "end": 22.191,
+      "words": [
+        {
+          "w": "An",
+          "s": 16.351,
+          "e": 16.507
+        },
+        {
+          "w": "Osprey",
+          "s": 16.507,
+          "e": 16.974
+        },
+        {
+          "w": "takes",
+          "s": 16.974,
+          "e": 17.363
+        },
+        {
+          "w": "off",
+          "s": 17.363,
+          "e": 17.597
+        },
+        {
+          "w": "like",
+          "s": 17.597,
+          "e": 17.908
+        },
+        {
+          "w": "a",
+          "s": 17.908,
+          "e": 18.064
+        },
+        {
+          "w": "helicopter,",
+          "s": 18.064,
+          "e": 18.92
+        },
+        {
+          "w": "then",
+          "s": 18.92,
+          "e": 19.232
+        },
+        {
+          "w": "tilts",
+          "s": 19.232,
+          "e": 19.621
+        },
+        {
+          "w": "its",
+          "s": 19.621,
+          "e": 19.855
+        },
+        {
+          "w": "rotors",
+          "s": 19.855,
+          "e": 20.322
+        },
+        {
+          "w": "forward",
+          "s": 20.322,
+          "e": 20.867
+        },
+        {
+          "w": "to",
+          "s": 20.867,
+          "e": 21.023
+        },
+        {
+          "w": "fly",
+          "s": 21.023,
+          "e": 21.256
+        },
+        {
+          "w": "like",
+          "s": 21.256,
+          "e": 21.568
+        },
+        {
+          "w": "a",
+          "s": 21.568,
+          "e": 21.723
+        },
+        {
+          "w": "plane.",
+          "s": 21.723,
+          "e": 22.191
+        }
+      ]
+    },
+    {
+      "text": "Then they switched to rescue work, lowering a crew member on the hoist.",
+      "start": 22.411,
+      "end": 26.322,
+      "words": [
+        {
+          "w": "Then",
+          "s": 22.411,
+          "e": 22.671
+        },
+        {
+          "w": "they",
+          "s": 22.671,
+          "e": 22.932
+        },
+        {
+          "w": "switched",
+          "s": 22.932,
+          "e": 23.454
+        },
+        {
+          "w": "to",
+          "s": 23.454,
+          "e": 23.584
+        },
+        {
+          "w": "rescue",
+          "s": 23.584,
+          "e": 23.975
+        },
+        {
+          "w": "work,",
+          "s": 23.975,
+          "e": 24.301
+        },
+        {
+          "w": "lowering",
+          "s": 24.301,
+          "e": 24.823
+        },
+        {
+          "w": "a",
+          "s": 24.823,
+          "e": 24.953
+        },
+        {
+          "w": "crew",
+          "s": 24.953,
+          "e": 25.214
+        },
+        {
+          "w": "member",
+          "s": 25.214,
+          "e": 25.605
+        },
+        {
+          "w": "on",
+          "s": 25.605,
+          "e": 25.735
+        },
+        {
+          "w": "the",
+          "s": 25.735,
+          "e": 25.931
+        },
+        {
+          "w": "hoist.",
+          "s": 25.931,
+          "e": 26.322
+        }
+      ]
+    },
+    {
+      "text": "The gunner stayed at the ramp, watching the trees and fields go by.",
+      "start": 26.542,
+      "end": 30.555,
+      "words": [
+        {
+          "w": "The",
+          "s": 26.542,
+          "e": 26.761
+        },
+        {
+          "w": "gunner",
+          "s": 26.761,
+          "e": 27.199
+        },
+        {
+          "w": "stayed",
+          "s": 27.199,
+          "e": 27.636
+        },
+        {
+          "w": "at",
+          "s": 27.636,
+          "e": 27.782
+        },
+        {
+          "w": "the",
+          "s": 27.782,
+          "e": 28.001
+        },
+        {
+          "w": "ramp,",
+          "s": 28.001,
+          "e": 28.366
+        },
+        {
+          "w": "watching",
+          "s": 28.366,
+          "e": 28.95
+        },
+        {
+          "w": "the",
+          "s": 28.95,
+          "e": 29.169
+        },
+        {
+          "w": "trees",
+          "s": 29.169,
+          "e": 29.533
+        },
+        {
+          "w": "and",
+          "s": 29.533,
+          "e": 29.752
+        },
+        {
+          "w": "fields",
+          "s": 29.752,
+          "e": 30.19
+        },
+        {
+          "w": "go",
+          "s": 30.19,
+          "e": 30.336
+        },
+        {
+          "w": "by.",
+          "s": 30.336,
+          "e": 30.555
+        }
+      ]
+    },
+    {
+      "text": "In all, the crews fired about six hundred rounds of fifty-caliber ammunition.",
+      "start": 30.775,
+      "end": 35.77,
+      "words": [
+        {
+          "w": "In",
+          "s": 30.775,
+          "e": 30.926
+        },
+        {
+          "w": "all,",
+          "s": 30.926,
+          "e": 31.229
+        },
+        {
+          "w": "the",
+          "s": 31.229,
+          "e": 31.456
+        },
+        {
+          "w": "crews",
+          "s": 31.456,
+          "e": 31.835
+        },
+        {
+          "w": "fired",
+          "s": 31.835,
+          "e": 32.213
+        },
+        {
+          "w": "about",
+          "s": 32.213,
+          "e": 32.592
+        },
+        {
+          "w": "six",
+          "s": 32.592,
+          "e": 32.819
+        },
+        {
+          "w": "hundred",
+          "s": 32.819,
+          "e": 33.348
+        },
+        {
+          "w": "rounds",
+          "s": 33.348,
+          "e": 33.803
+        },
+        {
+          "w": "of",
+          "s": 33.803,
+          "e": 33.954
+        },
+        {
+          "w": "fifty-caliber",
+          "s": 33.954,
+          "e": 34.938
+        },
+        {
+          "w": "ammunition.",
+          "s": 34.938,
+          "e": 35.77
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 36.0
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.03
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261128-16/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261128-16-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261128-16/ccf-20261128-16.mp4"
 }

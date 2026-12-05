@@ -1,7 +1,715 @@
 {
   "short_id": "ccf-20261128-19",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-29T05:00:07Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 281 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"911c954cae685ecaad7b1e116afe87d8\"}}"
+  "status": "checks_failed",
+  "built_at": "2026-12-05T14:29:26Z",
+  "duration": 43.419,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "A fireball rolled up the nose of this aircraft, and a Marine stood right in front of it.",
+      "start": 0.05,
+      "end": 5.141,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.189
+        },
+        {
+          "w": "fireball",
+          "s": 0.189,
+          "e": 0.747
+        },
+        {
+          "w": "rolled",
+          "s": 0.747,
+          "e": 1.166
+        },
+        {
+          "w": "up",
+          "s": 1.166,
+          "e": 1.305
+        },
+        {
+          "w": "the",
+          "s": 1.305,
+          "e": 1.515
+        },
+        {
+          "w": "nose",
+          "s": 1.515,
+          "e": 1.794
+        },
+        {
+          "w": "of",
+          "s": 1.794,
+          "e": 1.933
+        },
+        {
+          "w": "this",
+          "s": 1.933,
+          "e": 2.212
+        },
+        {
+          "w": "aircraft,",
+          "s": 2.212,
+          "e": 2.84
+        },
+        {
+          "w": "and",
+          "s": 2.84,
+          "e": 3.049
+        },
+        {
+          "w": "a",
+          "s": 3.049,
+          "e": 3.188
+        },
+        {
+          "w": "Marine",
+          "s": 3.188,
+          "e": 3.607
+        },
+        {
+          "w": "stood",
+          "s": 3.607,
+          "e": 3.956
+        },
+        {
+          "w": "right",
+          "s": 3.956,
+          "e": 4.304
+        },
+        {
+          "w": "in",
+          "s": 4.304,
+          "e": 4.444
+        },
+        {
+          "w": "front",
+          "s": 4.444,
+          "e": 4.793
+        },
+        {
+          "w": "of",
+          "s": 4.793,
+          "e": 4.932
+        },
+        {
+          "w": "it.",
+          "s": 4.932,
+          "e": 5.141
+        }
+      ]
+    },
+    {
+      "text": "These were Aircraft Rescue and Firefighting Marines at Marine Corps Air Station Iwakuni, Japan.",
+      "start": 5.361,
+      "end": 12.191,
+      "words": [
+        {
+          "w": "These",
+          "s": 5.361,
+          "e": 5.778
+        },
+        {
+          "w": "were",
+          "s": 5.778,
+          "e": 6.111
+        },
+        {
+          "w": "Aircraft",
+          "s": 6.111,
+          "e": 6.777
+        },
+        {
+          "w": "Rescue",
+          "s": 6.777,
+          "e": 7.277
+        },
+        {
+          "w": "and",
+          "s": 7.277,
+          "e": 7.527
+        },
+        {
+          "w": "Firefighting",
+          "s": 7.527,
+          "e": 8.526
+        },
+        {
+          "w": "Marines",
+          "s": 8.526,
+          "e": 9.109
+        },
+        {
+          "w": "at",
+          "s": 9.109,
+          "e": 9.276
+        },
+        {
+          "w": "Marine",
+          "s": 9.276,
+          "e": 9.775
+        },
+        {
+          "w": "Corps",
+          "s": 9.775,
+          "e": 10.192
+        },
+        {
+          "w": "Air",
+          "s": 10.192,
+          "e": 10.442
+        },
+        {
+          "w": "Station",
+          "s": 10.442,
+          "e": 11.025
+        },
+        {
+          "w": "Iwakuni,",
+          "s": 11.025,
+          "e": 11.691
+        },
+        {
+          "w": "Japan.",
+          "s": 11.691,
+          "e": 12.191
+        }
+      ]
+    },
+    {
+      "text": "This was a drill, in February 2019, with a steel aircraft mockup set on fire.",
+      "start": 12.411,
+      "end": 18.902,
+      "words": [
+        {
+          "w": "This",
+          "s": 12.411,
+          "e": 12.81
+        },
+        {
+          "w": "was",
+          "s": 12.81,
+          "e": 13.11
+        },
+        {
+          "w": "a",
+          "s": 13.11,
+          "e": 13.309
+        },
+        {
+          "w": "drill,",
+          "s": 13.309,
+          "e": 13.909
+        },
+        {
+          "w": "in",
+          "s": 13.909,
+          "e": 14.108
+        },
+        {
+          "w": "February",
+          "s": 14.108,
+          "e": 14.907
+        },
+        {
+          "w": "2019,",
+          "s": 14.907,
+          "e": 15.407
+        },
+        {
+          "w": "with",
+          "s": 15.407,
+          "e": 15.806
+        },
+        {
+          "w": "a",
+          "s": 15.806,
+          "e": 16.006
+        },
+        {
+          "w": "steel",
+          "s": 16.006,
+          "e": 16.505
+        },
+        {
+          "w": "aircraft",
+          "s": 16.505,
+          "e": 17.304
+        },
+        {
+          "w": "mockup",
+          "s": 17.304,
+          "e": 17.903
+        },
+        {
+          "w": "set",
+          "s": 17.903,
+          "e": 18.203
+        },
+        {
+          "w": "on",
+          "s": 18.203,
+          "e": 18.403
+        },
+        {
+          "w": "fire.",
+          "s": 18.403,
+          "e": 18.902
+        }
+      ]
+    },
+    {
+      "text": "Jet fuel floats on water, so crews spray foam that blankets the fuel and cuts off its air.",
+      "start": 19.122,
+      "end": 24.975,
+      "words": [
+        {
+          "w": "Jet",
+          "s": 19.122,
+          "e": 19.362
+        },
+        {
+          "w": "fuel",
+          "s": 19.362,
+          "e": 19.683
+        },
+        {
+          "w": "floats",
+          "s": 19.683,
+          "e": 20.164
+        },
+        {
+          "w": "on",
+          "s": 20.164,
+          "e": 20.325
+        },
+        {
+          "w": "water,",
+          "s": 20.325,
+          "e": 20.806
+        },
+        {
+          "w": "so",
+          "s": 20.806,
+          "e": 20.966
+        },
+        {
+          "w": "crews",
+          "s": 20.966,
+          "e": 21.367
+        },
+        {
+          "w": "spray",
+          "s": 21.367,
+          "e": 21.768
+        },
+        {
+          "w": "foam",
+          "s": 21.768,
+          "e": 22.088
+        },
+        {
+          "w": "that",
+          "s": 22.088,
+          "e": 22.409
+        },
+        {
+          "w": "blankets",
+          "s": 22.409,
+          "e": 23.05
+        },
+        {
+          "w": "the",
+          "s": 23.05,
+          "e": 23.291
+        },
+        {
+          "w": "fuel",
+          "s": 23.291,
+          "e": 23.612
+        },
+        {
+          "w": "and",
+          "s": 23.612,
+          "e": 23.852
+        },
+        {
+          "w": "cuts",
+          "s": 23.852,
+          "e": 24.173
+        },
+        {
+          "w": "off",
+          "s": 24.173,
+          "e": 24.413
+        },
+        {
+          "w": "its",
+          "s": 24.413,
+          "e": 24.654
+        },
+        {
+          "w": "air.",
+          "s": 24.654,
+          "e": 24.975
+        }
+      ]
+    },
+    {
+      "text": "Teams of two and three moved in behind the hose, in silver heat suits.",
+      "start": 25.195,
+      "end": 29.692,
+      "words": [
+        {
+          "w": "Teams",
+          "s": 25.195,
+          "e": 25.589
+        },
+        {
+          "w": "of",
+          "s": 25.589,
+          "e": 25.747
+        },
+        {
+          "w": "two",
+          "s": 25.747,
+          "e": 25.984
+        },
+        {
+          "w": "and",
+          "s": 25.984,
+          "e": 26.22
+        },
+        {
+          "w": "three",
+          "s": 26.22,
+          "e": 26.615
+        },
+        {
+          "w": "moved",
+          "s": 26.615,
+          "e": 27.009
+        },
+        {
+          "w": "in",
+          "s": 27.009,
+          "e": 27.167
+        },
+        {
+          "w": "behind",
+          "s": 27.167,
+          "e": 27.641
+        },
+        {
+          "w": "the",
+          "s": 27.641,
+          "e": 27.877
+        },
+        {
+          "w": "hose,",
+          "s": 27.877,
+          "e": 28.272
+        },
+        {
+          "w": "in",
+          "s": 28.272,
+          "e": 28.43
+        },
+        {
+          "w": "silver",
+          "s": 28.43,
+          "e": 28.903
+        },
+        {
+          "w": "heat",
+          "s": 28.903,
+          "e": 29.219
+        },
+        {
+          "w": "suits.",
+          "s": 29.219,
+          "e": 29.692
+        }
+      ]
+    },
+    {
+      "text": "In a real crash, their job is to fight the fire so passengers and crew can get out.",
+      "start": 29.912,
+      "end": 35.355,
+      "words": [
+        {
+          "w": "In",
+          "s": 29.912,
+          "e": 30.075
+        },
+        {
+          "w": "a",
+          "s": 30.075,
+          "e": 30.237
+        },
+        {
+          "w": "real",
+          "s": 30.237,
+          "e": 30.562
+        },
+        {
+          "w": "crash,",
+          "s": 30.562,
+          "e": 31.05
+        },
+        {
+          "w": "their",
+          "s": 31.05,
+          "e": 31.456
+        },
+        {
+          "w": "job",
+          "s": 31.456,
+          "e": 31.699
+        },
+        {
+          "w": "is",
+          "s": 31.699,
+          "e": 31.862
+        },
+        {
+          "w": "to",
+          "s": 31.862,
+          "e": 32.024
+        },
+        {
+          "w": "fight",
+          "s": 32.024,
+          "e": 32.431
+        },
+        {
+          "w": "the",
+          "s": 32.431,
+          "e": 32.674
+        },
+        {
+          "w": "fire",
+          "s": 32.674,
+          "e": 32.999
+        },
+        {
+          "w": "so",
+          "s": 32.999,
+          "e": 33.162
+        },
+        {
+          "w": "passengers",
+          "s": 33.162,
+          "e": 33.974
+        },
+        {
+          "w": "and",
+          "s": 33.974,
+          "e": 34.218
+        },
+        {
+          "w": "crew",
+          "s": 34.218,
+          "e": 34.543
+        },
+        {
+          "w": "can",
+          "s": 34.543,
+          "e": 34.787
+        },
+        {
+          "w": "get",
+          "s": 34.787,
+          "e": 35.03
+        },
+        {
+          "w": "out.",
+          "s": 35.03,
+          "e": 35.355
+        }
+      ]
+    },
+    {
+      "text": "Behind them, the tail of the mockup was still burning.",
+      "start": 35.575,
+      "end": 38.568,
+      "words": [
+        {
+          "w": "Behind",
+          "s": 35.575,
+          "e": 35.974
+        },
+        {
+          "w": "them,",
+          "s": 35.974,
+          "e": 36.307
+        },
+        {
+          "w": "the",
+          "s": 36.307,
+          "e": 36.506
+        },
+        {
+          "w": "tail",
+          "s": 36.506,
+          "e": 36.772
+        },
+        {
+          "w": "of",
+          "s": 36.772,
+          "e": 36.905
+        },
+        {
+          "w": "the",
+          "s": 36.905,
+          "e": 37.105
+        },
+        {
+          "w": "mockup",
+          "s": 37.105,
+          "e": 37.504
+        },
+        {
+          "w": "was",
+          "s": 37.504,
+          "e": 37.703
+        },
+        {
+          "w": "still",
+          "s": 37.703,
+          "e": 38.036
+        },
+        {
+          "w": "burning.",
+          "s": 38.036,
+          "e": 38.568
+        }
+      ]
+    },
+    {
+      "text": "The Marines knocked the flames down, and the mockup sat black and smoking.",
+      "start": 38.788,
+      "end": 43.219,
+      "words": [
+        {
+          "w": "The",
+          "s": 38.788,
+          "e": 39.002
+        },
+        {
+          "w": "Marines",
+          "s": 39.002,
+          "e": 39.503
+        },
+        {
+          "w": "knocked",
+          "s": 39.503,
+          "e": 40.003
+        },
+        {
+          "w": "the",
+          "s": 40.003,
+          "e": 40.217
+        },
+        {
+          "w": "flames",
+          "s": 40.217,
+          "e": 40.646
+        },
+        {
+          "w": "down,",
+          "s": 40.646,
+          "e": 41.004
+        },
+        {
+          "w": "and",
+          "s": 41.004,
+          "e": 41.218
+        },
+        {
+          "w": "the",
+          "s": 41.218,
+          "e": 41.432
+        },
+        {
+          "w": "mockup",
+          "s": 41.432,
+          "e": 41.861
+        },
+        {
+          "w": "sat",
+          "s": 41.861,
+          "e": 42.076
+        },
+        {
+          "w": "black",
+          "s": 42.076,
+          "e": 42.433
+        },
+        {
+          "w": "and",
+          "s": 42.433,
+          "e": 42.648
+        },
+        {
+          "w": "smoking.",
+          "s": 42.648,
+          "e": 43.219
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 43.43
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.014
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": false,
+      "value": -0.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [
+    "true_peak"
+  ],
+  "render_sheet": "data/shorts/ccf-20261128-19/render_sheet.jpg",
+  "asset_url": null,
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261128-19/ccf-20261128-19.mp4"
 }

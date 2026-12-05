@@ -1,7 +1,628 @@
 {
   "short_id": "ccf-20261129-02",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-29T09:08:07Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 287 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"142e44db806553b5031ffe69b182e9f0\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T14:23:23Z",
+  "duration": 44.02,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Every blue patch is lightning inside a hurricane, seen from orbit.",
+      "start": 0.05,
+      "end": 4.092,
+      "words": [
+        {
+          "w": "Every",
+          "s": 0.05,
+          "e": 0.405
+        },
+        {
+          "w": "blue",
+          "s": 0.405,
+          "e": 0.688
+        },
+        {
+          "w": "patch",
+          "s": 0.688,
+          "e": 1.043
+        },
+        {
+          "w": "is",
+          "s": 1.043,
+          "e": 1.184
+        },
+        {
+          "w": "lightning",
+          "s": 1.184,
+          "e": 1.823
+        },
+        {
+          "w": "inside",
+          "s": 1.823,
+          "e": 2.248
+        },
+        {
+          "w": "a",
+          "s": 2.248,
+          "e": 2.39
+        },
+        {
+          "w": "hurricane,",
+          "s": 2.39,
+          "e": 3.099
+        },
+        {
+          "w": "seen",
+          "s": 3.099,
+          "e": 3.382
+        },
+        {
+          "w": "from",
+          "s": 3.382,
+          "e": 3.666
+        },
+        {
+          "w": "orbit.",
+          "s": 3.666,
+          "e": 4.092
+        }
+      ]
+    },
+    {
+      "text": "In September 2024, Hurricane Helene rapidly intensified in the eastern Gulf of Mexico.",
+      "start": 4.312,
+      "end": 11.782,
+      "words": [
+        {
+          "w": "In",
+          "s": 4.312,
+          "e": 4.513
+        },
+        {
+          "w": "September",
+          "s": 4.513,
+          "e": 5.422
+        },
+        {
+          "w": "2024,",
+          "s": 5.422,
+          "e": 5.927
+        },
+        {
+          "w": "Hurricane",
+          "s": 5.927,
+          "e": 6.835
+        },
+        {
+          "w": "Helene",
+          "s": 6.835,
+          "e": 7.441
+        },
+        {
+          "w": "rapidly",
+          "s": 7.441,
+          "e": 8.148
+        },
+        {
+          "w": "intensified",
+          "s": 8.148,
+          "e": 9.258
+        },
+        {
+          "w": "in",
+          "s": 9.258,
+          "e": 9.46
+        },
+        {
+          "w": "the",
+          "s": 9.46,
+          "e": 9.763
+        },
+        {
+          "w": "eastern",
+          "s": 9.763,
+          "e": 10.469
+        },
+        {
+          "w": "Gulf",
+          "s": 10.469,
+          "e": 10.873
+        },
+        {
+          "w": "of",
+          "s": 10.873,
+          "e": 11.075
+        },
+        {
+          "w": "Mexico.",
+          "s": 11.075,
+          "e": 11.782
+        }
+      ]
+    },
+    {
+      "text": "On its final approach to Florida, lightning completely wrapped around its eyewall.",
+      "start": 12.002,
+      "end": 16.94,
+      "words": [
+        {
+          "w": "On",
+          "s": 12.002,
+          "e": 12.141
+        },
+        {
+          "w": "its",
+          "s": 12.141,
+          "e": 12.35
+        },
+        {
+          "w": "final",
+          "s": 12.35,
+          "e": 12.697
+        },
+        {
+          "w": "approach",
+          "s": 12.697,
+          "e": 13.254
+        },
+        {
+          "w": "to",
+          "s": 13.254,
+          "e": 13.393
+        },
+        {
+          "w": "Florida,",
+          "s": 13.393,
+          "e": 13.949
+        },
+        {
+          "w": "lightning",
+          "s": 13.949,
+          "e": 14.575
+        },
+        {
+          "w": "completely",
+          "s": 14.575,
+          "e": 15.271
+        },
+        {
+          "w": "wrapped",
+          "s": 15.271,
+          "e": 15.758
+        },
+        {
+          "w": "around",
+          "s": 15.758,
+          "e": 16.175
+        },
+        {
+          "w": "its",
+          "s": 16.175,
+          "e": 16.384
+        },
+        {
+          "w": "eyewall.",
+          "s": 16.384,
+          "e": 16.94
+        }
+      ]
+    },
+    {
+      "text": "Lightning marks the most turbulent storms, so pilots and controllers use it to route flights around them.",
+      "start": 17.16,
+      "end": 23.504,
+      "words": [
+        {
+          "w": "Lightning",
+          "s": 17.16,
+          "e": 17.802
+        },
+        {
+          "w": "marks",
+          "s": 17.802,
+          "e": 18.158
+        },
+        {
+          "w": "the",
+          "s": 18.158,
+          "e": 18.372
+        },
+        {
+          "w": "most",
+          "s": 18.372,
+          "e": 18.657
+        },
+        {
+          "w": "turbulent",
+          "s": 18.657,
+          "e": 19.299
+        },
+        {
+          "w": "storms,",
+          "s": 19.299,
+          "e": 19.798
+        },
+        {
+          "w": "so",
+          "s": 19.798,
+          "e": 19.94
+        },
+        {
+          "w": "pilots",
+          "s": 19.94,
+          "e": 20.368
+        },
+        {
+          "w": "and",
+          "s": 20.368,
+          "e": 20.582
+        },
+        {
+          "w": "controllers",
+          "s": 20.582,
+          "e": 21.366
+        },
+        {
+          "w": "use",
+          "s": 21.366,
+          "e": 21.58
+        },
+        {
+          "w": "it",
+          "s": 21.58,
+          "e": 21.722
+        },
+        {
+          "w": "to",
+          "s": 21.722,
+          "e": 21.865
+        },
+        {
+          "w": "route",
+          "s": 21.865,
+          "e": 22.221
+        },
+        {
+          "w": "flights",
+          "s": 22.221,
+          "e": 22.72
+        },
+        {
+          "w": "around",
+          "s": 22.72,
+          "e": 23.148
+        },
+        {
+          "w": "them.",
+          "s": 23.148,
+          "e": 23.504
+        }
+      ]
+    },
+    {
+      "text": "Two weeks later, Hurricane Milton grew in size and strength in the southern Gulf.",
+      "start": 23.724,
+      "end": 28.595,
+      "words": [
+        {
+          "w": "Two",
+          "s": 23.724,
+          "e": 23.939
+        },
+        {
+          "w": "weeks",
+          "s": 23.939,
+          "e": 24.297
+        },
+        {
+          "w": "later,",
+          "s": 24.297,
+          "e": 24.727
+        },
+        {
+          "w": "Hurricane",
+          "s": 24.727,
+          "e": 25.372
+        },
+        {
+          "w": "Milton",
+          "s": 25.372,
+          "e": 25.801
+        },
+        {
+          "w": "grew",
+          "s": 25.801,
+          "e": 26.088
+        },
+        {
+          "w": "in",
+          "s": 26.088,
+          "e": 26.231
+        },
+        {
+          "w": "size",
+          "s": 26.231,
+          "e": 26.517
+        },
+        {
+          "w": "and",
+          "s": 26.517,
+          "e": 26.732
+        },
+        {
+          "w": "strength",
+          "s": 26.732,
+          "e": 27.305
+        },
+        {
+          "w": "in",
+          "s": 27.305,
+          "e": 27.449
+        },
+        {
+          "w": "the",
+          "s": 27.449,
+          "e": 27.663
+        },
+        {
+          "w": "southern",
+          "s": 27.663,
+          "e": 28.236
+        },
+        {
+          "w": "Gulf.",
+          "s": 28.236,
+          "e": 28.595
+        }
+      ]
+    },
+    {
+      "text": "Constant lightning in its eyewall showed a powerful inner core had formed.",
+      "start": 28.815,
+      "end": 33.312,
+      "words": [
+        {
+          "w": "Constant",
+          "s": 28.815,
+          "e": 29.377
+        },
+        {
+          "w": "lightning",
+          "s": 29.377,
+          "e": 30.009
+        },
+        {
+          "w": "in",
+          "s": 30.009,
+          "e": 30.15
+        },
+        {
+          "w": "its",
+          "s": 30.15,
+          "e": 30.361
+        },
+        {
+          "w": "eyewall",
+          "s": 30.361,
+          "e": 30.852
+        },
+        {
+          "w": "showed",
+          "s": 30.852,
+          "e": 31.274
+        },
+        {
+          "w": "a",
+          "s": 31.274,
+          "e": 31.415
+        },
+        {
+          "w": "powerful",
+          "s": 31.415,
+          "e": 31.977
+        },
+        {
+          "w": "inner",
+          "s": 31.977,
+          "e": 32.328
+        },
+        {
+          "w": "core",
+          "s": 32.328,
+          "e": 32.609
+        },
+        {
+          "w": "had",
+          "s": 32.609,
+          "e": 32.82
+        },
+        {
+          "w": "formed.",
+          "s": 32.82,
+          "e": 33.312
+        }
+      ]
+    },
+    {
+      "text": "Its rain bands spawned tornadoes and flash floods across Florida.",
+      "start": 33.532,
+      "end": 37.473,
+      "words": [
+        {
+          "w": "Its",
+          "s": 33.532,
+          "e": 33.743
+        },
+        {
+          "w": "rain",
+          "s": 33.743,
+          "e": 34.025
+        },
+        {
+          "w": "bands",
+          "s": 34.025,
+          "e": 34.377
+        },
+        {
+          "w": "spawned",
+          "s": 34.377,
+          "e": 34.869
+        },
+        {
+          "w": "tornadoes",
+          "s": 34.869,
+          "e": 35.503
+        },
+        {
+          "w": "and",
+          "s": 35.503,
+          "e": 35.714
+        },
+        {
+          "w": "flash",
+          "s": 35.714,
+          "e": 36.066
+        },
+        {
+          "w": "floods",
+          "s": 36.066,
+          "e": 36.488
+        },
+        {
+          "w": "across",
+          "s": 36.488,
+          "e": 36.91
+        },
+        {
+          "w": "Florida.",
+          "s": 36.91,
+          "e": 37.473
+        }
+      ]
+    },
+    {
+      "text": "That evening, Milton made landfall near Siesta Key, Florida, as a Category 3 hurricane.",
+      "start": 37.693,
+      "end": 43.82,
+      "words": [
+        {
+          "w": "That",
+          "s": 37.693,
+          "e": 38.016
+        },
+        {
+          "w": "evening,",
+          "s": 38.016,
+          "e": 38.661
+        },
+        {
+          "w": "Milton",
+          "s": 38.661,
+          "e": 39.144
+        },
+        {
+          "w": "made",
+          "s": 39.144,
+          "e": 39.467
+        },
+        {
+          "w": "landfall",
+          "s": 39.467,
+          "e": 40.112
+        },
+        {
+          "w": "near",
+          "s": 40.112,
+          "e": 40.434
+        },
+        {
+          "w": "Siesta",
+          "s": 40.434,
+          "e": 40.918
+        },
+        {
+          "w": "Key,",
+          "s": 40.918,
+          "e": 41.24
+        },
+        {
+          "w": "Florida,",
+          "s": 41.24,
+          "e": 41.885
+        },
+        {
+          "w": "as",
+          "s": 41.885,
+          "e": 42.046
+        },
+        {
+          "w": "a",
+          "s": 42.046,
+          "e": 42.207
+        },
+        {
+          "w": "Category",
+          "s": 42.207,
+          "e": 42.852
+        },
+        {
+          "w": "3",
+          "s": 42.852,
+          "e": 43.014
+        },
+        {
+          "w": "hurricane.",
+          "s": 43.014,
+          "e": 43.82
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 44.03
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.013
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261129-02/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261129-02-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261129-02/ccf-20261129-02.mp4"
 }

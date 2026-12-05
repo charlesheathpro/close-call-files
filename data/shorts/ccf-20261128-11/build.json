@@ -1,7 +1,718 @@
 {
   "short_id": "ccf-20261128-11",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-28T20:53:34Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 314 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"ac155117dc616f2d3ffd0bb3a5915a9f\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T14:41:53Z",
+  "duration": 44.435,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "This cruise passenger rode a steel basket up off a ship's helipad, eighty miles out at sea.",
+      "start": 0.05,
+      "end": 5.851,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.351
+        },
+        {
+          "w": "cruise",
+          "s": 0.351,
+          "e": 0.803
+        },
+        {
+          "w": "passenger",
+          "s": 0.803,
+          "e": 1.482
+        },
+        {
+          "w": "rode",
+          "s": 1.482,
+          "e": 1.783
+        },
+        {
+          "w": "a",
+          "s": 1.783,
+          "e": 1.934
+        },
+        {
+          "w": "steel",
+          "s": 1.934,
+          "e": 2.31
+        },
+        {
+          "w": "basket",
+          "s": 2.31,
+          "e": 2.762
+        },
+        {
+          "w": "up",
+          "s": 2.762,
+          "e": 2.913
+        },
+        {
+          "w": "off",
+          "s": 2.913,
+          "e": 3.139
+        },
+        {
+          "w": "a",
+          "s": 3.139,
+          "e": 3.29
+        },
+        {
+          "w": "ship's",
+          "s": 3.29,
+          "e": 3.742
+        },
+        {
+          "w": "helipad,",
+          "s": 3.742,
+          "e": 4.345
+        },
+        {
+          "w": "eighty",
+          "s": 4.345,
+          "e": 4.797
+        },
+        {
+          "w": "miles",
+          "s": 4.797,
+          "e": 5.173
+        },
+        {
+          "w": "out",
+          "s": 5.173,
+          "e": 5.399
+        },
+        {
+          "w": "at",
+          "s": 5.399,
+          "e": 5.55
+        },
+        {
+          "w": "sea.",
+          "s": 5.55,
+          "e": 5.852
+        }
+      ]
+    },
+    {
+      "text": "The cruise ship had called the Coast Guard off Charleston. A passenger had stomach pains and needed emergency care.",
+      "start": 6.071,
+      "end": 13.298,
+      "words": [
+        {
+          "w": "The",
+          "s": 6.071,
+          "e": 6.293
+        },
+        {
+          "w": "cruise",
+          "s": 6.293,
+          "e": 6.735
+        },
+        {
+          "w": "ship",
+          "s": 6.735,
+          "e": 7.03
+        },
+        {
+          "w": "had",
+          "s": 7.03,
+          "e": 7.251
+        },
+        {
+          "w": "called",
+          "s": 7.251,
+          "e": 7.694
+        },
+        {
+          "w": "the",
+          "s": 7.694,
+          "e": 7.915
+        },
+        {
+          "w": "Coast",
+          "s": 7.915,
+          "e": 8.284
+        },
+        {
+          "w": "Guard",
+          "s": 8.284,
+          "e": 8.652
+        },
+        {
+          "w": "off",
+          "s": 8.652,
+          "e": 8.874
+        },
+        {
+          "w": "Charleston.",
+          "s": 8.874,
+          "e": 9.685
+        },
+        {
+          "w": "A",
+          "s": 9.685,
+          "e": 9.832
+        },
+        {
+          "w": "passenger",
+          "s": 9.832,
+          "e": 10.496
+        },
+        {
+          "w": "had",
+          "s": 10.496,
+          "e": 10.717
+        },
+        {
+          "w": "stomach",
+          "s": 10.717,
+          "e": 11.233
+        },
+        {
+          "w": "pains",
+          "s": 11.233,
+          "e": 11.602
+        },
+        {
+          "w": "and",
+          "s": 11.602,
+          "e": 11.823
+        },
+        {
+          "w": "needed",
+          "s": 11.823,
+          "e": 12.266
+        },
+        {
+          "w": "emergency",
+          "s": 12.266,
+          "e": 12.929
+        },
+        {
+          "w": "care.",
+          "s": 12.929,
+          "e": 13.298
+        }
+      ]
+    },
+    {
+      "text": "A Dolphin helicopter crew launched from Air Station Savannah and reached the ship at seven thirty in the evening.",
+      "start": 13.518,
+      "end": 20.494,
+      "words": [
+        {
+          "w": "A",
+          "s": 13.518,
+          "e": 13.663
+        },
+        {
+          "w": "Dolphin",
+          "s": 13.663,
+          "e": 14.172
+        },
+        {
+          "w": "helicopter",
+          "s": 14.172,
+          "e": 14.899
+        },
+        {
+          "w": "crew",
+          "s": 14.899,
+          "e": 15.189
+        },
+        {
+          "w": "launched",
+          "s": 15.189,
+          "e": 15.771
+        },
+        {
+          "w": "from",
+          "s": 15.771,
+          "e": 16.061
+        },
+        {
+          "w": "Air",
+          "s": 16.061,
+          "e": 16.279
+        },
+        {
+          "w": "Station",
+          "s": 16.279,
+          "e": 16.788
+        },
+        {
+          "w": "Savannah",
+          "s": 16.788,
+          "e": 17.369
+        },
+        {
+          "w": "and",
+          "s": 17.369,
+          "e": 17.588
+        },
+        {
+          "w": "reached",
+          "s": 17.588,
+          "e": 18.096
+        },
+        {
+          "w": "the",
+          "s": 18.096,
+          "e": 18.314
+        },
+        {
+          "w": "ship",
+          "s": 18.314,
+          "e": 18.605
+        },
+        {
+          "w": "at",
+          "s": 18.605,
+          "e": 18.75
+        },
+        {
+          "w": "seven",
+          "s": 18.75,
+          "e": 19.114
+        },
+        {
+          "w": "thirty",
+          "s": 19.114,
+          "e": 19.55
+        },
+        {
+          "w": "in",
+          "s": 19.55,
+          "e": 19.695
+        },
+        {
+          "w": "the",
+          "s": 19.695,
+          "e": 19.913
+        },
+        {
+          "w": "evening.",
+          "s": 19.913,
+          "e": 20.494
+        }
+      ]
+    },
+    {
+      "text": "First the rescue swimmer rode the cable down to the helipad.",
+      "start": 20.714,
+      "end": 24.383,
+      "words": [
+        {
+          "w": "First",
+          "s": 20.714,
+          "e": 21.081
+        },
+        {
+          "w": "the",
+          "s": 21.081,
+          "e": 21.301
+        },
+        {
+          "w": "rescue",
+          "s": 21.301,
+          "e": 21.741
+        },
+        {
+          "w": "swimmer",
+          "s": 21.741,
+          "e": 22.255
+        },
+        {
+          "w": "rode",
+          "s": 22.255,
+          "e": 22.549
+        },
+        {
+          "w": "the",
+          "s": 22.549,
+          "e": 22.769
+        },
+        {
+          "w": "cable",
+          "s": 22.769,
+          "e": 23.136
+        },
+        {
+          "w": "down",
+          "s": 23.136,
+          "e": 23.429
+        },
+        {
+          "w": "to",
+          "s": 23.429,
+          "e": 23.576
+        },
+        {
+          "w": "the",
+          "s": 23.576,
+          "e": 23.796
+        },
+        {
+          "w": "helipad.",
+          "s": 23.796,
+          "e": 24.383
+        }
+      ]
+    },
+    {
+      "text": "A hovering helicopter builds up static electricity, so the cable touches the deck before anyone grabs it.",
+      "start": 24.603,
+      "end": 31.328,
+      "words": [
+        {
+          "w": "A",
+          "s": 24.603,
+          "e": 24.752
+        },
+        {
+          "w": "hovering",
+          "s": 24.752,
+          "e": 25.35
+        },
+        {
+          "w": "helicopter",
+          "s": 25.35,
+          "e": 26.097
+        },
+        {
+          "w": "builds",
+          "s": 26.097,
+          "e": 26.546
+        },
+        {
+          "w": "up",
+          "s": 26.546,
+          "e": 26.695
+        },
+        {
+          "w": "static",
+          "s": 26.695,
+          "e": 27.144
+        },
+        {
+          "w": "electricity,",
+          "s": 27.144,
+          "e": 28.04
+        },
+        {
+          "w": "so",
+          "s": 28.04,
+          "e": 28.19
+        },
+        {
+          "w": "the",
+          "s": 28.19,
+          "e": 28.414
+        },
+        {
+          "w": "cable",
+          "s": 28.414,
+          "e": 28.787
+        },
+        {
+          "w": "touches",
+          "s": 28.787,
+          "e": 29.311
+        },
+        {
+          "w": "the",
+          "s": 29.311,
+          "e": 29.535
+        },
+        {
+          "w": "deck",
+          "s": 29.535,
+          "e": 29.834
+        },
+        {
+          "w": "before",
+          "s": 29.834,
+          "e": 30.282
+        },
+        {
+          "w": "anyone",
+          "s": 30.282,
+          "e": 30.73
+        },
+        {
+          "w": "grabs",
+          "s": 30.73,
+          "e": 31.104
+        },
+        {
+          "w": "it.",
+          "s": 31.104,
+          "e": 31.328
+        }
+      ]
+    },
+    {
+      "text": "On deck, the swimmer got the passenger seated in the basket.",
+      "start": 31.548,
+      "end": 34.838,
+      "words": [
+        {
+          "w": "On",
+          "s": 31.548,
+          "e": 31.68
+        },
+        {
+          "w": "deck,",
+          "s": 31.68,
+          "e": 32.009
+        },
+        {
+          "w": "the",
+          "s": 32.009,
+          "e": 32.206
+        },
+        {
+          "w": "swimmer",
+          "s": 32.206,
+          "e": 32.667
+        },
+        {
+          "w": "got",
+          "s": 32.667,
+          "e": 32.864
+        },
+        {
+          "w": "the",
+          "s": 32.864,
+          "e": 33.061
+        },
+        {
+          "w": "passenger",
+          "s": 33.061,
+          "e": 33.654
+        },
+        {
+          "w": "seated",
+          "s": 33.654,
+          "e": 34.048
+        },
+        {
+          "w": "in",
+          "s": 34.048,
+          "e": 34.18
+        },
+        {
+          "w": "the",
+          "s": 34.18,
+          "e": 34.377
+        },
+        {
+          "w": "basket.",
+          "s": 34.377,
+          "e": 34.838
+        }
+      ]
+    },
+    {
+      "text": "Then the flight mechanic reeled the basket back up to the door.",
+      "start": 35.058,
+      "end": 38.49,
+      "words": [
+        {
+          "w": "Then",
+          "s": 35.058,
+          "e": 35.322
+        },
+        {
+          "w": "the",
+          "s": 35.322,
+          "e": 35.52
+        },
+        {
+          "w": "flight",
+          "s": 35.52,
+          "e": 35.916
+        },
+        {
+          "w": "mechanic",
+          "s": 35.916,
+          "e": 36.444
+        },
+        {
+          "w": "reeled",
+          "s": 36.444,
+          "e": 36.84
+        },
+        {
+          "w": "the",
+          "s": 36.84,
+          "e": 37.038
+        },
+        {
+          "w": "basket",
+          "s": 37.038,
+          "e": 37.434
+        },
+        {
+          "w": "back",
+          "s": 37.434,
+          "e": 37.698
+        },
+        {
+          "w": "up",
+          "s": 37.698,
+          "e": 37.83
+        },
+        {
+          "w": "to",
+          "s": 37.83,
+          "e": 37.962
+        },
+        {
+          "w": "the",
+          "s": 37.962,
+          "e": 38.16
+        },
+        {
+          "w": "door.",
+          "s": 38.16,
+          "e": 38.49
+        }
+      ]
+    },
+    {
+      "text": "The crew hoisted him aboard and flew him to the Medical University of South Carolina.",
+      "start": 38.71,
+      "end": 44.235,
+      "words": [
+        {
+          "w": "The",
+          "s": 38.71,
+          "e": 38.943
+        },
+        {
+          "w": "crew",
+          "s": 38.943,
+          "e": 39.255
+        },
+        {
+          "w": "hoisted",
+          "s": 39.255,
+          "e": 39.799
+        },
+        {
+          "w": "him",
+          "s": 39.799,
+          "e": 40.033
+        },
+        {
+          "w": "aboard",
+          "s": 40.033,
+          "e": 40.5
+        },
+        {
+          "w": "and",
+          "s": 40.5,
+          "e": 40.733
+        },
+        {
+          "w": "flew",
+          "s": 40.733,
+          "e": 41.045
+        },
+        {
+          "w": "him",
+          "s": 41.045,
+          "e": 41.278
+        },
+        {
+          "w": "to",
+          "s": 41.278,
+          "e": 41.434
+        },
+        {
+          "w": "the",
+          "s": 41.434,
+          "e": 41.667
+        },
+        {
+          "w": "Medical",
+          "s": 41.667,
+          "e": 42.212
+        },
+        {
+          "w": "University",
+          "s": 42.212,
+          "e": 42.99
+        },
+        {
+          "w": "of",
+          "s": 42.99,
+          "e": 43.146
+        },
+        {
+          "w": "South",
+          "s": 43.146,
+          "e": 43.535
+        },
+        {
+          "w": "Carolina.",
+          "s": 43.535,
+          "e": 44.235
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 44.47
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.032
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.8
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261128-11/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261128-11-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261128-11/ccf-20261128-11.mp4"
 }

@@ -1,7 +1,760 @@
 {
   "short_id": "ccf-20261128-20",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-29T05:16:18Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 323 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"1548b6ddfcb810b1534fbba76d9d409d\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T14:27:35Z",
+  "duration": 48.058,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "The most powerful rocket NASA had ever flown turned night into day over Florida.",
+      "start": 0.05,
+      "end": 5.055,
+      "words": [
+        {
+          "w": "The",
+          "s": 0.05,
+          "e": 0.274
+        },
+        {
+          "w": "most",
+          "s": 0.274,
+          "e": 0.573
+        },
+        {
+          "w": "powerful",
+          "s": 0.573,
+          "e": 1.171
+        },
+        {
+          "w": "rocket",
+          "s": 1.171,
+          "e": 1.619
+        },
+        {
+          "w": "NASA",
+          "s": 1.619,
+          "e": 1.918
+        },
+        {
+          "w": "had",
+          "s": 1.918,
+          "e": 2.142
+        },
+        {
+          "w": "ever",
+          "s": 2.142,
+          "e": 2.441
+        },
+        {
+          "w": "flown",
+          "s": 2.441,
+          "e": 2.814
+        },
+        {
+          "w": "turned",
+          "s": 2.814,
+          "e": 3.262
+        },
+        {
+          "w": "night",
+          "s": 3.262,
+          "e": 3.636
+        },
+        {
+          "w": "into",
+          "s": 3.636,
+          "e": 3.935
+        },
+        {
+          "w": "day",
+          "s": 3.935,
+          "e": 4.159
+        },
+        {
+          "w": "over",
+          "s": 4.159,
+          "e": 4.458
+        },
+        {
+          "w": "Florida.",
+          "s": 4.458,
+          "e": 5.055
+        }
+      ]
+    },
+    {
+      "text": "It was Artemis One, lifting off at one forty-seven in the morning on November sixteenth, 2022.",
+      "start": 5.275,
+      "end": 12.681,
+      "words": [
+        {
+          "w": "It",
+          "s": 5.275,
+          "e": 5.463
+        },
+        {
+          "w": "was",
+          "s": 5.463,
+          "e": 5.744
+        },
+        {
+          "w": "Artemis",
+          "s": 5.744,
+          "e": 6.4
+        },
+        {
+          "w": "One,",
+          "s": 6.4,
+          "e": 6.775
+        },
+        {
+          "w": "lifting",
+          "s": 6.775,
+          "e": 7.431
+        },
+        {
+          "w": "off",
+          "s": 7.431,
+          "e": 7.713
+        },
+        {
+          "w": "at",
+          "s": 7.713,
+          "e": 7.9
+        },
+        {
+          "w": "one",
+          "s": 7.9,
+          "e": 8.181
+        },
+        {
+          "w": "forty-seven",
+          "s": 8.181,
+          "e": 9.212
+        },
+        {
+          "w": "in",
+          "s": 9.212,
+          "e": 9.4
+        },
+        {
+          "w": "the",
+          "s": 9.4,
+          "e": 9.681
+        },
+        {
+          "w": "morning",
+          "s": 9.681,
+          "e": 10.337
+        },
+        {
+          "w": "on",
+          "s": 10.337,
+          "e": 10.525
+        },
+        {
+          "w": "November",
+          "s": 10.525,
+          "e": 11.275
+        },
+        {
+          "w": "sixteenth,",
+          "s": 11.275,
+          "e": 12.212
+        },
+        {
+          "w": "2022.",
+          "s": 12.212,
+          "e": 12.681
+        }
+      ]
+    },
+    {
+      "text": "First, the four main engines lit under the orange core stage.",
+      "start": 12.901,
+      "end": 16.772,
+      "words": [
+        {
+          "w": "First,",
+          "s": 12.901,
+          "e": 13.356
+        },
+        {
+          "w": "the",
+          "s": 13.356,
+          "e": 13.584
+        },
+        {
+          "w": "four",
+          "s": 13.584,
+          "e": 13.888
+        },
+        {
+          "w": "main",
+          "s": 13.888,
+          "e": 14.191
+        },
+        {
+          "w": "engines",
+          "s": 14.191,
+          "e": 14.723
+        },
+        {
+          "w": "lit",
+          "s": 14.723,
+          "e": 14.95
+        },
+        {
+          "w": "under",
+          "s": 14.95,
+          "e": 15.33
+        },
+        {
+          "w": "the",
+          "s": 15.33,
+          "e": 15.558
+        },
+        {
+          "w": "orange",
+          "s": 15.558,
+          "e": 16.013
+        },
+        {
+          "w": "core",
+          "s": 16.013,
+          "e": 16.317
+        },
+        {
+          "w": "stage.",
+          "s": 16.317,
+          "e": 16.772
+        }
+      ]
+    },
+    {
+      "text": "Then the two solid rocket boosters fired, and the whole stack left the pad.",
+      "start": 16.992,
+      "end": 21.595,
+      "words": [
+        {
+          "w": "Then",
+          "s": 16.992,
+          "e": 17.289
+        },
+        {
+          "w": "the",
+          "s": 17.289,
+          "e": 17.512
+        },
+        {
+          "w": "two",
+          "s": 17.512,
+          "e": 17.735
+        },
+        {
+          "w": "solid",
+          "s": 17.735,
+          "e": 18.106
+        },
+        {
+          "w": "rocket",
+          "s": 18.106,
+          "e": 18.551
+        },
+        {
+          "w": "boosters",
+          "s": 18.551,
+          "e": 19.145
+        },
+        {
+          "w": "fired,",
+          "s": 19.145,
+          "e": 19.591
+        },
+        {
+          "w": "and",
+          "s": 19.591,
+          "e": 19.814
+        },
+        {
+          "w": "the",
+          "s": 19.814,
+          "e": 20.036
+        },
+        {
+          "w": "whole",
+          "s": 20.036,
+          "e": 20.407
+        },
+        {
+          "w": "stack",
+          "s": 20.407,
+          "e": 20.779
+        },
+        {
+          "w": "left",
+          "s": 20.779,
+          "e": 21.076
+        },
+        {
+          "w": "the",
+          "s": 21.076,
+          "e": 21.298
+        },
+        {
+          "w": "pad.",
+          "s": 21.298,
+          "e": 21.595
+        }
+      ]
+    },
+    {
+      "text": "The engines throttle up to one hundred and four percent of their rated thrust at liftoff.",
+      "start": 21.815,
+      "end": 26.931,
+      "words": [
+        {
+          "w": "The",
+          "s": 21.815,
+          "e": 22.023
+        },
+        {
+          "w": "engines",
+          "s": 22.023,
+          "e": 22.507
+        },
+        {
+          "w": "throttle",
+          "s": 22.507,
+          "e": 23.06
+        },
+        {
+          "w": "up",
+          "s": 23.06,
+          "e": 23.198
+        },
+        {
+          "w": "to",
+          "s": 23.198,
+          "e": 23.336
+        },
+        {
+          "w": "one",
+          "s": 23.336,
+          "e": 23.544
+        },
+        {
+          "w": "hundred",
+          "s": 23.544,
+          "e": 24.028
+        },
+        {
+          "w": "and",
+          "s": 24.028,
+          "e": 24.235
+        },
+        {
+          "w": "four",
+          "s": 24.235,
+          "e": 24.512
+        },
+        {
+          "w": "percent",
+          "s": 24.512,
+          "e": 24.995
+        },
+        {
+          "w": "of",
+          "s": 24.995,
+          "e": 25.134
+        },
+        {
+          "w": "their",
+          "s": 25.134,
+          "e": 25.479
+        },
+        {
+          "w": "rated",
+          "s": 25.479,
+          "e": 25.825
+        },
+        {
+          "w": "thrust",
+          "s": 25.825,
+          "e": 26.24
+        },
+        {
+          "w": "at",
+          "s": 26.24,
+          "e": 26.378
+        },
+        {
+          "w": "liftoff.",
+          "s": 26.378,
+          "e": 26.931
+        }
+      ]
+    },
+    {
+      "text": "To soak up the shock, a sound suppression system floods the mobile launcher with water.",
+      "start": 27.151,
+      "end": 32.467,
+      "words": [
+        {
+          "w": "To",
+          "s": 27.151,
+          "e": 27.295
+        },
+        {
+          "w": "soak",
+          "s": 27.295,
+          "e": 27.582
+        },
+        {
+          "w": "up",
+          "s": 27.582,
+          "e": 27.726
+        },
+        {
+          "w": "the",
+          "s": 27.726,
+          "e": 27.941
+        },
+        {
+          "w": "shock,",
+          "s": 27.941,
+          "e": 28.373
+        },
+        {
+          "w": "a",
+          "s": 28.373,
+          "e": 28.516
+        },
+        {
+          "w": "sound",
+          "s": 28.516,
+          "e": 28.875
+        },
+        {
+          "w": "suppression",
+          "s": 28.875,
+          "e": 29.666
+        },
+        {
+          "w": "system",
+          "s": 29.666,
+          "e": 30.097
+        },
+        {
+          "w": "floods",
+          "s": 30.097,
+          "e": 30.528
+        },
+        {
+          "w": "the",
+          "s": 30.528,
+          "e": 30.743
+        },
+        {
+          "w": "mobile",
+          "s": 30.743,
+          "e": 31.174
+        },
+        {
+          "w": "launcher",
+          "s": 31.174,
+          "e": 31.749
+        },
+        {
+          "w": "with",
+          "s": 31.749,
+          "e": 32.036
+        },
+        {
+          "w": "water.",
+          "s": 32.036,
+          "e": 32.467
+        }
+      ]
+    },
+    {
+      "text": "Tracking cameras followed the flame as it climbed away into the dark.",
+      "start": 32.687,
+      "end": 36.613,
+      "words": [
+        {
+          "w": "Tracking",
+          "s": 32.687,
+          "e": 33.229
+        },
+        {
+          "w": "cameras",
+          "s": 33.229,
+          "e": 33.703
+        },
+        {
+          "w": "followed",
+          "s": 33.703,
+          "e": 34.244
+        },
+        {
+          "w": "the",
+          "s": 34.244,
+          "e": 34.447
+        },
+        {
+          "w": "flame",
+          "s": 34.447,
+          "e": 34.785
+        },
+        {
+          "w": "as",
+          "s": 34.785,
+          "e": 34.921
+        },
+        {
+          "w": "it",
+          "s": 34.921,
+          "e": 35.056
+        },
+        {
+          "w": "climbed",
+          "s": 35.056,
+          "e": 35.53
+        },
+        {
+          "w": "away",
+          "s": 35.53,
+          "e": 35.801
+        },
+        {
+          "w": "into",
+          "s": 35.801,
+          "e": 36.071
+        },
+        {
+          "w": "the",
+          "s": 36.071,
+          "e": 36.274
+        },
+        {
+          "w": "dark.",
+          "s": 36.274,
+          "e": 36.613
+        }
+      ]
+    },
+    {
+      "text": "About two minutes and eleven seconds in, the boosters fell away.",
+      "start": 36.833,
+      "end": 40.696,
+      "words": [
+        {
+          "w": "About",
+          "s": 36.833,
+          "e": 37.19
+        },
+        {
+          "w": "two",
+          "s": 37.19,
+          "e": 37.405
+        },
+        {
+          "w": "minutes",
+          "s": 37.405,
+          "e": 37.906
+        },
+        {
+          "w": "and",
+          "s": 37.906,
+          "e": 38.121
+        },
+        {
+          "w": "eleven",
+          "s": 38.121,
+          "e": 38.55
+        },
+        {
+          "w": "seconds",
+          "s": 38.55,
+          "e": 39.051
+        },
+        {
+          "w": "in,",
+          "s": 39.051,
+          "e": 39.265
+        },
+        {
+          "w": "the",
+          "s": 39.265,
+          "e": 39.48
+        },
+        {
+          "w": "boosters",
+          "s": 39.48,
+          "e": 40.052
+        },
+        {
+          "w": "fell",
+          "s": 40.052,
+          "e": 40.338
+        },
+        {
+          "w": "away.",
+          "s": 40.338,
+          "e": 40.696
+        }
+      ]
+    },
+    {
+      "text": "Artemis One flew all the way through core stage separation, and the uncrewed Orion went on toward the Moon.",
+      "start": 40.916,
+      "end": 47.858,
+      "words": [
+        {
+          "w": "Artemis",
+          "s": 40.916,
+          "e": 41.462
+        },
+        {
+          "w": "One",
+          "s": 41.462,
+          "e": 41.696
+        },
+        {
+          "w": "flew",
+          "s": 41.696,
+          "e": 42.008
+        },
+        {
+          "w": "all",
+          "s": 42.008,
+          "e": 42.242
+        },
+        {
+          "w": "the",
+          "s": 42.242,
+          "e": 42.476
+        },
+        {
+          "w": "way",
+          "s": 42.476,
+          "e": 42.71
+        },
+        {
+          "w": "through",
+          "s": 42.71,
+          "e": 43.256
+        },
+        {
+          "w": "core",
+          "s": 43.256,
+          "e": 43.568
+        },
+        {
+          "w": "stage",
+          "s": 43.568,
+          "e": 43.958
+        },
+        {
+          "w": "separation,",
+          "s": 43.958,
+          "e": 44.816
+        },
+        {
+          "w": "and",
+          "s": 44.816,
+          "e": 45.05
+        },
+        {
+          "w": "the",
+          "s": 45.05,
+          "e": 45.284
+        },
+        {
+          "w": "uncrewed",
+          "s": 45.284,
+          "e": 45.908
+        },
+        {
+          "w": "Orion",
+          "s": 45.908,
+          "e": 46.298
+        },
+        {
+          "w": "went",
+          "s": 46.298,
+          "e": 46.61
+        },
+        {
+          "w": "on",
+          "s": 46.61,
+          "e": 46.766
+        },
+        {
+          "w": "toward",
+          "s": 46.766,
+          "e": 47.234
+        },
+        {
+          "w": "the",
+          "s": 47.234,
+          "e": 47.468
+        },
+        {
+          "w": "Moon.",
+          "s": 47.468,
+          "e": 47.858
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 48.07
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.009
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261128-20/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261128-20-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261128-20/ccf-20261128-20.mp4"
 }

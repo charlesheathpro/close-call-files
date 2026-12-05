@@ -1,7 +1,631 @@
 {
   "short_id": "ccf-20261128-17",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-29T05:00:03Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 244 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"f42dd5c3e86d7ad4e4da37baf0bf698d\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T14:33:07Z",
+  "duration": 41.063,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This pilot's canopy was a few feet from a fuel basket, high over Iraq.",
+      "start": 0.05,
+      "end": 4.589,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.358
+        },
+        {
+          "w": "pilot's",
+          "s": 0.358,
+          "e": 0.896
+        },
+        {
+          "w": "canopy",
+          "s": 0.896,
+          "e": 1.358
+        },
+        {
+          "w": "was",
+          "s": 1.358,
+          "e": 1.589
+        },
+        {
+          "w": "a",
+          "s": 1.589,
+          "e": 1.742
+        },
+        {
+          "w": "few",
+          "s": 1.742,
+          "e": 1.973
+        },
+        {
+          "w": "feet",
+          "s": 1.973,
+          "e": 2.281
+        },
+        {
+          "w": "from",
+          "s": 2.281,
+          "e": 2.589
+        },
+        {
+          "w": "a",
+          "s": 2.589,
+          "e": 2.743
+        },
+        {
+          "w": "fuel",
+          "s": 2.743,
+          "e": 3.05
+        },
+        {
+          "w": "basket,",
+          "s": 3.05,
+          "e": 3.589
+        },
+        {
+          "w": "high",
+          "s": 3.589,
+          "e": 3.897
+        },
+        {
+          "w": "over",
+          "s": 3.897,
+          "e": 4.204
+        },
+        {
+          "w": "Iraq.",
+          "s": 4.204,
+          "e": 4.589
+        }
+      ]
+    },
+    {
+      "text": "The jet was a German Tornado. The tanker was a U.S. Air Force KC-10A Extender.",
+      "start": 4.809,
+      "end": 11.322,
+      "words": [
+        {
+          "w": "The",
+          "s": 4.809,
+          "e": 5.105
+        },
+        {
+          "w": "jet",
+          "s": 5.105,
+          "e": 5.401
+        },
+        {
+          "w": "was",
+          "s": 5.401,
+          "e": 5.697
+        },
+        {
+          "w": "a",
+          "s": 5.697,
+          "e": 5.894
+        },
+        {
+          "w": "German",
+          "s": 5.894,
+          "e": 6.486
+        },
+        {
+          "w": "Tornado.",
+          "s": 6.486,
+          "e": 7.276
+        },
+        {
+          "w": "The",
+          "s": 7.276,
+          "e": 7.572
+        },
+        {
+          "w": "tanker",
+          "s": 7.572,
+          "e": 8.164
+        },
+        {
+          "w": "was",
+          "s": 8.164,
+          "e": 8.46
+        },
+        {
+          "w": "a",
+          "s": 8.46,
+          "e": 8.657
+        },
+        {
+          "w": "U.S.",
+          "s": 8.657,
+          "e": 9.052
+        },
+        {
+          "w": "Air",
+          "s": 9.052,
+          "e": 9.348
+        },
+        {
+          "w": "Force",
+          "s": 9.348,
+          "e": 9.841
+        },
+        {
+          "w": "KC-10A",
+          "s": 9.841,
+          "e": 10.433
+        },
+        {
+          "w": "Extender.",
+          "s": 10.433,
+          "e": 11.322
+        }
+      ]
+    },
+    {
+      "text": "The KC-10 trails a hose with a basket on the end, and the pilot flies a fixed probe straight into it.",
+      "start": 11.542,
+      "end": 18.394,
+      "words": [
+        {
+          "w": "The",
+          "s": 11.542,
+          "e": 11.786
+        },
+        {
+          "w": "KC-10",
+          "s": 11.786,
+          "e": 12.194
+        },
+        {
+          "w": "trails",
+          "s": 12.194,
+          "e": 12.684
+        },
+        {
+          "w": "a",
+          "s": 12.684,
+          "e": 12.847
+        },
+        {
+          "w": "hose",
+          "s": 12.847,
+          "e": 13.173
+        },
+        {
+          "w": "with",
+          "s": 13.173,
+          "e": 13.499
+        },
+        {
+          "w": "a",
+          "s": 13.499,
+          "e": 13.662
+        },
+        {
+          "w": "basket",
+          "s": 13.662,
+          "e": 14.152
+        },
+        {
+          "w": "on",
+          "s": 14.152,
+          "e": 14.315
+        },
+        {
+          "w": "the",
+          "s": 14.315,
+          "e": 14.56
+        },
+        {
+          "w": "end,",
+          "s": 14.56,
+          "e": 14.886
+        },
+        {
+          "w": "and",
+          "s": 14.886,
+          "e": 15.131
+        },
+        {
+          "w": "the",
+          "s": 15.131,
+          "e": 15.376
+        },
+        {
+          "w": "pilot",
+          "s": 15.376,
+          "e": 15.783
+        },
+        {
+          "w": "flies",
+          "s": 15.783,
+          "e": 16.191
+        },
+        {
+          "w": "a",
+          "s": 16.191,
+          "e": 16.354
+        },
+        {
+          "w": "fixed",
+          "s": 16.354,
+          "e": 16.762
+        },
+        {
+          "w": "probe",
+          "s": 16.762,
+          "e": 17.17
+        },
+        {
+          "w": "straight",
+          "s": 17.17,
+          "e": 17.823
+        },
+        {
+          "w": "into",
+          "s": 17.823,
+          "e": 18.149
+        },
+        {
+          "w": "it.",
+          "s": 18.149,
+          "e": 18.394
+        }
+      ]
+    },
+    {
+      "text": "Once the probe locked in, the Tornado had to hold position while fuel ran down the hose.",
+      "start": 18.614,
+      "end": 24.436,
+      "words": [
+        {
+          "w": "Once",
+          "s": 18.614,
+          "e": 18.937
+        },
+        {
+          "w": "the",
+          "s": 18.937,
+          "e": 19.18
+        },
+        {
+          "w": "probe",
+          "s": 19.18,
+          "e": 19.584
+        },
+        {
+          "w": "locked",
+          "s": 19.584,
+          "e": 20.069
+        },
+        {
+          "w": "in,",
+          "s": 20.069,
+          "e": 20.312
+        },
+        {
+          "w": "the",
+          "s": 20.312,
+          "e": 20.555
+        },
+        {
+          "w": "Tornado",
+          "s": 20.555,
+          "e": 21.121
+        },
+        {
+          "w": "had",
+          "s": 21.121,
+          "e": 21.363
+        },
+        {
+          "w": "to",
+          "s": 21.363,
+          "e": 21.525
+        },
+        {
+          "w": "hold",
+          "s": 21.525,
+          "e": 21.849
+        },
+        {
+          "w": "position",
+          "s": 21.849,
+          "e": 22.496
+        },
+        {
+          "w": "while",
+          "s": 22.496,
+          "e": 22.9
+        },
+        {
+          "w": "fuel",
+          "s": 22.9,
+          "e": 23.223
+        },
+        {
+          "w": "ran",
+          "s": 23.223,
+          "e": 23.466
+        },
+        {
+          "w": "down",
+          "s": 23.466,
+          "e": 23.79
+        },
+        {
+          "w": "the",
+          "s": 23.79,
+          "e": 24.032
+        },
+        {
+          "w": "hose.",
+          "s": 24.032,
+          "e": 24.436
+        }
+      ]
+    },
+    {
+      "text": "The flight was in support of Operation Inherent Resolve, in November 2016.",
+      "start": 24.656,
+      "end": 30.798,
+      "words": [
+        {
+          "w": "The",
+          "s": 24.656,
+          "e": 24.949
+        },
+        {
+          "w": "flight",
+          "s": 24.949,
+          "e": 25.534
+        },
+        {
+          "w": "was",
+          "s": 25.534,
+          "e": 25.826
+        },
+        {
+          "w": "in",
+          "s": 25.826,
+          "e": 26.021
+        },
+        {
+          "w": "support",
+          "s": 26.021,
+          "e": 26.704
+        },
+        {
+          "w": "of",
+          "s": 26.704,
+          "e": 26.899
+        },
+        {
+          "w": "Operation",
+          "s": 26.899,
+          "e": 27.776
+        },
+        {
+          "w": "Inherent",
+          "s": 27.776,
+          "e": 28.556
+        },
+        {
+          "w": "Resolve,",
+          "s": 28.556,
+          "e": 29.336
+        },
+        {
+          "w": "in",
+          "s": 29.336,
+          "e": 29.531
+        },
+        {
+          "w": "November",
+          "s": 29.531,
+          "e": 30.31
+        },
+        {
+          "w": "2016.",
+          "s": 30.31,
+          "e": 30.798
+        }
+      ]
+    },
+    {
+      "text": "A camera on the tanker kept rolling as the jet hung behind the hose.",
+      "start": 31.018,
+      "end": 35.353,
+      "words": [
+        {
+          "w": "A",
+          "s": 31.018,
+          "e": 31.173
+        },
+        {
+          "w": "camera",
+          "s": 31.173,
+          "e": 31.637
+        },
+        {
+          "w": "on",
+          "s": 31.637,
+          "e": 31.792
+        },
+        {
+          "w": "the",
+          "s": 31.792,
+          "e": 32.024
+        },
+        {
+          "w": "tanker",
+          "s": 32.024,
+          "e": 32.489
+        },
+        {
+          "w": "kept",
+          "s": 32.489,
+          "e": 32.798
+        },
+        {
+          "w": "rolling",
+          "s": 32.798,
+          "e": 33.34
+        },
+        {
+          "w": "as",
+          "s": 33.34,
+          "e": 33.495
+        },
+        {
+          "w": "the",
+          "s": 33.495,
+          "e": 33.727
+        },
+        {
+          "w": "jet",
+          "s": 33.727,
+          "e": 33.96
+        },
+        {
+          "w": "hung",
+          "s": 33.96,
+          "e": 34.269
+        },
+        {
+          "w": "behind",
+          "s": 34.269,
+          "e": 34.734
+        },
+        {
+          "w": "the",
+          "s": 34.734,
+          "e": 34.966
+        },
+        {
+          "w": "hose.",
+          "s": 34.966,
+          "e": 35.353
+        }
+      ]
+    },
+    {
+      "text": "The KC-10 crew refueled the German Tornado in midair, high over Iraq.",
+      "start": 35.573,
+      "end": 40.863,
+      "words": [
+        {
+          "w": "The",
+          "s": 35.573,
+          "e": 35.847
+        },
+        {
+          "w": "KC-10",
+          "s": 35.847,
+          "e": 36.303
+        },
+        {
+          "w": "crew",
+          "s": 36.303,
+          "e": 36.668
+        },
+        {
+          "w": "refueled",
+          "s": 36.668,
+          "e": 37.397
+        },
+        {
+          "w": "the",
+          "s": 37.397,
+          "e": 37.671
+        },
+        {
+          "w": "German",
+          "s": 37.671,
+          "e": 38.218
+        },
+        {
+          "w": "Tornado",
+          "s": 38.218,
+          "e": 38.856
+        },
+        {
+          "w": "in",
+          "s": 38.856,
+          "e": 39.039
+        },
+        {
+          "w": "midair,",
+          "s": 39.039,
+          "e": 39.677
+        },
+        {
+          "w": "high",
+          "s": 39.677,
+          "e": 40.042
+        },
+        {
+          "w": "over",
+          "s": 40.042,
+          "e": 40.407
+        },
+        {
+          "w": "Iraq.",
+          "s": 40.407,
+          "e": 40.863
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 41.07
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.004
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261128-17/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261128-17-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261128-17/ccf-20261128-17.mp4"
 }
