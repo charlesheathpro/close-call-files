@@ -1,17 +1,17 @@
 {
-  "at": "2026-12-05T18:49:52Z",
+  "at": "2026-12-05T23:30:21Z",
   "healthy": false,
   "numbers": {
-    "dropped": 261,
+    "dropped": 272,
     "uploaded": 346,
-    "passed": 124,
-    "build_failed": 69,
-    "needs_qa": 0,
-    "scheduled_next_48h": 7,
+    "passed": 144,
+    "build_failed": 37,
+    "needs_build": 1,
+    "scheduled_next_48h": 3,
     "scheduled_by_mt_day_future": {
-      "2026-12-05": 6,
+      "2026-12-05": 2,
       "2026-12-06": 1
     }
   },
-  "note": "Only gap is Dec 6 MT, caused by YouTube's daily uploadLimitExceeded cap active until about 02:42Z Dec 6; the upload run on watch fills Dec 6 when it lifts. Supply is ample (passed queue covers about 10 days at the cap), so no editor pass. Harvest running now, builds, uploads and stats landing; no repeated build error in 24 h; no auth or upload_error alerts. QA this run: 44 reviewed, 30 passed (2 after fixes), 14 dropped."
+  "note": "Only gap is Dec 6 MT (1 scheduled), caused by YouTube's daily uploadLimitExceeded cap active until about 02:42Z Dec 6; the next upload run after that fills Dec 6 from the passed queue. Supply is ample (about 13 days of passed Shorts at 10 a day), so no editor pass. Builds, uploads, harvest and stats all landed in the last 30 h; no repeated build error; no auth or upload_error alerts. Note: Wikimedia returns 429 to downloads from the QA container, so preview_shots.py cannot fetch Commons sources here (GitHub builds are unaffected). QA this run: 34 reviewed, 22 passed (2 after fixes), 11 dropped, ccf-20261124-09 fixed and rebuilding."
 }
