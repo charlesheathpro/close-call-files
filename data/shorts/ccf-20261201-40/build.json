@@ -1,7 +1,536 @@
 {
   "short_id": "ccf-20261201-40",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T05:08:24Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 220 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"1d805b75ea7120e26cd64777be9b5521\"}}"
+  "status": "checks_failed",
+  "built_at": "2026-12-05T03:59:17Z",
+  "duration": 33.085,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "One step off the ramp. Then nothing.",
+      "start": 0.05,
+      "end": 2.309,
+      "words": [
+        {
+          "w": "One",
+          "s": 0.05,
+          "e": 0.276
+        },
+        {
+          "w": "step",
+          "s": 0.276,
+          "e": 0.577
+        },
+        {
+          "w": "off",
+          "s": 0.577,
+          "e": 0.803
+        },
+        {
+          "w": "the",
+          "s": 0.803,
+          "e": 1.029
+        },
+        {
+          "w": "ramp.",
+          "s": 1.029,
+          "e": 1.405
+        },
+        {
+          "w": "Then",
+          "s": 1.405,
+          "e": 1.706
+        },
+        {
+          "w": "nothing.",
+          "s": 1.706,
+          "e": 2.309
+        }
+      ]
+    },
+    {
+      "text": "Green Berets of the 10th Special Forces Group jumped with Poland's 6th Airborne Brigade near Krakow, in May twenty twenty four.",
+      "start": 2.529,
+      "end": 11.163,
+      "words": [
+        {
+          "w": "Green",
+          "s": 2.529,
+          "e": 2.932
+        },
+        {
+          "w": "Berets",
+          "s": 2.932,
+          "e": 3.416
+        },
+        {
+          "w": "of",
+          "s": 3.416,
+          "e": 3.578
+        },
+        {
+          "w": "the",
+          "s": 3.578,
+          "e": 3.82
+        },
+        {
+          "w": "10th",
+          "s": 3.82,
+          "e": 4.143
+        },
+        {
+          "w": "Special",
+          "s": 4.143,
+          "e": 4.707
+        },
+        {
+          "w": "Forces",
+          "s": 4.707,
+          "e": 5.192
+        },
+        {
+          "w": "Group",
+          "s": 5.192,
+          "e": 5.595
+        },
+        {
+          "w": "jumped",
+          "s": 5.595,
+          "e": 6.079
+        },
+        {
+          "w": "with",
+          "s": 6.079,
+          "e": 6.402
+        },
+        {
+          "w": "Poland's",
+          "s": 6.402,
+          "e": 7.048
+        },
+        {
+          "w": "6th",
+          "s": 7.048,
+          "e": 7.29
+        },
+        {
+          "w": "Airborne",
+          "s": 7.29,
+          "e": 7.935
+        },
+        {
+          "w": "Brigade",
+          "s": 7.935,
+          "e": 8.5
+        },
+        {
+          "w": "near",
+          "s": 8.5,
+          "e": 8.823
+        },
+        {
+          "w": "Krakow,",
+          "s": 8.823,
+          "e": 9.388
+        },
+        {
+          "w": "in",
+          "s": 9.388,
+          "e": 9.549
+        },
+        {
+          "w": "May",
+          "s": 9.549,
+          "e": 9.791
+        },
+        {
+          "w": "twenty",
+          "s": 9.791,
+          "e": 10.275
+        },
+        {
+          "w": "twenty",
+          "s": 10.275,
+          "e": 10.759
+        },
+        {
+          "w": "four.",
+          "s": 10.759,
+          "e": 11.163
+        }
+      ]
+    },
+    {
+      "text": "Static line jumpers clip to a cable inside the plane, so the line pulls their parachute open as they leave.",
+      "start": 11.383,
+      "end": 18.366,
+      "words": [
+        {
+          "w": "Static",
+          "s": 11.383,
+          "e": 11.854
+        },
+        {
+          "w": "line",
+          "s": 11.854,
+          "e": 12.167
+        },
+        {
+          "w": "jumpers",
+          "s": 12.167,
+          "e": 12.717
+        },
+        {
+          "w": "clip",
+          "s": 12.717,
+          "e": 13.03
+        },
+        {
+          "w": "to",
+          "s": 13.03,
+          "e": 13.187
+        },
+        {
+          "w": "a",
+          "s": 13.187,
+          "e": 13.344
+        },
+        {
+          "w": "cable",
+          "s": 13.344,
+          "e": 13.737
+        },
+        {
+          "w": "inside",
+          "s": 13.737,
+          "e": 14.207
+        },
+        {
+          "w": "the",
+          "s": 14.207,
+          "e": 14.443
+        },
+        {
+          "w": "plane,",
+          "s": 14.443,
+          "e": 14.914
+        },
+        {
+          "w": "so",
+          "s": 14.914,
+          "e": 15.071
+        },
+        {
+          "w": "the",
+          "s": 15.071,
+          "e": 15.306
+        },
+        {
+          "w": "line",
+          "s": 15.306,
+          "e": 15.62
+        },
+        {
+          "w": "pulls",
+          "s": 15.62,
+          "e": 16.012
+        },
+        {
+          "w": "their",
+          "s": 16.012,
+          "e": 16.404
+        },
+        {
+          "w": "parachute",
+          "s": 16.404,
+          "e": 17.111
+        },
+        {
+          "w": "open",
+          "s": 17.111,
+          "e": 17.424
+        },
+        {
+          "w": "as",
+          "s": 17.424,
+          "e": 17.581
+        },
+        {
+          "w": "they",
+          "s": 17.581,
+          "e": 17.895
+        },
+        {
+          "w": "leave.",
+          "s": 17.895,
+          "e": 18.366
+        }
+      ]
+    },
+    {
+      "text": "They go out the side doors, one after another.",
+      "start": 18.586,
+      "end": 21.465,
+      "words": [
+        {
+          "w": "They",
+          "s": 18.586,
+          "e": 18.889
+        },
+        {
+          "w": "go",
+          "s": 18.889,
+          "e": 19.041
+        },
+        {
+          "w": "out",
+          "s": 19.041,
+          "e": 19.268
+        },
+        {
+          "w": "the",
+          "s": 19.268,
+          "e": 19.495
+        },
+        {
+          "w": "side",
+          "s": 19.495,
+          "e": 19.798
+        },
+        {
+          "w": "doors,",
+          "s": 19.798,
+          "e": 20.253
+        },
+        {
+          "w": "one",
+          "s": 20.253,
+          "e": 20.48
+        },
+        {
+          "w": "after",
+          "s": 20.48,
+          "e": 20.859
+        },
+        {
+          "w": "another.",
+          "s": 20.859,
+          "e": 21.465
+        }
+      ]
+    },
+    {
+      "text": "Free fall jumpers dive off the open ramp and pull their own parachutes later.",
+      "start": 21.685,
+      "end": 26.759,
+      "words": [
+        {
+          "w": "Free",
+          "s": 21.685,
+          "e": 22.002
+        },
+        {
+          "w": "fall",
+          "s": 22.002,
+          "e": 22.319
+        },
+        {
+          "w": "jumpers",
+          "s": 22.319,
+          "e": 22.874
+        },
+        {
+          "w": "dive",
+          "s": 22.874,
+          "e": 23.192
+        },
+        {
+          "w": "off",
+          "s": 23.192,
+          "e": 23.429
+        },
+        {
+          "w": "the",
+          "s": 23.429,
+          "e": 23.667
+        },
+        {
+          "w": "open",
+          "s": 23.667,
+          "e": 23.984
+        },
+        {
+          "w": "ramp",
+          "s": 23.984,
+          "e": 24.301
+        },
+        {
+          "w": "and",
+          "s": 24.301,
+          "e": 24.539
+        },
+        {
+          "w": "pull",
+          "s": 24.539,
+          "e": 24.856
+        },
+        {
+          "w": "their",
+          "s": 24.856,
+          "e": 25.253
+        },
+        {
+          "w": "own",
+          "s": 25.253,
+          "e": 25.491
+        },
+        {
+          "w": "parachutes",
+          "s": 25.491,
+          "e": 26.284
+        },
+        {
+          "w": "later.",
+          "s": 26.284,
+          "e": 26.759
+        }
+      ]
+    },
+    {
+      "text": "The American and Polish soldiers made their static line and free fall jumps near Krakow.",
+      "start": 26.979,
+      "end": 32.885,
+      "words": [
+        {
+          "w": "The",
+          "s": 26.979,
+          "e": 27.219
+        },
+        {
+          "w": "American",
+          "s": 27.219,
+          "e": 27.857
+        },
+        {
+          "w": "and",
+          "s": 27.857,
+          "e": 28.097
+        },
+        {
+          "w": "Polish",
+          "s": 28.097,
+          "e": 28.575
+        },
+        {
+          "w": "soldiers",
+          "s": 28.575,
+          "e": 29.214
+        },
+        {
+          "w": "made",
+          "s": 29.214,
+          "e": 29.533
+        },
+        {
+          "w": "their",
+          "s": 29.533,
+          "e": 29.932
+        },
+        {
+          "w": "static",
+          "s": 29.932,
+          "e": 30.411
+        },
+        {
+          "w": "line",
+          "s": 30.411,
+          "e": 30.73
+        },
+        {
+          "w": "and",
+          "s": 30.73,
+          "e": 30.97
+        },
+        {
+          "w": "free",
+          "s": 30.97,
+          "e": 31.289
+        },
+        {
+          "w": "fall",
+          "s": 31.289,
+          "e": 31.608
+        },
+        {
+          "w": "jumps",
+          "s": 31.608,
+          "e": 32.007
+        },
+        {
+          "w": "near",
+          "s": 32.007,
+          "e": 32.326
+        },
+        {
+          "w": "Krakow.",
+          "s": 32.326,
+          "e": 32.885
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 33.1
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.015
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": false,
+      "value": [
+        [
+          "31.466667",
+          "31.9"
+        ]
+      ]
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [
+    "black_frames"
+  ],
+  "render_sheet": "data/shorts/ccf-20261201-40/render_sheet.jpg",
+  "asset_url": null,
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-40/ccf-20261201-40.mp4"
 }

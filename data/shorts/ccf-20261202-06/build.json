@@ -1,7 +1,611 @@
 {
   "short_id": "ccf-20261202-06",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T09:05:08Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 253 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"65bc071267be63e9e00b0528e5113c01\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T03:44:38Z",
+  "duration": 38.746,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This rocket booster flew a satellite partway to space, then came back and landed on its own legs.",
+      "start": 0.05,
+      "end": 6.374,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.362
+        },
+        {
+          "w": "rocket",
+          "s": 0.362,
+          "e": 0.831
+        },
+        {
+          "w": "booster",
+          "s": 0.831,
+          "e": 1.377
+        },
+        {
+          "w": "flew",
+          "s": 1.377,
+          "e": 1.69
+        },
+        {
+          "w": "a",
+          "s": 1.69,
+          "e": 1.846
+        },
+        {
+          "w": "satellite",
+          "s": 1.846,
+          "e": 2.548
+        },
+        {
+          "w": "partway",
+          "s": 2.548,
+          "e": 3.095
+        },
+        {
+          "w": "to",
+          "s": 3.095,
+          "e": 3.251
+        },
+        {
+          "w": "space,",
+          "s": 3.251,
+          "e": 3.719
+        },
+        {
+          "w": "then",
+          "s": 3.719,
+          "e": 4.032
+        },
+        {
+          "w": "came",
+          "s": 4.032,
+          "e": 4.344
+        },
+        {
+          "w": "back",
+          "s": 4.344,
+          "e": 4.656
+        },
+        {
+          "w": "and",
+          "s": 4.656,
+          "e": 4.89
+        },
+        {
+          "w": "landed",
+          "s": 4.89,
+          "e": 5.359
+        },
+        {
+          "w": "on",
+          "s": 5.359,
+          "e": 5.515
+        },
+        {
+          "w": "its",
+          "s": 5.515,
+          "e": 5.749
+        },
+        {
+          "w": "own",
+          "s": 5.749,
+          "e": 5.984
+        },
+        {
+          "w": "legs.",
+          "s": 5.984,
+          "e": 6.374
+        }
+      ]
+    },
+    {
+      "text": "It lifted off from Vandenberg Space Force Base in California on April eleventh, twenty twenty four.",
+      "start": 6.594,
+      "end": 13.355,
+      "words": [
+        {
+          "w": "It",
+          "s": 6.594,
+          "e": 6.755
+        },
+        {
+          "w": "lifted",
+          "s": 6.755,
+          "e": 7.238
+        },
+        {
+          "w": "off",
+          "s": 7.238,
+          "e": 7.479
+        },
+        {
+          "w": "from",
+          "s": 7.479,
+          "e": 7.801
+        },
+        {
+          "w": "Vandenberg",
+          "s": 7.801,
+          "e": 8.606
+        },
+        {
+          "w": "Space",
+          "s": 8.606,
+          "e": 9.009
+        },
+        {
+          "w": "Force",
+          "s": 9.009,
+          "e": 9.411
+        },
+        {
+          "w": "Base",
+          "s": 9.411,
+          "e": 9.733
+        },
+        {
+          "w": "in",
+          "s": 9.733,
+          "e": 9.894
+        },
+        {
+          "w": "California",
+          "s": 9.894,
+          "e": 10.699
+        },
+        {
+          "w": "on",
+          "s": 10.699,
+          "e": 10.86
+        },
+        {
+          "w": "April",
+          "s": 10.86,
+          "e": 11.262
+        },
+        {
+          "w": "eleventh,",
+          "s": 11.262,
+          "e": 11.987
+        },
+        {
+          "w": "twenty",
+          "s": 11.987,
+          "e": 12.47
+        },
+        {
+          "w": "twenty",
+          "s": 12.47,
+          "e": 12.953
+        },
+        {
+          "w": "four.",
+          "s": 12.953,
+          "e": 13.355
+        }
+      ]
+    },
+    {
+      "text": "On top was the first of a new generation of military weather satellites, called WSF-M.",
+      "start": 13.575,
+      "end": 20.103,
+      "words": [
+        {
+          "w": "On",
+          "s": 13.575,
+          "e": 13.754
+        },
+        {
+          "w": "top",
+          "s": 13.754,
+          "e": 14.022
+        },
+        {
+          "w": "was",
+          "s": 14.022,
+          "e": 14.29
+        },
+        {
+          "w": "the",
+          "s": 14.29,
+          "e": 14.559
+        },
+        {
+          "w": "first",
+          "s": 14.559,
+          "e": 15.006
+        },
+        {
+          "w": "of",
+          "s": 15.006,
+          "e": 15.185
+        },
+        {
+          "w": "a",
+          "s": 15.185,
+          "e": 15.364
+        },
+        {
+          "w": "new",
+          "s": 15.364,
+          "e": 15.632
+        },
+        {
+          "w": "generation",
+          "s": 15.632,
+          "e": 16.526
+        },
+        {
+          "w": "of",
+          "s": 16.526,
+          "e": 16.705
+        },
+        {
+          "w": "military",
+          "s": 16.705,
+          "e": 17.42
+        },
+        {
+          "w": "weather",
+          "s": 17.42,
+          "e": 18.046
+        },
+        {
+          "w": "satellites,",
+          "s": 18.046,
+          "e": 19.03
+        },
+        {
+          "w": "called",
+          "s": 19.03,
+          "e": 19.567
+        },
+        {
+          "w": "WSF-M.",
+          "s": 19.567,
+          "e": 20.103
+        }
+      ]
+    },
+    {
+      "text": "Tracking cameras that see heat followed the rocket as its stages split apart, high above the Pacific.",
+      "start": 20.323,
+      "end": 26.57,
+      "words": [
+        {
+          "w": "Tracking",
+          "s": 20.323,
+          "e": 20.911
+        },
+        {
+          "w": "cameras",
+          "s": 20.911,
+          "e": 21.426
+        },
+        {
+          "w": "that",
+          "s": 21.426,
+          "e": 21.72
+        },
+        {
+          "w": "see",
+          "s": 21.72,
+          "e": 21.94
+        },
+        {
+          "w": "heat",
+          "s": 21.94,
+          "e": 22.234
+        },
+        {
+          "w": "followed",
+          "s": 22.234,
+          "e": 22.822
+        },
+        {
+          "w": "the",
+          "s": 22.822,
+          "e": 23.043
+        },
+        {
+          "w": "rocket",
+          "s": 23.043,
+          "e": 23.484
+        },
+        {
+          "w": "as",
+          "s": 23.484,
+          "e": 23.631
+        },
+        {
+          "w": "its",
+          "s": 23.631,
+          "e": 23.851
+        },
+        {
+          "w": "stages",
+          "s": 23.851,
+          "e": 24.292
+        },
+        {
+          "w": "split",
+          "s": 24.292,
+          "e": 24.659
+        },
+        {
+          "w": "apart,",
+          "s": 24.659,
+          "e": 25.1
+        },
+        {
+          "w": "high",
+          "s": 25.1,
+          "e": 25.394
+        },
+        {
+          "w": "above",
+          "s": 25.394,
+          "e": 25.762
+        },
+        {
+          "w": "the",
+          "s": 25.762,
+          "e": 25.982
+        },
+        {
+          "w": "Pacific.",
+          "s": 25.982,
+          "e": 26.57
+        }
+      ]
+    },
+    {
+      "text": "Then the booster flipped around and fired its engines to head back toward the coast.",
+      "start": 26.79,
+      "end": 31.49,
+      "words": [
+        {
+          "w": "Then",
+          "s": 26.79,
+          "e": 27.059
+        },
+        {
+          "w": "the",
+          "s": 27.059,
+          "e": 27.26
+        },
+        {
+          "w": "booster",
+          "s": 27.26,
+          "e": 27.73
+        },
+        {
+          "w": "flipped",
+          "s": 27.73,
+          "e": 28.2
+        },
+        {
+          "w": "around",
+          "s": 28.2,
+          "e": 28.603
+        },
+        {
+          "w": "and",
+          "s": 28.603,
+          "e": 28.805
+        },
+        {
+          "w": "fired",
+          "s": 28.805,
+          "e": 29.14
+        },
+        {
+          "w": "its",
+          "s": 29.14,
+          "e": 29.342
+        },
+        {
+          "w": "engines",
+          "s": 29.342,
+          "e": 29.812
+        },
+        {
+          "w": "to",
+          "s": 29.812,
+          "e": 29.946
+        },
+        {
+          "w": "head",
+          "s": 29.946,
+          "e": 30.215
+        },
+        {
+          "w": "back",
+          "s": 30.215,
+          "e": 30.483
+        },
+        {
+          "w": "toward",
+          "s": 30.483,
+          "e": 30.886
+        },
+        {
+          "w": "the",
+          "s": 30.886,
+          "e": 31.088
+        },
+        {
+          "w": "coast.",
+          "s": 31.088,
+          "e": 31.49
+        }
+      ]
+    },
+    {
+      "text": "Seconds before touchdown, it relit one more time to slow down.",
+      "start": 31.71,
+      "end": 35.941,
+      "words": [
+        {
+          "w": "Seconds",
+          "s": 31.71,
+          "e": 32.28
+        },
+        {
+          "w": "before",
+          "s": 32.28,
+          "e": 32.768
+        },
+        {
+          "w": "touchdown,",
+          "s": 32.768,
+          "e": 33.582
+        },
+        {
+          "w": "it",
+          "s": 33.582,
+          "e": 33.745
+        },
+        {
+          "w": "relit",
+          "s": 33.745,
+          "e": 34.151
+        },
+        {
+          "w": "one",
+          "s": 34.151,
+          "e": 34.396
+        },
+        {
+          "w": "more",
+          "s": 34.396,
+          "e": 34.721
+        },
+        {
+          "w": "time",
+          "s": 34.721,
+          "e": 35.046
+        },
+        {
+          "w": "to",
+          "s": 35.046,
+          "e": 35.209
+        },
+        {
+          "w": "slow",
+          "s": 35.209,
+          "e": 35.535
+        },
+        {
+          "w": "down.",
+          "s": 35.535,
+          "e": 35.941
+        }
+      ]
+    },
+    {
+      "text": "It set down upright in a cloud of dust.",
+      "start": 36.161,
+      "end": 38.546,
+      "words": [
+        {
+          "w": "It",
+          "s": 36.161,
+          "e": 36.311
+        },
+        {
+          "w": "set",
+          "s": 36.311,
+          "e": 36.534
+        },
+        {
+          "w": "down",
+          "s": 36.534,
+          "e": 36.832
+        },
+        {
+          "w": "upright",
+          "s": 36.832,
+          "e": 37.354
+        },
+        {
+          "w": "in",
+          "s": 37.354,
+          "e": 37.503
+        },
+        {
+          "w": "a",
+          "s": 37.503,
+          "e": 37.652
+        },
+        {
+          "w": "cloud",
+          "s": 37.652,
+          "e": 38.025
+        },
+        {
+          "w": "of",
+          "s": 38.025,
+          "e": 38.174
+        },
+        {
+          "w": "dust.",
+          "s": 38.174,
+          "e": 38.546
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 38.77
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.021
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-06/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-06-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-06/ccf-20261202-06.mp4"
 }

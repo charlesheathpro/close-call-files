@@ -1,7 +1,701 @@
 {
   "short_id": "ccf-20261202-05",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T09:02:27Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 303 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"b320e24b3ed8b6999cc80bb2faa553e5\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T03:47:13Z",
+  "duration": 45.694,
+  "source_resolution": "960x540",
+  "timeline": [
+    {
+      "text": "Four men in an open boat, slamming through the Gulf at full throttle, with a helicopter right on top of them.",
+      "start": 0.05,
+      "end": 7.05,
+      "words": [
+        {
+          "w": "Four",
+          "s": 0.05,
+          "e": 0.361
+        },
+        {
+          "w": "men",
+          "s": 0.361,
+          "e": 0.594
+        },
+        {
+          "w": "in",
+          "s": 0.594,
+          "e": 0.75
+        },
+        {
+          "w": "an",
+          "s": 0.75,
+          "e": 0.906
+        },
+        {
+          "w": "open",
+          "s": 0.906,
+          "e": 1.217
+        },
+        {
+          "w": "boat,",
+          "s": 1.217,
+          "e": 1.606
+        },
+        {
+          "w": "slamming",
+          "s": 1.606,
+          "e": 2.228
+        },
+        {
+          "w": "through",
+          "s": 2.228,
+          "e": 2.772
+        },
+        {
+          "w": "the",
+          "s": 2.772,
+          "e": 3.006
+        },
+        {
+          "w": "Gulf",
+          "s": 3.006,
+          "e": 3.317
+        },
+        {
+          "w": "at",
+          "s": 3.317,
+          "e": 3.472
+        },
+        {
+          "w": "full",
+          "s": 3.472,
+          "e": 3.784
+        },
+        {
+          "w": "throttle,",
+          "s": 3.784,
+          "e": 4.484
+        },
+        {
+          "w": "with",
+          "s": 4.484,
+          "e": 4.795
+        },
+        {
+          "w": "a",
+          "s": 4.795,
+          "e": 4.95
+        },
+        {
+          "w": "helicopter",
+          "s": 4.95,
+          "e": 5.728
+        },
+        {
+          "w": "right",
+          "s": 5.728,
+          "e": 6.117
+        },
+        {
+          "w": "on",
+          "s": 6.117,
+          "e": 6.273
+        },
+        {
+          "w": "top",
+          "s": 6.273,
+          "e": 6.506
+        },
+        {
+          "w": "of",
+          "s": 6.506,
+          "e": 6.662
+        },
+        {
+          "w": "them.",
+          "s": 6.662,
+          "e": 7.05
+        }
+      ]
+    },
+    {
+      "text": "This is a lancha, fishing illegally in U.S. waters off Texas on December twenty ninth, twenty fourteen.",
+      "start": 7.27,
+      "end": 14.479,
+      "words": [
+        {
+          "w": "This",
+          "s": 7.27,
+          "e": 7.598
+        },
+        {
+          "w": "is",
+          "s": 7.598,
+          "e": 7.762
+        },
+        {
+          "w": "a",
+          "s": 7.762,
+          "e": 7.926
+        },
+        {
+          "w": "lancha,",
+          "s": 7.926,
+          "e": 8.499
+        },
+        {
+          "w": "fishing",
+          "s": 8.499,
+          "e": 9.073
+        },
+        {
+          "w": "illegally",
+          "s": 9.073,
+          "e": 9.81
+        },
+        {
+          "w": "in",
+          "s": 9.81,
+          "e": 9.974
+        },
+        {
+          "w": "U.S.",
+          "s": 9.974,
+          "e": 10.301
+        },
+        {
+          "w": "waters",
+          "s": 10.301,
+          "e": 10.793
+        },
+        {
+          "w": "off",
+          "s": 10.793,
+          "e": 11.039
+        },
+        {
+          "w": "Texas",
+          "s": 11.039,
+          "e": 11.448
+        },
+        {
+          "w": "on",
+          "s": 11.448,
+          "e": 11.612
+        },
+        {
+          "w": "December",
+          "s": 11.612,
+          "e": 12.267
+        },
+        {
+          "w": "twenty",
+          "s": 12.267,
+          "e": 12.759
+        },
+        {
+          "w": "ninth,",
+          "s": 12.759,
+          "e": 13.25
+        },
+        {
+          "w": "twenty",
+          "s": 13.25,
+          "e": 13.742
+        },
+        {
+          "w": "fourteen.",
+          "s": 13.742,
+          "e": 14.479
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard MH-65 Dolphin crew from Air Station Corpus Christi tracked it from above.",
+      "start": 14.699,
+      "end": 21.564,
+      "words": [
+        {
+          "w": "A",
+          "s": 14.699,
+          "e": 14.885
+        },
+        {
+          "w": "Coast",
+          "s": 14.885,
+          "e": 15.348
+        },
+        {
+          "w": "Guard",
+          "s": 15.348,
+          "e": 15.812
+        },
+        {
+          "w": "MH-65",
+          "s": 15.812,
+          "e": 16.276
+        },
+        {
+          "w": "Dolphin",
+          "s": 16.276,
+          "e": 16.925
+        },
+        {
+          "w": "crew",
+          "s": 16.925,
+          "e": 17.296
+        },
+        {
+          "w": "from",
+          "s": 17.296,
+          "e": 17.667
+        },
+        {
+          "w": "Air",
+          "s": 17.667,
+          "e": 17.946
+        },
+        {
+          "w": "Station",
+          "s": 17.946,
+          "e": 18.595
+        },
+        {
+          "w": "Corpus",
+          "s": 18.595,
+          "e": 19.152
+        },
+        {
+          "w": "Christi",
+          "s": 19.152,
+          "e": 19.801
+        },
+        {
+          "w": "tracked",
+          "s": 19.801,
+          "e": 20.45
+        },
+        {
+          "w": "it",
+          "s": 20.45,
+          "e": 20.636
+        },
+        {
+          "w": "from",
+          "s": 20.636,
+          "e": 21.007
+        },
+        {
+          "w": "above.",
+          "s": 21.007,
+          "e": 21.564
+        }
+      ]
+    },
+    {
+      "text": "Lanchas are long, narrow boats with one big outboard, fast enough to slip across the maritime border and run back before a patrol boat arrives.",
+      "start": 21.784,
+      "end": 31.802,
+      "words": [
+        {
+          "w": "Lanchas",
+          "s": 21.784,
+          "e": 22.368
+        },
+        {
+          "w": "are",
+          "s": 22.368,
+          "e": 22.618
+        },
+        {
+          "w": "long,",
+          "s": 22.618,
+          "e": 23.036
+        },
+        {
+          "w": "narrow",
+          "s": 23.036,
+          "e": 23.537
+        },
+        {
+          "w": "boats",
+          "s": 23.537,
+          "e": 23.954
+        },
+        {
+          "w": "with",
+          "s": 23.954,
+          "e": 24.288
+        },
+        {
+          "w": "one",
+          "s": 24.288,
+          "e": 24.539
+        },
+        {
+          "w": "big",
+          "s": 24.539,
+          "e": 24.789
+        },
+        {
+          "w": "outboard,",
+          "s": 24.789,
+          "e": 25.541
+        },
+        {
+          "w": "fast",
+          "s": 25.541,
+          "e": 25.875
+        },
+        {
+          "w": "enough",
+          "s": 25.875,
+          "e": 26.376
+        },
+        {
+          "w": "to",
+          "s": 26.376,
+          "e": 26.543
+        },
+        {
+          "w": "slip",
+          "s": 26.543,
+          "e": 26.877
+        },
+        {
+          "w": "across",
+          "s": 26.877,
+          "e": 27.377
+        },
+        {
+          "w": "the",
+          "s": 27.377,
+          "e": 27.628
+        },
+        {
+          "w": "maritime",
+          "s": 27.628,
+          "e": 28.296
+        },
+        {
+          "w": "border",
+          "s": 28.296,
+          "e": 28.797
+        },
+        {
+          "w": "and",
+          "s": 28.797,
+          "e": 29.047
+        },
+        {
+          "w": "run",
+          "s": 29.047,
+          "e": 29.298
+        },
+        {
+          "w": "back",
+          "s": 29.298,
+          "e": 29.632
+        },
+        {
+          "w": "before",
+          "s": 29.632,
+          "e": 30.133
+        },
+        {
+          "w": "a",
+          "s": 30.133,
+          "e": 30.3
+        },
+        {
+          "w": "patrol",
+          "s": 30.3,
+          "e": 30.801
+        },
+        {
+          "w": "boat",
+          "s": 30.801,
+          "e": 31.135
+        },
+        {
+          "w": "arrives.",
+          "s": 31.135,
+          "e": 31.802
+        }
+      ]
+    },
+    {
+      "text": "The helicopter stayed with them through every turn.",
+      "start": 32.022,
+      "end": 34.655,
+      "words": [
+        {
+          "w": "The",
+          "s": 32.022,
+          "e": 32.202
+        },
+        {
+          "w": "helicopter",
+          "s": 32.202,
+          "e": 32.8
+        },
+        {
+          "w": "stayed",
+          "s": 32.8,
+          "e": 33.159
+        },
+        {
+          "w": "with",
+          "s": 33.159,
+          "e": 33.398
+        },
+        {
+          "w": "them",
+          "s": 33.398,
+          "e": 33.638
+        },
+        {
+          "w": "through",
+          "s": 33.638,
+          "e": 34.056
+        },
+        {
+          "w": "every",
+          "s": 34.056,
+          "e": 34.356
+        },
+        {
+          "w": "turn.",
+          "s": 34.356,
+          "e": 34.655
+        }
+      ]
+    },
+    {
+      "text": "Nine miles into the chase, a Coast Guard boat crew caught up.",
+      "start": 34.875,
+      "end": 38.679,
+      "words": [
+        {
+          "w": "Nine",
+          "s": 34.875,
+          "e": 35.173
+        },
+        {
+          "w": "miles",
+          "s": 35.173,
+          "e": 35.546
+        },
+        {
+          "w": "into",
+          "s": 35.546,
+          "e": 35.844
+        },
+        {
+          "w": "the",
+          "s": 35.844,
+          "e": 36.068
+        },
+        {
+          "w": "chase,",
+          "s": 36.068,
+          "e": 36.516
+        },
+        {
+          "w": "a",
+          "s": 36.516,
+          "e": 36.665
+        },
+        {
+          "w": "Coast",
+          "s": 36.665,
+          "e": 37.038
+        },
+        {
+          "w": "Guard",
+          "s": 37.038,
+          "e": 37.411
+        },
+        {
+          "w": "boat",
+          "s": 37.411,
+          "e": 37.709
+        },
+        {
+          "w": "crew",
+          "s": 37.709,
+          "e": 38.007
+        },
+        {
+          "w": "caught",
+          "s": 38.007,
+          "e": 38.455
+        },
+        {
+          "w": "up.",
+          "s": 38.455,
+          "e": 38.679
+        }
+      ]
+    },
+    {
+      "text": "The boat crew stopped the lancha, and all four people and their gear were turned over to Customs and Border Protection.",
+      "start": 38.899,
+      "end": 45.494,
+      "words": [
+        {
+          "w": "The",
+          "s": 38.899,
+          "e": 39.098
+        },
+        {
+          "w": "boat",
+          "s": 39.098,
+          "e": 39.365
+        },
+        {
+          "w": "crew",
+          "s": 39.365,
+          "e": 39.631
+        },
+        {
+          "w": "stopped",
+          "s": 39.631,
+          "e": 40.098
+        },
+        {
+          "w": "the",
+          "s": 40.098,
+          "e": 40.298
+        },
+        {
+          "w": "lancha,",
+          "s": 40.298,
+          "e": 40.764
+        },
+        {
+          "w": "and",
+          "s": 40.764,
+          "e": 40.964
+        },
+        {
+          "w": "all",
+          "s": 40.964,
+          "e": 41.164
+        },
+        {
+          "w": "four",
+          "s": 41.164,
+          "e": 41.43
+        },
+        {
+          "w": "people",
+          "s": 41.43,
+          "e": 41.83
+        },
+        {
+          "w": "and",
+          "s": 41.83,
+          "e": 42.03
+        },
+        {
+          "w": "their",
+          "s": 42.03,
+          "e": 42.363
+        },
+        {
+          "w": "gear",
+          "s": 42.363,
+          "e": 42.629
+        },
+        {
+          "w": "were",
+          "s": 42.629,
+          "e": 42.896
+        },
+        {
+          "w": "turned",
+          "s": 42.896,
+          "e": 43.295
+        },
+        {
+          "w": "over",
+          "s": 43.295,
+          "e": 43.562
+        },
+        {
+          "w": "to",
+          "s": 43.562,
+          "e": 43.695
+        },
+        {
+          "w": "Customs",
+          "s": 43.695,
+          "e": 44.161
+        },
+        {
+          "w": "and",
+          "s": 44.161,
+          "e": 44.361
+        },
+        {
+          "w": "Border",
+          "s": 44.361,
+          "e": 44.761
+        },
+        {
+          "w": "Protection.",
+          "s": 44.761,
+          "e": 45.494
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 45.7
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.006
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-05/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-05-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-05/ccf-20261202-05.mp4"
 }

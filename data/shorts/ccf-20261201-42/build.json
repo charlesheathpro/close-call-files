@@ -1,7 +1,492 @@
 {
   "short_id": "ccf-20261201-42",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T05:12:03Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 204 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"ebd9e6e33490c0d10e949ad29d355e1f\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T03:56:04Z",
+  "duration": 31.784,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "Sixty miles out in the Gulf, a rescue litter rises toward the helicopter.",
+      "start": 0.05,
+      "end": 5.019,
+      "words": [
+        {
+          "w": "Sixty",
+          "s": 0.05,
+          "e": 0.451
+        },
+        {
+          "w": "miles",
+          "s": 0.451,
+          "e": 0.852
+        },
+        {
+          "w": "out",
+          "s": 0.852,
+          "e": 1.092
+        },
+        {
+          "w": "in",
+          "s": 1.092,
+          "e": 1.252
+        },
+        {
+          "w": "the",
+          "s": 1.252,
+          "e": 1.493
+        },
+        {
+          "w": "Gulf,",
+          "s": 1.493,
+          "e": 1.893
+        },
+        {
+          "w": "a",
+          "s": 1.893,
+          "e": 2.054
+        },
+        {
+          "w": "rescue",
+          "s": 2.054,
+          "e": 2.535
+        },
+        {
+          "w": "litter",
+          "s": 2.535,
+          "e": 3.016
+        },
+        {
+          "w": "rises",
+          "s": 3.016,
+          "e": 3.416
+        },
+        {
+          "w": "toward",
+          "s": 3.416,
+          "e": 3.897
+        },
+        {
+          "w": "the",
+          "s": 3.897,
+          "e": 4.138
+        },
+        {
+          "w": "helicopter.",
+          "s": 4.138,
+          "e": 5.019
+        }
+      ]
+    },
+    {
+      "text": "A man south of Grand Isle, Louisiana, needed a hospital, in August twenty seventeen.",
+      "start": 5.239,
+      "end": 11.126,
+      "words": [
+        {
+          "w": "A",
+          "s": 5.239,
+          "e": 5.401
+        },
+        {
+          "w": "man",
+          "s": 5.401,
+          "e": 5.643
+        },
+        {
+          "w": "south",
+          "s": 5.643,
+          "e": 6.046
+        },
+        {
+          "w": "of",
+          "s": 6.046,
+          "e": 6.207
+        },
+        {
+          "w": "Grand",
+          "s": 6.207,
+          "e": 6.61
+        },
+        {
+          "w": "Isle,",
+          "s": 6.61,
+          "e": 7.013
+        },
+        {
+          "w": "Louisiana,",
+          "s": 7.013,
+          "e": 7.82
+        },
+        {
+          "w": "needed",
+          "s": 7.82,
+          "e": 8.304
+        },
+        {
+          "w": "a",
+          "s": 8.304,
+          "e": 8.465
+        },
+        {
+          "w": "hospital,",
+          "s": 8.465,
+          "e": 9.191
+        },
+        {
+          "w": "in",
+          "s": 9.191,
+          "e": 9.352
+        },
+        {
+          "w": "August",
+          "s": 9.352,
+          "e": 9.836
+        },
+        {
+          "w": "twenty",
+          "s": 9.836,
+          "e": 10.32
+        },
+        {
+          "w": "seventeen.",
+          "s": 10.32,
+          "e": 11.126
+        }
+      ]
+    },
+    {
+      "text": "An MH-65 Dolphin crew from Air Station New Orleans reached him around eleven thirty in the morning.",
+      "start": 11.346,
+      "end": 18.663,
+      "words": [
+        {
+          "w": "An",
+          "s": 11.346,
+          "e": 11.522
+        },
+        {
+          "w": "MH-65",
+          "s": 11.522,
+          "e": 11.963
+        },
+        {
+          "w": "Dolphin",
+          "s": 11.963,
+          "e": 12.58
+        },
+        {
+          "w": "crew",
+          "s": 12.58,
+          "e": 12.933
+        },
+        {
+          "w": "from",
+          "s": 12.933,
+          "e": 13.285
+        },
+        {
+          "w": "Air",
+          "s": 13.285,
+          "e": 13.55
+        },
+        {
+          "w": "Station",
+          "s": 13.55,
+          "e": 14.167
+        },
+        {
+          "w": "New",
+          "s": 14.167,
+          "e": 14.431
+        },
+        {
+          "w": "Orleans",
+          "s": 14.431,
+          "e": 15.049
+        },
+        {
+          "w": "reached",
+          "s": 15.049,
+          "e": 15.666
+        },
+        {
+          "w": "him",
+          "s": 15.666,
+          "e": 15.93
+        },
+        {
+          "w": "around",
+          "s": 15.93,
+          "e": 16.459
+        },
+        {
+          "w": "eleven",
+          "s": 16.459,
+          "e": 16.988
+        },
+        {
+          "w": "thirty",
+          "s": 16.988,
+          "e": 17.517
+        },
+        {
+          "w": "in",
+          "s": 17.517,
+          "e": 17.693
+        },
+        {
+          "w": "the",
+          "s": 17.693,
+          "e": 17.958
+        },
+        {
+          "w": "morning.",
+          "s": 17.958,
+          "e": 18.663
+        }
+      ]
+    },
+    {
+      "text": "The hoist operator guides the cable by hand, so the litter does not spin in the rotor wash.",
+      "start": 18.883,
+      "end": 24.66,
+      "words": [
+        {
+          "w": "The",
+          "s": 18.883,
+          "e": 19.117
+        },
+        {
+          "w": "hoist",
+          "s": 19.117,
+          "e": 19.507
+        },
+        {
+          "w": "operator",
+          "s": 19.507,
+          "e": 20.132
+        },
+        {
+          "w": "guides",
+          "s": 20.132,
+          "e": 20.6
+        },
+        {
+          "w": "the",
+          "s": 20.6,
+          "e": 20.835
+        },
+        {
+          "w": "cable",
+          "s": 20.835,
+          "e": 21.225
+        },
+        {
+          "w": "by",
+          "s": 21.225,
+          "e": 21.381
+        },
+        {
+          "w": "hand,",
+          "s": 21.381,
+          "e": 21.771
+        },
+        {
+          "w": "so",
+          "s": 21.771,
+          "e": 21.928
+        },
+        {
+          "w": "the",
+          "s": 21.928,
+          "e": 22.162
+        },
+        {
+          "w": "litter",
+          "s": 22.162,
+          "e": 22.63
+        },
+        {
+          "w": "does",
+          "s": 22.63,
+          "e": 22.942
+        },
+        {
+          "w": "not",
+          "s": 22.942,
+          "e": 23.177
+        },
+        {
+          "w": "spin",
+          "s": 23.177,
+          "e": 23.489
+        },
+        {
+          "w": "in",
+          "s": 23.489,
+          "e": 23.645
+        },
+        {
+          "w": "the",
+          "s": 23.645,
+          "e": 23.879
+        },
+        {
+          "w": "rotor",
+          "s": 23.879,
+          "e": 24.27
+        },
+        {
+          "w": "wash.",
+          "s": 24.27,
+          "e": 24.66
+        }
+      ]
+    },
+    {
+      "text": "The crew hoisted the man and flew him to West Jefferson Medical Center in Marrero, in stable condition.",
+      "start": 24.88,
+      "end": 31.584,
+      "words": [
+        {
+          "w": "The",
+          "s": 24.88,
+          "e": 25.114
+        },
+        {
+          "w": "crew",
+          "s": 25.114,
+          "e": 25.426
+        },
+        {
+          "w": "hoisted",
+          "s": 25.426,
+          "e": 25.971
+        },
+        {
+          "w": "the",
+          "s": 25.971,
+          "e": 26.205
+        },
+        {
+          "w": "man",
+          "s": 26.205,
+          "e": 26.439
+        },
+        {
+          "w": "and",
+          "s": 26.439,
+          "e": 26.673
+        },
+        {
+          "w": "flew",
+          "s": 26.673,
+          "e": 26.985
+        },
+        {
+          "w": "him",
+          "s": 26.985,
+          "e": 27.218
+        },
+        {
+          "w": "to",
+          "s": 27.218,
+          "e": 27.374
+        },
+        {
+          "w": "West",
+          "s": 27.374,
+          "e": 27.686
+        },
+        {
+          "w": "Jefferson",
+          "s": 27.686,
+          "e": 28.388
+        },
+        {
+          "w": "Medical",
+          "s": 28.388,
+          "e": 28.933
+        },
+        {
+          "w": "Center",
+          "s": 28.933,
+          "e": 29.401
+        },
+        {
+          "w": "in",
+          "s": 29.401,
+          "e": 29.557
+        },
+        {
+          "w": "Marrero,",
+          "s": 29.557,
+          "e": 30.18
+        },
+        {
+          "w": "in",
+          "s": 30.18,
+          "e": 30.336
+        },
+        {
+          "w": "stable",
+          "s": 30.336,
+          "e": 30.804
+        },
+        {
+          "w": "condition.",
+          "s": 30.804,
+          "e": 31.583
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 31.8
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.016
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-42/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-42-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-42/ccf-20261201-42.mp4"
 }

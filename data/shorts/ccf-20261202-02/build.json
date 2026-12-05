@@ -1,7 +1,539 @@
 {
   "short_id": "ccf-20261202-02",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T08:52:58Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 209 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"d82d1990a3a77420dd572ac65f68062d\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T03:51:46Z",
+  "duration": 32.166,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This rocket booster had already flown once, and now it was going back up.",
+      "start": 0.05,
+      "end": 4.788,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.366
+        },
+        {
+          "w": "rocket",
+          "s": 0.366,
+          "e": 0.84
+        },
+        {
+          "w": "booster",
+          "s": 0.84,
+          "e": 1.392
+        },
+        {
+          "w": "had",
+          "s": 1.392,
+          "e": 1.629
+        },
+        {
+          "w": "already",
+          "s": 1.629,
+          "e": 2.182
+        },
+        {
+          "w": "flown",
+          "s": 2.182,
+          "e": 2.577
+        },
+        {
+          "w": "once,",
+          "s": 2.577,
+          "e": 2.972
+        },
+        {
+          "w": "and",
+          "s": 2.972,
+          "e": 3.208
+        },
+        {
+          "w": "now",
+          "s": 3.208,
+          "e": 3.445
+        },
+        {
+          "w": "it",
+          "s": 3.445,
+          "e": 3.603
+        },
+        {
+          "w": "was",
+          "s": 3.603,
+          "e": 3.84
+        },
+        {
+          "w": "going",
+          "s": 3.84,
+          "e": 4.235
+        },
+        {
+          "w": "back",
+          "s": 4.235,
+          "e": 4.551
+        },
+        {
+          "w": "up.",
+          "s": 4.551,
+          "e": 4.788
+        }
+      ]
+    },
+    {
+      "text": "This is New Glenn lifting off from Space Launch Complex Thirty Six at Cape Canaveral, on April nineteenth, twenty twenty six.",
+      "start": 5.008,
+      "end": 13.332,
+      "words": [
+        {
+          "w": "This",
+          "s": 5.008,
+          "e": 5.325
+        },
+        {
+          "w": "is",
+          "s": 5.325,
+          "e": 5.483
+        },
+        {
+          "w": "New",
+          "s": 5.483,
+          "e": 5.721
+        },
+        {
+          "w": "Glenn",
+          "s": 5.721,
+          "e": 6.118
+        },
+        {
+          "w": "lifting",
+          "s": 6.118,
+          "e": 6.673
+        },
+        {
+          "w": "off",
+          "s": 6.673,
+          "e": 6.91
+        },
+        {
+          "w": "from",
+          "s": 6.91,
+          "e": 7.227
+        },
+        {
+          "w": "Space",
+          "s": 7.227,
+          "e": 7.624
+        },
+        {
+          "w": "Launch",
+          "s": 7.624,
+          "e": 8.099
+        },
+        {
+          "w": "Complex",
+          "s": 8.099,
+          "e": 8.654
+        },
+        {
+          "w": "Thirty",
+          "s": 8.654,
+          "e": 9.13
+        },
+        {
+          "w": "Six",
+          "s": 9.13,
+          "e": 9.368
+        },
+        {
+          "w": "at",
+          "s": 9.368,
+          "e": 9.526
+        },
+        {
+          "w": "Cape",
+          "s": 9.526,
+          "e": 9.844
+        },
+        {
+          "w": "Canaveral,",
+          "s": 9.844,
+          "e": 10.636
+        },
+        {
+          "w": "on",
+          "s": 10.636,
+          "e": 10.795
+        },
+        {
+          "w": "April",
+          "s": 10.795,
+          "e": 11.191
+        },
+        {
+          "w": "nineteenth,",
+          "s": 11.191,
+          "e": 12.063
+        },
+        {
+          "w": "twenty",
+          "s": 12.063,
+          "e": 12.539
+        },
+        {
+          "w": "twenty",
+          "s": 12.539,
+          "e": 13.015
+        },
+        {
+          "w": "six.",
+          "s": 13.015,
+          "e": 13.332
+        }
+      ]
+    },
+    {
+      "text": "It was the first time a New Glenn first stage had ever been reused.",
+      "start": 13.552,
+      "end": 17.857,
+      "words": [
+        {
+          "w": "It",
+          "s": 13.552,
+          "e": 13.708
+        },
+        {
+          "w": "was",
+          "s": 13.708,
+          "e": 13.943
+        },
+        {
+          "w": "the",
+          "s": 13.943,
+          "e": 14.178
+        },
+        {
+          "w": "first",
+          "s": 14.178,
+          "e": 14.569
+        },
+        {
+          "w": "time",
+          "s": 14.569,
+          "e": 14.883
+        },
+        {
+          "w": "a",
+          "s": 14.883,
+          "e": 15.039
+        },
+        {
+          "w": "New",
+          "s": 15.039,
+          "e": 15.274
+        },
+        {
+          "w": "Glenn",
+          "s": 15.274,
+          "e": 15.665
+        },
+        {
+          "w": "first",
+          "s": 15.665,
+          "e": 16.057
+        },
+        {
+          "w": "stage",
+          "s": 16.057,
+          "e": 16.448
+        },
+        {
+          "w": "had",
+          "s": 16.448,
+          "e": 16.683
+        },
+        {
+          "w": "ever",
+          "s": 16.683,
+          "e": 16.996
+        },
+        {
+          "w": "been",
+          "s": 16.996,
+          "e": 17.309
+        },
+        {
+          "w": "reused.",
+          "s": 17.309,
+          "e": 17.857
+        }
+      ]
+    },
+    {
+      "text": "Reusing a booster cuts the cost of every launch and lets a company fly far more often.",
+      "start": 18.077,
+      "end": 23.725,
+      "words": [
+        {
+          "w": "Reusing",
+          "s": 18.077,
+          "e": 18.626
+        },
+        {
+          "w": "a",
+          "s": 18.626,
+          "e": 18.783
+        },
+        {
+          "w": "booster",
+          "s": 18.783,
+          "e": 19.332
+        },
+        {
+          "w": "cuts",
+          "s": 19.332,
+          "e": 19.646
+        },
+        {
+          "w": "the",
+          "s": 19.646,
+          "e": 19.881
+        },
+        {
+          "w": "cost",
+          "s": 19.881,
+          "e": 20.195
+        },
+        {
+          "w": "of",
+          "s": 20.195,
+          "e": 20.352
+        },
+        {
+          "w": "every",
+          "s": 20.352,
+          "e": 20.744
+        },
+        {
+          "w": "launch",
+          "s": 20.744,
+          "e": 21.215
+        },
+        {
+          "w": "and",
+          "s": 21.215,
+          "e": 21.45
+        },
+        {
+          "w": "lets",
+          "s": 21.45,
+          "e": 21.764
+        },
+        {
+          "w": "a",
+          "s": 21.764,
+          "e": 21.921
+        },
+        {
+          "w": "company",
+          "s": 21.921,
+          "e": 22.47
+        },
+        {
+          "w": "fly",
+          "s": 22.47,
+          "e": 22.706
+        },
+        {
+          "w": "far",
+          "s": 22.706,
+          "e": 22.941
+        },
+        {
+          "w": "more",
+          "s": 22.941,
+          "e": 23.255
+        },
+        {
+          "w": "often.",
+          "s": 23.255,
+          "e": 23.725
+        }
+      ]
+    },
+    {
+      "text": "On top sat a satellite called BlueBird Block 2 FM2.",
+      "start": 23.945,
+      "end": 27.695,
+      "words": [
+        {
+          "w": "On",
+          "s": 23.945,
+          "e": 24.116
+        },
+        {
+          "w": "top",
+          "s": 24.116,
+          "e": 24.372
+        },
+        {
+          "w": "sat",
+          "s": 24.372,
+          "e": 24.627
+        },
+        {
+          "w": "a",
+          "s": 24.627,
+          "e": 24.798
+        },
+        {
+          "w": "satellite",
+          "s": 24.798,
+          "e": 25.565
+        },
+        {
+          "w": "called",
+          "s": 25.565,
+          "e": 26.076
+        },
+        {
+          "w": "BlueBird",
+          "s": 26.076,
+          "e": 26.758
+        },
+        {
+          "w": "Block",
+          "s": 26.758,
+          "e": 27.184
+        },
+        {
+          "w": "2",
+          "s": 27.184,
+          "e": 27.354
+        },
+        {
+          "w": "FM2.",
+          "s": 27.354,
+          "e": 27.695
+        }
+      ]
+    },
+    {
+      "text": "New Glenn cleared the tower and climbed away on its reused booster.",
+      "start": 27.915,
+      "end": 31.966,
+      "words": [
+        {
+          "w": "New",
+          "s": 27.915,
+          "e": 28.132
+        },
+        {
+          "w": "Glenn",
+          "s": 28.132,
+          "e": 28.494
+        },
+        {
+          "w": "cleared",
+          "s": 28.494,
+          "e": 29.0
+        },
+        {
+          "w": "the",
+          "s": 29.0,
+          "e": 29.217
+        },
+        {
+          "w": "tower",
+          "s": 29.217,
+          "e": 29.579
+        },
+        {
+          "w": "and",
+          "s": 29.579,
+          "e": 29.796
+        },
+        {
+          "w": "climbed",
+          "s": 29.796,
+          "e": 30.302
+        },
+        {
+          "w": "away",
+          "s": 30.302,
+          "e": 30.592
+        },
+        {
+          "w": "on",
+          "s": 30.592,
+          "e": 30.736
+        },
+        {
+          "w": "its",
+          "s": 30.736,
+          "e": 30.953
+        },
+        {
+          "w": "reused",
+          "s": 30.953,
+          "e": 31.387
+        },
+        {
+          "w": "booster.",
+          "s": 31.387,
+          "e": 31.966
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 32.17
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.001
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-02/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-02-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-02/ccf-20261202-02.mp4"
 }

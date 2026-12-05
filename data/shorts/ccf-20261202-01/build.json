@@ -1,7 +1,750 @@
 {
   "short_id": "ccf-20261202-01",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T08:52:57Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 309 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"fe1a6cf8faadc16533aad925105365d7\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T03:54:05Z",
+  "duration": 47.884,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Two rocket boosters fell back out of the sky, and both of them landed standing up.",
+      "start": 0.05,
+      "end": 5.106,
+      "words": [
+        {
+          "w": "Two",
+          "s": 0.05,
+          "e": 0.276
+        },
+        {
+          "w": "rocket",
+          "s": 0.276,
+          "e": 0.729
+        },
+        {
+          "w": "boosters",
+          "s": 0.729,
+          "e": 1.333
+        },
+        {
+          "w": "fell",
+          "s": 1.333,
+          "e": 1.635
+        },
+        {
+          "w": "back",
+          "s": 1.635,
+          "e": 1.936
+        },
+        {
+          "w": "out",
+          "s": 1.936,
+          "e": 2.163
+        },
+        {
+          "w": "of",
+          "s": 2.163,
+          "e": 2.314
+        },
+        {
+          "w": "the",
+          "s": 2.314,
+          "e": 2.54
+        },
+        {
+          "w": "sky,",
+          "s": 2.54,
+          "e": 2.842
+        },
+        {
+          "w": "and",
+          "s": 2.842,
+          "e": 3.068
+        },
+        {
+          "w": "both",
+          "s": 3.068,
+          "e": 3.37
+        },
+        {
+          "w": "of",
+          "s": 3.37,
+          "e": 3.521
+        },
+        {
+          "w": "them",
+          "s": 3.521,
+          "e": 3.823
+        },
+        {
+          "w": "landed",
+          "s": 3.823,
+          "e": 4.276
+        },
+        {
+          "w": "standing",
+          "s": 4.276,
+          "e": 4.879
+        },
+        {
+          "w": "up.",
+          "s": 4.879,
+          "e": 5.106
+        }
+      ]
+    },
+    {
+      "text": "This is a Falcon Heavy lifting off from Launch Complex Thirty Nine A at Kennedy Space Center, on April twenty ninth, twenty twenty six.",
+      "start": 5.326,
+      "end": 14.431,
+      "words": [
+        {
+          "w": "This",
+          "s": 5.326,
+          "e": 5.645
+        },
+        {
+          "w": "is",
+          "s": 5.645,
+          "e": 5.805
+        },
+        {
+          "w": "a",
+          "s": 5.805,
+          "e": 5.965
+        },
+        {
+          "w": "Falcon",
+          "s": 5.965,
+          "e": 6.444
+        },
+        {
+          "w": "Heavy",
+          "s": 6.444,
+          "e": 6.843
+        },
+        {
+          "w": "lifting",
+          "s": 6.843,
+          "e": 7.402
+        },
+        {
+          "w": "off",
+          "s": 7.402,
+          "e": 7.642
+        },
+        {
+          "w": "from",
+          "s": 7.642,
+          "e": 7.961
+        },
+        {
+          "w": "Launch",
+          "s": 7.961,
+          "e": 8.441
+        },
+        {
+          "w": "Complex",
+          "s": 8.441,
+          "e": 9.0
+        },
+        {
+          "w": "Thirty",
+          "s": 9.0,
+          "e": 9.479
+        },
+        {
+          "w": "Nine",
+          "s": 9.479,
+          "e": 9.798
+        },
+        {
+          "w": "A",
+          "s": 9.798,
+          "e": 9.958
+        },
+        {
+          "w": "at",
+          "s": 9.958,
+          "e": 10.118
+        },
+        {
+          "w": "Kennedy",
+          "s": 10.118,
+          "e": 10.677
+        },
+        {
+          "w": "Space",
+          "s": 10.677,
+          "e": 11.076
+        },
+        {
+          "w": "Center,",
+          "s": 11.076,
+          "e": 11.635
+        },
+        {
+          "w": "on",
+          "s": 11.635,
+          "e": 11.795
+        },
+        {
+          "w": "April",
+          "s": 11.795,
+          "e": 12.194
+        },
+        {
+          "w": "twenty",
+          "s": 12.194,
+          "e": 12.674
+        },
+        {
+          "w": "ninth,",
+          "s": 12.674,
+          "e": 13.153
+        },
+        {
+          "w": "twenty",
+          "s": 13.153,
+          "e": 13.632
+        },
+        {
+          "w": "twenty",
+          "s": 13.632,
+          "e": 14.111
+        },
+        {
+          "w": "six.",
+          "s": 14.111,
+          "e": 14.431
+        }
+      ]
+    },
+    {
+      "text": "Its cargo was a communications satellite called ViaSat-3 F3.",
+      "start": 14.651,
+      "end": 19.284,
+      "words": [
+        {
+          "w": "Its",
+          "s": 14.651,
+          "e": 14.913
+        },
+        {
+          "w": "cargo",
+          "s": 14.913,
+          "e": 15.35
+        },
+        {
+          "w": "was",
+          "s": 15.35,
+          "e": 15.612
+        },
+        {
+          "w": "a",
+          "s": 15.612,
+          "e": 15.787
+        },
+        {
+          "w": "communications",
+          "s": 15.787,
+          "e": 17.011
+        },
+        {
+          "w": "satellite",
+          "s": 17.011,
+          "e": 17.798
+        },
+        {
+          "w": "called",
+          "s": 17.798,
+          "e": 18.322
+        },
+        {
+          "w": "ViaSat-3",
+          "s": 18.322,
+          "e": 19.021
+        },
+        {
+          "w": "F3.",
+          "s": 19.021,
+          "e": 19.284
+        }
+      ]
+    },
+    {
+      "text": "A Falcon Heavy is three rocket cores bolted side by side, with twenty seven engines firing at once.",
+      "start": 19.504,
+      "end": 26.614,
+      "words": [
+        {
+          "w": "A",
+          "s": 19.504,
+          "e": 19.675
+        },
+        {
+          "w": "Falcon",
+          "s": 19.675,
+          "e": 20.189
+        },
+        {
+          "w": "Heavy",
+          "s": 20.189,
+          "e": 20.617
+        },
+        {
+          "w": "is",
+          "s": 20.617,
+          "e": 20.788
+        },
+        {
+          "w": "three",
+          "s": 20.788,
+          "e": 21.217
+        },
+        {
+          "w": "rocket",
+          "s": 21.217,
+          "e": 21.731
+        },
+        {
+          "w": "cores",
+          "s": 21.731,
+          "e": 22.159
+        },
+        {
+          "w": "bolted",
+          "s": 22.159,
+          "e": 22.673
+        },
+        {
+          "w": "side",
+          "s": 22.673,
+          "e": 23.016
+        },
+        {
+          "w": "by",
+          "s": 23.016,
+          "e": 23.187
+        },
+        {
+          "w": "side,",
+          "s": 23.187,
+          "e": 23.615
+        },
+        {
+          "w": "with",
+          "s": 23.615,
+          "e": 23.958
+        },
+        {
+          "w": "twenty",
+          "s": 23.958,
+          "e": 24.472
+        },
+        {
+          "w": "seven",
+          "s": 24.472,
+          "e": 24.9
+        },
+        {
+          "w": "engines",
+          "s": 24.9,
+          "e": 25.5
+        },
+        {
+          "w": "firing",
+          "s": 25.5,
+          "e": 26.014
+        },
+        {
+          "w": "at",
+          "s": 26.014,
+          "e": 26.185
+        },
+        {
+          "w": "once.",
+          "s": 26.185,
+          "e": 26.614
+        }
+      ]
+    },
+    {
+      "text": "High over the Atlantic, the two outer boosters let go.",
+      "start": 26.834,
+      "end": 30.366,
+      "words": [
+        {
+          "w": "High",
+          "s": 26.834,
+          "e": 27.148
+        },
+        {
+          "w": "over",
+          "s": 27.148,
+          "e": 27.462
+        },
+        {
+          "w": "the",
+          "s": 27.462,
+          "e": 27.697
+        },
+        {
+          "w": "Atlantic,",
+          "s": 27.697,
+          "e": 28.404
+        },
+        {
+          "w": "the",
+          "s": 28.404,
+          "e": 28.639
+        },
+        {
+          "w": "two",
+          "s": 28.639,
+          "e": 28.875
+        },
+        {
+          "w": "outer",
+          "s": 28.875,
+          "e": 29.267
+        },
+        {
+          "w": "boosters",
+          "s": 29.267,
+          "e": 29.895
+        },
+        {
+          "w": "let",
+          "s": 29.895,
+          "e": 30.131
+        },
+        {
+          "w": "go.",
+          "s": 30.131,
+          "e": 30.366
+        }
+      ]
+    },
+    {
+      "text": "Then they came falling back toward the Florida coast.",
+      "start": 30.586,
+      "end": 33.395,
+      "words": [
+        {
+          "w": "Then",
+          "s": 30.586,
+          "e": 30.836
+        },
+        {
+          "w": "they",
+          "s": 30.836,
+          "e": 31.085
+        },
+        {
+          "w": "came",
+          "s": 31.085,
+          "e": 31.335
+        },
+        {
+          "w": "falling",
+          "s": 31.335,
+          "e": 31.772
+        },
+        {
+          "w": "back",
+          "s": 31.772,
+          "e": 32.022
+        },
+        {
+          "w": "toward",
+          "s": 32.022,
+          "e": 32.396
+        },
+        {
+          "w": "the",
+          "s": 32.396,
+          "e": 32.583
+        },
+        {
+          "w": "Florida",
+          "s": 32.583,
+          "e": 33.02
+        },
+        {
+          "w": "coast.",
+          "s": 33.02,
+          "e": 33.395
+        }
+      ]
+    },
+    {
+      "text": "Each one relit its engines to slow down, steering for a concrete pad on land.",
+      "start": 33.615,
+      "end": 38.82,
+      "words": [
+        {
+          "w": "Each",
+          "s": 33.615,
+          "e": 33.94
+        },
+        {
+          "w": "one",
+          "s": 33.94,
+          "e": 34.184
+        },
+        {
+          "w": "relit",
+          "s": 34.184,
+          "e": 34.591
+        },
+        {
+          "w": "its",
+          "s": 34.591,
+          "e": 34.835
+        },
+        {
+          "w": "engines",
+          "s": 34.835,
+          "e": 35.404
+        },
+        {
+          "w": "to",
+          "s": 35.404,
+          "e": 35.567
+        },
+        {
+          "w": "slow",
+          "s": 35.567,
+          "e": 35.892
+        },
+        {
+          "w": "down,",
+          "s": 35.892,
+          "e": 36.299
+        },
+        {
+          "w": "steering",
+          "s": 36.299,
+          "e": 36.949
+        },
+        {
+          "w": "for",
+          "s": 36.949,
+          "e": 37.193
+        },
+        {
+          "w": "a",
+          "s": 37.193,
+          "e": 37.356
+        },
+        {
+          "w": "concrete",
+          "s": 37.356,
+          "e": 38.007
+        },
+        {
+          "w": "pad",
+          "s": 38.007,
+          "e": 38.251
+        },
+        {
+          "w": "on",
+          "s": 38.251,
+          "e": 38.413
+        },
+        {
+          "w": "land.",
+          "s": 38.413,
+          "e": 38.82
+        }
+      ]
+    },
+    {
+      "text": "The camera stayed on it all the way down.",
+      "start": 39.04,
+      "end": 41.479,
+      "words": [
+        {
+          "w": "The",
+          "s": 39.04,
+          "e": 39.262
+        },
+        {
+          "w": "camera",
+          "s": 39.262,
+          "e": 39.705
+        },
+        {
+          "w": "stayed",
+          "s": 39.705,
+          "e": 40.149
+        },
+        {
+          "w": "on",
+          "s": 40.149,
+          "e": 40.297
+        },
+        {
+          "w": "it",
+          "s": 40.297,
+          "e": 40.444
+        },
+        {
+          "w": "all",
+          "s": 40.444,
+          "e": 40.666
+        },
+        {
+          "w": "the",
+          "s": 40.666,
+          "e": 40.888
+        },
+        {
+          "w": "way",
+          "s": 40.888,
+          "e": 41.11
+        },
+        {
+          "w": "down.",
+          "s": 41.11,
+          "e": 41.479
+        }
+      ]
+    },
+    {
+      "text": "Both side boosters touched down at Landing Zone Two and Landing Zone Forty at Cape Canaveral.",
+      "start": 41.699,
+      "end": 47.684,
+      "words": [
+        {
+          "w": "Both",
+          "s": 41.699,
+          "e": 42.006
+        },
+        {
+          "w": "side",
+          "s": 42.006,
+          "e": 42.313
+        },
+        {
+          "w": "boosters",
+          "s": 42.313,
+          "e": 42.927
+        },
+        {
+          "w": "touched",
+          "s": 42.927,
+          "e": 43.464
+        },
+        {
+          "w": "down",
+          "s": 43.464,
+          "e": 43.771
+        },
+        {
+          "w": "at",
+          "s": 43.771,
+          "e": 43.924
+        },
+        {
+          "w": "Landing",
+          "s": 43.924,
+          "e": 44.461
+        },
+        {
+          "w": "Zone",
+          "s": 44.461,
+          "e": 44.768
+        },
+        {
+          "w": "Two",
+          "s": 44.768,
+          "e": 44.998
+        },
+        {
+          "w": "and",
+          "s": 44.998,
+          "e": 45.228
+        },
+        {
+          "w": "Landing",
+          "s": 45.228,
+          "e": 45.765
+        },
+        {
+          "w": "Zone",
+          "s": 45.765,
+          "e": 46.072
+        },
+        {
+          "w": "Forty",
+          "s": 46.072,
+          "e": 46.456
+        },
+        {
+          "w": "at",
+          "s": 46.456,
+          "e": 46.609
+        },
+        {
+          "w": "Cape",
+          "s": 46.609,
+          "e": 46.916
+        },
+        {
+          "w": "Canaveral.",
+          "s": 46.916,
+          "e": 47.684
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 47.9
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.016
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.8
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-01/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-01-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-01/ccf-20261202-01.mp4"
 }

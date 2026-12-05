@@ -1,7 +1,355 @@
 {
   "short_id": "ccf-20261201-33",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T01:17:18Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 127 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"a7b0ad19c80182b0cb5428d0f1119707\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T04:11:24Z",
+  "duration": 18.588,
+  "source_resolution": "640x480",
+  "timeline": [
+    {
+      "text": "This is a soldier's view through a strike drone on a live-fire range.",
+      "start": 0.05,
+      "end": 4.194,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.326
+        },
+        {
+          "w": "is",
+          "s": 0.326,
+          "e": 0.464
+        },
+        {
+          "w": "a",
+          "s": 0.464,
+          "e": 0.603
+        },
+        {
+          "w": "soldier's",
+          "s": 0.603,
+          "e": 1.224
+        },
+        {
+          "w": "view",
+          "s": 1.224,
+          "e": 1.5
+        },
+        {
+          "w": "through",
+          "s": 1.5,
+          "e": 1.984
+        },
+        {
+          "w": "a",
+          "s": 1.984,
+          "e": 2.122
+        },
+        {
+          "w": "strike",
+          "s": 2.122,
+          "e": 2.536
+        },
+        {
+          "w": "drone",
+          "s": 2.536,
+          "e": 2.882
+        },
+        {
+          "w": "on",
+          "s": 2.882,
+          "e": 3.02
+        },
+        {
+          "w": "a",
+          "s": 3.02,
+          "e": 3.158
+        },
+        {
+          "w": "live-fire",
+          "s": 3.158,
+          "e": 3.78
+        },
+        {
+          "w": "range.",
+          "s": 3.78,
+          "e": 4.194
+        }
+      ]
+    },
+    {
+      "text": "It was a Neros drone at Northern Strike, at Camp Grayling, Michigan, in August twenty twenty six.",
+      "start": 4.414,
+      "end": 11.051,
+      "words": [
+        {
+          "w": "It",
+          "s": 4.414,
+          "e": 4.576
+        },
+        {
+          "w": "was",
+          "s": 4.576,
+          "e": 4.819
+        },
+        {
+          "w": "a",
+          "s": 4.819,
+          "e": 4.981
+        },
+        {
+          "w": "Neros",
+          "s": 4.981,
+          "e": 5.385
+        },
+        {
+          "w": "drone",
+          "s": 5.385,
+          "e": 5.79
+        },
+        {
+          "w": "at",
+          "s": 5.79,
+          "e": 5.952
+        },
+        {
+          "w": "Northern",
+          "s": 5.952,
+          "e": 6.599
+        },
+        {
+          "w": "Strike,",
+          "s": 6.599,
+          "e": 7.166
+        },
+        {
+          "w": "at",
+          "s": 7.166,
+          "e": 7.328
+        },
+        {
+          "w": "Camp",
+          "s": 7.328,
+          "e": 7.651
+        },
+        {
+          "w": "Grayling,",
+          "s": 7.651,
+          "e": 8.38
+        },
+        {
+          "w": "Michigan,",
+          "s": 8.38,
+          "e": 9.108
+        },
+        {
+          "w": "in",
+          "s": 9.108,
+          "e": 9.27
+        },
+        {
+          "w": "August",
+          "s": 9.27,
+          "e": 9.756
+        },
+        {
+          "w": "twenty",
+          "s": 9.756,
+          "e": 10.242
+        },
+        {
+          "w": "twenty",
+          "s": 10.242,
+          "e": 10.727
+        },
+        {
+          "w": "six.",
+          "s": 10.727,
+          "e": 11.051
+        }
+      ]
+    },
+    {
+      "text": "The pilot's goggles show the drone's camera, so he flies from its point of view.",
+      "start": 11.271,
+      "end": 15.969,
+      "words": [
+        {
+          "w": "The",
+          "s": 11.271,
+          "e": 11.484
+        },
+        {
+          "w": "pilot's",
+          "s": 11.484,
+          "e": 11.983
+        },
+        {
+          "w": "goggles",
+          "s": 11.983,
+          "e": 12.481
+        },
+        {
+          "w": "show",
+          "s": 12.481,
+          "e": 12.766
+        },
+        {
+          "w": "the",
+          "s": 12.766,
+          "e": 12.979
+        },
+        {
+          "w": "drone's",
+          "s": 12.979,
+          "e": 13.478
+        },
+        {
+          "w": "camera,",
+          "s": 13.478,
+          "e": 13.976
+        },
+        {
+          "w": "so",
+          "s": 13.976,
+          "e": 14.118
+        },
+        {
+          "w": "he",
+          "s": 14.118,
+          "e": 14.26
+        },
+        {
+          "w": "flies",
+          "s": 14.26,
+          "e": 14.616
+        },
+        {
+          "w": "from",
+          "s": 14.616,
+          "e": 14.901
+        },
+        {
+          "w": "its",
+          "s": 14.901,
+          "e": 15.115
+        },
+        {
+          "w": "point",
+          "s": 15.115,
+          "e": 15.471
+        },
+        {
+          "w": "of",
+          "s": 15.471,
+          "e": 15.613
+        },
+        {
+          "w": "view.",
+          "s": 15.613,
+          "e": 15.969
+        }
+      ]
+    },
+    {
+      "text": "The strike went off in a cloud of smoke.",
+      "start": 16.189,
+      "end": 18.388,
+      "words": [
+        {
+          "w": "The",
+          "s": 16.189,
+          "e": 16.389
+        },
+        {
+          "w": "strike",
+          "s": 16.389,
+          "e": 16.788
+        },
+        {
+          "w": "went",
+          "s": 16.788,
+          "e": 17.055
+        },
+        {
+          "w": "off",
+          "s": 17.055,
+          "e": 17.255
+        },
+        {
+          "w": "in",
+          "s": 17.255,
+          "e": 17.388
+        },
+        {
+          "w": "a",
+          "s": 17.388,
+          "e": 17.521
+        },
+        {
+          "w": "cloud",
+          "s": 17.521,
+          "e": 17.855
+        },
+        {
+          "w": "of",
+          "s": 17.855,
+          "e": 17.988
+        },
+        {
+          "w": "smoke.",
+          "s": 17.988,
+          "e": 18.388
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 18.6
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.012
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-33/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-33-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-33/ccf-20261201-33.mp4"
 }

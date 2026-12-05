@@ -1,7 +1,718 @@
 {
   "short_id": "ccf-20261201-39",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T05:03:52Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 322 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"3e70af0c1fc6fff70b19f049695e857e\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T04:02:41Z",
+  "duration": 52.828,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Ignition. A Moon rocket engine, lit while it is bolted to a test stand.",
+      "start": 0.05,
+      "end": 4.994,
+      "words": [
+        {
+          "w": "Ignition.",
+          "s": 0.05,
+          "e": 0.792
+        },
+        {
+          "w": "A",
+          "s": 0.792,
+          "e": 0.956
+        },
+        {
+          "w": "Moon",
+          "s": 0.956,
+          "e": 1.286
+        },
+        {
+          "w": "rocket",
+          "s": 1.286,
+          "e": 1.781
+        },
+        {
+          "w": "engine,",
+          "s": 1.781,
+          "e": 2.357
+        },
+        {
+          "w": "lit",
+          "s": 2.357,
+          "e": 2.605
+        },
+        {
+          "w": "while",
+          "s": 2.605,
+          "e": 3.017
+        },
+        {
+          "w": "it",
+          "s": 3.017,
+          "e": 3.181
+        },
+        {
+          "w": "is",
+          "s": 3.181,
+          "e": 3.346
+        },
+        {
+          "w": "bolted",
+          "s": 3.346,
+          "e": 3.841
+        },
+        {
+          "w": "to",
+          "s": 3.841,
+          "e": 4.005
+        },
+        {
+          "w": "a",
+          "s": 4.005,
+          "e": 4.17
+        },
+        {
+          "w": "test",
+          "s": 4.17,
+          "e": 4.5
+        },
+        {
+          "w": "stand.",
+          "s": 4.5,
+          "e": 4.994
+        }
+      ]
+    },
+    {
+      "text": "NASA fired this RS-25 on the Fred Haise Test Stand at Stennis Space Center, Mississippi, on January seventeenth, twenty twenty four.",
+      "start": 5.214,
+      "end": 15.254,
+      "words": [
+        {
+          "w": "NASA",
+          "s": 5.214,
+          "e": 5.573
+        },
+        {
+          "w": "fired",
+          "s": 5.573,
+          "e": 6.021
+        },
+        {
+          "w": "this",
+          "s": 6.021,
+          "e": 6.38
+        },
+        {
+          "w": "RS-25",
+          "s": 6.38,
+          "e": 6.828
+        },
+        {
+          "w": "on",
+          "s": 6.828,
+          "e": 7.007
+        },
+        {
+          "w": "the",
+          "s": 7.007,
+          "e": 7.276
+        },
+        {
+          "w": "Fred",
+          "s": 7.276,
+          "e": 7.635
+        },
+        {
+          "w": "Haise",
+          "s": 7.635,
+          "e": 8.083
+        },
+        {
+          "w": "Test",
+          "s": 8.083,
+          "e": 8.441
+        },
+        {
+          "w": "Stand",
+          "s": 8.441,
+          "e": 8.889
+        },
+        {
+          "w": "at",
+          "s": 8.889,
+          "e": 9.069
+        },
+        {
+          "w": "Stennis",
+          "s": 9.069,
+          "e": 9.696
+        },
+        {
+          "w": "Space",
+          "s": 9.696,
+          "e": 10.144
+        },
+        {
+          "w": "Center,",
+          "s": 10.144,
+          "e": 10.772
+        },
+        {
+          "w": "Mississippi,",
+          "s": 10.772,
+          "e": 11.848
+        },
+        {
+          "w": "on",
+          "s": 11.848,
+          "e": 12.027
+        },
+        {
+          "w": "January",
+          "s": 12.027,
+          "e": 12.654
+        },
+        {
+          "w": "seventeenth,",
+          "s": 12.654,
+          "e": 13.73
+        },
+        {
+          "w": "twenty",
+          "s": 13.73,
+          "e": 14.268
+        },
+        {
+          "w": "twenty",
+          "s": 14.268,
+          "e": 14.806
+        },
+        {
+          "w": "four.",
+          "s": 14.806,
+          "e": 15.254
+        }
+      ]
+    },
+    {
+      "text": "It was a full duration hot fire, and it restarted a critical test series.",
+      "start": 15.474,
+      "end": 20.443,
+      "words": [
+        {
+          "w": "It",
+          "s": 15.474,
+          "e": 15.634
+        },
+        {
+          "w": "was",
+          "s": 15.634,
+          "e": 15.875
+        },
+        {
+          "w": "a",
+          "s": 15.875,
+          "e": 16.035
+        },
+        {
+          "w": "full",
+          "s": 16.035,
+          "e": 16.355
+        },
+        {
+          "w": "duration",
+          "s": 16.355,
+          "e": 16.997
+        },
+        {
+          "w": "hot",
+          "s": 16.997,
+          "e": 17.237
+        },
+        {
+          "w": "fire,",
+          "s": 17.237,
+          "e": 17.638
+        },
+        {
+          "w": "and",
+          "s": 17.638,
+          "e": 17.878
+        },
+        {
+          "w": "it",
+          "s": 17.878,
+          "e": 18.039
+        },
+        {
+          "w": "restarted",
+          "s": 18.039,
+          "e": 18.76
+        },
+        {
+          "w": "a",
+          "s": 18.76,
+          "e": 18.92
+        },
+        {
+          "w": "critical",
+          "s": 18.92,
+          "e": 19.561
+        },
+        {
+          "w": "test",
+          "s": 19.561,
+          "e": 19.882
+        },
+        {
+          "w": "series.",
+          "s": 19.882,
+          "e": 20.443
+        }
+      ]
+    },
+    {
+      "text": "Engineers were checking new parts, including a nozzle, hydraulic actuators, flex ducts and turbopumps.",
+      "start": 20.663,
+      "end": 27.876,
+      "words": [
+        {
+          "w": "Engineers",
+          "s": 20.663,
+          "e": 21.384
+        },
+        {
+          "w": "were",
+          "s": 21.384,
+          "e": 21.705
+        },
+        {
+          "w": "checking",
+          "s": 21.705,
+          "e": 22.346
+        },
+        {
+          "w": "new",
+          "s": 22.346,
+          "e": 22.586
+        },
+        {
+          "w": "parts,",
+          "s": 22.586,
+          "e": 23.067
+        },
+        {
+          "w": "including",
+          "s": 23.067,
+          "e": 23.788
+        },
+        {
+          "w": "a",
+          "s": 23.788,
+          "e": 23.949
+        },
+        {
+          "w": "nozzle,",
+          "s": 23.949,
+          "e": 24.51
+        },
+        {
+          "w": "hydraulic",
+          "s": 24.51,
+          "e": 25.231
+        },
+        {
+          "w": "actuators,",
+          "s": 25.231,
+          "e": 26.032
+        },
+        {
+          "w": "flex",
+          "s": 26.032,
+          "e": 26.353
+        },
+        {
+          "w": "ducts",
+          "s": 26.353,
+          "e": 26.754
+        },
+        {
+          "w": "and",
+          "s": 26.754,
+          "e": 26.994
+        },
+        {
+          "w": "turbopumps.",
+          "s": 26.994,
+          "e": 27.876
+        }
+      ]
+    },
+    {
+      "text": "On the SLS rocket, four RS-25 engines fire at once, for up to two million pounds of combined thrust.",
+      "start": 28.096,
+      "end": 36.475,
+      "words": [
+        {
+          "w": "On",
+          "s": 28.096,
+          "e": 28.3
+        },
+        {
+          "w": "the",
+          "s": 28.3,
+          "e": 28.606
+        },
+        {
+          "w": "SLS",
+          "s": 28.606,
+          "e": 28.913
+        },
+        {
+          "w": "rocket,",
+          "s": 28.913,
+          "e": 29.628
+        },
+        {
+          "w": "four",
+          "s": 29.628,
+          "e": 30.037
+        },
+        {
+          "w": "RS-25",
+          "s": 30.037,
+          "e": 30.548
+        },
+        {
+          "w": "engines",
+          "s": 30.548,
+          "e": 31.263
+        },
+        {
+          "w": "fire",
+          "s": 31.263,
+          "e": 31.672
+        },
+        {
+          "w": "at",
+          "s": 31.672,
+          "e": 31.876
+        },
+        {
+          "w": "once,",
+          "s": 31.876,
+          "e": 32.387
+        },
+        {
+          "w": "for",
+          "s": 32.387,
+          "e": 32.694
+        },
+        {
+          "w": "up",
+          "s": 32.694,
+          "e": 32.898
+        },
+        {
+          "w": "to",
+          "s": 32.898,
+          "e": 33.103
+        },
+        {
+          "w": "two",
+          "s": 33.103,
+          "e": 33.409
+        },
+        {
+          "w": "million",
+          "s": 33.409,
+          "e": 34.124
+        },
+        {
+          "w": "pounds",
+          "s": 34.124,
+          "e": 34.737
+        },
+        {
+          "w": "of",
+          "s": 34.737,
+          "e": 34.942
+        },
+        {
+          "w": "combined",
+          "s": 34.942,
+          "e": 35.759
+        },
+        {
+          "w": "thrust.",
+          "s": 35.759,
+          "e": 36.475
+        }
+      ]
+    },
+    {
+      "text": "This was the second and final series to certify building new engines, starting with Artemis five.",
+      "start": 36.695,
+      "end": 42.865,
+      "words": [
+        {
+          "w": "This",
+          "s": 36.695,
+          "e": 36.996
+        },
+        {
+          "w": "was",
+          "s": 36.996,
+          "e": 37.221
+        },
+        {
+          "w": "the",
+          "s": 37.221,
+          "e": 37.447
+        },
+        {
+          "w": "second",
+          "s": 37.447,
+          "e": 37.898
+        },
+        {
+          "w": "and",
+          "s": 37.898,
+          "e": 38.124
+        },
+        {
+          "w": "final",
+          "s": 38.124,
+          "e": 38.5
+        },
+        {
+          "w": "series",
+          "s": 38.5,
+          "e": 38.952
+        },
+        {
+          "w": "to",
+          "s": 38.952,
+          "e": 39.102
+        },
+        {
+          "w": "certify",
+          "s": 39.102,
+          "e": 39.629
+        },
+        {
+          "w": "building",
+          "s": 39.629,
+          "e": 40.231
+        },
+        {
+          "w": "new",
+          "s": 40.231,
+          "e": 40.457
+        },
+        {
+          "w": "engines,",
+          "s": 40.457,
+          "e": 41.059
+        },
+        {
+          "w": "starting",
+          "s": 41.059,
+          "e": 41.661
+        },
+        {
+          "w": "with",
+          "s": 41.661,
+          "e": 41.962
+        },
+        {
+          "w": "Artemis",
+          "s": 41.962,
+          "e": 42.488
+        },
+        {
+          "w": "five.",
+          "s": 42.488,
+          "e": 42.865
+        }
+      ]
+    },
+    {
+      "text": "Then the glow under the stand fades out.",
+      "start": 43.085,
+      "end": 45.216,
+      "words": [
+        {
+          "w": "Then",
+          "s": 43.085,
+          "e": 43.343
+        },
+        {
+          "w": "the",
+          "s": 43.343,
+          "e": 43.537
+        },
+        {
+          "w": "glow",
+          "s": 43.537,
+          "e": 43.795
+        },
+        {
+          "w": "under",
+          "s": 43.795,
+          "e": 44.118
+        },
+        {
+          "w": "the",
+          "s": 44.118,
+          "e": 44.312
+        },
+        {
+          "w": "stand",
+          "s": 44.312,
+          "e": 44.635
+        },
+        {
+          "w": "fades",
+          "s": 44.635,
+          "e": 44.958
+        },
+        {
+          "w": "out.",
+          "s": 44.958,
+          "e": 45.216
+        }
+      ]
+    },
+    {
+      "text": "The RS-25 completed its full duration hot fire, and the certification series was back underway.",
+      "start": 45.436,
+      "end": 52.628,
+      "words": [
+        {
+          "w": "The",
+          "s": 45.436,
+          "e": 45.703
+        },
+        {
+          "w": "RS-25",
+          "s": 45.703,
+          "e": 46.147
+        },
+        {
+          "w": "completed",
+          "s": 46.147,
+          "e": 46.946
+        },
+        {
+          "w": "its",
+          "s": 46.946,
+          "e": 47.212
+        },
+        {
+          "w": "full",
+          "s": 47.212,
+          "e": 47.567
+        },
+        {
+          "w": "duration",
+          "s": 47.567,
+          "e": 48.277
+        },
+        {
+          "w": "hot",
+          "s": 48.277,
+          "e": 48.544
+        },
+        {
+          "w": "fire,",
+          "s": 48.544,
+          "e": 48.988
+        },
+        {
+          "w": "and",
+          "s": 48.988,
+          "e": 49.254
+        },
+        {
+          "w": "the",
+          "s": 49.254,
+          "e": 49.52
+        },
+        {
+          "w": "certification",
+          "s": 49.52,
+          "e": 50.675
+        },
+        {
+          "w": "series",
+          "s": 50.675,
+          "e": 51.207
+        },
+        {
+          "w": "was",
+          "s": 51.207,
+          "e": 51.474
+        },
+        {
+          "w": "back",
+          "s": 51.474,
+          "e": 51.829
+        },
+        {
+          "w": "underway.",
+          "s": 51.829,
+          "e": 52.628
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 52.83
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.005
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-39/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-39-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-39/ccf-20261201-39.mp4"
 }

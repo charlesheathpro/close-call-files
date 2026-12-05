@@ -1,7 +1,554 @@
 {
   "short_id": "ccf-20261202-04",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T09:02:25Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 243 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"ae232a049e57995033903b79fc32b2d5\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T03:48:53Z",
+  "duration": 35.831,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "This boat was carrying more than twenty thousand pounds of drugs, and it was running.",
+      "start": 0.05,
+      "end": 4.759,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.315
+        },
+        {
+          "w": "boat",
+          "s": 0.315,
+          "e": 0.581
+        },
+        {
+          "w": "was",
+          "s": 0.581,
+          "e": 0.78
+        },
+        {
+          "w": "carrying",
+          "s": 0.78,
+          "e": 1.31
+        },
+        {
+          "w": "more",
+          "s": 1.31,
+          "e": 1.575
+        },
+        {
+          "w": "than",
+          "s": 1.575,
+          "e": 1.841
+        },
+        {
+          "w": "twenty",
+          "s": 1.841,
+          "e": 2.239
+        },
+        {
+          "w": "thousand",
+          "s": 2.239,
+          "e": 2.769
+        },
+        {
+          "w": "pounds",
+          "s": 2.769,
+          "e": 3.167
+        },
+        {
+          "w": "of",
+          "s": 3.167,
+          "e": 3.3
+        },
+        {
+          "w": "drugs,",
+          "s": 3.3,
+          "e": 3.698
+        },
+        {
+          "w": "and",
+          "s": 3.698,
+          "e": 3.897
+        },
+        {
+          "w": "it",
+          "s": 3.897,
+          "e": 4.029
+        },
+        {
+          "w": "was",
+          "s": 4.029,
+          "e": 4.228
+        },
+        {
+          "w": "running.",
+          "s": 4.228,
+          "e": 4.759
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard aircrew chased it across the Eastern Pacific on December second, twenty twenty five.",
+      "start": 4.979,
+      "end": 10.929,
+      "words": [
+        {
+          "w": "A",
+          "s": 4.979,
+          "e": 5.121
+        },
+        {
+          "w": "Coast",
+          "s": 5.121,
+          "e": 5.475
+        },
+        {
+          "w": "Guard",
+          "s": 5.475,
+          "e": 5.829
+        },
+        {
+          "w": "aircrew",
+          "s": 5.829,
+          "e": 6.325
+        },
+        {
+          "w": "chased",
+          "s": 6.325,
+          "e": 6.75
+        },
+        {
+          "w": "it",
+          "s": 6.75,
+          "e": 6.891
+        },
+        {
+          "w": "across",
+          "s": 6.891,
+          "e": 7.316
+        },
+        {
+          "w": "the",
+          "s": 7.316,
+          "e": 7.529
+        },
+        {
+          "w": "Eastern",
+          "s": 7.529,
+          "e": 8.025
+        },
+        {
+          "w": "Pacific",
+          "s": 8.025,
+          "e": 8.52
+        },
+        {
+          "w": "on",
+          "s": 8.52,
+          "e": 8.662
+        },
+        {
+          "w": "December",
+          "s": 8.662,
+          "e": 9.229
+        },
+        {
+          "w": "second,",
+          "s": 9.229,
+          "e": 9.725
+        },
+        {
+          "w": "twenty",
+          "s": 9.725,
+          "e": 10.15
+        },
+        {
+          "w": "twenty",
+          "s": 10.15,
+          "e": 10.575
+        },
+        {
+          "w": "five.",
+          "s": 10.575,
+          "e": 10.929
+        }
+      ]
+    },
+    {
+      "text": "Smugglers use go-fast boats like this one: long, low hulls with big outboard engines, built to outrun almost anything on the water.",
+      "start": 11.149,
+      "end": 20.665,
+      "words": [
+        {
+          "w": "Smugglers",
+          "s": 11.149,
+          "e": 11.927
+        },
+        {
+          "w": "use",
+          "s": 11.927,
+          "e": 12.187
+        },
+        {
+          "w": "go-fast",
+          "s": 12.187,
+          "e": 12.792
+        },
+        {
+          "w": "boats",
+          "s": 12.792,
+          "e": 13.225
+        },
+        {
+          "w": "like",
+          "s": 13.225,
+          "e": 13.571
+        },
+        {
+          "w": "this",
+          "s": 13.571,
+          "e": 13.917
+        },
+        {
+          "w": "one:",
+          "s": 13.917,
+          "e": 14.263
+        },
+        {
+          "w": "long,",
+          "s": 14.263,
+          "e": 14.696
+        },
+        {
+          "w": "low",
+          "s": 14.696,
+          "e": 14.955
+        },
+        {
+          "w": "hulls",
+          "s": 14.955,
+          "e": 15.388
+        },
+        {
+          "w": "with",
+          "s": 15.388,
+          "e": 15.734
+        },
+        {
+          "w": "big",
+          "s": 15.734,
+          "e": 15.994
+        },
+        {
+          "w": "outboard",
+          "s": 15.994,
+          "e": 16.686
+        },
+        {
+          "w": "engines,",
+          "s": 16.686,
+          "e": 17.378
+        },
+        {
+          "w": "built",
+          "s": 17.378,
+          "e": 17.81
+        },
+        {
+          "w": "to",
+          "s": 17.81,
+          "e": 17.983
+        },
+        {
+          "w": "outrun",
+          "s": 17.983,
+          "e": 18.503
+        },
+        {
+          "w": "almost",
+          "s": 18.503,
+          "e": 19.022
+        },
+        {
+          "w": "anything",
+          "s": 19.022,
+          "e": 19.714
+        },
+        {
+          "w": "on",
+          "s": 19.714,
+          "e": 19.887
+        },
+        {
+          "w": "the",
+          "s": 19.887,
+          "e": 20.146
+        },
+        {
+          "w": "water.",
+          "s": 20.146,
+          "e": 20.665
+        }
+      ]
+    },
+    {
+      "text": "The camera stayed locked on it through every turn.",
+      "start": 20.885,
+      "end": 23.571,
+      "words": [
+        {
+          "w": "The",
+          "s": 20.885,
+          "e": 21.077
+        },
+        {
+          "w": "camera",
+          "s": 21.077,
+          "e": 21.461
+        },
+        {
+          "w": "stayed",
+          "s": 21.461,
+          "e": 21.845
+        },
+        {
+          "w": "locked",
+          "s": 21.845,
+          "e": 22.228
+        },
+        {
+          "w": "on",
+          "s": 22.228,
+          "e": 22.356
+        },
+        {
+          "w": "it",
+          "s": 22.356,
+          "e": 22.484
+        },
+        {
+          "w": "through",
+          "s": 22.484,
+          "e": 22.932
+        },
+        {
+          "w": "every",
+          "s": 22.932,
+          "e": 23.252
+        },
+        {
+          "w": "turn.",
+          "s": 23.252,
+          "e": 23.571
+        }
+      ]
+    },
+    {
+      "text": "Its open deck was piled high with cargo.",
+      "start": 23.791,
+      "end": 26.335,
+      "words": [
+        {
+          "w": "Its",
+          "s": 23.791,
+          "e": 24.023
+        },
+        {
+          "w": "open",
+          "s": 24.023,
+          "e": 24.331
+        },
+        {
+          "w": "deck",
+          "s": 24.331,
+          "e": 24.639
+        },
+        {
+          "w": "was",
+          "s": 24.639,
+          "e": 24.871
+        },
+        {
+          "w": "piled",
+          "s": 24.871,
+          "e": 25.256
+        },
+        {
+          "w": "high",
+          "s": 25.256,
+          "e": 25.564
+        },
+        {
+          "w": "with",
+          "s": 25.564,
+          "e": 25.873
+        },
+        {
+          "w": "cargo.",
+          "s": 25.873,
+          "e": 26.335
+        }
+      ]
+    },
+    {
+      "text": "The interdiction removed more than twenty thousand pounds of narcotics, the Coast Guard's largest single at-sea seizure in over eighteen years.",
+      "start": 26.555,
+      "end": 35.631,
+      "words": [
+        {
+          "w": "The",
+          "s": 26.555,
+          "e": 26.777
+        },
+        {
+          "w": "interdiction",
+          "s": 26.777,
+          "e": 27.662
+        },
+        {
+          "w": "removed",
+          "s": 27.662,
+          "e": 28.179
+        },
+        {
+          "w": "more",
+          "s": 28.179,
+          "e": 28.474
+        },
+        {
+          "w": "than",
+          "s": 28.474,
+          "e": 28.769
+        },
+        {
+          "w": "twenty",
+          "s": 28.769,
+          "e": 29.212
+        },
+        {
+          "w": "thousand",
+          "s": 29.212,
+          "e": 29.802
+        },
+        {
+          "w": "pounds",
+          "s": 29.802,
+          "e": 30.245
+        },
+        {
+          "w": "of",
+          "s": 30.245,
+          "e": 30.392
+        },
+        {
+          "w": "narcotics,",
+          "s": 30.392,
+          "e": 31.13
+        },
+        {
+          "w": "the",
+          "s": 31.13,
+          "e": 31.352
+        },
+        {
+          "w": "Coast",
+          "s": 31.352,
+          "e": 31.721
+        },
+        {
+          "w": "Guard's",
+          "s": 31.721,
+          "e": 32.237
+        },
+        {
+          "w": "largest",
+          "s": 32.237,
+          "e": 32.754
+        },
+        {
+          "w": "single",
+          "s": 32.754,
+          "e": 33.196
+        },
+        {
+          "w": "at-sea",
+          "s": 33.196,
+          "e": 33.639
+        },
+        {
+          "w": "seizure",
+          "s": 33.639,
+          "e": 34.156
+        },
+        {
+          "w": "in",
+          "s": 34.156,
+          "e": 34.303
+        },
+        {
+          "w": "over",
+          "s": 34.303,
+          "e": 34.598
+        },
+        {
+          "w": "eighteen",
+          "s": 34.598,
+          "e": 35.189
+        },
+        {
+          "w": "years.",
+          "s": 35.189,
+          "e": 35.631
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 35.83
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.002
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.5
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-04/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-04-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-04/ccf-20261202-04.mp4"
 }

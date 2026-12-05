@@ -1,7 +1,569 @@
 {
   "short_id": "ccf-20261201-38",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T05:03:24Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 240 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"24c5f3d575126319f76e71b7a96e2fd6\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T04:04:44Z",
+  "duration": 38.98,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "One rocket leaves, and the launcher disappears inside its own cloud.",
+      "start": 0.05,
+      "end": 4.468,
+      "words": [
+        {
+          "w": "One",
+          "s": 0.05,
+          "e": 0.279
+        },
+        {
+          "w": "rocket",
+          "s": 0.279,
+          "e": 0.736
+        },
+        {
+          "w": "leaves,",
+          "s": 0.736,
+          "e": 1.269
+        },
+        {
+          "w": "and",
+          "s": 1.269,
+          "e": 1.497
+        },
+        {
+          "w": "the",
+          "s": 1.497,
+          "e": 1.726
+        },
+        {
+          "w": "launcher",
+          "s": 1.726,
+          "e": 2.335
+        },
+        {
+          "w": "disappears",
+          "s": 2.335,
+          "e": 3.097
+        },
+        {
+          "w": "inside",
+          "s": 3.097,
+          "e": 3.554
+        },
+        {
+          "w": "its",
+          "s": 3.554,
+          "e": 3.783
+        },
+        {
+          "w": "own",
+          "s": 3.783,
+          "e": 4.011
+        },
+        {
+          "w": "cloud.",
+          "s": 4.011,
+          "e": 4.468
+        }
+      ]
+    },
+    {
+      "text": "U.S. Army soldiers of the 3rd Battalion, 27th Field Artillery Regiment ran this live fire near Camp Tapa, Estonia.",
+      "start": 4.688,
+      "end": 14.777,
+      "words": [
+        {
+          "w": "U.S.",
+          "s": 4.688,
+          "e": 5.109
+        },
+        {
+          "w": "Army",
+          "s": 5.109,
+          "e": 5.529
+        },
+        {
+          "w": "soldiers",
+          "s": 5.529,
+          "e": 6.37
+        },
+        {
+          "w": "of",
+          "s": 6.37,
+          "e": 6.58
+        },
+        {
+          "w": "the",
+          "s": 6.58,
+          "e": 6.895
+        },
+        {
+          "w": "3rd",
+          "s": 6.895,
+          "e": 7.21
+        },
+        {
+          "w": "Battalion,",
+          "s": 7.21,
+          "e": 8.261
+        },
+        {
+          "w": "27th",
+          "s": 8.261,
+          "e": 8.682
+        },
+        {
+          "w": "Field",
+          "s": 8.682,
+          "e": 9.207
+        },
+        {
+          "w": "Artillery",
+          "s": 9.207,
+          "e": 10.153
+        },
+        {
+          "w": "Regiment",
+          "s": 10.153,
+          "e": 10.994
+        },
+        {
+          "w": "ran",
+          "s": 10.994,
+          "e": 11.309
+        },
+        {
+          "w": "this",
+          "s": 11.309,
+          "e": 11.729
+        },
+        {
+          "w": "live",
+          "s": 11.729,
+          "e": 12.15
+        },
+        {
+          "w": "fire",
+          "s": 12.15,
+          "e": 12.57
+        },
+        {
+          "w": "near",
+          "s": 12.57,
+          "e": 12.99
+        },
+        {
+          "w": "Camp",
+          "s": 12.99,
+          "e": 13.411
+        },
+        {
+          "w": "Tapa,",
+          "s": 13.411,
+          "e": 13.936
+        },
+        {
+          "w": "Estonia.",
+          "s": 13.936,
+          "e": 14.777
+        }
+      ]
+    },
+    {
+      "text": "Their launcher is the M142 HIMARS, a six wheeled truck that carries its rockets in a pod on the back.",
+      "start": 14.997,
+      "end": 22.557,
+      "words": [
+        {
+          "w": "Their",
+          "s": 14.997,
+          "e": 15.447
+        },
+        {
+          "w": "launcher",
+          "s": 15.447,
+          "e": 16.167
+        },
+        {
+          "w": "is",
+          "s": 16.167,
+          "e": 16.347
+        },
+        {
+          "w": "the",
+          "s": 16.347,
+          "e": 16.617
+        },
+        {
+          "w": "M142",
+          "s": 16.617,
+          "e": 16.977
+        },
+        {
+          "w": "HIMARS,",
+          "s": 16.977,
+          "e": 17.607
+        },
+        {
+          "w": "a",
+          "s": 17.607,
+          "e": 17.787
+        },
+        {
+          "w": "six",
+          "s": 17.787,
+          "e": 18.057
+        },
+        {
+          "w": "wheeled",
+          "s": 18.057,
+          "e": 18.687
+        },
+        {
+          "w": "truck",
+          "s": 18.687,
+          "e": 19.137
+        },
+        {
+          "w": "that",
+          "s": 19.137,
+          "e": 19.497
+        },
+        {
+          "w": "carries",
+          "s": 19.497,
+          "e": 20.127
+        },
+        {
+          "w": "its",
+          "s": 20.127,
+          "e": 20.397
+        },
+        {
+          "w": "rockets",
+          "s": 20.397,
+          "e": 21.027
+        },
+        {
+          "w": "in",
+          "s": 21.027,
+          "e": 21.207
+        },
+        {
+          "w": "a",
+          "s": 21.207,
+          "e": 21.387
+        },
+        {
+          "w": "pod",
+          "s": 21.387,
+          "e": 21.657
+        },
+        {
+          "w": "on",
+          "s": 21.657,
+          "e": 21.837
+        },
+        {
+          "w": "the",
+          "s": 21.837,
+          "e": 22.107
+        },
+        {
+          "w": "back.",
+          "s": 22.107,
+          "e": 22.557
+        }
+      ]
+    },
+    {
+      "text": "The crew raises and aims that pod from inside the armored cab, and fires without stepping outside.",
+      "start": 22.777,
+      "end": 29.226,
+      "words": [
+        {
+          "w": "The",
+          "s": 22.777,
+          "e": 23.013
+        },
+        {
+          "w": "crew",
+          "s": 23.013,
+          "e": 23.328
+        },
+        {
+          "w": "raises",
+          "s": 23.328,
+          "e": 23.8
+        },
+        {
+          "w": "and",
+          "s": 23.8,
+          "e": 24.036
+        },
+        {
+          "w": "aims",
+          "s": 24.036,
+          "e": 24.35
+        },
+        {
+          "w": "that",
+          "s": 24.35,
+          "e": 24.665
+        },
+        {
+          "w": "pod",
+          "s": 24.665,
+          "e": 24.901
+        },
+        {
+          "w": "from",
+          "s": 24.901,
+          "e": 25.215
+        },
+        {
+          "w": "inside",
+          "s": 25.215,
+          "e": 25.687
+        },
+        {
+          "w": "the",
+          "s": 25.687,
+          "e": 25.923
+        },
+        {
+          "w": "armored",
+          "s": 25.923,
+          "e": 26.474
+        },
+        {
+          "w": "cab,",
+          "s": 26.474,
+          "e": 26.788
+        },
+        {
+          "w": "and",
+          "s": 26.788,
+          "e": 27.024
+        },
+        {
+          "w": "fires",
+          "s": 27.024,
+          "e": 27.417
+        },
+        {
+          "w": "without",
+          "s": 27.417,
+          "e": 27.968
+        },
+        {
+          "w": "stepping",
+          "s": 27.968,
+          "e": 28.597
+        },
+        {
+          "w": "outside.",
+          "s": 28.597,
+          "e": 29.226
+        }
+      ]
+    },
+    {
+      "text": "Every launch lit up the snow bright enough to white out the camera.",
+      "start": 29.446,
+      "end": 33.048,
+      "words": [
+        {
+          "w": "Every",
+          "s": 29.446,
+          "e": 29.774
+        },
+        {
+          "w": "launch",
+          "s": 29.774,
+          "e": 30.167
+        },
+        {
+          "w": "lit",
+          "s": 30.167,
+          "e": 30.363
+        },
+        {
+          "w": "up",
+          "s": 30.363,
+          "e": 30.494
+        },
+        {
+          "w": "the",
+          "s": 30.494,
+          "e": 30.69
+        },
+        {
+          "w": "snow",
+          "s": 30.69,
+          "e": 30.952
+        },
+        {
+          "w": "bright",
+          "s": 30.952,
+          "e": 31.345
+        },
+        {
+          "w": "enough",
+          "s": 31.345,
+          "e": 31.738
+        },
+        {
+          "w": "to",
+          "s": 31.738,
+          "e": 31.869
+        },
+        {
+          "w": "white",
+          "s": 31.869,
+          "e": 32.196
+        },
+        {
+          "w": "out",
+          "s": 32.196,
+          "e": 32.393
+        },
+        {
+          "w": "the",
+          "s": 32.393,
+          "e": 32.589
+        },
+        {
+          "w": "camera.",
+          "s": 32.589,
+          "e": 33.048
+        }
+      ]
+    },
+    {
+      "text": "The HIMARS crews fired their rockets in the live fire exercise near Camp Tapa.",
+      "start": 33.268,
+      "end": 38.78,
+      "words": [
+        {
+          "w": "The",
+          "s": 33.268,
+          "e": 33.522
+        },
+        {
+          "w": "HIMARS",
+          "s": 33.522,
+          "e": 34.031
+        },
+        {
+          "w": "crews",
+          "s": 34.031,
+          "e": 34.455
+        },
+        {
+          "w": "fired",
+          "s": 34.455,
+          "e": 34.879
+        },
+        {
+          "w": "their",
+          "s": 34.879,
+          "e": 35.303
+        },
+        {
+          "w": "rockets",
+          "s": 35.303,
+          "e": 35.897
+        },
+        {
+          "w": "in",
+          "s": 35.897,
+          "e": 36.066
+        },
+        {
+          "w": "the",
+          "s": 36.066,
+          "e": 36.321
+        },
+        {
+          "w": "live",
+          "s": 36.321,
+          "e": 36.66
+        },
+        {
+          "w": "fire",
+          "s": 36.66,
+          "e": 36.999
+        },
+        {
+          "w": "exercise",
+          "s": 36.999,
+          "e": 37.678
+        },
+        {
+          "w": "near",
+          "s": 37.678,
+          "e": 38.017
+        },
+        {
+          "w": "Camp",
+          "s": 38.017,
+          "e": 38.356
+        },
+        {
+          "w": "Tapa.",
+          "s": 38.356,
+          "e": 38.78
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 38.97
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.014
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.19
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-38/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-38-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-38/ccf-20261201-38.mp4"
 }

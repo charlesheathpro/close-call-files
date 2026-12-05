@@ -1,7 +1,579 @@
 {
   "short_id": "ccf-20261201-41",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T05:12:02Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 242 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"b28ace648ea37fc4f6b22a3abf5f517e\"}}"
+  "status": "checks_failed",
+  "built_at": "2026-12-05T03:57:27Z",
+  "duration": 36.032,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Forty eight rockets, sixteen launcher crews, and each crew is being graded.",
+      "start": 0.05,
+      "end": 4.668,
+      "words": [
+        {
+          "w": "Forty",
+          "s": 0.05,
+          "e": 0.411
+        },
+        {
+          "w": "eight",
+          "s": 0.411,
+          "e": 0.772
+        },
+        {
+          "w": "rockets,",
+          "s": 0.772,
+          "e": 1.349
+        },
+        {
+          "w": "sixteen",
+          "s": 1.349,
+          "e": 1.854
+        },
+        {
+          "w": "launcher",
+          "s": 1.854,
+          "e": 2.431
+        },
+        {
+          "w": "crews,",
+          "s": 2.431,
+          "e": 2.864
+        },
+        {
+          "w": "and",
+          "s": 2.864,
+          "e": 3.081
+        },
+        {
+          "w": "each",
+          "s": 3.081,
+          "e": 3.369
+        },
+        {
+          "w": "crew",
+          "s": 3.369,
+          "e": 3.658
+        },
+        {
+          "w": "is",
+          "s": 3.658,
+          "e": 3.802
+        },
+        {
+          "w": "being",
+          "s": 3.802,
+          "e": 4.163
+        },
+        {
+          "w": "graded.",
+          "s": 4.163,
+          "e": 4.668
+        }
+      ]
+    },
+    {
+      "text": "Oklahoma Army National Guard soldiers fired these HIMARS launchers at Fort Chaffee, Arkansas, in June twenty nineteen.",
+      "start": 4.888,
+      "end": 13.367,
+      "words": [
+        {
+          "w": "Oklahoma",
+          "s": 4.888,
+          "e": 5.553
+        },
+        {
+          "w": "Army",
+          "s": 5.553,
+          "e": 5.886
+        },
+        {
+          "w": "National",
+          "s": 5.886,
+          "e": 6.551
+        },
+        {
+          "w": "Guard",
+          "s": 6.551,
+          "e": 6.966
+        },
+        {
+          "w": "soldiers",
+          "s": 6.966,
+          "e": 7.631
+        },
+        {
+          "w": "fired",
+          "s": 7.631,
+          "e": 8.047
+        },
+        {
+          "w": "these",
+          "s": 8.047,
+          "e": 8.463
+        },
+        {
+          "w": "HIMARS",
+          "s": 8.463,
+          "e": 8.961
+        },
+        {
+          "w": "launchers",
+          "s": 8.961,
+          "e": 9.709
+        },
+        {
+          "w": "at",
+          "s": 9.709,
+          "e": 9.876
+        },
+        {
+          "w": "Fort",
+          "s": 9.876,
+          "e": 10.208
+        },
+        {
+          "w": "Chaffee,",
+          "s": 10.208,
+          "e": 10.873
+        },
+        {
+          "w": "Arkansas,",
+          "s": 10.873,
+          "e": 11.621
+        },
+        {
+          "w": "in",
+          "s": 11.621,
+          "e": 11.788
+        },
+        {
+          "w": "June",
+          "s": 11.788,
+          "e": 12.12
+        },
+        {
+          "w": "twenty",
+          "s": 12.12,
+          "e": 12.619
+        },
+        {
+          "w": "nineteen.",
+          "s": 12.619,
+          "e": 13.367
+        }
+      ]
+    },
+    {
+      "text": "Each crew had to shoot three mission types: when ready, at my command, and time on target.",
+      "start": 13.587,
+      "end": 19.267,
+      "words": [
+        {
+          "w": "Each",
+          "s": 13.587,
+          "e": 13.894
+        },
+        {
+          "w": "crew",
+          "s": 13.894,
+          "e": 14.201
+        },
+        {
+          "w": "had",
+          "s": 14.201,
+          "e": 14.431
+        },
+        {
+          "w": "to",
+          "s": 14.431,
+          "e": 14.585
+        },
+        {
+          "w": "shoot",
+          "s": 14.585,
+          "e": 14.968
+        },
+        {
+          "w": "three",
+          "s": 14.968,
+          "e": 15.352
+        },
+        {
+          "w": "mission",
+          "s": 15.352,
+          "e": 15.889
+        },
+        {
+          "w": "types:",
+          "s": 15.889,
+          "e": 16.35
+        },
+        {
+          "w": "when",
+          "s": 16.35,
+          "e": 16.657
+        },
+        {
+          "w": "ready,",
+          "s": 16.657,
+          "e": 17.118
+        },
+        {
+          "w": "at",
+          "s": 17.118,
+          "e": 17.271
+        },
+        {
+          "w": "my",
+          "s": 17.271,
+          "e": 17.425
+        },
+        {
+          "w": "command,",
+          "s": 17.425,
+          "e": 18.039
+        },
+        {
+          "w": "and",
+          "s": 18.039,
+          "e": 18.269
+        },
+        {
+          "w": "time",
+          "s": 18.269,
+          "e": 18.576
+        },
+        {
+          "w": "on",
+          "s": 18.576,
+          "e": 18.729
+        },
+        {
+          "w": "target.",
+          "s": 18.729,
+          "e": 19.267
+        }
+      ]
+    },
+    {
+      "text": "A HIMARS reloads by swapping a whole rocket pod, lifted in by the launcher's own boom.",
+      "start": 19.487,
+      "end": 25.071,
+      "words": [
+        {
+          "w": "A",
+          "s": 19.487,
+          "e": 19.64
+        },
+        {
+          "w": "HIMARS",
+          "s": 19.64,
+          "e": 20.099
+        },
+        {
+          "w": "reloads",
+          "s": 20.099,
+          "e": 20.634
+        },
+        {
+          "w": "by",
+          "s": 20.634,
+          "e": 20.787
+        },
+        {
+          "w": "swapping",
+          "s": 20.787,
+          "e": 21.399
+        },
+        {
+          "w": "a",
+          "s": 21.399,
+          "e": 21.552
+        },
+        {
+          "w": "whole",
+          "s": 21.552,
+          "e": 21.935
+        },
+        {
+          "w": "rocket",
+          "s": 21.935,
+          "e": 22.394
+        },
+        {
+          "w": "pod,",
+          "s": 22.394,
+          "e": 22.7
+        },
+        {
+          "w": "lifted",
+          "s": 22.7,
+          "e": 23.159
+        },
+        {
+          "w": "in",
+          "s": 23.159,
+          "e": 23.312
+        },
+        {
+          "w": "by",
+          "s": 23.312,
+          "e": 23.465
+        },
+        {
+          "w": "the",
+          "s": 23.465,
+          "e": 23.694
+        },
+        {
+          "w": "launcher's",
+          "s": 23.694,
+          "e": 24.459
+        },
+        {
+          "w": "own",
+          "s": 24.459,
+          "e": 24.689
+        },
+        {
+          "w": "boom.",
+          "s": 24.689,
+          "e": 25.071
+        }
+      ]
+    },
+    {
+      "text": "Then the crew fires from the cab.",
+      "start": 25.291,
+      "end": 27.081,
+      "words": [
+        {
+          "w": "Then",
+          "s": 25.291,
+          "e": 25.556
+        },
+        {
+          "w": "the",
+          "s": 25.556,
+          "e": 25.755
+        },
+        {
+          "w": "crew",
+          "s": 25.755,
+          "e": 26.02
+        },
+        {
+          "w": "fires",
+          "s": 26.02,
+          "e": 26.352
+        },
+        {
+          "w": "from",
+          "s": 26.352,
+          "e": 26.617
+        },
+        {
+          "w": "the",
+          "s": 26.617,
+          "e": 26.815
+        },
+        {
+          "w": "cab.",
+          "s": 26.815,
+          "e": 27.081
+        }
+      ]
+    },
+    {
+      "text": "The rocket climbs out over the range on a column of smoke.",
+      "start": 27.301,
+      "end": 30.784,
+      "words": [
+        {
+          "w": "The",
+          "s": 27.301,
+          "e": 27.518
+        },
+        {
+          "w": "rocket",
+          "s": 27.518,
+          "e": 27.954
+        },
+        {
+          "w": "climbs",
+          "s": 27.954,
+          "e": 28.389
+        },
+        {
+          "w": "out",
+          "s": 28.389,
+          "e": 28.607
+        },
+        {
+          "w": "over",
+          "s": 28.607,
+          "e": 28.897
+        },
+        {
+          "w": "the",
+          "s": 28.897,
+          "e": 29.115
+        },
+        {
+          "w": "range",
+          "s": 29.115,
+          "e": 29.477
+        },
+        {
+          "w": "on",
+          "s": 29.477,
+          "e": 29.623
+        },
+        {
+          "w": "a",
+          "s": 29.623,
+          "e": 29.768
+        },
+        {
+          "w": "column",
+          "s": 29.768,
+          "e": 30.203
+        },
+        {
+          "w": "of",
+          "s": 30.203,
+          "e": 30.348
+        },
+        {
+          "w": "smoke.",
+          "s": 30.348,
+          "e": 30.784
+        }
+      ]
+    },
+    {
+      "text": "The crews fired their rockets in the Table six certification live fire.",
+      "start": 31.004,
+      "end": 35.832,
+      "words": [
+        {
+          "w": "The",
+          "s": 31.004,
+          "e": 31.245
+        },
+        {
+          "w": "crews",
+          "s": 31.245,
+          "e": 31.647
+        },
+        {
+          "w": "fired",
+          "s": 31.647,
+          "e": 32.05
+        },
+        {
+          "w": "their",
+          "s": 32.05,
+          "e": 32.452
+        },
+        {
+          "w": "rockets",
+          "s": 32.452,
+          "e": 33.016
+        },
+        {
+          "w": "in",
+          "s": 33.016,
+          "e": 33.177
+        },
+        {
+          "w": "the",
+          "s": 33.177,
+          "e": 33.418
+        },
+        {
+          "w": "Table",
+          "s": 33.418,
+          "e": 33.82
+        },
+        {
+          "w": "six",
+          "s": 33.82,
+          "e": 34.062
+        },
+        {
+          "w": "certification",
+          "s": 34.062,
+          "e": 35.108
+        },
+        {
+          "w": "live",
+          "s": 35.108,
+          "e": 35.43
+        },
+        {
+          "w": "fire.",
+          "s": 35.43,
+          "e": 35.832
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 36.03
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.001
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": false,
+      "value": 1.7
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": false,
+      "value": [
+        [
+          "34",
+          "34.466667"
+        ]
+      ]
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [
+    "true_peak",
+    "black_frames"
+  ],
+  "render_sheet": "data/shorts/ccf-20261201-41/render_sheet.jpg",
+  "asset_url": null,
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-41/ccf-20261201-41.mp4"
 }
