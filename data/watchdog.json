@@ -1,23 +1,21 @@
 {
- "at": "2026-12-05T02:54:38Z",
- "healthy": false,
- "numbers": {
-  "dropped": 148,
-  "uploaded": 346,
-  "passed": 57,
-  "build_failed": 236,
-  "scheduled_next_48h": 11,
-  "scheduled_by_mt_day": {
-   "2026-12-03": 4,
-   "2026-12-04": 10,
-   "2026-12-05": 10,
-   "2026-12-06": 1
-  }
- },
- "note": "YouTube's daily upload cap lifted at 02:28Z and the upload watcher posted 10 at 02:40Z, filling Dec 5 MT. Dec 6 MT has 1 so far; the next 10 go out when the cap reopens about 02:40Z Dec 6. Supply is ample (passed Shorts cover about 5 days), so no editor pass was needed. QA this run: 49 reviewed, 25 passed (one after a sourcing fix and rebuild), 24 dropped. Narrator is still Kokoro (ElevenLabs at 0 credits); scheduled builds keep draining the build_failed backlog 16 per run.",
- "fixed": [
-  "QA fixed ccf-20261203-16 (two unsourced lines), rebuilt and passed r2"
- ],
- "todo_next_run": "QA the next Kokoro backlog builds (ccf-20261202-22 and older). Dec 6 MT fills when the cap reopens; if no upload lands after about 03:00Z Dec 6, push date > triggers/upload.",
- "needs_charles": "Narrator is Kokoro instead of ElevenLabs Brian until ElevenLabs credits are added. The binding limit on output is YouTube's 10-uploads-a-day cap on this channel, not supply."
+  "at": "2026-12-05T06:21:36Z",
+  "healthy": false,
+  "numbers": {
+    "dropped": 185,
+    "uploaded": 346,
+    "passed": 69,
+    "build_failed": 190,
+    "needs_build": 2,
+    "scheduled_next_48h": 11,
+    "scheduled_by_mt_day_future": {
+      "2026-12-05": 10,
+      "2026-12-06": 1
+    }
+  },
+  "note": "Dec 6 MT has 1 scheduled because YouTube's daily upload cap is active until about 02:42Z Dec 6; the upload watcher fills Dec 6 when it lifts. Supply is ample (69 passed waiting, about 7 days at 10 a day), so no editor pass was needed. QA this run: 50 reviewed, 13 passed, 37 dropped. 189 build failures are the known ElevenLabs quota backlog; scheduled builds retry them with Kokoro.",
+  "fixed": [
+    "QA pass on 50 rebuilt Shorts",
+    "Control Room refreshed"
+  ]
 }
