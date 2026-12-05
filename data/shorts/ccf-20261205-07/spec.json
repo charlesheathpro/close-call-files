@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261205-07",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "dvids-video-1012619",
   "lane": "hazards",
   "story_type": "drone drops a live Bangalore torpedo to blast a lane through barbed wire",
@@ -153,14 +153,20 @@
     ],
     [
       {
-        "start": 58.5,
-        "end": 61.5,
+        "start": 44.0,
+        "end": 46.5,
         "layout": "crop",
         "crop_x": 0.5
       },
       {
-        "start": 79.6,
-        "end": 82.3,
+        "start": 58.5,
+        "end": 61.0,
+        "layout": "crop",
+        "crop_x": 0.5
+      },
+      {
+        "start": 79.5,
+        "end": 82.0,
         "layout": "crop",
         "crop_x": 0.45
       }
