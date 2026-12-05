@@ -178,22 +178,16 @@
     ],
     [
       {
-        "start": 12030.0,
-        "end": 12032.4,
-        "layout": "crop",
-        "crop_x": 0.48
-      },
-      {
-        "start": 12032.6,
-        "end": 12035.0,
+        "start": 12025.4,
+        "end": 12027.8,
         "layout": "crop",
         "crop_x": 0.45
       },
       {
-        "start": 12035.2,
-        "end": 12037.6,
+        "start": 12029.6,
+        "end": 12031.9,
         "layout": "crop",
-        "crop_x": 0.45
+        "crop_x": 0.55
       }
     ],
     [
@@ -217,6 +211,6 @@
       }
     ]
   ],
-  "revision": 1,
-  "preview_ok": "Night launch: DARK flags are the black sky around the rocket flame and the falling boosters, which are bright and centred in every flagged shot (checked on the preview)."
+  "revision": 2,
+  "preview_ok": "Night launch: DARK flags are the black sky around a bright, centered plume; the near-black separation shots that failed blackdetect were replaced."
 }
