@@ -1,7 +1,693 @@
 {
   "short_id": "ccf-20261202-25",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T21:14:01Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 296 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"71aa6165d5bdb400febbc07f630fb4ef\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T02:46:45Z",
+  "duration": 45.142,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "NASA kept this moon rocket engine burning for ten straight minutes.",
+      "start": 0.05,
+      "end": 4.143,
+      "words": [
+        {
+          "w": "NASA",
+          "s": 0.05,
+          "e": 0.337
+        },
+        {
+          "w": "kept",
+          "s": 0.337,
+          "e": 0.624
+        },
+        {
+          "w": "this",
+          "s": 0.624,
+          "e": 0.912
+        },
+        {
+          "w": "moon",
+          "s": 0.912,
+          "e": 1.199
+        },
+        {
+          "w": "rocket",
+          "s": 1.199,
+          "e": 1.63
+        },
+        {
+          "w": "engine",
+          "s": 1.63,
+          "e": 2.061
+        },
+        {
+          "w": "burning",
+          "s": 2.061,
+          "e": 2.563
+        },
+        {
+          "w": "for",
+          "s": 2.563,
+          "e": 2.779
+        },
+        {
+          "w": "ten",
+          "s": 2.779,
+          "e": 2.994
+        },
+        {
+          "w": "straight",
+          "s": 2.994,
+          "e": 3.568
+        },
+        {
+          "w": "minutes.",
+          "s": 3.568,
+          "e": 4.143
+        }
+      ]
+    },
+    {
+      "text": "It is an RS-25, tested for future Space Launch System missions to deep space.",
+      "start": 4.363,
+      "end": 10.405,
+      "words": [
+        {
+          "w": "It",
+          "s": 4.363,
+          "e": 4.552
+        },
+        {
+          "w": "is",
+          "s": 4.552,
+          "e": 4.741
+        },
+        {
+          "w": "an",
+          "s": 4.741,
+          "e": 4.929
+        },
+        {
+          "w": "RS-25,",
+          "s": 4.929,
+          "e": 5.496
+        },
+        {
+          "w": "tested",
+          "s": 5.496,
+          "e": 6.062
+        },
+        {
+          "w": "for",
+          "s": 6.062,
+          "e": 6.346
+        },
+        {
+          "w": "future",
+          "s": 6.346,
+          "e": 6.912
+        },
+        {
+          "w": "Space",
+          "s": 6.912,
+          "e": 7.384
+        },
+        {
+          "w": "Launch",
+          "s": 7.384,
+          "e": 7.951
+        },
+        {
+          "w": "System",
+          "s": 7.951,
+          "e": 8.517
+        },
+        {
+          "w": "missions",
+          "s": 8.517,
+          "e": 9.272
+        },
+        {
+          "w": "to",
+          "s": 9.272,
+          "e": 9.461
+        },
+        {
+          "w": "deep",
+          "s": 9.461,
+          "e": 9.839
+        },
+        {
+          "w": "space.",
+          "s": 9.839,
+          "e": 10.405
+        }
+      ]
+    },
+    {
+      "text": "On a real mission, an engine has to fire for five hundred seconds.",
+      "start": 10.625,
+      "end": 14.983,
+      "words": [
+        {
+          "w": "On",
+          "s": 10.625,
+          "e": 10.784
+        },
+        {
+          "w": "a",
+          "s": 10.784,
+          "e": 10.942
+        },
+        {
+          "w": "real",
+          "s": 10.942,
+          "e": 11.259
+        },
+        {
+          "w": "mission,",
+          "s": 11.259,
+          "e": 11.893
+        },
+        {
+          "w": "an",
+          "s": 11.893,
+          "e": 12.052
+        },
+        {
+          "w": "engine",
+          "s": 12.052,
+          "e": 12.527
+        },
+        {
+          "w": "has",
+          "s": 12.527,
+          "e": 12.765
+        },
+        {
+          "w": "to",
+          "s": 12.765,
+          "e": 12.923
+        },
+        {
+          "w": "fire",
+          "s": 12.923,
+          "e": 13.24
+        },
+        {
+          "w": "for",
+          "s": 13.24,
+          "e": 13.478
+        },
+        {
+          "w": "five",
+          "s": 13.478,
+          "e": 13.795
+        },
+        {
+          "w": "hundred",
+          "s": 13.795,
+          "e": 14.349
+        },
+        {
+          "w": "seconds.",
+          "s": 14.349,
+          "e": 14.983
+        }
+      ]
+    },
+    {
+      "text": "On March twenty first, operators kept this one burning for six hundred.",
+      "start": 15.203,
+      "end": 19.676,
+      "words": [
+        {
+          "w": "On",
+          "s": 15.203,
+          "e": 15.352
+        },
+        {
+          "w": "March",
+          "s": 15.352,
+          "e": 15.725
+        },
+        {
+          "w": "twenty",
+          "s": 15.725,
+          "e": 16.172
+        },
+        {
+          "w": "first,",
+          "s": 16.172,
+          "e": 16.62
+        },
+        {
+          "w": "operators",
+          "s": 16.62,
+          "e": 17.291
+        },
+        {
+          "w": "kept",
+          "s": 17.291,
+          "e": 17.589
+        },
+        {
+          "w": "this",
+          "s": 17.589,
+          "e": 17.887
+        },
+        {
+          "w": "one",
+          "s": 17.887,
+          "e": 18.11
+        },
+        {
+          "w": "burning",
+          "s": 18.11,
+          "e": 18.632
+        },
+        {
+          "w": "for",
+          "s": 18.632,
+          "e": 18.856
+        },
+        {
+          "w": "six",
+          "s": 18.856,
+          "e": 19.08
+        },
+        {
+          "w": "hundred.",
+          "s": 19.08,
+          "e": 19.676
+        }
+      ]
+    },
+    {
+      "text": "The engine burns liquid hydrogen and liquid oxygen, so that giant white cloud is mostly steam.",
+      "start": 19.896,
+      "end": 26.73,
+      "words": [
+        {
+          "w": "The",
+          "s": 19.896,
+          "e": 20.155
+        },
+        {
+          "w": "engine",
+          "s": 20.155,
+          "e": 20.674
+        },
+        {
+          "w": "burns",
+          "s": 20.674,
+          "e": 21.107
+        },
+        {
+          "w": "liquid",
+          "s": 21.107,
+          "e": 21.626
+        },
+        {
+          "w": "hydrogen",
+          "s": 21.626,
+          "e": 22.318
+        },
+        {
+          "w": "and",
+          "s": 22.318,
+          "e": 22.578
+        },
+        {
+          "w": "liquid",
+          "s": 22.578,
+          "e": 23.097
+        },
+        {
+          "w": "oxygen,",
+          "s": 23.097,
+          "e": 23.702
+        },
+        {
+          "w": "so",
+          "s": 23.702,
+          "e": 23.875
+        },
+        {
+          "w": "that",
+          "s": 23.875,
+          "e": 24.221
+        },
+        {
+          "w": "giant",
+          "s": 24.221,
+          "e": 24.654
+        },
+        {
+          "w": "white",
+          "s": 24.654,
+          "e": 25.086
+        },
+        {
+          "w": "cloud",
+          "s": 25.086,
+          "e": 25.519
+        },
+        {
+          "w": "is",
+          "s": 25.519,
+          "e": 25.692
+        },
+        {
+          "w": "mostly",
+          "s": 25.692,
+          "e": 26.211
+        },
+        {
+          "w": "steam.",
+          "s": 26.211,
+          "e": 26.73
+        }
+      ]
+    },
+    {
+      "text": "Longer, harder burns test the limits of the engine and build in a margin of safety for flight.",
+      "start": 26.95,
+      "end": 32.897,
+      "words": [
+        {
+          "w": "Longer,",
+          "s": 26.95,
+          "e": 27.484
+        },
+        {
+          "w": "harder",
+          "s": 27.484,
+          "e": 27.941
+        },
+        {
+          "w": "burns",
+          "s": 27.941,
+          "e": 28.322
+        },
+        {
+          "w": "test",
+          "s": 28.322,
+          "e": 28.627
+        },
+        {
+          "w": "the",
+          "s": 28.627,
+          "e": 28.856
+        },
+        {
+          "w": "limits",
+          "s": 28.856,
+          "e": 29.314
+        },
+        {
+          "w": "of",
+          "s": 29.314,
+          "e": 29.466
+        },
+        {
+          "w": "the",
+          "s": 29.466,
+          "e": 29.695
+        },
+        {
+          "w": "engine",
+          "s": 29.695,
+          "e": 30.152
+        },
+        {
+          "w": "and",
+          "s": 30.152,
+          "e": 30.381
+        },
+        {
+          "w": "build",
+          "s": 30.381,
+          "e": 30.762
+        },
+        {
+          "w": "in",
+          "s": 30.762,
+          "e": 30.915
+        },
+        {
+          "w": "a",
+          "s": 30.915,
+          "e": 31.067
+        },
+        {
+          "w": "margin",
+          "s": 31.067,
+          "e": 31.525
+        },
+        {
+          "w": "of",
+          "s": 31.525,
+          "e": 31.677
+        },
+        {
+          "w": "safety",
+          "s": 31.677,
+          "e": 32.135
+        },
+        {
+          "w": "for",
+          "s": 32.135,
+          "e": 32.363
+        },
+        {
+          "w": "flight.",
+          "s": 32.363,
+          "e": 32.897
+        }
+      ]
+    },
+    {
+      "text": "This was the fourth test in a series to certify new engines for Artemis missions.",
+      "start": 33.117,
+      "end": 38.378,
+      "words": [
+        {
+          "w": "This",
+          "s": 33.117,
+          "e": 33.427
+        },
+        {
+          "w": "was",
+          "s": 33.427,
+          "e": 33.659
+        },
+        {
+          "w": "the",
+          "s": 33.659,
+          "e": 33.891
+        },
+        {
+          "w": "fourth",
+          "s": 33.891,
+          "e": 34.355
+        },
+        {
+          "w": "test",
+          "s": 34.355,
+          "e": 34.665
+        },
+        {
+          "w": "in",
+          "s": 34.665,
+          "e": 34.819
+        },
+        {
+          "w": "a",
+          "s": 34.819,
+          "e": 34.974
+        },
+        {
+          "w": "series",
+          "s": 34.974,
+          "e": 35.438
+        },
+        {
+          "w": "to",
+          "s": 35.438,
+          "e": 35.593
+        },
+        {
+          "w": "certify",
+          "s": 35.593,
+          "e": 36.135
+        },
+        {
+          "w": "new",
+          "s": 36.135,
+          "e": 36.367
+        },
+        {
+          "w": "engines",
+          "s": 36.367,
+          "e": 36.908
+        },
+        {
+          "w": "for",
+          "s": 36.908,
+          "e": 37.14
+        },
+        {
+          "w": "Artemis",
+          "s": 37.14,
+          "e": 37.682
+        },
+        {
+          "w": "missions.",
+          "s": 37.682,
+          "e": 38.378
+        }
+      ]
+    },
+    {
+      "text": "The engine fired for the full six hundred seconds, a hundred seconds longer than any mission demands.",
+      "start": 38.598,
+      "end": 44.942,
+      "words": [
+        {
+          "w": "The",
+          "s": 38.598,
+          "e": 38.82
+        },
+        {
+          "w": "engine",
+          "s": 38.82,
+          "e": 39.262
+        },
+        {
+          "w": "fired",
+          "s": 39.262,
+          "e": 39.631
+        },
+        {
+          "w": "for",
+          "s": 39.631,
+          "e": 39.852
+        },
+        {
+          "w": "the",
+          "s": 39.852,
+          "e": 40.074
+        },
+        {
+          "w": "full",
+          "s": 40.074,
+          "e": 40.369
+        },
+        {
+          "w": "six",
+          "s": 40.369,
+          "e": 40.59
+        },
+        {
+          "w": "hundred",
+          "s": 40.59,
+          "e": 41.106
+        },
+        {
+          "w": "seconds,",
+          "s": 41.106,
+          "e": 41.696
+        },
+        {
+          "w": "a",
+          "s": 41.696,
+          "e": 41.844
+        },
+        {
+          "w": "hundred",
+          "s": 41.844,
+          "e": 42.36
+        },
+        {
+          "w": "seconds",
+          "s": 42.36,
+          "e": 42.877
+        },
+        {
+          "w": "longer",
+          "s": 42.877,
+          "e": 43.319
+        },
+        {
+          "w": "than",
+          "s": 43.319,
+          "e": 43.614
+        },
+        {
+          "w": "any",
+          "s": 43.614,
+          "e": 43.836
+        },
+        {
+          "w": "mission",
+          "s": 43.836,
+          "e": 44.352
+        },
+        {
+          "w": "demands.",
+          "s": 44.352,
+          "e": 44.942
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 45.13
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.009
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.19
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-25/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-25-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-25/ccf-20261202-25.mp4"
 }

@@ -1,7 +1,631 @@
 {
   "short_id": "ccf-20261202-29",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T01:02:17Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 266 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"aa60a513c75167aa3b5682a5fdab7184\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T02:40:22Z",
+  "duration": 39.399,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "A bird flew straight into this Navy jet, seconds from the runway.",
+      "start": 0.05,
+      "end": 3.927,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.191
+        },
+        {
+          "w": "bird",
+          "s": 0.191,
+          "e": 0.473
+        },
+        {
+          "w": "flew",
+          "s": 0.473,
+          "e": 0.755
+        },
+        {
+          "w": "straight",
+          "s": 0.755,
+          "e": 1.319
+        },
+        {
+          "w": "into",
+          "s": 1.319,
+          "e": 1.601
+        },
+        {
+          "w": "this",
+          "s": 1.601,
+          "e": 1.883
+        },
+        {
+          "w": "Navy",
+          "s": 1.883,
+          "e": 2.165
+        },
+        {
+          "w": "jet,",
+          "s": 2.165,
+          "e": 2.447
+        },
+        {
+          "w": "seconds",
+          "s": 2.447,
+          "e": 2.94
+        },
+        {
+          "w": "from",
+          "s": 2.94,
+          "e": 3.222
+        },
+        {
+          "w": "the",
+          "s": 3.222,
+          "e": 3.434
+        },
+        {
+          "w": "runway.",
+          "s": 3.434,
+          "e": 3.927
+        }
+      ]
+    },
+    {
+      "text": "It was a T-45C Goshawk trainer, with an instructor and a student pilot aboard.",
+      "start": 4.147,
+      "end": 10.013,
+      "words": [
+        {
+          "w": "It",
+          "s": 4.147,
+          "e": 4.322
+        },
+        {
+          "w": "was",
+          "s": 4.322,
+          "e": 4.585
+        },
+        {
+          "w": "a",
+          "s": 4.585,
+          "e": 4.76
+        },
+        {
+          "w": "T-45C",
+          "s": 4.76,
+          "e": 5.198
+        },
+        {
+          "w": "Goshawk",
+          "s": 5.198,
+          "e": 5.811
+        },
+        {
+          "w": "trainer,",
+          "s": 5.811,
+          "e": 6.511
+        },
+        {
+          "w": "with",
+          "s": 6.511,
+          "e": 6.861
+        },
+        {
+          "w": "an",
+          "s": 6.861,
+          "e": 7.036
+        },
+        {
+          "w": "instructor",
+          "s": 7.036,
+          "e": 7.912
+        },
+        {
+          "w": "and",
+          "s": 7.912,
+          "e": 8.175
+        },
+        {
+          "w": "a",
+          "s": 8.175,
+          "e": 8.35
+        },
+        {
+          "w": "student",
+          "s": 8.35,
+          "e": 8.963
+        },
+        {
+          "w": "pilot",
+          "s": 8.963,
+          "e": 9.4
+        },
+        {
+          "w": "aboard.",
+          "s": 9.4,
+          "e": 10.013
+        }
+      ]
+    },
+    {
+      "text": "September nineteenth, twenty twenty one. They were descending toward Fort Worth.",
+      "start": 10.233,
+      "end": 15.059,
+      "words": [
+        {
+          "w": "September",
+          "s": 10.233,
+          "e": 10.854
+        },
+        {
+          "w": "nineteenth,",
+          "s": 10.854,
+          "e": 11.612
+        },
+        {
+          "w": "twenty",
+          "s": 11.612,
+          "e": 12.025
+        },
+        {
+          "w": "twenty",
+          "s": 12.025,
+          "e": 12.439
+        },
+        {
+          "w": "one.",
+          "s": 12.439,
+          "e": 12.715
+        },
+        {
+          "w": "They",
+          "s": 12.715,
+          "e": 12.991
+        },
+        {
+          "w": "were",
+          "s": 12.991,
+          "e": 13.266
+        },
+        {
+          "w": "descending",
+          "s": 13.266,
+          "e": 13.956
+        },
+        {
+          "w": "toward",
+          "s": 13.956,
+          "e": 14.369
+        },
+        {
+          "w": "Fort",
+          "s": 14.369,
+          "e": 14.645
+        },
+        {
+          "w": "Worth.",
+          "s": 14.645,
+          "e": 15.059
+        }
+      ]
+    },
+    {
+      "text": "A jet engine that swallows a large bird can lose power in an instant, and low on approach there is very little height left to recover.",
+      "start": 15.279,
+      "end": 23.98,
+      "words": [
+        {
+          "w": "A",
+          "s": 15.279,
+          "e": 15.435
+        },
+        {
+          "w": "jet",
+          "s": 15.435,
+          "e": 15.671
+        },
+        {
+          "w": "engine",
+          "s": 15.671,
+          "e": 16.141
+        },
+        {
+          "w": "that",
+          "s": 16.141,
+          "e": 16.454
+        },
+        {
+          "w": "swallows",
+          "s": 16.454,
+          "e": 17.082
+        },
+        {
+          "w": "a",
+          "s": 17.082,
+          "e": 17.238
+        },
+        {
+          "w": "large",
+          "s": 17.238,
+          "e": 17.63
+        },
+        {
+          "w": "bird",
+          "s": 17.63,
+          "e": 17.944
+        },
+        {
+          "w": "can",
+          "s": 17.944,
+          "e": 18.179
+        },
+        {
+          "w": "lose",
+          "s": 18.179,
+          "e": 18.493
+        },
+        {
+          "w": "power",
+          "s": 18.493,
+          "e": 18.885
+        },
+        {
+          "w": "in",
+          "s": 18.885,
+          "e": 19.041
+        },
+        {
+          "w": "an",
+          "s": 19.041,
+          "e": 19.198
+        },
+        {
+          "w": "instant,",
+          "s": 19.198,
+          "e": 19.825
+        },
+        {
+          "w": "and",
+          "s": 19.825,
+          "e": 20.061
+        },
+        {
+          "w": "low",
+          "s": 20.061,
+          "e": 20.296
+        },
+        {
+          "w": "on",
+          "s": 20.296,
+          "e": 20.452
+        },
+        {
+          "w": "approach",
+          "s": 20.452,
+          "e": 21.08
+        },
+        {
+          "w": "there",
+          "s": 21.08,
+          "e": 21.472
+        },
+        {
+          "w": "is",
+          "s": 21.472,
+          "e": 21.628
+        },
+        {
+          "w": "very",
+          "s": 21.628,
+          "e": 21.942
+        },
+        {
+          "w": "little",
+          "s": 21.942,
+          "e": 22.412
+        },
+        {
+          "w": "height",
+          "s": 22.412,
+          "e": 22.883
+        },
+        {
+          "w": "left",
+          "s": 22.883,
+          "e": 23.196
+        },
+        {
+          "w": "to",
+          "s": 23.196,
+          "e": 23.353
+        },
+        {
+          "w": "recover.",
+          "s": 23.353,
+          "e": 23.98
+        }
+      ]
+    },
+    {
+      "text": "This is the pilot's head-up display, as the jet ingested the bird on its descent.",
+      "start": 24.2,
+      "end": 29.542,
+      "words": [
+        {
+          "w": "This",
+          "s": 24.2,
+          "e": 24.519
+        },
+        {
+          "w": "is",
+          "s": 24.519,
+          "e": 24.679
+        },
+        {
+          "w": "the",
+          "s": 24.679,
+          "e": 24.918
+        },
+        {
+          "w": "pilot's",
+          "s": 24.918,
+          "e": 25.476
+        },
+        {
+          "w": "head-up",
+          "s": 25.476,
+          "e": 26.034
+        },
+        {
+          "w": "display,",
+          "s": 26.034,
+          "e": 26.672
+        },
+        {
+          "w": "as",
+          "s": 26.672,
+          "e": 26.831
+        },
+        {
+          "w": "the",
+          "s": 26.831,
+          "e": 27.07
+        },
+        {
+          "w": "jet",
+          "s": 27.07,
+          "e": 27.31
+        },
+        {
+          "w": "ingested",
+          "s": 27.31,
+          "e": 27.948
+        },
+        {
+          "w": "the",
+          "s": 27.948,
+          "e": 28.187
+        },
+        {
+          "w": "bird",
+          "s": 28.187,
+          "e": 28.506
+        },
+        {
+          "w": "on",
+          "s": 28.506,
+          "e": 28.665
+        },
+        {
+          "w": "its",
+          "s": 28.665,
+          "e": 28.904
+        },
+        {
+          "w": "descent.",
+          "s": 28.904,
+          "e": 29.542
+        }
+      ]
+    },
+    {
+      "text": "The runway was still ahead. The jet kept sinking toward the houses.",
+      "start": 29.762,
+      "end": 33.851,
+      "words": [
+        {
+          "w": "The",
+          "s": 29.762,
+          "e": 29.981
+        },
+        {
+          "w": "runway",
+          "s": 29.981,
+          "e": 30.419
+        },
+        {
+          "w": "was",
+          "s": 30.419,
+          "e": 30.638
+        },
+        {
+          "w": "still",
+          "s": 30.638,
+          "e": 31.003
+        },
+        {
+          "w": "ahead.",
+          "s": 31.003,
+          "e": 31.441
+        },
+        {
+          "w": "The",
+          "s": 31.441,
+          "e": 31.661
+        },
+        {
+          "w": "jet",
+          "s": 31.661,
+          "e": 31.88
+        },
+        {
+          "w": "kept",
+          "s": 31.88,
+          "e": 32.172
+        },
+        {
+          "w": "sinking",
+          "s": 32.172,
+          "e": 32.683
+        },
+        {
+          "w": "toward",
+          "s": 32.683,
+          "e": 33.121
+        },
+        {
+          "w": "the",
+          "s": 33.121,
+          "e": 33.34
+        },
+        {
+          "w": "houses.",
+          "s": 33.34,
+          "e": 33.851
+        }
+      ]
+    },
+    {
+      "text": "Both pilots ejected. The jet came down in a neighborhood, and no one was killed.",
+      "start": 34.071,
+      "end": 39.199,
+      "words": [
+        {
+          "w": "Both",
+          "s": 34.071,
+          "e": 34.377
+        },
+        {
+          "w": "pilots",
+          "s": 34.377,
+          "e": 34.836
+        },
+        {
+          "w": "ejected.",
+          "s": 34.836,
+          "e": 35.449
+        },
+        {
+          "w": "The",
+          "s": 35.449,
+          "e": 35.678
+        },
+        {
+          "w": "jet",
+          "s": 35.678,
+          "e": 35.908
+        },
+        {
+          "w": "came",
+          "s": 35.908,
+          "e": 36.214
+        },
+        {
+          "w": "down",
+          "s": 36.214,
+          "e": 36.52
+        },
+        {
+          "w": "in",
+          "s": 36.52,
+          "e": 36.673
+        },
+        {
+          "w": "a",
+          "s": 36.673,
+          "e": 36.826
+        },
+        {
+          "w": "neighborhood,",
+          "s": 36.826,
+          "e": 37.821
+        },
+        {
+          "w": "and",
+          "s": 37.821,
+          "e": 38.051
+        },
+        {
+          "w": "no",
+          "s": 38.051,
+          "e": 38.204
+        },
+        {
+          "w": "one",
+          "s": 38.204,
+          "e": 38.433
+        },
+        {
+          "w": "was",
+          "s": 38.433,
+          "e": 38.663
+        },
+        {
+          "w": "killed.",
+          "s": 38.663,
+          "e": 39.199
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 39.4
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.001
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-29/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-29-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-29/ccf-20261202-29.mp4"
 }

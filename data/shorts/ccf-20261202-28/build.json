@@ -1,7 +1,504 @@
 {
   "short_id": "ccf-20261202-28",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T21:54:33Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 205 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"31ebc209452bc73a0cd16ba5e0f2b5db\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T02:41:35Z",
+  "duration": 29.365,
+  "source_resolution": "720x1280",
+  "timeline": [
+    {
+      "text": "Their sailboat lost its mast, seventy miles from the Golden Gate.",
+      "start": 0.05,
+      "end": 4.152,
+      "words": [
+        {
+          "w": "Their",
+          "s": 0.05,
+          "e": 0.423
+        },
+        {
+          "w": "sailboat",
+          "s": 0.423,
+          "e": 1.02
+        },
+        {
+          "w": "lost",
+          "s": 1.02,
+          "e": 1.318
+        },
+        {
+          "w": "its",
+          "s": 1.318,
+          "e": 1.542
+        },
+        {
+          "w": "mast,",
+          "s": 1.542,
+          "e": 1.915
+        },
+        {
+          "w": "seventy",
+          "s": 1.915,
+          "e": 2.437
+        },
+        {
+          "w": "miles",
+          "s": 2.437,
+          "e": 2.81
+        },
+        {
+          "w": "from",
+          "s": 2.81,
+          "e": 3.108
+        },
+        {
+          "w": "the",
+          "s": 3.108,
+          "e": 3.332
+        },
+        {
+          "w": "Golden",
+          "s": 3.332,
+          "e": 3.779
+        },
+        {
+          "w": "Gate.",
+          "s": 3.779,
+          "e": 4.152
+        }
+      ]
+    },
+    {
+      "text": "Three people were aboard the forty two foot Namaste.",
+      "start": 4.372,
+      "end": 7.551,
+      "words": [
+        {
+          "w": "Three",
+          "s": 4.372,
+          "e": 4.733
+        },
+        {
+          "w": "people",
+          "s": 4.733,
+          "e": 5.167
+        },
+        {
+          "w": "were",
+          "s": 5.167,
+          "e": 5.456
+        },
+        {
+          "w": "aboard",
+          "s": 5.456,
+          "e": 5.889
+        },
+        {
+          "w": "the",
+          "s": 5.889,
+          "e": 6.106
+        },
+        {
+          "w": "forty",
+          "s": 6.106,
+          "e": 6.467
+        },
+        {
+          "w": "two",
+          "s": 6.467,
+          "e": 6.684
+        },
+        {
+          "w": "foot",
+          "s": 6.684,
+          "e": 6.973
+        },
+        {
+          "w": "Namaste.",
+          "s": 6.973,
+          "e": 7.551
+        }
+      ]
+    },
+    {
+      "text": "Coast Guard Cutter Tern reached them around seven at night.",
+      "start": 7.771,
+      "end": 11.05,
+      "words": [
+        {
+          "w": "Coast",
+          "s": 7.771,
+          "e": 8.099
+        },
+        {
+          "w": "Guard",
+          "s": 8.099,
+          "e": 8.426
+        },
+        {
+          "w": "Cutter",
+          "s": 8.426,
+          "e": 8.82
+        },
+        {
+          "w": "Tern",
+          "s": 8.82,
+          "e": 9.082
+        },
+        {
+          "w": "reached",
+          "s": 9.082,
+          "e": 9.541
+        },
+        {
+          "w": "them",
+          "s": 9.541,
+          "e": 9.804
+        },
+        {
+          "w": "around",
+          "s": 9.804,
+          "e": 10.197
+        },
+        {
+          "w": "seven",
+          "s": 10.197,
+          "e": 10.525
+        },
+        {
+          "w": "at",
+          "s": 10.525,
+          "e": 10.656
+        },
+        {
+          "w": "night.",
+          "s": 10.656,
+          "e": 11.05
+        }
+      ]
+    },
+    {
+      "text": "In open water, a tow line is paid out long, so its sag soaks up the jerks between the two boats.",
+      "start": 11.27,
+      "end": 17.888,
+      "words": [
+        {
+          "w": "In",
+          "s": 11.27,
+          "e": 11.441
+        },
+        {
+          "w": "open",
+          "s": 11.441,
+          "e": 11.785
+        },
+        {
+          "w": "water,",
+          "s": 11.785,
+          "e": 12.301
+        },
+        {
+          "w": "a",
+          "s": 12.301,
+          "e": 12.473
+        },
+        {
+          "w": "tow",
+          "s": 12.473,
+          "e": 12.731
+        },
+        {
+          "w": "line",
+          "s": 12.731,
+          "e": 13.074
+        },
+        {
+          "w": "is",
+          "s": 13.074,
+          "e": 13.246
+        },
+        {
+          "w": "paid",
+          "s": 13.246,
+          "e": 13.59
+        },
+        {
+          "w": "out",
+          "s": 13.59,
+          "e": 13.848
+        },
+        {
+          "w": "long,",
+          "s": 13.848,
+          "e": 14.278
+        },
+        {
+          "w": "so",
+          "s": 14.278,
+          "e": 14.45
+        },
+        {
+          "w": "its",
+          "s": 14.45,
+          "e": 14.707
+        },
+        {
+          "w": "sag",
+          "s": 14.707,
+          "e": 14.965
+        },
+        {
+          "w": "soaks",
+          "s": 14.965,
+          "e": 15.395
+        },
+        {
+          "w": "up",
+          "s": 15.395,
+          "e": 15.567
+        },
+        {
+          "w": "the",
+          "s": 15.567,
+          "e": 15.825
+        },
+        {
+          "w": "jerks",
+          "s": 15.825,
+          "e": 16.255
+        },
+        {
+          "w": "between",
+          "s": 16.255,
+          "e": 16.856
+        },
+        {
+          "w": "the",
+          "s": 16.856,
+          "e": 17.114
+        },
+        {
+          "w": "two",
+          "s": 17.114,
+          "e": 17.372
+        },
+        {
+          "w": "boats.",
+          "s": 17.372,
+          "e": 17.888
+        }
+      ]
+    },
+    {
+      "text": "Then the cutter towed the Namaste through the night, seventy miles to the Golden Gate Bridge.",
+      "start": 18.108,
+      "end": 23.434,
+      "words": [
+        {
+          "w": "Then",
+          "s": 18.108,
+          "e": 18.381
+        },
+        {
+          "w": "the",
+          "s": 18.381,
+          "e": 18.586
+        },
+        {
+          "w": "cutter",
+          "s": 18.586,
+          "e": 18.995
+        },
+        {
+          "w": "towed",
+          "s": 18.995,
+          "e": 19.337
+        },
+        {
+          "w": "the",
+          "s": 19.337,
+          "e": 19.541
+        },
+        {
+          "w": "Namaste",
+          "s": 19.541,
+          "e": 20.019
+        },
+        {
+          "w": "through",
+          "s": 20.019,
+          "e": 20.497
+        },
+        {
+          "w": "the",
+          "s": 20.497,
+          "e": 20.702
+        },
+        {
+          "w": "night,",
+          "s": 20.702,
+          "e": 21.112
+        },
+        {
+          "w": "seventy",
+          "s": 21.112,
+          "e": 21.59
+        },
+        {
+          "w": "miles",
+          "s": 21.59,
+          "e": 21.931
+        },
+        {
+          "w": "to",
+          "s": 21.931,
+          "e": 22.068
+        },
+        {
+          "w": "the",
+          "s": 22.068,
+          "e": 22.273
+        },
+        {
+          "w": "Golden",
+          "s": 22.273,
+          "e": 22.683
+        },
+        {
+          "w": "Gate",
+          "s": 22.683,
+          "e": 22.956
+        },
+        {
+          "w": "Bridge.",
+          "s": 22.956,
+          "e": 23.434
+        }
+      ]
+    },
+    {
+      "text": "A motor lifeboat crew took the tow into San Francisco, with no reported injuries.",
+      "start": 23.654,
+      "end": 29.165,
+      "words": [
+        {
+          "w": "A",
+          "s": 23.654,
+          "e": 23.813
+        },
+        {
+          "w": "motor",
+          "s": 23.813,
+          "e": 24.213
+        },
+        {
+          "w": "lifeboat",
+          "s": 24.213,
+          "e": 24.852
+        },
+        {
+          "w": "crew",
+          "s": 24.852,
+          "e": 25.171
+        },
+        {
+          "w": "took",
+          "s": 25.171,
+          "e": 25.491
+        },
+        {
+          "w": "the",
+          "s": 25.491,
+          "e": 25.73
+        },
+        {
+          "w": "tow",
+          "s": 25.73,
+          "e": 25.97
+        },
+        {
+          "w": "into",
+          "s": 25.97,
+          "e": 26.29
+        },
+        {
+          "w": "San",
+          "s": 26.29,
+          "e": 26.529
+        },
+        {
+          "w": "Francisco,",
+          "s": 26.529,
+          "e": 27.328
+        },
+        {
+          "w": "with",
+          "s": 27.328,
+          "e": 27.647
+        },
+        {
+          "w": "no",
+          "s": 27.647,
+          "e": 27.807
+        },
+        {
+          "w": "reported",
+          "s": 27.807,
+          "e": 28.446
+        },
+        {
+          "w": "injuries.",
+          "s": 28.446,
+          "e": 29.165
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 29.37
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.001
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-28/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-28-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-28/ccf-20261202-28.mp4"
 }

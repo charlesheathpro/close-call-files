@@ -1,7 +1,653 @@
 {
   "short_id": "ccf-20261202-32",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T01:15:13Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 279 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"49f62c51ac69a691663baf37ce0d90b3\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T02:36:21Z",
+  "duration": 40.216,
+  "source_resolution": "640x480",
+  "timeline": [
+    {
+      "text": "Their boat was stuck hard on the rocks, a hundred and thirty miles from Kodiak.",
+      "start": 0.05,
+      "end": 4.913,
+      "words": [
+        {
+          "w": "Their",
+          "s": 0.05,
+          "e": 0.418
+        },
+        {
+          "w": "boat",
+          "s": 0.418,
+          "e": 0.713
+        },
+        {
+          "w": "was",
+          "s": 0.713,
+          "e": 0.934
+        },
+        {
+          "w": "stuck",
+          "s": 0.934,
+          "e": 1.303
+        },
+        {
+          "w": "hard",
+          "s": 1.303,
+          "e": 1.597
+        },
+        {
+          "w": "on",
+          "s": 1.597,
+          "e": 1.745
+        },
+        {
+          "w": "the",
+          "s": 1.745,
+          "e": 1.966
+        },
+        {
+          "w": "rocks,",
+          "s": 1.966,
+          "e": 2.408
+        },
+        {
+          "w": "a",
+          "s": 2.408,
+          "e": 2.555
+        },
+        {
+          "w": "hundred",
+          "s": 2.555,
+          "e": 3.071
+        },
+        {
+          "w": "and",
+          "s": 3.071,
+          "e": 3.292
+        },
+        {
+          "w": "thirty",
+          "s": 3.292,
+          "e": 3.734
+        },
+        {
+          "w": "miles",
+          "s": 3.734,
+          "e": 4.103
+        },
+        {
+          "w": "from",
+          "s": 4.103,
+          "e": 4.397
+        },
+        {
+          "w": "Kodiak.",
+          "s": 4.397,
+          "e": 4.913
+        }
+      ]
+    },
+    {
+      "text": "Two mariners, run hard aground in Iliamna Lake, Alaska, August twenty seventh, twenty nineteen.",
+      "start": 5.133,
+      "end": 11.692,
+      "words": [
+        {
+          "w": "Two",
+          "s": 5.133,
+          "e": 5.373
+        },
+        {
+          "w": "mariners,",
+          "s": 5.373,
+          "e": 6.093
+        },
+        {
+          "w": "run",
+          "s": 6.093,
+          "e": 6.333
+        },
+        {
+          "w": "hard",
+          "s": 6.333,
+          "e": 6.653
+        },
+        {
+          "w": "aground",
+          "s": 6.653,
+          "e": 7.213
+        },
+        {
+          "w": "in",
+          "s": 7.213,
+          "e": 7.373
+        },
+        {
+          "w": "Iliamna",
+          "s": 7.373,
+          "e": 7.932
+        },
+        {
+          "w": "Lake,",
+          "s": 7.932,
+          "e": 8.332
+        },
+        {
+          "w": "Alaska,",
+          "s": 8.332,
+          "e": 8.892
+        },
+        {
+          "w": "August",
+          "s": 8.892,
+          "e": 9.372
+        },
+        {
+          "w": "twenty",
+          "s": 9.372,
+          "e": 9.852
+        },
+        {
+          "w": "seventh,",
+          "s": 9.852,
+          "e": 10.492
+        },
+        {
+          "w": "twenty",
+          "s": 10.492,
+          "e": 10.972
+        },
+        {
+          "w": "nineteen.",
+          "s": 10.972,
+          "e": 11.692
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard Jayhawk crew from Air Station Kodiak came in low over the surf.",
+      "start": 11.912,
+      "end": 16.968,
+      "words": [
+        {
+          "w": "A",
+          "s": 11.912,
+          "e": 12.07
+        },
+        {
+          "w": "Coast",
+          "s": 12.07,
+          "e": 12.465
+        },
+        {
+          "w": "Guard",
+          "s": 12.465,
+          "e": 12.86
+        },
+        {
+          "w": "Jayhawk",
+          "s": 12.86,
+          "e": 13.413
+        },
+        {
+          "w": "crew",
+          "s": 13.413,
+          "e": 13.729
+        },
+        {
+          "w": "from",
+          "s": 13.729,
+          "e": 14.045
+        },
+        {
+          "w": "Air",
+          "s": 14.045,
+          "e": 14.282
+        },
+        {
+          "w": "Station",
+          "s": 14.282,
+          "e": 14.835
+        },
+        {
+          "w": "Kodiak",
+          "s": 14.835,
+          "e": 15.309
+        },
+        {
+          "w": "came",
+          "s": 15.309,
+          "e": 15.625
+        },
+        {
+          "w": "in",
+          "s": 15.625,
+          "e": 15.783
+        },
+        {
+          "w": "low",
+          "s": 15.783,
+          "e": 16.02
+        },
+        {
+          "w": "over",
+          "s": 16.02,
+          "e": 16.336
+        },
+        {
+          "w": "the",
+          "s": 16.336,
+          "e": 16.573
+        },
+        {
+          "w": "surf.",
+          "s": 16.573,
+          "e": 16.968
+        }
+      ]
+    },
+    {
+      "text": "A crew member rode the cable down to the boat.",
+      "start": 17.188,
+      "end": 19.772,
+      "words": [
+        {
+          "w": "A",
+          "s": 17.188,
+          "e": 17.324
+        },
+        {
+          "w": "crew",
+          "s": 17.324,
+          "e": 17.596
+        },
+        {
+          "w": "member",
+          "s": 17.596,
+          "e": 18.004
+        },
+        {
+          "w": "rode",
+          "s": 18.004,
+          "e": 18.276
+        },
+        {
+          "w": "the",
+          "s": 18.276,
+          "e": 18.48
+        },
+        {
+          "w": "cable",
+          "s": 18.48,
+          "e": 18.82
+        },
+        {
+          "w": "down",
+          "s": 18.82,
+          "e": 19.092
+        },
+        {
+          "w": "to",
+          "s": 19.092,
+          "e": 19.228
+        },
+        {
+          "w": "the",
+          "s": 19.228,
+          "e": 19.432
+        },
+        {
+          "w": "boat.",
+          "s": 19.432,
+          "e": 19.772
+        }
+      ]
+    },
+    {
+      "text": "Above him, the flight mechanic runs the hoist and talks the pilot into position, because the pilot cannot see straight down.",
+      "start": 19.992,
+      "end": 27.899,
+      "words": [
+        {
+          "w": "Above",
+          "s": 19.992,
+          "e": 20.372
+        },
+        {
+          "w": "him,",
+          "s": 20.372,
+          "e": 20.676
+        },
+        {
+          "w": "the",
+          "s": 20.676,
+          "e": 20.904
+        },
+        {
+          "w": "flight",
+          "s": 20.904,
+          "e": 21.36
+        },
+        {
+          "w": "mechanic",
+          "s": 21.36,
+          "e": 21.969
+        },
+        {
+          "w": "runs",
+          "s": 21.969,
+          "e": 22.273
+        },
+        {
+          "w": "the",
+          "s": 22.273,
+          "e": 22.501
+        },
+        {
+          "w": "hoist",
+          "s": 22.501,
+          "e": 22.881
+        },
+        {
+          "w": "and",
+          "s": 22.881,
+          "e": 23.109
+        },
+        {
+          "w": "talks",
+          "s": 23.109,
+          "e": 23.489
+        },
+        {
+          "w": "the",
+          "s": 23.489,
+          "e": 23.717
+        },
+        {
+          "w": "pilot",
+          "s": 23.717,
+          "e": 24.098
+        },
+        {
+          "w": "into",
+          "s": 24.098,
+          "e": 24.402
+        },
+        {
+          "w": "position,",
+          "s": 24.402,
+          "e": 25.086
+        },
+        {
+          "w": "because",
+          "s": 25.086,
+          "e": 25.618
+        },
+        {
+          "w": "the",
+          "s": 25.618,
+          "e": 25.846
+        },
+        {
+          "w": "pilot",
+          "s": 25.846,
+          "e": 26.227
+        },
+        {
+          "w": "cannot",
+          "s": 26.227,
+          "e": 26.683
+        },
+        {
+          "w": "see",
+          "s": 26.683,
+          "e": 26.911
+        },
+        {
+          "w": "straight",
+          "s": 26.911,
+          "e": 27.519
+        },
+        {
+          "w": "down.",
+          "s": 27.519,
+          "e": 27.899
+        }
+      ]
+    },
+    {
+      "text": "Then the rescue basket went down to the boat.",
+      "start": 28.119,
+      "end": 30.588,
+      "words": [
+        {
+          "w": "Then",
+          "s": 28.119,
+          "e": 28.386
+        },
+        {
+          "w": "the",
+          "s": 28.386,
+          "e": 28.586
+        },
+        {
+          "w": "rescue",
+          "s": 28.586,
+          "e": 28.987
+        },
+        {
+          "w": "basket",
+          "s": 28.987,
+          "e": 29.387
+        },
+        {
+          "w": "went",
+          "s": 29.387,
+          "e": 29.654
+        },
+        {
+          "w": "down",
+          "s": 29.654,
+          "e": 29.921
+        },
+        {
+          "w": "to",
+          "s": 29.921,
+          "e": 30.054
+        },
+        {
+          "w": "the",
+          "s": 30.054,
+          "e": 30.254
+        },
+        {
+          "w": "boat.",
+          "s": 30.254,
+          "e": 30.588
+        }
+      ]
+    },
+    {
+      "text": "It came back up through the spray, swinging under the helicopter.",
+      "start": 30.808,
+      "end": 34.35,
+      "words": [
+        {
+          "w": "It",
+          "s": 30.808,
+          "e": 30.937
+        },
+        {
+          "w": "came",
+          "s": 30.937,
+          "e": 31.194
+        },
+        {
+          "w": "back",
+          "s": 31.194,
+          "e": 31.452
+        },
+        {
+          "w": "up",
+          "s": 31.452,
+          "e": 31.581
+        },
+        {
+          "w": "through",
+          "s": 31.581,
+          "e": 32.031
+        },
+        {
+          "w": "the",
+          "s": 32.031,
+          "e": 32.225
+        },
+        {
+          "w": "spray,",
+          "s": 32.225,
+          "e": 32.611
+        },
+        {
+          "w": "swinging",
+          "s": 32.611,
+          "e": 33.126
+        },
+        {
+          "w": "under",
+          "s": 33.126,
+          "e": 33.448
+        },
+        {
+          "w": "the",
+          "s": 33.448,
+          "e": 33.642
+        },
+        {
+          "w": "helicopter.",
+          "s": 33.642,
+          "e": 34.35
+        }
+      ]
+    },
+    {
+      "text": "The Kodiak aircrew safely hoisted both mariners and flew them to Iliamna Airport.",
+      "start": 34.57,
+      "end": 40.016,
+      "words": [
+        {
+          "w": "The",
+          "s": 34.57,
+          "e": 34.807
+        },
+        {
+          "w": "Kodiak",
+          "s": 34.807,
+          "e": 35.28
+        },
+        {
+          "w": "aircrew",
+          "s": 35.28,
+          "e": 35.833
+        },
+        {
+          "w": "safely",
+          "s": 35.833,
+          "e": 36.306
+        },
+        {
+          "w": "hoisted",
+          "s": 36.306,
+          "e": 36.859
+        },
+        {
+          "w": "both",
+          "s": 36.859,
+          "e": 37.174
+        },
+        {
+          "w": "mariners",
+          "s": 37.174,
+          "e": 37.806
+        },
+        {
+          "w": "and",
+          "s": 37.806,
+          "e": 38.042
+        },
+        {
+          "w": "flew",
+          "s": 38.042,
+          "e": 38.358
+        },
+        {
+          "w": "them",
+          "s": 38.358,
+          "e": 38.674
+        },
+        {
+          "w": "to",
+          "s": 38.674,
+          "e": 38.832
+        },
+        {
+          "w": "Iliamna",
+          "s": 38.832,
+          "e": 39.384
+        },
+        {
+          "w": "Airport.",
+          "s": 39.384,
+          "e": 40.016
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 40.23
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.017
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-32/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-32-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-32/ccf-20261202-32.mp4"
 }

@@ -1,7 +1,280 @@
 {
   "short_id": "ccf-20261202-31",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T01:02:18Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 110 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"aa674ef29bb3d2e322e3aa110bb498e2\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T02:37:46Z",
+  "duration": 16.979,
+  "source_resolution": "2160x3840",
+  "timeline": [
+    {
+      "text": "Holiday bundles tumbled off the ramp over a Micronesian island.",
+      "start": 0.05,
+      "end": 4.363,
+      "words": [
+        {
+          "w": "Holiday",
+          "s": 0.05,
+          "e": 0.599
+        },
+        {
+          "w": "bundles",
+          "s": 0.599,
+          "e": 1.148
+        },
+        {
+          "w": "tumbled",
+          "s": 1.148,
+          "e": 1.697
+        },
+        {
+          "w": "off",
+          "s": 1.697,
+          "e": 1.932
+        },
+        {
+          "w": "the",
+          "s": 1.932,
+          "e": 2.167
+        },
+        {
+          "w": "ramp",
+          "s": 2.167,
+          "e": 2.481
+        },
+        {
+          "w": "over",
+          "s": 2.481,
+          "e": 2.795
+        },
+        {
+          "w": "a",
+          "s": 2.795,
+          "e": 2.952
+        },
+        {
+          "w": "Micronesian",
+          "s": 2.952,
+          "e": 3.814
+        },
+        {
+          "w": "island.",
+          "s": 3.814,
+          "e": 4.363
+        }
+      ]
+    },
+    {
+      "text": "Operation Christmas Drop, December twenty twenty five.",
+      "start": 4.583,
+      "end": 8.074,
+      "words": [
+        {
+          "w": "Operation",
+          "s": 4.583,
+          "e": 5.238
+        },
+        {
+          "w": "Christmas",
+          "s": 5.238,
+          "e": 5.892
+        },
+        {
+          "w": "Drop,",
+          "s": 5.892,
+          "e": 6.256
+        },
+        {
+          "w": "December",
+          "s": 6.256,
+          "e": 6.838
+        },
+        {
+          "w": "twenty",
+          "s": 6.838,
+          "e": 7.274
+        },
+        {
+          "w": "twenty",
+          "s": 7.274,
+          "e": 7.711
+        },
+        {
+          "w": "five.",
+          "s": 7.711,
+          "e": 8.074
+        }
+      ]
+    },
+    {
+      "text": "These drop zones are not surveyed, so crews must judge the wind.",
+      "start": 8.294,
+      "end": 12.62,
+      "words": [
+        {
+          "w": "These",
+          "s": 8.294,
+          "e": 8.703
+        },
+        {
+          "w": "drop",
+          "s": 8.703,
+          "e": 9.029
+        },
+        {
+          "w": "zones",
+          "s": 9.029,
+          "e": 9.437
+        },
+        {
+          "w": "are",
+          "s": 9.437,
+          "e": 9.682
+        },
+        {
+          "w": "not",
+          "s": 9.682,
+          "e": 9.927
+        },
+        {
+          "w": "surveyed,",
+          "s": 9.927,
+          "e": 10.661
+        },
+        {
+          "w": "so",
+          "s": 10.661,
+          "e": 10.825
+        },
+        {
+          "w": "crews",
+          "s": 10.825,
+          "e": 11.233
+        },
+        {
+          "w": "must",
+          "s": 11.233,
+          "e": 11.559
+        },
+        {
+          "w": "judge",
+          "s": 11.559,
+          "e": 11.967
+        },
+        {
+          "w": "the",
+          "s": 11.967,
+          "e": 12.212
+        },
+        {
+          "w": "wind.",
+          "s": 12.212,
+          "e": 12.62
+        }
+      ]
+    },
+    {
+      "text": "The bundles floated down toward the island under green parachutes.",
+      "start": 12.84,
+      "end": 16.779,
+      "words": [
+        {
+          "w": "The",
+          "s": 12.84,
+          "e": 13.048
+        },
+        {
+          "w": "bundles",
+          "s": 13.048,
+          "e": 13.531
+        },
+        {
+          "w": "floated",
+          "s": 13.531,
+          "e": 14.015
+        },
+        {
+          "w": "down",
+          "s": 14.015,
+          "e": 14.292
+        },
+        {
+          "w": "toward",
+          "s": 14.292,
+          "e": 14.706
+        },
+        {
+          "w": "the",
+          "s": 14.706,
+          "e": 14.913
+        },
+        {
+          "w": "island",
+          "s": 14.913,
+          "e": 15.328
+        },
+        {
+          "w": "under",
+          "s": 15.328,
+          "e": 15.674
+        },
+        {
+          "w": "green",
+          "s": 15.674,
+          "e": 16.019
+        },
+        {
+          "w": "parachutes.",
+          "s": 16.019,
+          "e": 16.779
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 17.0
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.021
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -13.9
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-31/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-31-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-31/ccf-20261202-31.mp4"
 }

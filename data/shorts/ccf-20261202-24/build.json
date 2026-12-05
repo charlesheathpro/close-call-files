@@ -1,7 +1,673 @@
 {
   "short_id": "ccf-20261202-24",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T21:13:44Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 294 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"26a41ffbeecf7fb1f542fa9af827ad59\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T02:48:31Z",
+  "duration": 42.809,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Hurricane Maria stripped the leaves off these hills.",
+      "start": 0.05,
+      "end": 3.203,
+      "words": [
+        {
+          "w": "Hurricane",
+          "s": 0.05,
+          "e": 0.681
+        },
+        {
+          "w": "Maria",
+          "s": 0.681,
+          "e": 1.031
+        },
+        {
+          "w": "stripped",
+          "s": 1.031,
+          "e": 1.592
+        },
+        {
+          "w": "the",
+          "s": 1.592,
+          "e": 1.802
+        },
+        {
+          "w": "leaves",
+          "s": 1.802,
+          "e": 2.222
+        },
+        {
+          "w": "off",
+          "s": 2.222,
+          "e": 2.433
+        },
+        {
+          "w": "these",
+          "s": 2.433,
+          "e": 2.783
+        },
+        {
+          "w": "hills.",
+          "s": 2.783,
+          "e": 3.203
+        }
+      ]
+    },
+    {
+      "text": "It hit Puerto Rico at about six fifteen in the morning, as a strong Category Four.",
+      "start": 3.423,
+      "end": 8.683,
+      "words": [
+        {
+          "w": "It",
+          "s": 3.423,
+          "e": 3.578
+        },
+        {
+          "w": "hit",
+          "s": 3.578,
+          "e": 3.81
+        },
+        {
+          "w": "Puerto",
+          "s": 3.81,
+          "e": 4.274
+        },
+        {
+          "w": "Rico",
+          "s": 4.274,
+          "e": 4.584
+        },
+        {
+          "w": "at",
+          "s": 4.584,
+          "e": 4.738
+        },
+        {
+          "w": "about",
+          "s": 4.738,
+          "e": 5.125
+        },
+        {
+          "w": "six",
+          "s": 5.125,
+          "e": 5.357
+        },
+        {
+          "w": "fifteen",
+          "s": 5.357,
+          "e": 5.899
+        },
+        {
+          "w": "in",
+          "s": 5.899,
+          "e": 6.053
+        },
+        {
+          "w": "the",
+          "s": 6.053,
+          "e": 6.285
+        },
+        {
+          "w": "morning,",
+          "s": 6.285,
+          "e": 6.904
+        },
+        {
+          "w": "as",
+          "s": 6.904,
+          "e": 7.059
+        },
+        {
+          "w": "a",
+          "s": 7.059,
+          "e": 7.214
+        },
+        {
+          "w": "strong",
+          "s": 7.214,
+          "e": 7.678
+        },
+        {
+          "w": "Category",
+          "s": 7.678,
+          "e": 8.297
+        },
+        {
+          "w": "Four.",
+          "s": 8.297,
+          "e": 8.683
+        }
+      ]
+    },
+    {
+      "text": "Its winds were blowing at one hundred fifty five miles an hour.",
+      "start": 8.903,
+      "end": 12.652,
+      "words": [
+        {
+          "w": "Its",
+          "s": 8.903,
+          "e": 9.12
+        },
+        {
+          "w": "winds",
+          "s": 9.12,
+          "e": 9.48
+        },
+        {
+          "w": "were",
+          "s": 9.48,
+          "e": 9.768
+        },
+        {
+          "w": "blowing",
+          "s": 9.768,
+          "e": 10.273
+        },
+        {
+          "w": "at",
+          "s": 10.273,
+          "e": 10.417
+        },
+        {
+          "w": "one",
+          "s": 10.417,
+          "e": 10.633
+        },
+        {
+          "w": "hundred",
+          "s": 10.633,
+          "e": 11.138
+        },
+        {
+          "w": "fifty",
+          "s": 11.138,
+          "e": 11.499
+        },
+        {
+          "w": "five",
+          "s": 11.499,
+          "e": 11.787
+        },
+        {
+          "w": "miles",
+          "s": 11.787,
+          "e": 12.147
+        },
+        {
+          "w": "an",
+          "s": 12.147,
+          "e": 12.291
+        },
+        {
+          "w": "hour.",
+          "s": 12.291,
+          "e": 12.652
+        }
+      ]
+    },
+    {
+      "text": "The eye came ashore at Yabucoa, then the center moved across the island to the northwest.",
+      "start": 12.872,
+      "end": 18.449,
+      "words": [
+        {
+          "w": "The",
+          "s": 12.872,
+          "e": 13.098
+        },
+        {
+          "w": "eye",
+          "s": 13.098,
+          "e": 13.324
+        },
+        {
+          "w": "came",
+          "s": 13.324,
+          "e": 13.625
+        },
+        {
+          "w": "ashore",
+          "s": 13.625,
+          "e": 14.078
+        },
+        {
+          "w": "at",
+          "s": 14.078,
+          "e": 14.228
+        },
+        {
+          "w": "Yabucoa,",
+          "s": 14.228,
+          "e": 14.831
+        },
+        {
+          "w": "then",
+          "s": 14.831,
+          "e": 15.133
+        },
+        {
+          "w": "the",
+          "s": 15.133,
+          "e": 15.359
+        },
+        {
+          "w": "center",
+          "s": 15.359,
+          "e": 15.811
+        },
+        {
+          "w": "moved",
+          "s": 15.811,
+          "e": 16.188
+        },
+        {
+          "w": "across",
+          "s": 16.188,
+          "e": 16.64
+        },
+        {
+          "w": "the",
+          "s": 16.64,
+          "e": 16.866
+        },
+        {
+          "w": "island",
+          "s": 16.866,
+          "e": 17.318
+        },
+        {
+          "w": "to",
+          "s": 17.318,
+          "e": 17.469
+        },
+        {
+          "w": "the",
+          "s": 17.469,
+          "e": 17.695
+        },
+        {
+          "w": "northwest.",
+          "s": 17.695,
+          "e": 18.449
+        }
+      ]
+    },
+    {
+      "text": "Extremely heavy rain brought major to catastrophic flooding, especially across the northern half.",
+      "start": 18.669,
+      "end": 24.639,
+      "words": [
+        {
+          "w": "Extremely",
+          "s": 18.669,
+          "e": 19.301
+        },
+        {
+          "w": "heavy",
+          "s": 19.301,
+          "e": 19.652
+        },
+        {
+          "w": "rain",
+          "s": 19.652,
+          "e": 19.933
+        },
+        {
+          "w": "brought",
+          "s": 19.933,
+          "e": 20.425
+        },
+        {
+          "w": "major",
+          "s": 20.425,
+          "e": 20.776
+        },
+        {
+          "w": "to",
+          "s": 20.776,
+          "e": 20.916
+        },
+        {
+          "w": "catastrophic",
+          "s": 20.916,
+          "e": 21.759
+        },
+        {
+          "w": "flooding,",
+          "s": 21.759,
+          "e": 22.391
+        },
+        {
+          "w": "especially",
+          "s": 22.391,
+          "e": 23.094
+        },
+        {
+          "w": "across",
+          "s": 23.094,
+          "e": 23.515
+        },
+        {
+          "w": "the",
+          "s": 23.515,
+          "e": 23.726
+        },
+        {
+          "w": "northern",
+          "s": 23.726,
+          "e": 24.288
+        },
+        {
+          "w": "half.",
+          "s": 24.288,
+          "e": 24.639
+        }
+      ]
+    },
+    {
+      "text": "Low, slow survey flights let crews see blocked roads, torn roofs and standing water up close.",
+      "start": 24.859,
+      "end": 31.028,
+      "words": [
+        {
+          "w": "Low,",
+          "s": 24.859,
+          "e": 25.175
+        },
+        {
+          "w": "slow",
+          "s": 25.175,
+          "e": 25.492
+        },
+        {
+          "w": "survey",
+          "s": 25.492,
+          "e": 25.966
+        },
+        {
+          "w": "flights",
+          "s": 25.966,
+          "e": 26.52
+        },
+        {
+          "w": "let",
+          "s": 26.52,
+          "e": 26.757
+        },
+        {
+          "w": "crews",
+          "s": 26.757,
+          "e": 27.153
+        },
+        {
+          "w": "see",
+          "s": 27.153,
+          "e": 27.39
+        },
+        {
+          "w": "blocked",
+          "s": 27.39,
+          "e": 27.944
+        },
+        {
+          "w": "roads,",
+          "s": 27.944,
+          "e": 28.418
+        },
+        {
+          "w": "torn",
+          "s": 28.418,
+          "e": 28.735
+        },
+        {
+          "w": "roofs",
+          "s": 28.735,
+          "e": 29.13
+        },
+        {
+          "w": "and",
+          "s": 29.13,
+          "e": 29.367
+        },
+        {
+          "w": "standing",
+          "s": 29.367,
+          "e": 30.0
+        },
+        {
+          "w": "water",
+          "s": 30.0,
+          "e": 30.395
+        },
+        {
+          "w": "up",
+          "s": 30.395,
+          "e": 30.554
+        },
+        {
+          "w": "close.",
+          "s": 30.554,
+          "e": 31.028
+        }
+      ]
+    },
+    {
+      "text": "Most, if not all, of the weather stations failed during the storm.",
+      "start": 31.248,
+      "end": 35.21,
+      "words": [
+        {
+          "w": "Most,",
+          "s": 31.248,
+          "e": 31.608
+        },
+        {
+          "w": "if",
+          "s": 31.608,
+          "e": 31.752
+        },
+        {
+          "w": "not",
+          "s": 31.752,
+          "e": 31.969
+        },
+        {
+          "w": "all,",
+          "s": 31.969,
+          "e": 32.257
+        },
+        {
+          "w": "of",
+          "s": 32.257,
+          "e": 32.401
+        },
+        {
+          "w": "the",
+          "s": 32.401,
+          "e": 32.617
+        },
+        {
+          "w": "weather",
+          "s": 32.617,
+          "e": 33.121
+        },
+        {
+          "w": "stations",
+          "s": 33.121,
+          "e": 33.697
+        },
+        {
+          "w": "failed",
+          "s": 33.697,
+          "e": 34.13
+        },
+        {
+          "w": "during",
+          "s": 34.13,
+          "e": 34.562
+        },
+        {
+          "w": "the",
+          "s": 34.562,
+          "e": 34.778
+        },
+        {
+          "w": "storm.",
+          "s": 34.778,
+          "e": 35.21
+        }
+      ]
+    },
+    {
+      "text": "A week later, Civil Air Patrol and Air Guard crews flew over northern Puerto Rico and surveyed the damage.",
+      "start": 35.43,
+      "end": 42.609,
+      "words": [
+        {
+          "w": "A",
+          "s": 35.43,
+          "e": 35.591
+        },
+        {
+          "w": "week",
+          "s": 35.591,
+          "e": 35.914
+        },
+        {
+          "w": "later,",
+          "s": 35.914,
+          "e": 36.398
+        },
+        {
+          "w": "Civil",
+          "s": 36.398,
+          "e": 36.801
+        },
+        {
+          "w": "Air",
+          "s": 36.801,
+          "e": 37.043
+        },
+        {
+          "w": "Patrol",
+          "s": 37.043,
+          "e": 37.527
+        },
+        {
+          "w": "and",
+          "s": 37.527,
+          "e": 37.769
+        },
+        {
+          "w": "Air",
+          "s": 37.769,
+          "e": 38.011
+        },
+        {
+          "w": "Guard",
+          "s": 38.011,
+          "e": 38.415
+        },
+        {
+          "w": "crews",
+          "s": 38.415,
+          "e": 38.818
+        },
+        {
+          "w": "flew",
+          "s": 38.818,
+          "e": 39.141
+        },
+        {
+          "w": "over",
+          "s": 39.141,
+          "e": 39.463
+        },
+        {
+          "w": "northern",
+          "s": 39.463,
+          "e": 40.109
+        },
+        {
+          "w": "Puerto",
+          "s": 40.109,
+          "e": 40.593
+        },
+        {
+          "w": "Rico",
+          "s": 40.593,
+          "e": 40.915
+        },
+        {
+          "w": "and",
+          "s": 40.915,
+          "e": 41.157
+        },
+        {
+          "w": "surveyed",
+          "s": 41.157,
+          "e": 41.803
+        },
+        {
+          "w": "the",
+          "s": 41.803,
+          "e": 42.045
+        },
+        {
+          "w": "damage.",
+          "s": 42.045,
+          "e": 42.609
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 42.83
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.024
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-24/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-24-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-24/ccf-20261202-24.mp4"
 }

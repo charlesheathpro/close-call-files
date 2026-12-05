@@ -1,7 +1,576 @@
 {
   "short_id": "ccf-20261202-34",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T01:15:15Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 249 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"6075092b328ad268ce5424b078a516c8\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T02:33:18Z",
+  "duration": 37.649,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "Seconds after takeoff, this F-16 rolled upside down over the airfield.",
+      "start": 0.05,
+      "end": 5.058,
+      "words": [
+        {
+          "w": "Seconds",
+          "s": 0.05,
+          "e": 0.634
+        },
+        {
+          "w": "after",
+          "s": 0.634,
+          "e": 1.052
+        },
+        {
+          "w": "takeoff,",
+          "s": 1.052,
+          "e": 1.719
+        },
+        {
+          "w": "this",
+          "s": 1.719,
+          "e": 2.053
+        },
+        {
+          "w": "F-16",
+          "s": 2.053,
+          "e": 2.387
+        },
+        {
+          "w": "rolled",
+          "s": 2.387,
+          "e": 2.888
+        },
+        {
+          "w": "upside",
+          "s": 2.888,
+          "e": 3.389
+        },
+        {
+          "w": "down",
+          "s": 3.389,
+          "e": 3.722
+        },
+        {
+          "w": "over",
+          "s": 3.722,
+          "e": 4.056
+        },
+        {
+          "w": "the",
+          "s": 4.056,
+          "e": 4.307
+        },
+        {
+          "w": "airfield.",
+          "s": 4.307,
+          "e": 5.058
+        }
+      ]
+    },
+    {
+      "text": "The F-16 Viper Demonstration Team commander, at Oshkosh AirVenture, July twenty ninth, twenty twenty six.",
+      "start": 5.278,
+      "end": 13.219,
+      "words": [
+        {
+          "w": "The",
+          "s": 5.278,
+          "e": 5.54
+        },
+        {
+          "w": "F-16",
+          "s": 5.54,
+          "e": 5.889
+        },
+        {
+          "w": "Viper",
+          "s": 5.889,
+          "e": 6.325
+        },
+        {
+          "w": "Demonstration",
+          "s": 6.325,
+          "e": 7.46
+        },
+        {
+          "w": "Team",
+          "s": 7.46,
+          "e": 7.809
+        },
+        {
+          "w": "commander,",
+          "s": 7.809,
+          "e": 8.681
+        },
+        {
+          "w": "at",
+          "s": 8.681,
+          "e": 8.856
+        },
+        {
+          "w": "Oshkosh",
+          "s": 8.856,
+          "e": 9.467
+        },
+        {
+          "w": "AirVenture,",
+          "s": 9.467,
+          "e": 10.427
+        },
+        {
+          "w": "July",
+          "s": 10.427,
+          "e": 10.776
+        },
+        {
+          "w": "twenty",
+          "s": 10.776,
+          "e": 11.299
+        },
+        {
+          "w": "ninth,",
+          "s": 11.299,
+          "e": 11.823
+        },
+        {
+          "w": "twenty",
+          "s": 11.823,
+          "e": 12.347
+        },
+        {
+          "w": "twenty",
+          "s": 12.347,
+          "e": 12.87
+        },
+        {
+          "w": "six.",
+          "s": 12.87,
+          "e": 13.219
+        }
+      ]
+    },
+    {
+      "text": "A camera in the cockpit caught every turn.",
+      "start": 13.439,
+      "end": 15.745,
+      "words": [
+        {
+          "w": "A",
+          "s": 13.439,
+          "e": 13.568
+        },
+        {
+          "w": "camera",
+          "s": 13.568,
+          "e": 13.952
+        },
+        {
+          "w": "in",
+          "s": 13.952,
+          "e": 14.08
+        },
+        {
+          "w": "the",
+          "s": 14.08,
+          "e": 14.272
+        },
+        {
+          "w": "cockpit",
+          "s": 14.272,
+          "e": 14.72
+        },
+        {
+          "w": "caught",
+          "s": 14.72,
+          "e": 15.105
+        },
+        {
+          "w": "every",
+          "s": 15.105,
+          "e": 15.425
+        },
+        {
+          "w": "turn.",
+          "s": 15.425,
+          "e": 15.745
+        }
+      ]
+    },
+    {
+      "text": "In hard turns an F-16 can pull nine times the force of gravity. Pilots squeeze their legs and core to keep blood in the brain.",
+      "start": 15.965,
+      "end": 24.916,
+      "words": [
+        {
+          "w": "In",
+          "s": 15.965,
+          "e": 16.14
+        },
+        {
+          "w": "hard",
+          "s": 16.14,
+          "e": 16.491
+        },
+        {
+          "w": "turns",
+          "s": 16.491,
+          "e": 16.93
+        },
+        {
+          "w": "an",
+          "s": 16.93,
+          "e": 17.106
+        },
+        {
+          "w": "F-16",
+          "s": 17.106,
+          "e": 17.457
+        },
+        {
+          "w": "can",
+          "s": 17.457,
+          "e": 17.72
+        },
+        {
+          "w": "pull",
+          "s": 17.72,
+          "e": 18.071
+        },
+        {
+          "w": "nine",
+          "s": 18.071,
+          "e": 18.422
+        },
+        {
+          "w": "times",
+          "s": 18.422,
+          "e": 18.861
+        },
+        {
+          "w": "the",
+          "s": 18.861,
+          "e": 19.124
+        },
+        {
+          "w": "force",
+          "s": 19.124,
+          "e": 19.563
+        },
+        {
+          "w": "of",
+          "s": 19.563,
+          "e": 19.738
+        },
+        {
+          "w": "gravity.",
+          "s": 19.738,
+          "e": 20.44
+        },
+        {
+          "w": "Pilots",
+          "s": 20.44,
+          "e": 20.967
+        },
+        {
+          "w": "squeeze",
+          "s": 20.967,
+          "e": 21.581
+        },
+        {
+          "w": "their",
+          "s": 21.581,
+          "e": 22.02
+        },
+        {
+          "w": "legs",
+          "s": 22.02,
+          "e": 22.371
+        },
+        {
+          "w": "and",
+          "s": 22.371,
+          "e": 22.634
+        },
+        {
+          "w": "core",
+          "s": 22.634,
+          "e": 22.985
+        },
+        {
+          "w": "to",
+          "s": 22.985,
+          "e": 23.161
+        },
+        {
+          "w": "keep",
+          "s": 23.161,
+          "e": 23.512
+        },
+        {
+          "w": "blood",
+          "s": 23.512,
+          "e": 23.951
+        },
+        {
+          "w": "in",
+          "s": 23.951,
+          "e": 24.126
+        },
+        {
+          "w": "the",
+          "s": 24.126,
+          "e": 24.389
+        },
+        {
+          "w": "brain.",
+          "s": 24.389,
+          "e": 24.916
+        }
+      ]
+    },
+    {
+      "text": "Knife edge past the field, then a roll, then straight back over the runway.",
+      "start": 25.136,
+      "end": 29.701,
+      "words": [
+        {
+          "w": "Knife",
+          "s": 25.136,
+          "e": 25.498
+        },
+        {
+          "w": "edge",
+          "s": 25.498,
+          "e": 25.788
+        },
+        {
+          "w": "past",
+          "s": 25.788,
+          "e": 26.078
+        },
+        {
+          "w": "the",
+          "s": 26.078,
+          "e": 26.295
+        },
+        {
+          "w": "field,",
+          "s": 26.295,
+          "e": 26.73
+        },
+        {
+          "w": "then",
+          "s": 26.73,
+          "e": 27.02
+        },
+        {
+          "w": "a",
+          "s": 27.02,
+          "e": 27.165
+        },
+        {
+          "w": "roll,",
+          "s": 27.165,
+          "e": 27.527
+        },
+        {
+          "w": "then",
+          "s": 27.527,
+          "e": 27.817
+        },
+        {
+          "w": "straight",
+          "s": 27.817,
+          "e": 28.397
+        },
+        {
+          "w": "back",
+          "s": 28.397,
+          "e": 28.687
+        },
+        {
+          "w": "over",
+          "s": 28.687,
+          "e": 28.977
+        },
+        {
+          "w": "the",
+          "s": 28.977,
+          "e": 29.194
+        },
+        {
+          "w": "runway.",
+          "s": 29.194,
+          "e": 29.701
+        }
+      ]
+    },
+    {
+      "text": "The team performs at more than twenty airshows a year.",
+      "start": 29.921,
+      "end": 32.879,
+      "words": [
+        {
+          "w": "The",
+          "s": 29.921,
+          "e": 30.114
+        },
+        {
+          "w": "team",
+          "s": 30.114,
+          "e": 30.371
+        },
+        {
+          "w": "performs",
+          "s": 30.371,
+          "e": 30.886
+        },
+        {
+          "w": "at",
+          "s": 30.886,
+          "e": 31.014
+        },
+        {
+          "w": "more",
+          "s": 31.014,
+          "e": 31.271
+        },
+        {
+          "w": "than",
+          "s": 31.271,
+          "e": 31.529
+        },
+        {
+          "w": "twenty",
+          "s": 31.529,
+          "e": 31.914
+        },
+        {
+          "w": "airshows",
+          "s": 31.914,
+          "e": 32.429
+        },
+        {
+          "w": "a",
+          "s": 32.429,
+          "e": 32.557
+        },
+        {
+          "w": "year.",
+          "s": 32.557,
+          "e": 32.879
+        }
+      ]
+    },
+    {
+      "text": "The commander flew his aerial maneuvers over Oshkosh AirVenture that day.",
+      "start": 33.099,
+      "end": 37.449,
+      "words": [
+        {
+          "w": "The",
+          "s": 33.099,
+          "e": 33.306
+        },
+        {
+          "w": "commander",
+          "s": 33.306,
+          "e": 33.927
+        },
+        {
+          "w": "flew",
+          "s": 33.927,
+          "e": 34.204
+        },
+        {
+          "w": "his",
+          "s": 34.204,
+          "e": 34.411
+        },
+        {
+          "w": "aerial",
+          "s": 34.411,
+          "e": 34.825
+        },
+        {
+          "w": "maneuvers",
+          "s": 34.825,
+          "e": 35.447
+        },
+        {
+          "w": "over",
+          "s": 35.447,
+          "e": 35.723
+        },
+        {
+          "w": "Oshkosh",
+          "s": 35.723,
+          "e": 36.206
+        },
+        {
+          "w": "AirVenture",
+          "s": 36.206,
+          "e": 36.897
+        },
+        {
+          "w": "that",
+          "s": 36.897,
+          "e": 37.173
+        },
+        {
+          "w": "day.",
+          "s": 37.173,
+          "e": 37.449
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 37.67
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.018
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-34/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-34-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-34/ccf-20261202-34.mp4"
 }

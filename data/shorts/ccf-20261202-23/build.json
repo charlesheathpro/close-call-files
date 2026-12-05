@@ -1,7 +1,725 @@
 {
   "short_id": "ccf-20261202-23",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-02T21:13:43Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 313 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"30b22e7fb79784b53577bca7bf4c0734\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T02:50:27Z",
+  "duration": 45.483,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "Hurricane Harvey's eyewall passed straight over this town.",
+      "start": 0.05,
+      "end": 3.273,
+      "words": [
+        {
+          "w": "Hurricane",
+          "s": 0.05,
+          "e": 0.619
+        },
+        {
+          "w": "Harvey's",
+          "s": 0.619,
+          "e": 1.124
+        },
+        {
+          "w": "eyewall",
+          "s": 1.124,
+          "e": 1.567
+        },
+        {
+          "w": "passed",
+          "s": 1.567,
+          "e": 1.946
+        },
+        {
+          "w": "straight",
+          "s": 1.946,
+          "e": 2.452
+        },
+        {
+          "w": "over",
+          "s": 2.452,
+          "e": 2.704
+        },
+        {
+          "w": "this",
+          "s": 2.704,
+          "e": 2.957
+        },
+        {
+          "w": "town.",
+          "s": 2.957,
+          "e": 3.273
+        }
+      ]
+    },
+    {
+      "text": "Rockport, Texas. Harvey came ashore here around ten at night as a Category Four.",
+      "start": 3.493,
+      "end": 8.624,
+      "words": [
+        {
+          "w": "Rockport,",
+          "s": 3.493,
+          "e": 4.172
+        },
+        {
+          "w": "Texas.",
+          "s": 4.172,
+          "e": 4.625
+        },
+        {
+          "w": "Harvey",
+          "s": 4.625,
+          "e": 5.078
+        },
+        {
+          "w": "came",
+          "s": 5.078,
+          "e": 5.38
+        },
+        {
+          "w": "ashore",
+          "s": 5.38,
+          "e": 5.832
+        },
+        {
+          "w": "here",
+          "s": 5.832,
+          "e": 6.134
+        },
+        {
+          "w": "around",
+          "s": 6.134,
+          "e": 6.587
+        },
+        {
+          "w": "ten",
+          "s": 6.587,
+          "e": 6.813
+        },
+        {
+          "w": "at",
+          "s": 6.813,
+          "e": 6.964
+        },
+        {
+          "w": "night",
+          "s": 6.964,
+          "e": 7.342
+        },
+        {
+          "w": "as",
+          "s": 7.342,
+          "e": 7.493
+        },
+        {
+          "w": "a",
+          "s": 7.493,
+          "e": 7.643
+        },
+        {
+          "w": "Category",
+          "s": 7.643,
+          "e": 8.247
+        },
+        {
+          "w": "Four.",
+          "s": 8.247,
+          "e": 8.624
+        }
+      ]
+    },
+    {
+      "text": "It was the first major hurricane to hit this stretch of the Texas coast since nineteen seventy.",
+      "start": 8.844,
+      "end": 14.68,
+      "words": [
+        {
+          "w": "It",
+          "s": 8.844,
+          "e": 8.992
+        },
+        {
+          "w": "was",
+          "s": 8.992,
+          "e": 9.214
+        },
+        {
+          "w": "the",
+          "s": 9.214,
+          "e": 9.435
+        },
+        {
+          "w": "first",
+          "s": 9.435,
+          "e": 9.805
+        },
+        {
+          "w": "major",
+          "s": 9.805,
+          "e": 10.174
+        },
+        {
+          "w": "hurricane",
+          "s": 10.174,
+          "e": 10.839
+        },
+        {
+          "w": "to",
+          "s": 10.839,
+          "e": 10.987
+        },
+        {
+          "w": "hit",
+          "s": 10.987,
+          "e": 11.208
+        },
+        {
+          "w": "this",
+          "s": 11.208,
+          "e": 11.504
+        },
+        {
+          "w": "stretch",
+          "s": 11.504,
+          "e": 12.021
+        },
+        {
+          "w": "of",
+          "s": 12.021,
+          "e": 12.169
+        },
+        {
+          "w": "the",
+          "s": 12.169,
+          "e": 12.39
+        },
+        {
+          "w": "Texas",
+          "s": 12.39,
+          "e": 12.76
+        },
+        {
+          "w": "coast",
+          "s": 12.76,
+          "e": 13.129
+        },
+        {
+          "w": "since",
+          "s": 13.129,
+          "e": 13.498
+        },
+        {
+          "w": "nineteen",
+          "s": 13.498,
+          "e": 14.089
+        },
+        {
+          "w": "seventy.",
+          "s": 14.089,
+          "e": 14.68
+        }
+      ]
+    },
+    {
+      "text": "At the county airport in Rockport, one gust was measured at one hundred forty five miles an hour.",
+      "start": 14.9,
+      "end": 21.132,
+      "words": [
+        {
+          "w": "At",
+          "s": 14.9,
+          "e": 15.056
+        },
+        {
+          "w": "the",
+          "s": 15.056,
+          "e": 15.29
+        },
+        {
+          "w": "county",
+          "s": 15.29,
+          "e": 15.757
+        },
+        {
+          "w": "airport",
+          "s": 15.757,
+          "e": 16.302
+        },
+        {
+          "w": "in",
+          "s": 16.302,
+          "e": 16.458
+        },
+        {
+          "w": "Rockport,",
+          "s": 16.458,
+          "e": 17.159
+        },
+        {
+          "w": "one",
+          "s": 17.159,
+          "e": 17.393
+        },
+        {
+          "w": "gust",
+          "s": 17.393,
+          "e": 17.705
+        },
+        {
+          "w": "was",
+          "s": 17.705,
+          "e": 17.938
+        },
+        {
+          "w": "measured",
+          "s": 17.938,
+          "e": 18.562
+        },
+        {
+          "w": "at",
+          "s": 18.562,
+          "e": 18.717
+        },
+        {
+          "w": "one",
+          "s": 18.717,
+          "e": 18.951
+        },
+        {
+          "w": "hundred",
+          "s": 18.951,
+          "e": 19.496
+        },
+        {
+          "w": "forty",
+          "s": 19.496,
+          "e": 19.886
+        },
+        {
+          "w": "five",
+          "s": 19.886,
+          "e": 20.198
+        },
+        {
+          "w": "miles",
+          "s": 20.198,
+          "e": 20.587
+        },
+        {
+          "w": "an",
+          "s": 20.587,
+          "e": 20.743
+        },
+        {
+          "w": "hour.",
+          "s": 20.743,
+          "e": 21.132
+        }
+      ]
+    },
+    {
+      "text": "The eyewall is the ring of storms around the calm eye, and it carries a hurricane's strongest winds.",
+      "start": 21.352,
+      "end": 27.558,
+      "words": [
+        {
+          "w": "The",
+          "s": 21.352,
+          "e": 21.574
+        },
+        {
+          "w": "eyewall",
+          "s": 21.574,
+          "e": 22.091
+        },
+        {
+          "w": "is",
+          "s": 22.091,
+          "e": 22.239
+        },
+        {
+          "w": "the",
+          "s": 22.239,
+          "e": 22.461
+        },
+        {
+          "w": "ring",
+          "s": 22.461,
+          "e": 22.756
+        },
+        {
+          "w": "of",
+          "s": 22.756,
+          "e": 22.904
+        },
+        {
+          "w": "storms",
+          "s": 22.904,
+          "e": 23.347
+        },
+        {
+          "w": "around",
+          "s": 23.347,
+          "e": 23.79
+        },
+        {
+          "w": "the",
+          "s": 23.79,
+          "e": 24.012
+        },
+        {
+          "w": "calm",
+          "s": 24.012,
+          "e": 24.308
+        },
+        {
+          "w": "eye,",
+          "s": 24.308,
+          "e": 24.603
+        },
+        {
+          "w": "and",
+          "s": 24.603,
+          "e": 24.825
+        },
+        {
+          "w": "it",
+          "s": 24.825,
+          "e": 24.973
+        },
+        {
+          "w": "carries",
+          "s": 24.973,
+          "e": 25.49
+        },
+        {
+          "w": "a",
+          "s": 25.49,
+          "e": 25.637
+        },
+        {
+          "w": "hurricane's",
+          "s": 25.637,
+          "e": 26.45
+        },
+        {
+          "w": "strongest",
+          "s": 26.45,
+          "e": 27.115
+        },
+        {
+          "w": "winds.",
+          "s": 27.115,
+          "e": 27.558
+        }
+      ]
+    },
+    {
+      "text": "Roofs blew off. Walls collapsed.",
+      "start": 27.778,
+      "end": 29.933,
+      "words": [
+        {
+          "w": "Roofs",
+          "s": 27.778,
+          "e": 28.163
+        },
+        {
+          "w": "blew",
+          "s": 28.163,
+          "e": 28.471
+        },
+        {
+          "w": "off.",
+          "s": 28.471,
+          "e": 28.779
+        },
+        {
+          "w": "Walls",
+          "s": 28.779,
+          "e": 29.164
+        },
+        {
+          "w": "collapsed.",
+          "s": 29.164,
+          "e": 29.933
+        }
+      ]
+    },
+    {
+      "text": "Nearby, the storm surge rose more than twelve feet above the ground.",
+      "start": 30.153,
+      "end": 34.274,
+      "words": [
+        {
+          "w": "Nearby,",
+          "s": 30.153,
+          "e": 30.66
+        },
+        {
+          "w": "the",
+          "s": 30.66,
+          "e": 30.876
+        },
+        {
+          "w": "storm",
+          "s": 30.876,
+          "e": 31.238
+        },
+        {
+          "w": "surge",
+          "s": 31.238,
+          "e": 31.599
+        },
+        {
+          "w": "rose",
+          "s": 31.599,
+          "e": 31.889
+        },
+        {
+          "w": "more",
+          "s": 31.889,
+          "e": 32.178
+        },
+        {
+          "w": "than",
+          "s": 32.178,
+          "e": 32.467
+        },
+        {
+          "w": "twelve",
+          "s": 32.467,
+          "e": 32.901
+        },
+        {
+          "w": "feet",
+          "s": 32.901,
+          "e": 33.19
+        },
+        {
+          "w": "above",
+          "s": 33.19,
+          "e": 33.551
+        },
+        {
+          "w": "the",
+          "s": 33.551,
+          "e": 33.768
+        },
+        {
+          "w": "ground.",
+          "s": 33.768,
+          "e": 34.274
+        }
+      ]
+    },
+    {
+      "text": "Along the canals, homes were torn open one after another.",
+      "start": 34.494,
+      "end": 38.31,
+      "words": [
+        {
+          "w": "Along",
+          "s": 34.494,
+          "e": 34.892
+        },
+        {
+          "w": "the",
+          "s": 34.892,
+          "e": 35.13
+        },
+        {
+          "w": "canals,",
+          "s": 35.13,
+          "e": 35.687
+        },
+        {
+          "w": "homes",
+          "s": 35.687,
+          "e": 36.084
+        },
+        {
+          "w": "were",
+          "s": 36.084,
+          "e": 36.402
+        },
+        {
+          "w": "torn",
+          "s": 36.402,
+          "e": 36.72
+        },
+        {
+          "w": "open",
+          "s": 36.72,
+          "e": 37.038
+        },
+        {
+          "w": "one",
+          "s": 37.038,
+          "e": 37.276
+        },
+        {
+          "w": "after",
+          "s": 37.276,
+          "e": 37.674
+        },
+        {
+          "w": "another.",
+          "s": 37.674,
+          "e": 38.31
+        }
+      ]
+    },
+    {
+      "text": "Three days later, a Guard crew flew over and filmed a town where many homes were damaged or destroyed.",
+      "start": 38.53,
+      "end": 45.283,
+      "words": [
+        {
+          "w": "Three",
+          "s": 38.53,
+          "e": 38.922
+        },
+        {
+          "w": "days",
+          "s": 38.922,
+          "e": 39.237
+        },
+        {
+          "w": "later,",
+          "s": 39.237,
+          "e": 39.708
+        },
+        {
+          "w": "a",
+          "s": 39.708,
+          "e": 39.865
+        },
+        {
+          "w": "Guard",
+          "s": 39.865,
+          "e": 40.257
+        },
+        {
+          "w": "crew",
+          "s": 40.257,
+          "e": 40.571
+        },
+        {
+          "w": "flew",
+          "s": 40.571,
+          "e": 40.886
+        },
+        {
+          "w": "over",
+          "s": 40.886,
+          "e": 41.2
+        },
+        {
+          "w": "and",
+          "s": 41.2,
+          "e": 41.435
+        },
+        {
+          "w": "filmed",
+          "s": 41.435,
+          "e": 41.906
+        },
+        {
+          "w": "a",
+          "s": 41.906,
+          "e": 42.064
+        },
+        {
+          "w": "town",
+          "s": 42.064,
+          "e": 42.378
+        },
+        {
+          "w": "where",
+          "s": 42.378,
+          "e": 42.77
+        },
+        {
+          "w": "many",
+          "s": 42.77,
+          "e": 43.084
+        },
+        {
+          "w": "homes",
+          "s": 43.084,
+          "e": 43.477
+        },
+        {
+          "w": "were",
+          "s": 43.477,
+          "e": 43.791
+        },
+        {
+          "w": "damaged",
+          "s": 43.791,
+          "e": 44.341
+        },
+        {
+          "w": "or",
+          "s": 44.341,
+          "e": 44.498
+        },
+        {
+          "w": "destroyed.",
+          "s": 44.498,
+          "e": 45.283
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 45.5
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.017
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-23/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-23-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-23/ccf-20261202-23.mp4"
 }

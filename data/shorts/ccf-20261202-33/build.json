@@ -1,7 +1,506 @@
 {
   "short_id": "ccf-20261202-33",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T01:15:14Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 231 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"fc371a7130953787020cdf43d5e1716a\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T02:34:37Z",
+  "duration": 35.834,
+  "source_resolution": "1024x576",
+  "timeline": [
+    {
+      "text": "This artillery shell flew forty three miles and slammed into a truck.",
+      "start": 0.05,
+      "end": 4.406,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.345
+        },
+        {
+          "w": "artillery",
+          "s": 0.345,
+          "e": 1.01
+        },
+        {
+          "w": "shell",
+          "s": 1.01,
+          "e": 1.379
+        },
+        {
+          "w": "flew",
+          "s": 1.379,
+          "e": 1.674
+        },
+        {
+          "w": "forty",
+          "s": 1.674,
+          "e": 2.044
+        },
+        {
+          "w": "three",
+          "s": 2.044,
+          "e": 2.413
+        },
+        {
+          "w": "miles",
+          "s": 2.413,
+          "e": 2.782
+        },
+        {
+          "w": "and",
+          "s": 2.782,
+          "e": 3.003
+        },
+        {
+          "w": "slammed",
+          "s": 3.003,
+          "e": 3.52
+        },
+        {
+          "w": "into",
+          "s": 3.52,
+          "e": 3.816
+        },
+        {
+          "w": "a",
+          "s": 3.816,
+          "e": 3.963
+        },
+        {
+          "w": "truck.",
+          "s": 3.963,
+          "e": 4.406
+        }
+      ]
+    },
+    {
+      "text": "Yuma Proving Ground, Arizona, December nineteenth, twenty twenty.",
+      "start": 4.626,
+      "end": 8.877,
+      "words": [
+        {
+          "w": "Yuma",
+          "s": 4.626,
+          "e": 4.919
+        },
+        {
+          "w": "Proving",
+          "s": 4.919,
+          "e": 5.432
+        },
+        {
+          "w": "Ground,",
+          "s": 5.432,
+          "e": 5.945
+        },
+        {
+          "w": "Arizona,",
+          "s": 5.945,
+          "e": 6.532
+        },
+        {
+          "w": "December",
+          "s": 6.532,
+          "e": 7.118
+        },
+        {
+          "w": "nineteenth,",
+          "s": 7.118,
+          "e": 7.924
+        },
+        {
+          "w": "twenty",
+          "s": 7.924,
+          "e": 8.364
+        },
+        {
+          "w": "twenty.",
+          "s": 8.364,
+          "e": 8.877
+        }
+      ]
+    },
+    {
+      "text": "The round was an Excalibur, fired from the Army's experimental Extended Range Cannon Artillery.",
+      "start": 9.097,
+      "end": 15.695,
+      "words": [
+        {
+          "w": "The",
+          "s": 9.097,
+          "e": 9.338
+        },
+        {
+          "w": "round",
+          "s": 9.338,
+          "e": 9.741
+        },
+        {
+          "w": "was",
+          "s": 9.741,
+          "e": 9.982
+        },
+        {
+          "w": "an",
+          "s": 9.982,
+          "e": 10.143
+        },
+        {
+          "w": "Excalibur,",
+          "s": 10.143,
+          "e": 10.948
+        },
+        {
+          "w": "fired",
+          "s": 10.948,
+          "e": 11.35
+        },
+        {
+          "w": "from",
+          "s": 11.35,
+          "e": 11.672
+        },
+        {
+          "w": "the",
+          "s": 11.672,
+          "e": 11.913
+        },
+        {
+          "w": "Army's",
+          "s": 11.913,
+          "e": 12.396
+        },
+        {
+          "w": "experimental",
+          "s": 12.396,
+          "e": 13.361
+        },
+        {
+          "w": "Extended",
+          "s": 13.361,
+          "e": 14.005
+        },
+        {
+          "w": "Range",
+          "s": 14.005,
+          "e": 14.407
+        },
+        {
+          "w": "Cannon",
+          "s": 14.407,
+          "e": 14.89
+        },
+        {
+          "w": "Artillery.",
+          "s": 14.89,
+          "e": 15.695
+        }
+      ]
+    },
+    {
+      "text": "Excalibur is a GPS guided shell. Small fins unfold in flight and steer it toward the target's coordinates.",
+      "start": 15.915,
+      "end": 24.176,
+      "words": [
+        {
+          "w": "Excalibur",
+          "s": 15.915,
+          "e": 16.741
+        },
+        {
+          "w": "is",
+          "s": 16.741,
+          "e": 16.924
+        },
+        {
+          "w": "a",
+          "s": 16.924,
+          "e": 17.108
+        },
+        {
+          "w": "GPS",
+          "s": 17.108,
+          "e": 17.383
+        },
+        {
+          "w": "guided",
+          "s": 17.383,
+          "e": 17.934
+        },
+        {
+          "w": "shell.",
+          "s": 17.934,
+          "e": 18.485
+        },
+        {
+          "w": "Small",
+          "s": 18.485,
+          "e": 18.944
+        },
+        {
+          "w": "fins",
+          "s": 18.944,
+          "e": 19.311
+        },
+        {
+          "w": "unfold",
+          "s": 19.311,
+          "e": 19.862
+        },
+        {
+          "w": "in",
+          "s": 19.862,
+          "e": 20.045
+        },
+        {
+          "w": "flight",
+          "s": 20.045,
+          "e": 20.596
+        },
+        {
+          "w": "and",
+          "s": 20.596,
+          "e": 20.871
+        },
+        {
+          "w": "steer",
+          "s": 20.871,
+          "e": 21.33
+        },
+        {
+          "w": "it",
+          "s": 21.33,
+          "e": 21.514
+        },
+        {
+          "w": "toward",
+          "s": 21.514,
+          "e": 22.065
+        },
+        {
+          "w": "the",
+          "s": 22.065,
+          "e": 22.34
+        },
+        {
+          "w": "target's",
+          "s": 22.34,
+          "e": 23.074
+        },
+        {
+          "w": "coordinates.",
+          "s": 23.074,
+          "e": 24.176
+        }
+      ]
+    },
+    {
+      "text": "The goal was simple. Outrange any potential adversary.",
+      "start": 24.396,
+      "end": 27.834,
+      "words": [
+        {
+          "w": "The",
+          "s": 24.396,
+          "e": 24.615
+        },
+        {
+          "w": "goal",
+          "s": 24.615,
+          "e": 24.908
+        },
+        {
+          "w": "was",
+          "s": 24.908,
+          "e": 25.128
+        },
+        {
+          "w": "simple.",
+          "s": 25.128,
+          "e": 25.64
+        },
+        {
+          "w": "Outrange",
+          "s": 25.64,
+          "e": 26.225
+        },
+        {
+          "w": "any",
+          "s": 26.225,
+          "e": 26.444
+        },
+        {
+          "w": "potential",
+          "s": 26.444,
+          "e": 27.103
+        },
+        {
+          "w": "adversary.",
+          "s": 27.103,
+          "e": 27.834
+        }
+      ]
+    },
+    {
+      "text": "Then, out of the sky, it arrived.",
+      "start": 28.054,
+      "end": 30.066,
+      "words": [
+        {
+          "w": "Then,",
+          "s": 28.054,
+          "e": 28.427
+        },
+        {
+          "w": "out",
+          "s": 28.427,
+          "e": 28.65
+        },
+        {
+          "w": "of",
+          "s": 28.65,
+          "e": 28.799
+        },
+        {
+          "w": "the",
+          "s": 28.799,
+          "e": 29.023
+        },
+        {
+          "w": "sky,",
+          "s": 29.023,
+          "e": 29.321
+        },
+        {
+          "w": "it",
+          "s": 29.321,
+          "e": 29.47
+        },
+        {
+          "w": "arrived.",
+          "s": 29.47,
+          "e": 30.066
+        }
+      ]
+    },
+    {
+      "text": "It was the first successful seventy kilometer shot with a precision guided munition.",
+      "start": 30.286,
+      "end": 35.634,
+      "words": [
+        {
+          "w": "It",
+          "s": 30.286,
+          "e": 30.432
+        },
+        {
+          "w": "was",
+          "s": 30.432,
+          "e": 30.652
+        },
+        {
+          "w": "the",
+          "s": 30.652,
+          "e": 30.872
+        },
+        {
+          "w": "first",
+          "s": 30.872,
+          "e": 31.238
+        },
+        {
+          "w": "successful",
+          "s": 31.238,
+          "e": 31.971
+        },
+        {
+          "w": "seventy",
+          "s": 31.971,
+          "e": 32.483
+        },
+        {
+          "w": "kilometer",
+          "s": 32.483,
+          "e": 33.143
+        },
+        {
+          "w": "shot",
+          "s": 33.143,
+          "e": 33.436
+        },
+        {
+          "w": "with",
+          "s": 33.436,
+          "e": 33.729
+        },
+        {
+          "w": "a",
+          "s": 33.729,
+          "e": 33.875
+        },
+        {
+          "w": "precision",
+          "s": 33.875,
+          "e": 34.535
+        },
+        {
+          "w": "guided",
+          "s": 34.535,
+          "e": 34.974
+        },
+        {
+          "w": "munition.",
+          "s": 34.974,
+          "e": 35.634
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 35.87
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.033
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-33/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-33-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-33/ccf-20261202-33.mp4"
 }

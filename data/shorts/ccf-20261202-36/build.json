@@ -1,7 +1,497 @@
 {
   "short_id": "ccf-20261202-36",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T01:31:47Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 212 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"2d5dda64f6c3785f76f6d21bc03af009\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T02:30:40Z",
+  "duration": 33.511,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This Abrams fired its main gun on the move, and the blast lifted the dust off the whole field.",
+      "start": 0.05,
+      "end": 6.184,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.373
+        },
+        {
+          "w": "Abrams",
+          "s": 0.373,
+          "e": 0.857
+        },
+        {
+          "w": "fired",
+          "s": 0.857,
+          "e": 1.261
+        },
+        {
+          "w": "its",
+          "s": 1.261,
+          "e": 1.503
+        },
+        {
+          "w": "main",
+          "s": 1.503,
+          "e": 1.826
+        },
+        {
+          "w": "gun",
+          "s": 1.826,
+          "e": 2.068
+        },
+        {
+          "w": "on",
+          "s": 2.068,
+          "e": 2.229
+        },
+        {
+          "w": "the",
+          "s": 2.229,
+          "e": 2.471
+        },
+        {
+          "w": "move,",
+          "s": 2.471,
+          "e": 2.875
+        },
+        {
+          "w": "and",
+          "s": 2.875,
+          "e": 3.117
+        },
+        {
+          "w": "the",
+          "s": 3.117,
+          "e": 3.359
+        },
+        {
+          "w": "blast",
+          "s": 3.359,
+          "e": 3.763
+        },
+        {
+          "w": "lifted",
+          "s": 3.763,
+          "e": 4.247
+        },
+        {
+          "w": "the",
+          "s": 4.247,
+          "e": 4.489
+        },
+        {
+          "w": "dust",
+          "s": 4.489,
+          "e": 4.812
+        },
+        {
+          "w": "off",
+          "s": 4.812,
+          "e": 5.054
+        },
+        {
+          "w": "the",
+          "s": 5.054,
+          "e": 5.296
+        },
+        {
+          "w": "whole",
+          "s": 5.296,
+          "e": 5.7
+        },
+        {
+          "w": "field.",
+          "s": 5.7,
+          "e": 6.184
+        }
+      ]
+    },
+    {
+      "text": "M1A2 SEPv3 tanks of the First Cavalry Division, in Poland, September twenty second, twenty twenty two.",
+      "start": 6.404,
+      "end": 14.23,
+      "words": [
+        {
+          "w": "M1A2",
+          "s": 6.404,
+          "e": 6.764
+        },
+        {
+          "w": "SEPv3",
+          "s": 6.764,
+          "e": 7.214
+        },
+        {
+          "w": "tanks",
+          "s": 7.214,
+          "e": 7.663
+        },
+        {
+          "w": "of",
+          "s": 7.663,
+          "e": 7.843
+        },
+        {
+          "w": "the",
+          "s": 7.843,
+          "e": 8.113
+        },
+        {
+          "w": "First",
+          "s": 8.113,
+          "e": 8.563
+        },
+        {
+          "w": "Cavalry",
+          "s": 8.563,
+          "e": 9.193
+        },
+        {
+          "w": "Division,",
+          "s": 9.193,
+          "e": 10.002
+        },
+        {
+          "w": "in",
+          "s": 10.002,
+          "e": 10.182
+        },
+        {
+          "w": "Poland,",
+          "s": 10.182,
+          "e": 10.812
+        },
+        {
+          "w": "September",
+          "s": 10.812,
+          "e": 11.622
+        },
+        {
+          "w": "twenty",
+          "s": 11.622,
+          "e": 12.161
+        },
+        {
+          "w": "second,",
+          "s": 12.161,
+          "e": 12.791
+        },
+        {
+          "w": "twenty",
+          "s": 12.791,
+          "e": 13.331
+        },
+        {
+          "w": "twenty",
+          "s": 13.331,
+          "e": 13.871
+        },
+        {
+          "w": "two.",
+          "s": 13.871,
+          "e": 14.23
+        }
+      ]
+    },
+    {
+      "text": "The gun is stabilized. While the hull rocks over rough ground, the cannon stays pointed at the target.",
+      "start": 14.45,
+      "end": 20.827,
+      "words": [
+        {
+          "w": "The",
+          "s": 14.45,
+          "e": 14.676
+        },
+        {
+          "w": "gun",
+          "s": 14.676,
+          "e": 14.901
+        },
+        {
+          "w": "is",
+          "s": 14.901,
+          "e": 15.051
+        },
+        {
+          "w": "stabilized.",
+          "s": 15.051,
+          "e": 15.876
+        },
+        {
+          "w": "While",
+          "s": 15.876,
+          "e": 16.251
+        },
+        {
+          "w": "the",
+          "s": 16.251,
+          "e": 16.476
+        },
+        {
+          "w": "hull",
+          "s": 16.476,
+          "e": 16.776
+        },
+        {
+          "w": "rocks",
+          "s": 16.776,
+          "e": 17.151
+        },
+        {
+          "w": "over",
+          "s": 17.151,
+          "e": 17.451
+        },
+        {
+          "w": "rough",
+          "s": 17.451,
+          "e": 17.826
+        },
+        {
+          "w": "ground,",
+          "s": 17.826,
+          "e": 18.351
+        },
+        {
+          "w": "the",
+          "s": 18.351,
+          "e": 18.576
+        },
+        {
+          "w": "cannon",
+          "s": 18.576,
+          "e": 19.026
+        },
+        {
+          "w": "stays",
+          "s": 19.026,
+          "e": 19.401
+        },
+        {
+          "w": "pointed",
+          "s": 19.401,
+          "e": 19.926
+        },
+        {
+          "w": "at",
+          "s": 19.926,
+          "e": 20.077
+        },
+        {
+          "w": "the",
+          "s": 20.077,
+          "e": 20.302
+        },
+        {
+          "w": "target.",
+          "s": 20.302,
+          "e": 20.827
+        }
+      ]
+    },
+    {
+      "text": "Gunnery qualification grades every crew on how fast and how accurately they hit targets downrange.",
+      "start": 21.047,
+      "end": 27.718,
+      "words": [
+        {
+          "w": "Gunnery",
+          "s": 21.047,
+          "e": 21.603
+        },
+        {
+          "w": "qualification",
+          "s": 21.603,
+          "e": 22.635
+        },
+        {
+          "w": "grades",
+          "s": 22.635,
+          "e": 23.112
+        },
+        {
+          "w": "every",
+          "s": 23.112,
+          "e": 23.509
+        },
+        {
+          "w": "crew",
+          "s": 23.509,
+          "e": 23.826
+        },
+        {
+          "w": "on",
+          "s": 23.826,
+          "e": 23.985
+        },
+        {
+          "w": "how",
+          "s": 23.985,
+          "e": 24.223
+        },
+        {
+          "w": "fast",
+          "s": 24.223,
+          "e": 24.541
+        },
+        {
+          "w": "and",
+          "s": 24.541,
+          "e": 24.779
+        },
+        {
+          "w": "how",
+          "s": 24.779,
+          "e": 25.018
+        },
+        {
+          "w": "accurately",
+          "s": 25.018,
+          "e": 25.812
+        },
+        {
+          "w": "they",
+          "s": 25.812,
+          "e": 26.13
+        },
+        {
+          "w": "hit",
+          "s": 26.13,
+          "e": 26.368
+        },
+        {
+          "w": "targets",
+          "s": 26.368,
+          "e": 26.924
+        },
+        {
+          "w": "downrange.",
+          "s": 26.924,
+          "e": 27.718
+        }
+      ]
+    },
+    {
+      "text": "The crews fired round after round on Mielno Tank Range for gunnery qualification.",
+      "start": 27.938,
+      "end": 33.311,
+      "words": [
+        {
+          "w": "The",
+          "s": 27.938,
+          "e": 28.172
+        },
+        {
+          "w": "crews",
+          "s": 28.172,
+          "e": 28.561
+        },
+        {
+          "w": "fired",
+          "s": 28.561,
+          "e": 28.95
+        },
+        {
+          "w": "round",
+          "s": 28.95,
+          "e": 29.34
+        },
+        {
+          "w": "after",
+          "s": 29.34,
+          "e": 29.729
+        },
+        {
+          "w": "round",
+          "s": 29.729,
+          "e": 30.118
+        },
+        {
+          "w": "on",
+          "s": 30.118,
+          "e": 30.274
+        },
+        {
+          "w": "Mielno",
+          "s": 30.274,
+          "e": 30.741
+        },
+        {
+          "w": "Tank",
+          "s": 30.741,
+          "e": 31.053
+        },
+        {
+          "w": "Range",
+          "s": 31.053,
+          "e": 31.442
+        },
+        {
+          "w": "for",
+          "s": 31.442,
+          "e": 31.676
+        },
+        {
+          "w": "gunnery",
+          "s": 31.676,
+          "e": 32.221
+        },
+        {
+          "w": "qualification.",
+          "s": 32.221,
+          "e": 33.311
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 33.53
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.022
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.8
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-36/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-36-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-36/ccf-20261202-36.mp4"
 }
