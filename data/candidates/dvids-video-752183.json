@@ -1,0 +1,69 @@
+{
+  "asset_id": "video:752183",
+  "source": "dvids",
+  "lane": "aviation_naval",
+  "matched_query": "manual",
+  "title": "EOD detonates UXO at Edwards AFB",
+  "description": "Members of the Explosive Ordnance Disposal unit, 812th Civil Engineer Squadron, 412th Test Wing, prepare unexploded ordnance and training munitions for demolition at the Precision Impact Range Area at Edwards Air Force Base, California, May 7. The 412th Test Wing uses the PIRA to conduct weapons and payload drops for flight tests. (Air Force video by Giancarlo Casem)",
+  "keywords": "",
+  "date": "",
+  "branch": "",
+  "unit_name": "",
+  "credit": "Giancarlo Casem, 412th Test Wing, via DVIDS (https://www.dvidshub.site/video/752183/eod-detonates-uxo-edwards-afb).';\n                navigator.clipboard.writeText(`${longForm ? boilerplate + ' ' : ''}${attribution}`);\n                return false;\n            };",
+  "category": "",
+  "page_url": "https://www.dvidshub.net/video/752183",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "id": "dvids-video-752183",
+  "status": "passed_over",
+  "harvested_at": "2026-12-05T09:34:34Z",
+  "duration": 59.86,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2005/DOD_107809877/DOD_107809877-1024x576-1769k.mp4",
+    "width": 1024,
+    "height": 576,
+    "duration": 59.861
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    6.05,
+    6.46,
+    11.47,
+    16.43,
+    20.56,
+    25.4,
+    30.41,
+    57.47
+  ],
+  "drama_score": 100,
+  "audio": {
+    "silence_starts": [
+      58.2
+    ],
+    "silence_ends": [
+      59.9
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-752183.jpg",
+  "sheet_times": [
+    1.86,
+    5.57,
+    9.28,
+    12.99,
+    16.7,
+    20.41,
+    24.12,
+    27.83,
+    31.54,
+    35.25,
+    38.96,
+    42.67,
+    46.38,
+    50.09,
+    53.8,
+    57.51
+  ],
+  "pass_reason": "576p, burned-in captions on most shots, distant smoke column"
+}
