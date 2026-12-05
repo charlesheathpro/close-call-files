@@ -1,7 +1,651 @@
 {
   "short_id": "ccf-20261127-01",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-27T08:48:30Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 260 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"8303ba4d8e1cec678150ae95f9fb3269\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T17:16:37Z",
+  "duration": 37.013,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "A hundred and sixty miles out from Kodiak, this rescue litter rose off the deck of a moving ship.",
+      "start": 0.05,
+      "end": 6.183,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.201
+        },
+        {
+          "w": "hundred",
+          "s": 0.201,
+          "e": 0.731
+        },
+        {
+          "w": "and",
+          "s": 0.731,
+          "e": 0.959
+        },
+        {
+          "w": "sixty",
+          "s": 0.959,
+          "e": 1.337
+        },
+        {
+          "w": "miles",
+          "s": 1.337,
+          "e": 1.716
+        },
+        {
+          "w": "out",
+          "s": 1.716,
+          "e": 1.943
+        },
+        {
+          "w": "from",
+          "s": 1.943,
+          "e": 2.246
+        },
+        {
+          "w": "Kodiak,",
+          "s": 2.246,
+          "e": 2.776
+        },
+        {
+          "w": "this",
+          "s": 2.776,
+          "e": 3.079
+        },
+        {
+          "w": "rescue",
+          "s": 3.079,
+          "e": 3.533
+        },
+        {
+          "w": "litter",
+          "s": 3.533,
+          "e": 3.987
+        },
+        {
+          "w": "rose",
+          "s": 3.987,
+          "e": 4.29
+        },
+        {
+          "w": "off",
+          "s": 4.29,
+          "e": 4.517
+        },
+        {
+          "w": "the",
+          "s": 4.517,
+          "e": 4.744
+        },
+        {
+          "w": "deck",
+          "s": 4.744,
+          "e": 5.047
+        },
+        {
+          "w": "of",
+          "s": 5.047,
+          "e": 5.199
+        },
+        {
+          "w": "a",
+          "s": 5.199,
+          "e": 5.35
+        },
+        {
+          "w": "moving",
+          "s": 5.35,
+          "e": 5.804
+        },
+        {
+          "w": "ship.",
+          "s": 5.804,
+          "e": 6.183
+        }
+      ]
+    },
+    {
+      "text": "A twenty-two-year-old man aboard the Coastal Progress had a possible broken leg.",
+      "start": 6.403,
+      "end": 11.653,
+      "words": [
+        {
+          "w": "A",
+          "s": 6.403,
+          "e": 6.551
+        },
+        {
+          "w": "twenty-two-year-old",
+          "s": 6.551,
+          "e": 7.956
+        },
+        {
+          "w": "man",
+          "s": 7.956,
+          "e": 8.178
+        },
+        {
+          "w": "aboard",
+          "s": 8.178,
+          "e": 8.621
+        },
+        {
+          "w": "the",
+          "s": 8.621,
+          "e": 8.843
+        },
+        {
+          "w": "Coastal",
+          "s": 8.843,
+          "e": 9.361
+        },
+        {
+          "w": "Progress",
+          "s": 9.361,
+          "e": 9.952
+        },
+        {
+          "w": "had",
+          "s": 9.952,
+          "e": 10.174
+        },
+        {
+          "w": "a",
+          "s": 10.174,
+          "e": 10.322
+        },
+        {
+          "w": "possible",
+          "s": 10.322,
+          "e": 10.914
+        },
+        {
+          "w": "broken",
+          "s": 10.914,
+          "e": 11.357
+        },
+        {
+          "w": "leg.",
+          "s": 11.357,
+          "e": 11.653
+        }
+      ]
+    },
+    {
+      "text": "A Jayhawk crew from Air Station Kodiak flew out to meet the ship while it kept moving.",
+      "start": 11.873,
+      "end": 17.134,
+      "words": [
+        {
+          "w": "A",
+          "s": 11.873,
+          "e": 12.021
+        },
+        {
+          "w": "Jayhawk",
+          "s": 12.021,
+          "e": 12.54
+        },
+        {
+          "w": "crew",
+          "s": 12.54,
+          "e": 12.836
+        },
+        {
+          "w": "from",
+          "s": 12.836,
+          "e": 13.133
+        },
+        {
+          "w": "Air",
+          "s": 13.133,
+          "e": 13.355
+        },
+        {
+          "w": "Station",
+          "s": 13.355,
+          "e": 13.874
+        },
+        {
+          "w": "Kodiak",
+          "s": 13.874,
+          "e": 14.318
+        },
+        {
+          "w": "flew",
+          "s": 14.318,
+          "e": 14.615
+        },
+        {
+          "w": "out",
+          "s": 14.615,
+          "e": 14.837
+        },
+        {
+          "w": "to",
+          "s": 14.837,
+          "e": 14.985
+        },
+        {
+          "w": "meet",
+          "s": 14.985,
+          "e": 15.282
+        },
+        {
+          "w": "the",
+          "s": 15.282,
+          "e": 15.504
+        },
+        {
+          "w": "ship",
+          "s": 15.504,
+          "e": 15.8
+        },
+        {
+          "w": "while",
+          "s": 15.8,
+          "e": 16.171
+        },
+        {
+          "w": "it",
+          "s": 16.171,
+          "e": 16.319
+        },
+        {
+          "w": "kept",
+          "s": 16.319,
+          "e": 16.615
+        },
+        {
+          "w": "moving.",
+          "s": 16.615,
+          "e": 17.134
+        }
+      ]
+    },
+    {
+      "text": "The rescue swimmer went down to the deck to get him ready for the lift.",
+      "start": 17.354,
+      "end": 21.333,
+      "words": [
+        {
+          "w": "The",
+          "s": 17.354,
+          "e": 17.563
+        },
+        {
+          "w": "rescue",
+          "s": 17.563,
+          "e": 17.982
+        },
+        {
+          "w": "swimmer",
+          "s": 17.982,
+          "e": 18.471
+        },
+        {
+          "w": "went",
+          "s": 18.471,
+          "e": 18.75
+        },
+        {
+          "w": "down",
+          "s": 18.75,
+          "e": 19.03
+        },
+        {
+          "w": "to",
+          "s": 19.03,
+          "e": 19.169
+        },
+        {
+          "w": "the",
+          "s": 19.169,
+          "e": 19.379
+        },
+        {
+          "w": "deck",
+          "s": 19.379,
+          "e": 19.658
+        },
+        {
+          "w": "to",
+          "s": 19.658,
+          "e": 19.797
+        },
+        {
+          "w": "get",
+          "s": 19.797,
+          "e": 20.007
+        },
+        {
+          "w": "him",
+          "s": 20.007,
+          "e": 20.216
+        },
+        {
+          "w": "ready",
+          "s": 20.216,
+          "e": 20.565
+        },
+        {
+          "w": "for",
+          "s": 20.565,
+          "e": 20.775
+        },
+        {
+          "w": "the",
+          "s": 20.775,
+          "e": 20.984
+        },
+        {
+          "w": "lift.",
+          "s": 20.984,
+          "e": 21.333
+        }
+      ]
+    },
+    {
+      "text": "A litter keeps a patient lying flat and strapped in, so a hurt leg never has to take any weight.",
+      "start": 21.553,
+      "end": 27.257,
+      "words": [
+        {
+          "w": "A",
+          "s": 21.553,
+          "e": 21.696
+        },
+        {
+          "w": "litter",
+          "s": 21.696,
+          "e": 22.124
+        },
+        {
+          "w": "keeps",
+          "s": 22.124,
+          "e": 22.48
+        },
+        {
+          "w": "a",
+          "s": 22.48,
+          "e": 22.623
+        },
+        {
+          "w": "patient",
+          "s": 22.623,
+          "e": 23.122
+        },
+        {
+          "w": "lying",
+          "s": 23.122,
+          "e": 23.478
+        },
+        {
+          "w": "flat",
+          "s": 23.478,
+          "e": 23.763
+        },
+        {
+          "w": "and",
+          "s": 23.763,
+          "e": 23.977
+        },
+        {
+          "w": "strapped",
+          "s": 23.977,
+          "e": 24.548
+        },
+        {
+          "w": "in,",
+          "s": 24.548,
+          "e": 24.761
+        },
+        {
+          "w": "so",
+          "s": 24.761,
+          "e": 24.904
+        },
+        {
+          "w": "a",
+          "s": 24.904,
+          "e": 25.047
+        },
+        {
+          "w": "hurt",
+          "s": 25.047,
+          "e": 25.332
+        },
+        {
+          "w": "leg",
+          "s": 25.332,
+          "e": 25.546
+        },
+        {
+          "w": "never",
+          "s": 25.546,
+          "e": 25.902
+        },
+        {
+          "w": "has",
+          "s": 25.902,
+          "e": 26.116
+        },
+        {
+          "w": "to",
+          "s": 26.116,
+          "e": 26.259
+        },
+        {
+          "w": "take",
+          "s": 26.259,
+          "e": 26.544
+        },
+        {
+          "w": "any",
+          "s": 26.544,
+          "e": 26.758
+        },
+        {
+          "w": "weight.",
+          "s": 26.758,
+          "e": 27.257
+        }
+      ]
+    },
+    {
+      "text": "Then the cable came tight, and the deck fell away below.",
+      "start": 27.477,
+      "end": 30.861,
+      "words": [
+        {
+          "w": "Then",
+          "s": 27.477,
+          "e": 27.771
+        },
+        {
+          "w": "the",
+          "s": 27.771,
+          "e": 27.992
+        },
+        {
+          "w": "cable",
+          "s": 27.992,
+          "e": 28.36
+        },
+        {
+          "w": "came",
+          "s": 28.36,
+          "e": 28.654
+        },
+        {
+          "w": "tight,",
+          "s": 28.654,
+          "e": 29.095
+        },
+        {
+          "w": "and",
+          "s": 29.095,
+          "e": 29.316
+        },
+        {
+          "w": "the",
+          "s": 29.316,
+          "e": 29.537
+        },
+        {
+          "w": "deck",
+          "s": 29.537,
+          "e": 29.831
+        },
+        {
+          "w": "fell",
+          "s": 29.831,
+          "e": 30.125
+        },
+        {
+          "w": "away",
+          "s": 30.125,
+          "e": 30.42
+        },
+        {
+          "w": "below.",
+          "s": 30.42,
+          "e": 30.861
+        }
+      ]
+    },
+    {
+      "text": "The Jayhawk crew hoisted him aboard and flew him to medical crews waiting in Kodiak.",
+      "start": 31.081,
+      "end": 36.813,
+      "words": [
+        {
+          "w": "The",
+          "s": 31.081,
+          "e": 31.327
+        },
+        {
+          "w": "Jayhawk",
+          "s": 31.327,
+          "e": 31.9
+        },
+        {
+          "w": "crew",
+          "s": 31.9,
+          "e": 32.227
+        },
+        {
+          "w": "hoisted",
+          "s": 32.227,
+          "e": 32.801
+        },
+        {
+          "w": "him",
+          "s": 32.801,
+          "e": 33.046
+        },
+        {
+          "w": "aboard",
+          "s": 33.046,
+          "e": 33.537
+        },
+        {
+          "w": "and",
+          "s": 33.537,
+          "e": 33.783
+        },
+        {
+          "w": "flew",
+          "s": 33.783,
+          "e": 34.111
+        },
+        {
+          "w": "him",
+          "s": 34.111,
+          "e": 34.356
+        },
+        {
+          "w": "to",
+          "s": 34.356,
+          "e": 34.52
+        },
+        {
+          "w": "medical",
+          "s": 34.52,
+          "e": 35.093
+        },
+        {
+          "w": "crews",
+          "s": 35.093,
+          "e": 35.503
+        },
+        {
+          "w": "waiting",
+          "s": 35.503,
+          "e": 36.076
+        },
+        {
+          "w": "in",
+          "s": 36.076,
+          "e": 36.239
+        },
+        {
+          "w": "Kodiak.",
+          "s": 36.239,
+          "e": 36.813
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 37.03
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.02
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261127-01/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261127-01-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261127-01/ccf-20261127-01.mp4"
 }

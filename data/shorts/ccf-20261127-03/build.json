@@ -1,7 +1,818 @@
 {
   "short_id": "ccf-20261127-03",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-27T12:54:58Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 348 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"b7a3743f852d68b41746e8a275be2ebe\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T17:11:59Z",
+  "duration": 56.198,
+  "source_resolution": "1024x576",
+  "timeline": [
+    {
+      "text": "Ships and planes from three navies opened fire on this frigate, and it was all planned.",
+      "start": 0.05,
+      "end": 5.228,
+      "words": [
+        {
+          "w": "Ships",
+          "s": 0.05,
+          "e": 0.41
+        },
+        {
+          "w": "and",
+          "s": 0.41,
+          "e": 0.625
+        },
+        {
+          "w": "planes",
+          "s": 0.625,
+          "e": 1.057
+        },
+        {
+          "w": "from",
+          "s": 1.057,
+          "e": 1.344
+        },
+        {
+          "w": "three",
+          "s": 1.344,
+          "e": 1.704
+        },
+        {
+          "w": "navies",
+          "s": 1.704,
+          "e": 2.135
+        },
+        {
+          "w": "opened",
+          "s": 2.135,
+          "e": 2.567
+        },
+        {
+          "w": "fire",
+          "s": 2.567,
+          "e": 2.855
+        },
+        {
+          "w": "on",
+          "s": 2.855,
+          "e": 2.998
+        },
+        {
+          "w": "this",
+          "s": 2.998,
+          "e": 3.286
+        },
+        {
+          "w": "frigate,",
+          "s": 3.286,
+          "e": 3.861
+        },
+        {
+          "w": "and",
+          "s": 3.861,
+          "e": 4.077
+        },
+        {
+          "w": "it",
+          "s": 4.077,
+          "e": 4.221
+        },
+        {
+          "w": "was",
+          "s": 4.221,
+          "e": 4.437
+        },
+        {
+          "w": "all",
+          "s": 4.437,
+          "e": 4.652
+        },
+        {
+          "w": "planned.",
+          "s": 4.652,
+          "e": 5.228
+        }
+      ]
+    },
+    {
+      "text": "It was the USS Crommelin, a decommissioned Navy frigate, fifty-five nautical miles north of Kauai.",
+      "start": 5.448,
+      "end": 12.727,
+      "words": [
+        {
+          "w": "It",
+          "s": 5.448,
+          "e": 5.619
+        },
+        {
+          "w": "was",
+          "s": 5.619,
+          "e": 5.876
+        },
+        {
+          "w": "the",
+          "s": 5.876,
+          "e": 6.133
+        },
+        {
+          "w": "USS",
+          "s": 6.133,
+          "e": 6.39
+        },
+        {
+          "w": "Crommelin,",
+          "s": 6.39,
+          "e": 7.246
+        },
+        {
+          "w": "a",
+          "s": 7.246,
+          "e": 7.417
+        },
+        {
+          "w": "decommissioned",
+          "s": 7.417,
+          "e": 8.616
+        },
+        {
+          "w": "Navy",
+          "s": 8.616,
+          "e": 8.959
+        },
+        {
+          "w": "frigate,",
+          "s": 8.959,
+          "e": 9.644
+        },
+        {
+          "w": "fifty-five",
+          "s": 9.644,
+          "e": 10.5
+        },
+        {
+          "w": "nautical",
+          "s": 10.5,
+          "e": 11.185
+        },
+        {
+          "w": "miles",
+          "s": 11.185,
+          "e": 11.613
+        },
+        {
+          "w": "north",
+          "s": 11.613,
+          "e": 12.042
+        },
+        {
+          "w": "of",
+          "s": 12.042,
+          "e": 12.213
+        },
+        {
+          "w": "Kauai.",
+          "s": 12.213,
+          "e": 12.727
+        }
+      ]
+    },
+    {
+      "text": "In July twenty sixteen, during the RIMPAC exercise, it became a live target in a sinking exercise.",
+      "start": 12.947,
+      "end": 20.168,
+      "words": [
+        {
+          "w": "In",
+          "s": 12.947,
+          "e": 13.119
+        },
+        {
+          "w": "July",
+          "s": 13.119,
+          "e": 13.462
+        },
+        {
+          "w": "twenty",
+          "s": 13.462,
+          "e": 13.978
+        },
+        {
+          "w": "sixteen,",
+          "s": 13.978,
+          "e": 14.666
+        },
+        {
+          "w": "during",
+          "s": 14.666,
+          "e": 15.182
+        },
+        {
+          "w": "the",
+          "s": 15.182,
+          "e": 15.44
+        },
+        {
+          "w": "RIMPAC",
+          "s": 15.44,
+          "e": 15.955
+        },
+        {
+          "w": "exercise,",
+          "s": 15.955,
+          "e": 16.729
+        },
+        {
+          "w": "it",
+          "s": 16.729,
+          "e": 16.901
+        },
+        {
+          "w": "became",
+          "s": 16.901,
+          "e": 17.417
+        },
+        {
+          "w": "a",
+          "s": 17.417,
+          "e": 17.589
+        },
+        {
+          "w": "live",
+          "s": 17.589,
+          "e": 17.933
+        },
+        {
+          "w": "target",
+          "s": 17.933,
+          "e": 18.448
+        },
+        {
+          "w": "in",
+          "s": 18.448,
+          "e": 18.62
+        },
+        {
+          "w": "a",
+          "s": 18.62,
+          "e": 18.792
+        },
+        {
+          "w": "sinking",
+          "s": 18.792,
+          "e": 19.394
+        },
+        {
+          "w": "exercise.",
+          "s": 19.394,
+          "e": 20.168
+        }
+      ]
+    },
+    {
+      "text": "Ships from Canada, New Zealand and the United States fired on it, along with U.S. and Australian aircraft.",
+      "start": 20.388,
+      "end": 27.623,
+      "words": [
+        {
+          "w": "Ships",
+          "s": 20.388,
+          "e": 20.794
+        },
+        {
+          "w": "from",
+          "s": 20.794,
+          "e": 21.119
+        },
+        {
+          "w": "Canada,",
+          "s": 21.119,
+          "e": 21.688
+        },
+        {
+          "w": "New",
+          "s": 21.688,
+          "e": 21.932
+        },
+        {
+          "w": "Zealand",
+          "s": 21.932,
+          "e": 22.501
+        },
+        {
+          "w": "and",
+          "s": 22.501,
+          "e": 22.745
+        },
+        {
+          "w": "the",
+          "s": 22.745,
+          "e": 22.989
+        },
+        {
+          "w": "United",
+          "s": 22.989,
+          "e": 23.477
+        },
+        {
+          "w": "States",
+          "s": 23.477,
+          "e": 23.965
+        },
+        {
+          "w": "fired",
+          "s": 23.965,
+          "e": 24.371
+        },
+        {
+          "w": "on",
+          "s": 24.371,
+          "e": 24.534
+        },
+        {
+          "w": "it,",
+          "s": 24.534,
+          "e": 24.778
+        },
+        {
+          "w": "along",
+          "s": 24.778,
+          "e": 25.184
+        },
+        {
+          "w": "with",
+          "s": 25.184,
+          "e": 25.509
+        },
+        {
+          "w": "U.S.",
+          "s": 25.509,
+          "e": 25.835
+        },
+        {
+          "w": "and",
+          "s": 25.835,
+          "e": 26.078
+        },
+        {
+          "w": "Australian",
+          "s": 26.078,
+          "e": 26.891
+        },
+        {
+          "w": "aircraft.",
+          "s": 26.891,
+          "e": 27.623
+        }
+      ]
+    },
+    {
+      "text": "The littoral combat ship USS Coronado fired a Harpoon missile, the first ever from its class of ship.",
+      "start": 27.843,
+      "end": 34.752,
+      "words": [
+        {
+          "w": "The",
+          "s": 27.843,
+          "e": 28.087
+        },
+        {
+          "w": "littoral",
+          "s": 28.087,
+          "e": 28.737
+        },
+        {
+          "w": "combat",
+          "s": 28.737,
+          "e": 29.225
+        },
+        {
+          "w": "ship",
+          "s": 29.225,
+          "e": 29.55
+        },
+        {
+          "w": "USS",
+          "s": 29.55,
+          "e": 29.794
+        },
+        {
+          "w": "Coronado",
+          "s": 29.794,
+          "e": 30.444
+        },
+        {
+          "w": "fired",
+          "s": 30.444,
+          "e": 30.851
+        },
+        {
+          "w": "a",
+          "s": 30.851,
+          "e": 31.013
+        },
+        {
+          "w": "Harpoon",
+          "s": 31.013,
+          "e": 31.582
+        },
+        {
+          "w": "missile,",
+          "s": 31.582,
+          "e": 32.233
+        },
+        {
+          "w": "the",
+          "s": 32.233,
+          "e": 32.476
+        },
+        {
+          "w": "first",
+          "s": 32.476,
+          "e": 32.883
+        },
+        {
+          "w": "ever",
+          "s": 32.883,
+          "e": 33.208
+        },
+        {
+          "w": "from",
+          "s": 33.208,
+          "e": 33.533
+        },
+        {
+          "w": "its",
+          "s": 33.533,
+          "e": 33.777
+        },
+        {
+          "w": "class",
+          "s": 33.777,
+          "e": 34.183
+        },
+        {
+          "w": "of",
+          "s": 34.183,
+          "e": 34.346
+        },
+        {
+          "w": "ship.",
+          "s": 34.346,
+          "e": 34.752
+        }
+      ]
+    },
+    {
+      "text": "Before a hulk is sunk like this, crews strip out PCBs, mercury and other hazards under an E P A permit.",
+      "start": 34.972,
+      "end": 42.416,
+      "words": [
+        {
+          "w": "Before",
+          "s": 34.972,
+          "e": 35.486
+        },
+        {
+          "w": "a",
+          "s": 35.486,
+          "e": 35.657
+        },
+        {
+          "w": "hulk",
+          "s": 35.657,
+          "e": 35.999
+        },
+        {
+          "w": "is",
+          "s": 35.999,
+          "e": 36.17
+        },
+        {
+          "w": "sunk",
+          "s": 36.17,
+          "e": 36.512
+        },
+        {
+          "w": "like",
+          "s": 36.512,
+          "e": 36.855
+        },
+        {
+          "w": "this,",
+          "s": 36.855,
+          "e": 37.283
+        },
+        {
+          "w": "crews",
+          "s": 37.283,
+          "e": 37.71
+        },
+        {
+          "w": "strip",
+          "s": 37.71,
+          "e": 38.138
+        },
+        {
+          "w": "out",
+          "s": 38.138,
+          "e": 38.395
+        },
+        {
+          "w": "PCBs,",
+          "s": 38.395,
+          "e": 38.823
+        },
+        {
+          "w": "mercury",
+          "s": 38.823,
+          "e": 39.422
+        },
+        {
+          "w": "and",
+          "s": 39.422,
+          "e": 39.678
+        },
+        {
+          "w": "other",
+          "s": 39.678,
+          "e": 40.106
+        },
+        {
+          "w": "hazards",
+          "s": 40.106,
+          "e": 40.705
+        },
+        {
+          "w": "under",
+          "s": 40.705,
+          "e": 41.133
+        },
+        {
+          "w": "an",
+          "s": 41.133,
+          "e": 41.304
+        },
+        {
+          "w": "E",
+          "s": 41.304,
+          "e": 41.475
+        },
+        {
+          "w": "P",
+          "s": 41.475,
+          "e": 41.646
+        },
+        {
+          "w": "A",
+          "s": 41.646,
+          "e": 41.817
+        },
+        {
+          "w": "permit.",
+          "s": 41.817,
+          "e": 42.416
+        }
+      ]
+    },
+    {
+      "text": "The rules also say it must go down at least fifty nautical miles from land, in water at least six thousand feet deep.",
+      "start": 42.636,
+      "end": 50.718,
+      "words": [
+        {
+          "w": "The",
+          "s": 42.636,
+          "e": 42.891
+        },
+        {
+          "w": "rules",
+          "s": 42.891,
+          "e": 43.317
+        },
+        {
+          "w": "also",
+          "s": 43.317,
+          "e": 43.657
+        },
+        {
+          "w": "say",
+          "s": 43.657,
+          "e": 43.912
+        },
+        {
+          "w": "it",
+          "s": 43.912,
+          "e": 44.082
+        },
+        {
+          "w": "must",
+          "s": 44.082,
+          "e": 44.423
+        },
+        {
+          "w": "go",
+          "s": 44.423,
+          "e": 44.593
+        },
+        {
+          "w": "down",
+          "s": 44.593,
+          "e": 44.933
+        },
+        {
+          "w": "at",
+          "s": 44.933,
+          "e": 45.103
+        },
+        {
+          "w": "least",
+          "s": 45.103,
+          "e": 45.529
+        },
+        {
+          "w": "fifty",
+          "s": 45.529,
+          "e": 45.954
+        },
+        {
+          "w": "nautical",
+          "s": 45.954,
+          "e": 46.634
+        },
+        {
+          "w": "miles",
+          "s": 46.634,
+          "e": 47.06
+        },
+        {
+          "w": "from",
+          "s": 47.06,
+          "e": 47.4
+        },
+        {
+          "w": "land,",
+          "s": 47.4,
+          "e": 47.825
+        },
+        {
+          "w": "in",
+          "s": 47.825,
+          "e": 47.996
+        },
+        {
+          "w": "water",
+          "s": 47.996,
+          "e": 48.421
+        },
+        {
+          "w": "at",
+          "s": 48.421,
+          "e": 48.591
+        },
+        {
+          "w": "least",
+          "s": 48.591,
+          "e": 49.016
+        },
+        {
+          "w": "six",
+          "s": 49.016,
+          "e": 49.272
+        },
+        {
+          "w": "thousand",
+          "s": 49.272,
+          "e": 49.952
+        },
+        {
+          "w": "feet",
+          "s": 49.952,
+          "e": 50.292
+        },
+        {
+          "w": "deep.",
+          "s": 50.292,
+          "e": 50.718
+        }
+      ]
+    },
+    {
+      "text": "The Crommelin was sunk north of Kauai, in water fifteen thousand feet deep.",
+      "start": 50.938,
+      "end": 55.998,
+      "words": [
+        {
+          "w": "The",
+          "s": 50.938,
+          "e": 51.179
+        },
+        {
+          "w": "Crommelin",
+          "s": 51.179,
+          "e": 51.902
+        },
+        {
+          "w": "was",
+          "s": 51.902,
+          "e": 52.143
+        },
+        {
+          "w": "sunk",
+          "s": 52.143,
+          "e": 52.464
+        },
+        {
+          "w": "north",
+          "s": 52.464,
+          "e": 52.865
+        },
+        {
+          "w": "of",
+          "s": 52.865,
+          "e": 53.026
+        },
+        {
+          "w": "Kauai,",
+          "s": 53.026,
+          "e": 53.508
+        },
+        {
+          "w": "in",
+          "s": 53.508,
+          "e": 53.669
+        },
+        {
+          "w": "water",
+          "s": 53.669,
+          "e": 54.07
+        },
+        {
+          "w": "fifteen",
+          "s": 54.07,
+          "e": 54.633
+        },
+        {
+          "w": "thousand",
+          "s": 54.633,
+          "e": 55.275
+        },
+        {
+          "w": "feet",
+          "s": 55.275,
+          "e": 55.596
+        },
+        {
+          "w": "deep.",
+          "s": 55.596,
+          "e": 55.998
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 56.2
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.002
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261127-03/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261127-03-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261127-03/ccf-20261127-03.mp4"
 }

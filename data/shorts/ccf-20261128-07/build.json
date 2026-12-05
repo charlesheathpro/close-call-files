@@ -1,7 +1,549 @@
 {
   "short_id": "ccf-20261128-07",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-28T17:01:51Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 216 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"faa85e3a199b8529dc7089f2216c1598\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T16:57:29Z",
+  "duration": 32.162,
+  "source_resolution": "640x480",
+  "timeline": [
+    {
+      "text": "This basket had to land on the bow of a moving fishing boat, sixty miles out.",
+      "start": 0.05,
+      "end": 4.916,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.359
+        },
+        {
+          "w": "basket",
+          "s": 0.359,
+          "e": 0.822
+        },
+        {
+          "w": "had",
+          "s": 0.822,
+          "e": 1.054
+        },
+        {
+          "w": "to",
+          "s": 1.054,
+          "e": 1.209
+        },
+        {
+          "w": "land",
+          "s": 1.209,
+          "e": 1.517
+        },
+        {
+          "w": "on",
+          "s": 1.517,
+          "e": 1.672
+        },
+        {
+          "w": "the",
+          "s": 1.672,
+          "e": 1.904
+        },
+        {
+          "w": "bow",
+          "s": 1.904,
+          "e": 2.135
+        },
+        {
+          "w": "of",
+          "s": 2.135,
+          "e": 2.29
+        },
+        {
+          "w": "a",
+          "s": 2.29,
+          "e": 2.444
+        },
+        {
+          "w": "moving",
+          "s": 2.444,
+          "e": 2.908
+        },
+        {
+          "w": "fishing",
+          "s": 2.908,
+          "e": 3.448
+        },
+        {
+          "w": "boat,",
+          "s": 3.448,
+          "e": 3.834
+        },
+        {
+          "w": "sixty",
+          "s": 3.834,
+          "e": 4.221
+        },
+        {
+          "w": "miles",
+          "s": 4.221,
+          "e": 4.607
+        },
+        {
+          "w": "out.",
+          "s": 4.607,
+          "e": 4.916
+        }
+      ]
+    },
+    {
+      "text": "A fisherman aboard the Gladiator Two needed a hospital, far off South Carolina.",
+      "start": 5.136,
+      "end": 10.336,
+      "words": [
+        {
+          "w": "A",
+          "s": 5.136,
+          "e": 5.286
+        },
+        {
+          "w": "fisherman",
+          "s": 5.286,
+          "e": 5.965
+        },
+        {
+          "w": "aboard",
+          "s": 5.965,
+          "e": 6.417
+        },
+        {
+          "w": "the",
+          "s": 6.417,
+          "e": 6.643
+        },
+        {
+          "w": "Gladiator",
+          "s": 6.643,
+          "e": 7.321
+        },
+        {
+          "w": "Two",
+          "s": 7.321,
+          "e": 7.547
+        },
+        {
+          "w": "needed",
+          "s": 7.547,
+          "e": 8.0
+        },
+        {
+          "w": "a",
+          "s": 8.0,
+          "e": 8.15
+        },
+        {
+          "w": "hospital,",
+          "s": 8.15,
+          "e": 8.829
+        },
+        {
+          "w": "far",
+          "s": 8.829,
+          "e": 9.055
+        },
+        {
+          "w": "off",
+          "s": 9.055,
+          "e": 9.281
+        },
+        {
+          "w": "South",
+          "s": 9.281,
+          "e": 9.658
+        },
+        {
+          "w": "Carolina.",
+          "s": 9.658,
+          "e": 10.336
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard Dolphin crew from Air Facility Charleston lowered the basket from the door.",
+      "start": 10.556,
+      "end": 16.42,
+      "words": [
+        {
+          "w": "A",
+          "s": 10.556,
+          "e": 10.71
+        },
+        {
+          "w": "Coast",
+          "s": 10.71,
+          "e": 11.096
+        },
+        {
+          "w": "Guard",
+          "s": 11.096,
+          "e": 11.482
+        },
+        {
+          "w": "Dolphin",
+          "s": 11.482,
+          "e": 12.022
+        },
+        {
+          "w": "crew",
+          "s": 12.022,
+          "e": 12.331
+        },
+        {
+          "w": "from",
+          "s": 12.331,
+          "e": 12.639
+        },
+        {
+          "w": "Air",
+          "s": 12.639,
+          "e": 12.871
+        },
+        {
+          "w": "Facility",
+          "s": 12.871,
+          "e": 13.488
+        },
+        {
+          "w": "Charleston",
+          "s": 13.488,
+          "e": 14.259
+        },
+        {
+          "w": "lowered",
+          "s": 14.259,
+          "e": 14.799
+        },
+        {
+          "w": "the",
+          "s": 14.799,
+          "e": 15.031
+        },
+        {
+          "w": "basket",
+          "s": 15.031,
+          "e": 15.494
+        },
+        {
+          "w": "from",
+          "s": 15.494,
+          "e": 15.802
+        },
+        {
+          "w": "the",
+          "s": 15.802,
+          "e": 16.034
+        },
+        {
+          "w": "door.",
+          "s": 16.034,
+          "e": 16.42
+        }
+      ]
+    },
+    {
+      "text": "The boat holds a steady course and speed, which gives the pilot a stable target to hover over.",
+      "start": 16.64,
+      "end": 22.685,
+      "words": [
+        {
+          "w": "The",
+          "s": 16.64,
+          "e": 16.869
+        },
+        {
+          "w": "boat",
+          "s": 16.869,
+          "e": 17.175
+        },
+        {
+          "w": "holds",
+          "s": 17.175,
+          "e": 17.558
+        },
+        {
+          "w": "a",
+          "s": 17.558,
+          "e": 17.711
+        },
+        {
+          "w": "steady",
+          "s": 17.711,
+          "e": 18.17
+        },
+        {
+          "w": "course",
+          "s": 18.17,
+          "e": 18.629
+        },
+        {
+          "w": "and",
+          "s": 18.629,
+          "e": 18.859
+        },
+        {
+          "w": "speed,",
+          "s": 18.859,
+          "e": 19.318
+        },
+        {
+          "w": "which",
+          "s": 19.318,
+          "e": 19.701
+        },
+        {
+          "w": "gives",
+          "s": 19.701,
+          "e": 20.083
+        },
+        {
+          "w": "the",
+          "s": 20.083,
+          "e": 20.313
+        },
+        {
+          "w": "pilot",
+          "s": 20.313,
+          "e": 20.695
+        },
+        {
+          "w": "a",
+          "s": 20.695,
+          "e": 20.849
+        },
+        {
+          "w": "stable",
+          "s": 20.849,
+          "e": 21.308
+        },
+        {
+          "w": "target",
+          "s": 21.308,
+          "e": 21.767
+        },
+        {
+          "w": "to",
+          "s": 21.767,
+          "e": 21.92
+        },
+        {
+          "w": "hover",
+          "s": 21.92,
+          "e": 22.302
+        },
+        {
+          "w": "over.",
+          "s": 22.302,
+          "e": 22.685
+        }
+      ]
+    },
+    {
+      "text": "He climbed in at the bow, and the flight mechanic brought him up over open water.",
+      "start": 22.905,
+      "end": 27.654,
+      "words": [
+        {
+          "w": "He",
+          "s": 22.905,
+          "e": 23.049
+        },
+        {
+          "w": "climbed",
+          "s": 23.049,
+          "e": 23.553
+        },
+        {
+          "w": "in",
+          "s": 23.553,
+          "e": 23.697
+        },
+        {
+          "w": "at",
+          "s": 23.697,
+          "e": 23.841
+        },
+        {
+          "w": "the",
+          "s": 23.841,
+          "e": 24.056
+        },
+        {
+          "w": "bow,",
+          "s": 24.056,
+          "e": 24.344
+        },
+        {
+          "w": "and",
+          "s": 24.344,
+          "e": 24.56
+        },
+        {
+          "w": "the",
+          "s": 24.56,
+          "e": 24.776
+        },
+        {
+          "w": "flight",
+          "s": 24.776,
+          "e": 25.208
+        },
+        {
+          "w": "mechanic",
+          "s": 25.208,
+          "e": 25.783
+        },
+        {
+          "w": "brought",
+          "s": 25.783,
+          "e": 26.287
+        },
+        {
+          "w": "him",
+          "s": 26.287,
+          "e": 26.503
+        },
+        {
+          "w": "up",
+          "s": 26.503,
+          "e": 26.647
+        },
+        {
+          "w": "over",
+          "s": 26.647,
+          "e": 26.935
+        },
+        {
+          "w": "open",
+          "s": 26.935,
+          "e": 27.223
+        },
+        {
+          "w": "water.",
+          "s": 27.223,
+          "e": 27.654
+        }
+      ]
+    },
+    {
+      "text": "And the Dolphin crew flew him to a medical facility in Georgetown.",
+      "start": 27.874,
+      "end": 31.962,
+      "words": [
+        {
+          "w": "And",
+          "s": 27.874,
+          "e": 28.093
+        },
+        {
+          "w": "the",
+          "s": 28.093,
+          "e": 28.312
+        },
+        {
+          "w": "Dolphin",
+          "s": 28.312,
+          "e": 28.823
+        },
+        {
+          "w": "crew",
+          "s": 28.823,
+          "e": 29.115
+        },
+        {
+          "w": "flew",
+          "s": 29.115,
+          "e": 29.407
+        },
+        {
+          "w": "him",
+          "s": 29.407,
+          "e": 29.626
+        },
+        {
+          "w": "to",
+          "s": 29.626,
+          "e": 29.772
+        },
+        {
+          "w": "a",
+          "s": 29.772,
+          "e": 29.918
+        },
+        {
+          "w": "medical",
+          "s": 29.918,
+          "e": 30.429
+        },
+        {
+          "w": "facility",
+          "s": 30.429,
+          "e": 31.013
+        },
+        {
+          "w": "in",
+          "s": 31.013,
+          "e": 31.159
+        },
+        {
+          "w": "Georgetown.",
+          "s": 31.159,
+          "e": 31.962
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 32.17
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.005
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261128-07/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261128-07-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261128-07/ccf-20261128-07.mp4"
 }

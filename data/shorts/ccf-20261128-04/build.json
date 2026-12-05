@@ -1,7 +1,576 @@
 {
   "short_id": "ccf-20261128-04",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-28T16:54:35Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 227 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"ff44627b54ffc2c85d08476a49cf2f75\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T17:02:44Z",
+  "duration": 32.921,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "This helicopter hovered right beside the Queen Mary 2, seventy miles out to sea.",
+      "start": 0.05,
+      "end": 5.177,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.356
+        },
+        {
+          "w": "helicopter",
+          "s": 0.356,
+          "e": 1.121
+        },
+        {
+          "w": "hovered",
+          "s": 1.121,
+          "e": 1.657
+        },
+        {
+          "w": "right",
+          "s": 1.657,
+          "e": 2.04
+        },
+        {
+          "w": "beside",
+          "s": 2.04,
+          "e": 2.499
+        },
+        {
+          "w": "the",
+          "s": 2.499,
+          "e": 2.728
+        },
+        {
+          "w": "Queen",
+          "s": 2.728,
+          "e": 3.111
+        },
+        {
+          "w": "Mary",
+          "s": 3.111,
+          "e": 3.417
+        },
+        {
+          "w": "2,",
+          "s": 3.417,
+          "e": 3.57
+        },
+        {
+          "w": "seventy",
+          "s": 3.57,
+          "e": 4.106
+        },
+        {
+          "w": "miles",
+          "s": 4.106,
+          "e": 4.489
+        },
+        {
+          "w": "out",
+          "s": 4.489,
+          "e": 4.718
+        },
+        {
+          "w": "to",
+          "s": 4.718,
+          "e": 4.871
+        },
+        {
+          "w": "sea.",
+          "s": 4.871,
+          "e": 5.177
+        }
+      ]
+    },
+    {
+      "text": "An eighty-four-year-old passenger had fallen on board and was badly hurt.",
+      "start": 5.397,
+      "end": 10.21,
+      "words": [
+        {
+          "w": "An",
+          "s": 5.397,
+          "e": 5.55
+        },
+        {
+          "w": "eighty-four-year-old",
+          "s": 5.55,
+          "e": 7.078
+        },
+        {
+          "w": "passenger",
+          "s": 7.078,
+          "e": 7.765
+        },
+        {
+          "w": "had",
+          "s": 7.765,
+          "e": 7.995
+        },
+        {
+          "w": "fallen",
+          "s": 7.995,
+          "e": 8.453
+        },
+        {
+          "w": "on",
+          "s": 8.453,
+          "e": 8.606
+        },
+        {
+          "w": "board",
+          "s": 8.606,
+          "e": 8.988
+        },
+        {
+          "w": "and",
+          "s": 8.988,
+          "e": 9.217
+        },
+        {
+          "w": "was",
+          "s": 9.217,
+          "e": 9.446
+        },
+        {
+          "w": "badly",
+          "s": 9.446,
+          "e": 9.828
+        },
+        {
+          "w": "hurt.",
+          "s": 9.828,
+          "e": 10.21
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard Jayhawk crew lowered their rescue swimmer down the cable, a few feet from the ship's side.",
+      "start": 10.43,
+      "end": 17.08,
+      "words": [
+        {
+          "w": "A",
+          "s": 10.43,
+          "e": 10.581
+        },
+        {
+          "w": "Coast",
+          "s": 10.581,
+          "e": 10.959
+        },
+        {
+          "w": "Guard",
+          "s": 10.959,
+          "e": 11.337
+        },
+        {
+          "w": "Jayhawk",
+          "s": 11.337,
+          "e": 11.866
+        },
+        {
+          "w": "crew",
+          "s": 11.866,
+          "e": 12.168
+        },
+        {
+          "w": "lowered",
+          "s": 12.168,
+          "e": 12.697
+        },
+        {
+          "w": "their",
+          "s": 12.697,
+          "e": 13.075
+        },
+        {
+          "w": "rescue",
+          "s": 13.075,
+          "e": 13.528
+        },
+        {
+          "w": "swimmer",
+          "s": 13.528,
+          "e": 14.057
+        },
+        {
+          "w": "down",
+          "s": 14.057,
+          "e": 14.359
+        },
+        {
+          "w": "the",
+          "s": 14.359,
+          "e": 14.586
+        },
+        {
+          "w": "cable,",
+          "s": 14.586,
+          "e": 15.04
+        },
+        {
+          "w": "a",
+          "s": 15.04,
+          "e": 15.191
+        },
+        {
+          "w": "few",
+          "s": 15.191,
+          "e": 15.417
+        },
+        {
+          "w": "feet",
+          "s": 15.417,
+          "e": 15.72
+        },
+        {
+          "w": "from",
+          "s": 15.72,
+          "e": 16.022
+        },
+        {
+          "w": "the",
+          "s": 16.022,
+          "e": 16.249
+        },
+        {
+          "w": "ship's",
+          "s": 16.249,
+          "e": 16.702
+        },
+        {
+          "w": "side.",
+          "s": 16.702,
+          "e": 17.08
+        }
+      ]
+    },
+    {
+      "text": "The flight mechanic runs the hoist and guides the pilot, who cannot see below.",
+      "start": 17.3,
+      "end": 22.252,
+      "words": [
+        {
+          "w": "The",
+          "s": 17.3,
+          "e": 17.529
+        },
+        {
+          "w": "flight",
+          "s": 17.529,
+          "e": 17.986
+        },
+        {
+          "w": "mechanic",
+          "s": 17.986,
+          "e": 18.595
+        },
+        {
+          "w": "runs",
+          "s": 18.595,
+          "e": 18.9
+        },
+        {
+          "w": "the",
+          "s": 18.9,
+          "e": 19.128
+        },
+        {
+          "w": "hoist",
+          "s": 19.128,
+          "e": 19.509
+        },
+        {
+          "w": "and",
+          "s": 19.509,
+          "e": 19.738
+        },
+        {
+          "w": "guides",
+          "s": 19.738,
+          "e": 20.195
+        },
+        {
+          "w": "the",
+          "s": 20.195,
+          "e": 20.423
+        },
+        {
+          "w": "pilot,",
+          "s": 20.423,
+          "e": 20.881
+        },
+        {
+          "w": "who",
+          "s": 20.881,
+          "e": 21.109
+        },
+        {
+          "w": "cannot",
+          "s": 21.109,
+          "e": 21.566
+        },
+        {
+          "w": "see",
+          "s": 21.566,
+          "e": 21.795
+        },
+        {
+          "w": "below.",
+          "s": 21.795,
+          "e": 22.252
+        }
+      ]
+    },
+    {
+      "text": "On deck, the swimmer got her into a rescue litter.",
+      "start": 22.472,
+      "end": 25.196,
+      "words": [
+        {
+          "w": "On",
+          "s": 22.472,
+          "e": 22.602
+        },
+        {
+          "w": "deck,",
+          "s": 22.602,
+          "e": 22.926
+        },
+        {
+          "w": "the",
+          "s": 22.926,
+          "e": 23.12
+        },
+        {
+          "w": "swimmer",
+          "s": 23.12,
+          "e": 23.574
+        },
+        {
+          "w": "got",
+          "s": 23.574,
+          "e": 23.769
+        },
+        {
+          "w": "her",
+          "s": 23.769,
+          "e": 23.963
+        },
+        {
+          "w": "into",
+          "s": 23.963,
+          "e": 24.223
+        },
+        {
+          "w": "a",
+          "s": 24.223,
+          "e": 24.353
+        },
+        {
+          "w": "rescue",
+          "s": 24.353,
+          "e": 24.742
+        },
+        {
+          "w": "litter.",
+          "s": 24.742,
+          "e": 25.196
+        }
+      ]
+    },
+    {
+      "text": "Then the litter came up the cable, over the ship's deck.",
+      "start": 25.416,
+      "end": 28.55,
+      "words": [
+        {
+          "w": "Then",
+          "s": 25.416,
+          "e": 25.688
+        },
+        {
+          "w": "the",
+          "s": 25.688,
+          "e": 25.893
+        },
+        {
+          "w": "litter",
+          "s": 25.893,
+          "e": 26.301
+        },
+        {
+          "w": "came",
+          "s": 26.301,
+          "e": 26.574
+        },
+        {
+          "w": "up",
+          "s": 26.574,
+          "e": 26.71
+        },
+        {
+          "w": "the",
+          "s": 26.71,
+          "e": 26.914
+        },
+        {
+          "w": "cable,",
+          "s": 26.914,
+          "e": 27.323
+        },
+        {
+          "w": "over",
+          "s": 27.323,
+          "e": 27.596
+        },
+        {
+          "w": "the",
+          "s": 27.596,
+          "e": 27.8
+        },
+        {
+          "w": "ship's",
+          "s": 27.8,
+          "e": 28.209
+        },
+        {
+          "w": "deck.",
+          "s": 28.209,
+          "e": 28.55
+        }
+      ]
+    },
+    {
+      "text": "And the Jayhawk crew hoisted her up off the deck of the Queen Mary 2.",
+      "start": 28.77,
+      "end": 32.721,
+      "words": [
+        {
+          "w": "And",
+          "s": 28.77,
+          "e": 28.985
+        },
+        {
+          "w": "the",
+          "s": 28.985,
+          "e": 29.201
+        },
+        {
+          "w": "Jayhawk",
+          "s": 29.201,
+          "e": 29.704
+        },
+        {
+          "w": "crew",
+          "s": 29.704,
+          "e": 29.991
+        },
+        {
+          "w": "hoisted",
+          "s": 29.991,
+          "e": 30.494
+        },
+        {
+          "w": "her",
+          "s": 30.494,
+          "e": 30.709
+        },
+        {
+          "w": "up",
+          "s": 30.709,
+          "e": 30.853
+        },
+        {
+          "w": "off",
+          "s": 30.853,
+          "e": 31.069
+        },
+        {
+          "w": "the",
+          "s": 31.069,
+          "e": 31.284
+        },
+        {
+          "w": "deck",
+          "s": 31.284,
+          "e": 31.571
+        },
+        {
+          "w": "of",
+          "s": 31.571,
+          "e": 31.715
+        },
+        {
+          "w": "the",
+          "s": 31.715,
+          "e": 31.931
+        },
+        {
+          "w": "Queen",
+          "s": 31.931,
+          "e": 32.29
+        },
+        {
+          "w": "Mary",
+          "s": 32.29,
+          "e": 32.577
+        },
+        {
+          "w": "2.",
+          "s": 32.577,
+          "e": 32.721
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 32.93
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.012
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.4
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261128-04/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261128-04-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261128-04/ccf-20261128-04.mp4"
 }

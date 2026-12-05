@@ -1,7 +1,760 @@
 {
   "short_id": "ccf-20261128-02",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-28T12:51:27Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 330 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"ffe19fa0bd058d4fd7091cf24be3aea0\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T17:07:28Z",
+  "duration": 50.128,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This was downtown Mayfield, Kentucky, one week after a tornado went straight through it.",
+      "start": 0.05,
+      "end": 5.644,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.344
+        },
+        {
+          "w": "was",
+          "s": 0.344,
+          "e": 0.565
+        },
+        {
+          "w": "downtown",
+          "s": 0.565,
+          "e": 1.154
+        },
+        {
+          "w": "Mayfield,",
+          "s": 1.154,
+          "e": 1.817
+        },
+        {
+          "w": "Kentucky,",
+          "s": 1.817,
+          "e": 2.479
+        },
+        {
+          "w": "one",
+          "s": 2.479,
+          "e": 2.7
+        },
+        {
+          "w": "week",
+          "s": 2.7,
+          "e": 2.994
+        },
+        {
+          "w": "after",
+          "s": 2.994,
+          "e": 3.362
+        },
+        {
+          "w": "a",
+          "s": 3.362,
+          "e": 3.51
+        },
+        {
+          "w": "tornado",
+          "s": 3.51,
+          "e": 4.025
+        },
+        {
+          "w": "went",
+          "s": 4.025,
+          "e": 4.319
+        },
+        {
+          "w": "straight",
+          "s": 4.319,
+          "e": 4.908
+        },
+        {
+          "w": "through",
+          "s": 4.908,
+          "e": 5.424
+        },
+        {
+          "w": "it.",
+          "s": 5.424,
+          "e": 5.644
+        }
+      ]
+    },
+    {
+      "text": "The storm began in far northwest Tennessee and kept going across western Kentucky.",
+      "start": 5.864,
+      "end": 11.438,
+      "words": [
+        {
+          "w": "The",
+          "s": 5.864,
+          "e": 6.103
+        },
+        {
+          "w": "storm",
+          "s": 6.103,
+          "e": 6.501
+        },
+        {
+          "w": "began",
+          "s": 6.501,
+          "e": 6.899
+        },
+        {
+          "w": "in",
+          "s": 6.899,
+          "e": 7.059
+        },
+        {
+          "w": "far",
+          "s": 7.059,
+          "e": 7.298
+        },
+        {
+          "w": "northwest",
+          "s": 7.298,
+          "e": 8.014
+        },
+        {
+          "w": "Tennessee",
+          "s": 8.014,
+          "e": 8.731
+        },
+        {
+          "w": "and",
+          "s": 8.731,
+          "e": 8.97
+        },
+        {
+          "w": "kept",
+          "s": 8.97,
+          "e": 9.288
+        },
+        {
+          "w": "going",
+          "s": 9.288,
+          "e": 9.686
+        },
+        {
+          "w": "across",
+          "s": 9.686,
+          "e": 10.164
+        },
+        {
+          "w": "western",
+          "s": 10.164,
+          "e": 10.721
+        },
+        {
+          "w": "Kentucky.",
+          "s": 10.721,
+          "e": 11.438
+        }
+      ]
+    },
+    {
+      "text": "Weather Service damage surveys rated it EF4, a violent tornado.",
+      "start": 11.658,
+      "end": 16.468,
+      "words": [
+        {
+          "w": "Weather",
+          "s": 11.658,
+          "e": 12.27
+        },
+        {
+          "w": "Service",
+          "s": 12.27,
+          "e": 12.882
+        },
+        {
+          "w": "damage",
+          "s": 12.882,
+          "e": 13.407
+        },
+        {
+          "w": "surveys",
+          "s": 13.407,
+          "e": 14.019
+        },
+        {
+          "w": "rated",
+          "s": 14.019,
+          "e": 14.457
+        },
+        {
+          "w": "it",
+          "s": 14.457,
+          "e": 14.631
+        },
+        {
+          "w": "EF4,",
+          "s": 14.631,
+          "e": 14.981
+        },
+        {
+          "w": "a",
+          "s": 14.981,
+          "e": 15.156
+        },
+        {
+          "w": "violent",
+          "s": 15.156,
+          "e": 15.768
+        },
+        {
+          "w": "tornado.",
+          "s": 15.768,
+          "e": 16.468
+        }
+      ]
+    },
+    {
+      "text": "Its path ran one hundred sixty-five point seven miles, among the longest in U.S. history.",
+      "start": 16.688,
+      "end": 23.146,
+      "words": [
+        {
+          "w": "Its",
+          "s": 16.688,
+          "e": 16.946
+        },
+        {
+          "w": "path",
+          "s": 16.946,
+          "e": 17.291
+        },
+        {
+          "w": "ran",
+          "s": 17.291,
+          "e": 17.549
+        },
+        {
+          "w": "one",
+          "s": 17.549,
+          "e": 17.807
+        },
+        {
+          "w": "hundred",
+          "s": 17.807,
+          "e": 18.41
+        },
+        {
+          "w": "sixty-five",
+          "s": 18.41,
+          "e": 19.271
+        },
+        {
+          "w": "point",
+          "s": 19.271,
+          "e": 19.702
+        },
+        {
+          "w": "seven",
+          "s": 19.702,
+          "e": 20.132
+        },
+        {
+          "w": "miles,",
+          "s": 20.132,
+          "e": 20.649
+        },
+        {
+          "w": "among",
+          "s": 20.649,
+          "e": 21.079
+        },
+        {
+          "w": "the",
+          "s": 21.079,
+          "e": 21.338
+        },
+        {
+          "w": "longest",
+          "s": 21.338,
+          "e": 21.94
+        },
+        {
+          "w": "in",
+          "s": 21.94,
+          "e": 22.113
+        },
+        {
+          "w": "U.S.",
+          "s": 22.113,
+          "e": 22.457
+        },
+        {
+          "w": "history.",
+          "s": 22.457,
+          "e": 23.146
+        }
+      ]
+    },
+    {
+      "text": "Surveyors rate a tornado by its damage. They match what failed, like a brick wall or a stand of trees, to the wind it takes to break it.",
+      "start": 23.366,
+      "end": 32.078,
+      "words": [
+        {
+          "w": "Surveyors",
+          "s": 23.366,
+          "e": 24.066
+        },
+        {
+          "w": "rate",
+          "s": 24.066,
+          "e": 24.377
+        },
+        {
+          "w": "a",
+          "s": 24.377,
+          "e": 24.533
+        },
+        {
+          "w": "tornado",
+          "s": 24.533,
+          "e": 25.077
+        },
+        {
+          "w": "by",
+          "s": 25.077,
+          "e": 25.233
+        },
+        {
+          "w": "its",
+          "s": 25.233,
+          "e": 25.466
+        },
+        {
+          "w": "damage.",
+          "s": 25.466,
+          "e": 26.01
+        },
+        {
+          "w": "They",
+          "s": 26.01,
+          "e": 26.322
+        },
+        {
+          "w": "match",
+          "s": 26.322,
+          "e": 26.711
+        },
+        {
+          "w": "what",
+          "s": 26.711,
+          "e": 27.022
+        },
+        {
+          "w": "failed,",
+          "s": 27.022,
+          "e": 27.566
+        },
+        {
+          "w": "like",
+          "s": 27.566,
+          "e": 27.877
+        },
+        {
+          "w": "a",
+          "s": 27.877,
+          "e": 28.033
+        },
+        {
+          "w": "brick",
+          "s": 28.033,
+          "e": 28.422
+        },
+        {
+          "w": "wall",
+          "s": 28.422,
+          "e": 28.733
+        },
+        {
+          "w": "or",
+          "s": 28.733,
+          "e": 28.889
+        },
+        {
+          "w": "a",
+          "s": 28.889,
+          "e": 29.044
+        },
+        {
+          "w": "stand",
+          "s": 29.044,
+          "e": 29.433
+        },
+        {
+          "w": "of",
+          "s": 29.433,
+          "e": 29.589
+        },
+        {
+          "w": "trees,",
+          "s": 29.589,
+          "e": 30.055
+        },
+        {
+          "w": "to",
+          "s": 30.055,
+          "e": 30.211
+        },
+        {
+          "w": "the",
+          "s": 30.211,
+          "e": 30.444
+        },
+        {
+          "w": "wind",
+          "s": 30.444,
+          "e": 30.755
+        },
+        {
+          "w": "it",
+          "s": 30.755,
+          "e": 30.911
+        },
+        {
+          "w": "takes",
+          "s": 30.911,
+          "e": 31.3
+        },
+        {
+          "w": "to",
+          "s": 31.3,
+          "e": 31.455
+        },
+        {
+          "w": "break",
+          "s": 31.455,
+          "e": 31.844
+        },
+        {
+          "w": "it.",
+          "s": 31.844,
+          "e": 32.078
+        }
+      ]
+    },
+    {
+      "text": "Downtown, whole brick fronts were torn open to the street.",
+      "start": 32.298,
+      "end": 35.659,
+      "words": [
+        {
+          "w": "Downtown,",
+          "s": 32.298,
+          "e": 32.915
+        },
+        {
+          "w": "whole",
+          "s": 32.915,
+          "e": 33.258
+        },
+        {
+          "w": "brick",
+          "s": 33.258,
+          "e": 33.601
+        },
+        {
+          "w": "fronts",
+          "s": 33.601,
+          "e": 34.013
+        },
+        {
+          "w": "were",
+          "s": 34.013,
+          "e": 34.287
+        },
+        {
+          "w": "torn",
+          "s": 34.287,
+          "e": 34.561
+        },
+        {
+          "w": "open",
+          "s": 34.561,
+          "e": 34.836
+        },
+        {
+          "w": "to",
+          "s": 34.836,
+          "e": 34.973
+        },
+        {
+          "w": "the",
+          "s": 34.973,
+          "e": 35.179
+        },
+        {
+          "w": "street.",
+          "s": 35.179,
+          "e": 35.659
+        }
+      ]
+    },
+    {
+      "text": "On a fence, people left flowers and a sign that read Mayfield Strong.",
+      "start": 35.879,
+      "end": 40.187,
+      "words": [
+        {
+          "w": "On",
+          "s": 35.879,
+          "e": 36.025
+        },
+        {
+          "w": "a",
+          "s": 36.025,
+          "e": 36.171
+        },
+        {
+          "w": "fence,",
+          "s": 36.171,
+          "e": 36.609
+        },
+        {
+          "w": "people",
+          "s": 36.609,
+          "e": 37.047
+        },
+        {
+          "w": "left",
+          "s": 37.047,
+          "e": 37.339
+        },
+        {
+          "w": "flowers",
+          "s": 37.339,
+          "e": 37.851
+        },
+        {
+          "w": "and",
+          "s": 37.851,
+          "e": 38.07
+        },
+        {
+          "w": "a",
+          "s": 38.07,
+          "e": 38.216
+        },
+        {
+          "w": "sign",
+          "s": 38.216,
+          "e": 38.508
+        },
+        {
+          "w": "that",
+          "s": 38.508,
+          "e": 38.8
+        },
+        {
+          "w": "read",
+          "s": 38.8,
+          "e": 39.092
+        },
+        {
+          "w": "Mayfield",
+          "s": 39.092,
+          "e": 39.676
+        },
+        {
+          "w": "Strong.",
+          "s": 39.676,
+          "e": 40.187
+        }
+      ]
+    },
+    {
+      "text": "In the neighborhoods, trees were stripped bare and houses were split apart.",
+      "start": 40.407,
+      "end": 44.33,
+      "words": [
+        {
+          "w": "In",
+          "s": 40.407,
+          "e": 40.53
+        },
+        {
+          "w": "the",
+          "s": 40.53,
+          "e": 40.714
+        },
+        {
+          "w": "neighborhoods,",
+          "s": 40.714,
+          "e": 41.572
+        },
+        {
+          "w": "trees",
+          "s": 41.572,
+          "e": 41.878
+        },
+        {
+          "w": "were",
+          "s": 41.878,
+          "e": 42.124
+        },
+        {
+          "w": "stripped",
+          "s": 42.124,
+          "e": 42.614
+        },
+        {
+          "w": "bare",
+          "s": 42.614,
+          "e": 42.859
+        },
+        {
+          "w": "and",
+          "s": 42.859,
+          "e": 43.043
+        },
+        {
+          "w": "houses",
+          "s": 43.043,
+          "e": 43.411
+        },
+        {
+          "w": "were",
+          "s": 43.411,
+          "e": 43.656
+        },
+        {
+          "w": "split",
+          "s": 43.656,
+          "e": 43.962
+        },
+        {
+          "w": "apart.",
+          "s": 43.962,
+          "e": 44.33
+        }
+      ]
+    },
+    {
+      "text": "One week later, excavators were clearing what the tornado left behind in Mayfield.",
+      "start": 44.55,
+      "end": 49.928,
+      "words": [
+        {
+          "w": "One",
+          "s": 44.55,
+          "e": 44.781
+        },
+        {
+          "w": "week",
+          "s": 44.781,
+          "e": 45.088
+        },
+        {
+          "w": "later,",
+          "s": 45.088,
+          "e": 45.549
+        },
+        {
+          "w": "excavators",
+          "s": 45.549,
+          "e": 46.317
+        },
+        {
+          "w": "were",
+          "s": 46.317,
+          "e": 46.624
+        },
+        {
+          "w": "clearing",
+          "s": 46.624,
+          "e": 47.239
+        },
+        {
+          "w": "what",
+          "s": 47.239,
+          "e": 47.546
+        },
+        {
+          "w": "the",
+          "s": 47.546,
+          "e": 47.777
+        },
+        {
+          "w": "tornado",
+          "s": 47.777,
+          "e": 48.314
+        },
+        {
+          "w": "left",
+          "s": 48.314,
+          "e": 48.622
+        },
+        {
+          "w": "behind",
+          "s": 48.622,
+          "e": 49.083
+        },
+        {
+          "w": "in",
+          "s": 49.083,
+          "e": 49.236
+        },
+        {
+          "w": "Mayfield.",
+          "s": 49.236,
+          "e": 49.928
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 50.13
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.005
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.7
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261128-02/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261128-02-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261128-02/ccf-20261128-02.mp4"
 }

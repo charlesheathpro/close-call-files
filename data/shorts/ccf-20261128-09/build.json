@@ -1,7 +1,534 @@
 {
   "short_id": "ccf-20261128-09",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-28T17:01:52Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 213 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"0c00e1c29a3e4c4c9a73e94b33189fb4\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T16:54:07Z",
+  "duration": 30.735,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "This man had just been bitten by a shark, sixty-five miles from New Orleans.",
+      "start": 0.05,
+      "end": 4.902,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.353
+        },
+        {
+          "w": "man",
+          "s": 0.353,
+          "e": 0.581
+        },
+        {
+          "w": "had",
+          "s": 0.581,
+          "e": 0.808
+        },
+        {
+          "w": "just",
+          "s": 0.808,
+          "e": 1.111
+        },
+        {
+          "w": "been",
+          "s": 1.111,
+          "e": 1.415
+        },
+        {
+          "w": "bitten",
+          "s": 1.415,
+          "e": 1.87
+        },
+        {
+          "w": "by",
+          "s": 1.87,
+          "e": 2.021
+        },
+        {
+          "w": "a",
+          "s": 2.021,
+          "e": 2.173
+        },
+        {
+          "w": "shark,",
+          "s": 2.173,
+          "e": 2.628
+        },
+        {
+          "w": "sixty-five",
+          "s": 2.628,
+          "e": 3.386
+        },
+        {
+          "w": "miles",
+          "s": 3.386,
+          "e": 3.765
+        },
+        {
+          "w": "from",
+          "s": 3.765,
+          "e": 4.068
+        },
+        {
+          "w": "New",
+          "s": 4.068,
+          "e": 4.296
+        },
+        {
+          "w": "Orleans.",
+          "s": 4.296,
+          "e": 4.902
+        }
+      ]
+    },
+    {
+      "text": "He was fishing near Breton Island aboard the motor vessel Predator.",
+      "start": 5.122,
+      "end": 9.051,
+      "words": [
+        {
+          "w": "He",
+          "s": 5.122,
+          "e": 5.26
+        },
+        {
+          "w": "was",
+          "s": 5.26,
+          "e": 5.467
+        },
+        {
+          "w": "fishing",
+          "s": 5.467,
+          "e": 5.949
+        },
+        {
+          "w": "near",
+          "s": 5.949,
+          "e": 6.225
+        },
+        {
+          "w": "Breton",
+          "s": 6.225,
+          "e": 6.638
+        },
+        {
+          "w": "Island",
+          "s": 6.638,
+          "e": 7.052
+        },
+        {
+          "w": "aboard",
+          "s": 7.052,
+          "e": 7.466
+        },
+        {
+          "w": "the",
+          "s": 7.466,
+          "e": 7.672
+        },
+        {
+          "w": "motor",
+          "s": 7.672,
+          "e": 8.017
+        },
+        {
+          "w": "vessel",
+          "s": 8.017,
+          "e": 8.43
+        },
+        {
+          "w": "Predator.",
+          "s": 8.43,
+          "e": 9.051
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard crew from Air Station New Orleans hovered over the boat as it pushed through the chop.",
+      "start": 9.271,
+      "end": 15.236,
+      "words": [
+        {
+          "w": "A",
+          "s": 9.271,
+          "e": 9.414
+        },
+        {
+          "w": "Coast",
+          "s": 9.414,
+          "e": 9.774
+        },
+        {
+          "w": "Guard",
+          "s": 9.774,
+          "e": 10.133
+        },
+        {
+          "w": "crew",
+          "s": 10.133,
+          "e": 10.421
+        },
+        {
+          "w": "from",
+          "s": 10.421,
+          "e": 10.708
+        },
+        {
+          "w": "Air",
+          "s": 10.708,
+          "e": 10.924
+        },
+        {
+          "w": "Station",
+          "s": 10.924,
+          "e": 11.427
+        },
+        {
+          "w": "New",
+          "s": 11.427,
+          "e": 11.642
+        },
+        {
+          "w": "Orleans",
+          "s": 11.642,
+          "e": 12.145
+        },
+        {
+          "w": "hovered",
+          "s": 12.145,
+          "e": 12.649
+        },
+        {
+          "w": "over",
+          "s": 12.649,
+          "e": 12.936
+        },
+        {
+          "w": "the",
+          "s": 12.936,
+          "e": 13.152
+        },
+        {
+          "w": "boat",
+          "s": 13.152,
+          "e": 13.439
+        },
+        {
+          "w": "as",
+          "s": 13.439,
+          "e": 13.583
+        },
+        {
+          "w": "it",
+          "s": 13.583,
+          "e": 13.727
+        },
+        {
+          "w": "pushed",
+          "s": 13.727,
+          "e": 14.158
+        },
+        {
+          "w": "through",
+          "s": 14.158,
+          "e": 14.661
+        },
+        {
+          "w": "the",
+          "s": 14.661,
+          "e": 14.876
+        },
+        {
+          "w": "chop.",
+          "s": 14.876,
+          "e": 15.236
+        }
+      ]
+    },
+    {
+      "text": "The flight mechanic calls every move to the pilot over the intercom. Forward, right, hold.",
+      "start": 15.456,
+      "end": 21.437,
+      "words": [
+        {
+          "w": "The",
+          "s": 15.456,
+          "e": 15.692
+        },
+        {
+          "w": "flight",
+          "s": 15.692,
+          "e": 16.164
+        },
+        {
+          "w": "mechanic",
+          "s": 16.164,
+          "e": 16.794
+        },
+        {
+          "w": "calls",
+          "s": 16.794,
+          "e": 17.187
+        },
+        {
+          "w": "every",
+          "s": 17.187,
+          "e": 17.581
+        },
+        {
+          "w": "move",
+          "s": 17.581,
+          "e": 17.895
+        },
+        {
+          "w": "to",
+          "s": 17.895,
+          "e": 18.053
+        },
+        {
+          "w": "the",
+          "s": 18.053,
+          "e": 18.289
+        },
+        {
+          "w": "pilot",
+          "s": 18.289,
+          "e": 18.682
+        },
+        {
+          "w": "over",
+          "s": 18.682,
+          "e": 18.997
+        },
+        {
+          "w": "the",
+          "s": 18.997,
+          "e": 19.233
+        },
+        {
+          "w": "intercom.",
+          "s": 19.233,
+          "e": 19.942
+        },
+        {
+          "w": "Forward,",
+          "s": 19.942,
+          "e": 20.571
+        },
+        {
+          "w": "right,",
+          "s": 20.571,
+          "e": 21.044
+        },
+        {
+          "w": "hold.",
+          "s": 21.044,
+          "e": 21.437
+        }
+      ]
+    },
+    {
+      "text": "The rescue basket went down to the deck, and he was loaded in.",
+      "start": 21.657,
+      "end": 25.25,
+      "words": [
+        {
+          "w": "The",
+          "s": 21.657,
+          "e": 21.873
+        },
+        {
+          "w": "rescue",
+          "s": 21.873,
+          "e": 22.304
+        },
+        {
+          "w": "basket",
+          "s": 22.304,
+          "e": 22.735
+        },
+        {
+          "w": "went",
+          "s": 22.735,
+          "e": 23.022
+        },
+        {
+          "w": "down",
+          "s": 23.022,
+          "e": 23.31
+        },
+        {
+          "w": "to",
+          "s": 23.31,
+          "e": 23.453
+        },
+        {
+          "w": "the",
+          "s": 23.453,
+          "e": 23.669
+        },
+        {
+          "w": "deck,",
+          "s": 23.669,
+          "e": 24.028
+        },
+        {
+          "w": "and",
+          "s": 24.028,
+          "e": 24.244
+        },
+        {
+          "w": "he",
+          "s": 24.244,
+          "e": 24.387
+        },
+        {
+          "w": "was",
+          "s": 24.387,
+          "e": 24.603
+        },
+        {
+          "w": "loaded",
+          "s": 24.603,
+          "e": 25.034
+        },
+        {
+          "w": "in.",
+          "s": 25.034,
+          "e": 25.25
+        }
+      ]
+    },
+    {
+      "text": "And the Air Station New Orleans crew hoisted him off the Predator and medevaced him.",
+      "start": 25.47,
+      "end": 30.535,
+      "words": [
+        {
+          "w": "And",
+          "s": 25.47,
+          "e": 25.687
+        },
+        {
+          "w": "the",
+          "s": 25.687,
+          "e": 25.904
+        },
+        {
+          "w": "Air",
+          "s": 25.904,
+          "e": 26.121
+        },
+        {
+          "w": "Station",
+          "s": 26.121,
+          "e": 26.627
+        },
+        {
+          "w": "New",
+          "s": 26.627,
+          "e": 26.845
+        },
+        {
+          "w": "Orleans",
+          "s": 26.845,
+          "e": 27.351
+        },
+        {
+          "w": "crew",
+          "s": 27.351,
+          "e": 27.641
+        },
+        {
+          "w": "hoisted",
+          "s": 27.641,
+          "e": 28.147
+        },
+        {
+          "w": "him",
+          "s": 28.147,
+          "e": 28.364
+        },
+        {
+          "w": "off",
+          "s": 28.364,
+          "e": 28.581
+        },
+        {
+          "w": "the",
+          "s": 28.581,
+          "e": 28.798
+        },
+        {
+          "w": "Predator",
+          "s": 28.798,
+          "e": 29.377
+        },
+        {
+          "w": "and",
+          "s": 29.377,
+          "e": 29.594
+        },
+        {
+          "w": "medevaced",
+          "s": 29.594,
+          "e": 30.246
+        },
+        {
+          "w": "him.",
+          "s": 30.246,
+          "e": 30.535
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 30.73
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.002
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261128-09/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261128-09-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261128-09/ccf-20261128-09.mp4"
 }

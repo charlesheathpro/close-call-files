@@ -1,7 +1,601 @@
 {
   "short_id": "ccf-20261128-08",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-28T17:01:52Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 240 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"38b4f0d8870a81e97258191632e9da2d\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T16:55:54Z",
+  "duration": 33.996,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "This rescue swimmer was lowered toward a cruise ship, a hundred and ten miles out off Alaska.",
+      "start": 0.05,
+      "end": 5.703,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.336
+        },
+        {
+          "w": "rescue",
+          "s": 0.336,
+          "e": 0.766
+        },
+        {
+          "w": "swimmer",
+          "s": 0.766,
+          "e": 1.267
+        },
+        {
+          "w": "was",
+          "s": 1.267,
+          "e": 1.481
+        },
+        {
+          "w": "lowered",
+          "s": 1.481,
+          "e": 1.982
+        },
+        {
+          "w": "toward",
+          "s": 1.982,
+          "e": 2.411
+        },
+        {
+          "w": "a",
+          "s": 2.411,
+          "e": 2.555
+        },
+        {
+          "w": "cruise",
+          "s": 2.555,
+          "e": 2.984
+        },
+        {
+          "w": "ship,",
+          "s": 2.984,
+          "e": 3.342
+        },
+        {
+          "w": "a",
+          "s": 3.342,
+          "e": 3.485
+        },
+        {
+          "w": "hundred",
+          "s": 3.485,
+          "e": 3.986
+        },
+        {
+          "w": "and",
+          "s": 3.986,
+          "e": 4.2
+        },
+        {
+          "w": "ten",
+          "s": 4.2,
+          "e": 4.415
+        },
+        {
+          "w": "miles",
+          "s": 4.415,
+          "e": 4.773
+        },
+        {
+          "w": "out",
+          "s": 4.773,
+          "e": 4.988
+        },
+        {
+          "w": "off",
+          "s": 4.988,
+          "e": 5.202
+        },
+        {
+          "w": "Alaska.",
+          "s": 5.202,
+          "e": 5.703
+        }
+      ]
+    },
+    {
+      "text": "A crewman aboard the Ryndam was weak and losing consciousness.",
+      "start": 5.923,
+      "end": 9.761,
+      "words": [
+        {
+          "w": "A",
+          "s": 5.923,
+          "e": 6.065
+        },
+        {
+          "w": "crewman",
+          "s": 6.065,
+          "e": 6.563
+        },
+        {
+          "w": "aboard",
+          "s": 6.563,
+          "e": 6.989
+        },
+        {
+          "w": "the",
+          "s": 6.989,
+          "e": 7.203
+        },
+        {
+          "w": "Ryndam",
+          "s": 7.203,
+          "e": 7.629
+        },
+        {
+          "w": "was",
+          "s": 7.629,
+          "e": 7.842
+        },
+        {
+          "w": "weak",
+          "s": 7.842,
+          "e": 8.127
+        },
+        {
+          "w": "and",
+          "s": 8.127,
+          "e": 8.34
+        },
+        {
+          "w": "losing",
+          "s": 8.34,
+          "e": 8.766
+        },
+        {
+          "w": "consciousness.",
+          "s": 8.766,
+          "e": 9.761
+        }
+      ]
+    },
+    {
+      "text": "The ship called the Coast Guard by satellite phone just before seven in the evening.",
+      "start": 9.981,
+      "end": 15.07,
+      "words": [
+        {
+          "w": "The",
+          "s": 9.981,
+          "e": 10.2
+        },
+        {
+          "w": "ship",
+          "s": 10.2,
+          "e": 10.49
+        },
+        {
+          "w": "called",
+          "s": 10.49,
+          "e": 10.926
+        },
+        {
+          "w": "the",
+          "s": 10.926,
+          "e": 11.145
+        },
+        {
+          "w": "Coast",
+          "s": 11.145,
+          "e": 11.508
+        },
+        {
+          "w": "Guard",
+          "s": 11.508,
+          "e": 11.871
+        },
+        {
+          "w": "by",
+          "s": 11.871,
+          "e": 12.017
+        },
+        {
+          "w": "satellite",
+          "s": 12.017,
+          "e": 12.671
+        },
+        {
+          "w": "phone",
+          "s": 12.671,
+          "e": 13.035
+        },
+        {
+          "w": "just",
+          "s": 13.035,
+          "e": 13.325
+        },
+        {
+          "w": "before",
+          "s": 13.325,
+          "e": 13.761
+        },
+        {
+          "w": "seven",
+          "s": 13.761,
+          "e": 14.125
+        },
+        {
+          "w": "in",
+          "s": 14.125,
+          "e": 14.27
+        },
+        {
+          "w": "the",
+          "s": 14.27,
+          "e": 14.488
+        },
+        {
+          "w": "evening.",
+          "s": 14.488,
+          "e": 15.07
+        }
+      ]
+    },
+    {
+      "text": "A Dolphin crew from Air Station Kodiak came to a hover over the ship's bow.",
+      "start": 15.29,
+      "end": 20.077,
+      "words": [
+        {
+          "w": "A",
+          "s": 15.29,
+          "e": 15.442
+        },
+        {
+          "w": "Dolphin",
+          "s": 15.442,
+          "e": 15.974
+        },
+        {
+          "w": "crew",
+          "s": 15.974,
+          "e": 16.278
+        },
+        {
+          "w": "from",
+          "s": 16.278,
+          "e": 16.582
+        },
+        {
+          "w": "Air",
+          "s": 16.582,
+          "e": 16.81
+        },
+        {
+          "w": "Station",
+          "s": 16.81,
+          "e": 17.342
+        },
+        {
+          "w": "Kodiak",
+          "s": 17.342,
+          "e": 17.797
+        },
+        {
+          "w": "came",
+          "s": 17.797,
+          "e": 18.101
+        },
+        {
+          "w": "to",
+          "s": 18.101,
+          "e": 18.253
+        },
+        {
+          "w": "a",
+          "s": 18.253,
+          "e": 18.405
+        },
+        {
+          "w": "hover",
+          "s": 18.405,
+          "e": 18.785
+        },
+        {
+          "w": "over",
+          "s": 18.785,
+          "e": 19.089
+        },
+        {
+          "w": "the",
+          "s": 19.089,
+          "e": 19.317
+        },
+        {
+          "w": "ship's",
+          "s": 19.317,
+          "e": 19.773
+        },
+        {
+          "w": "bow.",
+          "s": 19.773,
+          "e": 20.077
+        }
+      ]
+    },
+    {
+      "text": "A litter keeps a patient flat and strapped in, for someone who cannot sit up in a basket.",
+      "start": 20.297,
+      "end": 25.434,
+      "words": [
+        {
+          "w": "A",
+          "s": 20.297,
+          "e": 20.434
+        },
+        {
+          "w": "litter",
+          "s": 20.434,
+          "e": 20.845
+        },
+        {
+          "w": "keeps",
+          "s": 20.845,
+          "e": 21.187
+        },
+        {
+          "w": "a",
+          "s": 21.187,
+          "e": 21.324
+        },
+        {
+          "w": "patient",
+          "s": 21.324,
+          "e": 21.804
+        },
+        {
+          "w": "flat",
+          "s": 21.804,
+          "e": 22.078
+        },
+        {
+          "w": "and",
+          "s": 22.078,
+          "e": 22.283
+        },
+        {
+          "w": "strapped",
+          "s": 22.283,
+          "e": 22.831
+        },
+        {
+          "w": "in,",
+          "s": 22.831,
+          "e": 23.037
+        },
+        {
+          "w": "for",
+          "s": 23.037,
+          "e": 23.242
+        },
+        {
+          "w": "someone",
+          "s": 23.242,
+          "e": 23.721
+        },
+        {
+          "w": "who",
+          "s": 23.721,
+          "e": 23.927
+        },
+        {
+          "w": "cannot",
+          "s": 23.927,
+          "e": 24.338
+        },
+        {
+          "w": "sit",
+          "s": 24.338,
+          "e": 24.543
+        },
+        {
+          "w": "up",
+          "s": 24.543,
+          "e": 24.68
+        },
+        {
+          "w": "in",
+          "s": 24.68,
+          "e": 24.817
+        },
+        {
+          "w": "a",
+          "s": 24.817,
+          "e": 24.954
+        },
+        {
+          "w": "basket.",
+          "s": 24.954,
+          "e": 25.434
+        }
+      ]
+    },
+    {
+      "text": "Then the litter rose toward the door, while the ship kept moving below.",
+      "start": 25.654,
+      "end": 29.707,
+      "words": [
+        {
+          "w": "Then",
+          "s": 25.654,
+          "e": 25.928
+        },
+        {
+          "w": "the",
+          "s": 25.928,
+          "e": 26.134
+        },
+        {
+          "w": "litter",
+          "s": 26.134,
+          "e": 26.547
+        },
+        {
+          "w": "rose",
+          "s": 26.547,
+          "e": 26.821
+        },
+        {
+          "w": "toward",
+          "s": 26.821,
+          "e": 27.234
+        },
+        {
+          "w": "the",
+          "s": 27.234,
+          "e": 27.44
+        },
+        {
+          "w": "door,",
+          "s": 27.44,
+          "e": 27.783
+        },
+        {
+          "w": "while",
+          "s": 27.783,
+          "e": 28.127
+        },
+        {
+          "w": "the",
+          "s": 28.127,
+          "e": 28.333
+        },
+        {
+          "w": "ship",
+          "s": 28.333,
+          "e": 28.608
+        },
+        {
+          "w": "kept",
+          "s": 28.608,
+          "e": 28.883
+        },
+        {
+          "w": "moving",
+          "s": 28.883,
+          "e": 29.295
+        },
+        {
+          "w": "below.",
+          "s": 29.295,
+          "e": 29.707
+        }
+      ]
+    },
+    {
+      "text": "And the Dolphin crew safely medevaced the crewman off the Ryndam.",
+      "start": 29.927,
+      "end": 33.796,
+      "words": [
+        {
+          "w": "And",
+          "s": 29.927,
+          "e": 30.138
+        },
+        {
+          "w": "the",
+          "s": 30.138,
+          "e": 30.349
+        },
+        {
+          "w": "Dolphin",
+          "s": 30.349,
+          "e": 30.842
+        },
+        {
+          "w": "crew",
+          "s": 30.842,
+          "e": 31.123
+        },
+        {
+          "w": "safely",
+          "s": 31.123,
+          "e": 31.545
+        },
+        {
+          "w": "medevaced",
+          "s": 31.545,
+          "e": 32.178
+        },
+        {
+          "w": "the",
+          "s": 32.178,
+          "e": 32.389
+        },
+        {
+          "w": "crewman",
+          "s": 32.389,
+          "e": 32.882
+        },
+        {
+          "w": "off",
+          "s": 32.882,
+          "e": 33.093
+        },
+        {
+          "w": "the",
+          "s": 33.093,
+          "e": 33.304
+        },
+        {
+          "w": "Ryndam.",
+          "s": 33.304,
+          "e": 33.796
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 34.0
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.004
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.5
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261128-08/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261128-08-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261128-08/ccf-20261128-08.mp4"
 }

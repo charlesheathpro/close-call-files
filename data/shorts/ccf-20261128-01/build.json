@@ -1,7 +1,725 @@
 {
   "short_id": "ccf-20261128-01",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-28T08:52:05Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 309 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"ddc977e8749c5d385b32377947ce4a80\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T17:09:35Z",
+  "duration": 50.164,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Two B-52 bombers roared off a soaked Alaska runway, straight into the clouds.",
+      "start": 0.05,
+      "end": 5.406,
+      "words": [
+        {
+          "w": "Two",
+          "s": 0.05,
+          "e": 0.293
+        },
+        {
+          "w": "B-52",
+          "s": 0.293,
+          "e": 0.618
+        },
+        {
+          "w": "bombers",
+          "s": 0.618,
+          "e": 1.186
+        },
+        {
+          "w": "roared",
+          "s": 1.186,
+          "e": 1.673
+        },
+        {
+          "w": "off",
+          "s": 1.673,
+          "e": 1.917
+        },
+        {
+          "w": "a",
+          "s": 1.917,
+          "e": 2.079
+        },
+        {
+          "w": "soaked",
+          "s": 2.079,
+          "e": 2.566
+        },
+        {
+          "w": "Alaska",
+          "s": 2.566,
+          "e": 3.053
+        },
+        {
+          "w": "runway,",
+          "s": 3.053,
+          "e": 3.621
+        },
+        {
+          "w": "straight",
+          "s": 3.621,
+          "e": 4.27
+        },
+        {
+          "w": "into",
+          "s": 4.27,
+          "e": 4.595
+        },
+        {
+          "w": "the",
+          "s": 4.595,
+          "e": 4.838
+        },
+        {
+          "w": "clouds.",
+          "s": 4.838,
+          "e": 5.406
+        }
+      ]
+    },
+    {
+      "text": "They came from Minot Air Force Base in North Dakota, with the sixty-ninth Bomb Squadron.",
+      "start": 5.626,
+      "end": 11.015,
+      "words": [
+        {
+          "w": "They",
+          "s": 5.626,
+          "e": 5.918
+        },
+        {
+          "w": "came",
+          "s": 5.918,
+          "e": 6.209
+        },
+        {
+          "w": "from",
+          "s": 6.209,
+          "e": 6.5
+        },
+        {
+          "w": "Minot",
+          "s": 6.5,
+          "e": 6.864
+        },
+        {
+          "w": "Air",
+          "s": 6.864,
+          "e": 7.083
+        },
+        {
+          "w": "Force",
+          "s": 7.083,
+          "e": 7.447
+        },
+        {
+          "w": "Base",
+          "s": 7.447,
+          "e": 7.738
+        },
+        {
+          "w": "in",
+          "s": 7.738,
+          "e": 7.884
+        },
+        {
+          "w": "North",
+          "s": 7.884,
+          "e": 8.248
+        },
+        {
+          "w": "Dakota,",
+          "s": 8.248,
+          "e": 8.757
+        },
+        {
+          "w": "with",
+          "s": 8.757,
+          "e": 9.049
+        },
+        {
+          "w": "the",
+          "s": 9.049,
+          "e": 9.267
+        },
+        {
+          "w": "sixty-ninth",
+          "s": 9.267,
+          "e": 10.068
+        },
+        {
+          "w": "Bomb",
+          "s": 10.068,
+          "e": 10.359
+        },
+        {
+          "w": "Squadron.",
+          "s": 10.359,
+          "e": 11.015
+        }
+      ]
+    },
+    {
+      "text": "On July sixteenth, 2023, they rolled out at Joint Base Elmendorf-Richardson for a bomber exercise.",
+      "start": 11.235,
+      "end": 19.477,
+      "words": [
+        {
+          "w": "On",
+          "s": 11.235,
+          "e": 11.428
+        },
+        {
+          "w": "July",
+          "s": 11.428,
+          "e": 11.816
+        },
+        {
+          "w": "sixteenth,",
+          "s": 11.816,
+          "e": 12.786
+        },
+        {
+          "w": "2023,",
+          "s": 12.786,
+          "e": 13.271
+        },
+        {
+          "w": "they",
+          "s": 13.271,
+          "e": 13.659
+        },
+        {
+          "w": "rolled",
+          "s": 13.659,
+          "e": 14.24
+        },
+        {
+          "w": "out",
+          "s": 14.24,
+          "e": 14.531
+        },
+        {
+          "w": "at",
+          "s": 14.531,
+          "e": 14.725
+        },
+        {
+          "w": "Joint",
+          "s": 14.725,
+          "e": 15.21
+        },
+        {
+          "w": "Base",
+          "s": 15.21,
+          "e": 15.598
+        },
+        {
+          "w": "Elmendorf-Richardson",
+          "s": 15.598,
+          "e": 17.537
+        },
+        {
+          "w": "for",
+          "s": 17.537,
+          "e": 17.828
+        },
+        {
+          "w": "a",
+          "s": 17.828,
+          "e": 18.022
+        },
+        {
+          "w": "bomber",
+          "s": 18.022,
+          "e": 18.604
+        },
+        {
+          "w": "exercise.",
+          "s": 18.604,
+          "e": 19.477
+        }
+      ]
+    },
+    {
+      "text": "The runway was wet, and the takeoff roll threw spray across the field.",
+      "start": 19.697,
+      "end": 23.924,
+      "words": [
+        {
+          "w": "The",
+          "s": 19.697,
+          "e": 19.915
+        },
+        {
+          "w": "runway",
+          "s": 19.915,
+          "e": 20.353
+        },
+        {
+          "w": "was",
+          "s": 20.353,
+          "e": 20.571
+        },
+        {
+          "w": "wet,",
+          "s": 20.571,
+          "e": 20.863
+        },
+        {
+          "w": "and",
+          "s": 20.863,
+          "e": 21.082
+        },
+        {
+          "w": "the",
+          "s": 21.082,
+          "e": 21.3
+        },
+        {
+          "w": "takeoff",
+          "s": 21.3,
+          "e": 21.81
+        },
+        {
+          "w": "roll",
+          "s": 21.81,
+          "e": 22.102
+        },
+        {
+          "w": "threw",
+          "s": 22.102,
+          "e": 22.467
+        },
+        {
+          "w": "spray",
+          "s": 22.467,
+          "e": 22.831
+        },
+        {
+          "w": "across",
+          "s": 22.831,
+          "e": 23.268
+        },
+        {
+          "w": "the",
+          "s": 23.268,
+          "e": 23.487
+        },
+        {
+          "w": "field.",
+          "s": 23.487,
+          "e": 23.924
+        }
+      ]
+    },
+    {
+      "text": "Each B-52 has eight jet engines, and at full power they pour out dark smoke.",
+      "start": 24.144,
+      "end": 29.704,
+      "words": [
+        {
+          "w": "Each",
+          "s": 24.144,
+          "e": 24.503
+        },
+        {
+          "w": "B-52",
+          "s": 24.503,
+          "e": 24.862
+        },
+        {
+          "w": "has",
+          "s": 24.862,
+          "e": 25.131
+        },
+        {
+          "w": "eight",
+          "s": 25.131,
+          "e": 25.579
+        },
+        {
+          "w": "jet",
+          "s": 25.579,
+          "e": 25.848
+        },
+        {
+          "w": "engines,",
+          "s": 25.848,
+          "e": 26.566
+        },
+        {
+          "w": "and",
+          "s": 26.566,
+          "e": 26.835
+        },
+        {
+          "w": "at",
+          "s": 26.835,
+          "e": 27.014
+        },
+        {
+          "w": "full",
+          "s": 27.014,
+          "e": 27.373
+        },
+        {
+          "w": "power",
+          "s": 27.373,
+          "e": 27.821
+        },
+        {
+          "w": "they",
+          "s": 27.821,
+          "e": 28.18
+        },
+        {
+          "w": "pour",
+          "s": 28.18,
+          "e": 28.538
+        },
+        {
+          "w": "out",
+          "s": 28.538,
+          "e": 28.807
+        },
+        {
+          "w": "dark",
+          "s": 28.807,
+          "e": 29.166
+        },
+        {
+          "w": "smoke.",
+          "s": 29.166,
+          "e": 29.704
+        }
+      ]
+    },
+    {
+      "text": "The bombers climbed toward the mountains and vanished into the low cloud.",
+      "start": 29.924,
+      "end": 34.124,
+      "words": [
+        {
+          "w": "The",
+          "s": 29.924,
+          "e": 30.127
+        },
+        {
+          "w": "bombers",
+          "s": 30.127,
+          "e": 30.601
+        },
+        {
+          "w": "climbed",
+          "s": 30.601,
+          "e": 31.076
+        },
+        {
+          "w": "toward",
+          "s": 31.076,
+          "e": 31.482
+        },
+        {
+          "w": "the",
+          "s": 31.482,
+          "e": 31.685
+        },
+        {
+          "w": "mountains",
+          "s": 31.685,
+          "e": 32.295
+        },
+        {
+          "w": "and",
+          "s": 32.295,
+          "e": 32.498
+        },
+        {
+          "w": "vanished",
+          "s": 32.498,
+          "e": 33.04
+        },
+        {
+          "w": "into",
+          "s": 33.04,
+          "e": 33.311
+        },
+        {
+          "w": "the",
+          "s": 33.311,
+          "e": 33.514
+        },
+        {
+          "w": "low",
+          "s": 33.514,
+          "e": 33.717
+        },
+        {
+          "w": "cloud.",
+          "s": 33.717,
+          "e": 34.124
+        }
+      ]
+    },
+    {
+      "text": "The next day they came back down through the same gray sky.",
+      "start": 34.344,
+      "end": 37.563,
+      "words": [
+        {
+          "w": "The",
+          "s": 34.344,
+          "e": 34.545
+        },
+        {
+          "w": "next",
+          "s": 34.545,
+          "e": 34.813
+        },
+        {
+          "w": "day",
+          "s": 34.813,
+          "e": 35.014
+        },
+        {
+          "w": "they",
+          "s": 35.014,
+          "e": 35.283
+        },
+        {
+          "w": "came",
+          "s": 35.283,
+          "e": 35.551
+        },
+        {
+          "w": "back",
+          "s": 35.551,
+          "e": 35.819
+        },
+        {
+          "w": "down",
+          "s": 35.819,
+          "e": 36.087
+        },
+        {
+          "w": "through",
+          "s": 36.087,
+          "e": 36.557
+        },
+        {
+          "w": "the",
+          "s": 36.557,
+          "e": 36.758
+        },
+        {
+          "w": "same",
+          "s": 36.758,
+          "e": 37.026
+        },
+        {
+          "w": "gray",
+          "s": 37.026,
+          "e": 37.295
+        },
+        {
+          "w": "sky.",
+          "s": 37.295,
+          "e": 37.563
+        }
+      ]
+    },
+    {
+      "text": "A landing B-52 opens a drag chute behind its tail to help slow its huge weight.",
+      "start": 37.783,
+      "end": 43.74,
+      "words": [
+        {
+          "w": "A",
+          "s": 37.783,
+          "e": 37.963
+        },
+        {
+          "w": "landing",
+          "s": 37.963,
+          "e": 38.595
+        },
+        {
+          "w": "B-52",
+          "s": 38.595,
+          "e": 38.956
+        },
+        {
+          "w": "opens",
+          "s": 38.956,
+          "e": 39.408
+        },
+        {
+          "w": "a",
+          "s": 39.408,
+          "e": 39.588
+        },
+        {
+          "w": "drag",
+          "s": 39.588,
+          "e": 39.949
+        },
+        {
+          "w": "chute",
+          "s": 39.949,
+          "e": 40.401
+        },
+        {
+          "w": "behind",
+          "s": 40.401,
+          "e": 40.942
+        },
+        {
+          "w": "its",
+          "s": 40.942,
+          "e": 41.213
+        },
+        {
+          "w": "tail",
+          "s": 41.213,
+          "e": 41.574
+        },
+        {
+          "w": "to",
+          "s": 41.574,
+          "e": 41.754
+        },
+        {
+          "w": "help",
+          "s": 41.754,
+          "e": 42.116
+        },
+        {
+          "w": "slow",
+          "s": 42.116,
+          "e": 42.477
+        },
+        {
+          "w": "its",
+          "s": 42.477,
+          "e": 42.747
+        },
+        {
+          "w": "huge",
+          "s": 42.747,
+          "e": 43.108
+        },
+        {
+          "w": "weight.",
+          "s": 43.108,
+          "e": 43.74
+        }
+      ]
+    },
+    {
+      "text": "Both B-52s returned to Joint Base Elmendorf-Richardson on July seventeenth.",
+      "start": 43.96,
+      "end": 49.964,
+      "words": [
+        {
+          "w": "Both",
+          "s": 43.96,
+          "e": 44.324
+        },
+        {
+          "w": "B-52s",
+          "s": 44.324,
+          "e": 44.779
+        },
+        {
+          "w": "returned",
+          "s": 44.779,
+          "e": 45.507
+        },
+        {
+          "w": "to",
+          "s": 45.507,
+          "e": 45.689
+        },
+        {
+          "w": "Joint",
+          "s": 45.689,
+          "e": 46.144
+        },
+        {
+          "w": "Base",
+          "s": 46.144,
+          "e": 46.507
+        },
+        {
+          "w": "Elmendorf-Richardson",
+          "s": 46.507,
+          "e": 48.327
+        },
+        {
+          "w": "on",
+          "s": 48.327,
+          "e": 48.509
+        },
+        {
+          "w": "July",
+          "s": 48.509,
+          "e": 48.873
+        },
+        {
+          "w": "seventeenth.",
+          "s": 48.873,
+          "e": 49.964
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 50.17
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.002
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261128-01/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261128-01-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261128-01/ccf-20261128-01.mp4"
 }

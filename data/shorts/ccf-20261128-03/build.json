@@ -1,7 +1,569 @@
 {
   "short_id": "ccf-20261128-03",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-28T16:54:35Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 229 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"680bf10ea09ebaebbe247bd497bd1132\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T17:04:42Z",
+  "duration": 33.193,
+  "source_resolution": "640x480",
+  "timeline": [
+    {
+      "text": "This boat was churning through white water, eighty miles off San Diego.",
+      "start": 0.05,
+      "end": 4.282,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.332
+        },
+        {
+          "w": "boat",
+          "s": 0.332,
+          "e": 0.614
+        },
+        {
+          "w": "was",
+          "s": 0.614,
+          "e": 0.826
+        },
+        {
+          "w": "churning",
+          "s": 0.826,
+          "e": 1.39
+        },
+        {
+          "w": "through",
+          "s": 1.39,
+          "e": 1.884
+        },
+        {
+          "w": "white",
+          "s": 1.884,
+          "e": 2.237
+        },
+        {
+          "w": "water,",
+          "s": 2.237,
+          "e": 2.66
+        },
+        {
+          "w": "eighty",
+          "s": 2.66,
+          "e": 3.083
+        },
+        {
+          "w": "miles",
+          "s": 3.083,
+          "e": 3.436
+        },
+        {
+          "w": "off",
+          "s": 3.436,
+          "e": 3.648
+        },
+        {
+          "w": "San",
+          "s": 3.648,
+          "e": 3.859
+        },
+        {
+          "w": "Diego.",
+          "s": 3.859,
+          "e": 4.282
+        }
+      ]
+    },
+    {
+      "text": "One man aboard the sport fishing boat Eclipse was having chest pain.",
+      "start": 4.502,
+      "end": 8.858,
+      "words": [
+        {
+          "w": "One",
+          "s": 4.502,
+          "e": 4.732
+        },
+        {
+          "w": "man",
+          "s": 4.732,
+          "e": 4.961
+        },
+        {
+          "w": "aboard",
+          "s": 4.961,
+          "e": 5.419
+        },
+        {
+          "w": "the",
+          "s": 5.419,
+          "e": 5.649
+        },
+        {
+          "w": "sport",
+          "s": 5.649,
+          "e": 6.031
+        },
+        {
+          "w": "fishing",
+          "s": 6.031,
+          "e": 6.566
+        },
+        {
+          "w": "boat",
+          "s": 6.566,
+          "e": 6.871
+        },
+        {
+          "w": "Eclipse",
+          "s": 6.871,
+          "e": 7.406
+        },
+        {
+          "w": "was",
+          "s": 7.406,
+          "e": 7.636
+        },
+        {
+          "w": "having",
+          "s": 7.636,
+          "e": 8.094
+        },
+        {
+          "w": "chest",
+          "s": 8.094,
+          "e": 8.476
+        },
+        {
+          "w": "pain.",
+          "s": 8.476,
+          "e": 8.858
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard helicopter crew from Sector San Diego flew out and lowered its rescue swimmer toward the moving deck.",
+      "start": 9.078,
+      "end": 16.537,
+      "words": [
+        {
+          "w": "A",
+          "s": 9.078,
+          "e": 9.232
+        },
+        {
+          "w": "Coast",
+          "s": 9.232,
+          "e": 9.616
+        },
+        {
+          "w": "Guard",
+          "s": 9.616,
+          "e": 10.001
+        },
+        {
+          "w": "helicopter",
+          "s": 10.001,
+          "e": 10.77
+        },
+        {
+          "w": "crew",
+          "s": 10.77,
+          "e": 11.077
+        },
+        {
+          "w": "from",
+          "s": 11.077,
+          "e": 11.385
+        },
+        {
+          "w": "Sector",
+          "s": 11.385,
+          "e": 11.846
+        },
+        {
+          "w": "San",
+          "s": 11.846,
+          "e": 12.077
+        },
+        {
+          "w": "Diego",
+          "s": 12.077,
+          "e": 12.462
+        },
+        {
+          "w": "flew",
+          "s": 12.462,
+          "e": 12.769
+        },
+        {
+          "w": "out",
+          "s": 12.769,
+          "e": 13.0
+        },
+        {
+          "w": "and",
+          "s": 13.0,
+          "e": 13.23
+        },
+        {
+          "w": "lowered",
+          "s": 13.23,
+          "e": 13.769
+        },
+        {
+          "w": "its",
+          "s": 13.769,
+          "e": 13.999
+        },
+        {
+          "w": "rescue",
+          "s": 13.999,
+          "e": 14.461
+        },
+        {
+          "w": "swimmer",
+          "s": 14.461,
+          "e": 14.999
+        },
+        {
+          "w": "toward",
+          "s": 14.999,
+          "e": 15.46
+        },
+        {
+          "w": "the",
+          "s": 15.46,
+          "e": 15.691
+        },
+        {
+          "w": "moving",
+          "s": 15.691,
+          "e": 16.152
+        },
+        {
+          "w": "deck.",
+          "s": 16.152,
+          "e": 16.537
+        }
+      ]
+    },
+    {
+      "text": "The boat keeps its course into the wind, so the pilots can hold a steady hover beside it while the hoist works.",
+      "start": 16.757,
+      "end": 23.342,
+      "words": [
+        {
+          "w": "The",
+          "s": 16.757,
+          "e": 16.974
+        },
+        {
+          "w": "boat",
+          "s": 16.974,
+          "e": 17.263
+        },
+        {
+          "w": "keeps",
+          "s": 17.263,
+          "e": 17.625
+        },
+        {
+          "w": "its",
+          "s": 17.625,
+          "e": 17.842
+        },
+        {
+          "w": "course",
+          "s": 17.842,
+          "e": 18.277
+        },
+        {
+          "w": "into",
+          "s": 18.277,
+          "e": 18.566
+        },
+        {
+          "w": "the",
+          "s": 18.566,
+          "e": 18.783
+        },
+        {
+          "w": "wind,",
+          "s": 18.783,
+          "e": 19.145
+        },
+        {
+          "w": "so",
+          "s": 19.145,
+          "e": 19.29
+        },
+        {
+          "w": "the",
+          "s": 19.29,
+          "e": 19.507
+        },
+        {
+          "w": "pilots",
+          "s": 19.507,
+          "e": 19.941
+        },
+        {
+          "w": "can",
+          "s": 19.941,
+          "e": 20.158
+        },
+        {
+          "w": "hold",
+          "s": 20.158,
+          "e": 20.448
+        },
+        {
+          "w": "a",
+          "s": 20.448,
+          "e": 20.592
+        },
+        {
+          "w": "steady",
+          "s": 20.592,
+          "e": 21.027
+        },
+        {
+          "w": "hover",
+          "s": 21.027,
+          "e": 21.388
+        },
+        {
+          "w": "beside",
+          "s": 21.388,
+          "e": 21.823
+        },
+        {
+          "w": "it",
+          "s": 21.823,
+          "e": 21.967
+        },
+        {
+          "w": "while",
+          "s": 21.967,
+          "e": 22.329
+        },
+        {
+          "w": "the",
+          "s": 22.329,
+          "e": 22.546
+        },
+        {
+          "w": "hoist",
+          "s": 22.546,
+          "e": 22.908
+        },
+        {
+          "w": "works.",
+          "s": 22.908,
+          "e": 23.342
+        }
+      ]
+    },
+    {
+      "text": "Then the litter came back up, swinging over the white water.",
+      "start": 23.562,
+      "end": 26.876,
+      "words": [
+        {
+          "w": "Then",
+          "s": 23.562,
+          "e": 23.827
+        },
+        {
+          "w": "the",
+          "s": 23.827,
+          "e": 24.026
+        },
+        {
+          "w": "litter",
+          "s": 24.026,
+          "e": 24.424
+        },
+        {
+          "w": "came",
+          "s": 24.424,
+          "e": 24.689
+        },
+        {
+          "w": "back",
+          "s": 24.689,
+          "e": 24.954
+        },
+        {
+          "w": "up,",
+          "s": 24.954,
+          "e": 25.153
+        },
+        {
+          "w": "swinging",
+          "s": 25.153,
+          "e": 25.683
+        },
+        {
+          "w": "over",
+          "s": 25.683,
+          "e": 25.948
+        },
+        {
+          "w": "the",
+          "s": 25.948,
+          "e": 26.147
+        },
+        {
+          "w": "white",
+          "s": 26.147,
+          "e": 26.479
+        },
+        {
+          "w": "water.",
+          "s": 26.479,
+          "e": 26.876
+        }
+      ]
+    },
+    {
+      "text": "And the aircrew flew the man to Sector San Diego and handed him to emergency medical crews.",
+      "start": 27.096,
+      "end": 32.993,
+      "words": [
+        {
+          "w": "And",
+          "s": 27.096,
+          "e": 27.332
+        },
+        {
+          "w": "the",
+          "s": 27.332,
+          "e": 27.568
+        },
+        {
+          "w": "aircrew",
+          "s": 27.568,
+          "e": 28.118
+        },
+        {
+          "w": "flew",
+          "s": 28.118,
+          "e": 28.433
+        },
+        {
+          "w": "the",
+          "s": 28.433,
+          "e": 28.669
+        },
+        {
+          "w": "man",
+          "s": 28.669,
+          "e": 28.905
+        },
+        {
+          "w": "to",
+          "s": 28.905,
+          "e": 29.062
+        },
+        {
+          "w": "Sector",
+          "s": 29.062,
+          "e": 29.533
+        },
+        {
+          "w": "San",
+          "s": 29.533,
+          "e": 29.769
+        },
+        {
+          "w": "Diego",
+          "s": 29.769,
+          "e": 30.162
+        },
+        {
+          "w": "and",
+          "s": 30.162,
+          "e": 30.398
+        },
+        {
+          "w": "handed",
+          "s": 30.398,
+          "e": 30.87
+        },
+        {
+          "w": "him",
+          "s": 30.87,
+          "e": 31.106
+        },
+        {
+          "w": "to",
+          "s": 31.106,
+          "e": 31.263
+        },
+        {
+          "w": "emergency",
+          "s": 31.263,
+          "e": 31.971
+        },
+        {
+          "w": "medical",
+          "s": 31.971,
+          "e": 32.521
+        },
+        {
+          "w": "crews.",
+          "s": 32.521,
+          "e": 32.993
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 33.2
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.007
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261128-03/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261128-03-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261128-03/ccf-20261128-03.mp4"
 }

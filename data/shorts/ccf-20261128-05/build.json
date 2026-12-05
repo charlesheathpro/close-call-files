@@ -1,7 +1,509 @@
 {
   "short_id": "ccf-20261128-05",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-28T16:54:36Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 203 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"21cd9cd06e0cb891320118743c069f01\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T17:00:59Z",
+  "duration": 29.639,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "This fisherman was riding a steel basket up from his boat, sixty-five miles out.",
+      "start": 0.05,
+      "end": 5.196,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.353
+        },
+        {
+          "w": "fisherman",
+          "s": 0.353,
+          "e": 1.034
+        },
+        {
+          "w": "was",
+          "s": 1.034,
+          "e": 1.261
+        },
+        {
+          "w": "riding",
+          "s": 1.261,
+          "e": 1.715
+        },
+        {
+          "w": "a",
+          "s": 1.715,
+          "e": 1.866
+        },
+        {
+          "w": "steel",
+          "s": 1.866,
+          "e": 2.244
+        },
+        {
+          "w": "basket",
+          "s": 2.244,
+          "e": 2.698
+        },
+        {
+          "w": "up",
+          "s": 2.698,
+          "e": 2.85
+        },
+        {
+          "w": "from",
+          "s": 2.85,
+          "e": 3.152
+        },
+        {
+          "w": "his",
+          "s": 3.152,
+          "e": 3.379
+        },
+        {
+          "w": "boat,",
+          "s": 3.379,
+          "e": 3.758
+        },
+        {
+          "w": "sixty-five",
+          "s": 3.758,
+          "e": 4.515
+        },
+        {
+          "w": "miles",
+          "s": 4.515,
+          "e": 4.893
+        },
+        {
+          "w": "out.",
+          "s": 4.893,
+          "e": 5.196
+        }
+      ]
+    },
+    {
+      "text": "He had been injured while fishing, far off the Florida coast.",
+      "start": 5.416,
+      "end": 8.985,
+      "words": [
+        {
+          "w": "He",
+          "s": 5.416,
+          "e": 5.556
+        },
+        {
+          "w": "had",
+          "s": 5.556,
+          "e": 5.766
+        },
+        {
+          "w": "been",
+          "s": 5.766,
+          "e": 6.045
+        },
+        {
+          "w": "injured",
+          "s": 6.045,
+          "e": 6.535
+        },
+        {
+          "w": "while",
+          "s": 6.535,
+          "e": 6.885
+        },
+        {
+          "w": "fishing,",
+          "s": 6.885,
+          "e": 7.445
+        },
+        {
+          "w": "far",
+          "s": 7.445,
+          "e": 7.655
+        },
+        {
+          "w": "off",
+          "s": 7.655,
+          "e": 7.865
+        },
+        {
+          "w": "the",
+          "s": 7.865,
+          "e": 8.075
+        },
+        {
+          "w": "Florida",
+          "s": 8.075,
+          "e": 8.565
+        },
+        {
+          "w": "coast.",
+          "s": 8.565,
+          "e": 8.985
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard Jayhawk crew from Air Station Clearwater lowered the basket to the boat's deck.",
+      "start": 9.205,
+      "end": 14.732,
+      "words": [
+        {
+          "w": "A",
+          "s": 9.205,
+          "e": 9.345
+        },
+        {
+          "w": "Coast",
+          "s": 9.345,
+          "e": 9.695
+        },
+        {
+          "w": "Guard",
+          "s": 9.695,
+          "e": 10.044
+        },
+        {
+          "w": "Jayhawk",
+          "s": 10.044,
+          "e": 10.534
+        },
+        {
+          "w": "crew",
+          "s": 10.534,
+          "e": 10.814
+        },
+        {
+          "w": "from",
+          "s": 10.814,
+          "e": 11.094
+        },
+        {
+          "w": "Air",
+          "s": 11.094,
+          "e": 11.304
+        },
+        {
+          "w": "Station",
+          "s": 11.304,
+          "e": 11.793
+        },
+        {
+          "w": "Clearwater",
+          "s": 11.793,
+          "e": 12.493
+        },
+        {
+          "w": "lowered",
+          "s": 12.493,
+          "e": 12.983
+        },
+        {
+          "w": "the",
+          "s": 12.983,
+          "e": 13.193
+        },
+        {
+          "w": "basket",
+          "s": 13.193,
+          "e": 13.613
+        },
+        {
+          "w": "to",
+          "s": 13.613,
+          "e": 13.752
+        },
+        {
+          "w": "the",
+          "s": 13.752,
+          "e": 13.962
+        },
+        {
+          "w": "boat's",
+          "s": 13.962,
+          "e": 14.382
+        },
+        {
+          "w": "deck.",
+          "s": 14.382,
+          "e": 14.732
+        }
+      ]
+    },
+    {
+      "text": "The basket is the simplest way up. The person climbs in, sits down and holds on.",
+      "start": 14.952,
+      "end": 20.476,
+      "words": [
+        {
+          "w": "The",
+          "s": 14.952,
+          "e": 15.207
+        },
+        {
+          "w": "basket",
+          "s": 15.207,
+          "e": 15.717
+        },
+        {
+          "w": "is",
+          "s": 15.717,
+          "e": 15.887
+        },
+        {
+          "w": "the",
+          "s": 15.887,
+          "e": 16.142
+        },
+        {
+          "w": "simplest",
+          "s": 16.142,
+          "e": 16.822
+        },
+        {
+          "w": "way",
+          "s": 16.822,
+          "e": 17.076
+        },
+        {
+          "w": "up.",
+          "s": 17.076,
+          "e": 17.331
+        },
+        {
+          "w": "The",
+          "s": 17.331,
+          "e": 17.586
+        },
+        {
+          "w": "person",
+          "s": 17.586,
+          "e": 18.096
+        },
+        {
+          "w": "climbs",
+          "s": 18.096,
+          "e": 18.606
+        },
+        {
+          "w": "in,",
+          "s": 18.606,
+          "e": 18.861
+        },
+        {
+          "w": "sits",
+          "s": 18.861,
+          "e": 19.201
+        },
+        {
+          "w": "down",
+          "s": 19.201,
+          "e": 19.541
+        },
+        {
+          "w": "and",
+          "s": 19.541,
+          "e": 19.796
+        },
+        {
+          "w": "holds",
+          "s": 19.796,
+          "e": 20.221
+        },
+        {
+          "w": "on.",
+          "s": 20.221,
+          "e": 20.476
+        }
+      ]
+    },
+    {
+      "text": "The flight mechanic guided it up, swinging over the boat's white wake.",
+      "start": 20.696,
+      "end": 24.772,
+      "words": [
+        {
+          "w": "The",
+          "s": 20.696,
+          "e": 20.903
+        },
+        {
+          "w": "flight",
+          "s": 20.903,
+          "e": 21.317
+        },
+        {
+          "w": "mechanic",
+          "s": 21.317,
+          "e": 21.87
+        },
+        {
+          "w": "guided",
+          "s": 21.87,
+          "e": 22.285
+        },
+        {
+          "w": "it",
+          "s": 22.285,
+          "e": 22.423
+        },
+        {
+          "w": "up,",
+          "s": 22.423,
+          "e": 22.63
+        },
+        {
+          "w": "swinging",
+          "s": 22.63,
+          "e": 23.183
+        },
+        {
+          "w": "over",
+          "s": 23.183,
+          "e": 23.459
+        },
+        {
+          "w": "the",
+          "s": 23.459,
+          "e": 23.666
+        },
+        {
+          "w": "boat's",
+          "s": 23.666,
+          "e": 24.081
+        },
+        {
+          "w": "white",
+          "s": 24.081,
+          "e": 24.426
+        },
+        {
+          "w": "wake.",
+          "s": 24.426,
+          "e": 24.772
+        }
+      ]
+    },
+    {
+      "text": "And the crew flew him to Regional Medical Center Bayonet Point in Hudson.",
+      "start": 24.992,
+      "end": 29.439,
+      "words": [
+        {
+          "w": "And",
+          "s": 24.992,
+          "e": 25.21
+        },
+        {
+          "w": "the",
+          "s": 25.21,
+          "e": 25.429
+        },
+        {
+          "w": "crew",
+          "s": 25.429,
+          "e": 25.721
+        },
+        {
+          "w": "flew",
+          "s": 25.721,
+          "e": 26.012
+        },
+        {
+          "w": "him",
+          "s": 26.012,
+          "e": 26.231
+        },
+        {
+          "w": "to",
+          "s": 26.231,
+          "e": 26.377
+        },
+        {
+          "w": "Regional",
+          "s": 26.377,
+          "e": 26.96
+        },
+        {
+          "w": "Medical",
+          "s": 26.96,
+          "e": 27.471
+        },
+        {
+          "w": "Center",
+          "s": 27.471,
+          "e": 27.908
+        },
+        {
+          "w": "Bayonet",
+          "s": 27.908,
+          "e": 28.419
+        },
+        {
+          "w": "Point",
+          "s": 28.419,
+          "e": 28.783
+        },
+        {
+          "w": "in",
+          "s": 28.783,
+          "e": 28.929
+        },
+        {
+          "w": "Hudson.",
+          "s": 28.929,
+          "e": 29.439
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 29.67
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.028
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261128-05/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261128-05-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261128-05/ccf-20261128-05.mp4"
 }
