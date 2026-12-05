@@ -1,0 +1,61 @@
+{
+  "asset_id": "video:648004",
+  "source": "dvids",
+  "lane": "aviation_naval",
+  "matched_query": {
+    "q": "editor manual"
+  },
+  "title": "Rocket Protoype Makes Long Range Flight",
+  "description": "An experimental version of the Guided Multiple Launch Rocket System made a long range flight Sept. 13.",
+  "date": "09.13.2018",
+  "credit": "John Drew Hamilton, White Sands Missile Range Public Affairs",
+  "page_url": "https://www.dvidshub.net/video/648004/rocket-protoype-makes-long-range-flight",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "location": {},
+  "time_start": 0.0,
+  "id": "dvids-video-648004",
+  "status": "passed_over",
+  "harvested_at": "2026-12-05T00:44:34Z",
+  "duration": 50.15,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1812/DOD_106295566/DOD_106295566.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 50.154
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    5.01,
+    12.28,
+    19.59,
+    35.2,
+    42.38
+  ],
+  "drama_score": 100,
+  "audio": {
+    "silence_starts": [],
+    "silence_ends": []
+  },
+  "sheet": "data/candidates/dvids-video-648004.jpg",
+  "sheet_times": [
+    1.55,
+    4.66,
+    7.76,
+    10.86,
+    13.97,
+    17.07,
+    20.17,
+    23.28,
+    26.38,
+    29.48,
+    32.59,
+    35.69,
+    38.79,
+    41.9,
+    45.0,
+    48.1
+  ],
+  "pass_reason": "same GMLRS GTC-2 flight as 648009 (used); text overlays cited as extra_sources"
+}
