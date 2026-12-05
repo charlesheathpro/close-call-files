@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261124-24",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "commons-Hurricane-Melissa-985466",
   "lane": "aviation_naval",
   "story_type": "hurricane hunter inside a Category 5 eye, stadium effect eyewall seen from the cockpit window",
@@ -9,11 +9,9 @@
   "hook": "This plane was inside the eye of a Category 5 hurricane.",
   "narration": [
     "This plane was inside the eye of a Category 5 hurricane.",
-    "It was Hurricane Melissa, on October twenty-seventh, 2025, filmed by the crew's own navigator.",
-    "The crew was the Air Force Reserve's 53rd Weather Reconnaissance Squadron, the Hurricane Hunters.",
+    "It was Hurricane Melissa, on October twenty-seventh, 2025, filmed by a navigator with the Air Force Reserve's Hurricane Hunters.",
     "Inside the eye the air goes almost calm, and the eyewall rises all around like the sides of a stadium.",
     "That wall holds the strongest winds in the storm, and the only way in or out is straight through it.",
-    "In the eye, crews drop sensors on parachutes that measure wind, pressure and humidity all the way down.",
     "On every mission, they flew into Melissa's eye two to four times.",
     "[short pause] The next day, Melissa hit Jamaica with winds of one hundred eighty-five miles an hour."
   ],
@@ -58,6 +56,10 @@
     {
       "claim": "After the final mission on Oct. 30 crews and aircraft returned to Keesler",
       "source_quote": "crews and aircraft returned to Keesler AFB."
+    },
+    {
+      "claim": "Filmed by a 53rd WRS navigator",
+      "source_quote": "The video, taken by Lt. Col. Mark Withee, a navigator with the 53rd WRS, shows the crew making multiple passes through the storm"
     }
   ],
   "extra_sources": [
@@ -97,9 +99,7 @@
         "end": 23.5,
         "layout": "crop",
         "crop_x": 0.4
-      }
-    ],
-    [
+      },
       {
         "start": 26,
         "end": 28.5,
@@ -141,36 +141,16 @@
         "crop_x": 0.5
       },
       {
-        "start": 104,
-        "end": 106.5,
+        "start": 64.0,
+        "end": 66.5,
         "layout": "crop",
-        "crop_x": 0.3
+        "crop_x": 0.4
       },
       {
         "start": 108,
         "end": 110.5,
         "layout": "crop",
         "crop_x": 0.6
-      }
-    ],
-    [
-      {
-        "start": 60,
-        "end": 62.5,
-        "layout": "crop",
-        "crop_x": 0.5
-      },
-      {
-        "start": 64,
-        "end": 66.5,
-        "layout": "crop",
-        "crop_x": 0.4
-      },
-      {
-        "start": 68,
-        "end": 70.5,
-        "layout": "crop",
-        "crop_x": 0.65
       }
     ],
     [
