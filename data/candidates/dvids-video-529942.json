@@ -1,0 +1,70 @@
+{
+  "asset_id": "video:529942",
+  "source": "dvids",
+  "lane": "aviation_naval",
+  "matched_query": {
+    "q": "editor manual"
+  },
+  "title": "Enhanced FTG-15 Flight Test Video",
+  "description": "The U.S. Missile Defense Agency, in cooperation with the U.S. Air Force 30th Space Wing, the Joint Functional Component Command for Integrated Missile Defense and U.S. Northern Command, May 30, 2017, successfully intercepted an intercontinental ballistic missile target during a test of the Ground-based Midcourse Defense (GMD) element of the nation's ballistic missile defense system. A ground-based interceptor was launched from Vandenberg Air Force Base, California, and its exo-atmospheric kill vehicle intercepted and destroyed the target in a direct collision. Visit https://www.mda.mil for more info.",
+  "date": "05.30.2017",
+  "credit": "Leah Garton, Missile Defense Agency",
+  "page_url": "https://www.dvidshub.net/video/529942/enhanced-ftg-15-flight-test-video",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "location": {},
+  "time_start": 0.0,
+  "id": "dvids-video-529942",
+  "status": "passed_over",
+  "harvested_at": "2026-12-05T00:56:13Z",
+  "duration": 153.22,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1706/DOD_104455723/DOD_104455723.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 153.216
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    31.97,
+    36.97,
+    55.4,
+    60.4,
+    64.47,
+    68.5,
+    71.53,
+    76.53,
+    80.43,
+    139.4
+  ],
+  "drama_score": 50,
+  "audio": {
+    "silence_starts": [
+      0.0
+    ],
+    "silence_ends": [
+      153.2
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-529942.jpg",
+  "sheet_times": [
+    4.77,
+    14.32,
+    23.86,
+    33.41,
+    42.95,
+    52.5,
+    62.04,
+    71.59,
+    81.13,
+    90.68,
+    100.22,
+    109.76,
+    119.31,
+    128.85,
+    138.4,
+    147.94
+  ],
+  "pass_reason": "FTG-15 mostly animation and dark sensor views; silo intercept story already ran Nov 20"
+}
