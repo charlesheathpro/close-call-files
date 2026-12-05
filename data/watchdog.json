@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-05T06:21:36Z",
+  "at": "2026-12-05T10:43:25Z",
   "healthy": false,
   "numbers": {
-    "dropped": 185,
+    "dropped": 219,
     "uploaded": 346,
-    "passed": 69,
-    "build_failed": 190,
-    "needs_build": 2,
-    "scheduled_next_48h": 11,
+    "passed": 77,
+    "build_failed": 139,
+    "needs_qa": 15,
     "scheduled_by_mt_day_future": {
       "2026-12-05": 10,
       "2026-12-06": 1
     }
   },
-  "note": "Dec 6 MT has 1 scheduled because YouTube's daily upload cap is active until about 02:42Z Dec 6; the upload watcher fills Dec 6 when it lifts. Supply is ample (69 passed waiting, about 7 days at 10 a day), so no editor pass was needed. QA this run: 50 reviewed, 13 passed, 37 dropped. 189 build failures are the known ElevenLabs quota backlog; scheduled builds retry them with Kokoro.",
+  "note": "Dec 6 MT has 1 scheduled because YouTube's daily upload cap (uploadLimitExceeded) is active until about 02:42Z Dec 6; the hourly upload watcher fills Dec 6 when it lifts. Supply is ample (77 passed waiting), so no editor pass. QA: 40 reviewed, 7 passed, 33 dropped (mostly routine medevac hoists with patients on screen). Harvest, build, upload and stats runs are all landing.",
   "fixed": [
-    "QA pass on 50 rebuilt Shorts",
+    "QA pass on 40 Shorts",
+    "ccf-20261205-01 card date corrected and rebuilt",
     "Control Room refreshed"
   ]
 }

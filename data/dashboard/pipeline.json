@@ -2,15 +2,15 @@
   "rows": [
     {
       "stage": "Waiting to build",
-      "count": 2
+      "count": 0
     },
     {
       "stage": "Build failed",
-      "count": 190
+      "count": 139
     },
     {
       "stage": "Waiting for QA",
-      "count": 0
+      "count": 15
     },
     {
       "stage": "Sent back by QA",
@@ -18,7 +18,7 @@
     },
     {
       "stage": "Ready to upload",
-      "count": 69
+      "count": 77
     },
     {
       "stage": "Uploaded",
@@ -26,8 +26,8 @@
     },
     {
       "stage": "Dropped",
-      "count": 184
+      "count": 218
     }
   ],
-  "generated_at": "2026-12-05T06:20:29Z"
+  "generated_at": "2026-12-05T10:42:25Z"
 }
