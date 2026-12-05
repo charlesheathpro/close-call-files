@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-05T04:41:50Z from 313 Shorts older than 48 hours)
+# Playbook (computed 2026-12-05T11:42:12Z from 313 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -23,9 +23,9 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: katrina rooftop hoist, man and boy pulled out through a roof (-0.4, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 173576 views, 102% watched
-- Parachuting to a sick sailor at sea: 48915 views, 78% watched
-- Navy railgun fires with no gunpowder: 2032 views, 140% watched
+- Raft in heavy seas, 40 miles out: 173626 views, 102% watched
+- Parachuting to a sick sailor at sea: 48919 views, 78% watched
+- Navy railgun fires with no gunpowder: 2040 views, 140% watched
 - Biggest blast on an Army base in 10 years: 24259 views, 89% watched
 - Flipped hull 11 miles out, 3 men on top: 47533 views, 81% watched
 
@@ -37,11 +37,6 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
 
 ## QA rejections this week (do not repeat these)
-- ccf-20261203-42: Vertical phone source where the underwater blasts are tiny and far away; the opening "spray" is barely visible.
-- ccf-20261203-43: Strong first frame, but then the same static launcher repeats, two blurry letterboxed shots follow, and the drone being hit is never shown.
-- ccf-20261203-44: Green water over the bow is good, but it is one fixed phone camera for 43 s with nothing changing between cuts.
-- ccf-20261203-45: Low-res FLIR; the same life-jacket shot repeats four times and one shot is abstract water texture.
-- ccf-20261203-47: The hoist cam shows the cable and empty water; the sailboat is only briefly visible and the person is never seen.
 - ccf-20261203-48: Opens on an empty field, mostly prep close-ups, and ends on an empty range with an inspection line that does not resolve.
 - ccf-20261204-02: The same night shot of the shrimp boat repeats five times in 19 s, and the sinking is never shown (ends on a letterboxed wide shot).
 - ccf-20261204-06: Mostly smoke and burned hillside with a soft opening frame, and the last line ("straight back over the fire") plays over a lake refill. It also repeats the Black Hawk bucket story of ccf-20261204-05, which is stronger.
@@ -52,3 +47,8 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261204-16: Thirty-six seconds of the same window view of the eye, mostly in letterboxed fit layout. Striking image, but nothing changes from cut to cut.
 - ccf-20261204-17: The source is one 40 s static pier camera, so every cut is the same view, several in letterbox. Big story, but the footage cannot hold a Short; a different Bonhomme Richard video would be needed.
 - ccf-20261204-22: Good edit, but the same MOAB 2003 test drop was already uploaded as ccf-20261119-41.
+- ccf-20261204-26: Same story and title as the uploaded 'Submarine breaks through Arctic ice' (ccf-20261119-32), and the sail is cut off the left edge in the opener.
+- ccf-20261204-28: Good dust opener, but nothing goes wrong, the last frame is empty desert, and the C-17 'wall of dust' landing is already on the channel.
+- ccf-20261205-02: Routine C-17 landing on a reopened strip; no danger, and a C-17 dust landing is already on the channel.
+- ccf-20261205-03: Clean pararescue drill footage, but it is a training hoist with nothing going wrong; fails the viral bar.
+- ccf-20261205-04: Commercial 'BORA Speedhorse' product label fills the frame in every blast shot, 15 to 27 s is formless smoke, and four EOD blast Shorts are already queued.

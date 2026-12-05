@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T04:41:50Z",
+  "at": "2026-12-05T11:42:12Z",
   "mature": 313,
   "features": [
     {
@@ -528,6 +528,11 @@
       "effect": 0.06
     },
     {
+      "feature": "story: damaged spacecraft flies home empty after a micrometeoroid hit",
+      "n": 1,
+      "effect": 0.06
+    },
+    {
       "feature": "story: exhausted surfer swept toward rocks, rescue swimmer lowered into breaking surf, hoist",
       "n": 1,
       "effect": 0.06
@@ -535,11 +540,6 @@
     {
       "feature": "length under 30 s",
       "n": 70,
-      "effect": 0.05
-    },
-    {
-      "feature": "story: damaged spacecraft flies home empty after a micrometeoroid hit",
-      "n": 1,
       "effect": 0.05
     },
     {
@@ -1662,23 +1662,23 @@
     {
       "short_id": "ccf-20261119-10",
       "title": "Raft in heavy seas, 40 miles out",
-      "views": 173576.0,
+      "views": 173626.0,
       "ret": 102.24,
       "score": 2.56
     },
     {
       "short_id": "ccf-20261115-27",
       "title": "Parachuting to a sick sailor at sea",
-      "views": 48915.0,
+      "views": 48919.0,
       "ret": 77.79,
       "score": 1.663
     },
     {
       "short_id": "ccf-20261119-13",
       "title": "Navy railgun fires with no gunpowder",
-      "views": 2032.0,
+      "views": 2040.0,
       "ret": 140.36,
-      "score": 1.661
+      "score": 1.662
     },
     {
       "short_id": "ccf-20261117-26",
@@ -1822,9 +1822,9 @@
     "Mars parachute test": 0.86,
     "editor manual": 1.27,
     "manual editor search": 1.14,
-    "manual": 1.13,
+    "manual": 1.14,
     "Polar Star": 1.13,
-    "editor web search": 1.32,
+    "editor web search": 1.33,
     "editor nasa search (long video, added by hand)": 1.08,
     "manual web search": 1.38,
     "hand": 1.25,
@@ -1844,26 +1844,6 @@
     "aviation_naval": 0.2
   },
   "qa_rejections_7d": [
-    {
-      "short_id": "ccf-20261203-42",
-      "notes": "Vertical phone source where the underwater blasts are tiny and far away; the opening \"spray\" is barely visible."
-    },
-    {
-      "short_id": "ccf-20261203-43",
-      "notes": "Strong first frame, but then the same static launcher repeats, two blurry letterboxed shots follow, and the drone being hit is never shown."
-    },
-    {
-      "short_id": "ccf-20261203-44",
-      "notes": "Green water over the bow is good, but it is one fixed phone camera for 43 s with nothing changing between cuts."
-    },
-    {
-      "short_id": "ccf-20261203-45",
-      "notes": "Low-res FLIR; the same life-jacket shot repeats four times and one shot is abstract water texture."
-    },
-    {
-      "short_id": "ccf-20261203-47",
-      "notes": "The hoist cam shows the cable and empty water; the sailboat is only briefly visible and the person is never seen."
-    },
     {
       "short_id": "ccf-20261203-48",
       "notes": "Opens on an empty field, mostly prep close-ups, and ends on an empty range with an inspection line that does not resolve."
@@ -1903,6 +1883,26 @@
     {
       "short_id": "ccf-20261204-22",
       "notes": "Good edit, but the same MOAB 2003 test drop was already uploaded as ccf-20261119-41."
+    },
+    {
+      "short_id": "ccf-20261204-26",
+      "notes": "Same story and title as the uploaded 'Submarine breaks through Arctic ice' (ccf-20261119-32), and the sail is cut off the left edge in the opener."
+    },
+    {
+      "short_id": "ccf-20261204-28",
+      "notes": "Good dust opener, but nothing goes wrong, the last frame is empty desert, and the C-17 'wall of dust' landing is already on the channel."
+    },
+    {
+      "short_id": "ccf-20261205-02",
+      "notes": "Routine C-17 landing on a reopened strip; no danger, and a C-17 dust landing is already on the channel."
+    },
+    {
+      "short_id": "ccf-20261205-03",
+      "notes": "Clean pararescue drill footage, but it is a training hoist with nothing going wrong; fails the viral bar."
+    },
+    {
+      "short_id": "ccf-20261205-04",
+      "notes": "Commercial 'BORA Speedhorse' product label fills the frame in every blast shot, 15 to 27 s is formless smoke, and four EOD blast Shorts are already queued."
     }
   ],
   "config_changed_at": "2026-12-04T22:42:53Z",
