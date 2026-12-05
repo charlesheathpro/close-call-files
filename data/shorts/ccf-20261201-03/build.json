@@ -1,7 +1,619 @@
 {
   "short_id": "ccf-20261201-03",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T08:55:10Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 252 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"66c57f18012677b8ce55fa8438b5326a\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T07:21:49Z",
+  "duration": 36.236,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "Off South Texas, a rescue litter swung clear of a fishing boat that kept running the whole time.",
+      "start": 0.05,
+      "end": 5.867,
+      "words": [
+        {
+          "w": "Off",
+          "s": 0.05,
+          "e": 0.265
+        },
+        {
+          "w": "South",
+          "s": 0.265,
+          "e": 0.625
+        },
+        {
+          "w": "Texas,",
+          "s": 0.625,
+          "e": 1.055
+        },
+        {
+          "w": "a",
+          "s": 1.055,
+          "e": 1.199
+        },
+        {
+          "w": "rescue",
+          "s": 1.199,
+          "e": 1.63
+        },
+        {
+          "w": "litter",
+          "s": 1.63,
+          "e": 2.061
+        },
+        {
+          "w": "swung",
+          "s": 2.061,
+          "e": 2.42
+        },
+        {
+          "w": "clear",
+          "s": 2.42,
+          "e": 2.779
+        },
+        {
+          "w": "of",
+          "s": 2.779,
+          "e": 2.923
+        },
+        {
+          "w": "a",
+          "s": 2.923,
+          "e": 3.066
+        },
+        {
+          "w": "fishing",
+          "s": 3.066,
+          "e": 3.569
+        },
+        {
+          "w": "boat",
+          "s": 3.569,
+          "e": 3.856
+        },
+        {
+          "w": "that",
+          "s": 3.856,
+          "e": 4.143
+        },
+        {
+          "w": "kept",
+          "s": 4.143,
+          "e": 4.431
+        },
+        {
+          "w": "running",
+          "s": 4.431,
+          "e": 4.933
+        },
+        {
+          "w": "the",
+          "s": 4.933,
+          "e": 5.149
+        },
+        {
+          "w": "whole",
+          "s": 5.149,
+          "e": 5.508
+        },
+        {
+          "w": "time.",
+          "s": 5.508,
+          "e": 5.867
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard Dolphin crew from Air Station Corpus Christi had come for a fifty two year old mariner aboard the New King Fisher.",
+      "start": 6.087,
+      "end": 14.11,
+      "words": [
+        {
+          "w": "A",
+          "s": 6.087,
+          "e": 6.237
+        },
+        {
+          "w": "Coast",
+          "s": 6.237,
+          "e": 6.612
+        },
+        {
+          "w": "Guard",
+          "s": 6.612,
+          "e": 6.987
+        },
+        {
+          "w": "Dolphin",
+          "s": 6.987,
+          "e": 7.512
+        },
+        {
+          "w": "crew",
+          "s": 7.512,
+          "e": 7.812
+        },
+        {
+          "w": "from",
+          "s": 7.812,
+          "e": 8.112
+        },
+        {
+          "w": "Air",
+          "s": 8.112,
+          "e": 8.336
+        },
+        {
+          "w": "Station",
+          "s": 8.336,
+          "e": 8.861
+        },
+        {
+          "w": "Corpus",
+          "s": 8.861,
+          "e": 9.311
+        },
+        {
+          "w": "Christi",
+          "s": 9.311,
+          "e": 9.836
+        },
+        {
+          "w": "had",
+          "s": 9.836,
+          "e": 10.061
+        },
+        {
+          "w": "come",
+          "s": 10.061,
+          "e": 10.361
+        },
+        {
+          "w": "for",
+          "s": 10.361,
+          "e": 10.586
+        },
+        {
+          "w": "a",
+          "s": 10.586,
+          "e": 10.736
+        },
+        {
+          "w": "fifty",
+          "s": 10.736,
+          "e": 11.111
+        },
+        {
+          "w": "two",
+          "s": 11.111,
+          "e": 11.336
+        },
+        {
+          "w": "year",
+          "s": 11.336,
+          "e": 11.636
+        },
+        {
+          "w": "old",
+          "s": 11.636,
+          "e": 11.861
+        },
+        {
+          "w": "mariner",
+          "s": 11.861,
+          "e": 12.386
+        },
+        {
+          "w": "aboard",
+          "s": 12.386,
+          "e": 12.836
+        },
+        {
+          "w": "the",
+          "s": 12.836,
+          "e": 13.061
+        },
+        {
+          "w": "New",
+          "s": 13.061,
+          "e": 13.285
+        },
+        {
+          "w": "King",
+          "s": 13.285,
+          "e": 13.585
+        },
+        {
+          "w": "Fisher.",
+          "s": 13.585,
+          "e": 14.11
+        }
+      ]
+    },
+    {
+      "text": "First, the rescue swimmer rode the cable down onto the moving deck.",
+      "start": 14.33,
+      "end": 18.317,
+      "words": [
+        {
+          "w": "First,",
+          "s": 14.33,
+          "e": 14.757
+        },
+        {
+          "w": "the",
+          "s": 14.757,
+          "e": 14.971
+        },
+        {
+          "w": "rescue",
+          "s": 14.971,
+          "e": 15.398
+        },
+        {
+          "w": "swimmer",
+          "s": 15.398,
+          "e": 15.896
+        },
+        {
+          "w": "rode",
+          "s": 15.896,
+          "e": 16.181
+        },
+        {
+          "w": "the",
+          "s": 16.181,
+          "e": 16.395
+        },
+        {
+          "w": "cable",
+          "s": 16.395,
+          "e": 16.751
+        },
+        {
+          "w": "down",
+          "s": 16.751,
+          "e": 17.035
+        },
+        {
+          "w": "onto",
+          "s": 17.035,
+          "e": 17.32
+        },
+        {
+          "w": "the",
+          "s": 17.32,
+          "e": 17.534
+        },
+        {
+          "w": "moving",
+          "s": 17.534,
+          "e": 17.961
+        },
+        {
+          "w": "deck.",
+          "s": 17.961,
+          "e": 18.317
+        }
+      ]
+    },
+    {
+      "text": "A trail line held from the boat keeps a litter from spinning as it lifts away.",
+      "start": 18.537,
+      "end": 23.123,
+      "words": [
+        {
+          "w": "A",
+          "s": 18.537,
+          "e": 18.678
+        },
+        {
+          "w": "trail",
+          "s": 18.678,
+          "e": 19.031
+        },
+        {
+          "w": "line",
+          "s": 19.031,
+          "e": 19.313
+        },
+        {
+          "w": "held",
+          "s": 19.313,
+          "e": 19.595
+        },
+        {
+          "w": "from",
+          "s": 19.595,
+          "e": 19.877
+        },
+        {
+          "w": "the",
+          "s": 19.877,
+          "e": 20.089
+        },
+        {
+          "w": "boat",
+          "s": 20.089,
+          "e": 20.371
+        },
+        {
+          "w": "keeps",
+          "s": 20.371,
+          "e": 20.724
+        },
+        {
+          "w": "a",
+          "s": 20.724,
+          "e": 20.865
+        },
+        {
+          "w": "litter",
+          "s": 20.865,
+          "e": 21.288
+        },
+        {
+          "w": "from",
+          "s": 21.288,
+          "e": 21.57
+        },
+        {
+          "w": "spinning",
+          "s": 21.57,
+          "e": 22.135
+        },
+        {
+          "w": "as",
+          "s": 22.135,
+          "e": 22.276
+        },
+        {
+          "w": "it",
+          "s": 22.276,
+          "e": 22.417
+        },
+        {
+          "w": "lifts",
+          "s": 22.417,
+          "e": 22.77
+        },
+        {
+          "w": "away.",
+          "s": 22.77,
+          "e": 23.123
+        }
+      ]
+    },
+    {
+      "text": "The flight mechanic hauled the litter in, then sent the cable back down for the swimmer.",
+      "start": 23.343,
+      "end": 28.213,
+      "words": [
+        {
+          "w": "The",
+          "s": 23.343,
+          "e": 23.543
+        },
+        {
+          "w": "flight",
+          "s": 23.543,
+          "e": 23.943
+        },
+        {
+          "w": "mechanic",
+          "s": 23.943,
+          "e": 24.477
+        },
+        {
+          "w": "hauled",
+          "s": 24.477,
+          "e": 24.877
+        },
+        {
+          "w": "the",
+          "s": 24.877,
+          "e": 25.077
+        },
+        {
+          "w": "litter",
+          "s": 25.077,
+          "e": 25.478
+        },
+        {
+          "w": "in,",
+          "s": 25.478,
+          "e": 25.678
+        },
+        {
+          "w": "then",
+          "s": 25.678,
+          "e": 25.945
+        },
+        {
+          "w": "sent",
+          "s": 25.945,
+          "e": 26.211
+        },
+        {
+          "w": "the",
+          "s": 26.211,
+          "e": 26.412
+        },
+        {
+          "w": "cable",
+          "s": 26.412,
+          "e": 26.745
+        },
+        {
+          "w": "back",
+          "s": 26.745,
+          "e": 27.012
+        },
+        {
+          "w": "down",
+          "s": 27.012,
+          "e": 27.279
+        },
+        {
+          "w": "for",
+          "s": 27.279,
+          "e": 27.479
+        },
+        {
+          "w": "the",
+          "s": 27.479,
+          "e": 27.679
+        },
+        {
+          "w": "swimmer.",
+          "s": 27.679,
+          "e": 28.213
+        }
+      ]
+    },
+    {
+      "text": "The Dolphin crew delivered the mariner to medics at Corpus Christi Medical Center Bay Area in stable condition.",
+      "start": 28.433,
+      "end": 36.036,
+      "words": [
+        {
+          "w": "The",
+          "s": 28.433,
+          "e": 28.676
+        },
+        {
+          "w": "Dolphin",
+          "s": 28.676,
+          "e": 29.242
+        },
+        {
+          "w": "crew",
+          "s": 29.242,
+          "e": 29.565
+        },
+        {
+          "w": "delivered",
+          "s": 29.565,
+          "e": 30.293
+        },
+        {
+          "w": "the",
+          "s": 30.293,
+          "e": 30.536
+        },
+        {
+          "w": "mariner",
+          "s": 30.536,
+          "e": 31.102
+        },
+        {
+          "w": "to",
+          "s": 31.102,
+          "e": 31.264
+        },
+        {
+          "w": "medics",
+          "s": 31.264,
+          "e": 31.749
+        },
+        {
+          "w": "at",
+          "s": 31.749,
+          "e": 31.911
+        },
+        {
+          "w": "Corpus",
+          "s": 31.911,
+          "e": 32.396
+        },
+        {
+          "w": "Christi",
+          "s": 32.396,
+          "e": 32.962
+        },
+        {
+          "w": "Medical",
+          "s": 32.962,
+          "e": 33.529
+        },
+        {
+          "w": "Center",
+          "s": 33.529,
+          "e": 34.014
+        },
+        {
+          "w": "Bay",
+          "s": 34.014,
+          "e": 34.257
+        },
+        {
+          "w": "Area",
+          "s": 34.257,
+          "e": 34.58
+        },
+        {
+          "w": "in",
+          "s": 34.58,
+          "e": 34.742
+        },
+        {
+          "w": "stable",
+          "s": 34.742,
+          "e": 35.227
+        },
+        {
+          "w": "condition.",
+          "s": 35.227,
+          "e": 36.036
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 36.23
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.003
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-03/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-03-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-03/ccf-20261201-03.mp4"
 }

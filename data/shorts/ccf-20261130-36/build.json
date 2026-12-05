@@ -1,7 +1,574 @@
 {
   "short_id": "ccf-20261130-36",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T05:03:50Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 238 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"c9912bef8bfffddffab15379a5fd67fd\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T07:26:50Z",
+  "duration": 35.522,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "A diver with decompression sickness was waiting in a village surrounded by mountains, on Guadalupe Island, Mexico.",
+      "start": 0.05,
+      "end": 8.087,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.211
+        },
+        {
+          "w": "diver",
+          "s": 0.211,
+          "e": 0.613
+        },
+        {
+          "w": "with",
+          "s": 0.613,
+          "e": 0.934
+        },
+        {
+          "w": "decompression",
+          "s": 0.934,
+          "e": 1.979
+        },
+        {
+          "w": "sickness",
+          "s": 1.979,
+          "e": 2.622
+        },
+        {
+          "w": "was",
+          "s": 2.622,
+          "e": 2.863
+        },
+        {
+          "w": "waiting",
+          "s": 2.863,
+          "e": 3.426
+        },
+        {
+          "w": "in",
+          "s": 3.426,
+          "e": 3.586
+        },
+        {
+          "w": "a",
+          "s": 3.586,
+          "e": 3.747
+        },
+        {
+          "w": "village",
+          "s": 3.747,
+          "e": 4.31
+        },
+        {
+          "w": "surrounded",
+          "s": 4.31,
+          "e": 5.114
+        },
+        {
+          "w": "by",
+          "s": 5.114,
+          "e": 5.274
+        },
+        {
+          "w": "mountains,",
+          "s": 5.274,
+          "e": 6.078
+        },
+        {
+          "w": "on",
+          "s": 6.078,
+          "e": 6.239
+        },
+        {
+          "w": "Guadalupe",
+          "s": 6.239,
+          "e": 6.962
+        },
+        {
+          "w": "Island,",
+          "s": 6.962,
+          "e": 7.525
+        },
+        {
+          "w": "Mexico.",
+          "s": 7.525,
+          "e": 8.087
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard Jayhawk crew from Sector San Diego came down for him, in a cloud of dust.",
+      "start": 8.307,
+      "end": 14.182,
+      "words": [
+        {
+          "w": "A",
+          "s": 8.307,
+          "e": 8.471
+        },
+        {
+          "w": "Coast",
+          "s": 8.471,
+          "e": 8.879
+        },
+        {
+          "w": "Guard",
+          "s": 8.879,
+          "e": 9.287
+        },
+        {
+          "w": "Jayhawk",
+          "s": 9.287,
+          "e": 9.858
+        },
+        {
+          "w": "crew",
+          "s": 9.858,
+          "e": 10.184
+        },
+        {
+          "w": "from",
+          "s": 10.184,
+          "e": 10.511
+        },
+        {
+          "w": "Sector",
+          "s": 10.511,
+          "e": 11.0
+        },
+        {
+          "w": "San",
+          "s": 11.0,
+          "e": 11.245
+        },
+        {
+          "w": "Diego",
+          "s": 11.245,
+          "e": 11.653
+        },
+        {
+          "w": "came",
+          "s": 11.653,
+          "e": 11.979
+        },
+        {
+          "w": "down",
+          "s": 11.979,
+          "e": 12.306
+        },
+        {
+          "w": "for",
+          "s": 12.306,
+          "e": 12.551
+        },
+        {
+          "w": "him,",
+          "s": 12.551,
+          "e": 12.877
+        },
+        {
+          "w": "in",
+          "s": 12.877,
+          "e": 13.04
+        },
+        {
+          "w": "a",
+          "s": 13.04,
+          "e": 13.203
+        },
+        {
+          "w": "cloud",
+          "s": 13.203,
+          "e": 13.611
+        },
+        {
+          "w": "of",
+          "s": 13.611,
+          "e": 13.774
+        },
+        {
+          "w": "dust.",
+          "s": 13.774,
+          "e": 14.182
+        }
+      ]
+    },
+    {
+      "text": "The crew helped walk him out across the field to the helicopter.",
+      "start": 14.402,
+      "end": 17.835,
+      "words": [
+        {
+          "w": "The",
+          "s": 14.402,
+          "e": 14.597
+        },
+        {
+          "w": "crew",
+          "s": 14.597,
+          "e": 14.856
+        },
+        {
+          "w": "helped",
+          "s": 14.856,
+          "e": 15.244
+        },
+        {
+          "w": "walk",
+          "s": 15.244,
+          "e": 15.503
+        },
+        {
+          "w": "him",
+          "s": 15.503,
+          "e": 15.698
+        },
+        {
+          "w": "out",
+          "s": 15.698,
+          "e": 15.892
+        },
+        {
+          "w": "across",
+          "s": 15.892,
+          "e": 16.281
+        },
+        {
+          "w": "the",
+          "s": 16.281,
+          "e": 16.475
+        },
+        {
+          "w": "field",
+          "s": 16.475,
+          "e": 16.799
+        },
+        {
+          "w": "to",
+          "s": 16.799,
+          "e": 16.928
+        },
+        {
+          "w": "the",
+          "s": 16.928,
+          "e": 17.123
+        },
+        {
+          "w": "helicopter.",
+          "s": 17.123,
+          "e": 17.835
+        }
+      ]
+    },
+    {
+      "text": "Decompression sickness happens when gas bubbles form in a diver's body after coming up too fast, and the standard treatment is a pressure chamber.",
+      "start": 18.055,
+      "end": 27.272,
+      "words": [
+        {
+          "w": "Decompression",
+          "s": 18.055,
+          "e": 19.014
+        },
+        {
+          "w": "sickness",
+          "s": 19.014,
+          "e": 19.604
+        },
+        {
+          "w": "happens",
+          "s": 19.604,
+          "e": 20.12
+        },
+        {
+          "w": "when",
+          "s": 20.12,
+          "e": 20.415
+        },
+        {
+          "w": "gas",
+          "s": 20.415,
+          "e": 20.636
+        },
+        {
+          "w": "bubbles",
+          "s": 20.636,
+          "e": 21.152
+        },
+        {
+          "w": "form",
+          "s": 21.152,
+          "e": 21.447
+        },
+        {
+          "w": "in",
+          "s": 21.447,
+          "e": 21.595
+        },
+        {
+          "w": "a",
+          "s": 21.595,
+          "e": 21.742
+        },
+        {
+          "w": "diver's",
+          "s": 21.742,
+          "e": 22.258
+        },
+        {
+          "w": "body",
+          "s": 22.258,
+          "e": 22.553
+        },
+        {
+          "w": "after",
+          "s": 22.553,
+          "e": 22.922
+        },
+        {
+          "w": "coming",
+          "s": 22.922,
+          "e": 23.364
+        },
+        {
+          "w": "up",
+          "s": 23.364,
+          "e": 23.512
+        },
+        {
+          "w": "too",
+          "s": 23.512,
+          "e": 23.733
+        },
+        {
+          "w": "fast,",
+          "s": 23.733,
+          "e": 24.102
+        },
+        {
+          "w": "and",
+          "s": 24.102,
+          "e": 24.323
+        },
+        {
+          "w": "the",
+          "s": 24.323,
+          "e": 24.544
+        },
+        {
+          "w": "standard",
+          "s": 24.544,
+          "e": 25.134
+        },
+        {
+          "w": "treatment",
+          "s": 25.134,
+          "e": 25.798
+        },
+        {
+          "w": "is",
+          "s": 25.798,
+          "e": 25.945
+        },
+        {
+          "w": "a",
+          "s": 25.945,
+          "e": 26.093
+        },
+        {
+          "w": "pressure",
+          "s": 26.093,
+          "e": 26.683
+        },
+        {
+          "w": "chamber.",
+          "s": 26.683,
+          "e": 27.272
+        }
+      ]
+    },
+    {
+      "text": "Then the Jayhawk came in to land, with him aboard.",
+      "start": 27.492,
+      "end": 30.607,
+      "words": [
+        {
+          "w": "Then",
+          "s": 27.492,
+          "e": 27.796
+        },
+        {
+          "w": "the",
+          "s": 27.796,
+          "e": 28.024
+        },
+        {
+          "w": "Jayhawk",
+          "s": 28.024,
+          "e": 28.556
+        },
+        {
+          "w": "came",
+          "s": 28.556,
+          "e": 28.86
+        },
+        {
+          "w": "in",
+          "s": 28.86,
+          "e": 29.012
+        },
+        {
+          "w": "to",
+          "s": 29.012,
+          "e": 29.164
+        },
+        {
+          "w": "land,",
+          "s": 29.164,
+          "e": 29.543
+        },
+        {
+          "w": "with",
+          "s": 29.543,
+          "e": 29.847
+        },
+        {
+          "w": "him",
+          "s": 29.847,
+          "e": 30.075
+        },
+        {
+          "w": "aboard.",
+          "s": 30.075,
+          "e": 30.607
+        }
+      ]
+    },
+    {
+      "text": "The Jayhawk crew brought him in, and medical crews took him to a hospital.",
+      "start": 30.827,
+      "end": 35.322,
+      "words": [
+        {
+          "w": "The",
+          "s": 30.827,
+          "e": 31.044
+        },
+        {
+          "w": "Jayhawk",
+          "s": 31.044,
+          "e": 31.552
+        },
+        {
+          "w": "crew",
+          "s": 31.552,
+          "e": 31.842
+        },
+        {
+          "w": "brought",
+          "s": 31.842,
+          "e": 32.349
+        },
+        {
+          "w": "him",
+          "s": 32.349,
+          "e": 32.567
+        },
+        {
+          "w": "in,",
+          "s": 32.567,
+          "e": 32.784
+        },
+        {
+          "w": "and",
+          "s": 32.784,
+          "e": 33.002
+        },
+        {
+          "w": "medical",
+          "s": 33.002,
+          "e": 33.509
+        },
+        {
+          "w": "crews",
+          "s": 33.509,
+          "e": 33.872
+        },
+        {
+          "w": "took",
+          "s": 33.872,
+          "e": 34.162
+        },
+        {
+          "w": "him",
+          "s": 34.162,
+          "e": 34.379
+        },
+        {
+          "w": "to",
+          "s": 34.379,
+          "e": 34.524
+        },
+        {
+          "w": "a",
+          "s": 34.524,
+          "e": 34.669
+        },
+        {
+          "w": "hospital.",
+          "s": 34.669,
+          "e": 35.322
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 35.53
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.011
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-36/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-36-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-36/ccf-20261130-36.mp4"
 }

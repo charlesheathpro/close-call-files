@@ -1,7 +1,564 @@
 {
   "short_id": "ccf-20261130-33",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T05:03:48Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 235 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"927c5a924849710c01cfad06ae86b70f\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T07:32:13Z",
+  "duration": 34.18,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "A man on this cruise ship had heart attack symptoms, thirty miles off the California coast.",
+      "start": 0.05,
+      "end": 5.728,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.197
+        },
+        {
+          "w": "man",
+          "s": 0.197,
+          "e": 0.419
+        },
+        {
+          "w": "on",
+          "s": 0.419,
+          "e": 0.566
+        },
+        {
+          "w": "this",
+          "s": 0.566,
+          "e": 0.861
+        },
+        {
+          "w": "cruise",
+          "s": 0.861,
+          "e": 1.304
+        },
+        {
+          "w": "ship",
+          "s": 1.304,
+          "e": 1.599
+        },
+        {
+          "w": "had",
+          "s": 1.599,
+          "e": 1.82
+        },
+        {
+          "w": "heart",
+          "s": 1.82,
+          "e": 2.189
+        },
+        {
+          "w": "attack",
+          "s": 2.189,
+          "e": 2.631
+        },
+        {
+          "w": "symptoms,",
+          "s": 2.631,
+          "e": 3.295
+        },
+        {
+          "w": "thirty",
+          "s": 3.295,
+          "e": 3.737
+        },
+        {
+          "w": "miles",
+          "s": 3.737,
+          "e": 4.106
+        },
+        {
+          "w": "off",
+          "s": 4.106,
+          "e": 4.327
+        },
+        {
+          "w": "the",
+          "s": 4.327,
+          "e": 4.549
+        },
+        {
+          "w": "California",
+          "s": 4.549,
+          "e": 5.286
+        },
+        {
+          "w": "coast.",
+          "s": 5.286,
+          "e": 5.728
+        }
+      ]
+    },
+    {
+      "text": "He was a seventy-five-year-old passenger aboard the Star Princess, northwest of Point Arena.",
+      "start": 5.948,
+      "end": 12.141,
+      "words": [
+        {
+          "w": "He",
+          "s": 5.948,
+          "e": 6.101
+        },
+        {
+          "w": "was",
+          "s": 6.101,
+          "e": 6.331
+        },
+        {
+          "w": "a",
+          "s": 6.331,
+          "e": 6.484
+        },
+        {
+          "w": "seventy-five-year-old",
+          "s": 6.484,
+          "e": 8.089
+        },
+        {
+          "w": "passenger",
+          "s": 8.089,
+          "e": 8.777
+        },
+        {
+          "w": "aboard",
+          "s": 8.777,
+          "e": 9.236
+        },
+        {
+          "w": "the",
+          "s": 9.236,
+          "e": 9.465
+        },
+        {
+          "w": "Star",
+          "s": 9.465,
+          "e": 9.771
+        },
+        {
+          "w": "Princess,",
+          "s": 9.771,
+          "e": 10.459
+        },
+        {
+          "w": "northwest",
+          "s": 10.459,
+          "e": 11.147
+        },
+        {
+          "w": "of",
+          "s": 11.147,
+          "e": 11.3
+        },
+        {
+          "w": "Point",
+          "s": 11.3,
+          "e": 11.682
+        },
+        {
+          "w": "Arena.",
+          "s": 11.682,
+          "e": 12.141
+        }
+      ]
+    },
+    {
+      "text": "A Dolphin helicopter crew from Air Station San Francisco hovered over the ship's top deck.",
+      "start": 12.361,
+      "end": 17.941,
+      "words": [
+        {
+          "w": "A",
+          "s": 12.361,
+          "e": 12.506
+        },
+        {
+          "w": "Dolphin",
+          "s": 12.506,
+          "e": 13.013
+        },
+        {
+          "w": "helicopter",
+          "s": 13.013,
+          "e": 13.738
+        },
+        {
+          "w": "crew",
+          "s": 13.738,
+          "e": 14.028
+        },
+        {
+          "w": "from",
+          "s": 14.028,
+          "e": 14.317
+        },
+        {
+          "w": "Air",
+          "s": 14.317,
+          "e": 14.535
+        },
+        {
+          "w": "Station",
+          "s": 14.535,
+          "e": 15.042
+        },
+        {
+          "w": "San",
+          "s": 15.042,
+          "e": 15.26
+        },
+        {
+          "w": "Francisco",
+          "s": 15.26,
+          "e": 15.912
+        },
+        {
+          "w": "hovered",
+          "s": 15.912,
+          "e": 16.419
+        },
+        {
+          "w": "over",
+          "s": 16.419,
+          "e": 16.709
+        },
+        {
+          "w": "the",
+          "s": 16.709,
+          "e": 16.926
+        },
+        {
+          "w": "ship's",
+          "s": 16.926,
+          "e": 17.361
+        },
+        {
+          "w": "top",
+          "s": 17.361,
+          "e": 17.579
+        },
+        {
+          "w": "deck.",
+          "s": 17.579,
+          "e": 17.941
+        }
+      ]
+    },
+    {
+      "text": "The flight mechanic runs the hoist from the open door, with a gloved hand on the cable to keep it from swinging.",
+      "start": 18.161,
+      "end": 24.993,
+      "words": [
+        {
+          "w": "The",
+          "s": 18.161,
+          "e": 18.384
+        },
+        {
+          "w": "flight",
+          "s": 18.384,
+          "e": 18.829
+        },
+        {
+          "w": "mechanic",
+          "s": 18.829,
+          "e": 19.423
+        },
+        {
+          "w": "runs",
+          "s": 19.423,
+          "e": 19.721
+        },
+        {
+          "w": "the",
+          "s": 19.721,
+          "e": 19.943
+        },
+        {
+          "w": "hoist",
+          "s": 19.943,
+          "e": 20.315
+        },
+        {
+          "w": "from",
+          "s": 20.315,
+          "e": 20.612
+        },
+        {
+          "w": "the",
+          "s": 20.612,
+          "e": 20.834
+        },
+        {
+          "w": "open",
+          "s": 20.834,
+          "e": 21.132
+        },
+        {
+          "w": "door,",
+          "s": 21.132,
+          "e": 21.503
+        },
+        {
+          "w": "with",
+          "s": 21.503,
+          "e": 21.8
+        },
+        {
+          "w": "a",
+          "s": 21.8,
+          "e": 21.948
+        },
+        {
+          "w": "gloved",
+          "s": 21.948,
+          "e": 22.394
+        },
+        {
+          "w": "hand",
+          "s": 22.394,
+          "e": 22.691
+        },
+        {
+          "w": "on",
+          "s": 22.691,
+          "e": 22.84
+        },
+        {
+          "w": "the",
+          "s": 22.84,
+          "e": 23.062
+        },
+        {
+          "w": "cable",
+          "s": 23.062,
+          "e": 23.434
+        },
+        {
+          "w": "to",
+          "s": 23.434,
+          "e": 23.582
+        },
+        {
+          "w": "keep",
+          "s": 23.582,
+          "e": 23.879
+        },
+        {
+          "w": "it",
+          "s": 23.879,
+          "e": 24.028
+        },
+        {
+          "w": "from",
+          "s": 24.028,
+          "e": 24.325
+        },
+        {
+          "w": "swinging.",
+          "s": 24.325,
+          "e": 24.993
+        }
+      ]
+    },
+    {
+      "text": "The crew sent down a litter, and the rescue swimmer strapped him in on deck.",
+      "start": 25.213,
+      "end": 29.475,
+      "words": [
+        {
+          "w": "The",
+          "s": 25.213,
+          "e": 25.416
+        },
+        {
+          "w": "crew",
+          "s": 25.416,
+          "e": 25.687
+        },
+        {
+          "w": "sent",
+          "s": 25.687,
+          "e": 25.957
+        },
+        {
+          "w": "down",
+          "s": 25.957,
+          "e": 26.228
+        },
+        {
+          "w": "a",
+          "s": 26.228,
+          "e": 26.363
+        },
+        {
+          "w": "litter,",
+          "s": 26.363,
+          "e": 26.837
+        },
+        {
+          "w": "and",
+          "s": 26.837,
+          "e": 27.04
+        },
+        {
+          "w": "the",
+          "s": 27.04,
+          "e": 27.243
+        },
+        {
+          "w": "rescue",
+          "s": 27.243,
+          "e": 27.649
+        },
+        {
+          "w": "swimmer",
+          "s": 27.649,
+          "e": 28.122
+        },
+        {
+          "w": "strapped",
+          "s": 28.122,
+          "e": 28.664
+        },
+        {
+          "w": "him",
+          "s": 28.664,
+          "e": 28.867
+        },
+        {
+          "w": "in",
+          "s": 28.867,
+          "e": 29.002
+        },
+        {
+          "w": "on",
+          "s": 29.002,
+          "e": 29.137
+        },
+        {
+          "w": "deck.",
+          "s": 29.137,
+          "e": 29.475
+        }
+      ]
+    },
+    {
+      "text": "The Dolphin crew hoisted him off the Star Princess and medevaced him.",
+      "start": 29.695,
+      "end": 33.98,
+      "words": [
+        {
+          "w": "The",
+          "s": 29.695,
+          "e": 29.917
+        },
+        {
+          "w": "Dolphin",
+          "s": 29.917,
+          "e": 30.434
+        },
+        {
+          "w": "crew",
+          "s": 30.434,
+          "e": 30.73
+        },
+        {
+          "w": "hoisted",
+          "s": 30.73,
+          "e": 31.247
+        },
+        {
+          "w": "him",
+          "s": 31.247,
+          "e": 31.468
+        },
+        {
+          "w": "off",
+          "s": 31.468,
+          "e": 31.69
+        },
+        {
+          "w": "the",
+          "s": 31.69,
+          "e": 31.912
+        },
+        {
+          "w": "Star",
+          "s": 31.912,
+          "e": 32.207
+        },
+        {
+          "w": "Princess",
+          "s": 32.207,
+          "e": 32.798
+        },
+        {
+          "w": "and",
+          "s": 32.798,
+          "e": 33.02
+        },
+        {
+          "w": "medevaced",
+          "s": 33.02,
+          "e": 33.685
+        },
+        {
+          "w": "him.",
+          "s": 33.685,
+          "e": 33.98
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 34.2
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.02
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-33/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-33-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-33/ccf-20261130-33.mp4"
 }

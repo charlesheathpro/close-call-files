@@ -1,7 +1,569 @@
 {
   "short_id": "ccf-20261130-31",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T05:03:46Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 240 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"b77dde66fdce433d233fbfa58efd2ec2\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T07:36:30Z",
+  "duration": 35.23,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "Thirty-five miles south of Key West, she came up out of open water in a rescue basket.",
+      "start": 0.05,
+      "end": 5.755,
+      "words": [
+        {
+          "w": "Thirty-five",
+          "s": 0.05,
+          "e": 0.934
+        },
+        {
+          "w": "miles",
+          "s": 0.934,
+          "e": 1.336
+        },
+        {
+          "w": "south",
+          "s": 1.336,
+          "e": 1.737
+        },
+        {
+          "w": "of",
+          "s": 1.737,
+          "e": 1.898
+        },
+        {
+          "w": "Key",
+          "s": 1.898,
+          "e": 2.139
+        },
+        {
+          "w": "West,",
+          "s": 2.139,
+          "e": 2.541
+        },
+        {
+          "w": "she",
+          "s": 2.541,
+          "e": 2.782
+        },
+        {
+          "w": "came",
+          "s": 2.782,
+          "e": 3.103
+        },
+        {
+          "w": "up",
+          "s": 3.103,
+          "e": 3.264
+        },
+        {
+          "w": "out",
+          "s": 3.264,
+          "e": 3.505
+        },
+        {
+          "w": "of",
+          "s": 3.505,
+          "e": 3.666
+        },
+        {
+          "w": "open",
+          "s": 3.666,
+          "e": 3.987
+        },
+        {
+          "w": "water",
+          "s": 3.987,
+          "e": 4.389
+        },
+        {
+          "w": "in",
+          "s": 4.389,
+          "e": 4.55
+        },
+        {
+          "w": "a",
+          "s": 4.55,
+          "e": 4.711
+        },
+        {
+          "w": "rescue",
+          "s": 4.711,
+          "e": 5.193
+        },
+        {
+          "w": "basket.",
+          "s": 5.193,
+          "e": 5.755
+        }
+      ]
+    },
+    {
+      "text": "She was a forty-nine-year-old woman from the sailboat Drifter, with symptoms of anaphylactic shock.",
+      "start": 5.975,
+      "end": 12.151,
+      "words": [
+        {
+          "w": "She",
+          "s": 5.975,
+          "e": 6.188
+        },
+        {
+          "w": "was",
+          "s": 6.188,
+          "e": 6.401
+        },
+        {
+          "w": "a",
+          "s": 6.401,
+          "e": 6.543
+        },
+        {
+          "w": "forty-nine-year-old",
+          "s": 6.543,
+          "e": 7.892
+        },
+        {
+          "w": "woman",
+          "s": 7.892,
+          "e": 8.247
+        },
+        {
+          "w": "from",
+          "s": 8.247,
+          "e": 8.531
+        },
+        {
+          "w": "the",
+          "s": 8.531,
+          "e": 8.744
+        },
+        {
+          "w": "sailboat",
+          "s": 8.744,
+          "e": 9.311
+        },
+        {
+          "w": "Drifter,",
+          "s": 9.311,
+          "e": 9.879
+        },
+        {
+          "w": "with",
+          "s": 9.879,
+          "e": 10.163
+        },
+        {
+          "w": "symptoms",
+          "s": 10.163,
+          "e": 10.731
+        },
+        {
+          "w": "of",
+          "s": 10.731,
+          "e": 10.873
+        },
+        {
+          "w": "anaphylactic",
+          "s": 10.873,
+          "e": 11.725
+        },
+        {
+          "w": "shock.",
+          "s": 11.725,
+          "e": 12.151
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard Dolphin helicopter crew from Air Station Miami answered the call.",
+      "start": 12.371,
+      "end": 17.539,
+      "words": [
+        {
+          "w": "A",
+          "s": 12.371,
+          "e": 12.523
+        },
+        {
+          "w": "Coast",
+          "s": 12.523,
+          "e": 12.903
+        },
+        {
+          "w": "Guard",
+          "s": 12.903,
+          "e": 13.283
+        },
+        {
+          "w": "Dolphin",
+          "s": 13.283,
+          "e": 13.815
+        },
+        {
+          "w": "helicopter",
+          "s": 13.815,
+          "e": 14.575
+        },
+        {
+          "w": "crew",
+          "s": 14.575,
+          "e": 14.879
+        },
+        {
+          "w": "from",
+          "s": 14.879,
+          "e": 15.183
+        },
+        {
+          "w": "Air",
+          "s": 15.183,
+          "e": 15.411
+        },
+        {
+          "w": "Station",
+          "s": 15.411,
+          "e": 15.943
+        },
+        {
+          "w": "Miami",
+          "s": 15.943,
+          "e": 16.323
+        },
+        {
+          "w": "answered",
+          "s": 16.323,
+          "e": 16.931
+        },
+        {
+          "w": "the",
+          "s": 16.931,
+          "e": 17.159
+        },
+        {
+          "w": "call.",
+          "s": 17.159,
+          "e": 17.539
+        }
+      ]
+    },
+    {
+      "text": "Sailboat masts and rigging can snag a hoist cable, so crews often pick people up from the water instead of the deck.",
+      "start": 17.759,
+      "end": 25.177,
+      "words": [
+        {
+          "w": "Sailboat",
+          "s": 17.759,
+          "e": 18.377
+        },
+        {
+          "w": "masts",
+          "s": 18.377,
+          "e": 18.763
+        },
+        {
+          "w": "and",
+          "s": 18.763,
+          "e": 18.995
+        },
+        {
+          "w": "rigging",
+          "s": 18.995,
+          "e": 19.536
+        },
+        {
+          "w": "can",
+          "s": 19.536,
+          "e": 19.768
+        },
+        {
+          "w": "snag",
+          "s": 19.768,
+          "e": 20.077
+        },
+        {
+          "w": "a",
+          "s": 20.077,
+          "e": 20.232
+        },
+        {
+          "w": "hoist",
+          "s": 20.232,
+          "e": 20.618
+        },
+        {
+          "w": "cable,",
+          "s": 20.618,
+          "e": 21.082
+        },
+        {
+          "w": "so",
+          "s": 21.082,
+          "e": 21.236
+        },
+        {
+          "w": "crews",
+          "s": 21.236,
+          "e": 21.622
+        },
+        {
+          "w": "often",
+          "s": 21.622,
+          "e": 22.009
+        },
+        {
+          "w": "pick",
+          "s": 22.009,
+          "e": 22.318
+        },
+        {
+          "w": "people",
+          "s": 22.318,
+          "e": 22.781
+        },
+        {
+          "w": "up",
+          "s": 22.781,
+          "e": 22.936
+        },
+        {
+          "w": "from",
+          "s": 22.936,
+          "e": 23.245
+        },
+        {
+          "w": "the",
+          "s": 23.245,
+          "e": 23.477
+        },
+        {
+          "w": "water",
+          "s": 23.477,
+          "e": 23.863
+        },
+        {
+          "w": "instead",
+          "s": 23.863,
+          "e": 24.404
+        },
+        {
+          "w": "of",
+          "s": 24.404,
+          "e": 24.559
+        },
+        {
+          "w": "the",
+          "s": 24.559,
+          "e": 24.79
+        },
+        {
+          "w": "deck.",
+          "s": 24.79,
+          "e": 25.177
+        }
+      ]
+    },
+    {
+      "text": "The rescue swimmer got her into the basket, and the flight mechanic reeled it in.",
+      "start": 25.397,
+      "end": 29.935,
+      "words": [
+        {
+          "w": "The",
+          "s": 25.397,
+          "e": 25.6
+        },
+        {
+          "w": "rescue",
+          "s": 25.6,
+          "e": 26.006
+        },
+        {
+          "w": "swimmer",
+          "s": 26.006,
+          "e": 26.481
+        },
+        {
+          "w": "got",
+          "s": 26.481,
+          "e": 26.684
+        },
+        {
+          "w": "her",
+          "s": 26.684,
+          "e": 26.887
+        },
+        {
+          "w": "into",
+          "s": 26.887,
+          "e": 27.158
+        },
+        {
+          "w": "the",
+          "s": 27.158,
+          "e": 27.361
+        },
+        {
+          "w": "basket,",
+          "s": 27.361,
+          "e": 27.835
+        },
+        {
+          "w": "and",
+          "s": 27.835,
+          "e": 28.039
+        },
+        {
+          "w": "the",
+          "s": 28.039,
+          "e": 28.242
+        },
+        {
+          "w": "flight",
+          "s": 28.242,
+          "e": 28.648
+        },
+        {
+          "w": "mechanic",
+          "s": 28.648,
+          "e": 29.19
+        },
+        {
+          "w": "reeled",
+          "s": 29.19,
+          "e": 29.597
+        },
+        {
+          "w": "it",
+          "s": 29.597,
+          "e": 29.732
+        },
+        {
+          "w": "in.",
+          "s": 29.732,
+          "e": 29.935
+        }
+      ]
+    },
+    {
+      "text": "The Dolphin crew handed her to medics waiting at Key West International Airport.",
+      "start": 30.155,
+      "end": 35.03,
+      "words": [
+        {
+          "w": "The",
+          "s": 30.155,
+          "e": 30.37
+        },
+        {
+          "w": "Dolphin",
+          "s": 30.37,
+          "e": 30.872
+        },
+        {
+          "w": "crew",
+          "s": 30.872,
+          "e": 31.159
+        },
+        {
+          "w": "handed",
+          "s": 31.159,
+          "e": 31.589
+        },
+        {
+          "w": "her",
+          "s": 31.589,
+          "e": 31.804
+        },
+        {
+          "w": "to",
+          "s": 31.804,
+          "e": 31.948
+        },
+        {
+          "w": "medics",
+          "s": 31.948,
+          "e": 32.378
+        },
+        {
+          "w": "waiting",
+          "s": 32.378,
+          "e": 32.88
+        },
+        {
+          "w": "at",
+          "s": 32.88,
+          "e": 33.023
+        },
+        {
+          "w": "Key",
+          "s": 33.023,
+          "e": 33.238
+        },
+        {
+          "w": "West",
+          "s": 33.238,
+          "e": 33.525
+        },
+        {
+          "w": "International",
+          "s": 33.525,
+          "e": 34.457
+        },
+        {
+          "w": "Airport.",
+          "s": 34.457,
+          "e": 35.03
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 35.23
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.003
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-31/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-31-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-31/ccf-20261130-31.mp4"
 }

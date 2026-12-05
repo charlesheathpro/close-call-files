@@ -1,7 +1,604 @@
 {
   "short_id": "ccf-20261201-02",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T08:55:09Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 238 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"45cc9ab50a1eaa7ff03e897e458a03a1\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T07:23:29Z",
+  "duration": 34.296,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "He was hurt on a fishing boat off Oregon, and his way off hung from a single cable.",
+      "start": 0.05,
+      "end": 5.122,
+      "words": [
+        {
+          "w": "He",
+          "s": 0.05,
+          "e": 0.199
+        },
+        {
+          "w": "was",
+          "s": 0.199,
+          "e": 0.423
+        },
+        {
+          "w": "hurt",
+          "s": 0.423,
+          "e": 0.721
+        },
+        {
+          "w": "on",
+          "s": 0.721,
+          "e": 0.871
+        },
+        {
+          "w": "a",
+          "s": 0.871,
+          "e": 1.02
+        },
+        {
+          "w": "fishing",
+          "s": 1.02,
+          "e": 1.542
+        },
+        {
+          "w": "boat",
+          "s": 1.542,
+          "e": 1.84
+        },
+        {
+          "w": "off",
+          "s": 1.84,
+          "e": 2.064
+        },
+        {
+          "w": "Oregon,",
+          "s": 2.064,
+          "e": 2.586
+        },
+        {
+          "w": "and",
+          "s": 2.586,
+          "e": 2.81
+        },
+        {
+          "w": "his",
+          "s": 2.81,
+          "e": 3.034
+        },
+        {
+          "w": "way",
+          "s": 3.034,
+          "e": 3.258
+        },
+        {
+          "w": "off",
+          "s": 3.258,
+          "e": 3.481
+        },
+        {
+          "w": "hung",
+          "s": 3.481,
+          "e": 3.78
+        },
+        {
+          "w": "from",
+          "s": 3.78,
+          "e": 4.078
+        },
+        {
+          "w": "a",
+          "s": 4.078,
+          "e": 4.227
+        },
+        {
+          "w": "single",
+          "s": 4.227,
+          "e": 4.675
+        },
+        {
+          "w": "cable.",
+          "s": 4.675,
+          "e": 5.122
+        }
+      ]
+    },
+    {
+      "text": "He had a head injury from working aboard the fishing vessel Sea Spirit.",
+      "start": 5.342,
+      "end": 9.137,
+      "words": [
+        {
+          "w": "He",
+          "s": 5.342,
+          "e": 5.469
+        },
+        {
+          "w": "had",
+          "s": 5.469,
+          "e": 5.659
+        },
+        {
+          "w": "a",
+          "s": 5.659,
+          "e": 5.785
+        },
+        {
+          "w": "head",
+          "s": 5.785,
+          "e": 6.038
+        },
+        {
+          "w": "injury",
+          "s": 6.038,
+          "e": 6.418
+        },
+        {
+          "w": "from",
+          "s": 6.418,
+          "e": 6.671
+        },
+        {
+          "w": "working",
+          "s": 6.671,
+          "e": 7.113
+        },
+        {
+          "w": "aboard",
+          "s": 7.113,
+          "e": 7.493
+        },
+        {
+          "w": "the",
+          "s": 7.493,
+          "e": 7.683
+        },
+        {
+          "w": "fishing",
+          "s": 7.683,
+          "e": 8.125
+        },
+        {
+          "w": "vessel",
+          "s": 8.125,
+          "e": 8.505
+        },
+        {
+          "w": "Sea",
+          "s": 8.505,
+          "e": 8.695
+        },
+        {
+          "w": "Spirit.",
+          "s": 8.695,
+          "e": 9.137
+        }
+      ]
+    },
+    {
+      "text": "A Jayhawk crew from Coast Guard Air Station Astoria came in over the boat while it kept moving.",
+      "start": 9.357,
+      "end": 15.432,
+      "words": [
+        {
+          "w": "A",
+          "s": 9.357,
+          "e": 9.511
+        },
+        {
+          "w": "Jayhawk",
+          "s": 9.511,
+          "e": 10.049
+        },
+        {
+          "w": "crew",
+          "s": 10.049,
+          "e": 10.357
+        },
+        {
+          "w": "from",
+          "s": 10.357,
+          "e": 10.665
+        },
+        {
+          "w": "Coast",
+          "s": 10.665,
+          "e": 11.049
+        },
+        {
+          "w": "Guard",
+          "s": 11.049,
+          "e": 11.434
+        },
+        {
+          "w": "Air",
+          "s": 11.434,
+          "e": 11.664
+        },
+        {
+          "w": "Station",
+          "s": 11.664,
+          "e": 12.203
+        },
+        {
+          "w": "Astoria",
+          "s": 12.203,
+          "e": 12.741
+        },
+        {
+          "w": "came",
+          "s": 12.741,
+          "e": 13.048
+        },
+        {
+          "w": "in",
+          "s": 13.048,
+          "e": 13.202
+        },
+        {
+          "w": "over",
+          "s": 13.202,
+          "e": 13.51
+        },
+        {
+          "w": "the",
+          "s": 13.51,
+          "e": 13.74
+        },
+        {
+          "w": "boat",
+          "s": 13.74,
+          "e": 14.048
+        },
+        {
+          "w": "while",
+          "s": 14.048,
+          "e": 14.432
+        },
+        {
+          "w": "it",
+          "s": 14.432,
+          "e": 14.586
+        },
+        {
+          "w": "kept",
+          "s": 14.586,
+          "e": 14.894
+        },
+        {
+          "w": "moving.",
+          "s": 14.894,
+          "e": 15.432
+        }
+      ]
+    },
+    {
+      "text": "The pilot cannot see straight down, so the flight mechanic at the door talks the helicopter into position and runs the hoist.",
+      "start": 15.652,
+      "end": 23.711,
+      "words": [
+        {
+          "w": "The",
+          "s": 15.652,
+          "e": 15.885
+        },
+        {
+          "w": "pilot",
+          "s": 15.885,
+          "e": 16.272
+        },
+        {
+          "w": "cannot",
+          "s": 16.272,
+          "e": 16.737
+        },
+        {
+          "w": "see",
+          "s": 16.737,
+          "e": 16.969
+        },
+        {
+          "w": "straight",
+          "s": 16.969,
+          "e": 17.589
+        },
+        {
+          "w": "down,",
+          "s": 17.589,
+          "e": 17.977
+        },
+        {
+          "w": "so",
+          "s": 17.977,
+          "e": 18.132
+        },
+        {
+          "w": "the",
+          "s": 18.132,
+          "e": 18.364
+        },
+        {
+          "w": "flight",
+          "s": 18.364,
+          "e": 18.829
+        },
+        {
+          "w": "mechanic",
+          "s": 18.829,
+          "e": 19.449
+        },
+        {
+          "w": "at",
+          "s": 19.449,
+          "e": 19.604
+        },
+        {
+          "w": "the",
+          "s": 19.604,
+          "e": 19.837
+        },
+        {
+          "w": "door",
+          "s": 19.837,
+          "e": 20.146
+        },
+        {
+          "w": "talks",
+          "s": 20.146,
+          "e": 20.534
+        },
+        {
+          "w": "the",
+          "s": 20.534,
+          "e": 20.766
+        },
+        {
+          "w": "helicopter",
+          "s": 20.766,
+          "e": 21.541
+        },
+        {
+          "w": "into",
+          "s": 21.541,
+          "e": 21.851
+        },
+        {
+          "w": "position",
+          "s": 21.851,
+          "e": 22.471
+        },
+        {
+          "w": "and",
+          "s": 22.471,
+          "e": 22.704
+        },
+        {
+          "w": "runs",
+          "s": 22.704,
+          "e": 23.014
+        },
+        {
+          "w": "the",
+          "s": 23.014,
+          "e": 23.246
+        },
+        {
+          "w": "hoist.",
+          "s": 23.246,
+          "e": 23.711
+        }
+      ]
+    },
+    {
+      "text": "The basket went down to the deck, and minutes later it came back up with him inside.",
+      "start": 23.931,
+      "end": 28.776,
+      "words": [
+        {
+          "w": "The",
+          "s": 23.931,
+          "e": 24.145
+        },
+        {
+          "w": "basket",
+          "s": 24.145,
+          "e": 24.572
+        },
+        {
+          "w": "went",
+          "s": 24.572,
+          "e": 24.857
+        },
+        {
+          "w": "down",
+          "s": 24.857,
+          "e": 25.142
+        },
+        {
+          "w": "to",
+          "s": 25.142,
+          "e": 25.285
+        },
+        {
+          "w": "the",
+          "s": 25.285,
+          "e": 25.499
+        },
+        {
+          "w": "deck,",
+          "s": 25.499,
+          "e": 25.855
+        },
+        {
+          "w": "and",
+          "s": 25.855,
+          "e": 26.069
+        },
+        {
+          "w": "minutes",
+          "s": 26.069,
+          "e": 26.567
+        },
+        {
+          "w": "later",
+          "s": 26.567,
+          "e": 26.924
+        },
+        {
+          "w": "it",
+          "s": 26.924,
+          "e": 27.066
+        },
+        {
+          "w": "came",
+          "s": 27.066,
+          "e": 27.351
+        },
+        {
+          "w": "back",
+          "s": 27.351,
+          "e": 27.636
+        },
+        {
+          "w": "up",
+          "s": 27.636,
+          "e": 27.779
+        },
+        {
+          "w": "with",
+          "s": 27.779,
+          "e": 28.064
+        },
+        {
+          "w": "him",
+          "s": 28.064,
+          "e": 28.278
+        },
+        {
+          "w": "inside.",
+          "s": 28.278,
+          "e": 28.776
+        }
+      ]
+    },
+    {
+      "text": "The Jayhawk crew flew him to Legacy Emanuel Hospital in Portland for treatment.",
+      "start": 28.996,
+      "end": 34.096,
+      "words": [
+        {
+          "w": "The",
+          "s": 28.996,
+          "e": 29.225
+        },
+        {
+          "w": "Jayhawk",
+          "s": 29.225,
+          "e": 29.758
+        },
+        {
+          "w": "crew",
+          "s": 29.758,
+          "e": 30.062
+        },
+        {
+          "w": "flew",
+          "s": 30.062,
+          "e": 30.366
+        },
+        {
+          "w": "him",
+          "s": 30.366,
+          "e": 30.595
+        },
+        {
+          "w": "to",
+          "s": 30.595,
+          "e": 30.747
+        },
+        {
+          "w": "Legacy",
+          "s": 30.747,
+          "e": 31.204
+        },
+        {
+          "w": "Emanuel",
+          "s": 31.204,
+          "e": 31.736
+        },
+        {
+          "w": "Hospital",
+          "s": 31.736,
+          "e": 32.345
+        },
+        {
+          "w": "in",
+          "s": 32.345,
+          "e": 32.498
+        },
+        {
+          "w": "Portland",
+          "s": 32.498,
+          "e": 33.106
+        },
+        {
+          "w": "for",
+          "s": 33.106,
+          "e": 33.335
+        },
+        {
+          "w": "treatment.",
+          "s": 33.335,
+          "e": 34.096
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 34.3
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.004
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-02/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-02-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-02/ccf-20261201-02.mp4"
 }

@@ -1,7 +1,417 @@
 {
   "short_id": "ccf-20261130-34",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T05:03:48Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 165 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"366f109a1c3df2d225e76aa1d69d9e3a\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T07:30:28Z",
+  "duration": 24.985,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "This diver rode a basket off a moving fishing boat, thirty miles out.",
+      "start": 0.05,
+      "end": 4.369,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.343
+        },
+        {
+          "w": "diver",
+          "s": 0.343,
+          "e": 0.709
+        },
+        {
+          "w": "rode",
+          "s": 0.709,
+          "e": 1.002
+        },
+        {
+          "w": "a",
+          "s": 1.002,
+          "e": 1.148
+        },
+        {
+          "w": "basket",
+          "s": 1.148,
+          "e": 1.587
+        },
+        {
+          "w": "off",
+          "s": 1.587,
+          "e": 1.807
+        },
+        {
+          "w": "a",
+          "s": 1.807,
+          "e": 1.953
+        },
+        {
+          "w": "moving",
+          "s": 1.953,
+          "e": 2.392
+        },
+        {
+          "w": "fishing",
+          "s": 2.392,
+          "e": 2.905
+        },
+        {
+          "w": "boat,",
+          "s": 2.905,
+          "e": 3.271
+        },
+        {
+          "w": "thirty",
+          "s": 3.271,
+          "e": 3.71
+        },
+        {
+          "w": "miles",
+          "s": 3.71,
+          "e": 4.076
+        },
+        {
+          "w": "out.",
+          "s": 4.076,
+          "e": 4.368
+        }
+      ]
+    },
+    {
+      "text": "He was sixty, and the boat was offshore of Louisiana's Atchafalaya River.",
+      "start": 4.588,
+      "end": 9.444,
+      "words": [
+        {
+          "w": "He",
+          "s": 4.588,
+          "e": 4.745
+        },
+        {
+          "w": "was",
+          "s": 4.745,
+          "e": 4.98
+        },
+        {
+          "w": "sixty,",
+          "s": 4.98,
+          "e": 5.45
+        },
+        {
+          "w": "and",
+          "s": 5.45,
+          "e": 5.685
+        },
+        {
+          "w": "the",
+          "s": 5.685,
+          "e": 5.92
+        },
+        {
+          "w": "boat",
+          "s": 5.92,
+          "e": 6.233
+        },
+        {
+          "w": "was",
+          "s": 6.233,
+          "e": 6.468
+        },
+        {
+          "w": "offshore",
+          "s": 6.468,
+          "e": 7.095
+        },
+        {
+          "w": "of",
+          "s": 7.095,
+          "e": 7.251
+        },
+        {
+          "w": "Louisiana's",
+          "s": 7.251,
+          "e": 8.113
+        },
+        {
+          "w": "Atchafalaya",
+          "s": 8.113,
+          "e": 8.974
+        },
+        {
+          "w": "River.",
+          "s": 8.974,
+          "e": 9.444
+        }
+      ]
+    },
+    {
+      "text": "A Dolphin crew from Air Station New Orleans got there at seven oh three that evening.",
+      "start": 9.664,
+      "end": 15.026,
+      "words": [
+        {
+          "w": "A",
+          "s": 9.664,
+          "e": 9.815
+        },
+        {
+          "w": "Dolphin",
+          "s": 9.815,
+          "e": 10.344
+        },
+        {
+          "w": "crew",
+          "s": 10.344,
+          "e": 10.646
+        },
+        {
+          "w": "from",
+          "s": 10.646,
+          "e": 10.948
+        },
+        {
+          "w": "Air",
+          "s": 10.948,
+          "e": 11.175
+        },
+        {
+          "w": "Station",
+          "s": 11.175,
+          "e": 11.703
+        },
+        {
+          "w": "New",
+          "s": 11.703,
+          "e": 11.93
+        },
+        {
+          "w": "Orleans",
+          "s": 11.93,
+          "e": 12.458
+        },
+        {
+          "w": "got",
+          "s": 12.458,
+          "e": 12.685
+        },
+        {
+          "w": "there",
+          "s": 12.685,
+          "e": 13.063
+        },
+        {
+          "w": "at",
+          "s": 13.063,
+          "e": 13.214
+        },
+        {
+          "w": "seven",
+          "s": 13.214,
+          "e": 13.591
+        },
+        {
+          "w": "oh",
+          "s": 13.591,
+          "e": 13.742
+        },
+        {
+          "w": "three",
+          "s": 13.742,
+          "e": 14.12
+        },
+        {
+          "w": "that",
+          "s": 14.12,
+          "e": 14.422
+        },
+        {
+          "w": "evening.",
+          "s": 14.422,
+          "e": 15.026
+        }
+      ]
+    },
+    {
+      "text": "A second Coast Guard plane circled overhead as cover, relaying radio calls.",
+      "start": 15.246,
+      "end": 20.413,
+      "words": [
+        {
+          "w": "A",
+          "s": 15.246,
+          "e": 15.405
+        },
+        {
+          "w": "second",
+          "s": 15.405,
+          "e": 15.882
+        },
+        {
+          "w": "Coast",
+          "s": 15.882,
+          "e": 16.28
+        },
+        {
+          "w": "Guard",
+          "s": 16.28,
+          "e": 16.677
+        },
+        {
+          "w": "plane",
+          "s": 16.677,
+          "e": 17.075
+        },
+        {
+          "w": "circled",
+          "s": 17.075,
+          "e": 17.631
+        },
+        {
+          "w": "overhead",
+          "s": 17.631,
+          "e": 18.267
+        },
+        {
+          "w": "as",
+          "s": 18.267,
+          "e": 18.426
+        },
+        {
+          "w": "cover,",
+          "s": 18.426,
+          "e": 18.903
+        },
+        {
+          "w": "relaying",
+          "s": 18.903,
+          "e": 19.539
+        },
+        {
+          "w": "radio",
+          "s": 19.539,
+          "e": 19.936
+        },
+        {
+          "w": "calls.",
+          "s": 19.936,
+          "e": 20.413
+        }
+      ]
+    },
+    {
+      "text": "The Dolphin crew hoisted the diver into the cabin and medevaced him.",
+      "start": 20.633,
+      "end": 24.785,
+      "words": [
+        {
+          "w": "The",
+          "s": 20.633,
+          "e": 20.852
+        },
+        {
+          "w": "Dolphin",
+          "s": 20.852,
+          "e": 21.362
+        },
+        {
+          "w": "crew",
+          "s": 21.362,
+          "e": 21.653
+        },
+        {
+          "w": "hoisted",
+          "s": 21.653,
+          "e": 22.163
+        },
+        {
+          "w": "the",
+          "s": 22.163,
+          "e": 22.381
+        },
+        {
+          "w": "diver",
+          "s": 22.381,
+          "e": 22.746
+        },
+        {
+          "w": "into",
+          "s": 22.746,
+          "e": 23.037
+        },
+        {
+          "w": "the",
+          "s": 23.037,
+          "e": 23.255
+        },
+        {
+          "w": "cabin",
+          "s": 23.255,
+          "e": 23.62
+        },
+        {
+          "w": "and",
+          "s": 23.62,
+          "e": 23.838
+        },
+        {
+          "w": "medevaced",
+          "s": 23.838,
+          "e": 24.494
+        },
+        {
+          "w": "him.",
+          "s": 24.494,
+          "e": 24.785
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 25.0
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.015
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-34/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-34-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-34/ccf-20261130-34.mp4"
 }

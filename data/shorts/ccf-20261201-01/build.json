@@ -1,7 +1,609 @@
 {
   "short_id": "ccf-20261201-01",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T08:55:08Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 249 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"99e38404f019d01e7d071aae970e2f4c\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T07:25:13Z",
+  "duration": 36.772,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "Twenty four miles off Oregon, a rescue litter swung up off a fishing boat still running through whitecaps.",
+      "start": 0.05,
+      "end": 6.551,
+      "words": [
+        {
+          "w": "Twenty",
+          "s": 0.05,
+          "e": 0.479
+        },
+        {
+          "w": "four",
+          "s": 0.479,
+          "e": 0.764
+        },
+        {
+          "w": "miles",
+          "s": 0.764,
+          "e": 1.122
+        },
+        {
+          "w": "off",
+          "s": 1.122,
+          "e": 1.336
+        },
+        {
+          "w": "Oregon,",
+          "s": 1.336,
+          "e": 1.836
+        },
+        {
+          "w": "a",
+          "s": 1.836,
+          "e": 1.979
+        },
+        {
+          "w": "rescue",
+          "s": 1.979,
+          "e": 2.407
+        },
+        {
+          "w": "litter",
+          "s": 2.407,
+          "e": 2.836
+        },
+        {
+          "w": "swung",
+          "s": 2.836,
+          "e": 3.193
+        },
+        {
+          "w": "up",
+          "s": 3.193,
+          "e": 3.336
+        },
+        {
+          "w": "off",
+          "s": 3.336,
+          "e": 3.55
+        },
+        {
+          "w": "a",
+          "s": 3.55,
+          "e": 3.693
+        },
+        {
+          "w": "fishing",
+          "s": 3.693,
+          "e": 4.193
+        },
+        {
+          "w": "boat",
+          "s": 4.193,
+          "e": 4.479
+        },
+        {
+          "w": "still",
+          "s": 4.479,
+          "e": 4.836
+        },
+        {
+          "w": "running",
+          "s": 4.836,
+          "e": 5.336
+        },
+        {
+          "w": "through",
+          "s": 5.336,
+          "e": 5.836
+        },
+        {
+          "w": "whitecaps.",
+          "s": 5.836,
+          "e": 6.551
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard Dolphin helicopter crew from Air Facility Newport had come for a man aboard the Western Breeze.",
+      "start": 6.771,
+      "end": 14.517,
+      "words": [
+        {
+          "w": "A",
+          "s": 6.771,
+          "e": 6.937
+        },
+        {
+          "w": "Coast",
+          "s": 6.937,
+          "e": 7.354
+        },
+        {
+          "w": "Guard",
+          "s": 7.354,
+          "e": 7.77
+        },
+        {
+          "w": "Dolphin",
+          "s": 7.77,
+          "e": 8.353
+        },
+        {
+          "w": "helicopter",
+          "s": 8.353,
+          "e": 9.186
+        },
+        {
+          "w": "crew",
+          "s": 9.186,
+          "e": 9.519
+        },
+        {
+          "w": "from",
+          "s": 9.519,
+          "e": 9.852
+        },
+        {
+          "w": "Air",
+          "s": 9.852,
+          "e": 10.102
+        },
+        {
+          "w": "Facility",
+          "s": 10.102,
+          "e": 10.769
+        },
+        {
+          "w": "Newport",
+          "s": 10.769,
+          "e": 11.352
+        },
+        {
+          "w": "had",
+          "s": 11.352,
+          "e": 11.601
+        },
+        {
+          "w": "come",
+          "s": 11.601,
+          "e": 11.935
+        },
+        {
+          "w": "for",
+          "s": 11.935,
+          "e": 12.184
+        },
+        {
+          "w": "a",
+          "s": 12.184,
+          "e": 12.351
+        },
+        {
+          "w": "man",
+          "s": 12.351,
+          "e": 12.601
+        },
+        {
+          "w": "aboard",
+          "s": 12.601,
+          "e": 13.101
+        },
+        {
+          "w": "the",
+          "s": 13.101,
+          "e": 13.351
+        },
+        {
+          "w": "Western",
+          "s": 13.351,
+          "e": 13.934
+        },
+        {
+          "w": "Breeze.",
+          "s": 13.934,
+          "e": 14.517
+        }
+      ]
+    },
+    {
+      "text": "Boats keep moving slowly into the wind during a hoist, so the pilot has a steady target to hover beside.",
+      "start": 14.737,
+      "end": 21.536,
+      "words": [
+        {
+          "w": "Boats",
+          "s": 14.737,
+          "e": 15.127
+        },
+        {
+          "w": "keep",
+          "s": 15.127,
+          "e": 15.44
+        },
+        {
+          "w": "moving",
+          "s": 15.44,
+          "e": 15.909
+        },
+        {
+          "w": "slowly",
+          "s": 15.909,
+          "e": 16.378
+        },
+        {
+          "w": "into",
+          "s": 16.378,
+          "e": 16.691
+        },
+        {
+          "w": "the",
+          "s": 16.691,
+          "e": 16.925
+        },
+        {
+          "w": "wind",
+          "s": 16.925,
+          "e": 17.238
+        },
+        {
+          "w": "during",
+          "s": 17.238,
+          "e": 17.707
+        },
+        {
+          "w": "a",
+          "s": 17.707,
+          "e": 17.863
+        },
+        {
+          "w": "hoist,",
+          "s": 17.863,
+          "e": 18.332
+        },
+        {
+          "w": "so",
+          "s": 18.332,
+          "e": 18.488
+        },
+        {
+          "w": "the",
+          "s": 18.488,
+          "e": 18.723
+        },
+        {
+          "w": "pilot",
+          "s": 18.723,
+          "e": 19.113
+        },
+        {
+          "w": "has",
+          "s": 19.113,
+          "e": 19.348
+        },
+        {
+          "w": "a",
+          "s": 19.348,
+          "e": 19.504
+        },
+        {
+          "w": "steady",
+          "s": 19.504,
+          "e": 19.973
+        },
+        {
+          "w": "target",
+          "s": 19.973,
+          "e": 20.442
+        },
+        {
+          "w": "to",
+          "s": 20.442,
+          "e": 20.599
+        },
+        {
+          "w": "hover",
+          "s": 20.599,
+          "e": 20.989
+        },
+        {
+          "w": "beside.",
+          "s": 20.989,
+          "e": 21.536
+        }
+      ]
+    },
+    {
+      "text": "The litter cleared the deck and spun in the rotor wash as the cable reeled it up.",
+      "start": 21.756,
+      "end": 26.369,
+      "words": [
+        {
+          "w": "The",
+          "s": 21.756,
+          "e": 21.969
+        },
+        {
+          "w": "litter",
+          "s": 21.969,
+          "e": 22.395
+        },
+        {
+          "w": "cleared",
+          "s": 22.395,
+          "e": 22.892
+        },
+        {
+          "w": "the",
+          "s": 22.892,
+          "e": 23.105
+        },
+        {
+          "w": "deck",
+          "s": 23.105,
+          "e": 23.389
+        },
+        {
+          "w": "and",
+          "s": 23.389,
+          "e": 23.601
+        },
+        {
+          "w": "spun",
+          "s": 23.601,
+          "e": 23.885
+        },
+        {
+          "w": "in",
+          "s": 23.885,
+          "e": 24.027
+        },
+        {
+          "w": "the",
+          "s": 24.027,
+          "e": 24.24
+        },
+        {
+          "w": "rotor",
+          "s": 24.24,
+          "e": 24.595
+        },
+        {
+          "w": "wash",
+          "s": 24.595,
+          "e": 24.879
+        },
+        {
+          "w": "as",
+          "s": 24.879,
+          "e": 25.021
+        },
+        {
+          "w": "the",
+          "s": 25.021,
+          "e": 25.234
+        },
+        {
+          "w": "cable",
+          "s": 25.234,
+          "e": 25.588
+        },
+        {
+          "w": "reeled",
+          "s": 25.588,
+          "e": 26.014
+        },
+        {
+          "w": "it",
+          "s": 26.014,
+          "e": 26.156
+        },
+        {
+          "w": "up.",
+          "s": 26.156,
+          "e": 26.369
+        }
+      ]
+    },
+    {
+      "text": "At the door, the flight mechanic grabbed the frame and pulled it in.",
+      "start": 26.589,
+      "end": 30.088,
+      "words": [
+        {
+          "w": "At",
+          "s": 26.589,
+          "e": 26.714
+        },
+        {
+          "w": "the",
+          "s": 26.714,
+          "e": 26.901
+        },
+        {
+          "w": "door,",
+          "s": 26.901,
+          "e": 27.214
+        },
+        {
+          "w": "the",
+          "s": 27.214,
+          "e": 27.401
+        },
+        {
+          "w": "flight",
+          "s": 27.401,
+          "e": 27.776
+        },
+        {
+          "w": "mechanic",
+          "s": 27.776,
+          "e": 28.276
+        },
+        {
+          "w": "grabbed",
+          "s": 28.276,
+          "e": 28.713
+        },
+        {
+          "w": "the",
+          "s": 28.713,
+          "e": 28.901
+        },
+        {
+          "w": "frame",
+          "s": 28.901,
+          "e": 29.213
+        },
+        {
+          "w": "and",
+          "s": 29.213,
+          "e": 29.401
+        },
+        {
+          "w": "pulled",
+          "s": 29.401,
+          "e": 29.775
+        },
+        {
+          "w": "it",
+          "s": 29.775,
+          "e": 29.9
+        },
+        {
+          "w": "in.",
+          "s": 29.9,
+          "e": 30.088
+        }
+      ]
+    },
+    {
+      "text": "The Newport crew had the man aboard the Dolphin, medically evacuated from the Western Breeze.",
+      "start": 30.308,
+      "end": 36.572,
+      "words": [
+        {
+          "w": "The",
+          "s": 30.308,
+          "e": 30.546
+        },
+        {
+          "w": "Newport",
+          "s": 30.546,
+          "e": 31.101
+        },
+        {
+          "w": "crew",
+          "s": 31.101,
+          "e": 31.418
+        },
+        {
+          "w": "had",
+          "s": 31.418,
+          "e": 31.656
+        },
+        {
+          "w": "the",
+          "s": 31.656,
+          "e": 31.894
+        },
+        {
+          "w": "man",
+          "s": 31.894,
+          "e": 32.131
+        },
+        {
+          "w": "aboard",
+          "s": 32.131,
+          "e": 32.607
+        },
+        {
+          "w": "the",
+          "s": 32.607,
+          "e": 32.845
+        },
+        {
+          "w": "Dolphin,",
+          "s": 32.845,
+          "e": 33.479
+        },
+        {
+          "w": "medically",
+          "s": 33.479,
+          "e": 34.193
+        },
+        {
+          "w": "evacuated",
+          "s": 34.193,
+          "e": 34.907
+        },
+        {
+          "w": "from",
+          "s": 34.907,
+          "e": 35.224
+        },
+        {
+          "w": "the",
+          "s": 35.224,
+          "e": 35.462
+        },
+        {
+          "w": "Western",
+          "s": 35.462,
+          "e": 36.017
+        },
+        {
+          "w": "Breeze.",
+          "s": 36.017,
+          "e": 36.572
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 36.8
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.028
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-01/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-01-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-01/ccf-20261201-01.mp4"
 }
