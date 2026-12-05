@@ -1,7 +1,589 @@
 {
   "short_id": "ccf-20261130-04",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T08:57:02Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 236 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"bc487c5047ba31d9f61e63d926adcb99\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T10:40:55Z",
+  "duration": 33.861,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "This seventy-year-old man was ten miles out to sea when he needed a hospital.",
+      "start": 0.05,
+      "end": 4.949,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.351
+        },
+        {
+          "w": "seventy-year-old",
+          "s": 0.351,
+          "e": 1.557
+        },
+        {
+          "w": "man",
+          "s": 1.557,
+          "e": 1.783
+        },
+        {
+          "w": "was",
+          "s": 1.783,
+          "e": 2.01
+        },
+        {
+          "w": "ten",
+          "s": 2.01,
+          "e": 2.236
+        },
+        {
+          "w": "miles",
+          "s": 2.236,
+          "e": 2.612
+        },
+        {
+          "w": "out",
+          "s": 2.612,
+          "e": 2.839
+        },
+        {
+          "w": "to",
+          "s": 2.839,
+          "e": 2.989
+        },
+        {
+          "w": "sea",
+          "s": 2.989,
+          "e": 3.215
+        },
+        {
+          "w": "when",
+          "s": 3.215,
+          "e": 3.517
+        },
+        {
+          "w": "he",
+          "s": 3.517,
+          "e": 3.668
+        },
+        {
+          "w": "needed",
+          "s": 3.668,
+          "e": 4.12
+        },
+        {
+          "w": "a",
+          "s": 4.12,
+          "e": 4.27
+        },
+        {
+          "w": "hospital.",
+          "s": 4.27,
+          "e": 4.949
+        }
+      ]
+    },
+    {
+      "text": "A Jayhawk crew from Coast Guard Air Station Cape Cod flew out off Cohasset, Massachusetts.",
+      "start": 5.169,
+      "end": 11.126,
+      "words": [
+        {
+          "w": "A",
+          "s": 5.169,
+          "e": 5.324
+        },
+        {
+          "w": "Jayhawk",
+          "s": 5.324,
+          "e": 5.865
+        },
+        {
+          "w": "crew",
+          "s": 5.865,
+          "e": 6.175
+        },
+        {
+          "w": "from",
+          "s": 6.175,
+          "e": 6.484
+        },
+        {
+          "w": "Coast",
+          "s": 6.484,
+          "e": 6.871
+        },
+        {
+          "w": "Guard",
+          "s": 6.871,
+          "e": 7.258
+        },
+        {
+          "w": "Air",
+          "s": 7.258,
+          "e": 7.49
+        },
+        {
+          "w": "Station",
+          "s": 7.49,
+          "e": 8.032
+        },
+        {
+          "w": "Cape",
+          "s": 8.032,
+          "e": 8.341
+        },
+        {
+          "w": "Cod",
+          "s": 8.341,
+          "e": 8.573
+        },
+        {
+          "w": "flew",
+          "s": 8.573,
+          "e": 8.883
+        },
+        {
+          "w": "out",
+          "s": 8.883,
+          "e": 9.115
+        },
+        {
+          "w": "off",
+          "s": 9.115,
+          "e": 9.347
+        },
+        {
+          "w": "Cohasset,",
+          "s": 9.347,
+          "e": 10.043
+        },
+        {
+          "w": "Massachusetts.",
+          "s": 10.043,
+          "e": 11.126
+        }
+      ]
+    },
+    {
+      "text": "The rescue swimmer rode the cable down toward the boat as it kept moving through the chop.",
+      "start": 11.346,
+      "end": 16.61,
+      "words": [
+        {
+          "w": "The",
+          "s": 11.346,
+          "e": 11.56
+        },
+        {
+          "w": "rescue",
+          "s": 11.56,
+          "e": 11.987
+        },
+        {
+          "w": "swimmer",
+          "s": 11.987,
+          "e": 12.484
+        },
+        {
+          "w": "rode",
+          "s": 12.484,
+          "e": 12.769
+        },
+        {
+          "w": "the",
+          "s": 12.769,
+          "e": 12.982
+        },
+        {
+          "w": "cable",
+          "s": 12.982,
+          "e": 13.338
+        },
+        {
+          "w": "down",
+          "s": 13.338,
+          "e": 13.622
+        },
+        {
+          "w": "toward",
+          "s": 13.622,
+          "e": 14.049
+        },
+        {
+          "w": "the",
+          "s": 14.049,
+          "e": 14.263
+        },
+        {
+          "w": "boat",
+          "s": 14.263,
+          "e": 14.547
+        },
+        {
+          "w": "as",
+          "s": 14.547,
+          "e": 14.689
+        },
+        {
+          "w": "it",
+          "s": 14.689,
+          "e": 14.832
+        },
+        {
+          "w": "kept",
+          "s": 14.832,
+          "e": 15.116
+        },
+        {
+          "w": "moving",
+          "s": 15.116,
+          "e": 15.543
+        },
+        {
+          "w": "through",
+          "s": 15.543,
+          "e": 16.041
+        },
+        {
+          "w": "the",
+          "s": 16.041,
+          "e": 16.254
+        },
+        {
+          "w": "chop.",
+          "s": 16.254,
+          "e": 16.61
+        }
+      ]
+    },
+    {
+      "text": "During a hoist the boat holds a steady course and speed, so the pilot can match it and keep the cable from swinging.",
+      "start": 16.83,
+      "end": 23.883,
+      "words": [
+        {
+          "w": "During",
+          "s": 16.83,
+          "e": 17.271
+        },
+        {
+          "w": "a",
+          "s": 17.271,
+          "e": 17.418
+        },
+        {
+          "w": "hoist",
+          "s": 17.418,
+          "e": 17.785
+        },
+        {
+          "w": "the",
+          "s": 17.785,
+          "e": 18.005
+        },
+        {
+          "w": "boat",
+          "s": 18.005,
+          "e": 18.299
+        },
+        {
+          "w": "holds",
+          "s": 18.299,
+          "e": 18.667
+        },
+        {
+          "w": "a",
+          "s": 18.667,
+          "e": 18.814
+        },
+        {
+          "w": "steady",
+          "s": 18.814,
+          "e": 19.254
+        },
+        {
+          "w": "course",
+          "s": 19.254,
+          "e": 19.695
+        },
+        {
+          "w": "and",
+          "s": 19.695,
+          "e": 19.916
+        },
+        {
+          "w": "speed,",
+          "s": 19.916,
+          "e": 20.356
+        },
+        {
+          "w": "so",
+          "s": 20.356,
+          "e": 20.503
+        },
+        {
+          "w": "the",
+          "s": 20.503,
+          "e": 20.724
+        },
+        {
+          "w": "pilot",
+          "s": 20.724,
+          "e": 21.091
+        },
+        {
+          "w": "can",
+          "s": 21.091,
+          "e": 21.312
+        },
+        {
+          "w": "match",
+          "s": 21.312,
+          "e": 21.679
+        },
+        {
+          "w": "it",
+          "s": 21.679,
+          "e": 21.826
+        },
+        {
+          "w": "and",
+          "s": 21.826,
+          "e": 22.046
+        },
+        {
+          "w": "keep",
+          "s": 22.046,
+          "e": 22.34
+        },
+        {
+          "w": "the",
+          "s": 22.34,
+          "e": 22.561
+        },
+        {
+          "w": "cable",
+          "s": 22.561,
+          "e": 22.928
+        },
+        {
+          "w": "from",
+          "s": 22.928,
+          "e": 23.222
+        },
+        {
+          "w": "swinging.",
+          "s": 23.222,
+          "e": 23.883
+        }
+      ]
+    },
+    {
+      "text": "Then the flight mechanic sent down a litter, and he was strapped in on deck.",
+      "start": 24.103,
+      "end": 28.139,
+      "words": [
+        {
+          "w": "Then",
+          "s": 24.103,
+          "e": 24.359
+        },
+        {
+          "w": "the",
+          "s": 24.359,
+          "e": 24.552
+        },
+        {
+          "w": "flight",
+          "s": 24.552,
+          "e": 24.936
+        },
+        {
+          "w": "mechanic",
+          "s": 24.936,
+          "e": 25.449
+        },
+        {
+          "w": "sent",
+          "s": 25.449,
+          "e": 25.705
+        },
+        {
+          "w": "down",
+          "s": 25.705,
+          "e": 25.961
+        },
+        {
+          "w": "a",
+          "s": 25.961,
+          "e": 26.089
+        },
+        {
+          "w": "litter,",
+          "s": 26.089,
+          "e": 26.538
+        },
+        {
+          "w": "and",
+          "s": 26.538,
+          "e": 26.73
+        },
+        {
+          "w": "he",
+          "s": 26.73,
+          "e": 26.858
+        },
+        {
+          "w": "was",
+          "s": 26.858,
+          "e": 27.05
+        },
+        {
+          "w": "strapped",
+          "s": 27.05,
+          "e": 27.563
+        },
+        {
+          "w": "in",
+          "s": 27.563,
+          "e": 27.691
+        },
+        {
+          "w": "on",
+          "s": 27.691,
+          "e": 27.819
+        },
+        {
+          "w": "deck.",
+          "s": 27.819,
+          "e": 28.139
+        }
+      ]
+    },
+    {
+      "text": "The Cape Cod aircrew hoisted him up and flew him to Massachusetts General Hospital.",
+      "start": 28.359,
+      "end": 33.661,
+      "words": [
+        {
+          "w": "The",
+          "s": 28.359,
+          "e": 28.586
+        },
+        {
+          "w": "Cape",
+          "s": 28.586,
+          "e": 28.889
+        },
+        {
+          "w": "Cod",
+          "s": 28.889,
+          "e": 29.117
+        },
+        {
+          "w": "aircrew",
+          "s": 29.117,
+          "e": 29.647
+        },
+        {
+          "w": "hoisted",
+          "s": 29.647,
+          "e": 30.177
+        },
+        {
+          "w": "him",
+          "s": 30.177,
+          "e": 30.404
+        },
+        {
+          "w": "up",
+          "s": 30.404,
+          "e": 30.556
+        },
+        {
+          "w": "and",
+          "s": 30.556,
+          "e": 30.783
+        },
+        {
+          "w": "flew",
+          "s": 30.783,
+          "e": 31.086
+        },
+        {
+          "w": "him",
+          "s": 31.086,
+          "e": 31.313
+        },
+        {
+          "w": "to",
+          "s": 31.313,
+          "e": 31.465
+        },
+        {
+          "w": "Massachusetts",
+          "s": 31.465,
+          "e": 32.449
+        },
+        {
+          "w": "General",
+          "s": 32.449,
+          "e": 32.98
+        },
+        {
+          "w": "Hospital.",
+          "s": 32.98,
+          "e": 33.661
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 33.87
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.006
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.4
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-04/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-04-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-04/ccf-20261130-04.mp4"
 }

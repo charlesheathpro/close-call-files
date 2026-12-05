@@ -1,7 +1,596 @@
 {
   "short_id": "ccf-20261130-09",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T13:06:00Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 247 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"7d1cb7dff2c0403f47ca41f7273345ce\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T10:35:47Z",
+  "duration": 35.56,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "This destroyer fired missiles straight up out of its own deck.",
+      "start": 0.05,
+      "end": 3.282,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.299
+        },
+        {
+          "w": "destroyer",
+          "s": 0.299,
+          "e": 0.858
+        },
+        {
+          "w": "fired",
+          "s": 0.858,
+          "e": 1.169
+        },
+        {
+          "w": "missiles",
+          "s": 1.169,
+          "e": 1.666
+        },
+        {
+          "w": "straight",
+          "s": 1.666,
+          "e": 2.163
+        },
+        {
+          "w": "up",
+          "s": 2.163,
+          "e": 2.288
+        },
+        {
+          "w": "out",
+          "s": 2.288,
+          "e": 2.474
+        },
+        {
+          "w": "of",
+          "s": 2.474,
+          "e": 2.598
+        },
+        {
+          "w": "its",
+          "s": 2.598,
+          "e": 2.785
+        },
+        {
+          "w": "own",
+          "s": 2.785,
+          "e": 2.971
+        },
+        {
+          "w": "deck.",
+          "s": 2.971,
+          "e": 3.282
+        }
+      ]
+    },
+    {
+      "text": "It was USS Arleigh Burke, the first ship of the destroyer class that carries its name.",
+      "start": 3.502,
+      "end": 9.045,
+      "words": [
+        {
+          "w": "It",
+          "s": 3.502,
+          "e": 3.658
+        },
+        {
+          "w": "was",
+          "s": 3.658,
+          "e": 3.892
+        },
+        {
+          "w": "USS",
+          "s": 3.892,
+          "e": 4.127
+        },
+        {
+          "w": "Arleigh",
+          "s": 4.127,
+          "e": 4.673
+        },
+        {
+          "w": "Burke,",
+          "s": 4.673,
+          "e": 5.142
+        },
+        {
+          "w": "the",
+          "s": 5.142,
+          "e": 5.376
+        },
+        {
+          "w": "first",
+          "s": 5.376,
+          "e": 5.766
+        },
+        {
+          "w": "ship",
+          "s": 5.766,
+          "e": 6.078
+        },
+        {
+          "w": "of",
+          "s": 6.078,
+          "e": 6.235
+        },
+        {
+          "w": "the",
+          "s": 6.235,
+          "e": 6.469
+        },
+        {
+          "w": "destroyer",
+          "s": 6.469,
+          "e": 7.171
+        },
+        {
+          "w": "class",
+          "s": 7.171,
+          "e": 7.562
+        },
+        {
+          "w": "that",
+          "s": 7.562,
+          "e": 7.874
+        },
+        {
+          "w": "carries",
+          "s": 7.874,
+          "e": 8.421
+        },
+        {
+          "w": "its",
+          "s": 8.421,
+          "e": 8.655
+        },
+        {
+          "w": "name.",
+          "s": 8.655,
+          "e": 9.045
+        }
+      ]
+    },
+    {
+      "text": "Out in the Atlantic, it was running its Combat System Ship Qualification Trials.",
+      "start": 9.265,
+      "end": 14.516,
+      "words": [
+        {
+          "w": "Out",
+          "s": 9.265,
+          "e": 9.497
+        },
+        {
+          "w": "in",
+          "s": 9.497,
+          "e": 9.651
+        },
+        {
+          "w": "the",
+          "s": 9.651,
+          "e": 9.883
+        },
+        {
+          "w": "Atlantic,",
+          "s": 9.883,
+          "e": 10.578
+        },
+        {
+          "w": "it",
+          "s": 10.578,
+          "e": 10.732
+        },
+        {
+          "w": "was",
+          "s": 10.732,
+          "e": 10.964
+        },
+        {
+          "w": "running",
+          "s": 10.964,
+          "e": 11.505
+        },
+        {
+          "w": "its",
+          "s": 11.505,
+          "e": 11.736
+        },
+        {
+          "w": "Combat",
+          "s": 11.736,
+          "e": 12.2
+        },
+        {
+          "w": "System",
+          "s": 12.2,
+          "e": 12.663
+        },
+        {
+          "w": "Ship",
+          "s": 12.663,
+          "e": 12.972
+        },
+        {
+          "w": "Qualification",
+          "s": 12.972,
+          "e": 13.976
+        },
+        {
+          "w": "Trials.",
+          "s": 13.976,
+          "e": 14.516
+        }
+      ]
+    },
+    {
+      "text": "Each missile waits in a sealed cell below the deck, and its rocket motor lights right inside the cell.",
+      "start": 14.736,
+      "end": 20.979,
+      "words": [
+        {
+          "w": "Each",
+          "s": 14.736,
+          "e": 15.03
+        },
+        {
+          "w": "missile",
+          "s": 15.03,
+          "e": 15.544
+        },
+        {
+          "w": "waits",
+          "s": 15.544,
+          "e": 15.911
+        },
+        {
+          "w": "in",
+          "s": 15.911,
+          "e": 16.058
+        },
+        {
+          "w": "a",
+          "s": 16.058,
+          "e": 16.205
+        },
+        {
+          "w": "sealed",
+          "s": 16.205,
+          "e": 16.646
+        },
+        {
+          "w": "cell",
+          "s": 16.646,
+          "e": 16.94
+        },
+        {
+          "w": "below",
+          "s": 16.94,
+          "e": 17.307
+        },
+        {
+          "w": "the",
+          "s": 17.307,
+          "e": 17.527
+        },
+        {
+          "w": "deck,",
+          "s": 17.527,
+          "e": 17.894
+        },
+        {
+          "w": "and",
+          "s": 17.894,
+          "e": 18.115
+        },
+        {
+          "w": "its",
+          "s": 18.115,
+          "e": 18.335
+        },
+        {
+          "w": "rocket",
+          "s": 18.335,
+          "e": 18.776
+        },
+        {
+          "w": "motor",
+          "s": 18.776,
+          "e": 19.143
+        },
+        {
+          "w": "lights",
+          "s": 19.143,
+          "e": 19.584
+        },
+        {
+          "w": "right",
+          "s": 19.584,
+          "e": 19.951
+        },
+        {
+          "w": "inside",
+          "s": 19.951,
+          "e": 20.391
+        },
+        {
+          "w": "the",
+          "s": 20.391,
+          "e": 20.612
+        },
+        {
+          "w": "cell.",
+          "s": 20.612,
+          "e": 20.979
+        }
+      ]
+    },
+    {
+      "text": "One launch came from the forward cells, right in front of the bridge.",
+      "start": 21.199,
+      "end": 25.234,
+      "words": [
+        {
+          "w": "One",
+          "s": 21.199,
+          "e": 21.411
+        },
+        {
+          "w": "launch",
+          "s": 21.411,
+          "e": 21.836
+        },
+        {
+          "w": "came",
+          "s": 21.836,
+          "e": 22.119
+        },
+        {
+          "w": "from",
+          "s": 22.119,
+          "e": 22.402
+        },
+        {
+          "w": "the",
+          "s": 22.402,
+          "e": 22.615
+        },
+        {
+          "w": "forward",
+          "s": 22.615,
+          "e": 23.11
+        },
+        {
+          "w": "cells,",
+          "s": 23.11,
+          "e": 23.535
+        },
+        {
+          "w": "right",
+          "s": 23.535,
+          "e": 23.889
+        },
+        {
+          "w": "in",
+          "s": 23.889,
+          "e": 24.03
+        },
+        {
+          "w": "front",
+          "s": 24.03,
+          "e": 24.384
+        },
+        {
+          "w": "of",
+          "s": 24.384,
+          "e": 24.526
+        },
+        {
+          "w": "the",
+          "s": 24.526,
+          "e": 24.738
+        },
+        {
+          "w": "bridge.",
+          "s": 24.738,
+          "e": 25.234
+        }
+      ]
+    },
+    {
+      "text": "Another came from the aft cells, and the exhaust climbed past the mast.",
+      "start": 25.454,
+      "end": 29.73,
+      "words": [
+        {
+          "w": "Another",
+          "s": 25.454,
+          "e": 25.961
+        },
+        {
+          "w": "came",
+          "s": 25.961,
+          "e": 26.251
+        },
+        {
+          "w": "from",
+          "s": 26.251,
+          "e": 26.541
+        },
+        {
+          "w": "the",
+          "s": 26.541,
+          "e": 26.758
+        },
+        {
+          "w": "aft",
+          "s": 26.758,
+          "e": 26.976
+        },
+        {
+          "w": "cells,",
+          "s": 26.976,
+          "e": 27.411
+        },
+        {
+          "w": "and",
+          "s": 27.411,
+          "e": 27.628
+        },
+        {
+          "w": "the",
+          "s": 27.628,
+          "e": 27.845
+        },
+        {
+          "w": "exhaust",
+          "s": 27.845,
+          "e": 28.353
+        },
+        {
+          "w": "climbed",
+          "s": 28.353,
+          "e": 28.86
+        },
+        {
+          "w": "past",
+          "s": 28.86,
+          "e": 29.15
+        },
+        {
+          "w": "the",
+          "s": 29.15,
+          "e": 29.367
+        },
+        {
+          "w": "mast.",
+          "s": 29.367,
+          "e": 29.73
+        }
+      ]
+    },
+    {
+      "text": "Arleigh Burke launched its SM-2 missiles successfully and kept on through its trials.",
+      "start": 29.95,
+      "end": 35.36,
+      "words": [
+        {
+          "w": "Arleigh",
+          "s": 29.95,
+          "e": 30.468
+        },
+        {
+          "w": "Burke",
+          "s": 30.468,
+          "e": 30.839
+        },
+        {
+          "w": "launched",
+          "s": 30.839,
+          "e": 31.432
+        },
+        {
+          "w": "its",
+          "s": 31.432,
+          "e": 31.654
+        },
+        {
+          "w": "SM-2",
+          "s": 31.654,
+          "e": 31.951
+        },
+        {
+          "w": "missiles",
+          "s": 31.951,
+          "e": 32.543
+        },
+        {
+          "w": "successfully",
+          "s": 32.543,
+          "e": 33.433
+        },
+        {
+          "w": "and",
+          "s": 33.433,
+          "e": 33.655
+        },
+        {
+          "w": "kept",
+          "s": 33.655,
+          "e": 33.951
+        },
+        {
+          "w": "on",
+          "s": 33.951,
+          "e": 34.1
+        },
+        {
+          "w": "through",
+          "s": 34.1,
+          "e": 34.618
+        },
+        {
+          "w": "its",
+          "s": 34.618,
+          "e": 34.841
+        },
+        {
+          "w": "trials.",
+          "s": 34.841,
+          "e": 35.36
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 35.57
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.006
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-09/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-09-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-09/ccf-20261130-09.mp4"
 }

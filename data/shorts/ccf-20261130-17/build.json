@@ -1,7 +1,653 @@
 {
   "short_id": "ccf-20261130-17",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T16:58:58Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 263 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"f94cef85b25aa6d59cadeb6f271a1de5\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T10:27:10Z",
+  "duration": 38.143,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This crew hadn't taken their sub to sea in three years.",
+      "start": 0.05,
+      "end": 3.105,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.322
+        },
+        {
+          "w": "crew",
+          "s": 0.322,
+          "e": 0.593
+        },
+        {
+          "w": "hadn't",
+          "s": 0.593,
+          "e": 1.001
+        },
+        {
+          "w": "taken",
+          "s": 1.001,
+          "e": 1.34
+        },
+        {
+          "w": "their",
+          "s": 1.34,
+          "e": 1.68
+        },
+        {
+          "w": "sub",
+          "s": 1.68,
+          "e": 1.883
+        },
+        {
+          "w": "to",
+          "s": 1.883,
+          "e": 2.019
+        },
+        {
+          "w": "sea",
+          "s": 2.019,
+          "e": 2.223
+        },
+        {
+          "w": "in",
+          "s": 2.223,
+          "e": 2.358
+        },
+        {
+          "w": "three",
+          "s": 2.358,
+          "e": 2.698
+        },
+        {
+          "w": "years.",
+          "s": 2.698,
+          "e": 3.105
+        }
+      ]
+    },
+    {
+      "text": "USS Maine had spent that time in a shipyard for a refueling overhaul.",
+      "start": 3.325,
+      "end": 7.975,
+      "words": [
+        {
+          "w": "USS",
+          "s": 3.325,
+          "e": 3.562
+        },
+        {
+          "w": "Maine",
+          "s": 3.562,
+          "e": 3.956
+        },
+        {
+          "w": "had",
+          "s": 3.956,
+          "e": 4.192
+        },
+        {
+          "w": "spent",
+          "s": 4.192,
+          "e": 4.586
+        },
+        {
+          "w": "that",
+          "s": 4.586,
+          "e": 4.902
+        },
+        {
+          "w": "time",
+          "s": 4.902,
+          "e": 5.217
+        },
+        {
+          "w": "in",
+          "s": 5.217,
+          "e": 5.374
+        },
+        {
+          "w": "a",
+          "s": 5.374,
+          "e": 5.532
+        },
+        {
+          "w": "shipyard",
+          "s": 5.532,
+          "e": 6.163
+        },
+        {
+          "w": "for",
+          "s": 6.163,
+          "e": 6.399
+        },
+        {
+          "w": "a",
+          "s": 6.399,
+          "e": 6.557
+        },
+        {
+          "w": "refueling",
+          "s": 6.557,
+          "e": 7.266
+        },
+        {
+          "w": "overhaul.",
+          "s": 7.266,
+          "e": 7.975
+        }
+      ]
+    },
+    {
+      "text": "Some of the sailors aboard had never been to sea at all.",
+      "start": 8.195,
+      "end": 11.619,
+      "words": [
+        {
+          "w": "Some",
+          "s": 8.195,
+          "e": 8.5
+        },
+        {
+          "w": "of",
+          "s": 8.5,
+          "e": 8.652
+        },
+        {
+          "w": "the",
+          "s": 8.652,
+          "e": 8.88
+        },
+        {
+          "w": "sailors",
+          "s": 8.88,
+          "e": 9.413
+        },
+        {
+          "w": "aboard",
+          "s": 9.413,
+          "e": 9.869
+        },
+        {
+          "w": "had",
+          "s": 9.869,
+          "e": 10.097
+        },
+        {
+          "w": "never",
+          "s": 10.097,
+          "e": 10.478
+        },
+        {
+          "w": "been",
+          "s": 10.478,
+          "e": 10.782
+        },
+        {
+          "w": "to",
+          "s": 10.782,
+          "e": 10.934
+        },
+        {
+          "w": "sea",
+          "s": 10.934,
+          "e": 11.162
+        },
+        {
+          "w": "at",
+          "s": 11.162,
+          "e": 11.315
+        },
+        {
+          "w": "all.",
+          "s": 11.315,
+          "e": 11.619
+        }
+      ]
+    },
+    {
+      "text": "To prove the boat was ready again, the Navy ordered a test launch of an unarmed Trident missile.",
+      "start": 11.839,
+      "end": 17.719,
+      "words": [
+        {
+          "w": "To",
+          "s": 11.839,
+          "e": 11.986
+        },
+        {
+          "w": "prove",
+          "s": 11.986,
+          "e": 12.353
+        },
+        {
+          "w": "the",
+          "s": 12.353,
+          "e": 12.574
+        },
+        {
+          "w": "boat",
+          "s": 12.574,
+          "e": 12.868
+        },
+        {
+          "w": "was",
+          "s": 12.868,
+          "e": 13.088
+        },
+        {
+          "w": "ready",
+          "s": 13.088,
+          "e": 13.456
+        },
+        {
+          "w": "again,",
+          "s": 13.456,
+          "e": 13.897
+        },
+        {
+          "w": "the",
+          "s": 13.897,
+          "e": 14.118
+        },
+        {
+          "w": "Navy",
+          "s": 14.118,
+          "e": 14.412
+        },
+        {
+          "w": "ordered",
+          "s": 14.412,
+          "e": 14.926
+        },
+        {
+          "w": "a",
+          "s": 14.926,
+          "e": 15.073
+        },
+        {
+          "w": "test",
+          "s": 15.073,
+          "e": 15.367
+        },
+        {
+          "w": "launch",
+          "s": 15.367,
+          "e": 15.808
+        },
+        {
+          "w": "of",
+          "s": 15.808,
+          "e": 15.955
+        },
+        {
+          "w": "an",
+          "s": 15.955,
+          "e": 16.102
+        },
+        {
+          "w": "unarmed",
+          "s": 16.102,
+          "e": 16.617
+        },
+        {
+          "w": "Trident",
+          "s": 16.617,
+          "e": 17.131
+        },
+        {
+          "w": "missile.",
+          "s": 17.131,
+          "e": 17.719
+        }
+      ]
+    },
+    {
+      "text": "A Trident is pushed out of its tube by a burst of gas. Its rocket motor only lights after it breaks the surface.",
+      "start": 17.939,
+      "end": 25.048,
+      "words": [
+        {
+          "w": "A",
+          "s": 17.939,
+          "e": 18.094
+        },
+        {
+          "w": "Trident",
+          "s": 18.094,
+          "e": 18.635
+        },
+        {
+          "w": "is",
+          "s": 18.635,
+          "e": 18.789
+        },
+        {
+          "w": "pushed",
+          "s": 18.789,
+          "e": 19.253
+        },
+        {
+          "w": "out",
+          "s": 19.253,
+          "e": 19.485
+        },
+        {
+          "w": "of",
+          "s": 19.485,
+          "e": 19.639
+        },
+        {
+          "w": "its",
+          "s": 19.639,
+          "e": 19.871
+        },
+        {
+          "w": "tube",
+          "s": 19.871,
+          "e": 20.18
+        },
+        {
+          "w": "by",
+          "s": 20.18,
+          "e": 20.334
+        },
+        {
+          "w": "a",
+          "s": 20.334,
+          "e": 20.489
+        },
+        {
+          "w": "burst",
+          "s": 20.489,
+          "e": 20.875
+        },
+        {
+          "w": "of",
+          "s": 20.875,
+          "e": 21.03
+        },
+        {
+          "w": "gas.",
+          "s": 21.03,
+          "e": 21.339
+        },
+        {
+          "w": "Its",
+          "s": 21.339,
+          "e": 21.571
+        },
+        {
+          "w": "rocket",
+          "s": 21.571,
+          "e": 22.034
+        },
+        {
+          "w": "motor",
+          "s": 22.034,
+          "e": 22.421
+        },
+        {
+          "w": "only",
+          "s": 22.421,
+          "e": 22.73
+        },
+        {
+          "w": "lights",
+          "s": 22.73,
+          "e": 23.193
+        },
+        {
+          "w": "after",
+          "s": 23.193,
+          "e": 23.58
+        },
+        {
+          "w": "it",
+          "s": 23.58,
+          "e": 23.734
+        },
+        {
+          "w": "breaks",
+          "s": 23.734,
+          "e": 24.198
+        },
+        {
+          "w": "the",
+          "s": 24.198,
+          "e": 24.429
+        },
+        {
+          "w": "surface.",
+          "s": 24.429,
+          "e": 25.048
+        }
+      ]
+    },
+    {
+      "text": "One weapons officer would pull the trigger. Not many ever get the chance.",
+      "start": 25.268,
+      "end": 29.412,
+      "words": [
+        {
+          "w": "One",
+          "s": 25.268,
+          "e": 25.471
+        },
+        {
+          "w": "weapons",
+          "s": 25.471,
+          "e": 25.947
+        },
+        {
+          "w": "officer",
+          "s": 25.947,
+          "e": 26.423
+        },
+        {
+          "w": "would",
+          "s": 26.423,
+          "e": 26.762
+        },
+        {
+          "w": "pull",
+          "s": 26.762,
+          "e": 27.034
+        },
+        {
+          "w": "the",
+          "s": 27.034,
+          "e": 27.238
+        },
+        {
+          "w": "trigger.",
+          "s": 27.238,
+          "e": 27.781
+        },
+        {
+          "w": "Not",
+          "s": 27.781,
+          "e": 27.985
+        },
+        {
+          "w": "many",
+          "s": 27.985,
+          "e": 28.257
+        },
+        {
+          "w": "ever",
+          "s": 28.257,
+          "e": 28.529
+        },
+        {
+          "w": "get",
+          "s": 28.529,
+          "e": 28.733
+        },
+        {
+          "w": "the",
+          "s": 28.733,
+          "e": 28.936
+        },
+        {
+          "w": "chance.",
+          "s": 28.936,
+          "e": 29.412
+        }
+      ]
+    },
+    {
+      "text": "The general alarm sounded. Then came permission to fire.",
+      "start": 29.632,
+      "end": 33.285,
+      "words": [
+        {
+          "w": "The",
+          "s": 29.632,
+          "e": 29.86
+        },
+        {
+          "w": "general",
+          "s": 29.86,
+          "e": 30.393
+        },
+        {
+          "w": "alarm",
+          "s": 30.393,
+          "e": 30.774
+        },
+        {
+          "w": "sounded.",
+          "s": 30.774,
+          "e": 31.382
+        },
+        {
+          "w": "Then",
+          "s": 31.382,
+          "e": 31.687
+        },
+        {
+          "w": "came",
+          "s": 31.687,
+          "e": 31.991
+        },
+        {
+          "w": "permission",
+          "s": 31.991,
+          "e": 32.752
+        },
+        {
+          "w": "to",
+          "s": 32.752,
+          "e": 32.905
+        },
+        {
+          "w": "fire.",
+          "s": 32.905,
+          "e": 33.285
+        }
+      ]
+    },
+    {
+      "text": "First missile away. USS Maine returned to strategic service.",
+      "start": 33.505,
+      "end": 37.943,
+      "words": [
+        {
+          "w": "First",
+          "s": 33.505,
+          "e": 33.932
+        },
+        {
+          "w": "missile",
+          "s": 33.932,
+          "e": 34.529
+        },
+        {
+          "w": "away.",
+          "s": 34.529,
+          "e": 34.956
+        },
+        {
+          "w": "USS",
+          "s": 34.956,
+          "e": 35.212
+        },
+        {
+          "w": "Maine",
+          "s": 35.212,
+          "e": 35.639
+        },
+        {
+          "w": "returned",
+          "s": 35.639,
+          "e": 36.322
+        },
+        {
+          "w": "to",
+          "s": 36.322,
+          "e": 36.492
+        },
+        {
+          "w": "strategic",
+          "s": 36.492,
+          "e": 37.261
+        },
+        {
+          "w": "service.",
+          "s": 37.261,
+          "e": 37.943
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 38.17
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.024
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-17/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-17-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-17/ccf-20261130-17.mp4"
 }

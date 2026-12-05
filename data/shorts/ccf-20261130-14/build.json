@@ -1,7 +1,661 @@
 {
   "short_id": "ccf-20261130-14",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T13:26:27Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 257 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"3d22ba9066fd3e3cc35654e3e219ac94\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T10:30:17Z",
+  "duration": 37.377,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "NASA's Moon rocket rolled out of its building for the very first time.",
+      "start": 0.05,
+      "end": 4.111,
+      "words": [
+        {
+          "w": "NASA's",
+          "s": 0.05,
+          "e": 0.47
+        },
+        {
+          "w": "Moon",
+          "s": 0.47,
+          "e": 0.75
+        },
+        {
+          "w": "rocket",
+          "s": 0.75,
+          "e": 1.17
+        },
+        {
+          "w": "rolled",
+          "s": 1.17,
+          "e": 1.59
+        },
+        {
+          "w": "out",
+          "s": 1.59,
+          "e": 1.8
+        },
+        {
+          "w": "of",
+          "s": 1.8,
+          "e": 1.94
+        },
+        {
+          "w": "its",
+          "s": 1.94,
+          "e": 2.151
+        },
+        {
+          "w": "building",
+          "s": 2.151,
+          "e": 2.711
+        },
+        {
+          "w": "for",
+          "s": 2.711,
+          "e": 2.921
+        },
+        {
+          "w": "the",
+          "s": 2.921,
+          "e": 3.131
+        },
+        {
+          "w": "very",
+          "s": 3.131,
+          "e": 3.411
+        },
+        {
+          "w": "first",
+          "s": 3.411,
+          "e": 3.761
+        },
+        {
+          "w": "time.",
+          "s": 3.761,
+          "e": 4.111
+        }
+      ]
+    },
+    {
+      "text": "The Space Launch System and its Orion capsule had been stacked inside the Vehicle Assembly Building at Kennedy Space Center.",
+      "start": 4.331,
+      "end": 12.233,
+      "words": [
+        {
+          "w": "The",
+          "s": 4.331,
+          "e": 4.557
+        },
+        {
+          "w": "Space",
+          "s": 4.557,
+          "e": 4.933
+        },
+        {
+          "w": "Launch",
+          "s": 4.933,
+          "e": 5.385
+        },
+        {
+          "w": "System",
+          "s": 5.385,
+          "e": 5.836
+        },
+        {
+          "w": "and",
+          "s": 5.836,
+          "e": 6.062
+        },
+        {
+          "w": "its",
+          "s": 6.062,
+          "e": 6.288
+        },
+        {
+          "w": "Orion",
+          "s": 6.288,
+          "e": 6.664
+        },
+        {
+          "w": "capsule",
+          "s": 6.664,
+          "e": 7.191
+        },
+        {
+          "w": "had",
+          "s": 7.191,
+          "e": 7.417
+        },
+        {
+          "w": "been",
+          "s": 7.417,
+          "e": 7.718
+        },
+        {
+          "w": "stacked",
+          "s": 7.718,
+          "e": 8.245
+        },
+        {
+          "w": "inside",
+          "s": 8.245,
+          "e": 8.696
+        },
+        {
+          "w": "the",
+          "s": 8.696,
+          "e": 8.922
+        },
+        {
+          "w": "Vehicle",
+          "s": 8.922,
+          "e": 9.449
+        },
+        {
+          "w": "Assembly",
+          "s": 9.449,
+          "e": 10.051
+        },
+        {
+          "w": "Building",
+          "s": 10.051,
+          "e": 10.653
+        },
+        {
+          "w": "at",
+          "s": 10.653,
+          "e": 10.803
+        },
+        {
+          "w": "Kennedy",
+          "s": 10.803,
+          "e": 11.33
+        },
+        {
+          "w": "Space",
+          "s": 11.33,
+          "e": 11.707
+        },
+        {
+          "w": "Center.",
+          "s": 11.707,
+          "e": 12.233
+        }
+      ]
+    },
+    {
+      "text": "It rode out on a crawler, a tracked machine that creeps along at about a mile an hour with a rocket on its back.",
+      "start": 12.453,
+      "end": 19.206,
+      "words": [
+        {
+          "w": "It",
+          "s": 12.453,
+          "e": 12.599
+        },
+        {
+          "w": "rode",
+          "s": 12.599,
+          "e": 12.889
+        },
+        {
+          "w": "out",
+          "s": 12.889,
+          "e": 13.107
+        },
+        {
+          "w": "on",
+          "s": 13.107,
+          "e": 13.252
+        },
+        {
+          "w": "a",
+          "s": 13.252,
+          "e": 13.397
+        },
+        {
+          "w": "crawler,",
+          "s": 13.397,
+          "e": 13.978
+        },
+        {
+          "w": "a",
+          "s": 13.978,
+          "e": 14.123
+        },
+        {
+          "w": "tracked",
+          "s": 14.123,
+          "e": 14.632
+        },
+        {
+          "w": "machine",
+          "s": 14.632,
+          "e": 15.14
+        },
+        {
+          "w": "that",
+          "s": 15.14,
+          "e": 15.43
+        },
+        {
+          "w": "creeps",
+          "s": 15.43,
+          "e": 15.866
+        },
+        {
+          "w": "along",
+          "s": 15.866,
+          "e": 16.229
+        },
+        {
+          "w": "at",
+          "s": 16.229,
+          "e": 16.374
+        },
+        {
+          "w": "about",
+          "s": 16.374,
+          "e": 16.737
+        },
+        {
+          "w": "a",
+          "s": 16.737,
+          "e": 16.883
+        },
+        {
+          "w": "mile",
+          "s": 16.883,
+          "e": 17.173
+        },
+        {
+          "w": "an",
+          "s": 17.173,
+          "e": 17.318
+        },
+        {
+          "w": "hour",
+          "s": 17.318,
+          "e": 17.609
+        },
+        {
+          "w": "with",
+          "s": 17.609,
+          "e": 17.899
+        },
+        {
+          "w": "a",
+          "s": 17.899,
+          "e": 18.044
+        },
+        {
+          "w": "rocket",
+          "s": 18.044,
+          "e": 18.48
+        },
+        {
+          "w": "on",
+          "s": 18.48,
+          "e": 18.625
+        },
+        {
+          "w": "its",
+          "s": 18.625,
+          "e": 18.843
+        },
+        {
+          "w": "back.",
+          "s": 18.843,
+          "e": 19.206
+        }
+      ]
+    },
+    {
+      "text": "Up close, the side booster and the orange core stage slid past the camera.",
+      "start": 19.426,
+      "end": 24.038,
+      "words": [
+        {
+          "w": "Up",
+          "s": 19.426,
+          "e": 19.577
+        },
+        {
+          "w": "close,",
+          "s": 19.577,
+          "e": 20.031
+        },
+        {
+          "w": "the",
+          "s": 20.031,
+          "e": 20.258
+        },
+        {
+          "w": "side",
+          "s": 20.258,
+          "e": 20.56
+        },
+        {
+          "w": "booster",
+          "s": 20.56,
+          "e": 21.089
+        },
+        {
+          "w": "and",
+          "s": 21.089,
+          "e": 21.316
+        },
+        {
+          "w": "the",
+          "s": 21.316,
+          "e": 21.543
+        },
+        {
+          "w": "orange",
+          "s": 21.543,
+          "e": 21.997
+        },
+        {
+          "w": "core",
+          "s": 21.997,
+          "e": 22.299
+        },
+        {
+          "w": "stage",
+          "s": 22.299,
+          "e": 22.677
+        },
+        {
+          "w": "slid",
+          "s": 22.677,
+          "e": 22.979
+        },
+        {
+          "w": "past",
+          "s": 22.979,
+          "e": 23.282
+        },
+        {
+          "w": "the",
+          "s": 23.282,
+          "e": 23.509
+        },
+        {
+          "w": "camera.",
+          "s": 23.509,
+          "e": 24.038
+        }
+      ]
+    },
+    {
+      "text": "Crowds gathered to watch as the sun went down.",
+      "start": 24.258,
+      "end": 26.925,
+      "words": [
+        {
+          "w": "Crowds",
+          "s": 24.258,
+          "e": 24.679
+        },
+        {
+          "w": "gathered",
+          "s": 24.679,
+          "e": 25.241
+        },
+        {
+          "w": "to",
+          "s": 25.241,
+          "e": 25.381
+        },
+        {
+          "w": "watch",
+          "s": 25.381,
+          "e": 25.732
+        },
+        {
+          "w": "as",
+          "s": 25.732,
+          "e": 25.872
+        },
+        {
+          "w": "the",
+          "s": 25.872,
+          "e": 26.083
+        },
+        {
+          "w": "sun",
+          "s": 26.083,
+          "e": 26.294
+        },
+        {
+          "w": "went",
+          "s": 26.294,
+          "e": 26.574
+        },
+        {
+          "w": "down.",
+          "s": 26.574,
+          "e": 26.925
+        }
+      ]
+    },
+    {
+      "text": "Then the full Moon came up beside the rocket built to go back there.",
+      "start": 27.145,
+      "end": 31.109,
+      "words": [
+        {
+          "w": "Then",
+          "s": 27.145,
+          "e": 27.434
+        },
+        {
+          "w": "the",
+          "s": 27.434,
+          "e": 27.65
+        },
+        {
+          "w": "full",
+          "s": 27.65,
+          "e": 27.938
+        },
+        {
+          "w": "Moon",
+          "s": 27.938,
+          "e": 28.226
+        },
+        {
+          "w": "came",
+          "s": 28.226,
+          "e": 28.515
+        },
+        {
+          "w": "up",
+          "s": 28.515,
+          "e": 28.659
+        },
+        {
+          "w": "beside",
+          "s": 28.659,
+          "e": 29.091
+        },
+        {
+          "w": "the",
+          "s": 29.091,
+          "e": 29.307
+        },
+        {
+          "w": "rocket",
+          "s": 29.307,
+          "e": 29.74
+        },
+        {
+          "w": "built",
+          "s": 29.74,
+          "e": 30.1
+        },
+        {
+          "w": "to",
+          "s": 30.1,
+          "e": 30.244
+        },
+        {
+          "w": "go",
+          "s": 30.244,
+          "e": 30.389
+        },
+        {
+          "w": "back",
+          "s": 30.389,
+          "e": 30.677
+        },
+        {
+          "w": "there.",
+          "s": 30.677,
+          "e": 31.109
+        }
+      ]
+    },
+    {
+      "text": "The Space Launch System rolled all the way out to Launch Pad 39B for the first time.",
+      "start": 31.329,
+      "end": 37.177,
+      "words": [
+        {
+          "w": "The",
+          "s": 31.329,
+          "e": 31.587
+        },
+        {
+          "w": "Space",
+          "s": 31.587,
+          "e": 32.017
+        },
+        {
+          "w": "Launch",
+          "s": 32.017,
+          "e": 32.533
+        },
+        {
+          "w": "System",
+          "s": 32.533,
+          "e": 33.049
+        },
+        {
+          "w": "rolled",
+          "s": 33.049,
+          "e": 33.565
+        },
+        {
+          "w": "all",
+          "s": 33.565,
+          "e": 33.823
+        },
+        {
+          "w": "the",
+          "s": 33.823,
+          "e": 34.081
+        },
+        {
+          "w": "way",
+          "s": 34.081,
+          "e": 34.339
+        },
+        {
+          "w": "out",
+          "s": 34.339,
+          "e": 34.597
+        },
+        {
+          "w": "to",
+          "s": 34.597,
+          "e": 34.769
+        },
+        {
+          "w": "Launch",
+          "s": 34.769,
+          "e": 35.285
+        },
+        {
+          "w": "Pad",
+          "s": 35.285,
+          "e": 35.543
+        },
+        {
+          "w": "39B",
+          "s": 35.543,
+          "e": 35.801
+        },
+        {
+          "w": "for",
+          "s": 35.801,
+          "e": 36.059
+        },
+        {
+          "w": "the",
+          "s": 36.059,
+          "e": 36.317
+        },
+        {
+          "w": "first",
+          "s": 36.317,
+          "e": 36.747
+        },
+        {
+          "w": "time.",
+          "s": 36.747,
+          "e": 37.177
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 37.37
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.01
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.19
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-14/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-14-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-14/ccf-20261130-14.mp4"
 }

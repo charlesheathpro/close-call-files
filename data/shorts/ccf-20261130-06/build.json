@@ -1,7 +1,716 @@
 {
   "short_id": "ccf-20261130-06",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T09:04:41Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 311 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"c2ded89edc5fb4c893d7ec5697239b82\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T10:38:54Z",
+  "duration": 47.175,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This hundred-dollar model rocket stood in for a missile at White Sands Missile Range.",
+      "start": 0.05,
+      "end": 5.301,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.338
+        },
+        {
+          "w": "hundred-dollar",
+          "s": 0.338,
+          "e": 1.345
+        },
+        {
+          "w": "model",
+          "s": 1.345,
+          "e": 1.705
+        },
+        {
+          "w": "rocket",
+          "s": 1.705,
+          "e": 2.136
+        },
+        {
+          "w": "stood",
+          "s": 2.136,
+          "e": 2.496
+        },
+        {
+          "w": "in",
+          "s": 2.496,
+          "e": 2.64
+        },
+        {
+          "w": "for",
+          "s": 2.64,
+          "e": 2.855
+        },
+        {
+          "w": "a",
+          "s": 2.855,
+          "e": 2.999
+        },
+        {
+          "w": "missile",
+          "s": 2.999,
+          "e": 3.503
+        },
+        {
+          "w": "at",
+          "s": 3.503,
+          "e": 3.647
+        },
+        {
+          "w": "White",
+          "s": 3.647,
+          "e": 4.006
+        },
+        {
+          "w": "Sands",
+          "s": 4.006,
+          "e": 4.366
+        },
+        {
+          "w": "Missile",
+          "s": 4.366,
+          "e": 4.87
+        },
+        {
+          "w": "Range.",
+          "s": 4.87,
+          "e": 5.301
+        }
+      ]
+    },
+    {
+      "text": "Range crews needed practice on very small, very fast rockets, the kind that are hard for range systems to track.",
+      "start": 5.521,
+      "end": 13.42,
+      "words": [
+        {
+          "w": "Range",
+          "s": 5.521,
+          "e": 5.946
+        },
+        {
+          "w": "crews",
+          "s": 5.946,
+          "e": 6.371
+        },
+        {
+          "w": "needed",
+          "s": 6.371,
+          "e": 6.88
+        },
+        {
+          "w": "practice",
+          "s": 6.88,
+          "e": 7.56
+        },
+        {
+          "w": "on",
+          "s": 7.56,
+          "e": 7.729
+        },
+        {
+          "w": "very",
+          "s": 7.729,
+          "e": 8.069
+        },
+        {
+          "w": "small,",
+          "s": 8.069,
+          "e": 8.579
+        },
+        {
+          "w": "very",
+          "s": 8.579,
+          "e": 8.918
+        },
+        {
+          "w": "fast",
+          "s": 8.918,
+          "e": 9.258
+        },
+        {
+          "w": "rockets,",
+          "s": 9.258,
+          "e": 9.938
+        },
+        {
+          "w": "the",
+          "s": 9.938,
+          "e": 10.192
+        },
+        {
+          "w": "kind",
+          "s": 10.192,
+          "e": 10.532
+        },
+        {
+          "w": "that",
+          "s": 10.532,
+          "e": 10.872
+        },
+        {
+          "w": "are",
+          "s": 10.872,
+          "e": 11.127
+        },
+        {
+          "w": "hard",
+          "s": 11.127,
+          "e": 11.466
+        },
+        {
+          "w": "for",
+          "s": 11.466,
+          "e": 11.721
+        },
+        {
+          "w": "range",
+          "s": 11.721,
+          "e": 12.146
+        },
+        {
+          "w": "systems",
+          "s": 12.146,
+          "e": 12.74
+        },
+        {
+          "w": "to",
+          "s": 12.74,
+          "e": 12.91
+        },
+        {
+          "w": "track.",
+          "s": 12.91,
+          "e": 13.42
+        }
+      ]
+    },
+    {
+      "text": "Real test missiles cost tens of thousands of dollars, and a customer often brings only one.",
+      "start": 13.64,
+      "end": 19.684,
+      "words": [
+        {
+          "w": "Real",
+          "s": 13.64,
+          "e": 13.954
+        },
+        {
+          "w": "test",
+          "s": 13.954,
+          "e": 14.268
+        },
+        {
+          "w": "missiles",
+          "s": 14.268,
+          "e": 14.896
+        },
+        {
+          "w": "cost",
+          "s": 14.896,
+          "e": 15.21
+        },
+        {
+          "w": "tens",
+          "s": 15.21,
+          "e": 15.524
+        },
+        {
+          "w": "of",
+          "s": 15.524,
+          "e": 15.681
+        },
+        {
+          "w": "thousands",
+          "s": 15.681,
+          "e": 16.387
+        },
+        {
+          "w": "of",
+          "s": 16.387,
+          "e": 16.544
+        },
+        {
+          "w": "dollars,",
+          "s": 16.544,
+          "e": 17.172
+        },
+        {
+          "w": "and",
+          "s": 17.172,
+          "e": 17.408
+        },
+        {
+          "w": "a",
+          "s": 17.408,
+          "e": 17.565
+        },
+        {
+          "w": "customer",
+          "s": 17.565,
+          "e": 18.193
+        },
+        {
+          "w": "often",
+          "s": 18.193,
+          "e": 18.585
+        },
+        {
+          "w": "brings",
+          "s": 18.585,
+          "e": 19.056
+        },
+        {
+          "w": "only",
+          "s": 19.056,
+          "e": 19.37
+        },
+        {
+          "w": "one.",
+          "s": 19.37,
+          "e": 19.684
+        }
+      ]
+    },
+    {
+      "text": "So the team used high-end hobby rockets, fast enough to hit about Mach one and climb close to two thousand meters.",
+      "start": 19.904,
+      "end": 27.599,
+      "words": [
+        {
+          "w": "So",
+          "s": 19.904,
+          "e": 20.068
+        },
+        {
+          "w": "the",
+          "s": 20.068,
+          "e": 20.314
+        },
+        {
+          "w": "team",
+          "s": 20.314,
+          "e": 20.641
+        },
+        {
+          "w": "used",
+          "s": 20.641,
+          "e": 20.969
+        },
+        {
+          "w": "high-end",
+          "s": 20.969,
+          "e": 21.623
+        },
+        {
+          "w": "hobby",
+          "s": 21.623,
+          "e": 22.033
+        },
+        {
+          "w": "rockets,",
+          "s": 22.033,
+          "e": 22.688
+        },
+        {
+          "w": "fast",
+          "s": 22.688,
+          "e": 23.015
+        },
+        {
+          "w": "enough",
+          "s": 23.015,
+          "e": 23.506
+        },
+        {
+          "w": "to",
+          "s": 23.506,
+          "e": 23.67
+        },
+        {
+          "w": "hit",
+          "s": 23.67,
+          "e": 23.915
+        },
+        {
+          "w": "about",
+          "s": 23.915,
+          "e": 24.325
+        },
+        {
+          "w": "Mach",
+          "s": 24.325,
+          "e": 24.652
+        },
+        {
+          "w": "one",
+          "s": 24.652,
+          "e": 24.898
+        },
+        {
+          "w": "and",
+          "s": 24.898,
+          "e": 25.143
+        },
+        {
+          "w": "climb",
+          "s": 25.143,
+          "e": 25.552
+        },
+        {
+          "w": "close",
+          "s": 25.552,
+          "e": 25.962
+        },
+        {
+          "w": "to",
+          "s": 25.962,
+          "e": 26.125
+        },
+        {
+          "w": "two",
+          "s": 26.125,
+          "e": 26.371
+        },
+        {
+          "w": "thousand",
+          "s": 26.371,
+          "e": 27.026
+        },
+        {
+          "w": "meters.",
+          "s": 27.026,
+          "e": 27.599
+        }
+      ]
+    },
+    {
+      "text": "Cardboard and plastic don't reflect radar, so they wrapped the rockets in aluminum foil to bounce the signal back.",
+      "start": 27.819,
+      "end": 35.091,
+      "words": [
+        {
+          "w": "Cardboard",
+          "s": 27.819,
+          "e": 28.501
+        },
+        {
+          "w": "and",
+          "s": 28.501,
+          "e": 28.728
+        },
+        {
+          "w": "plastic",
+          "s": 28.728,
+          "e": 29.258
+        },
+        {
+          "w": "don't",
+          "s": 29.258,
+          "e": 29.637
+        },
+        {
+          "w": "reflect",
+          "s": 29.637,
+          "e": 30.167
+        },
+        {
+          "w": "radar,",
+          "s": 30.167,
+          "e": 30.622
+        },
+        {
+          "w": "so",
+          "s": 30.622,
+          "e": 30.773
+        },
+        {
+          "w": "they",
+          "s": 30.773,
+          "e": 31.076
+        },
+        {
+          "w": "wrapped",
+          "s": 31.076,
+          "e": 31.606
+        },
+        {
+          "w": "the",
+          "s": 31.606,
+          "e": 31.834
+        },
+        {
+          "w": "rockets",
+          "s": 31.834,
+          "e": 32.364
+        },
+        {
+          "w": "in",
+          "s": 32.364,
+          "e": 32.515
+        },
+        {
+          "w": "aluminum",
+          "s": 32.515,
+          "e": 33.121
+        },
+        {
+          "w": "foil",
+          "s": 33.121,
+          "e": 33.424
+        },
+        {
+          "w": "to",
+          "s": 33.424,
+          "e": 33.576
+        },
+        {
+          "w": "bounce",
+          "s": 33.576,
+          "e": 34.03
+        },
+        {
+          "w": "the",
+          "s": 34.03,
+          "e": 34.257
+        },
+        {
+          "w": "signal",
+          "s": 34.257,
+          "e": 34.712
+        },
+        {
+          "w": "back.",
+          "s": 34.712,
+          "e": 35.091
+        }
+      ]
+    },
+    {
+      "text": "Then the cameras and radars locked on and followed each launch up into the sky.",
+      "start": 35.311,
+      "end": 40.296,
+      "words": [
+        {
+          "w": "Then",
+          "s": 35.311,
+          "e": 35.618
+        },
+        {
+          "w": "the",
+          "s": 35.618,
+          "e": 35.848
+        },
+        {
+          "w": "cameras",
+          "s": 35.848,
+          "e": 36.385
+        },
+        {
+          "w": "and",
+          "s": 36.385,
+          "e": 36.615
+        },
+        {
+          "w": "radars",
+          "s": 36.615,
+          "e": 37.075
+        },
+        {
+          "w": "locked",
+          "s": 37.075,
+          "e": 37.535
+        },
+        {
+          "w": "on",
+          "s": 37.535,
+          "e": 37.689
+        },
+        {
+          "w": "and",
+          "s": 37.689,
+          "e": 37.919
+        },
+        {
+          "w": "followed",
+          "s": 37.919,
+          "e": 38.532
+        },
+        {
+          "w": "each",
+          "s": 38.532,
+          "e": 38.839
+        },
+        {
+          "w": "launch",
+          "s": 38.839,
+          "e": 39.299
+        },
+        {
+          "w": "up",
+          "s": 39.299,
+          "e": 39.453
+        },
+        {
+          "w": "into",
+          "s": 39.453,
+          "e": 39.759
+        },
+        {
+          "w": "the",
+          "s": 39.759,
+          "e": 39.99
+        },
+        {
+          "w": "sky.",
+          "s": 39.99,
+          "e": 40.296
+        }
+      ]
+    },
+    {
+      "text": "The hundred-dollar rockets worked very well as stand-ins for one of the range's hardest targets to track.",
+      "start": 40.516,
+      "end": 46.975,
+      "words": [
+        {
+          "w": "The",
+          "s": 40.516,
+          "e": 40.734
+        },
+        {
+          "w": "hundred-dollar",
+          "s": 40.734,
+          "e": 41.75
+        },
+        {
+          "w": "rockets",
+          "s": 41.75,
+          "e": 42.258
+        },
+        {
+          "w": "worked",
+          "s": 42.258,
+          "e": 42.693
+        },
+        {
+          "w": "very",
+          "s": 42.693,
+          "e": 42.984
+        },
+        {
+          "w": "well",
+          "s": 42.984,
+          "e": 43.274
+        },
+        {
+          "w": "as",
+          "s": 43.274,
+          "e": 43.419
+        },
+        {
+          "w": "stand-ins",
+          "s": 43.419,
+          "e": 44.072
+        },
+        {
+          "w": "for",
+          "s": 44.072,
+          "e": 44.29
+        },
+        {
+          "w": "one",
+          "s": 44.29,
+          "e": 44.508
+        },
+        {
+          "w": "of",
+          "s": 44.508,
+          "e": 44.653
+        },
+        {
+          "w": "the",
+          "s": 44.653,
+          "e": 44.871
+        },
+        {
+          "w": "range's",
+          "s": 44.871,
+          "e": 45.378
+        },
+        {
+          "w": "hardest",
+          "s": 45.378,
+          "e": 45.886
+        },
+        {
+          "w": "targets",
+          "s": 45.886,
+          "e": 46.394
+        },
+        {
+          "w": "to",
+          "s": 46.394,
+          "e": 46.54
+        },
+        {
+          "w": "track.",
+          "s": 46.54,
+          "e": 46.975
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 47.2
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.025
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-06/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-06-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-06/ccf-20261130-06.mp4"
 }

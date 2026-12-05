@@ -1,7 +1,646 @@
 {
   "short_id": "ccf-20261130-10",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T13:06:13Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 274 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"13f0c524ab7051551ec4cf0ad541c7c2\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T10:34:56Z",
+  "duration": 40.244,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This is the first aircraft ever to fly on another planet.",
+      "start": 0.05,
+      "end": 3.537,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.347
+        },
+        {
+          "w": "is",
+          "s": 0.347,
+          "e": 0.495
+        },
+        {
+          "w": "the",
+          "s": 0.495,
+          "e": 0.718
+        },
+        {
+          "w": "first",
+          "s": 0.718,
+          "e": 1.089
+        },
+        {
+          "w": "aircraft",
+          "s": 1.089,
+          "e": 1.682
+        },
+        {
+          "w": "ever",
+          "s": 1.682,
+          "e": 1.979
+        },
+        {
+          "w": "to",
+          "s": 1.979,
+          "e": 2.127
+        },
+        {
+          "w": "fly",
+          "s": 2.127,
+          "e": 2.35
+        },
+        {
+          "w": "on",
+          "s": 2.35,
+          "e": 2.498
+        },
+        {
+          "w": "another",
+          "s": 2.498,
+          "e": 3.018
+        },
+        {
+          "w": "planet.",
+          "s": 3.018,
+          "e": 3.537
+        }
+      ]
+    },
+    {
+      "text": "Ingenuity rode to Mars tucked under the belly of NASA's Perseverance rover.",
+      "start": 3.757,
+      "end": 8.887,
+      "words": [
+        {
+          "w": "Ingenuity",
+          "s": 3.757,
+          "e": 4.479
+        },
+        {
+          "w": "rode",
+          "s": 4.479,
+          "e": 4.799
+        },
+        {
+          "w": "to",
+          "s": 4.799,
+          "e": 4.959
+        },
+        {
+          "w": "Mars",
+          "s": 4.959,
+          "e": 5.28
+        },
+        {
+          "w": "tucked",
+          "s": 5.28,
+          "e": 5.761
+        },
+        {
+          "w": "under",
+          "s": 5.761,
+          "e": 6.162
+        },
+        {
+          "w": "the",
+          "s": 6.162,
+          "e": 6.402
+        },
+        {
+          "w": "belly",
+          "s": 6.402,
+          "e": 6.803
+        },
+        {
+          "w": "of",
+          "s": 6.803,
+          "e": 6.964
+        },
+        {
+          "w": "NASA's",
+          "s": 6.964,
+          "e": 7.445
+        },
+        {
+          "w": "Perseverance",
+          "s": 7.445,
+          "e": 8.406
+        },
+        {
+          "w": "rover.",
+          "s": 8.406,
+          "e": 8.887
+        }
+      ]
+    },
+    {
+      "text": "The rover lowered it onto the Martian ground, then backed away to watch.",
+      "start": 9.107,
+      "end": 13.458,
+      "words": [
+        {
+          "w": "The",
+          "s": 9.107,
+          "e": 9.325
+        },
+        {
+          "w": "rover",
+          "s": 9.325,
+          "e": 9.688
+        },
+        {
+          "w": "lowered",
+          "s": 9.688,
+          "e": 10.195
+        },
+        {
+          "w": "it",
+          "s": 10.195,
+          "e": 10.34
+        },
+        {
+          "w": "onto",
+          "s": 10.34,
+          "e": 10.63
+        },
+        {
+          "w": "the",
+          "s": 10.63,
+          "e": 10.848
+        },
+        {
+          "w": "Martian",
+          "s": 10.848,
+          "e": 11.355
+        },
+        {
+          "w": "ground,",
+          "s": 11.355,
+          "e": 11.863
+        },
+        {
+          "w": "then",
+          "s": 11.863,
+          "e": 12.153
+        },
+        {
+          "w": "backed",
+          "s": 12.153,
+          "e": 12.588
+        },
+        {
+          "w": "away",
+          "s": 12.588,
+          "e": 12.878
+        },
+        {
+          "w": "to",
+          "s": 12.878,
+          "e": 13.023
+        },
+        {
+          "w": "watch.",
+          "s": 13.023,
+          "e": 13.458
+        }
+      ]
+    },
+    {
+      "text": "Mars air is about one percent as thick as Earth's, so its rotors had to spin far faster than any helicopter's here.",
+      "start": 13.678,
+      "end": 21.082,
+      "words": [
+        {
+          "w": "Mars",
+          "s": 13.678,
+          "e": 13.993
+        },
+        {
+          "w": "air",
+          "s": 13.993,
+          "e": 14.23
+        },
+        {
+          "w": "is",
+          "s": 14.23,
+          "e": 14.387
+        },
+        {
+          "w": "about",
+          "s": 14.387,
+          "e": 14.781
+        },
+        {
+          "w": "one",
+          "s": 14.781,
+          "e": 15.017
+        },
+        {
+          "w": "percent",
+          "s": 15.017,
+          "e": 15.568
+        },
+        {
+          "w": "as",
+          "s": 15.568,
+          "e": 15.726
+        },
+        {
+          "w": "thick",
+          "s": 15.726,
+          "e": 16.12
+        },
+        {
+          "w": "as",
+          "s": 16.12,
+          "e": 16.277
+        },
+        {
+          "w": "Earth's,",
+          "s": 16.277,
+          "e": 16.907
+        },
+        {
+          "w": "so",
+          "s": 16.907,
+          "e": 17.065
+        },
+        {
+          "w": "its",
+          "s": 17.065,
+          "e": 17.301
+        },
+        {
+          "w": "rotors",
+          "s": 17.301,
+          "e": 17.774
+        },
+        {
+          "w": "had",
+          "s": 17.774,
+          "e": 18.01
+        },
+        {
+          "w": "to",
+          "s": 18.01,
+          "e": 18.168
+        },
+        {
+          "w": "spin",
+          "s": 18.168,
+          "e": 18.483
+        },
+        {
+          "w": "far",
+          "s": 18.483,
+          "e": 18.719
+        },
+        {
+          "w": "faster",
+          "s": 18.719,
+          "e": 19.192
+        },
+        {
+          "w": "than",
+          "s": 19.192,
+          "e": 19.507
+        },
+        {
+          "w": "any",
+          "s": 19.507,
+          "e": 19.743
+        },
+        {
+          "w": "helicopter's",
+          "s": 19.743,
+          "e": 20.688
+        },
+        {
+          "w": "here.",
+          "s": 20.688,
+          "e": 21.082
+        }
+      ]
+    },
+    {
+      "text": "On April nineteenth, twenty twenty one, it spun up, climbed, hovered and settled back down.",
+      "start": 21.302,
+      "end": 27.026,
+      "words": [
+        {
+          "w": "On",
+          "s": 21.302,
+          "e": 21.451
+        },
+        {
+          "w": "April",
+          "s": 21.451,
+          "e": 21.822
+        },
+        {
+          "w": "nineteenth,",
+          "s": 21.822,
+          "e": 22.64
+        },
+        {
+          "w": "twenty",
+          "s": 22.64,
+          "e": 23.086
+        },
+        {
+          "w": "twenty",
+          "s": 23.086,
+          "e": 23.532
+        },
+        {
+          "w": "one,",
+          "s": 23.532,
+          "e": 23.83
+        },
+        {
+          "w": "it",
+          "s": 23.83,
+          "e": 23.978
+        },
+        {
+          "w": "spun",
+          "s": 23.978,
+          "e": 24.276
+        },
+        {
+          "w": "up,",
+          "s": 24.276,
+          "e": 24.499
+        },
+        {
+          "w": "climbed,",
+          "s": 24.499,
+          "e": 25.093
+        },
+        {
+          "w": "hovered",
+          "s": 25.093,
+          "e": 25.614
+        },
+        {
+          "w": "and",
+          "s": 25.614,
+          "e": 25.837
+        },
+        {
+          "w": "settled",
+          "s": 25.837,
+          "e": 26.357
+        },
+        {
+          "w": "back",
+          "s": 26.357,
+          "e": 26.655
+        },
+        {
+          "w": "down.",
+          "s": 26.655,
+          "e": 27.026
+        }
+      ]
+    },
+    {
+      "text": "On Earth, the team waited for the signal. Then the altimeter data came in.",
+      "start": 27.246,
+      "end": 31.922,
+      "words": [
+        {
+          "w": "On",
+          "s": 27.246,
+          "e": 27.4
+        },
+        {
+          "w": "Earth,",
+          "s": 27.4,
+          "e": 27.86
+        },
+        {
+          "w": "the",
+          "s": 27.86,
+          "e": 28.09
+        },
+        {
+          "w": "team",
+          "s": 28.09,
+          "e": 28.396
+        },
+        {
+          "w": "waited",
+          "s": 28.396,
+          "e": 28.856
+        },
+        {
+          "w": "for",
+          "s": 28.856,
+          "e": 29.086
+        },
+        {
+          "w": "the",
+          "s": 29.086,
+          "e": 29.316
+        },
+        {
+          "w": "signal.",
+          "s": 29.316,
+          "e": 29.852
+        },
+        {
+          "w": "Then",
+          "s": 29.852,
+          "e": 30.159
+        },
+        {
+          "w": "the",
+          "s": 30.159,
+          "e": 30.389
+        },
+        {
+          "w": "altimeter",
+          "s": 30.389,
+          "e": 31.079
+        },
+        {
+          "w": "data",
+          "s": 31.079,
+          "e": 31.385
+        },
+        {
+          "w": "came",
+          "s": 31.385,
+          "e": 31.692
+        },
+        {
+          "w": "in.",
+          "s": 31.692,
+          "e": 31.922
+        }
+      ]
+    },
+    {
+      "text": "It confirmed the first flight of a powered aircraft on another planet, and Ingenuity went on to fly nearly fifty times.",
+      "start": 32.142,
+      "end": 40.044,
+      "words": [
+        {
+          "w": "It",
+          "s": 32.142,
+          "e": 32.3
+        },
+        {
+          "w": "confirmed",
+          "s": 32.3,
+          "e": 33.011
+        },
+        {
+          "w": "the",
+          "s": 33.011,
+          "e": 33.248
+        },
+        {
+          "w": "first",
+          "s": 33.248,
+          "e": 33.643
+        },
+        {
+          "w": "flight",
+          "s": 33.643,
+          "e": 34.117
+        },
+        {
+          "w": "of",
+          "s": 34.117,
+          "e": 34.276
+        },
+        {
+          "w": "a",
+          "s": 34.276,
+          "e": 34.434
+        },
+        {
+          "w": "powered",
+          "s": 34.434,
+          "e": 34.987
+        },
+        {
+          "w": "aircraft",
+          "s": 34.987,
+          "e": 35.619
+        },
+        {
+          "w": "on",
+          "s": 35.619,
+          "e": 35.777
+        },
+        {
+          "w": "another",
+          "s": 35.777,
+          "e": 36.33
+        },
+        {
+          "w": "planet,",
+          "s": 36.33,
+          "e": 36.883
+        },
+        {
+          "w": "and",
+          "s": 36.883,
+          "e": 37.12
+        },
+        {
+          "w": "Ingenuity",
+          "s": 37.12,
+          "e": 37.832
+        },
+        {
+          "w": "went",
+          "s": 37.832,
+          "e": 38.148
+        },
+        {
+          "w": "on",
+          "s": 38.148,
+          "e": 38.306
+        },
+        {
+          "w": "to",
+          "s": 38.306,
+          "e": 38.464
+        },
+        {
+          "w": "fly",
+          "s": 38.464,
+          "e": 38.701
+        },
+        {
+          "w": "nearly",
+          "s": 38.701,
+          "e": 39.175
+        },
+        {
+          "w": "fifty",
+          "s": 39.175,
+          "e": 39.57
+        },
+        {
+          "w": "times.",
+          "s": 39.57,
+          "e": 40.044
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 40.27
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.022
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-10/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-10-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-10/ccf-20261130-10.mp4"
 }

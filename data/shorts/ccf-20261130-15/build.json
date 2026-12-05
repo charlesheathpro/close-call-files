@@ -1,7 +1,751 @@
 {
   "short_id": "ccf-20261130-15",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T13:26:29Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 304 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"f14492ab211bbabb28207a506b5f0387\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T10:29:19Z",
+  "duration": 45.31,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "After Hurricane Maria, the only way into these mountain homes was straight across this river.",
+      "start": 0.05,
+      "end": 5.865,
+      "words": [
+        {
+          "w": "After",
+          "s": 0.05,
+          "e": 0.418
+        },
+        {
+          "w": "Hurricane",
+          "s": 0.418,
+          "e": 1.081
+        },
+        {
+          "w": "Maria,",
+          "s": 1.081,
+          "e": 1.522
+        },
+        {
+          "w": "the",
+          "s": 1.522,
+          "e": 1.743
+        },
+        {
+          "w": "only",
+          "s": 1.743,
+          "e": 2.037
+        },
+        {
+          "w": "way",
+          "s": 2.037,
+          "e": 2.258
+        },
+        {
+          "w": "into",
+          "s": 2.258,
+          "e": 2.553
+        },
+        {
+          "w": "these",
+          "s": 2.553,
+          "e": 2.921
+        },
+        {
+          "w": "mountain",
+          "s": 2.921,
+          "e": 3.51
+        },
+        {
+          "w": "homes",
+          "s": 3.51,
+          "e": 3.878
+        },
+        {
+          "w": "was",
+          "s": 3.878,
+          "e": 4.099
+        },
+        {
+          "w": "straight",
+          "s": 4.099,
+          "e": 4.687
+        },
+        {
+          "w": "across",
+          "s": 4.687,
+          "e": 5.129
+        },
+        {
+          "w": "this",
+          "s": 5.129,
+          "e": 5.424
+        },
+        {
+          "w": "river.",
+          "s": 5.424,
+          "e": 5.865
+        }
+      ]
+    },
+    {
+      "text": "The bridge near Utuado, Puerto Rico, was destroyed, so Homeland Security crews flew in food and water.",
+      "start": 6.085,
+      "end": 13.681,
+      "words": [
+        {
+          "w": "The",
+          "s": 6.085,
+          "e": 6.35
+        },
+        {
+          "w": "bridge",
+          "s": 6.35,
+          "e": 6.88
+        },
+        {
+          "w": "near",
+          "s": 6.88,
+          "e": 7.233
+        },
+        {
+          "w": "Utuado,",
+          "s": 7.233,
+          "e": 7.852
+        },
+        {
+          "w": "Puerto",
+          "s": 7.852,
+          "e": 8.382
+        },
+        {
+          "w": "Rico,",
+          "s": 8.382,
+          "e": 8.823
+        },
+        {
+          "w": "was",
+          "s": 8.823,
+          "e": 9.088
+        },
+        {
+          "w": "destroyed,",
+          "s": 9.088,
+          "e": 9.971
+        },
+        {
+          "w": "so",
+          "s": 9.971,
+          "e": 10.148
+        },
+        {
+          "w": "Homeland",
+          "s": 10.148,
+          "e": 10.854
+        },
+        {
+          "w": "Security",
+          "s": 10.854,
+          "e": 11.561
+        },
+        {
+          "w": "crews",
+          "s": 11.561,
+          "e": 12.003
+        },
+        {
+          "w": "flew",
+          "s": 12.003,
+          "e": 12.356
+        },
+        {
+          "w": "in",
+          "s": 12.356,
+          "e": 12.533
+        },
+        {
+          "w": "food",
+          "s": 12.533,
+          "e": 12.886
+        },
+        {
+          "w": "and",
+          "s": 12.886,
+          "e": 13.151
+        },
+        {
+          "w": "water.",
+          "s": 13.151,
+          "e": 13.681
+        }
+      ]
+    },
+    {
+      "text": "Down in the valley, the water had buried cars.",
+      "start": 13.901,
+      "end": 16.872,
+      "words": [
+        {
+          "w": "Down",
+          "s": 13.901,
+          "e": 14.213
+        },
+        {
+          "w": "in",
+          "s": 14.213,
+          "e": 14.37
+        },
+        {
+          "w": "the",
+          "s": 14.37,
+          "e": 14.605
+        },
+        {
+          "w": "valley,",
+          "s": 14.605,
+          "e": 15.152
+        },
+        {
+          "w": "the",
+          "s": 15.152,
+          "e": 15.387
+        },
+        {
+          "w": "water",
+          "s": 15.387,
+          "e": 15.778
+        },
+        {
+          "w": "had",
+          "s": 15.778,
+          "e": 16.012
+        },
+        {
+          "w": "buried",
+          "s": 16.012,
+          "e": 16.481
+        },
+        {
+          "w": "cars.",
+          "s": 16.481,
+          "e": 16.872
+        }
+      ]
+    },
+    {
+      "text": "A Black Hawk can set down on a gravel bar or a hillside field, so crews can reach places no truck can.",
+      "start": 17.092,
+      "end": 24.06,
+      "words": [
+        {
+          "w": "A",
+          "s": 17.092,
+          "e": 17.258
+        },
+        {
+          "w": "Black",
+          "s": 17.258,
+          "e": 17.673
+        },
+        {
+          "w": "Hawk",
+          "s": 17.673,
+          "e": 18.005
+        },
+        {
+          "w": "can",
+          "s": 18.005,
+          "e": 18.254
+        },
+        {
+          "w": "set",
+          "s": 18.254,
+          "e": 18.503
+        },
+        {
+          "w": "down",
+          "s": 18.503,
+          "e": 18.834
+        },
+        {
+          "w": "on",
+          "s": 18.834,
+          "e": 19.0
+        },
+        {
+          "w": "a",
+          "s": 19.0,
+          "e": 19.166
+        },
+        {
+          "w": "gravel",
+          "s": 19.166,
+          "e": 19.664
+        },
+        {
+          "w": "bar",
+          "s": 19.664,
+          "e": 19.913
+        },
+        {
+          "w": "or",
+          "s": 19.913,
+          "e": 20.078
+        },
+        {
+          "w": "a",
+          "s": 20.078,
+          "e": 20.244
+        },
+        {
+          "w": "hillside",
+          "s": 20.244,
+          "e": 20.908
+        },
+        {
+          "w": "field,",
+          "s": 20.908,
+          "e": 21.406
+        },
+        {
+          "w": "so",
+          "s": 21.406,
+          "e": 21.571
+        },
+        {
+          "w": "crews",
+          "s": 21.571,
+          "e": 21.986
+        },
+        {
+          "w": "can",
+          "s": 21.986,
+          "e": 22.235
+        },
+        {
+          "w": "reach",
+          "s": 22.235,
+          "e": 22.65
+        },
+        {
+          "w": "places",
+          "s": 22.65,
+          "e": 23.147
+        },
+        {
+          "w": "no",
+          "s": 23.147,
+          "e": 23.313
+        },
+        {
+          "w": "truck",
+          "s": 23.313,
+          "e": 23.728
+        },
+        {
+          "w": "can.",
+          "s": 23.728,
+          "e": 24.06
+        }
+      ]
+    },
+    {
+      "text": "Up in the hills, a mother heard a voice call out, Mommy. Her daughter had crossed the river to reach her.",
+      "start": 24.28,
+      "end": 30.339,
+      "words": [
+        {
+          "w": "Up",
+          "s": 24.28,
+          "e": 24.419
+        },
+        {
+          "w": "in",
+          "s": 24.419,
+          "e": 24.558
+        },
+        {
+          "w": "the",
+          "s": 24.558,
+          "e": 24.767
+        },
+        {
+          "w": "hills,",
+          "s": 24.767,
+          "e": 25.185
+        },
+        {
+          "w": "a",
+          "s": 25.185,
+          "e": 25.325
+        },
+        {
+          "w": "mother",
+          "s": 25.325,
+          "e": 25.742
+        },
+        {
+          "w": "heard",
+          "s": 25.742,
+          "e": 26.091
+        },
+        {
+          "w": "a",
+          "s": 26.091,
+          "e": 26.23
+        },
+        {
+          "w": "voice",
+          "s": 26.23,
+          "e": 26.578
+        },
+        {
+          "w": "call",
+          "s": 26.578,
+          "e": 26.857
+        },
+        {
+          "w": "out,",
+          "s": 26.857,
+          "e": 27.135
+        },
+        {
+          "w": "Mommy.",
+          "s": 27.135,
+          "e": 27.553
+        },
+        {
+          "w": "Her",
+          "s": 27.553,
+          "e": 27.762
+        },
+        {
+          "w": "daughter",
+          "s": 27.762,
+          "e": 28.32
+        },
+        {
+          "w": "had",
+          "s": 28.32,
+          "e": 28.529
+        },
+        {
+          "w": "crossed",
+          "s": 28.529,
+          "e": 29.016
+        },
+        {
+          "w": "the",
+          "s": 29.016,
+          "e": 29.225
+        },
+        {
+          "w": "river",
+          "s": 29.225,
+          "e": 29.573
+        },
+        {
+          "w": "to",
+          "s": 29.573,
+          "e": 29.713
+        },
+        {
+          "w": "reach",
+          "s": 29.713,
+          "e": 30.061
+        },
+        {
+          "w": "her.",
+          "s": 30.061,
+          "e": 30.339
+        }
+      ]
+    },
+    {
+      "text": "She said she cried and cried. The bridge was buried in fallen trees, and she wondered how her daughter could climb over all of it.",
+      "start": 30.559,
+      "end": 38.611,
+      "words": [
+        {
+          "w": "She",
+          "s": 30.559,
+          "e": 30.787
+        },
+        {
+          "w": "said",
+          "s": 30.787,
+          "e": 31.091
+        },
+        {
+          "w": "she",
+          "s": 31.091,
+          "e": 31.319
+        },
+        {
+          "w": "cried",
+          "s": 31.319,
+          "e": 31.699
+        },
+        {
+          "w": "and",
+          "s": 31.699,
+          "e": 31.927
+        },
+        {
+          "w": "cried.",
+          "s": 31.927,
+          "e": 32.382
+        },
+        {
+          "w": "The",
+          "s": 32.382,
+          "e": 32.61
+        },
+        {
+          "w": "bridge",
+          "s": 32.61,
+          "e": 33.066
+        },
+        {
+          "w": "was",
+          "s": 33.066,
+          "e": 33.294
+        },
+        {
+          "w": "buried",
+          "s": 33.294,
+          "e": 33.75
+        },
+        {
+          "w": "in",
+          "s": 33.75,
+          "e": 33.901
+        },
+        {
+          "w": "fallen",
+          "s": 33.901,
+          "e": 34.357
+        },
+        {
+          "w": "trees,",
+          "s": 34.357,
+          "e": 34.813
+        },
+        {
+          "w": "and",
+          "s": 34.813,
+          "e": 35.041
+        },
+        {
+          "w": "she",
+          "s": 35.041,
+          "e": 35.269
+        },
+        {
+          "w": "wondered",
+          "s": 35.269,
+          "e": 35.876
+        },
+        {
+          "w": "how",
+          "s": 35.876,
+          "e": 36.104
+        },
+        {
+          "w": "her",
+          "s": 36.104,
+          "e": 36.332
+        },
+        {
+          "w": "daughter",
+          "s": 36.332,
+          "e": 36.94
+        },
+        {
+          "w": "could",
+          "s": 36.94,
+          "e": 37.319
+        },
+        {
+          "w": "climb",
+          "s": 37.319,
+          "e": 37.699
+        },
+        {
+          "w": "over",
+          "s": 37.699,
+          "e": 38.003
+        },
+        {
+          "w": "all",
+          "s": 38.003,
+          "e": 38.231
+        },
+        {
+          "w": "of",
+          "s": 38.231,
+          "e": 38.383
+        },
+        {
+          "w": "it.",
+          "s": 38.383,
+          "e": 38.611
+        }
+      ]
+    },
+    {
+      "text": "Her daughter made it home, and the crews delivered food and water to the families cut off in the mountains.",
+      "start": 38.831,
+      "end": 45.11,
+      "words": [
+        {
+          "w": "Her",
+          "s": 38.831,
+          "e": 39.045
+        },
+        {
+          "w": "daughter",
+          "s": 39.045,
+          "e": 39.615
+        },
+        {
+          "w": "made",
+          "s": 39.615,
+          "e": 39.901
+        },
+        {
+          "w": "it",
+          "s": 39.901,
+          "e": 40.044
+        },
+        {
+          "w": "home,",
+          "s": 40.044,
+          "e": 40.4
+        },
+        {
+          "w": "and",
+          "s": 40.4,
+          "e": 40.614
+        },
+        {
+          "w": "the",
+          "s": 40.614,
+          "e": 40.829
+        },
+        {
+          "w": "crews",
+          "s": 40.829,
+          "e": 41.185
+        },
+        {
+          "w": "delivered",
+          "s": 41.185,
+          "e": 41.828
+        },
+        {
+          "w": "food",
+          "s": 41.828,
+          "e": 42.113
+        },
+        {
+          "w": "and",
+          "s": 42.113,
+          "e": 42.327
+        },
+        {
+          "w": "water",
+          "s": 42.327,
+          "e": 42.684
+        },
+        {
+          "w": "to",
+          "s": 42.684,
+          "e": 42.826
+        },
+        {
+          "w": "the",
+          "s": 42.826,
+          "e": 43.041
+        },
+        {
+          "w": "families",
+          "s": 43.041,
+          "e": 43.611
+        },
+        {
+          "w": "cut",
+          "s": 43.611,
+          "e": 43.825
+        },
+        {
+          "w": "off",
+          "s": 43.825,
+          "e": 44.04
+        },
+        {
+          "w": "in",
+          "s": 44.04,
+          "e": 44.182
+        },
+        {
+          "w": "the",
+          "s": 44.182,
+          "e": 44.396
+        },
+        {
+          "w": "mountains.",
+          "s": 44.396,
+          "e": 45.11
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 45.33
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.023
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-15/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-15-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-15/ccf-20261130-15.mp4"
 }

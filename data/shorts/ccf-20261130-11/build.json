@@ -1,7 +1,661 @@
 {
   "short_id": "ccf-20261130-11",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T13:06:17Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 283 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"58292f869b9200e8fa33e23c7e22304e\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T10:33:49Z",
+  "duration": 41.948,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "British soldiers crossed an ocean just to fire these rockets.",
+      "start": 0.05,
+      "end": 3.975,
+      "words": [
+        {
+          "w": "British",
+          "s": 0.05,
+          "e": 0.578
+        },
+        {
+          "w": "soldiers",
+          "s": 0.578,
+          "e": 1.182
+        },
+        {
+          "w": "crossed",
+          "s": 1.182,
+          "e": 1.71
+        },
+        {
+          "w": "an",
+          "s": 1.71,
+          "e": 1.861
+        },
+        {
+          "w": "ocean",
+          "s": 1.861,
+          "e": 2.239
+        },
+        {
+          "w": "just",
+          "s": 2.239,
+          "e": 2.541
+        },
+        {
+          "w": "to",
+          "s": 2.541,
+          "e": 2.692
+        },
+        {
+          "w": "fire",
+          "s": 2.692,
+          "e": 2.993
+        },
+        {
+          "w": "these",
+          "s": 2.993,
+          "e": 3.371
+        },
+        {
+          "w": "rockets.",
+          "s": 3.371,
+          "e": 3.975
+        }
+      ]
+    },
+    {
+      "text": "Their commander put it simply. England doesn't seem to have a range long enough.",
+      "start": 4.195,
+      "end": 8.781,
+      "words": [
+        {
+          "w": "Their",
+          "s": 4.195,
+          "e": 4.532
+        },
+        {
+          "w": "commander",
+          "s": 4.532,
+          "e": 5.139
+        },
+        {
+          "w": "put",
+          "s": 5.139,
+          "e": 5.341
+        },
+        {
+          "w": "it",
+          "s": 5.341,
+          "e": 5.476
+        },
+        {
+          "w": "simply.",
+          "s": 5.476,
+          "e": 5.948
+        },
+        {
+          "w": "England",
+          "s": 5.948,
+          "e": 6.42
+        },
+        {
+          "w": "doesn't",
+          "s": 6.42,
+          "e": 6.892
+        },
+        {
+          "w": "seem",
+          "s": 6.892,
+          "e": 7.162
+        },
+        {
+          "w": "to",
+          "s": 7.162,
+          "e": 7.297
+        },
+        {
+          "w": "have",
+          "s": 7.297,
+          "e": 7.567
+        },
+        {
+          "w": "a",
+          "s": 7.567,
+          "e": 7.702
+        },
+        {
+          "w": "range",
+          "s": 7.702,
+          "e": 8.039
+        },
+        {
+          "w": "long",
+          "s": 8.039,
+          "e": 8.309
+        },
+        {
+          "w": "enough.",
+          "s": 8.309,
+          "e": 8.781
+        }
+      ]
+    },
+    {
+      "text": "So the British Army's 26 Regiment Royal Artillery came to White Sands Missile Range, New Mexico.",
+      "start": 9.001,
+      "end": 15.998,
+      "words": [
+        {
+          "w": "So",
+          "s": 9.001,
+          "e": 9.174
+        },
+        {
+          "w": "the",
+          "s": 9.174,
+          "e": 9.433
+        },
+        {
+          "w": "British",
+          "s": 9.433,
+          "e": 10.037
+        },
+        {
+          "w": "Army's",
+          "s": 10.037,
+          "e": 10.556
+        },
+        {
+          "w": "26",
+          "s": 10.556,
+          "e": 10.728
+        },
+        {
+          "w": "Regiment",
+          "s": 10.728,
+          "e": 11.42
+        },
+        {
+          "w": "Royal",
+          "s": 11.42,
+          "e": 11.851
+        },
+        {
+          "w": "Artillery",
+          "s": 11.851,
+          "e": 12.629
+        },
+        {
+          "w": "came",
+          "s": 12.629,
+          "e": 12.974
+        },
+        {
+          "w": "to",
+          "s": 12.974,
+          "e": 13.147
+        },
+        {
+          "w": "White",
+          "s": 13.147,
+          "e": 13.579
+        },
+        {
+          "w": "Sands",
+          "s": 13.579,
+          "e": 14.011
+        },
+        {
+          "w": "Missile",
+          "s": 14.011,
+          "e": 14.616
+        },
+        {
+          "w": "Range,",
+          "s": 14.616,
+          "e": 15.134
+        },
+        {
+          "w": "New",
+          "s": 15.134,
+          "e": 15.393
+        },
+        {
+          "w": "Mexico.",
+          "s": 15.393,
+          "e": 15.998
+        }
+      ]
+    },
+    {
+      "text": "Their launcher carries its rockets in pods on its back and swings the whole pod up toward the target before it fires.",
+      "start": 16.218,
+      "end": 23.553,
+      "words": [
+        {
+          "w": "Their",
+          "s": 16.218,
+          "e": 16.6
+        },
+        {
+          "w": "launcher",
+          "s": 16.6,
+          "e": 17.211
+        },
+        {
+          "w": "carries",
+          "s": 17.211,
+          "e": 17.746
+        },
+        {
+          "w": "its",
+          "s": 17.746,
+          "e": 17.975
+        },
+        {
+          "w": "rockets",
+          "s": 17.975,
+          "e": 18.51
+        },
+        {
+          "w": "in",
+          "s": 18.51,
+          "e": 18.663
+        },
+        {
+          "w": "pods",
+          "s": 18.663,
+          "e": 18.969
+        },
+        {
+          "w": "on",
+          "s": 18.969,
+          "e": 19.121
+        },
+        {
+          "w": "its",
+          "s": 19.121,
+          "e": 19.351
+        },
+        {
+          "w": "back",
+          "s": 19.351,
+          "e": 19.656
+        },
+        {
+          "w": "and",
+          "s": 19.656,
+          "e": 19.885
+        },
+        {
+          "w": "swings",
+          "s": 19.885,
+          "e": 20.344
+        },
+        {
+          "w": "the",
+          "s": 20.344,
+          "e": 20.573
+        },
+        {
+          "w": "whole",
+          "s": 20.573,
+          "e": 20.955
+        },
+        {
+          "w": "pod",
+          "s": 20.955,
+          "e": 21.184
+        },
+        {
+          "w": "up",
+          "s": 21.184,
+          "e": 21.337
+        },
+        {
+          "w": "toward",
+          "s": 21.337,
+          "e": 21.796
+        },
+        {
+          "w": "the",
+          "s": 21.796,
+          "e": 22.025
+        },
+        {
+          "w": "target",
+          "s": 22.025,
+          "e": 22.483
+        },
+        {
+          "w": "before",
+          "s": 22.483,
+          "e": 22.942
+        },
+        {
+          "w": "it",
+          "s": 22.942,
+          "e": 23.095
+        },
+        {
+          "w": "fires.",
+          "s": 23.095,
+          "e": 23.553
+        }
+      ]
+    },
+    {
+      "text": "At home, the crews fire practice rockets. Out here, they launched the real thing.",
+      "start": 23.773,
+      "end": 28.826,
+      "words": [
+        {
+          "w": "At",
+          "s": 23.773,
+          "e": 23.922
+        },
+        {
+          "w": "home,",
+          "s": 23.922,
+          "e": 24.293
+        },
+        {
+          "w": "the",
+          "s": 24.293,
+          "e": 24.516
+        },
+        {
+          "w": "crews",
+          "s": 24.516,
+          "e": 24.888
+        },
+        {
+          "w": "fire",
+          "s": 24.888,
+          "e": 25.185
+        },
+        {
+          "w": "practice",
+          "s": 25.185,
+          "e": 25.779
+        },
+        {
+          "w": "rockets.",
+          "s": 25.779,
+          "e": 26.374
+        },
+        {
+          "w": "Out",
+          "s": 26.374,
+          "e": 26.597
+        },
+        {
+          "w": "here,",
+          "s": 26.597,
+          "e": 26.968
+        },
+        {
+          "w": "they",
+          "s": 26.968,
+          "e": 27.265
+        },
+        {
+          "w": "launched",
+          "s": 27.265,
+          "e": 27.86
+        },
+        {
+          "w": "the",
+          "s": 27.86,
+          "e": 28.083
+        },
+        {
+          "w": "real",
+          "s": 28.083,
+          "e": 28.38
+        },
+        {
+          "w": "thing.",
+          "s": 28.38,
+          "e": 28.826
+        }
+      ]
+    },
+    {
+      "text": "They even had a couple of extra rockets that would otherwise have gone out of date, so those went downrange too.",
+      "start": 29.046,
+      "end": 35.823,
+      "words": [
+        {
+          "w": "They",
+          "s": 29.046,
+          "e": 29.337
+        },
+        {
+          "w": "even",
+          "s": 29.337,
+          "e": 29.629
+        },
+        {
+          "w": "had",
+          "s": 29.629,
+          "e": 29.847
+        },
+        {
+          "w": "a",
+          "s": 29.847,
+          "e": 29.993
+        },
+        {
+          "w": "couple",
+          "s": 29.993,
+          "e": 30.43
+        },
+        {
+          "w": "of",
+          "s": 30.43,
+          "e": 30.576
+        },
+        {
+          "w": "extra",
+          "s": 30.576,
+          "e": 30.94
+        },
+        {
+          "w": "rockets",
+          "s": 30.94,
+          "e": 31.451
+        },
+        {
+          "w": "that",
+          "s": 31.451,
+          "e": 31.742
+        },
+        {
+          "w": "would",
+          "s": 31.742,
+          "e": 32.106
+        },
+        {
+          "w": "otherwise",
+          "s": 32.106,
+          "e": 32.762
+        },
+        {
+          "w": "have",
+          "s": 32.762,
+          "e": 33.054
+        },
+        {
+          "w": "gone",
+          "s": 33.054,
+          "e": 33.345
+        },
+        {
+          "w": "out",
+          "s": 33.345,
+          "e": 33.564
+        },
+        {
+          "w": "of",
+          "s": 33.564,
+          "e": 33.709
+        },
+        {
+          "w": "date,",
+          "s": 33.709,
+          "e": 34.074
+        },
+        {
+          "w": "so",
+          "s": 34.074,
+          "e": 34.22
+        },
+        {
+          "w": "those",
+          "s": 34.22,
+          "e": 34.584
+        },
+        {
+          "w": "went",
+          "s": 34.584,
+          "e": 34.875
+        },
+        {
+          "w": "downrange",
+          "s": 34.875,
+          "e": 35.531
+        },
+        {
+          "w": "too.",
+          "s": 35.531,
+          "e": 35.823
+        }
+      ]
+    },
+    {
+      "text": "The crews fired their live rockets downrange and stayed certified, ready for another year.",
+      "start": 36.043,
+      "end": 41.748,
+      "words": [
+        {
+          "w": "The",
+          "s": 36.043,
+          "e": 36.265
+        },
+        {
+          "w": "crews",
+          "s": 36.265,
+          "e": 36.635
+        },
+        {
+          "w": "fired",
+          "s": 36.635,
+          "e": 37.006
+        },
+        {
+          "w": "their",
+          "s": 37.006,
+          "e": 37.376
+        },
+        {
+          "w": "live",
+          "s": 37.376,
+          "e": 37.673
+        },
+        {
+          "w": "rockets",
+          "s": 37.673,
+          "e": 38.191
+        },
+        {
+          "w": "downrange",
+          "s": 38.191,
+          "e": 38.858
+        },
+        {
+          "w": "and",
+          "s": 38.858,
+          "e": 39.08
+        },
+        {
+          "w": "stayed",
+          "s": 39.08,
+          "e": 39.525
+        },
+        {
+          "w": "certified,",
+          "s": 39.525,
+          "e": 40.266
+        },
+        {
+          "w": "ready",
+          "s": 40.266,
+          "e": 40.636
+        },
+        {
+          "w": "for",
+          "s": 40.636,
+          "e": 40.859
+        },
+        {
+          "w": "another",
+          "s": 40.859,
+          "e": 41.377
+        },
+        {
+          "w": "year.",
+          "s": 41.377,
+          "e": 41.748
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 41.97
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.018
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-11/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-11-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-11/ccf-20261130-11.mp4"
 }
