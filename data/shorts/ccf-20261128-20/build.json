@@ -1,8 +1,8 @@
 {
   "short_id": "ccf-20261128-20",
   "revision": 1,
-  "status": "ok",
-  "built_at": "2026-12-05T14:27:35Z",
+  "status": "checks_failed",
+  "built_at": "2026-12-05T14:53:24Z",
   "duration": 48.058,
   "source_resolution": "1280x720",
   "timeline": [
@@ -733,7 +733,7 @@
     },
     "true_peak": {
       "ok": true,
-      "value": -2.3
+      "value": -2.2
     },
     "dead_air": {
       "ok": true,
@@ -744,8 +744,13 @@
       "value": 0.05
     },
     "black_frames": {
-      "ok": true,
-      "value": []
+      "ok": false,
+      "value": [
+        [
+          "41.4",
+          "42.2"
+        ]
+      ]
     },
     "frozen_frames": {
       "ok": true,
@@ -753,8 +758,10 @@
       "value": []
     }
   },
-  "failed_checks": [],
+  "failed_checks": [
+    "black_frames"
+  ],
   "render_sheet": "data/shorts/ccf-20261128-20/render_sheet.jpg",
-  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261128-20-r1.mp4",
+  "asset_url": null,
   "local_path": "/home/runner/work/_temp/ccf/ccf-20261128-20/ccf-20261128-20.mp4"
 }
