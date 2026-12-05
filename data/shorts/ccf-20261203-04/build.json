@@ -1,7 +1,504 @@
 {
   "short_id": "ccf-20261203-04",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T09:04:09Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 208 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"647e55a624079070501bc5ab30ac030e\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T01:12:29Z",
+  "duration": 31.737,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Two airmen on the ground talked an F-16 onto this target.",
+      "start": 0.05,
+      "end": 3.821,
+      "words": [
+        {
+          "w": "Two",
+          "s": 0.05,
+          "e": 0.291
+        },
+        {
+          "w": "airmen",
+          "s": 0.291,
+          "e": 0.772
+        },
+        {
+          "w": "on",
+          "s": 0.772,
+          "e": 0.932
+        },
+        {
+          "w": "the",
+          "s": 0.932,
+          "e": 1.173
+        },
+        {
+          "w": "ground",
+          "s": 1.173,
+          "e": 1.655
+        },
+        {
+          "w": "talked",
+          "s": 1.655,
+          "e": 2.136
+        },
+        {
+          "w": "an",
+          "s": 2.136,
+          "e": 2.296
+        },
+        {
+          "w": "F-16",
+          "s": 2.296,
+          "e": 2.617
+        },
+        {
+          "w": "onto",
+          "s": 2.617,
+          "e": 2.938
+        },
+        {
+          "w": "this",
+          "s": 2.938,
+          "e": 3.259
+        },
+        {
+          "w": "target.",
+          "s": 3.259,
+          "e": 3.821
+        }
+      ]
+    },
+    {
+      "text": "Latvia, June twenty eighteen. Joint terminal attack controllers from the Louisiana Air National Guard.",
+      "start": 4.041,
+      "end": 10.897,
+      "words": [
+        {
+          "w": "Latvia,",
+          "s": 4.041,
+          "e": 4.58
+        },
+        {
+          "w": "June",
+          "s": 4.58,
+          "e": 4.888
+        },
+        {
+          "w": "twenty",
+          "s": 4.888,
+          "e": 5.35
+        },
+        {
+          "w": "eighteen.",
+          "s": 5.35,
+          "e": 6.043
+        },
+        {
+          "w": "Joint",
+          "s": 6.043,
+          "e": 6.429
+        },
+        {
+          "w": "terminal",
+          "s": 6.429,
+          "e": 7.045
+        },
+        {
+          "w": "attack",
+          "s": 7.045,
+          "e": 7.507
+        },
+        {
+          "w": "controllers",
+          "s": 7.507,
+          "e": 8.354
+        },
+        {
+          "w": "from",
+          "s": 8.354,
+          "e": 8.663
+        },
+        {
+          "w": "the",
+          "s": 8.663,
+          "e": 8.894
+        },
+        {
+          "w": "Louisiana",
+          "s": 8.894,
+          "e": 9.587
+        },
+        {
+          "w": "Air",
+          "s": 9.587,
+          "e": 9.818
+        },
+        {
+          "w": "National",
+          "s": 9.818,
+          "e": 10.434
+        },
+        {
+          "w": "Guard.",
+          "s": 10.434,
+          "e": 10.897
+        }
+      ]
+    },
+    {
+      "text": "Their radio calls guided two Colorado Air National Guard F-16s flying overhead.",
+      "start": 11.117,
+      "end": 17.21,
+      "words": [
+        {
+          "w": "Their",
+          "s": 11.117,
+          "e": 11.565
+        },
+        {
+          "w": "radio",
+          "s": 11.565,
+          "e": 12.013
+        },
+        {
+          "w": "calls",
+          "s": 12.013,
+          "e": 12.461
+        },
+        {
+          "w": "guided",
+          "s": 12.461,
+          "e": 12.998
+        },
+        {
+          "w": "two",
+          "s": 12.998,
+          "e": 13.267
+        },
+        {
+          "w": "Colorado",
+          "s": 13.267,
+          "e": 13.984
+        },
+        {
+          "w": "Air",
+          "s": 13.984,
+          "e": 14.253
+        },
+        {
+          "w": "National",
+          "s": 14.253,
+          "e": 14.97
+        },
+        {
+          "w": "Guard",
+          "s": 14.97,
+          "e": 15.418
+        },
+        {
+          "w": "F-16s",
+          "s": 15.418,
+          "e": 15.866
+        },
+        {
+          "w": "flying",
+          "s": 15.866,
+          "e": 16.404
+        },
+        {
+          "w": "overhead.",
+          "s": 16.404,
+          "e": 17.21
+        }
+      ]
+    },
+    {
+      "text": "A controller confirms the target and clears the jet to drop, so the bomb hits only what it should.",
+      "start": 17.43,
+      "end": 23.704,
+      "words": [
+        {
+          "w": "A",
+          "s": 17.43,
+          "e": 17.585
+        },
+        {
+          "w": "controller",
+          "s": 17.585,
+          "e": 18.36
+        },
+        {
+          "w": "confirms",
+          "s": 18.36,
+          "e": 18.979
+        },
+        {
+          "w": "the",
+          "s": 18.979,
+          "e": 19.212
+        },
+        {
+          "w": "target",
+          "s": 19.212,
+          "e": 19.676
+        },
+        {
+          "w": "and",
+          "s": 19.676,
+          "e": 19.909
+        },
+        {
+          "w": "clears",
+          "s": 19.909,
+          "e": 20.373
+        },
+        {
+          "w": "the",
+          "s": 20.373,
+          "e": 20.606
+        },
+        {
+          "w": "jet",
+          "s": 20.606,
+          "e": 20.838
+        },
+        {
+          "w": "to",
+          "s": 20.838,
+          "e": 20.993
+        },
+        {
+          "w": "drop,",
+          "s": 20.993,
+          "e": 21.38
+        },
+        {
+          "w": "so",
+          "s": 21.38,
+          "e": 21.535
+        },
+        {
+          "w": "the",
+          "s": 21.535,
+          "e": 21.767
+        },
+        {
+          "w": "bomb",
+          "s": 21.767,
+          "e": 22.077
+        },
+        {
+          "w": "hits",
+          "s": 22.077,
+          "e": 22.387
+        },
+        {
+          "w": "only",
+          "s": 22.387,
+          "e": 22.697
+        },
+        {
+          "w": "what",
+          "s": 22.697,
+          "e": 23.007
+        },
+        {
+          "w": "it",
+          "s": 23.007,
+          "e": 23.162
+        },
+        {
+          "w": "should.",
+          "s": 23.162,
+          "e": 23.704
+        }
+      ]
+    },
+    {
+      "text": "Then the jet released a live bomb.",
+      "start": 23.924,
+      "end": 25.959,
+      "words": [
+        {
+          "w": "Then",
+          "s": 23.924,
+          "e": 24.204
+        },
+        {
+          "w": "the",
+          "s": 24.204,
+          "e": 24.415
+        },
+        {
+          "w": "jet",
+          "s": 24.415,
+          "e": 24.625
+        },
+        {
+          "w": "released",
+          "s": 24.625,
+          "e": 25.187
+        },
+        {
+          "w": "a",
+          "s": 25.187,
+          "e": 25.327
+        },
+        {
+          "w": "live",
+          "s": 25.327,
+          "e": 25.608
+        },
+        {
+          "w": "bomb.",
+          "s": 25.608,
+          "e": 25.959
+        }
+      ]
+    },
+    {
+      "text": "The live bomb hit the target line on the range in Latvia in a column of black smoke.",
+      "start": 26.179,
+      "end": 31.537,
+      "words": [
+        {
+          "w": "The",
+          "s": 26.179,
+          "e": 26.415
+        },
+        {
+          "w": "live",
+          "s": 26.415,
+          "e": 26.73
+        },
+        {
+          "w": "bomb",
+          "s": 26.73,
+          "e": 27.046
+        },
+        {
+          "w": "hit",
+          "s": 27.046,
+          "e": 27.282
+        },
+        {
+          "w": "the",
+          "s": 27.282,
+          "e": 27.518
+        },
+        {
+          "w": "target",
+          "s": 27.518,
+          "e": 27.991
+        },
+        {
+          "w": "line",
+          "s": 27.991,
+          "e": 28.306
+        },
+        {
+          "w": "on",
+          "s": 28.306,
+          "e": 28.464
+        },
+        {
+          "w": "the",
+          "s": 28.464,
+          "e": 28.7
+        },
+        {
+          "w": "range",
+          "s": 28.7,
+          "e": 29.094
+        },
+        {
+          "w": "in",
+          "s": 29.094,
+          "e": 29.252
+        },
+        {
+          "w": "Latvia",
+          "s": 29.252,
+          "e": 29.724
+        },
+        {
+          "w": "in",
+          "s": 29.724,
+          "e": 29.882
+        },
+        {
+          "w": "a",
+          "s": 29.882,
+          "e": 30.04
+        },
+        {
+          "w": "column",
+          "s": 30.04,
+          "e": 30.512
+        },
+        {
+          "w": "of",
+          "s": 30.512,
+          "e": 30.67
+        },
+        {
+          "w": "black",
+          "s": 30.67,
+          "e": 31.064
+        },
+        {
+          "w": "smoke.",
+          "s": 31.064,
+          "e": 31.537
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 31.73
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.004
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-04/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-04-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-04/ccf-20261203-04.mp4"
 }

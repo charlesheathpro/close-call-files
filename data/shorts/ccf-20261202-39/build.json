@@ -1,7 +1,564 @@
 {
   "short_id": "ccf-20261202-39",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T05:21:23Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 233 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"10bc5c366e5555e107a2e1a1cfe4ec2e\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T01:17:07Z",
+  "duration": 35.498,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "This six hundred eighty nine foot freighter nearly sank in Lake Superior. Now it moves only behind a tug.",
+      "start": 0.05,
+      "end": 7.132,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.372
+        },
+        {
+          "w": "six",
+          "s": 0.372,
+          "e": 0.613
+        },
+        {
+          "w": "hundred",
+          "s": 0.613,
+          "e": 1.177
+        },
+        {
+          "w": "eighty",
+          "s": 1.177,
+          "e": 1.66
+        },
+        {
+          "w": "nine",
+          "s": 1.66,
+          "e": 1.982
+        },
+        {
+          "w": "foot",
+          "s": 1.982,
+          "e": 2.303
+        },
+        {
+          "w": "freighter",
+          "s": 2.303,
+          "e": 3.028
+        },
+        {
+          "w": "nearly",
+          "s": 3.028,
+          "e": 3.511
+        },
+        {
+          "w": "sank",
+          "s": 3.511,
+          "e": 3.833
+        },
+        {
+          "w": "in",
+          "s": 3.833,
+          "e": 3.994
+        },
+        {
+          "w": "Lake",
+          "s": 3.994,
+          "e": 4.315
+        },
+        {
+          "w": "Superior.",
+          "s": 4.315,
+          "e": 5.04
+        },
+        {
+          "w": "Now",
+          "s": 5.04,
+          "e": 5.281
+        },
+        {
+          "w": "it",
+          "s": 5.281,
+          "e": 5.442
+        },
+        {
+          "w": "moves",
+          "s": 5.442,
+          "e": 5.845
+        },
+        {
+          "w": "only",
+          "s": 5.845,
+          "e": 6.166
+        },
+        {
+          "w": "behind",
+          "s": 6.166,
+          "e": 6.649
+        },
+        {
+          "w": "a",
+          "s": 6.649,
+          "e": 6.81
+        },
+        {
+          "w": "tug.",
+          "s": 6.81,
+          "e": 7.132
+        }
+      ]
+    },
+    {
+      "text": "In June, twenty twenty four, the Michipicoten took on water near Isle Royale.",
+      "start": 7.352,
+      "end": 12.717,
+      "words": [
+        {
+          "w": "In",
+          "s": 7.352,
+          "e": 7.517
+        },
+        {
+          "w": "June,",
+          "s": 7.517,
+          "e": 7.93
+        },
+        {
+          "w": "twenty",
+          "s": 7.93,
+          "e": 8.425
+        },
+        {
+          "w": "twenty",
+          "s": 8.425,
+          "e": 8.92
+        },
+        {
+          "w": "four,",
+          "s": 8.92,
+          "e": 9.333
+        },
+        {
+          "w": "the",
+          "s": 9.333,
+          "e": 9.581
+        },
+        {
+          "w": "Michipicoten",
+          "s": 9.581,
+          "e": 10.571
+        },
+        {
+          "w": "took",
+          "s": 10.571,
+          "e": 10.901
+        },
+        {
+          "w": "on",
+          "s": 10.901,
+          "e": 11.066
+        },
+        {
+          "w": "water",
+          "s": 11.066,
+          "e": 11.479
+        },
+        {
+          "w": "near",
+          "s": 11.479,
+          "e": 11.809
+        },
+        {
+          "w": "Isle",
+          "s": 11.809,
+          "e": 12.139
+        },
+        {
+          "w": "Royale.",
+          "s": 12.139,
+          "e": 12.717
+        }
+      ]
+    },
+    {
+      "text": "Half of the twenty two person crew were taken off. Two Coast Guard helicopters from Traverse City flew out.",
+      "start": 12.937,
+      "end": 19.711,
+      "words": [
+        {
+          "w": "Half",
+          "s": 12.937,
+          "e": 13.242
+        },
+        {
+          "w": "of",
+          "s": 13.242,
+          "e": 13.394
+        },
+        {
+          "w": "the",
+          "s": 13.394,
+          "e": 13.622
+        },
+        {
+          "w": "twenty",
+          "s": 13.622,
+          "e": 14.079
+        },
+        {
+          "w": "two",
+          "s": 14.079,
+          "e": 14.307
+        },
+        {
+          "w": "person",
+          "s": 14.307,
+          "e": 14.764
+        },
+        {
+          "w": "crew",
+          "s": 14.764,
+          "e": 15.068
+        },
+        {
+          "w": "were",
+          "s": 15.068,
+          "e": 15.373
+        },
+        {
+          "w": "taken",
+          "s": 15.373,
+          "e": 15.753
+        },
+        {
+          "w": "off.",
+          "s": 15.753,
+          "e": 16.058
+        },
+        {
+          "w": "Two",
+          "s": 16.058,
+          "e": 16.286
+        },
+        {
+          "w": "Coast",
+          "s": 16.286,
+          "e": 16.666
+        },
+        {
+          "w": "Guard",
+          "s": 16.666,
+          "e": 17.047
+        },
+        {
+          "w": "helicopters",
+          "s": 17.047,
+          "e": 17.884
+        },
+        {
+          "w": "from",
+          "s": 17.884,
+          "e": 18.189
+        },
+        {
+          "w": "Traverse",
+          "s": 18.189,
+          "e": 18.797
+        },
+        {
+          "w": "City",
+          "s": 18.797,
+          "e": 19.102
+        },
+        {
+          "w": "flew",
+          "s": 19.102,
+          "e": 19.406
+        },
+        {
+          "w": "out.",
+          "s": 19.406,
+          "e": 19.711
+        }
+      ]
+    },
+    {
+      "text": "In November twenty twenty six, a Traverse City Jayhawk crew watched over its tow.",
+      "start": 19.931,
+      "end": 25.266,
+      "words": [
+        {
+          "w": "In",
+          "s": 19.931,
+          "e": 20.085
+        },
+        {
+          "w": "November",
+          "s": 20.085,
+          "e": 20.704
+        },
+        {
+          "w": "twenty",
+          "s": 20.704,
+          "e": 21.168
+        },
+        {
+          "w": "twenty",
+          "s": 21.168,
+          "e": 21.632
+        },
+        {
+          "w": "six,",
+          "s": 21.632,
+          "e": 21.941
+        },
+        {
+          "w": "a",
+          "s": 21.941,
+          "e": 22.096
+        },
+        {
+          "w": "Traverse",
+          "s": 22.096,
+          "e": 22.714
+        },
+        {
+          "w": "City",
+          "s": 22.714,
+          "e": 23.024
+        },
+        {
+          "w": "Jayhawk",
+          "s": 23.024,
+          "e": 23.565
+        },
+        {
+          "w": "crew",
+          "s": 23.565,
+          "e": 23.874
+        },
+        {
+          "w": "watched",
+          "s": 23.874,
+          "e": 24.416
+        },
+        {
+          "w": "over",
+          "s": 24.416,
+          "e": 24.725
+        },
+        {
+          "w": "its",
+          "s": 24.725,
+          "e": 24.957
+        },
+        {
+          "w": "tow.",
+          "s": 24.957,
+          "e": 25.266
+        }
+      ]
+    },
+    {
+      "text": "On a dead ship tow, the freighter's engines stay off and the tug pulls.",
+      "start": 25.486,
+      "end": 29.683,
+      "words": [
+        {
+          "w": "On",
+          "s": 25.486,
+          "e": 25.628
+        },
+        {
+          "w": "a",
+          "s": 25.628,
+          "e": 25.771
+        },
+        {
+          "w": "dead",
+          "s": 25.771,
+          "e": 26.055
+        },
+        {
+          "w": "ship",
+          "s": 26.055,
+          "e": 26.34
+        },
+        {
+          "w": "tow,",
+          "s": 26.34,
+          "e": 26.624
+        },
+        {
+          "w": "the",
+          "s": 26.624,
+          "e": 26.838
+        },
+        {
+          "w": "freighter's",
+          "s": 26.838,
+          "e": 27.62
+        },
+        {
+          "w": "engines",
+          "s": 27.62,
+          "e": 28.118
+        },
+        {
+          "w": "stay",
+          "s": 28.118,
+          "e": 28.403
+        },
+        {
+          "w": "off",
+          "s": 28.403,
+          "e": 28.616
+        },
+        {
+          "w": "and",
+          "s": 28.616,
+          "e": 28.83
+        },
+        {
+          "w": "the",
+          "s": 28.83,
+          "e": 29.043
+        },
+        {
+          "w": "tug",
+          "s": 29.043,
+          "e": 29.257
+        },
+        {
+          "w": "pulls.",
+          "s": 29.257,
+          "e": 29.683
+        }
+      ]
+    },
+    {
+      "text": "In twenty twenty four, it anchored safely in Thunder Bay with no injuries reported.",
+      "start": 29.903,
+      "end": 35.298,
+      "words": [
+        {
+          "w": "In",
+          "s": 29.903,
+          "e": 30.058
+        },
+        {
+          "w": "twenty",
+          "s": 30.058,
+          "e": 30.52
+        },
+        {
+          "w": "twenty",
+          "s": 30.52,
+          "e": 30.982
+        },
+        {
+          "w": "four,",
+          "s": 30.982,
+          "e": 31.368
+        },
+        {
+          "w": "it",
+          "s": 31.368,
+          "e": 31.522
+        },
+        {
+          "w": "anchored",
+          "s": 31.522,
+          "e": 32.138
+        },
+        {
+          "w": "safely",
+          "s": 32.138,
+          "e": 32.601
+        },
+        {
+          "w": "in",
+          "s": 32.601,
+          "e": 32.755
+        },
+        {
+          "w": "Thunder",
+          "s": 32.755,
+          "e": 33.294
+        },
+        {
+          "w": "Bay",
+          "s": 33.294,
+          "e": 33.526
+        },
+        {
+          "w": "with",
+          "s": 33.526,
+          "e": 33.834
+        },
+        {
+          "w": "no",
+          "s": 33.834,
+          "e": 33.988
+        },
+        {
+          "w": "injuries",
+          "s": 33.988,
+          "e": 34.605
+        },
+        {
+          "w": "reported.",
+          "s": 34.605,
+          "e": 35.298
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 35.5
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.002
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-39/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-39-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-39/ccf-20261202-39.mp4"
 }

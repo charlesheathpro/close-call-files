@@ -1,7 +1,743 @@
 {
   "short_id": "ccf-20261203-11",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T13:10:43Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 313 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"82cf7fb745a0aa9f03c36047c1c662df\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T01:01:32Z",
+  "duration": 44.811,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "An eighty foot yacht was taking on water eighteen miles off the California coast.",
+      "start": 0.05,
+      "end": 5.305,
+      "words": [
+        {
+          "w": "An",
+          "s": 0.05,
+          "e": 0.205
+        },
+        {
+          "w": "eighty",
+          "s": 0.205,
+          "e": 0.668
+        },
+        {
+          "w": "foot",
+          "s": 0.668,
+          "e": 0.977
+        },
+        {
+          "w": "yacht",
+          "s": 0.977,
+          "e": 1.364
+        },
+        {
+          "w": "was",
+          "s": 1.364,
+          "e": 1.596
+        },
+        {
+          "w": "taking",
+          "s": 1.596,
+          "e": 2.059
+        },
+        {
+          "w": "on",
+          "s": 2.059,
+          "e": 2.214
+        },
+        {
+          "w": "water",
+          "s": 2.214,
+          "e": 2.6
+        },
+        {
+          "w": "eighteen",
+          "s": 2.6,
+          "e": 3.218
+        },
+        {
+          "w": "miles",
+          "s": 3.218,
+          "e": 3.605
+        },
+        {
+          "w": "off",
+          "s": 3.605,
+          "e": 3.836
+        },
+        {
+          "w": "the",
+          "s": 3.836,
+          "e": 4.068
+        },
+        {
+          "w": "California",
+          "s": 4.068,
+          "e": 4.841
+        },
+        {
+          "w": "coast.",
+          "s": 4.841,
+          "e": 5.305
+        }
+      ]
+    },
+    {
+      "text": "La Jolla, April twentieth, twenty eighteen. Seven boaters were aboard the Mahana.",
+      "start": 5.525,
+      "end": 10.739,
+      "words": [
+        {
+          "w": "La",
+          "s": 5.525,
+          "e": 5.674
+        },
+        {
+          "w": "Jolla,",
+          "s": 5.674,
+          "e": 6.121
+        },
+        {
+          "w": "April",
+          "s": 6.121,
+          "e": 6.493
+        },
+        {
+          "w": "twentieth,",
+          "s": 6.493,
+          "e": 7.238
+        },
+        {
+          "w": "twenty",
+          "s": 7.238,
+          "e": 7.685
+        },
+        {
+          "w": "eighteen.",
+          "s": 7.685,
+          "e": 8.356
+        },
+        {
+          "w": "Seven",
+          "s": 8.356,
+          "e": 8.728
+        },
+        {
+          "w": "boaters",
+          "s": 8.728,
+          "e": 9.25
+        },
+        {
+          "w": "were",
+          "s": 9.25,
+          "e": 9.548
+        },
+        {
+          "w": "aboard",
+          "s": 9.548,
+          "e": 9.994
+        },
+        {
+          "w": "the",
+          "s": 9.994,
+          "e": 10.218
+        },
+        {
+          "w": "Mahana.",
+          "s": 10.218,
+          "e": 10.739
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard Jayhawk crew from San Diego found the yacht still moving, its wake trailing behind it.",
+      "start": 10.959,
+      "end": 17.511,
+      "words": [
+        {
+          "w": "A",
+          "s": 10.959,
+          "e": 11.115
+        },
+        {
+          "w": "Coast",
+          "s": 11.115,
+          "e": 11.505
+        },
+        {
+          "w": "Guard",
+          "s": 11.505,
+          "e": 11.895
+        },
+        {
+          "w": "Jayhawk",
+          "s": 11.895,
+          "e": 12.441
+        },
+        {
+          "w": "crew",
+          "s": 12.441,
+          "e": 12.753
+        },
+        {
+          "w": "from",
+          "s": 12.753,
+          "e": 13.065
+        },
+        {
+          "w": "San",
+          "s": 13.065,
+          "e": 13.299
+        },
+        {
+          "w": "Diego",
+          "s": 13.299,
+          "e": 13.689
+        },
+        {
+          "w": "found",
+          "s": 13.689,
+          "e": 14.079
+        },
+        {
+          "w": "the",
+          "s": 14.079,
+          "e": 14.313
+        },
+        {
+          "w": "yacht",
+          "s": 14.313,
+          "e": 14.703
+        },
+        {
+          "w": "still",
+          "s": 14.703,
+          "e": 15.093
+        },
+        {
+          "w": "moving,",
+          "s": 15.093,
+          "e": 15.639
+        },
+        {
+          "w": "its",
+          "s": 15.639,
+          "e": 15.873
+        },
+        {
+          "w": "wake",
+          "s": 15.873,
+          "e": 16.185
+        },
+        {
+          "w": "trailing",
+          "s": 16.185,
+          "e": 16.809
+        },
+        {
+          "w": "behind",
+          "s": 16.809,
+          "e": 17.277
+        },
+        {
+          "w": "it.",
+          "s": 17.277,
+          "e": 17.511
+        }
+      ]
+    },
+    {
+      "text": "They lowered a rescue swimmer down the cable toward the stern.",
+      "start": 17.731,
+      "end": 20.971,
+      "words": [
+        {
+          "w": "They",
+          "s": 17.731,
+          "e": 17.976
+        },
+        {
+          "w": "lowered",
+          "s": 17.976,
+          "e": 18.404
+        },
+        {
+          "w": "a",
+          "s": 18.404,
+          "e": 18.526
+        },
+        {
+          "w": "rescue",
+          "s": 18.526,
+          "e": 18.893
+        },
+        {
+          "w": "swimmer",
+          "s": 18.893,
+          "e": 19.321
+        },
+        {
+          "w": "down",
+          "s": 19.321,
+          "e": 19.565
+        },
+        {
+          "w": "the",
+          "s": 19.565,
+          "e": 19.749
+        },
+        {
+          "w": "cable",
+          "s": 19.749,
+          "e": 20.054
+        },
+        {
+          "w": "toward",
+          "s": 20.054,
+          "e": 20.421
+        },
+        {
+          "w": "the",
+          "s": 20.421,
+          "e": 20.604
+        },
+        {
+          "w": "stern.",
+          "s": 20.604,
+          "e": 20.971
+        }
+      ]
+    },
+    {
+      "text": "For a hoist like this, the boat holds a steady course and speed, and the pilot flies in formation above one spot on the deck.",
+      "start": 21.191,
+      "end": 29.572,
+      "words": [
+        {
+          "w": "For",
+          "s": 21.191,
+          "e": 21.435
+        },
+        {
+          "w": "a",
+          "s": 21.435,
+          "e": 21.598
+        },
+        {
+          "w": "hoist",
+          "s": 21.598,
+          "e": 22.005
+        },
+        {
+          "w": "like",
+          "s": 22.005,
+          "e": 22.33
+        },
+        {
+          "w": "this,",
+          "s": 22.33,
+          "e": 22.737
+        },
+        {
+          "w": "the",
+          "s": 22.737,
+          "e": 22.981
+        },
+        {
+          "w": "boat",
+          "s": 22.981,
+          "e": 23.307
+        },
+        {
+          "w": "holds",
+          "s": 23.307,
+          "e": 23.714
+        },
+        {
+          "w": "a",
+          "s": 23.714,
+          "e": 23.876
+        },
+        {
+          "w": "steady",
+          "s": 23.876,
+          "e": 24.364
+        },
+        {
+          "w": "course",
+          "s": 24.364,
+          "e": 24.853
+        },
+        {
+          "w": "and",
+          "s": 24.853,
+          "e": 25.097
+        },
+        {
+          "w": "speed,",
+          "s": 25.097,
+          "e": 25.585
+        },
+        {
+          "w": "and",
+          "s": 25.585,
+          "e": 25.829
+        },
+        {
+          "w": "the",
+          "s": 25.829,
+          "e": 26.073
+        },
+        {
+          "w": "pilot",
+          "s": 26.073,
+          "e": 26.48
+        },
+        {
+          "w": "flies",
+          "s": 26.48,
+          "e": 26.887
+        },
+        {
+          "w": "in",
+          "s": 26.887,
+          "e": 27.05
+        },
+        {
+          "w": "formation",
+          "s": 27.05,
+          "e": 27.782
+        },
+        {
+          "w": "above",
+          "s": 27.782,
+          "e": 28.189
+        },
+        {
+          "w": "one",
+          "s": 28.189,
+          "e": 28.433
+        },
+        {
+          "w": "spot",
+          "s": 28.433,
+          "e": 28.758
+        },
+        {
+          "w": "on",
+          "s": 28.758,
+          "e": 28.921
+        },
+        {
+          "w": "the",
+          "s": 28.921,
+          "e": 29.165
+        },
+        {
+          "w": "deck.",
+          "s": 29.165,
+          "e": 29.572
+        }
+      ]
+    },
+    {
+      "text": "Then the crew sent down a second load. A dewatering pump.",
+      "start": 29.792,
+      "end": 33.221,
+      "words": [
+        {
+          "w": "Then",
+          "s": 29.792,
+          "e": 30.072
+        },
+        {
+          "w": "the",
+          "s": 30.072,
+          "e": 30.282
+        },
+        {
+          "w": "crew",
+          "s": 30.282,
+          "e": 30.562
+        },
+        {
+          "w": "sent",
+          "s": 30.562,
+          "e": 30.842
+        },
+        {
+          "w": "down",
+          "s": 30.842,
+          "e": 31.121
+        },
+        {
+          "w": "a",
+          "s": 31.121,
+          "e": 31.261
+        },
+        {
+          "w": "second",
+          "s": 31.261,
+          "e": 31.681
+        },
+        {
+          "w": "load.",
+          "s": 31.681,
+          "e": 32.031
+        },
+        {
+          "w": "A",
+          "s": 32.031,
+          "e": 32.171
+        },
+        {
+          "w": "dewatering",
+          "s": 32.171,
+          "e": 32.871
+        },
+        {
+          "w": "pump.",
+          "s": 32.871,
+          "e": 33.221
+        }
+      ]
+    },
+    {
+      "text": "A portable pump like this pulls water out of a flooding hull and pushes it back over the side.",
+      "start": 33.441,
+      "end": 39.034,
+      "words": [
+        {
+          "w": "A",
+          "s": 33.441,
+          "e": 33.584
+        },
+        {
+          "w": "portable",
+          "s": 33.584,
+          "e": 34.158
+        },
+        {
+          "w": "pump",
+          "s": 34.158,
+          "e": 34.445
+        },
+        {
+          "w": "like",
+          "s": 34.445,
+          "e": 34.731
+        },
+        {
+          "w": "this",
+          "s": 34.731,
+          "e": 35.018
+        },
+        {
+          "w": "pulls",
+          "s": 35.018,
+          "e": 35.377
+        },
+        {
+          "w": "water",
+          "s": 35.377,
+          "e": 35.735
+        },
+        {
+          "w": "out",
+          "s": 35.735,
+          "e": 35.951
+        },
+        {
+          "w": "of",
+          "s": 35.951,
+          "e": 36.094
+        },
+        {
+          "w": "a",
+          "s": 36.094,
+          "e": 36.237
+        },
+        {
+          "w": "flooding",
+          "s": 36.237,
+          "e": 36.811
+        },
+        {
+          "w": "hull",
+          "s": 36.811,
+          "e": 37.098
+        },
+        {
+          "w": "and",
+          "s": 37.098,
+          "e": 37.313
+        },
+        {
+          "w": "pushes",
+          "s": 37.313,
+          "e": 37.743
+        },
+        {
+          "w": "it",
+          "s": 37.743,
+          "e": 37.887
+        },
+        {
+          "w": "back",
+          "s": 37.887,
+          "e": 38.174
+        },
+        {
+          "w": "over",
+          "s": 38.174,
+          "e": 38.461
+        },
+        {
+          "w": "the",
+          "s": 38.461,
+          "e": 38.676
+        },
+        {
+          "w": "side.",
+          "s": 38.676,
+          "e": 39.034
+        }
+      ]
+    },
+    {
+      "text": "The pump helped control the flooding, so the Mahana crew could safely transit back to port.",
+      "start": 39.254,
+      "end": 44.611,
+      "words": [
+        {
+          "w": "The",
+          "s": 39.254,
+          "e": 39.466
+        },
+        {
+          "w": "pump",
+          "s": 39.466,
+          "e": 39.748
+        },
+        {
+          "w": "helped",
+          "s": 39.748,
+          "e": 40.171
+        },
+        {
+          "w": "control",
+          "s": 40.171,
+          "e": 40.664
+        },
+        {
+          "w": "the",
+          "s": 40.664,
+          "e": 40.876
+        },
+        {
+          "w": "flooding,",
+          "s": 40.876,
+          "e": 41.51
+        },
+        {
+          "w": "so",
+          "s": 41.51,
+          "e": 41.651
+        },
+        {
+          "w": "the",
+          "s": 41.651,
+          "e": 41.862
+        },
+        {
+          "w": "Mahana",
+          "s": 41.862,
+          "e": 42.285
+        },
+        {
+          "w": "crew",
+          "s": 42.285,
+          "e": 42.567
+        },
+        {
+          "w": "could",
+          "s": 42.567,
+          "e": 42.92
+        },
+        {
+          "w": "safely",
+          "s": 42.92,
+          "e": 43.343
+        },
+        {
+          "w": "transit",
+          "s": 43.343,
+          "e": 43.836
+        },
+        {
+          "w": "back",
+          "s": 43.836,
+          "e": 44.118
+        },
+        {
+          "w": "to",
+          "s": 44.118,
+          "e": 44.259
+        },
+        {
+          "w": "port.",
+          "s": 44.259,
+          "e": 44.611
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 44.83
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.022
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-11/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-11-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-11/ccf-20261203-11.mp4"
 }

@@ -1,7 +1,499 @@
 {
   "short_id": "ccf-20261203-13",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T13:10:48Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 227 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"e3e6a0223ffc7f7d3298a9733472daff\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T00:57:07Z",
+  "duration": 34.968,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This rocket is built from old nuclear missile stages.",
+      "start": 0.05,
+      "end": 3.299,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.339
+        },
+        {
+          "w": "rocket",
+          "s": 0.339,
+          "e": 0.772
+        },
+        {
+          "w": "is",
+          "s": 0.772,
+          "e": 0.916
+        },
+        {
+          "w": "built",
+          "s": 0.916,
+          "e": 1.277
+        },
+        {
+          "w": "from",
+          "s": 1.277,
+          "e": 1.566
+        },
+        {
+          "w": "old",
+          "s": 1.566,
+          "e": 1.783
+        },
+        {
+          "w": "nuclear",
+          "s": 1.783,
+          "e": 2.288
+        },
+        {
+          "w": "missile",
+          "s": 2.288,
+          "e": 2.793
+        },
+        {
+          "w": "stages.",
+          "s": 2.793,
+          "e": 3.299
+        }
+      ]
+    },
+    {
+      "text": "Vandenberg Space Force Base, California, April sixteenth, twenty twenty five, at twelve thirty three in the afternoon.",
+      "start": 3.519,
+      "end": 11.371,
+      "words": [
+        {
+          "w": "Vandenberg",
+          "s": 3.519,
+          "e": 4.289
+        },
+        {
+          "w": "Space",
+          "s": 4.289,
+          "e": 4.673
+        },
+        {
+          "w": "Force",
+          "s": 4.673,
+          "e": 5.058
+        },
+        {
+          "w": "Base,",
+          "s": 5.058,
+          "e": 5.443
+        },
+        {
+          "w": "California,",
+          "s": 5.443,
+          "e": 6.29
+        },
+        {
+          "w": "April",
+          "s": 6.29,
+          "e": 6.675
+        },
+        {
+          "w": "sixteenth,",
+          "s": 6.675,
+          "e": 7.445
+        },
+        {
+          "w": "twenty",
+          "s": 7.445,
+          "e": 7.907
+        },
+        {
+          "w": "twenty",
+          "s": 7.907,
+          "e": 8.368
+        },
+        {
+          "w": "five,",
+          "s": 8.368,
+          "e": 8.753
+        },
+        {
+          "w": "at",
+          "s": 8.753,
+          "e": 8.907
+        },
+        {
+          "w": "twelve",
+          "s": 8.907,
+          "e": 9.369
+        },
+        {
+          "w": "thirty",
+          "s": 9.369,
+          "e": 9.831
+        },
+        {
+          "w": "three",
+          "s": 9.831,
+          "e": 10.216
+        },
+        {
+          "w": "in",
+          "s": 10.216,
+          "e": 10.37
+        },
+        {
+          "w": "the",
+          "s": 10.37,
+          "e": 10.601
+        },
+        {
+          "w": "afternoon.",
+          "s": 10.601,
+          "e": 11.371
+        }
+      ]
+    },
+    {
+      "text": "The Minotaur four flies on three solid fuel stages from retired Peacekeeper missiles, with a fourth stage on top.",
+      "start": 11.591,
+      "end": 19.514,
+      "words": [
+        {
+          "w": "The",
+          "s": 11.591,
+          "e": 11.838
+        },
+        {
+          "w": "Minotaur",
+          "s": 11.838,
+          "e": 12.498
+        },
+        {
+          "w": "four",
+          "s": 12.498,
+          "e": 12.829
+        },
+        {
+          "w": "flies",
+          "s": 12.829,
+          "e": 13.241
+        },
+        {
+          "w": "on",
+          "s": 13.241,
+          "e": 13.406
+        },
+        {
+          "w": "three",
+          "s": 13.406,
+          "e": 13.819
+        },
+        {
+          "w": "solid",
+          "s": 13.819,
+          "e": 14.232
+        },
+        {
+          "w": "fuel",
+          "s": 14.232,
+          "e": 14.562
+        },
+        {
+          "w": "stages",
+          "s": 14.562,
+          "e": 15.057
+        },
+        {
+          "w": "from",
+          "s": 15.057,
+          "e": 15.387
+        },
+        {
+          "w": "retired",
+          "s": 15.387,
+          "e": 15.965
+        },
+        {
+          "w": "Peacekeeper",
+          "s": 15.965,
+          "e": 16.873
+        },
+        {
+          "w": "missiles,",
+          "s": 16.873,
+          "e": 17.616
+        },
+        {
+          "w": "with",
+          "s": 17.616,
+          "e": 17.946
+        },
+        {
+          "w": "a",
+          "s": 17.946,
+          "e": 18.111
+        },
+        {
+          "w": "fourth",
+          "s": 18.111,
+          "e": 18.606
+        },
+        {
+          "w": "stage",
+          "s": 18.606,
+          "e": 19.019
+        },
+        {
+          "w": "on",
+          "s": 19.019,
+          "e": 19.184
+        },
+        {
+          "w": "top.",
+          "s": 19.184,
+          "e": 19.514
+        }
+      ]
+    },
+    {
+      "text": "Tracking cameras followed it up through the clouds and out over the Pacific.",
+      "start": 19.734,
+      "end": 24.084,
+      "words": [
+        {
+          "w": "Tracking",
+          "s": 19.734,
+          "e": 20.278
+        },
+        {
+          "w": "cameras",
+          "s": 20.278,
+          "e": 20.753
+        },
+        {
+          "w": "followed",
+          "s": 20.753,
+          "e": 21.297
+        },
+        {
+          "w": "it",
+          "s": 21.297,
+          "e": 21.433
+        },
+        {
+          "w": "up",
+          "s": 21.433,
+          "e": 21.569
+        },
+        {
+          "w": "through",
+          "s": 21.569,
+          "e": 22.045
+        },
+        {
+          "w": "the",
+          "s": 22.045,
+          "e": 22.249
+        },
+        {
+          "w": "clouds",
+          "s": 22.249,
+          "e": 22.656
+        },
+        {
+          "w": "and",
+          "s": 22.656,
+          "e": 22.86
+        },
+        {
+          "w": "out",
+          "s": 22.86,
+          "e": 23.064
+        },
+        {
+          "w": "over",
+          "s": 23.064,
+          "e": 23.336
+        },
+        {
+          "w": "the",
+          "s": 23.336,
+          "e": 23.54
+        },
+        {
+          "w": "Pacific.",
+          "s": 23.54,
+          "e": 24.084
+        }
+      ]
+    },
+    {
+      "text": "Higher up, an infrared camera caught it still burning.",
+      "start": 24.304,
+      "end": 27.34,
+      "words": [
+        {
+          "w": "Higher",
+          "s": 24.304,
+          "e": 24.7
+        },
+        {
+          "w": "up,",
+          "s": 24.7,
+          "e": 24.898
+        },
+        {
+          "w": "an",
+          "s": 24.898,
+          "e": 25.03
+        },
+        {
+          "w": "infrared",
+          "s": 25.03,
+          "e": 25.558
+        },
+        {
+          "w": "camera",
+          "s": 25.558,
+          "e": 25.954
+        },
+        {
+          "w": "caught",
+          "s": 25.954,
+          "e": 26.35
+        },
+        {
+          "w": "it",
+          "s": 26.35,
+          "e": 26.482
+        },
+        {
+          "w": "still",
+          "s": 26.482,
+          "e": 26.812
+        },
+        {
+          "w": "burning.",
+          "s": 26.812,
+          "e": 27.34
+        }
+      ]
+    },
+    {
+      "text": "The Minotaur IV launched NROL-174, the pad's first launch in nearly fourteen years.",
+      "start": 27.56,
+      "end": 34.768,
+      "words": [
+        {
+          "w": "The",
+          "s": 27.56,
+          "e": 27.864
+        },
+        {
+          "w": "Minotaur",
+          "s": 27.864,
+          "e": 28.677
+        },
+        {
+          "w": "IV",
+          "s": 28.677,
+          "e": 28.88
+        },
+        {
+          "w": "launched",
+          "s": 28.88,
+          "e": 29.692
+        },
+        {
+          "w": "NROL-174,",
+          "s": 29.692,
+          "e": 30.606
+        },
+        {
+          "w": "the",
+          "s": 30.606,
+          "e": 30.91
+        },
+        {
+          "w": "pad's",
+          "s": 30.91,
+          "e": 31.418
+        },
+        {
+          "w": "first",
+          "s": 31.418,
+          "e": 31.926
+        },
+        {
+          "w": "launch",
+          "s": 31.926,
+          "e": 32.535
+        },
+        {
+          "w": "in",
+          "s": 32.535,
+          "e": 32.738
+        },
+        {
+          "w": "nearly",
+          "s": 32.738,
+          "e": 33.347
+        },
+        {
+          "w": "fourteen",
+          "s": 33.347,
+          "e": 34.159
+        },
+        {
+          "w": "years.",
+          "s": 34.159,
+          "e": 34.768
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 35.0
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.032
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-13/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-13-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-13/ccf-20261203-13.mp4"
 }

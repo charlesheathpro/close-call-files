@@ -1,7 +1,484 @@
 {
   "short_id": "ccf-20261203-01",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T09:04:06Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 209 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"4cd5ceabbe4387ca25d7f04d3a5fb57f\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T01:15:36Z",
+  "duration": 31.488,
+  "source_resolution": "854x480",
+  "timeline": [
+    {
+      "text": "A Russian Su-27 flew straight at this American drone and dumped jet fuel on it.",
+      "start": 0.05,
+      "end": 5.803,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.224
+        },
+        {
+          "w": "Russian",
+          "s": 0.224,
+          "e": 0.835
+        },
+        {
+          "w": "Su-27",
+          "s": 0.835,
+          "e": 1.27
+        },
+        {
+          "w": "flew",
+          "s": 1.27,
+          "e": 1.619
+        },
+        {
+          "w": "straight",
+          "s": 1.619,
+          "e": 2.316
+        },
+        {
+          "w": "at",
+          "s": 2.316,
+          "e": 2.491
+        },
+        {
+          "w": "this",
+          "s": 2.491,
+          "e": 2.84
+        },
+        {
+          "w": "American",
+          "s": 2.84,
+          "e": 3.537
+        },
+        {
+          "w": "drone",
+          "s": 3.537,
+          "e": 3.973
+        },
+        {
+          "w": "and",
+          "s": 3.973,
+          "e": 4.234
+        },
+        {
+          "w": "dumped",
+          "s": 4.234,
+          "e": 4.757
+        },
+        {
+          "w": "jet",
+          "s": 4.757,
+          "e": 5.019
+        },
+        {
+          "w": "fuel",
+          "s": 5.019,
+          "e": 5.368
+        },
+        {
+          "w": "on",
+          "s": 5.368,
+          "e": 5.542
+        },
+        {
+          "w": "it.",
+          "s": 5.542,
+          "e": 5.803
+        }
+      ]
+    },
+    {
+      "text": "Black Sea, March fourteenth, twenty twenty three. An Air Force MQ-9 Reaper in international airspace.",
+      "start": 6.023,
+      "end": 13.566,
+      "words": [
+        {
+          "w": "Black",
+          "s": 6.023,
+          "e": 6.457
+        },
+        {
+          "w": "Sea,",
+          "s": 6.457,
+          "e": 6.804
+        },
+        {
+          "w": "March",
+          "s": 6.804,
+          "e": 7.237
+        },
+        {
+          "w": "fourteenth,",
+          "s": 7.237,
+          "e": 8.191
+        },
+        {
+          "w": "twenty",
+          "s": 8.191,
+          "e": 8.711
+        },
+        {
+          "w": "twenty",
+          "s": 8.711,
+          "e": 9.231
+        },
+        {
+          "w": "three.",
+          "s": 9.231,
+          "e": 9.751
+        },
+        {
+          "w": "An",
+          "s": 9.751,
+          "e": 9.925
+        },
+        {
+          "w": "Air",
+          "s": 9.925,
+          "e": 10.185
+        },
+        {
+          "w": "Force",
+          "s": 10.185,
+          "e": 10.618
+        },
+        {
+          "w": "MQ-9",
+          "s": 10.618,
+          "e": 10.965
+        },
+        {
+          "w": "Reaper",
+          "s": 10.965,
+          "e": 11.485
+        },
+        {
+          "w": "in",
+          "s": 11.485,
+          "e": 11.658
+        },
+        {
+          "w": "international",
+          "s": 11.658,
+          "e": 12.785
+        },
+        {
+          "w": "airspace.",
+          "s": 12.785,
+          "e": 13.566
+        }
+      ]
+    },
+    {
+      "text": "The camera looks back at its tail, where one propeller pushes the whole aircraft.",
+      "start": 13.786,
+      "end": 18.417,
+      "words": [
+        {
+          "w": "The",
+          "s": 13.786,
+          "e": 13.99
+        },
+        {
+          "w": "camera",
+          "s": 13.99,
+          "e": 14.399
+        },
+        {
+          "w": "looks",
+          "s": 14.399,
+          "e": 14.739
+        },
+        {
+          "w": "back",
+          "s": 14.739,
+          "e": 15.012
+        },
+        {
+          "w": "at",
+          "s": 15.012,
+          "e": 15.148
+        },
+        {
+          "w": "its",
+          "s": 15.148,
+          "e": 15.352
+        },
+        {
+          "w": "tail,",
+          "s": 15.352,
+          "e": 15.693
+        },
+        {
+          "w": "where",
+          "s": 15.693,
+          "e": 16.033
+        },
+        {
+          "w": "one",
+          "s": 16.033,
+          "e": 16.238
+        },
+        {
+          "w": "propeller",
+          "s": 16.238,
+          "e": 16.851
+        },
+        {
+          "w": "pushes",
+          "s": 16.851,
+          "e": 17.259
+        },
+        {
+          "w": "the",
+          "s": 17.259,
+          "e": 17.464
+        },
+        {
+          "w": "whole",
+          "s": 17.464,
+          "e": 17.804
+        },
+        {
+          "w": "aircraft.",
+          "s": 17.804,
+          "e": 18.417
+        }
+      ]
+    },
+    {
+      "text": "Then the fighter came around again, closing from behind.",
+      "start": 18.637,
+      "end": 22.08,
+      "words": [
+        {
+          "w": "Then",
+          "s": 18.637,
+          "e": 18.924
+        },
+        {
+          "w": "the",
+          "s": 18.924,
+          "e": 19.139
+        },
+        {
+          "w": "fighter",
+          "s": 19.139,
+          "e": 19.641
+        },
+        {
+          "w": "came",
+          "s": 19.641,
+          "e": 19.928
+        },
+        {
+          "w": "around",
+          "s": 19.928,
+          "e": 20.358
+        },
+        {
+          "w": "again,",
+          "s": 20.358,
+          "e": 20.789
+        },
+        {
+          "w": "closing",
+          "s": 20.789,
+          "e": 21.291
+        },
+        {
+          "w": "from",
+          "s": 21.291,
+          "e": 21.578
+        },
+        {
+          "w": "behind.",
+          "s": 21.578,
+          "e": 22.08
+        }
+      ]
+    },
+    {
+      "text": "It struck the propeller, and the video feed broke apart.",
+      "start": 22.3,
+      "end": 25.578,
+      "words": [
+        {
+          "w": "It",
+          "s": 22.3,
+          "e": 22.439
+        },
+        {
+          "w": "struck",
+          "s": 22.439,
+          "e": 22.858
+        },
+        {
+          "w": "the",
+          "s": 22.858,
+          "e": 23.067
+        },
+        {
+          "w": "propeller,",
+          "s": 23.067,
+          "e": 23.764
+        },
+        {
+          "w": "and",
+          "s": 23.764,
+          "e": 23.974
+        },
+        {
+          "w": "the",
+          "s": 23.974,
+          "e": 24.183
+        },
+        {
+          "w": "video",
+          "s": 24.183,
+          "e": 24.531
+        },
+        {
+          "w": "feed",
+          "s": 24.531,
+          "e": 24.81
+        },
+        {
+          "w": "broke",
+          "s": 24.81,
+          "e": 25.159
+        },
+        {
+          "w": "apart.",
+          "s": 25.159,
+          "e": 25.578
+        }
+      ]
+    },
+    {
+      "text": "With its propeller damaged, the MQ-9 had to be brought down in international waters.",
+      "start": 25.798,
+      "end": 31.288,
+      "words": [
+        {
+          "w": "With",
+          "s": 25.798,
+          "e": 26.107
+        },
+        {
+          "w": "its",
+          "s": 26.107,
+          "e": 26.339
+        },
+        {
+          "w": "propeller",
+          "s": 26.339,
+          "e": 27.035
+        },
+        {
+          "w": "damaged,",
+          "s": 27.035,
+          "e": 27.654
+        },
+        {
+          "w": "the",
+          "s": 27.654,
+          "e": 27.886
+        },
+        {
+          "w": "MQ-9",
+          "s": 27.886,
+          "e": 28.195
+        },
+        {
+          "w": "had",
+          "s": 28.195,
+          "e": 28.427
+        },
+        {
+          "w": "to",
+          "s": 28.427,
+          "e": 28.582
+        },
+        {
+          "w": "be",
+          "s": 28.582,
+          "e": 28.736
+        },
+        {
+          "w": "brought",
+          "s": 28.736,
+          "e": 29.278
+        },
+        {
+          "w": "down",
+          "s": 29.278,
+          "e": 29.587
+        },
+        {
+          "w": "in",
+          "s": 29.587,
+          "e": 29.742
+        },
+        {
+          "w": "international",
+          "s": 29.742,
+          "e": 30.747
+        },
+        {
+          "w": "waters.",
+          "s": 30.747,
+          "e": 31.288
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 31.5
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.012
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-01/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-01-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-01/ccf-20261203-01.mp4"
 }

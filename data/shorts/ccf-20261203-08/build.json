@@ -1,7 +1,534 @@
 {
   "short_id": "ccf-20261203-08",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T09:24:46Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 223 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"a0cf366c08068ac95181a2a079785323\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T01:06:21Z",
+  "duration": 32.155,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "Their boat was going under, three miles off the Jersey Shore.",
+      "start": 0.05,
+      "end": 3.716,
+      "words": [
+        {
+          "w": "Their",
+          "s": 0.05,
+          "e": 0.409
+        },
+        {
+          "w": "boat",
+          "s": 0.409,
+          "e": 0.697
+        },
+        {
+          "w": "was",
+          "s": 0.697,
+          "e": 0.913
+        },
+        {
+          "w": "going",
+          "s": 0.913,
+          "e": 1.272
+        },
+        {
+          "w": "under,",
+          "s": 1.272,
+          "e": 1.703
+        },
+        {
+          "w": "three",
+          "s": 1.703,
+          "e": 2.063
+        },
+        {
+          "w": "miles",
+          "s": 2.063,
+          "e": 2.422
+        },
+        {
+          "w": "off",
+          "s": 2.422,
+          "e": 2.638
+        },
+        {
+          "w": "the",
+          "s": 2.638,
+          "e": 2.854
+        },
+        {
+          "w": "Jersey",
+          "s": 2.854,
+          "e": 3.285
+        },
+        {
+          "w": "Shore.",
+          "s": 3.285,
+          "e": 3.716
+        }
+      ]
+    },
+    {
+      "text": "Long Branch, New Jersey, September twelfth, twenty twenty one. Three people aboard, and the boat was taking on water.",
+      "start": 3.936,
+      "end": 11.615,
+      "words": [
+        {
+          "w": "Long",
+          "s": 3.936,
+          "e": 4.247
+        },
+        {
+          "w": "Branch,",
+          "s": 4.247,
+          "e": 4.789
+        },
+        {
+          "w": "New",
+          "s": 4.789,
+          "e": 5.022
+        },
+        {
+          "w": "Jersey,",
+          "s": 5.022,
+          "e": 5.565
+        },
+        {
+          "w": "September",
+          "s": 5.565,
+          "e": 6.263
+        },
+        {
+          "w": "twelfth,",
+          "s": 6.263,
+          "e": 6.884
+        },
+        {
+          "w": "twenty",
+          "s": 6.884,
+          "e": 7.349
+        },
+        {
+          "w": "twenty",
+          "s": 7.349,
+          "e": 7.814
+        },
+        {
+          "w": "one.",
+          "s": 7.814,
+          "e": 8.124
+        },
+        {
+          "w": "Three",
+          "s": 8.124,
+          "e": 8.512
+        },
+        {
+          "w": "people",
+          "s": 8.512,
+          "e": 8.978
+        },
+        {
+          "w": "aboard,",
+          "s": 8.978,
+          "e": 9.521
+        },
+        {
+          "w": "and",
+          "s": 9.521,
+          "e": 9.753
+        },
+        {
+          "w": "the",
+          "s": 9.753,
+          "e": 9.986
+        },
+        {
+          "w": "boat",
+          "s": 9.986,
+          "e": 10.296
+        },
+        {
+          "w": "was",
+          "s": 10.296,
+          "e": 10.529
+        },
+        {
+          "w": "taking",
+          "s": 10.529,
+          "e": 10.994
+        },
+        {
+          "w": "on",
+          "s": 10.994,
+          "e": 11.149
+        },
+        {
+          "w": "water.",
+          "s": 11.149,
+          "e": 11.615
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard motor lifeboat came up alongside.",
+      "start": 11.835,
+      "end": 14.721,
+      "words": [
+        {
+          "w": "A",
+          "s": 11.835,
+          "e": 11.975
+        },
+        {
+          "w": "Coast",
+          "s": 11.975,
+          "e": 12.327
+        },
+        {
+          "w": "Guard",
+          "s": 12.327,
+          "e": 12.679
+        },
+        {
+          "w": "motor",
+          "s": 12.679,
+          "e": 13.031
+        },
+        {
+          "w": "lifeboat",
+          "s": 13.031,
+          "e": 13.594
+        },
+        {
+          "w": "came",
+          "s": 13.594,
+          "e": 13.876
+        },
+        {
+          "w": "up",
+          "s": 13.876,
+          "e": 14.017
+        },
+        {
+          "w": "alongside.",
+          "s": 14.017,
+          "e": 14.721
+        }
+      ]
+    },
+    {
+      "text": "All three had life jackets on. A life jacket holds your head above water with no effort, so you can wait instead of fight.",
+      "start": 14.941,
+      "end": 23.015,
+      "words": [
+        {
+          "w": "All",
+          "s": 14.941,
+          "e": 15.183
+        },
+        {
+          "w": "three",
+          "s": 15.183,
+          "e": 15.587
+        },
+        {
+          "w": "had",
+          "s": 15.587,
+          "e": 15.829
+        },
+        {
+          "w": "life",
+          "s": 15.829,
+          "e": 16.152
+        },
+        {
+          "w": "jackets",
+          "s": 16.152,
+          "e": 16.717
+        },
+        {
+          "w": "on.",
+          "s": 16.717,
+          "e": 16.959
+        },
+        {
+          "w": "A",
+          "s": 16.959,
+          "e": 17.121
+        },
+        {
+          "w": "life",
+          "s": 17.121,
+          "e": 17.444
+        },
+        {
+          "w": "jacket",
+          "s": 17.444,
+          "e": 17.928
+        },
+        {
+          "w": "holds",
+          "s": 17.928,
+          "e": 18.332
+        },
+        {
+          "w": "your",
+          "s": 18.332,
+          "e": 18.655
+        },
+        {
+          "w": "head",
+          "s": 18.655,
+          "e": 18.978
+        },
+        {
+          "w": "above",
+          "s": 18.978,
+          "e": 19.381
+        },
+        {
+          "w": "water",
+          "s": 19.381,
+          "e": 19.785
+        },
+        {
+          "w": "with",
+          "s": 19.785,
+          "e": 20.108
+        },
+        {
+          "w": "no",
+          "s": 20.108,
+          "e": 20.27
+        },
+        {
+          "w": "effort,",
+          "s": 20.27,
+          "e": 20.835
+        },
+        {
+          "w": "so",
+          "s": 20.835,
+          "e": 20.996
+        },
+        {
+          "w": "you",
+          "s": 20.996,
+          "e": 21.239
+        },
+        {
+          "w": "can",
+          "s": 21.239,
+          "e": 21.481
+        },
+        {
+          "w": "wait",
+          "s": 21.481,
+          "e": 21.804
+        },
+        {
+          "w": "instead",
+          "s": 21.804,
+          "e": 22.369
+        },
+        {
+          "w": "of",
+          "s": 22.369,
+          "e": 22.53
+        },
+        {
+          "w": "fight.",
+          "s": 22.53,
+          "e": 23.015
+        }
+      ]
+    },
+    {
+      "text": "One by one, they went into the water and were pulled aboard the lifeboat.",
+      "start": 23.235,
+      "end": 27.289,
+      "words": [
+        {
+          "w": "One",
+          "s": 23.235,
+          "e": 23.438
+        },
+        {
+          "w": "by",
+          "s": 23.438,
+          "e": 23.573
+        },
+        {
+          "w": "one,",
+          "s": 23.573,
+          "e": 23.843
+        },
+        {
+          "w": "they",
+          "s": 23.843,
+          "e": 24.113
+        },
+        {
+          "w": "went",
+          "s": 24.113,
+          "e": 24.384
+        },
+        {
+          "w": "into",
+          "s": 24.384,
+          "e": 24.654
+        },
+        {
+          "w": "the",
+          "s": 24.654,
+          "e": 24.857
+        },
+        {
+          "w": "water",
+          "s": 24.857,
+          "e": 25.195
+        },
+        {
+          "w": "and",
+          "s": 25.195,
+          "e": 25.397
+        },
+        {
+          "w": "were",
+          "s": 25.397,
+          "e": 25.668
+        },
+        {
+          "w": "pulled",
+          "s": 25.668,
+          "e": 26.073
+        },
+        {
+          "w": "aboard",
+          "s": 26.073,
+          "e": 26.478
+        },
+        {
+          "w": "the",
+          "s": 26.478,
+          "e": 26.681
+        },
+        {
+          "w": "lifeboat.",
+          "s": 26.681,
+          "e": 27.289
+        }
+      ]
+    },
+    {
+      "text": "Coast Guard crews rescued all three, and no injuries were reported.",
+      "start": 27.509,
+      "end": 31.955,
+      "words": [
+        {
+          "w": "Coast",
+          "s": 27.509,
+          "e": 27.899
+        },
+        {
+          "w": "Guard",
+          "s": 27.899,
+          "e": 28.289
+        },
+        {
+          "w": "crews",
+          "s": 28.289,
+          "e": 28.679
+        },
+        {
+          "w": "rescued",
+          "s": 28.679,
+          "e": 29.225
+        },
+        {
+          "w": "all",
+          "s": 29.225,
+          "e": 29.459
+        },
+        {
+          "w": "three,",
+          "s": 29.459,
+          "e": 29.927
+        },
+        {
+          "w": "and",
+          "s": 29.927,
+          "e": 30.161
+        },
+        {
+          "w": "no",
+          "s": 30.161,
+          "e": 30.317
+        },
+        {
+          "w": "injuries",
+          "s": 30.317,
+          "e": 30.941
+        },
+        {
+          "w": "were",
+          "s": 30.941,
+          "e": 31.253
+        },
+        {
+          "w": "reported.",
+          "s": 31.253,
+          "e": 31.955
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 32.17
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.012
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-08/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-08-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-08/ccf-20261203-08.mp4"
 }

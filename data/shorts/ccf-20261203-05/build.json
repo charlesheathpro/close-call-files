@@ -1,7 +1,756 @@
 {
   "short_id": "ccf-20261203-05",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T09:11:20Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 321 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"d391644e56f1220018867aaf0db2ea50\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T01:11:04Z",
+  "duration": 46.954,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "The ocean was pouring into the back of this hundred and forty three foot yacht, twenty five miles off Washington.",
+      "start": 0.05,
+      "end": 7.039,
+      "words": [
+        {
+          "w": "The",
+          "s": 0.05,
+          "e": 0.273
+        },
+        {
+          "w": "ocean",
+          "s": 0.273,
+          "e": 0.645
+        },
+        {
+          "w": "was",
+          "s": 0.645,
+          "e": 0.868
+        },
+        {
+          "w": "pouring",
+          "s": 0.868,
+          "e": 1.388
+        },
+        {
+          "w": "into",
+          "s": 1.388,
+          "e": 1.686
+        },
+        {
+          "w": "the",
+          "s": 1.686,
+          "e": 1.909
+        },
+        {
+          "w": "back",
+          "s": 1.909,
+          "e": 2.206
+        },
+        {
+          "w": "of",
+          "s": 2.206,
+          "e": 2.355
+        },
+        {
+          "w": "this",
+          "s": 2.355,
+          "e": 2.652
+        },
+        {
+          "w": "hundred",
+          "s": 2.652,
+          "e": 3.173
+        },
+        {
+          "w": "and",
+          "s": 3.173,
+          "e": 3.396
+        },
+        {
+          "w": "forty",
+          "s": 3.396,
+          "e": 3.768
+        },
+        {
+          "w": "three",
+          "s": 3.768,
+          "e": 4.139
+        },
+        {
+          "w": "foot",
+          "s": 4.139,
+          "e": 4.437
+        },
+        {
+          "w": "yacht,",
+          "s": 4.437,
+          "e": 4.883
+        },
+        {
+          "w": "twenty",
+          "s": 4.883,
+          "e": 5.329
+        },
+        {
+          "w": "five",
+          "s": 5.329,
+          "e": 5.626
+        },
+        {
+          "w": "miles",
+          "s": 5.626,
+          "e": 5.998
+        },
+        {
+          "w": "off",
+          "s": 5.998,
+          "e": 6.221
+        },
+        {
+          "w": "Washington.",
+          "s": 6.221,
+          "e": 7.039
+        }
+      ]
+    },
+    {
+      "text": "May seventh, twenty twenty two, six in the morning. Its transom door had opened and would not close.",
+      "start": 7.259,
+      "end": 13.942,
+      "words": [
+        {
+          "w": "May",
+          "s": 7.259,
+          "e": 7.501
+        },
+        {
+          "w": "seventh,",
+          "s": 7.501,
+          "e": 8.145
+        },
+        {
+          "w": "twenty",
+          "s": 8.145,
+          "e": 8.628
+        },
+        {
+          "w": "twenty",
+          "s": 8.628,
+          "e": 9.111
+        },
+        {
+          "w": "two,",
+          "s": 9.111,
+          "e": 9.433
+        },
+        {
+          "w": "six",
+          "s": 9.433,
+          "e": 9.675
+        },
+        {
+          "w": "in",
+          "s": 9.675,
+          "e": 9.836
+        },
+        {
+          "w": "the",
+          "s": 9.836,
+          "e": 10.077
+        },
+        {
+          "w": "morning.",
+          "s": 10.077,
+          "e": 10.721
+        },
+        {
+          "w": "Its",
+          "s": 10.721,
+          "e": 10.963
+        },
+        {
+          "w": "transom",
+          "s": 10.963,
+          "e": 11.527
+        },
+        {
+          "w": "door",
+          "s": 11.527,
+          "e": 11.849
+        },
+        {
+          "w": "had",
+          "s": 11.849,
+          "e": 12.09
+        },
+        {
+          "w": "opened",
+          "s": 12.09,
+          "e": 12.573
+        },
+        {
+          "w": "and",
+          "s": 12.573,
+          "e": 12.815
+        },
+        {
+          "w": "would",
+          "s": 12.815,
+          "e": 13.217
+        },
+        {
+          "w": "not",
+          "s": 13.217,
+          "e": 13.459
+        },
+        {
+          "w": "close.",
+          "s": 13.459,
+          "e": 13.942
+        }
+      ]
+    },
+    {
+      "text": "Then the crew saw smoke. They set off the engine room fire suppression, and the yacht went dead in the water.",
+      "start": 14.162,
+      "end": 21.033,
+      "words": [
+        {
+          "w": "Then",
+          "s": 14.162,
+          "e": 14.471
+        },
+        {
+          "w": "the",
+          "s": 14.471,
+          "e": 14.702
+        },
+        {
+          "w": "crew",
+          "s": 14.702,
+          "e": 15.011
+        },
+        {
+          "w": "saw",
+          "s": 15.011,
+          "e": 15.243
+        },
+        {
+          "w": "smoke.",
+          "s": 15.243,
+          "e": 15.706
+        },
+        {
+          "w": "They",
+          "s": 15.706,
+          "e": 16.015
+        },
+        {
+          "w": "set",
+          "s": 16.015,
+          "e": 16.246
+        },
+        {
+          "w": "off",
+          "s": 16.246,
+          "e": 16.478
+        },
+        {
+          "w": "the",
+          "s": 16.478,
+          "e": 16.71
+        },
+        {
+          "w": "engine",
+          "s": 16.71,
+          "e": 17.173
+        },
+        {
+          "w": "room",
+          "s": 17.173,
+          "e": 17.482
+        },
+        {
+          "w": "fire",
+          "s": 17.482,
+          "e": 17.79
+        },
+        {
+          "w": "suppression,",
+          "s": 17.79,
+          "e": 18.717
+        },
+        {
+          "w": "and",
+          "s": 18.717,
+          "e": 18.948
+        },
+        {
+          "w": "the",
+          "s": 18.948,
+          "e": 19.18
+        },
+        {
+          "w": "yacht",
+          "s": 19.18,
+          "e": 19.566
+        },
+        {
+          "w": "went",
+          "s": 19.566,
+          "e": 19.875
+        },
+        {
+          "w": "dead",
+          "s": 19.875,
+          "e": 20.183
+        },
+        {
+          "w": "in",
+          "s": 20.183,
+          "e": 20.338
+        },
+        {
+          "w": "the",
+          "s": 20.338,
+          "e": 20.569
+        },
+        {
+          "w": "water.",
+          "s": 20.569,
+          "e": 21.033
+        }
+      ]
+    },
+    {
+      "text": "Seven people were aboard, with life rafts already out beside the hull.",
+      "start": 21.253,
+      "end": 25.587,
+      "words": [
+        {
+          "w": "Seven",
+          "s": 21.253,
+          "e": 21.62
+        },
+        {
+          "w": "people",
+          "s": 21.62,
+          "e": 22.061
+        },
+        {
+          "w": "were",
+          "s": 22.061,
+          "e": 22.354
+        },
+        {
+          "w": "aboard,",
+          "s": 22.354,
+          "e": 22.869
+        },
+        {
+          "w": "with",
+          "s": 22.869,
+          "e": 23.163
+        },
+        {
+          "w": "life",
+          "s": 23.163,
+          "e": 23.456
+        },
+        {
+          "w": "rafts",
+          "s": 23.456,
+          "e": 23.824
+        },
+        {
+          "w": "already",
+          "s": 23.824,
+          "e": 24.338
+        },
+        {
+          "w": "out",
+          "s": 24.338,
+          "e": 24.558
+        },
+        {
+          "w": "beside",
+          "s": 24.558,
+          "e": 24.999
+        },
+        {
+          "w": "the",
+          "s": 24.999,
+          "e": 25.22
+        },
+        {
+          "w": "hull.",
+          "s": 25.22,
+          "e": 25.587
+        }
+      ]
+    },
+    {
+      "text": "A Jayhawk crew from Air Station Astoria got there first. Motor lifeboats from two stations arrived to stand by.",
+      "start": 25.807,
+      "end": 33.492,
+      "words": [
+        {
+          "w": "A",
+          "s": 25.807,
+          "e": 25.97
+        },
+        {
+          "w": "Jayhawk",
+          "s": 25.97,
+          "e": 26.543
+        },
+        {
+          "w": "crew",
+          "s": 26.543,
+          "e": 26.87
+        },
+        {
+          "w": "from",
+          "s": 26.87,
+          "e": 27.197
+        },
+        {
+          "w": "Air",
+          "s": 27.197,
+          "e": 27.442
+        },
+        {
+          "w": "Station",
+          "s": 27.442,
+          "e": 28.014
+        },
+        {
+          "w": "Astoria",
+          "s": 28.014,
+          "e": 28.586
+        },
+        {
+          "w": "got",
+          "s": 28.586,
+          "e": 28.832
+        },
+        {
+          "w": "there",
+          "s": 28.832,
+          "e": 29.24
+        },
+        {
+          "w": "first.",
+          "s": 29.24,
+          "e": 29.731
+        },
+        {
+          "w": "Motor",
+          "s": 29.731,
+          "e": 30.14
+        },
+        {
+          "w": "lifeboats",
+          "s": 30.14,
+          "e": 30.876
+        },
+        {
+          "w": "from",
+          "s": 30.876,
+          "e": 31.203
+        },
+        {
+          "w": "two",
+          "s": 31.203,
+          "e": 31.448
+        },
+        {
+          "w": "stations",
+          "s": 31.448,
+          "e": 32.102
+        },
+        {
+          "w": "arrived",
+          "s": 32.102,
+          "e": 32.674
+        },
+        {
+          "w": "to",
+          "s": 32.674,
+          "e": 32.838
+        },
+        {
+          "w": "stand",
+          "s": 32.838,
+          "e": 33.246
+        },
+        {
+          "w": "by.",
+          "s": 33.246,
+          "e": 33.492
+        }
+      ]
+    },
+    {
+      "text": "But a lifeboat can only tow so much, and this yacht was too big for them. The cutter Active was diverted.",
+      "start": 33.712,
+      "end": 40.581,
+      "words": [
+        {
+          "w": "But",
+          "s": 33.712,
+          "e": 33.951
+        },
+        {
+          "w": "a",
+          "s": 33.951,
+          "e": 34.111
+        },
+        {
+          "w": "lifeboat",
+          "s": 34.111,
+          "e": 34.75
+        },
+        {
+          "w": "can",
+          "s": 34.75,
+          "e": 34.99
+        },
+        {
+          "w": "only",
+          "s": 34.99,
+          "e": 35.309
+        },
+        {
+          "w": "tow",
+          "s": 35.309,
+          "e": 35.549
+        },
+        {
+          "w": "so",
+          "s": 35.549,
+          "e": 35.709
+        },
+        {
+          "w": "much,",
+          "s": 35.709,
+          "e": 36.108
+        },
+        {
+          "w": "and",
+          "s": 36.108,
+          "e": 36.348
+        },
+        {
+          "w": "this",
+          "s": 36.348,
+          "e": 36.667
+        },
+        {
+          "w": "yacht",
+          "s": 36.667,
+          "e": 37.067
+        },
+        {
+          "w": "was",
+          "s": 37.067,
+          "e": 37.306
+        },
+        {
+          "w": "too",
+          "s": 37.306,
+          "e": 37.546
+        },
+        {
+          "w": "big",
+          "s": 37.546,
+          "e": 37.786
+        },
+        {
+          "w": "for",
+          "s": 37.786,
+          "e": 38.025
+        },
+        {
+          "w": "them.",
+          "s": 38.025,
+          "e": 38.425
+        },
+        {
+          "w": "The",
+          "s": 38.425,
+          "e": 38.664
+        },
+        {
+          "w": "cutter",
+          "s": 38.664,
+          "e": 39.144
+        },
+        {
+          "w": "Active",
+          "s": 39.144,
+          "e": 39.623
+        },
+        {
+          "w": "was",
+          "s": 39.623,
+          "e": 39.863
+        },
+        {
+          "w": "diverted.",
+          "s": 39.863,
+          "e": 40.581
+        }
+      ]
+    },
+    {
+      "text": "The cutter Active took all seven aboard and towed the yacht for nearly twenty four hours to Neah Bay.",
+      "start": 40.801,
+      "end": 46.754,
+      "words": [
+        {
+          "w": "The",
+          "s": 40.801,
+          "e": 41.017
+        },
+        {
+          "w": "cutter",
+          "s": 41.017,
+          "e": 41.447
+        },
+        {
+          "w": "Active",
+          "s": 41.447,
+          "e": 41.877
+        },
+        {
+          "w": "took",
+          "s": 41.877,
+          "e": 42.164
+        },
+        {
+          "w": "all",
+          "s": 42.164,
+          "e": 42.379
+        },
+        {
+          "w": "seven",
+          "s": 42.379,
+          "e": 42.738
+        },
+        {
+          "w": "aboard",
+          "s": 42.738,
+          "e": 43.168
+        },
+        {
+          "w": "and",
+          "s": 43.168,
+          "e": 43.383
+        },
+        {
+          "w": "towed",
+          "s": 43.383,
+          "e": 43.742
+        },
+        {
+          "w": "the",
+          "s": 43.742,
+          "e": 43.957
+        },
+        {
+          "w": "yacht",
+          "s": 43.957,
+          "e": 44.316
+        },
+        {
+          "w": "for",
+          "s": 44.316,
+          "e": 44.531
+        },
+        {
+          "w": "nearly",
+          "s": 44.531,
+          "e": 44.961
+        },
+        {
+          "w": "twenty",
+          "s": 44.961,
+          "e": 45.392
+        },
+        {
+          "w": "four",
+          "s": 45.392,
+          "e": 45.679
+        },
+        {
+          "w": "hours",
+          "s": 45.679,
+          "e": 46.037
+        },
+        {
+          "w": "to",
+          "s": 46.037,
+          "e": 46.181
+        },
+        {
+          "w": "Neah",
+          "s": 46.181,
+          "e": 46.467
+        },
+        {
+          "w": "Bay.",
+          "s": 46.467,
+          "e": 46.754
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 46.97
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.013
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-05/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-05-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-05/ccf-20261203-05.mp4"
 }

@@ -1,7 +1,569 @@
 {
   "short_id": "ccf-20261203-10",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T09:39:47Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 241 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"0ae21ff9edaf5827188136318b27b139\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T01:03:42Z",
+  "duration": 37.109,
+  "source_resolution": "3840x2160",
+  "timeline": [
+    {
+      "text": "A rocket dragged a line of explosives out across the snow. Then all of it went off.",
+      "start": 0.05,
+      "end": 5.215,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.2
+        },
+        {
+          "w": "rocket",
+          "s": 0.2,
+          "e": 0.649
+        },
+        {
+          "w": "dragged",
+          "s": 0.649,
+          "e": 1.173
+        },
+        {
+          "w": "a",
+          "s": 1.173,
+          "e": 1.322
+        },
+        {
+          "w": "line",
+          "s": 1.322,
+          "e": 1.622
+        },
+        {
+          "w": "of",
+          "s": 1.622,
+          "e": 1.772
+        },
+        {
+          "w": "explosives",
+          "s": 1.772,
+          "e": 2.52
+        },
+        {
+          "w": "out",
+          "s": 2.52,
+          "e": 2.745
+        },
+        {
+          "w": "across",
+          "s": 2.745,
+          "e": 3.194
+        },
+        {
+          "w": "the",
+          "s": 3.194,
+          "e": 3.418
+        },
+        {
+          "w": "snow.",
+          "s": 3.418,
+          "e": 3.793
+        },
+        {
+          "w": "Then",
+          "s": 3.793,
+          "e": 4.092
+        },
+        {
+          "w": "all",
+          "s": 4.092,
+          "e": 4.317
+        },
+        {
+          "w": "of",
+          "s": 4.317,
+          "e": 4.466
+        },
+        {
+          "w": "it",
+          "s": 4.466,
+          "e": 4.616
+        },
+        {
+          "w": "went",
+          "s": 4.616,
+          "e": 4.915
+        },
+        {
+          "w": "off.",
+          "s": 4.915,
+          "e": 5.215
+        }
+      ]
+    },
+    {
+      "text": "Alaska, November fifteenth, twenty twenty two. Army combat engineers at Joint Base Elmendorf Richardson.",
+      "start": 5.435,
+      "end": 13.066,
+      "words": [
+        {
+          "w": "Alaska,",
+          "s": 5.435,
+          "e": 6.022
+        },
+        {
+          "w": "November",
+          "s": 6.022,
+          "e": 6.693
+        },
+        {
+          "w": "fifteenth,",
+          "s": 6.693,
+          "e": 7.531
+        },
+        {
+          "w": "twenty",
+          "s": 7.531,
+          "e": 8.035
+        },
+        {
+          "w": "twenty",
+          "s": 8.035,
+          "e": 8.538
+        },
+        {
+          "w": "two.",
+          "s": 8.538,
+          "e": 8.873
+        },
+        {
+          "w": "Army",
+          "s": 8.873,
+          "e": 9.209
+        },
+        {
+          "w": "combat",
+          "s": 9.209,
+          "e": 9.712
+        },
+        {
+          "w": "engineers",
+          "s": 9.712,
+          "e": 10.467
+        },
+        {
+          "w": "at",
+          "s": 10.467,
+          "e": 10.634
+        },
+        {
+          "w": "Joint",
+          "s": 10.634,
+          "e": 11.054
+        },
+        {
+          "w": "Base",
+          "s": 11.054,
+          "e": 11.389
+        },
+        {
+          "w": "Elmendorf",
+          "s": 11.389,
+          "e": 12.144
+        },
+        {
+          "w": "Richardson.",
+          "s": 12.144,
+          "e": 13.066
+        }
+      ]
+    },
+    {
+      "text": "This is an anti personnel obstacle breaching system. A small rocket pulls a cord of charges over barbed wire, and the charges detonate together.",
+      "start": 13.286,
+      "end": 23.783,
+      "words": [
+        {
+          "w": "This",
+          "s": 13.286,
+          "e": 13.628
+        },
+        {
+          "w": "is",
+          "s": 13.628,
+          "e": 13.798
+        },
+        {
+          "w": "an",
+          "s": 13.798,
+          "e": 13.969
+        },
+        {
+          "w": "anti",
+          "s": 13.969,
+          "e": 14.311
+        },
+        {
+          "w": "personnel",
+          "s": 14.311,
+          "e": 15.079
+        },
+        {
+          "w": "obstacle",
+          "s": 15.079,
+          "e": 15.761
+        },
+        {
+          "w": "breaching",
+          "s": 15.761,
+          "e": 16.529
+        },
+        {
+          "w": "system.",
+          "s": 16.529,
+          "e": 17.127
+        },
+        {
+          "w": "A",
+          "s": 17.127,
+          "e": 17.297
+        },
+        {
+          "w": "small",
+          "s": 17.297,
+          "e": 17.724
+        },
+        {
+          "w": "rocket",
+          "s": 17.724,
+          "e": 18.236
+        },
+        {
+          "w": "pulls",
+          "s": 18.236,
+          "e": 18.663
+        },
+        {
+          "w": "a",
+          "s": 18.663,
+          "e": 18.833
+        },
+        {
+          "w": "cord",
+          "s": 18.833,
+          "e": 19.175
+        },
+        {
+          "w": "of",
+          "s": 19.175,
+          "e": 19.345
+        },
+        {
+          "w": "charges",
+          "s": 19.345,
+          "e": 19.943
+        },
+        {
+          "w": "over",
+          "s": 19.943,
+          "e": 20.284
+        },
+        {
+          "w": "barbed",
+          "s": 20.284,
+          "e": 20.796
+        },
+        {
+          "w": "wire,",
+          "s": 20.796,
+          "e": 21.223
+        },
+        {
+          "w": "and",
+          "s": 21.223,
+          "e": 21.479
+        },
+        {
+          "w": "the",
+          "s": 21.479,
+          "e": 21.735
+        },
+        {
+          "w": "charges",
+          "s": 21.735,
+          "e": 22.332
+        },
+        {
+          "w": "detonate",
+          "s": 22.332,
+          "e": 23.015
+        },
+        {
+          "w": "together.",
+          "s": 23.015,
+          "e": 23.783
+        }
+      ]
+    },
+    {
+      "text": "It was the first operational test of the system on the base, and a look at how it handles the cold.",
+      "start": 24.003,
+      "end": 30.147,
+      "words": [
+        {
+          "w": "It",
+          "s": 24.003,
+          "e": 24.157
+        },
+        {
+          "w": "was",
+          "s": 24.157,
+          "e": 24.387
+        },
+        {
+          "w": "the",
+          "s": 24.387,
+          "e": 24.617
+        },
+        {
+          "w": "first",
+          "s": 24.617,
+          "e": 25.001
+        },
+        {
+          "w": "operational",
+          "s": 25.001,
+          "e": 25.846
+        },
+        {
+          "w": "test",
+          "s": 25.846,
+          "e": 26.153
+        },
+        {
+          "w": "of",
+          "s": 26.153,
+          "e": 26.307
+        },
+        {
+          "w": "the",
+          "s": 26.307,
+          "e": 26.537
+        },
+        {
+          "w": "system",
+          "s": 26.537,
+          "e": 26.998
+        },
+        {
+          "w": "on",
+          "s": 26.998,
+          "e": 27.152
+        },
+        {
+          "w": "the",
+          "s": 27.152,
+          "e": 27.382
+        },
+        {
+          "w": "base,",
+          "s": 27.382,
+          "e": 27.766
+        },
+        {
+          "w": "and",
+          "s": 27.766,
+          "e": 27.996
+        },
+        {
+          "w": "a",
+          "s": 27.996,
+          "e": 28.15
+        },
+        {
+          "w": "look",
+          "s": 28.15,
+          "e": 28.457
+        },
+        {
+          "w": "at",
+          "s": 28.457,
+          "e": 28.611
+        },
+        {
+          "w": "how",
+          "s": 28.611,
+          "e": 28.841
+        },
+        {
+          "w": "it",
+          "s": 28.841,
+          "e": 28.995
+        },
+        {
+          "w": "handles",
+          "s": 28.995,
+          "e": 29.532
+        },
+        {
+          "w": "the",
+          "s": 29.532,
+          "e": 29.763
+        },
+        {
+          "w": "cold.",
+          "s": 29.763,
+          "e": 30.147
+        }
+      ]
+    },
+    {
+      "text": "Then they fired another one.",
+      "start": 30.367,
+      "end": 31.787,
+      "words": [
+        {
+          "w": "Then",
+          "s": 30.367,
+          "e": 30.604
+        },
+        {
+          "w": "they",
+          "s": 30.604,
+          "e": 30.84
+        },
+        {
+          "w": "fired",
+          "s": 30.84,
+          "e": 31.136
+        },
+        {
+          "w": "another",
+          "s": 31.136,
+          "e": 31.551
+        },
+        {
+          "w": "one.",
+          "s": 31.551,
+          "e": 31.787
+        }
+      ]
+    },
+    {
+      "text": "The second line of charges detonated across the snow in one long blast.",
+      "start": 32.007,
+      "end": 36.909,
+      "words": [
+        {
+          "w": "The",
+          "s": 32.007,
+          "e": 32.257
+        },
+        {
+          "w": "second",
+          "s": 32.257,
+          "e": 32.755
+        },
+        {
+          "w": "line",
+          "s": 32.755,
+          "e": 33.087
+        },
+        {
+          "w": "of",
+          "s": 33.087,
+          "e": 33.253
+        },
+        {
+          "w": "charges",
+          "s": 33.253,
+          "e": 33.835
+        },
+        {
+          "w": "detonated",
+          "s": 33.835,
+          "e": 34.583
+        },
+        {
+          "w": "across",
+          "s": 34.583,
+          "e": 35.081
+        },
+        {
+          "w": "the",
+          "s": 35.081,
+          "e": 35.33
+        },
+        {
+          "w": "snow",
+          "s": 35.33,
+          "e": 35.662
+        },
+        {
+          "w": "in",
+          "s": 35.662,
+          "e": 35.829
+        },
+        {
+          "w": "one",
+          "s": 35.829,
+          "e": 36.078
+        },
+        {
+          "w": "long",
+          "s": 36.078,
+          "e": 36.41
+        },
+        {
+          "w": "blast.",
+          "s": 36.41,
+          "e": 36.909
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 37.13
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.024
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.8
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-10/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-10-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-10/ccf-20261203-10.mp4"
 }

@@ -1,7 +1,392 @@
 {
   "short_id": "ccf-20261202-38",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T05:21:22Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 150 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"ee0a46cb6756f0a711e51150621e9c4f\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T01:18:15Z",
+  "duration": 23.174,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "A Super Hornet hit this runway cable at speed. It stopped.",
+      "start": 0.05,
+      "end": 4.074,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.214
+        },
+        {
+          "w": "Super",
+          "s": 0.214,
+          "e": 0.625
+        },
+        {
+          "w": "Hornet",
+          "s": 0.625,
+          "e": 1.117
+        },
+        {
+          "w": "hit",
+          "s": 1.117,
+          "e": 1.364
+        },
+        {
+          "w": "this",
+          "s": 1.364,
+          "e": 1.692
+        },
+        {
+          "w": "runway",
+          "s": 1.692,
+          "e": 2.185
+        },
+        {
+          "w": "cable",
+          "s": 2.185,
+          "e": 2.596
+        },
+        {
+          "w": "at",
+          "s": 2.596,
+          "e": 2.76
+        },
+        {
+          "w": "speed.",
+          "s": 2.76,
+          "e": 3.252
+        },
+        {
+          "w": "It",
+          "s": 3.252,
+          "e": 3.417
+        },
+        {
+          "w": "stopped.",
+          "s": 3.417,
+          "e": 4.074
+        }
+      ]
+    },
+    {
+      "text": "This was a Mobile Aircraft Arresting System test, July ninth, twenty twenty four.",
+      "start": 4.294,
+      "end": 9.781,
+      "words": [
+        {
+          "w": "This",
+          "s": 4.294,
+          "e": 4.607
+        },
+        {
+          "w": "was",
+          "s": 4.607,
+          "e": 4.842
+        },
+        {
+          "w": "a",
+          "s": 4.842,
+          "e": 4.999
+        },
+        {
+          "w": "Mobile",
+          "s": 4.999,
+          "e": 5.47
+        },
+        {
+          "w": "Aircraft",
+          "s": 5.47,
+          "e": 6.097
+        },
+        {
+          "w": "Arresting",
+          "s": 6.097,
+          "e": 6.802
+        },
+        {
+          "w": "System",
+          "s": 6.802,
+          "e": 7.273
+        },
+        {
+          "w": "test,",
+          "s": 7.273,
+          "e": 7.665
+        },
+        {
+          "w": "July",
+          "s": 7.665,
+          "e": 7.978
+        },
+        {
+          "w": "ninth,",
+          "s": 7.978,
+          "e": 8.449
+        },
+        {
+          "w": "twenty",
+          "s": 8.449,
+          "e": 8.919
+        },
+        {
+          "w": "twenty",
+          "s": 8.919,
+          "e": 9.389
+        },
+        {
+          "w": "four.",
+          "s": 9.389,
+          "e": 9.781
+        }
+      ]
+    },
+    {
+      "text": "A hook on the tail grabs the wire, and brakes pay it out.",
+      "start": 10.001,
+      "end": 13.291,
+      "words": [
+        {
+          "w": "A",
+          "s": 10.001,
+          "e": 10.144
+        },
+        {
+          "w": "hook",
+          "s": 10.144,
+          "e": 10.43
+        },
+        {
+          "w": "on",
+          "s": 10.43,
+          "e": 10.573
+        },
+        {
+          "w": "the",
+          "s": 10.573,
+          "e": 10.788
+        },
+        {
+          "w": "tail",
+          "s": 10.788,
+          "e": 11.074
+        },
+        {
+          "w": "grabs",
+          "s": 11.074,
+          "e": 11.432
+        },
+        {
+          "w": "the",
+          "s": 11.432,
+          "e": 11.646
+        },
+        {
+          "w": "wire,",
+          "s": 11.646,
+          "e": 12.004
+        },
+        {
+          "w": "and",
+          "s": 12.004,
+          "e": 12.218
+        },
+        {
+          "w": "brakes",
+          "s": 12.218,
+          "e": 12.647
+        },
+        {
+          "w": "pay",
+          "s": 12.647,
+          "e": 12.862
+        },
+        {
+          "w": "it",
+          "s": 12.862,
+          "e": 13.005
+        },
+        {
+          "w": "out.",
+          "s": 13.005,
+          "e": 13.291
+        }
+      ]
+    },
+    {
+      "text": "Then crews check the wire and reset it.",
+      "start": 13.511,
+      "end": 15.564,
+      "words": [
+        {
+          "w": "Then",
+          "s": 13.511,
+          "e": 13.768
+        },
+        {
+          "w": "crews",
+          "s": 13.768,
+          "e": 14.088
+        },
+        {
+          "w": "check",
+          "s": 14.088,
+          "e": 14.409
+        },
+        {
+          "w": "the",
+          "s": 14.409,
+          "e": 14.601
+        },
+        {
+          "w": "wire",
+          "s": 14.601,
+          "e": 14.858
+        },
+        {
+          "w": "and",
+          "s": 14.858,
+          "e": 15.05
+        },
+        {
+          "w": "reset",
+          "s": 15.05,
+          "e": 15.371
+        },
+        {
+          "w": "it.",
+          "s": 15.371,
+          "e": 15.564
+        }
+      ]
+    },
+    {
+      "text": "The jet engaged the system successfully, certifying that runway for coalition and host nation fighters.",
+      "start": 15.784,
+      "end": 22.974,
+      "words": [
+        {
+          "w": "The",
+          "s": 15.784,
+          "e": 16.026
+        },
+        {
+          "w": "jet",
+          "s": 16.026,
+          "e": 16.268
+        },
+        {
+          "w": "engaged",
+          "s": 16.268,
+          "e": 16.834
+        },
+        {
+          "w": "the",
+          "s": 16.834,
+          "e": 17.076
+        },
+        {
+          "w": "system",
+          "s": 17.076,
+          "e": 17.561
+        },
+        {
+          "w": "successfully,",
+          "s": 17.561,
+          "e": 18.611
+        },
+        {
+          "w": "certifying",
+          "s": 18.611,
+          "e": 19.419
+        },
+        {
+          "w": "that",
+          "s": 19.419,
+          "e": 19.743
+        },
+        {
+          "w": "runway",
+          "s": 19.743,
+          "e": 20.227
+        },
+        {
+          "w": "for",
+          "s": 20.227,
+          "e": 20.47
+        },
+        {
+          "w": "coalition",
+          "s": 20.47,
+          "e": 21.197
+        },
+        {
+          "w": "and",
+          "s": 21.197,
+          "e": 21.439
+        },
+        {
+          "w": "host",
+          "s": 21.439,
+          "e": 21.762
+        },
+        {
+          "w": "nation",
+          "s": 21.762,
+          "e": 22.247
+        },
+        {
+          "w": "fighters.",
+          "s": 22.247,
+          "e": 22.974
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 23.2
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.026
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.4
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261202-38/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-38-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-38/ccf-20261202-38.mp4"
 }

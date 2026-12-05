@@ -1,7 +1,914 @@
 {
   "short_id": "ccf-20261203-12",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-03T13:10:46Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 385 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"98eeaadefd719459a0e7e38c0cc727c4\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T00:59:24Z",
+  "duration": 56.343,
+  "source_resolution": "654x480",
+  "timeline": [
+    {
+      "text": "This pilot ran out of fuel two hundred fifty three miles from Maui.",
+      "start": 0.05,
+      "end": 4.234,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.354
+        },
+        {
+          "w": "pilot",
+          "s": 0.354,
+          "e": 0.735
+        },
+        {
+          "w": "ran",
+          "s": 0.735,
+          "e": 0.963
+        },
+        {
+          "w": "out",
+          "s": 0.963,
+          "e": 1.191
+        },
+        {
+          "w": "of",
+          "s": 1.191,
+          "e": 1.343
+        },
+        {
+          "w": "fuel",
+          "s": 1.343,
+          "e": 1.648
+        },
+        {
+          "w": "two",
+          "s": 1.648,
+          "e": 1.876
+        },
+        {
+          "w": "hundred",
+          "s": 1.876,
+          "e": 2.408
+        },
+        {
+          "w": "fifty",
+          "s": 2.408,
+          "e": 2.789
+        },
+        {
+          "w": "three",
+          "s": 2.789,
+          "e": 3.169
+        },
+        {
+          "w": "miles",
+          "s": 3.169,
+          "e": 3.549
+        },
+        {
+          "w": "from",
+          "s": 3.549,
+          "e": 3.854
+        },
+        {
+          "w": "Maui.",
+          "s": 3.854,
+          "e": 4.234
+        }
+      ]
+    },
+    {
+      "text": "So he pulled the parachute on his whole airplane.",
+      "start": 4.454,
+      "end": 7.023,
+      "words": [
+        {
+          "w": "So",
+          "s": 4.454,
+          "e": 4.579
+        },
+        {
+          "w": "he",
+          "s": 4.579,
+          "e": 4.705
+        },
+        {
+          "w": "pulled",
+          "s": 4.705,
+          "e": 5.081
+        },
+        {
+          "w": "the",
+          "s": 5.081,
+          "e": 5.269
+        },
+        {
+          "w": "parachute",
+          "s": 5.269,
+          "e": 5.833
+        },
+        {
+          "w": "on",
+          "s": 5.833,
+          "e": 5.958
+        },
+        {
+          "w": "his",
+          "s": 5.958,
+          "e": 6.146
+        },
+        {
+          "w": "whole",
+          "s": 6.146,
+          "e": 6.459
+        },
+        {
+          "w": "airplane.",
+          "s": 6.459,
+          "e": 7.023
+        }
+      ]
+    },
+    {
+      "text": "January twenty fifth, twenty fifteen. A single engine Cirrus, flying alone from California to Maui.",
+      "start": 7.243,
+      "end": 14.481,
+      "words": [
+        {
+          "w": "January",
+          "s": 7.243,
+          "e": 7.832
+        },
+        {
+          "w": "twenty",
+          "s": 7.832,
+          "e": 8.337
+        },
+        {
+          "w": "fifth,",
+          "s": 8.337,
+          "e": 8.842
+        },
+        {
+          "w": "twenty",
+          "s": 8.842,
+          "e": 9.347
+        },
+        {
+          "w": "fifteen.",
+          "s": 9.347,
+          "e": 10.021
+        },
+        {
+          "w": "A",
+          "s": 10.021,
+          "e": 10.189
+        },
+        {
+          "w": "single",
+          "s": 10.189,
+          "e": 10.694
+        },
+        {
+          "w": "engine",
+          "s": 10.694,
+          "e": 11.199
+        },
+        {
+          "w": "Cirrus,",
+          "s": 11.199,
+          "e": 11.788
+        },
+        {
+          "w": "flying",
+          "s": 11.788,
+          "e": 12.293
+        },
+        {
+          "w": "alone",
+          "s": 12.293,
+          "e": 12.714
+        },
+        {
+          "w": "from",
+          "s": 12.714,
+          "e": 13.05
+        },
+        {
+          "w": "California",
+          "s": 13.05,
+          "e": 13.892
+        },
+        {
+          "w": "to",
+          "s": 13.892,
+          "e": 14.06
+        },
+        {
+          "w": "Maui.",
+          "s": 14.06,
+          "e": 14.481
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard C-130 flew beside him and kept him in sight the entire time.",
+      "start": 14.701,
+      "end": 19.962,
+      "words": [
+        {
+          "w": "A",
+          "s": 14.701,
+          "e": 14.874
+        },
+        {
+          "w": "Coast",
+          "s": 14.874,
+          "e": 15.305
+        },
+        {
+          "w": "Guard",
+          "s": 15.305,
+          "e": 15.736
+        },
+        {
+          "w": "C-130",
+          "s": 15.736,
+          "e": 16.167
+        },
+        {
+          "w": "flew",
+          "s": 16.167,
+          "e": 16.512
+        },
+        {
+          "w": "beside",
+          "s": 16.512,
+          "e": 17.03
+        },
+        {
+          "w": "him",
+          "s": 17.03,
+          "e": 17.288
+        },
+        {
+          "w": "and",
+          "s": 17.288,
+          "e": 17.547
+        },
+        {
+          "w": "kept",
+          "s": 17.547,
+          "e": 17.892
+        },
+        {
+          "w": "him",
+          "s": 17.892,
+          "e": 18.151
+        },
+        {
+          "w": "in",
+          "s": 18.151,
+          "e": 18.323
+        },
+        {
+          "w": "sight",
+          "s": 18.323,
+          "e": 18.755
+        },
+        {
+          "w": "the",
+          "s": 18.755,
+          "e": 19.013
+        },
+        {
+          "w": "entire",
+          "s": 19.013,
+          "e": 19.531
+        },
+        {
+          "w": "time.",
+          "s": 19.531,
+          "e": 19.962
+        }
+      ]
+    },
+    {
+      "text": "At four forty four in the afternoon, he fired the airframe parachute.",
+      "start": 20.182,
+      "end": 24.419,
+      "words": [
+        {
+          "w": "At",
+          "s": 20.182,
+          "e": 20.328
+        },
+        {
+          "w": "four",
+          "s": 20.328,
+          "e": 20.62
+        },
+        {
+          "w": "forty",
+          "s": 20.62,
+          "e": 20.986
+        },
+        {
+          "w": "four",
+          "s": 20.986,
+          "e": 21.278
+        },
+        {
+          "w": "in",
+          "s": 21.278,
+          "e": 21.424
+        },
+        {
+          "w": "the",
+          "s": 21.424,
+          "e": 21.643
+        },
+        {
+          "w": "afternoon,",
+          "s": 21.643,
+          "e": 22.374
+        },
+        {
+          "w": "he",
+          "s": 22.374,
+          "e": 22.52
+        },
+        {
+          "w": "fired",
+          "s": 22.52,
+          "e": 22.885
+        },
+        {
+          "w": "the",
+          "s": 22.885,
+          "e": 23.104
+        },
+        {
+          "w": "airframe",
+          "s": 23.104,
+          "e": 23.689
+        },
+        {
+          "w": "parachute.",
+          "s": 23.689,
+          "e": 24.419
+        }
+      ]
+    },
+    {
+      "text": "A Cirrus carries one canopy packed behind the cabin. A small rocket pulls it out, and the whole airplane comes down under it.",
+      "start": 24.639,
+      "end": 32.591,
+      "words": [
+        {
+          "w": "A",
+          "s": 24.639,
+          "e": 24.791
+        },
+        {
+          "w": "Cirrus",
+          "s": 24.791,
+          "e": 25.245
+        },
+        {
+          "w": "carries",
+          "s": 25.245,
+          "e": 25.775
+        },
+        {
+          "w": "one",
+          "s": 25.775,
+          "e": 26.002
+        },
+        {
+          "w": "canopy",
+          "s": 26.002,
+          "e": 26.457
+        },
+        {
+          "w": "packed",
+          "s": 26.457,
+          "e": 26.911
+        },
+        {
+          "w": "behind",
+          "s": 26.911,
+          "e": 27.366
+        },
+        {
+          "w": "the",
+          "s": 27.366,
+          "e": 27.593
+        },
+        {
+          "w": "cabin.",
+          "s": 27.593,
+          "e": 28.047
+        },
+        {
+          "w": "A",
+          "s": 28.047,
+          "e": 28.199
+        },
+        {
+          "w": "small",
+          "s": 28.199,
+          "e": 28.577
+        },
+        {
+          "w": "rocket",
+          "s": 28.577,
+          "e": 29.032
+        },
+        {
+          "w": "pulls",
+          "s": 29.032,
+          "e": 29.41
+        },
+        {
+          "w": "it",
+          "s": 29.41,
+          "e": 29.562
+        },
+        {
+          "w": "out,",
+          "s": 29.562,
+          "e": 29.865
+        },
+        {
+          "w": "and",
+          "s": 29.865,
+          "e": 30.092
+        },
+        {
+          "w": "the",
+          "s": 30.092,
+          "e": 30.319
+        },
+        {
+          "w": "whole",
+          "s": 30.319,
+          "e": 30.698
+        },
+        {
+          "w": "airplane",
+          "s": 30.698,
+          "e": 31.303
+        },
+        {
+          "w": "comes",
+          "s": 31.303,
+          "e": 31.682
+        },
+        {
+          "w": "down",
+          "s": 31.682,
+          "e": 31.985
+        },
+        {
+          "w": "under",
+          "s": 31.985,
+          "e": 32.364
+        },
+        {
+          "w": "it.",
+          "s": 32.364,
+          "e": 32.591
+        }
+      ]
+    },
+    {
+      "text": "Below him, the waves were more than ten feet, with winds of twenty five knots.",
+      "start": 32.811,
+      "end": 37.72,
+      "words": [
+        {
+          "w": "Below",
+          "s": 32.811,
+          "e": 33.194
+        },
+        {
+          "w": "him,",
+          "s": 33.194,
+          "e": 33.501
+        },
+        {
+          "w": "the",
+          "s": 33.501,
+          "e": 33.731
+        },
+        {
+          "w": "waves",
+          "s": 33.731,
+          "e": 34.115
+        },
+        {
+          "w": "were",
+          "s": 34.115,
+          "e": 34.422
+        },
+        {
+          "w": "more",
+          "s": 34.422,
+          "e": 34.729
+        },
+        {
+          "w": "than",
+          "s": 34.729,
+          "e": 35.035
+        },
+        {
+          "w": "ten",
+          "s": 35.035,
+          "e": 35.266
+        },
+        {
+          "w": "feet,",
+          "s": 35.266,
+          "e": 35.649
+        },
+        {
+          "w": "with",
+          "s": 35.649,
+          "e": 35.956
+        },
+        {
+          "w": "winds",
+          "s": 35.956,
+          "e": 36.339
+        },
+        {
+          "w": "of",
+          "s": 36.339,
+          "e": 36.493
+        },
+        {
+          "w": "twenty",
+          "s": 36.493,
+          "e": 36.953
+        },
+        {
+          "w": "five",
+          "s": 36.953,
+          "e": 37.26
+        },
+        {
+          "w": "knots.",
+          "s": 37.26,
+          "e": 37.72
+        }
+      ]
+    },
+    {
+      "text": "The plane hit the sea. He climbed into his life raft.",
+      "start": 37.94,
+      "end": 41.393,
+      "words": [
+        {
+          "w": "The",
+          "s": 37.94,
+          "e": 38.181
+        },
+        {
+          "w": "plane",
+          "s": 38.181,
+          "e": 38.583
+        },
+        {
+          "w": "hit",
+          "s": 38.583,
+          "e": 38.823
+        },
+        {
+          "w": "the",
+          "s": 38.823,
+          "e": 39.064
+        },
+        {
+          "w": "sea.",
+          "s": 39.064,
+          "e": 39.385
+        },
+        {
+          "w": "He",
+          "s": 39.385,
+          "e": 39.546
+        },
+        {
+          "w": "climbed",
+          "s": 39.546,
+          "e": 40.108
+        },
+        {
+          "w": "into",
+          "s": 40.108,
+          "e": 40.429
+        },
+        {
+          "w": "his",
+          "s": 40.429,
+          "e": 40.67
+        },
+        {
+          "w": "life",
+          "s": 40.67,
+          "e": 40.991
+        },
+        {
+          "w": "raft.",
+          "s": 40.991,
+          "e": 41.393
+        }
+      ]
+    },
+    {
+      "text": "Rescuers had already found a ship in his path, using a Coast Guard ship reporting system. The cruise ship Veendam.",
+      "start": 41.613,
+      "end": 49.034,
+      "words": [
+        {
+          "w": "Rescuers",
+          "s": 41.613,
+          "e": 42.225
+        },
+        {
+          "w": "had",
+          "s": 42.225,
+          "e": 42.454
+        },
+        {
+          "w": "already",
+          "s": 42.454,
+          "e": 42.99
+        },
+        {
+          "w": "found",
+          "s": 42.99,
+          "e": 43.372
+        },
+        {
+          "w": "a",
+          "s": 43.372,
+          "e": 43.525
+        },
+        {
+          "w": "ship",
+          "s": 43.525,
+          "e": 43.831
+        },
+        {
+          "w": "in",
+          "s": 43.831,
+          "e": 43.984
+        },
+        {
+          "w": "his",
+          "s": 43.984,
+          "e": 44.214
+        },
+        {
+          "w": "path,",
+          "s": 44.214,
+          "e": 44.596
+        },
+        {
+          "w": "using",
+          "s": 44.596,
+          "e": 44.979
+        },
+        {
+          "w": "a",
+          "s": 44.979,
+          "e": 45.132
+        },
+        {
+          "w": "Coast",
+          "s": 45.132,
+          "e": 45.514
+        },
+        {
+          "w": "Guard",
+          "s": 45.514,
+          "e": 45.897
+        },
+        {
+          "w": "ship",
+          "s": 45.897,
+          "e": 46.203
+        },
+        {
+          "w": "reporting",
+          "s": 46.203,
+          "e": 46.891
+        },
+        {
+          "w": "system.",
+          "s": 46.891,
+          "e": 47.427
+        },
+        {
+          "w": "The",
+          "s": 47.427,
+          "e": 47.656
+        },
+        {
+          "w": "cruise",
+          "s": 47.656,
+          "e": 48.115
+        },
+        {
+          "w": "ship",
+          "s": 48.115,
+          "e": 48.421
+        },
+        {
+          "w": "Veendam.",
+          "s": 48.421,
+          "e": 49.034
+        }
+      ]
+    },
+    {
+      "text": "Its crew came out to him in a boat.",
+      "start": 49.254,
+      "end": 51.204,
+      "words": [
+        {
+          "w": "Its",
+          "s": 49.254,
+          "e": 49.463
+        },
+        {
+          "w": "crew",
+          "s": 49.463,
+          "e": 49.741
+        },
+        {
+          "w": "came",
+          "s": 49.741,
+          "e": 50.02
+        },
+        {
+          "w": "out",
+          "s": 50.02,
+          "e": 50.229
+        },
+        {
+          "w": "to",
+          "s": 50.229,
+          "e": 50.368
+        },
+        {
+          "w": "him",
+          "s": 50.368,
+          "e": 50.577
+        },
+        {
+          "w": "in",
+          "s": 50.577,
+          "e": 50.717
+        },
+        {
+          "w": "a",
+          "s": 50.717,
+          "e": 50.856
+        },
+        {
+          "w": "boat.",
+          "s": 50.856,
+          "e": 51.204
+        }
+      ]
+    },
+    {
+      "text": "The Veendam crew quickly recovered the pilot from his raft, and he was uninjured.",
+      "start": 51.424,
+      "end": 56.143,
+      "words": [
+        {
+          "w": "The",
+          "s": 51.424,
+          "e": 51.632
+        },
+        {
+          "w": "Veendam",
+          "s": 51.632,
+          "e": 52.118
+        },
+        {
+          "w": "crew",
+          "s": 52.118,
+          "e": 52.396
+        },
+        {
+          "w": "quickly",
+          "s": 52.396,
+          "e": 52.882
+        },
+        {
+          "w": "recovered",
+          "s": 52.882,
+          "e": 53.506
+        },
+        {
+          "w": "the",
+          "s": 53.506,
+          "e": 53.714
+        },
+        {
+          "w": "pilot",
+          "s": 53.714,
+          "e": 54.061
+        },
+        {
+          "w": "from",
+          "s": 54.061,
+          "e": 54.339
+        },
+        {
+          "w": "his",
+          "s": 54.339,
+          "e": 54.547
+        },
+        {
+          "w": "raft,",
+          "s": 54.547,
+          "e": 54.894
+        },
+        {
+          "w": "and",
+          "s": 54.894,
+          "e": 55.102
+        },
+        {
+          "w": "he",
+          "s": 55.102,
+          "e": 55.241
+        },
+        {
+          "w": "was",
+          "s": 55.241,
+          "e": 55.449
+        },
+        {
+          "w": "uninjured.",
+          "s": 55.449,
+          "e": 56.143
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 56.37
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.024
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261203-12/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261203-12-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261203-12/ccf-20261203-12.mp4"
 }
