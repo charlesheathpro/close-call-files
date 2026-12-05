@@ -1,7 +1,629 @@
 {
   "short_id": "ccf-20261201-07",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T09:05:15Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 267 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"9d2735ecd1e1a74928382ca7cc32ae60\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T06:57:10Z",
+  "duration": 40.252,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "Seven miles off Galveston, a rescue litter lifted off a tanker from a yellow circle marked winch only.",
+      "start": 0.05,
+      "end": 6.639,
+      "words": [
+        {
+          "w": "Seven",
+          "s": 0.05,
+          "e": 0.424
+        },
+        {
+          "w": "miles",
+          "s": 0.424,
+          "e": 0.799
+        },
+        {
+          "w": "off",
+          "s": 0.799,
+          "e": 1.023
+        },
+        {
+          "w": "Galveston,",
+          "s": 1.023,
+          "e": 1.772
+        },
+        {
+          "w": "a",
+          "s": 1.772,
+          "e": 1.922
+        },
+        {
+          "w": "rescue",
+          "s": 1.922,
+          "e": 2.371
+        },
+        {
+          "w": "litter",
+          "s": 2.371,
+          "e": 2.821
+        },
+        {
+          "w": "lifted",
+          "s": 2.821,
+          "e": 3.27
+        },
+        {
+          "w": "off",
+          "s": 3.27,
+          "e": 3.495
+        },
+        {
+          "w": "a",
+          "s": 3.495,
+          "e": 3.644
+        },
+        {
+          "w": "tanker",
+          "s": 3.644,
+          "e": 4.094
+        },
+        {
+          "w": "from",
+          "s": 4.094,
+          "e": 4.393
+        },
+        {
+          "w": "a",
+          "s": 4.393,
+          "e": 4.543
+        },
+        {
+          "w": "yellow",
+          "s": 4.543,
+          "e": 4.992
+        },
+        {
+          "w": "circle",
+          "s": 4.992,
+          "e": 5.441
+        },
+        {
+          "w": "marked",
+          "s": 5.441,
+          "e": 5.891
+        },
+        {
+          "w": "winch",
+          "s": 5.891,
+          "e": 6.265
+        },
+        {
+          "w": "only.",
+          "s": 6.265,
+          "e": 6.639
+        }
+      ]
+    },
+    {
+      "text": "A Dolphin crew from Coast Guard Air Station Houston had come for a fifty year old man aboard the tanker Willard.",
+      "start": 6.859,
+      "end": 14.389,
+      "words": [
+        {
+          "w": "A",
+          "s": 6.859,
+          "e": 7.02
+        },
+        {
+          "w": "Dolphin",
+          "s": 7.02,
+          "e": 7.58
+        },
+        {
+          "w": "crew",
+          "s": 7.58,
+          "e": 7.901
+        },
+        {
+          "w": "from",
+          "s": 7.901,
+          "e": 8.221
+        },
+        {
+          "w": "Coast",
+          "s": 8.221,
+          "e": 8.622
+        },
+        {
+          "w": "Guard",
+          "s": 8.622,
+          "e": 9.022
+        },
+        {
+          "w": "Air",
+          "s": 9.022,
+          "e": 9.262
+        },
+        {
+          "w": "Station",
+          "s": 9.262,
+          "e": 9.823
+        },
+        {
+          "w": "Houston",
+          "s": 9.823,
+          "e": 10.384
+        },
+        {
+          "w": "had",
+          "s": 10.384,
+          "e": 10.624
+        },
+        {
+          "w": "come",
+          "s": 10.624,
+          "e": 10.944
+        },
+        {
+          "w": "for",
+          "s": 10.944,
+          "e": 11.185
+        },
+        {
+          "w": "a",
+          "s": 11.185,
+          "e": 11.345
+        },
+        {
+          "w": "fifty",
+          "s": 11.345,
+          "e": 11.745
+        },
+        {
+          "w": "year",
+          "s": 11.745,
+          "e": 12.066
+        },
+        {
+          "w": "old",
+          "s": 12.066,
+          "e": 12.306
+        },
+        {
+          "w": "man",
+          "s": 12.306,
+          "e": 12.546
+        },
+        {
+          "w": "aboard",
+          "s": 12.546,
+          "e": 13.027
+        },
+        {
+          "w": "the",
+          "s": 13.027,
+          "e": 13.267
+        },
+        {
+          "w": "tanker",
+          "s": 13.267,
+          "e": 13.748
+        },
+        {
+          "w": "Willard.",
+          "s": 13.748,
+          "e": 14.389
+        }
+      ]
+    },
+    {
+      "text": "Their rescue swimmer rode the cable down onto the circle first.",
+      "start": 14.609,
+      "end": 18.426,
+      "words": [
+        {
+          "w": "Their",
+          "s": 14.609,
+          "e": 14.969
+        },
+        {
+          "w": "rescue",
+          "s": 14.969,
+          "e": 15.401
+        },
+        {
+          "w": "swimmer",
+          "s": 15.401,
+          "e": 15.905
+        },
+        {
+          "w": "rode",
+          "s": 15.905,
+          "e": 16.193
+        },
+        {
+          "w": "the",
+          "s": 16.193,
+          "e": 16.409
+        },
+        {
+          "w": "cable",
+          "s": 16.409,
+          "e": 16.769
+        },
+        {
+          "w": "down",
+          "s": 16.769,
+          "e": 17.057
+        },
+        {
+          "w": "onto",
+          "s": 17.057,
+          "e": 17.346
+        },
+        {
+          "w": "the",
+          "s": 17.346,
+          "e": 17.562
+        },
+        {
+          "w": "circle",
+          "s": 17.562,
+          "e": 17.994
+        },
+        {
+          "w": "first.",
+          "s": 17.994,
+          "e": 18.426
+        }
+      ]
+    },
+    {
+      "text": "Tankers carry flammable cargo and tall pipework, so many paint a winching area where a helicopter can hoist but never land.",
+      "start": 18.646,
+      "end": 26.566,
+      "words": [
+        {
+          "w": "Tankers",
+          "s": 18.646,
+          "e": 19.174
+        },
+        {
+          "w": "carry",
+          "s": 19.174,
+          "e": 19.551
+        },
+        {
+          "w": "flammable",
+          "s": 19.551,
+          "e": 20.23
+        },
+        {
+          "w": "cargo",
+          "s": 20.23,
+          "e": 20.607
+        },
+        {
+          "w": "and",
+          "s": 20.607,
+          "e": 20.833
+        },
+        {
+          "w": "tall",
+          "s": 20.833,
+          "e": 21.135
+        },
+        {
+          "w": "pipework,",
+          "s": 21.135,
+          "e": 21.814
+        },
+        {
+          "w": "so",
+          "s": 21.814,
+          "e": 21.965
+        },
+        {
+          "w": "many",
+          "s": 21.965,
+          "e": 22.266
+        },
+        {
+          "w": "paint",
+          "s": 22.266,
+          "e": 22.644
+        },
+        {
+          "w": "a",
+          "s": 22.644,
+          "e": 22.794
+        },
+        {
+          "w": "winching",
+          "s": 22.794,
+          "e": 23.398
+        },
+        {
+          "w": "area",
+          "s": 23.398,
+          "e": 23.7
+        },
+        {
+          "w": "where",
+          "s": 23.7,
+          "e": 24.077
+        },
+        {
+          "w": "a",
+          "s": 24.077,
+          "e": 24.228
+        },
+        {
+          "w": "helicopter",
+          "s": 24.228,
+          "e": 24.982
+        },
+        {
+          "w": "can",
+          "s": 24.982,
+          "e": 25.208
+        },
+        {
+          "w": "hoist",
+          "s": 25.208,
+          "e": 25.585
+        },
+        {
+          "w": "but",
+          "s": 25.585,
+          "e": 25.812
+        },
+        {
+          "w": "never",
+          "s": 25.812,
+          "e": 26.189
+        },
+        {
+          "w": "land.",
+          "s": 26.189,
+          "e": 26.566
+        }
+      ]
+    },
+    {
+      "text": "The crew sent the litter down, strapped him in, and the flight mechanic brought it up.",
+      "start": 26.786,
+      "end": 31.6,
+      "words": [
+        {
+          "w": "The",
+          "s": 26.786,
+          "e": 26.989
+        },
+        {
+          "w": "crew",
+          "s": 26.989,
+          "e": 27.26
+        },
+        {
+          "w": "sent",
+          "s": 27.26,
+          "e": 27.532
+        },
+        {
+          "w": "the",
+          "s": 27.532,
+          "e": 27.735
+        },
+        {
+          "w": "litter",
+          "s": 27.735,
+          "e": 28.142
+        },
+        {
+          "w": "down,",
+          "s": 28.142,
+          "e": 28.481
+        },
+        {
+          "w": "strapped",
+          "s": 28.481,
+          "e": 29.023
+        },
+        {
+          "w": "him",
+          "s": 29.023,
+          "e": 29.227
+        },
+        {
+          "w": "in,",
+          "s": 29.227,
+          "e": 29.43
+        },
+        {
+          "w": "and",
+          "s": 29.43,
+          "e": 29.634
+        },
+        {
+          "w": "the",
+          "s": 29.634,
+          "e": 29.837
+        },
+        {
+          "w": "flight",
+          "s": 29.837,
+          "e": 30.244
+        },
+        {
+          "w": "mechanic",
+          "s": 30.244,
+          "e": 30.786
+        },
+        {
+          "w": "brought",
+          "s": 30.786,
+          "e": 31.261
+        },
+        {
+          "w": "it",
+          "s": 31.261,
+          "e": 31.396
+        },
+        {
+          "w": "up.",
+          "s": 31.396,
+          "e": 31.6
+        }
+      ]
+    },
+    {
+      "text": "The Houston crew delivered him to medics at the University of Texas Medical Branch in Galveston in stable condition.",
+      "start": 31.82,
+      "end": 40.052,
+      "words": [
+        {
+          "w": "The",
+          "s": 31.82,
+          "e": 32.072
+        },
+        {
+          "w": "Houston",
+          "s": 32.072,
+          "e": 32.66
+        },
+        {
+          "w": "crew",
+          "s": 32.66,
+          "e": 32.996
+        },
+        {
+          "w": "delivered",
+          "s": 32.996,
+          "e": 33.752
+        },
+        {
+          "w": "him",
+          "s": 33.752,
+          "e": 34.004
+        },
+        {
+          "w": "to",
+          "s": 34.004,
+          "e": 34.172
+        },
+        {
+          "w": "medics",
+          "s": 34.172,
+          "e": 34.676
+        },
+        {
+          "w": "at",
+          "s": 34.676,
+          "e": 34.844
+        },
+        {
+          "w": "the",
+          "s": 34.844,
+          "e": 35.096
+        },
+        {
+          "w": "University",
+          "s": 35.096,
+          "e": 35.936
+        },
+        {
+          "w": "of",
+          "s": 35.936,
+          "e": 36.104
+        },
+        {
+          "w": "Texas",
+          "s": 36.104,
+          "e": 36.524
+        },
+        {
+          "w": "Medical",
+          "s": 36.524,
+          "e": 37.112
+        },
+        {
+          "w": "Branch",
+          "s": 37.112,
+          "e": 37.616
+        },
+        {
+          "w": "in",
+          "s": 37.616,
+          "e": 37.784
+        },
+        {
+          "w": "Galveston",
+          "s": 37.784,
+          "e": 38.54
+        },
+        {
+          "w": "in",
+          "s": 38.54,
+          "e": 38.708
+        },
+        {
+          "w": "stable",
+          "s": 38.708,
+          "e": 39.212
+        },
+        {
+          "w": "condition.",
+          "s": 39.212,
+          "e": 40.052
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 40.27
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.015
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-07/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-07-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-07/ccf-20261201-07.mp4"
 }

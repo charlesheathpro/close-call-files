@@ -1,7 +1,579 @@
 {
   "short_id": "ccf-20261201-04",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T08:55:10Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 246 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"2bccacd8a0c2515c5e0e9fcd42f2c855\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T07:03:55Z",
+  "duration": 36.642,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "Six miles south of San Clemente Island, a rescue litter rose out of the white water beside a fishing boat.",
+      "start": 0.05,
+      "end": 6.659,
+      "words": [
+        {
+          "w": "Six",
+          "s": 0.05,
+          "e": 0.273
+        },
+        {
+          "w": "miles",
+          "s": 0.273,
+          "e": 0.644
+        },
+        {
+          "w": "south",
+          "s": 0.644,
+          "e": 1.015
+        },
+        {
+          "w": "of",
+          "s": 1.015,
+          "e": 1.164
+        },
+        {
+          "w": "San",
+          "s": 1.164,
+          "e": 1.387
+        },
+        {
+          "w": "Clemente",
+          "s": 1.387,
+          "e": 1.981
+        },
+        {
+          "w": "Island,",
+          "s": 1.981,
+          "e": 2.5
+        },
+        {
+          "w": "a",
+          "s": 2.5,
+          "e": 2.649
+        },
+        {
+          "w": "rescue",
+          "s": 2.649,
+          "e": 3.094
+        },
+        {
+          "w": "litter",
+          "s": 3.094,
+          "e": 3.54
+        },
+        {
+          "w": "rose",
+          "s": 3.54,
+          "e": 3.837
+        },
+        {
+          "w": "out",
+          "s": 3.837,
+          "e": 4.06
+        },
+        {
+          "w": "of",
+          "s": 4.06,
+          "e": 4.208
+        },
+        {
+          "w": "the",
+          "s": 4.208,
+          "e": 4.431
+        },
+        {
+          "w": "white",
+          "s": 4.431,
+          "e": 4.802
+        },
+        {
+          "w": "water",
+          "s": 4.802,
+          "e": 5.174
+        },
+        {
+          "w": "beside",
+          "s": 5.174,
+          "e": 5.619
+        },
+        {
+          "w": "a",
+          "s": 5.619,
+          "e": 5.768
+        },
+        {
+          "w": "fishing",
+          "s": 5.768,
+          "e": 6.287
+        },
+        {
+          "w": "boat.",
+          "s": 6.287,
+          "e": 6.659
+        }
+      ]
+    },
+    {
+      "text": "A passenger aboard the sixty five foot Commander had severe upper abdominal pain, and the crew called the Coast Guard.",
+      "start": 6.879,
+      "end": 14.622,
+      "words": [
+        {
+          "w": "A",
+          "s": 6.879,
+          "e": 7.034
+        },
+        {
+          "w": "passenger",
+          "s": 7.034,
+          "e": 7.73
+        },
+        {
+          "w": "aboard",
+          "s": 7.73,
+          "e": 8.195
+        },
+        {
+          "w": "the",
+          "s": 8.195,
+          "e": 8.427
+        },
+        {
+          "w": "sixty",
+          "s": 8.427,
+          "e": 8.815
+        },
+        {
+          "w": "five",
+          "s": 8.815,
+          "e": 9.124
+        },
+        {
+          "w": "foot",
+          "s": 9.124,
+          "e": 9.434
+        },
+        {
+          "w": "Commander",
+          "s": 9.434,
+          "e": 10.131
+        },
+        {
+          "w": "had",
+          "s": 10.131,
+          "e": 10.363
+        },
+        {
+          "w": "severe",
+          "s": 10.363,
+          "e": 10.828
+        },
+        {
+          "w": "upper",
+          "s": 10.828,
+          "e": 11.215
+        },
+        {
+          "w": "abdominal",
+          "s": 11.215,
+          "e": 11.912
+        },
+        {
+          "w": "pain,",
+          "s": 11.912,
+          "e": 12.299
+        },
+        {
+          "w": "and",
+          "s": 12.299,
+          "e": 12.531
+        },
+        {
+          "w": "the",
+          "s": 12.531,
+          "e": 12.763
+        },
+        {
+          "w": "crew",
+          "s": 12.763,
+          "e": 13.073
+        },
+        {
+          "w": "called",
+          "s": 13.073,
+          "e": 13.538
+        },
+        {
+          "w": "the",
+          "s": 13.538,
+          "e": 13.77
+        },
+        {
+          "w": "Coast",
+          "s": 13.77,
+          "e": 14.157
+        },
+        {
+          "w": "Guard.",
+          "s": 14.157,
+          "e": 14.622
+        }
+      ]
+    },
+    {
+      "text": "A Jayhawk crew from Sector San Diego lowered their rescue swimmer toward the boat.",
+      "start": 14.842,
+      "end": 19.862,
+      "words": [
+        {
+          "w": "A",
+          "s": 14.842,
+          "e": 14.985
+        },
+        {
+          "w": "Jayhawk",
+          "s": 14.985,
+          "e": 15.487
+        },
+        {
+          "w": "crew",
+          "s": 15.487,
+          "e": 15.774
+        },
+        {
+          "w": "from",
+          "s": 15.774,
+          "e": 16.061
+        },
+        {
+          "w": "Sector",
+          "s": 16.061,
+          "e": 16.491
+        },
+        {
+          "w": "San",
+          "s": 16.491,
+          "e": 16.706
+        },
+        {
+          "w": "Diego",
+          "s": 16.706,
+          "e": 17.065
+        },
+        {
+          "w": "lowered",
+          "s": 17.065,
+          "e": 17.567
+        },
+        {
+          "w": "their",
+          "s": 17.567,
+          "e": 17.926
+        },
+        {
+          "w": "rescue",
+          "s": 17.926,
+          "e": 18.356
+        },
+        {
+          "w": "swimmer",
+          "s": 18.356,
+          "e": 18.858
+        },
+        {
+          "w": "toward",
+          "s": 18.858,
+          "e": 19.288
+        },
+        {
+          "w": "the",
+          "s": 19.288,
+          "e": 19.503
+        },
+        {
+          "w": "boat.",
+          "s": 19.503,
+          "e": 19.862
+        }
+      ]
+    },
+    {
+      "text": "The pilot cannot see below the helicopter, so the flight mechanic calls every move: right, hold, easy back.",
+      "start": 20.082,
+      "end": 27.422,
+      "words": [
+        {
+          "w": "The",
+          "s": 20.082,
+          "e": 20.327
+        },
+        {
+          "w": "pilot",
+          "s": 20.327,
+          "e": 20.734
+        },
+        {
+          "w": "cannot",
+          "s": 20.734,
+          "e": 21.224
+        },
+        {
+          "w": "see",
+          "s": 21.224,
+          "e": 21.468
+        },
+        {
+          "w": "below",
+          "s": 21.468,
+          "e": 21.876
+        },
+        {
+          "w": "the",
+          "s": 21.876,
+          "e": 22.121
+        },
+        {
+          "w": "helicopter,",
+          "s": 22.121,
+          "e": 23.018
+        },
+        {
+          "w": "so",
+          "s": 23.018,
+          "e": 23.181
+        },
+        {
+          "w": "the",
+          "s": 23.181,
+          "e": 23.426
+        },
+        {
+          "w": "flight",
+          "s": 23.426,
+          "e": 23.915
+        },
+        {
+          "w": "mechanic",
+          "s": 23.915,
+          "e": 24.567
+        },
+        {
+          "w": "calls",
+          "s": 24.567,
+          "e": 24.975
+        },
+        {
+          "w": "every",
+          "s": 24.975,
+          "e": 25.383
+        },
+        {
+          "w": "move:",
+          "s": 25.383,
+          "e": 25.791
+        },
+        {
+          "w": "right,",
+          "s": 25.791,
+          "e": 26.28
+        },
+        {
+          "w": "hold,",
+          "s": 26.28,
+          "e": 26.688
+        },
+        {
+          "w": "easy",
+          "s": 26.688,
+          "e": 27.014
+        },
+        {
+          "w": "back.",
+          "s": 27.014,
+          "e": 27.422
+        }
+      ]
+    },
+    {
+      "text": "Then the litter came up, swinging toward the open door.",
+      "start": 27.642,
+      "end": 30.844,
+      "words": [
+        {
+          "w": "Then",
+          "s": 27.642,
+          "e": 27.92
+        },
+        {
+          "w": "the",
+          "s": 27.92,
+          "e": 28.129
+        },
+        {
+          "w": "litter",
+          "s": 28.129,
+          "e": 28.547
+        },
+        {
+          "w": "came",
+          "s": 28.547,
+          "e": 28.825
+        },
+        {
+          "w": "up,",
+          "s": 28.825,
+          "e": 29.034
+        },
+        {
+          "w": "swinging",
+          "s": 29.034,
+          "e": 29.591
+        },
+        {
+          "w": "toward",
+          "s": 29.591,
+          "e": 30.008
+        },
+        {
+          "w": "the",
+          "s": 30.008,
+          "e": 30.217
+        },
+        {
+          "w": "open",
+          "s": 30.217,
+          "e": 30.496
+        },
+        {
+          "w": "door.",
+          "s": 30.496,
+          "e": 30.844
+        }
+      ]
+    },
+    {
+      "text": "The Jayhawk crew brought the man aboard and medically evacuated him off the Commander.",
+      "start": 31.064,
+      "end": 36.442,
+      "words": [
+        {
+          "w": "The",
+          "s": 31.064,
+          "e": 31.285
+        },
+        {
+          "w": "Jayhawk",
+          "s": 31.285,
+          "e": 31.8
+        },
+        {
+          "w": "crew",
+          "s": 31.8,
+          "e": 32.095
+        },
+        {
+          "w": "brought",
+          "s": 32.095,
+          "e": 32.611
+        },
+        {
+          "w": "the",
+          "s": 32.611,
+          "e": 32.832
+        },
+        {
+          "w": "man",
+          "s": 32.832,
+          "e": 33.053
+        },
+        {
+          "w": "aboard",
+          "s": 33.053,
+          "e": 33.495
+        },
+        {
+          "w": "and",
+          "s": 33.495,
+          "e": 33.716
+        },
+        {
+          "w": "medically",
+          "s": 33.716,
+          "e": 34.379
+        },
+        {
+          "w": "evacuated",
+          "s": 34.379,
+          "e": 35.042
+        },
+        {
+          "w": "him",
+          "s": 35.042,
+          "e": 35.263
+        },
+        {
+          "w": "off",
+          "s": 35.263,
+          "e": 35.484
+        },
+        {
+          "w": "the",
+          "s": 35.484,
+          "e": 35.705
+        },
+        {
+          "w": "Commander.",
+          "s": 35.705,
+          "e": 36.442
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 36.67
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.025
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.5
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-04/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-04-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-04/ccf-20261201-04.mp4"
 }

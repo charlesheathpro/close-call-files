@@ -1,7 +1,696 @@
 {
   "short_id": "ccf-20261201-08",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T13:05:19Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 282 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"169829223b7df453149d565a7dc36f78\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T06:54:57Z",
+  "duration": 40.56,
+  "source_resolution": "640x480",
+  "timeline": [
+    {
+      "text": "A Coast Guard rescue boat punched through the chop off Cape May, with a helicopter right above it.",
+      "start": 0.05,
+      "end": 5.674,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.05,
+          "e": 0.186
+        },
+        {
+          "w": "Coast",
+          "s": 0.186,
+          "e": 0.524
+        },
+        {
+          "w": "Guard",
+          "s": 0.524,
+          "e": 0.863
+        },
+        {
+          "w": "rescue",
+          "s": 0.863,
+          "e": 1.27
+        },
+        {
+          "w": "boat",
+          "s": 1.27,
+          "e": 1.541
+        },
+        {
+          "w": "punched",
+          "s": 1.541,
+          "e": 2.015
+        },
+        {
+          "w": "through",
+          "s": 2.015,
+          "e": 2.489
+        },
+        {
+          "w": "the",
+          "s": 2.489,
+          "e": 2.693
+        },
+        {
+          "w": "chop",
+          "s": 2.693,
+          "e": 2.964
+        },
+        {
+          "w": "off",
+          "s": 2.964,
+          "e": 3.167
+        },
+        {
+          "w": "Cape",
+          "s": 3.167,
+          "e": 3.438
+        },
+        {
+          "w": "May,",
+          "s": 3.438,
+          "e": 3.709
+        },
+        {
+          "w": "with",
+          "s": 3.709,
+          "e": 3.98
+        },
+        {
+          "w": "a",
+          "s": 3.98,
+          "e": 4.116
+        },
+        {
+          "w": "helicopter",
+          "s": 4.116,
+          "e": 4.793
+        },
+        {
+          "w": "right",
+          "s": 4.793,
+          "e": 5.132
+        },
+        {
+          "w": "above",
+          "s": 5.132,
+          "e": 5.471
+        },
+        {
+          "w": "it.",
+          "s": 5.471,
+          "e": 5.674
+        }
+      ]
+    },
+    {
+      "text": "Nine miles out, a woman aboard a sixty five foot pleasure boat had heart attack symptoms.",
+      "start": 5.894,
+      "end": 11.672,
+      "words": [
+        {
+          "w": "Nine",
+          "s": 5.894,
+          "e": 6.198
+        },
+        {
+          "w": "miles",
+          "s": 6.198,
+          "e": 6.578
+        },
+        {
+          "w": "out,",
+          "s": 6.578,
+          "e": 6.882
+        },
+        {
+          "w": "a",
+          "s": 6.882,
+          "e": 7.034
+        },
+        {
+          "w": "woman",
+          "s": 7.034,
+          "e": 7.415
+        },
+        {
+          "w": "aboard",
+          "s": 7.415,
+          "e": 7.871
+        },
+        {
+          "w": "a",
+          "s": 7.871,
+          "e": 8.023
+        },
+        {
+          "w": "sixty",
+          "s": 8.023,
+          "e": 8.403
+        },
+        {
+          "w": "five",
+          "s": 8.403,
+          "e": 8.707
+        },
+        {
+          "w": "foot",
+          "s": 8.707,
+          "e": 9.011
+        },
+        {
+          "w": "pleasure",
+          "s": 9.011,
+          "e": 9.619
+        },
+        {
+          "w": "boat",
+          "s": 9.619,
+          "e": 9.923
+        },
+        {
+          "w": "had",
+          "s": 9.923,
+          "e": 10.151
+        },
+        {
+          "w": "heart",
+          "s": 10.151,
+          "e": 10.532
+        },
+        {
+          "w": "attack",
+          "s": 10.532,
+          "e": 10.988
+        },
+        {
+          "w": "symptoms.",
+          "s": 10.988,
+          "e": 11.672
+        }
+      ]
+    },
+    {
+      "text": "Station Cape May sent a boat crew. Air Station Atlantic City sent a helicopter.",
+      "start": 11.892,
+      "end": 17.234,
+      "words": [
+        {
+          "w": "Station",
+          "s": 11.892,
+          "e": 12.442
+        },
+        {
+          "w": "Cape",
+          "s": 12.442,
+          "e": 12.756
+        },
+        {
+          "w": "May",
+          "s": 12.756,
+          "e": 12.992
+        },
+        {
+          "w": "sent",
+          "s": 12.992,
+          "e": 13.306
+        },
+        {
+          "w": "a",
+          "s": 13.306,
+          "e": 13.463
+        },
+        {
+          "w": "boat",
+          "s": 13.463,
+          "e": 13.777
+        },
+        {
+          "w": "crew.",
+          "s": 13.777,
+          "e": 14.17
+        },
+        {
+          "w": "Air",
+          "s": 14.17,
+          "e": 14.406
+        },
+        {
+          "w": "Station",
+          "s": 14.406,
+          "e": 14.956
+        },
+        {
+          "w": "Atlantic",
+          "s": 14.956,
+          "e": 15.584
+        },
+        {
+          "w": "City",
+          "s": 15.584,
+          "e": 15.898
+        },
+        {
+          "w": "sent",
+          "s": 15.898,
+          "e": 16.212
+        },
+        {
+          "w": "a",
+          "s": 16.212,
+          "e": 16.37
+        },
+        {
+          "w": "helicopter.",
+          "s": 16.37,
+          "e": 17.234
+        }
+      ]
+    },
+    {
+      "text": "First, the boat crew moved her off the pleasure boat and onto their own rescue boat.",
+      "start": 17.454,
+      "end": 22.05,
+      "words": [
+        {
+          "w": "First,",
+          "s": 17.454,
+          "e": 17.853
+        },
+        {
+          "w": "the",
+          "s": 17.853,
+          "e": 18.053
+        },
+        {
+          "w": "boat",
+          "s": 18.053,
+          "e": 18.32
+        },
+        {
+          "w": "crew",
+          "s": 18.32,
+          "e": 18.586
+        },
+        {
+          "w": "moved",
+          "s": 18.586,
+          "e": 18.919
+        },
+        {
+          "w": "her",
+          "s": 18.919,
+          "e": 19.119
+        },
+        {
+          "w": "off",
+          "s": 19.119,
+          "e": 19.319
+        },
+        {
+          "w": "the",
+          "s": 19.319,
+          "e": 19.518
+        },
+        {
+          "w": "pleasure",
+          "s": 19.518,
+          "e": 20.051
+        },
+        {
+          "w": "boat",
+          "s": 20.051,
+          "e": 20.318
+        },
+        {
+          "w": "and",
+          "s": 20.318,
+          "e": 20.518
+        },
+        {
+          "w": "onto",
+          "s": 20.518,
+          "e": 20.784
+        },
+        {
+          "w": "their",
+          "s": 20.784,
+          "e": 21.117
+        },
+        {
+          "w": "own",
+          "s": 21.117,
+          "e": 21.317
+        },
+        {
+          "w": "rescue",
+          "s": 21.317,
+          "e": 21.717
+        },
+        {
+          "w": "boat.",
+          "s": 21.717,
+          "e": 22.05
+        }
+      ]
+    },
+    {
+      "text": "A helicopter can't land on a small boat, so it lowers a metal basket on a cable for the crew below to load.",
+      "start": 22.27,
+      "end": 29.215,
+      "words": [
+        {
+          "w": "A",
+          "s": 22.27,
+          "e": 22.426
+        },
+        {
+          "w": "helicopter",
+          "s": 22.426,
+          "e": 23.206
+        },
+        {
+          "w": "can't",
+          "s": 23.206,
+          "e": 23.596
+        },
+        {
+          "w": "land",
+          "s": 23.596,
+          "e": 23.908
+        },
+        {
+          "w": "on",
+          "s": 23.908,
+          "e": 24.064
+        },
+        {
+          "w": "a",
+          "s": 24.064,
+          "e": 24.22
+        },
+        {
+          "w": "small",
+          "s": 24.22,
+          "e": 24.611
+        },
+        {
+          "w": "boat,",
+          "s": 24.611,
+          "e": 25.001
+        },
+        {
+          "w": "so",
+          "s": 25.001,
+          "e": 25.157
+        },
+        {
+          "w": "it",
+          "s": 25.157,
+          "e": 25.313
+        },
+        {
+          "w": "lowers",
+          "s": 25.313,
+          "e": 25.781
+        },
+        {
+          "w": "a",
+          "s": 25.781,
+          "e": 25.937
+        },
+        {
+          "w": "metal",
+          "s": 25.937,
+          "e": 26.327
+        },
+        {
+          "w": "basket",
+          "s": 26.327,
+          "e": 26.796
+        },
+        {
+          "w": "on",
+          "s": 26.796,
+          "e": 26.952
+        },
+        {
+          "w": "a",
+          "s": 26.952,
+          "e": 27.108
+        },
+        {
+          "w": "cable",
+          "s": 27.108,
+          "e": 27.498
+        },
+        {
+          "w": "for",
+          "s": 27.498,
+          "e": 27.732
+        },
+        {
+          "w": "the",
+          "s": 27.732,
+          "e": 27.966
+        },
+        {
+          "w": "crew",
+          "s": 27.966,
+          "e": 28.278
+        },
+        {
+          "w": "below",
+          "s": 28.278,
+          "e": 28.669
+        },
+        {
+          "w": "to",
+          "s": 28.669,
+          "e": 28.825
+        },
+        {
+          "w": "load.",
+          "s": 28.825,
+          "e": 29.215
+        }
+      ]
+    },
+    {
+      "text": "And the boat had to hold steady through the waves the whole time.",
+      "start": 29.435,
+      "end": 32.78,
+      "words": [
+        {
+          "w": "And",
+          "s": 29.435,
+          "e": 29.624
+        },
+        {
+          "w": "the",
+          "s": 29.624,
+          "e": 29.814
+        },
+        {
+          "w": "boat",
+          "s": 29.814,
+          "e": 30.066
+        },
+        {
+          "w": "had",
+          "s": 30.066,
+          "e": 30.255
+        },
+        {
+          "w": "to",
+          "s": 30.255,
+          "e": 30.382
+        },
+        {
+          "w": "hold",
+          "s": 30.382,
+          "e": 30.634
+        },
+        {
+          "w": "steady",
+          "s": 30.634,
+          "e": 31.013
+        },
+        {
+          "w": "through",
+          "s": 31.013,
+          "e": 31.454
+        },
+        {
+          "w": "the",
+          "s": 31.454,
+          "e": 31.644
+        },
+        {
+          "w": "waves",
+          "s": 31.644,
+          "e": 31.959
+        },
+        {
+          "w": "the",
+          "s": 31.959,
+          "e": 32.149
+        },
+        {
+          "w": "whole",
+          "s": 32.149,
+          "e": 32.464
+        },
+        {
+          "w": "time.",
+          "s": 32.464,
+          "e": 32.78
+        }
+      ]
+    },
+    {
+      "text": "The helicopter crew hoisted her aboard and flew her to Burdette Tomlin Memorial Hospital in Cape May Courthouse.",
+      "start": 33.0,
+      "end": 40.36,
+      "words": [
+        {
+          "w": "The",
+          "s": 33.0,
+          "e": 33.232
+        },
+        {
+          "w": "helicopter",
+          "s": 33.232,
+          "e": 34.007
+        },
+        {
+          "w": "crew",
+          "s": 34.007,
+          "e": 34.317
+        },
+        {
+          "w": "hoisted",
+          "s": 34.317,
+          "e": 34.859
+        },
+        {
+          "w": "her",
+          "s": 34.859,
+          "e": 35.092
+        },
+        {
+          "w": "aboard",
+          "s": 35.092,
+          "e": 35.557
+        },
+        {
+          "w": "and",
+          "s": 35.557,
+          "e": 35.789
+        },
+        {
+          "w": "flew",
+          "s": 35.789,
+          "e": 36.099
+        },
+        {
+          "w": "her",
+          "s": 36.099,
+          "e": 36.331
+        },
+        {
+          "w": "to",
+          "s": 36.331,
+          "e": 36.486
+        },
+        {
+          "w": "Burdette",
+          "s": 36.486,
+          "e": 37.106
+        },
+        {
+          "w": "Tomlin",
+          "s": 37.106,
+          "e": 37.571
+        },
+        {
+          "w": "Memorial",
+          "s": 37.571,
+          "e": 38.191
+        },
+        {
+          "w": "Hospital",
+          "s": 38.191,
+          "e": 38.811
+        },
+        {
+          "w": "in",
+          "s": 38.811,
+          "e": 38.966
+        },
+        {
+          "w": "Cape",
+          "s": 38.966,
+          "e": 39.275
+        },
+        {
+          "w": "May",
+          "s": 39.275,
+          "e": 39.508
+        },
+        {
+          "w": "Courthouse.",
+          "s": 39.508,
+          "e": 40.36
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 40.57
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.007
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.8
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-08/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-08-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-08/ccf-20261201-08.mp4"
 }

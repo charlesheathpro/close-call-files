@@ -1,7 +1,559 @@
 {
   "short_id": "ccf-20261201-05",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T09:04:51Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 230 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"dc85c6c6429bf5eb5de2f82ecfbe3bfd\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T07:01:28Z",
+  "duration": 34.23,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "Before dawn, twenty five miles off Washington, a thermal camera watched a rescue litter lift off a cargo ship.",
+      "start": 0.05,
+      "end": 7.255,
+      "words": [
+        {
+          "w": "Before",
+          "s": 0.05,
+          "e": 0.505
+        },
+        {
+          "w": "dawn,",
+          "s": 0.505,
+          "e": 0.884
+        },
+        {
+          "w": "twenty",
+          "s": 0.884,
+          "e": 1.339
+        },
+        {
+          "w": "five",
+          "s": 1.339,
+          "e": 1.643
+        },
+        {
+          "w": "miles",
+          "s": 1.643,
+          "e": 2.022
+        },
+        {
+          "w": "off",
+          "s": 2.022,
+          "e": 2.249
+        },
+        {
+          "w": "Washington,",
+          "s": 2.249,
+          "e": 3.084
+        },
+        {
+          "w": "a",
+          "s": 3.084,
+          "e": 3.235
+        },
+        {
+          "w": "thermal",
+          "s": 3.235,
+          "e": 3.766
+        },
+        {
+          "w": "camera",
+          "s": 3.766,
+          "e": 4.221
+        },
+        {
+          "w": "watched",
+          "s": 4.221,
+          "e": 4.752
+        },
+        {
+          "w": "a",
+          "s": 4.752,
+          "e": 4.904
+        },
+        {
+          "w": "rescue",
+          "s": 4.904,
+          "e": 5.359
+        },
+        {
+          "w": "litter",
+          "s": 5.359,
+          "e": 5.814
+        },
+        {
+          "w": "lift",
+          "s": 5.814,
+          "e": 6.117
+        },
+        {
+          "w": "off",
+          "s": 6.117,
+          "e": 6.345
+        },
+        {
+          "w": "a",
+          "s": 6.345,
+          "e": 6.497
+        },
+        {
+          "w": "cargo",
+          "s": 6.497,
+          "e": 6.876
+        },
+        {
+          "w": "ship.",
+          "s": 6.876,
+          "e": 7.255
+        }
+      ]
+    },
+    {
+      "text": "The ship was the Garnet Leader. Its twenty nine year old second engineer had severe abdominal pain.",
+      "start": 7.475,
+      "end": 13.87,
+      "words": [
+        {
+          "w": "The",
+          "s": 7.475,
+          "e": 7.706
+        },
+        {
+          "w": "ship",
+          "s": 7.706,
+          "e": 8.014
+        },
+        {
+          "w": "was",
+          "s": 8.014,
+          "e": 8.245
+        },
+        {
+          "w": "the",
+          "s": 8.245,
+          "e": 8.477
+        },
+        {
+          "w": "Garnet",
+          "s": 8.477,
+          "e": 8.939
+        },
+        {
+          "w": "Leader.",
+          "s": 8.939,
+          "e": 9.478
+        },
+        {
+          "w": "Its",
+          "s": 9.478,
+          "e": 9.709
+        },
+        {
+          "w": "twenty",
+          "s": 9.709,
+          "e": 10.172
+        },
+        {
+          "w": "nine",
+          "s": 10.172,
+          "e": 10.48
+        },
+        {
+          "w": "year",
+          "s": 10.48,
+          "e": 10.788
+        },
+        {
+          "w": "old",
+          "s": 10.788,
+          "e": 11.019
+        },
+        {
+          "w": "second",
+          "s": 11.019,
+          "e": 11.482
+        },
+        {
+          "w": "engineer",
+          "s": 11.482,
+          "e": 12.098
+        },
+        {
+          "w": "had",
+          "s": 12.098,
+          "e": 12.329
+        },
+        {
+          "w": "severe",
+          "s": 12.329,
+          "e": 12.791
+        },
+        {
+          "w": "abdominal",
+          "s": 12.791,
+          "e": 13.485
+        },
+        {
+          "w": "pain.",
+          "s": 13.485,
+          "e": 13.87
+        }
+      ]
+    },
+    {
+      "text": "A Jayhawk crew from Coast Guard Sector Columbia River hovered over the deck in the dark.",
+      "start": 14.09,
+      "end": 19.464,
+      "words": [
+        {
+          "w": "A",
+          "s": 14.09,
+          "e": 14.235
+        },
+        {
+          "w": "Jayhawk",
+          "s": 14.235,
+          "e": 14.744
+        },
+        {
+          "w": "crew",
+          "s": 14.744,
+          "e": 15.034
+        },
+        {
+          "w": "from",
+          "s": 15.034,
+          "e": 15.325
+        },
+        {
+          "w": "Coast",
+          "s": 15.325,
+          "e": 15.688
+        },
+        {
+          "w": "Guard",
+          "s": 15.688,
+          "e": 16.051
+        },
+        {
+          "w": "Sector",
+          "s": 16.051,
+          "e": 16.487
+        },
+        {
+          "w": "Columbia",
+          "s": 16.487,
+          "e": 17.068
+        },
+        {
+          "w": "River",
+          "s": 17.068,
+          "e": 17.431
+        },
+        {
+          "w": "hovered",
+          "s": 17.431,
+          "e": 17.939
+        },
+        {
+          "w": "over",
+          "s": 17.939,
+          "e": 18.23
+        },
+        {
+          "w": "the",
+          "s": 18.23,
+          "e": 18.448
+        },
+        {
+          "w": "deck",
+          "s": 18.448,
+          "e": 18.738
+        },
+        {
+          "w": "in",
+          "s": 18.738,
+          "e": 18.883
+        },
+        {
+          "w": "the",
+          "s": 18.883,
+          "e": 19.101
+        },
+        {
+          "w": "dark.",
+          "s": 19.101,
+          "e": 19.464
+        }
+      ]
+    },
+    {
+      "text": "An infrared camera sees heat, so the people on deck glow white against the cold steel.",
+      "start": 19.684,
+      "end": 25.144,
+      "words": [
+        {
+          "w": "An",
+          "s": 19.684,
+          "e": 19.838
+        },
+        {
+          "w": "infrared",
+          "s": 19.838,
+          "e": 20.453
+        },
+        {
+          "w": "camera",
+          "s": 20.453,
+          "e": 20.915
+        },
+        {
+          "w": "sees",
+          "s": 20.915,
+          "e": 21.222
+        },
+        {
+          "w": "heat,",
+          "s": 21.222,
+          "e": 21.607
+        },
+        {
+          "w": "so",
+          "s": 21.607,
+          "e": 21.761
+        },
+        {
+          "w": "the",
+          "s": 21.761,
+          "e": 21.992
+        },
+        {
+          "w": "people",
+          "s": 21.992,
+          "e": 22.453
+        },
+        {
+          "w": "on",
+          "s": 22.453,
+          "e": 22.607
+        },
+        {
+          "w": "deck",
+          "s": 22.607,
+          "e": 22.914
+        },
+        {
+          "w": "glow",
+          "s": 22.914,
+          "e": 23.222
+        },
+        {
+          "w": "white",
+          "s": 23.222,
+          "e": 23.606
+        },
+        {
+          "w": "against",
+          "s": 23.606,
+          "e": 24.145
+        },
+        {
+          "w": "the",
+          "s": 24.145,
+          "e": 24.375
+        },
+        {
+          "w": "cold",
+          "s": 24.375,
+          "e": 24.683
+        },
+        {
+          "w": "steel.",
+          "s": 24.683,
+          "e": 25.144
+        }
+      ]
+    },
+    {
+      "text": "The litter swung up past the rail and out over open water.",
+      "start": 25.364,
+      "end": 28.836,
+      "words": [
+        {
+          "w": "The",
+          "s": 25.364,
+          "e": 25.586
+        },
+        {
+          "w": "litter",
+          "s": 25.586,
+          "e": 26.029
+        },
+        {
+          "w": "swung",
+          "s": 26.029,
+          "e": 26.398
+        },
+        {
+          "w": "up",
+          "s": 26.398,
+          "e": 26.546
+        },
+        {
+          "w": "past",
+          "s": 26.546,
+          "e": 26.842
+        },
+        {
+          "w": "the",
+          "s": 26.842,
+          "e": 27.063
+        },
+        {
+          "w": "rail",
+          "s": 27.063,
+          "e": 27.359
+        },
+        {
+          "w": "and",
+          "s": 27.359,
+          "e": 27.58
+        },
+        {
+          "w": "out",
+          "s": 27.58,
+          "e": 27.802
+        },
+        {
+          "w": "over",
+          "s": 27.802,
+          "e": 28.097
+        },
+        {
+          "w": "open",
+          "s": 28.097,
+          "e": 28.393
+        },
+        {
+          "w": "water.",
+          "s": 28.393,
+          "e": 28.836
+        }
+      ]
+    },
+    {
+      "text": "The Jayhawk crew flew the engineer to Columbia Memorial Hospital in Astoria.",
+      "start": 29.056,
+      "end": 34.03,
+      "words": [
+        {
+          "w": "The",
+          "s": 29.056,
+          "e": 29.285
+        },
+        {
+          "w": "Jayhawk",
+          "s": 29.285,
+          "e": 29.821
+        },
+        {
+          "w": "crew",
+          "s": 29.821,
+          "e": 30.127
+        },
+        {
+          "w": "flew",
+          "s": 30.127,
+          "e": 30.433
+        },
+        {
+          "w": "the",
+          "s": 30.433,
+          "e": 30.663
+        },
+        {
+          "w": "engineer",
+          "s": 30.663,
+          "e": 31.275
+        },
+        {
+          "w": "to",
+          "s": 31.275,
+          "e": 31.428
+        },
+        {
+          "w": "Columbia",
+          "s": 31.428,
+          "e": 32.04
+        },
+        {
+          "w": "Memorial",
+          "s": 32.04,
+          "e": 32.653
+        },
+        {
+          "w": "Hospital",
+          "s": 32.653,
+          "e": 33.265
+        },
+        {
+          "w": "in",
+          "s": 33.265,
+          "e": 33.418
+        },
+        {
+          "w": "Astoria.",
+          "s": 33.418,
+          "e": 34.03
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 34.23
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.003
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.8
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-05/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-05-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-05/ccf-20261201-05.mp4"
 }

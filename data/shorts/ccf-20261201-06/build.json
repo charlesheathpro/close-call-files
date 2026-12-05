@@ -1,7 +1,621 @@
 {
   "short_id": "ccf-20261201-06",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T09:05:14Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 261 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"c6dbb1c113081663e96757acafcff867\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T06:59:11Z",
+  "duration": 39.008,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "The space station flew two hundred sixty miles over this eye, just as it was hitting Florida.",
+      "start": 0.05,
+      "end": 5.788,
+      "words": [
+        {
+          "w": "The",
+          "s": 0.05,
+          "e": 0.274
+        },
+        {
+          "w": "space",
+          "s": 0.274,
+          "e": 0.646
+        },
+        {
+          "w": "station",
+          "s": 0.646,
+          "e": 1.168
+        },
+        {
+          "w": "flew",
+          "s": 1.168,
+          "e": 1.466
+        },
+        {
+          "w": "two",
+          "s": 1.466,
+          "e": 1.689
+        },
+        {
+          "w": "hundred",
+          "s": 1.689,
+          "e": 2.211
+        },
+        {
+          "w": "sixty",
+          "s": 2.211,
+          "e": 2.583
+        },
+        {
+          "w": "miles",
+          "s": 2.583,
+          "e": 2.956
+        },
+        {
+          "w": "over",
+          "s": 2.956,
+          "e": 3.254
+        },
+        {
+          "w": "this",
+          "s": 3.254,
+          "e": 3.552
+        },
+        {
+          "w": "eye,",
+          "s": 3.552,
+          "e": 3.85
+        },
+        {
+          "w": "just",
+          "s": 3.85,
+          "e": 4.148
+        },
+        {
+          "w": "as",
+          "s": 4.148,
+          "e": 4.297
+        },
+        {
+          "w": "it",
+          "s": 4.297,
+          "e": 4.446
+        },
+        {
+          "w": "was",
+          "s": 4.446,
+          "e": 4.67
+        },
+        {
+          "w": "hitting",
+          "s": 4.67,
+          "e": 5.192
+        },
+        {
+          "w": "Florida.",
+          "s": 5.192,
+          "e": 5.788
+        }
+      ]
+    },
+    {
+      "text": "This was Hurricane Ian, on the afternoon of September twenty eighth, twenty twenty two.",
+      "start": 6.008,
+      "end": 11.455,
+      "words": [
+        {
+          "w": "This",
+          "s": 6.008,
+          "e": 6.302
+        },
+        {
+          "w": "was",
+          "s": 6.302,
+          "e": 6.523
+        },
+        {
+          "w": "Hurricane",
+          "s": 6.523,
+          "e": 7.186
+        },
+        {
+          "w": "Ian,",
+          "s": 7.186,
+          "e": 7.48
+        },
+        {
+          "w": "on",
+          "s": 7.48,
+          "e": 7.627
+        },
+        {
+          "w": "the",
+          "s": 7.627,
+          "e": 7.848
+        },
+        {
+          "w": "afternoon",
+          "s": 7.848,
+          "e": 8.511
+        },
+        {
+          "w": "of",
+          "s": 8.511,
+          "e": 8.658
+        },
+        {
+          "w": "September",
+          "s": 8.658,
+          "e": 9.32
+        },
+        {
+          "w": "twenty",
+          "s": 9.32,
+          "e": 9.762
+        },
+        {
+          "w": "eighth,",
+          "s": 9.762,
+          "e": 10.278
+        },
+        {
+          "w": "twenty",
+          "s": 10.278,
+          "e": 10.719
+        },
+        {
+          "w": "twenty",
+          "s": 10.719,
+          "e": 11.161
+        },
+        {
+          "w": "two.",
+          "s": 11.161,
+          "e": 11.455
+        }
+      ]
+    },
+    {
+      "text": "NASA put its winds at one hundred fifty five miles an hour.",
+      "start": 11.675,
+      "end": 15.392,
+      "words": [
+        {
+          "w": "NASA",
+          "s": 11.675,
+          "e": 11.985
+        },
+        {
+          "w": "put",
+          "s": 11.985,
+          "e": 12.217
+        },
+        {
+          "w": "its",
+          "s": 12.217,
+          "e": 12.45
+        },
+        {
+          "w": "winds",
+          "s": 12.45,
+          "e": 12.837
+        },
+        {
+          "w": "at",
+          "s": 12.837,
+          "e": 12.992
+        },
+        {
+          "w": "one",
+          "s": 12.992,
+          "e": 13.224
+        },
+        {
+          "w": "hundred",
+          "s": 13.224,
+          "e": 13.766
+        },
+        {
+          "w": "fifty",
+          "s": 13.766,
+          "e": 14.153
+        },
+        {
+          "w": "five",
+          "s": 14.153,
+          "e": 14.463
+        },
+        {
+          "w": "miles",
+          "s": 14.463,
+          "e": 14.85
+        },
+        {
+          "w": "an",
+          "s": 14.85,
+          "e": 15.005
+        },
+        {
+          "w": "hour.",
+          "s": 15.005,
+          "e": 15.392
+        }
+      ]
+    },
+    {
+      "text": "The dark hole is the eye, where sinking air goes calm. The ring of storms around it, the eyewall, holds the strongest winds.",
+      "start": 15.612,
+      "end": 23.985,
+      "words": [
+        {
+          "w": "The",
+          "s": 15.612,
+          "e": 15.858
+        },
+        {
+          "w": "dark",
+          "s": 15.858,
+          "e": 16.187
+        },
+        {
+          "w": "hole",
+          "s": 16.187,
+          "e": 16.515
+        },
+        {
+          "w": "is",
+          "s": 16.515,
+          "e": 16.679
+        },
+        {
+          "w": "the",
+          "s": 16.679,
+          "e": 16.926
+        },
+        {
+          "w": "eye,",
+          "s": 16.926,
+          "e": 17.254
+        },
+        {
+          "w": "where",
+          "s": 17.254,
+          "e": 17.664
+        },
+        {
+          "w": "sinking",
+          "s": 17.664,
+          "e": 18.239
+        },
+        {
+          "w": "air",
+          "s": 18.239,
+          "e": 18.485
+        },
+        {
+          "w": "goes",
+          "s": 18.485,
+          "e": 18.814
+        },
+        {
+          "w": "calm.",
+          "s": 18.814,
+          "e": 19.224
+        },
+        {
+          "w": "The",
+          "s": 19.224,
+          "e": 19.47
+        },
+        {
+          "w": "ring",
+          "s": 19.47,
+          "e": 19.799
+        },
+        {
+          "w": "of",
+          "s": 19.799,
+          "e": 19.963
+        },
+        {
+          "w": "storms",
+          "s": 19.963,
+          "e": 20.455
+        },
+        {
+          "w": "around",
+          "s": 20.455,
+          "e": 20.948
+        },
+        {
+          "w": "it,",
+          "s": 20.948,
+          "e": 21.194
+        },
+        {
+          "w": "the",
+          "s": 21.194,
+          "e": 21.44
+        },
+        {
+          "w": "eyewall,",
+          "s": 21.44,
+          "e": 22.097
+        },
+        {
+          "w": "holds",
+          "s": 22.097,
+          "e": 22.507
+        },
+        {
+          "w": "the",
+          "s": 22.507,
+          "e": 22.754
+        },
+        {
+          "w": "strongest",
+          "s": 22.754,
+          "e": 23.492
+        },
+        {
+          "w": "winds.",
+          "s": 23.492,
+          "e": 23.985
+        }
+      ]
+    },
+    {
+      "text": "Cameras on the outside of the station followed it as the orbit carried them past.",
+      "start": 24.205,
+      "end": 28.989,
+      "words": [
+        {
+          "w": "Cameras",
+          "s": 24.205,
+          "e": 24.705
+        },
+        {
+          "w": "on",
+          "s": 24.705,
+          "e": 24.848
+        },
+        {
+          "w": "the",
+          "s": 24.848,
+          "e": 25.062
+        },
+        {
+          "w": "outside",
+          "s": 25.062,
+          "e": 25.562
+        },
+        {
+          "w": "of",
+          "s": 25.562,
+          "e": 25.704
+        },
+        {
+          "w": "the",
+          "s": 25.704,
+          "e": 25.918
+        },
+        {
+          "w": "station",
+          "s": 25.918,
+          "e": 26.418
+        },
+        {
+          "w": "followed",
+          "s": 26.418,
+          "e": 26.989
+        },
+        {
+          "w": "it",
+          "s": 26.989,
+          "e": 27.132
+        },
+        {
+          "w": "as",
+          "s": 27.132,
+          "e": 27.275
+        },
+        {
+          "w": "the",
+          "s": 27.275,
+          "e": 27.489
+        },
+        {
+          "w": "orbit",
+          "s": 27.489,
+          "e": 27.846
+        },
+        {
+          "w": "carried",
+          "s": 27.846,
+          "e": 28.346
+        },
+        {
+          "w": "them",
+          "s": 28.346,
+          "e": 28.632
+        },
+        {
+          "w": "past.",
+          "s": 28.632,
+          "e": 28.989
+        }
+      ]
+    },
+    {
+      "text": "Below them, the storm was pushing northeast across the Florida peninsula.",
+      "start": 29.209,
+      "end": 33.707,
+      "words": [
+        {
+          "w": "Below",
+          "s": 29.209,
+          "e": 29.566
+        },
+        {
+          "w": "them,",
+          "s": 29.566,
+          "e": 29.923
+        },
+        {
+          "w": "the",
+          "s": 29.923,
+          "e": 30.137
+        },
+        {
+          "w": "storm",
+          "s": 30.137,
+          "e": 30.494
+        },
+        {
+          "w": "was",
+          "s": 30.494,
+          "e": 30.708
+        },
+        {
+          "w": "pushing",
+          "s": 30.708,
+          "e": 31.208
+        },
+        {
+          "w": "northeast",
+          "s": 31.208,
+          "e": 31.85
+        },
+        {
+          "w": "across",
+          "s": 31.85,
+          "e": 32.279
+        },
+        {
+          "w": "the",
+          "s": 32.279,
+          "e": 32.493
+        },
+        {
+          "w": "Florida",
+          "s": 32.493,
+          "e": 32.993
+        },
+        {
+          "w": "peninsula.",
+          "s": 32.993,
+          "e": 33.707
+        }
+      ]
+    },
+    {
+      "text": "That afternoon, Hurricane Ian made landfall in Florida near Fort Myers.",
+      "start": 33.927,
+      "end": 38.808,
+      "words": [
+        {
+          "w": "That",
+          "s": 33.927,
+          "e": 34.247
+        },
+        {
+          "w": "afternoon,",
+          "s": 34.247,
+          "e": 35.047
+        },
+        {
+          "w": "Hurricane",
+          "s": 35.047,
+          "e": 35.767
+        },
+        {
+          "w": "Ian",
+          "s": 35.767,
+          "e": 36.007
+        },
+        {
+          "w": "made",
+          "s": 36.007,
+          "e": 36.327
+        },
+        {
+          "w": "landfall",
+          "s": 36.327,
+          "e": 36.967
+        },
+        {
+          "w": "in",
+          "s": 36.967,
+          "e": 37.127
+        },
+        {
+          "w": "Florida",
+          "s": 37.127,
+          "e": 37.688
+        },
+        {
+          "w": "near",
+          "s": 37.688,
+          "e": 38.008
+        },
+        {
+          "w": "Fort",
+          "s": 38.008,
+          "e": 38.328
+        },
+        {
+          "w": "Myers.",
+          "s": 38.328,
+          "e": 38.808
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 39.03
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.025
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261201-06/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261201-06-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261201-06/ccf-20261201-06.mp4"
 }
