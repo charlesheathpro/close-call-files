@@ -1,7 +1,571 @@
 {
   "short_id": "ccf-20261123-19",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-23T17:05:23Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 210 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"3a317b30722fa420f5bf4f5086f21e47\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T23:45:31Z",
+  "duration": 30.299,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "Seventeen miles off Point Loma, a boat was on fire with people still aboard.",
+      "start": 0.05,
+      "end": 5.188,
+      "words": [
+        {
+          "w": "Seventeen",
+          "s": 0.05,
+          "e": 0.773
+        },
+        {
+          "w": "miles",
+          "s": 0.773,
+          "e": 1.174
+        },
+        {
+          "w": "off",
+          "s": 1.174,
+          "e": 1.415
+        },
+        {
+          "w": "Point",
+          "s": 1.415,
+          "e": 1.816
+        },
+        {
+          "w": "Loma,",
+          "s": 1.816,
+          "e": 2.218
+        },
+        {
+          "w": "a",
+          "s": 2.218,
+          "e": 2.378
+        },
+        {
+          "w": "boat",
+          "s": 2.378,
+          "e": 2.699
+        },
+        {
+          "w": "was",
+          "s": 2.699,
+          "e": 2.94
+        },
+        {
+          "w": "on",
+          "s": 2.94,
+          "e": 3.101
+        },
+        {
+          "w": "fire",
+          "s": 3.101,
+          "e": 3.422
+        },
+        {
+          "w": "with",
+          "s": 3.422,
+          "e": 3.743
+        },
+        {
+          "w": "people",
+          "s": 3.743,
+          "e": 4.225
+        },
+        {
+          "w": "still",
+          "s": 4.225,
+          "e": 4.626
+        },
+        {
+          "w": "aboard.",
+          "s": 4.626,
+          "e": 5.188
+        }
+      ]
+    },
+    {
+      "text": "Other boaters in the area came in close to help.",
+      "start": 5.408,
+      "end": 8.207,
+      "words": [
+        {
+          "w": "Other",
+          "s": 5.408,
+          "e": 5.767
+        },
+        {
+          "w": "boaters",
+          "s": 5.767,
+          "e": 6.269
+        },
+        {
+          "w": "in",
+          "s": 6.269,
+          "e": 6.413
+        },
+        {
+          "w": "the",
+          "s": 6.413,
+          "e": 6.628
+        },
+        {
+          "w": "area",
+          "s": 6.628,
+          "e": 6.915
+        },
+        {
+          "w": "came",
+          "s": 6.915,
+          "e": 7.202
+        },
+        {
+          "w": "in",
+          "s": 7.202,
+          "e": 7.346
+        },
+        {
+          "w": "close",
+          "s": 7.346,
+          "e": 7.704
+        },
+        {
+          "w": "to",
+          "s": 7.704,
+          "e": 7.848
+        },
+        {
+          "w": "help.",
+          "s": 7.848,
+          "e": 8.207
+        }
+      ]
+    },
+    {
+      "text": "Smoke poured out of the cabin while a man stood on the back deck.",
+      "start": 8.427,
+      "end": 12.014,
+      "words": [
+        {
+          "w": "Smoke",
+          "s": 8.427,
+          "e": 8.765
+        },
+        {
+          "w": "poured",
+          "s": 8.765,
+          "e": 9.171
+        },
+        {
+          "w": "out",
+          "s": 9.171,
+          "e": 9.374
+        },
+        {
+          "w": "of",
+          "s": 9.374,
+          "e": 9.51
+        },
+        {
+          "w": "the",
+          "s": 9.51,
+          "e": 9.713
+        },
+        {
+          "w": "cabin",
+          "s": 9.713,
+          "e": 10.051
+        },
+        {
+          "w": "while",
+          "s": 10.051,
+          "e": 10.389
+        },
+        {
+          "w": "a",
+          "s": 10.389,
+          "e": 10.525
+        },
+        {
+          "w": "man",
+          "s": 10.525,
+          "e": 10.728
+        },
+        {
+          "w": "stood",
+          "s": 10.728,
+          "e": 11.066
+        },
+        {
+          "w": "on",
+          "s": 11.066,
+          "e": 11.201
+        },
+        {
+          "w": "the",
+          "s": 11.201,
+          "e": 11.404
+        },
+        {
+          "w": "back",
+          "s": 11.404,
+          "e": 11.675
+        },
+        {
+          "w": "deck.",
+          "s": 11.675,
+          "e": 12.014
+        }
+      ]
+    },
+    {
+      "text": "A Navy ship nearby put its small boat in the water, the fastest way to get sailors alongside.",
+      "start": 12.234,
+      "end": 18.196,
+      "words": [
+        {
+          "w": "A",
+          "s": 12.234,
+          "e": 12.388
+        },
+        {
+          "w": "Navy",
+          "s": 12.388,
+          "e": 12.698
+        },
+        {
+          "w": "ship",
+          "s": 12.698,
+          "e": 13.008
+        },
+        {
+          "w": "nearby",
+          "s": 13.008,
+          "e": 13.472
+        },
+        {
+          "w": "put",
+          "s": 13.472,
+          "e": 13.705
+        },
+        {
+          "w": "its",
+          "s": 13.705,
+          "e": 13.937
+        },
+        {
+          "w": "small",
+          "s": 13.937,
+          "e": 14.324
+        },
+        {
+          "w": "boat",
+          "s": 14.324,
+          "e": 14.634
+        },
+        {
+          "w": "in",
+          "s": 14.634,
+          "e": 14.789
+        },
+        {
+          "w": "the",
+          "s": 14.789,
+          "e": 15.021
+        },
+        {
+          "w": "water,",
+          "s": 15.021,
+          "e": 15.486
+        },
+        {
+          "w": "the",
+          "s": 15.486,
+          "e": 15.718
+        },
+        {
+          "w": "fastest",
+          "s": 15.718,
+          "e": 16.26
+        },
+        {
+          "w": "way",
+          "s": 16.26,
+          "e": 16.492
+        },
+        {
+          "w": "to",
+          "s": 16.492,
+          "e": 16.647
+        },
+        {
+          "w": "get",
+          "s": 16.647,
+          "e": 16.88
+        },
+        {
+          "w": "sailors",
+          "s": 16.88,
+          "e": 17.422
+        },
+        {
+          "w": "alongside.",
+          "s": 17.422,
+          "e": 18.196
+        }
+      ]
+    },
+    {
+      "text": "Navy sailors and Coast Guard crews pulled up to the burning boat.",
+      "start": 18.416,
+      "end": 22.433,
+      "words": [
+        {
+          "w": "Navy",
+          "s": 18.416,
+          "e": 18.714
+        },
+        {
+          "w": "sailors",
+          "s": 18.714,
+          "e": 19.234
+        },
+        {
+          "w": "and",
+          "s": 19.234,
+          "e": 19.457
+        },
+        {
+          "w": "Coast",
+          "s": 19.457,
+          "e": 19.829
+        },
+        {
+          "w": "Guard",
+          "s": 19.829,
+          "e": 20.201
+        },
+        {
+          "w": "crews",
+          "s": 20.201,
+          "e": 20.573
+        },
+        {
+          "w": "pulled",
+          "s": 20.573,
+          "e": 21.019
+        },
+        {
+          "w": "up",
+          "s": 21.019,
+          "e": 21.168
+        },
+        {
+          "w": "to",
+          "s": 21.168,
+          "e": 21.317
+        },
+        {
+          "w": "the",
+          "s": 21.317,
+          "e": 21.54
+        },
+        {
+          "w": "burning",
+          "s": 21.54,
+          "e": 22.061
+        },
+        {
+          "w": "boat.",
+          "s": 22.061,
+          "e": 22.433
+        }
+      ]
+    },
+    {
+      "text": "Together they got the fire out and went to work on the two people aboard.",
+      "start": 22.653,
+      "end": 26.771,
+      "words": [
+        {
+          "w": "Together",
+          "s": 22.653,
+          "e": 23.211
+        },
+        {
+          "w": "they",
+          "s": 23.211,
+          "e": 23.49
+        },
+        {
+          "w": "got",
+          "s": 23.49,
+          "e": 23.7
+        },
+        {
+          "w": "the",
+          "s": 23.7,
+          "e": 23.909
+        },
+        {
+          "w": "fire",
+          "s": 23.909,
+          "e": 24.188
+        },
+        {
+          "w": "out",
+          "s": 24.188,
+          "e": 24.398
+        },
+        {
+          "w": "and",
+          "s": 24.398,
+          "e": 24.607
+        },
+        {
+          "w": "went",
+          "s": 24.607,
+          "e": 24.886
+        },
+        {
+          "w": "to",
+          "s": 24.886,
+          "e": 25.026
+        },
+        {
+          "w": "work",
+          "s": 25.026,
+          "e": 25.305
+        },
+        {
+          "w": "on",
+          "s": 25.305,
+          "e": 25.445
+        },
+        {
+          "w": "the",
+          "s": 25.445,
+          "e": 25.654
+        },
+        {
+          "w": "two",
+          "s": 25.654,
+          "e": 25.864
+        },
+        {
+          "w": "people",
+          "s": 25.864,
+          "e": 26.282
+        },
+        {
+          "w": "aboard.",
+          "s": 26.282,
+          "e": 26.771
+        }
+      ]
+    },
+    {
+      "text": "Both of them were brought back safely to San Diego.",
+      "start": 26.991,
+      "end": 30.099,
+      "words": [
+        {
+          "w": "Both",
+          "s": 26.991,
+          "e": 27.287
+        },
+        {
+          "w": "of",
+          "s": 27.287,
+          "e": 27.435
+        },
+        {
+          "w": "them",
+          "s": 27.435,
+          "e": 27.731
+        },
+        {
+          "w": "were",
+          "s": 27.731,
+          "e": 28.027
+        },
+        {
+          "w": "brought",
+          "s": 28.027,
+          "e": 28.545
+        },
+        {
+          "w": "back",
+          "s": 28.545,
+          "e": 28.841
+        },
+        {
+          "w": "safely",
+          "s": 28.841,
+          "e": 29.285
+        },
+        {
+          "w": "to",
+          "s": 29.285,
+          "e": 29.433
+        },
+        {
+          "w": "San",
+          "s": 29.433,
+          "e": 29.655
+        },
+        {
+          "w": "Diego.",
+          "s": 29.655,
+          "e": 30.099
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 30.3
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.001
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261123-19/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261123-19-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261123-19/ccf-20261123-19.mp4"
 }

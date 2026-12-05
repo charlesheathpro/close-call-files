@@ -1,7 +1,740 @@
 {
   "short_id": "ccf-20261123-20",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-23T17:05:24Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 296 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"ad75b70d480bbb9466a3368c9b09a08d\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T23:43:53Z",
+  "duration": 42.283,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "These two walked out to a rock island at low tide, and then the ocean cut them off.",
+      "start": 0.05,
+      "end": 5.296,
+      "words": [
+        {
+          "w": "These",
+          "s": 0.05,
+          "e": 0.441
+        },
+        {
+          "w": "two",
+          "s": 0.441,
+          "e": 0.676
+        },
+        {
+          "w": "walked",
+          "s": 0.676,
+          "e": 1.146
+        },
+        {
+          "w": "out",
+          "s": 1.146,
+          "e": 1.381
+        },
+        {
+          "w": "to",
+          "s": 1.381,
+          "e": 1.538
+        },
+        {
+          "w": "a",
+          "s": 1.538,
+          "e": 1.694
+        },
+        {
+          "w": "rock",
+          "s": 1.694,
+          "e": 2.007
+        },
+        {
+          "w": "island",
+          "s": 2.007,
+          "e": 2.477
+        },
+        {
+          "w": "at",
+          "s": 2.477,
+          "e": 2.634
+        },
+        {
+          "w": "low",
+          "s": 2.634,
+          "e": 2.869
+        },
+        {
+          "w": "tide,",
+          "s": 2.869,
+          "e": 3.26
+        },
+        {
+          "w": "and",
+          "s": 3.26,
+          "e": 3.495
+        },
+        {
+          "w": "then",
+          "s": 3.495,
+          "e": 3.808
+        },
+        {
+          "w": "the",
+          "s": 3.808,
+          "e": 4.043
+        },
+        {
+          "w": "ocean",
+          "s": 4.043,
+          "e": 4.435
+        },
+        {
+          "w": "cut",
+          "s": 4.435,
+          "e": 4.669
+        },
+        {
+          "w": "them",
+          "s": 4.669,
+          "e": 4.983
+        },
+        {
+          "w": "off.",
+          "s": 4.983,
+          "e": 5.296
+        }
+      ]
+    },
+    {
+      "text": "They were believed to have been stuck out there all night, off Trinidad, California.",
+      "start": 5.516,
+      "end": 9.97,
+      "words": [
+        {
+          "w": "They",
+          "s": 5.516,
+          "e": 5.767
+        },
+        {
+          "w": "were",
+          "s": 5.767,
+          "e": 6.018
+        },
+        {
+          "w": "believed",
+          "s": 6.018,
+          "e": 6.52
+        },
+        {
+          "w": "to",
+          "s": 6.52,
+          "e": 6.645
+        },
+        {
+          "w": "have",
+          "s": 6.645,
+          "e": 6.896
+        },
+        {
+          "w": "been",
+          "s": 6.896,
+          "e": 7.147
+        },
+        {
+          "w": "stuck",
+          "s": 7.147,
+          "e": 7.461
+        },
+        {
+          "w": "out",
+          "s": 7.461,
+          "e": 7.649
+        },
+        {
+          "w": "there",
+          "s": 7.649,
+          "e": 7.963
+        },
+        {
+          "w": "all",
+          "s": 7.963,
+          "e": 8.151
+        },
+        {
+          "w": "night,",
+          "s": 8.151,
+          "e": 8.527
+        },
+        {
+          "w": "off",
+          "s": 8.527,
+          "e": 8.716
+        },
+        {
+          "w": "Trinidad,",
+          "s": 8.716,
+          "e": 9.28
+        },
+        {
+          "w": "California.",
+          "s": 9.28,
+          "e": 9.97
+        }
+      ]
+    },
+    {
+      "text": "A good Samaritan spotted them and called the Coast Guard in Humboldt Bay.",
+      "start": 10.191,
+      "end": 14.812,
+      "words": [
+        {
+          "w": "A",
+          "s": 10.191,
+          "e": 10.34
+        },
+        {
+          "w": "good",
+          "s": 10.34,
+          "e": 10.638
+        },
+        {
+          "w": "Samaritan",
+          "s": 10.638,
+          "e": 11.309
+        },
+        {
+          "w": "spotted",
+          "s": 11.309,
+          "e": 11.83
+        },
+        {
+          "w": "them",
+          "s": 11.83,
+          "e": 12.128
+        },
+        {
+          "w": "and",
+          "s": 12.128,
+          "e": 12.352
+        },
+        {
+          "w": "called",
+          "s": 12.352,
+          "e": 12.799
+        },
+        {
+          "w": "the",
+          "s": 12.799,
+          "e": 13.023
+        },
+        {
+          "w": "Coast",
+          "s": 13.023,
+          "e": 13.396
+        },
+        {
+          "w": "Guard",
+          "s": 13.396,
+          "e": 13.768
+        },
+        {
+          "w": "in",
+          "s": 13.768,
+          "e": 13.917
+        },
+        {
+          "w": "Humboldt",
+          "s": 13.917,
+          "e": 14.514
+        },
+        {
+          "w": "Bay.",
+          "s": 14.514,
+          "e": 14.812
+        }
+      ]
+    },
+    {
+      "text": "A helicopter crew lowered a rescue swimmer right onto the island.",
+      "start": 15.032,
+      "end": 19.269,
+      "words": [
+        {
+          "w": "A",
+          "s": 15.032,
+          "e": 15.18
+        },
+        {
+          "w": "helicopter",
+          "s": 15.18,
+          "e": 15.924
+        },
+        {
+          "w": "crew",
+          "s": 15.924,
+          "e": 16.221
+        },
+        {
+          "w": "lowered",
+          "s": 16.221,
+          "e": 16.741
+        },
+        {
+          "w": "a",
+          "s": 16.741,
+          "e": 16.89
+        },
+        {
+          "w": "rescue",
+          "s": 16.89,
+          "e": 17.336
+        },
+        {
+          "w": "swimmer",
+          "s": 17.336,
+          "e": 17.856
+        },
+        {
+          "w": "right",
+          "s": 17.856,
+          "e": 18.228
+        },
+        {
+          "w": "onto",
+          "s": 18.228,
+          "e": 18.525
+        },
+        {
+          "w": "the",
+          "s": 18.525,
+          "e": 18.748
+        },
+        {
+          "w": "island.",
+          "s": 18.748,
+          "e": 19.269
+        }
+      ]
+    },
+    {
+      "text": "The basket goes down empty, the swimmer loads one person, and the flight mechanic reels it up through the rotor wash.",
+      "start": 19.489,
+      "end": 26.854,
+      "words": [
+        {
+          "w": "The",
+          "s": 19.489,
+          "e": 19.717
+        },
+        {
+          "w": "basket",
+          "s": 19.717,
+          "e": 20.172
+        },
+        {
+          "w": "goes",
+          "s": 20.172,
+          "e": 20.476
+        },
+        {
+          "w": "down",
+          "s": 20.476,
+          "e": 20.78
+        },
+        {
+          "w": "empty,",
+          "s": 20.78,
+          "e": 21.235
+        },
+        {
+          "w": "the",
+          "s": 21.235,
+          "e": 21.463
+        },
+        {
+          "w": "swimmer",
+          "s": 21.463,
+          "e": 21.995
+        },
+        {
+          "w": "loads",
+          "s": 21.995,
+          "e": 22.374
+        },
+        {
+          "w": "one",
+          "s": 22.374,
+          "e": 22.602
+        },
+        {
+          "w": "person,",
+          "s": 22.602,
+          "e": 23.134
+        },
+        {
+          "w": "and",
+          "s": 23.134,
+          "e": 23.361
+        },
+        {
+          "w": "the",
+          "s": 23.361,
+          "e": 23.589
+        },
+        {
+          "w": "flight",
+          "s": 23.589,
+          "e": 24.045
+        },
+        {
+          "w": "mechanic",
+          "s": 24.045,
+          "e": 24.652
+        },
+        {
+          "w": "reels",
+          "s": 24.652,
+          "e": 25.032
+        },
+        {
+          "w": "it",
+          "s": 25.032,
+          "e": 25.184
+        },
+        {
+          "w": "up",
+          "s": 25.184,
+          "e": 25.336
+        },
+        {
+          "w": "through",
+          "s": 25.336,
+          "e": 25.867
+        },
+        {
+          "w": "the",
+          "s": 25.867,
+          "e": 26.095
+        },
+        {
+          "w": "rotor",
+          "s": 26.095,
+          "e": 26.475
+        },
+        {
+          "w": "wash.",
+          "s": 26.475,
+          "e": 26.854
+        }
+      ]
+    },
+    {
+      "text": "The first man came up over the rocks.",
+      "start": 27.074,
+      "end": 29.164,
+      "words": [
+        {
+          "w": "The",
+          "s": 27.074,
+          "e": 27.283
+        },
+        {
+          "w": "first",
+          "s": 27.283,
+          "e": 27.632
+        },
+        {
+          "w": "man",
+          "s": 27.632,
+          "e": 27.841
+        },
+        {
+          "w": "came",
+          "s": 27.841,
+          "e": 28.119
+        },
+        {
+          "w": "up",
+          "s": 28.119,
+          "e": 28.258
+        },
+        {
+          "w": "over",
+          "s": 28.258,
+          "e": 28.537
+        },
+        {
+          "w": "the",
+          "s": 28.537,
+          "e": 28.746
+        },
+        {
+          "w": "rocks.",
+          "s": 28.746,
+          "e": 29.164
+        }
+      ]
+    },
+    {
+      "text": "Then the basket went back down for the second.",
+      "start": 29.384,
+      "end": 31.734,
+      "words": [
+        {
+          "w": "Then",
+          "s": 29.384,
+          "e": 29.631
+        },
+        {
+          "w": "the",
+          "s": 29.631,
+          "e": 29.817
+        },
+        {
+          "w": "basket",
+          "s": 29.817,
+          "e": 30.188
+        },
+        {
+          "w": "went",
+          "s": 30.188,
+          "e": 30.435
+        },
+        {
+          "w": "back",
+          "s": 30.435,
+          "e": 30.683
+        },
+        {
+          "w": "down",
+          "s": 30.683,
+          "e": 30.93
+        },
+        {
+          "w": "for",
+          "s": 30.93,
+          "e": 31.116
+        },
+        {
+          "w": "the",
+          "s": 31.116,
+          "e": 31.301
+        },
+        {
+          "w": "second.",
+          "s": 31.301,
+          "e": 31.734
+        }
+      ]
+    },
+    {
+      "text": "He came up the same way, with waves breaking white on the rocks below.",
+      "start": 31.954,
+      "end": 36.275,
+      "words": [
+        {
+          "w": "He",
+          "s": 31.954,
+          "e": 32.106
+        },
+        {
+          "w": "came",
+          "s": 32.106,
+          "e": 32.409
+        },
+        {
+          "w": "up",
+          "s": 32.409,
+          "e": 32.561
+        },
+        {
+          "w": "the",
+          "s": 32.561,
+          "e": 32.788
+        },
+        {
+          "w": "same",
+          "s": 32.788,
+          "e": 33.092
+        },
+        {
+          "w": "way,",
+          "s": 33.092,
+          "e": 33.395
+        },
+        {
+          "w": "with",
+          "s": 33.395,
+          "e": 33.698
+        },
+        {
+          "w": "waves",
+          "s": 33.698,
+          "e": 34.077
+        },
+        {
+          "w": "breaking",
+          "s": 34.077,
+          "e": 34.683
+        },
+        {
+          "w": "white",
+          "s": 34.683,
+          "e": 35.062
+        },
+        {
+          "w": "on",
+          "s": 35.062,
+          "e": 35.214
+        },
+        {
+          "w": "the",
+          "s": 35.214,
+          "e": 35.442
+        },
+        {
+          "w": "rocks",
+          "s": 35.442,
+          "e": 35.821
+        },
+        {
+          "w": "below.",
+          "s": 35.821,
+          "e": 36.275
+        }
+      ]
+    },
+    {
+      "text": "The Humboldt Bay crew hoisted both men off the island, then brought their swimmer up last.",
+      "start": 36.495,
+      "end": 42.083,
+      "words": [
+        {
+          "w": "The",
+          "s": 36.495,
+          "e": 36.719
+        },
+        {
+          "w": "Humboldt",
+          "s": 36.719,
+          "e": 37.315
+        },
+        {
+          "w": "Bay",
+          "s": 37.315,
+          "e": 37.538
+        },
+        {
+          "w": "crew",
+          "s": 37.538,
+          "e": 37.836
+        },
+        {
+          "w": "hoisted",
+          "s": 37.836,
+          "e": 38.358
+        },
+        {
+          "w": "both",
+          "s": 38.358,
+          "e": 38.656
+        },
+        {
+          "w": "men",
+          "s": 38.656,
+          "e": 38.879
+        },
+        {
+          "w": "off",
+          "s": 38.879,
+          "e": 39.103
+        },
+        {
+          "w": "the",
+          "s": 39.103,
+          "e": 39.326
+        },
+        {
+          "w": "island,",
+          "s": 39.326,
+          "e": 39.848
+        },
+        {
+          "w": "then",
+          "s": 39.848,
+          "e": 40.146
+        },
+        {
+          "w": "brought",
+          "s": 40.146,
+          "e": 40.667
+        },
+        {
+          "w": "their",
+          "s": 40.667,
+          "e": 41.04
+        },
+        {
+          "w": "swimmer",
+          "s": 41.04,
+          "e": 41.561
+        },
+        {
+          "w": "up",
+          "s": 41.561,
+          "e": 41.71
+        },
+        {
+          "w": "last.",
+          "s": 41.71,
+          "e": 42.083
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 42.3
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.017
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261123-20/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261123-20-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261123-20/ccf-20261123-20.mp4"
 }

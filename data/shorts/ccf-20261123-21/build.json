@@ -1,7 +1,740 @@
 {
   "short_id": "ccf-20261123-21",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-23T21:07:13Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 302 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"a7170adf8012e34eccfc272cae631a29\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T23:41:39Z",
+  "duration": 45.399,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "The water was too deep for trucks, so the rescue came by airboat.",
+      "start": 0.05,
+      "end": 3.996,
+      "words": [
+        {
+          "w": "The",
+          "s": 0.05,
+          "e": 0.273
+        },
+        {
+          "w": "water",
+          "s": 0.273,
+          "e": 0.646
+        },
+        {
+          "w": "was",
+          "s": 0.646,
+          "e": 0.869
+        },
+        {
+          "w": "too",
+          "s": 0.869,
+          "e": 1.092
+        },
+        {
+          "w": "deep",
+          "s": 1.092,
+          "e": 1.39
+        },
+        {
+          "w": "for",
+          "s": 1.39,
+          "e": 1.613
+        },
+        {
+          "w": "trucks,",
+          "s": 1.613,
+          "e": 2.135
+        },
+        {
+          "w": "so",
+          "s": 2.135,
+          "e": 2.283
+        },
+        {
+          "w": "the",
+          "s": 2.283,
+          "e": 2.507
+        },
+        {
+          "w": "rescue",
+          "s": 2.507,
+          "e": 2.953
+        },
+        {
+          "w": "came",
+          "s": 2.953,
+          "e": 3.251
+        },
+        {
+          "w": "by",
+          "s": 3.251,
+          "e": 3.4
+        },
+        {
+          "w": "airboat.",
+          "s": 3.4,
+          "e": 3.996
+        }
+      ]
+    },
+    {
+      "text": "This is Cocoa, Florida, on November twentieth, after severe flooding swamped whole neighborhoods.",
+      "start": 4.216,
+      "end": 10.45,
+      "words": [
+        {
+          "w": "This",
+          "s": 4.216,
+          "e": 4.509
+        },
+        {
+          "w": "is",
+          "s": 4.509,
+          "e": 4.656
+        },
+        {
+          "w": "Cocoa,",
+          "s": 4.656,
+          "e": 5.096
+        },
+        {
+          "w": "Florida,",
+          "s": 5.096,
+          "e": 5.683
+        },
+        {
+          "w": "on",
+          "s": 5.683,
+          "e": 5.829
+        },
+        {
+          "w": "November",
+          "s": 5.829,
+          "e": 6.416
+        },
+        {
+          "w": "twentieth,",
+          "s": 6.416,
+          "e": 7.149
+        },
+        {
+          "w": "after",
+          "s": 7.149,
+          "e": 7.516
+        },
+        {
+          "w": "severe",
+          "s": 7.516,
+          "e": 7.956
+        },
+        {
+          "w": "flooding",
+          "s": 7.956,
+          "e": 8.543
+        },
+        {
+          "w": "swamped",
+          "s": 8.543,
+          "e": 9.056
+        },
+        {
+          "w": "whole",
+          "s": 9.056,
+          "e": 9.423
+        },
+        {
+          "w": "neighborhoods.",
+          "s": 9.423,
+          "e": 10.45
+        }
+      ]
+    },
+    {
+      "text": "Florida Army National Guard soldiers drove a high water truck in as far as it could go.",
+      "start": 10.67,
+      "end": 16.691,
+      "words": [
+        {
+          "w": "Florida",
+          "s": 10.67,
+          "e": 11.255
+        },
+        {
+          "w": "Army",
+          "s": 11.255,
+          "e": 11.59
+        },
+        {
+          "w": "National",
+          "s": 11.59,
+          "e": 12.259
+        },
+        {
+          "w": "Guard",
+          "s": 12.259,
+          "e": 12.677
+        },
+        {
+          "w": "soldiers",
+          "s": 12.677,
+          "e": 13.346
+        },
+        {
+          "w": "drove",
+          "s": 13.346,
+          "e": 13.764
+        },
+        {
+          "w": "a",
+          "s": 13.764,
+          "e": 13.931
+        },
+        {
+          "w": "high",
+          "s": 13.931,
+          "e": 14.266
+        },
+        {
+          "w": "water",
+          "s": 14.266,
+          "e": 14.684
+        },
+        {
+          "w": "truck",
+          "s": 14.684,
+          "e": 15.102
+        },
+        {
+          "w": "in",
+          "s": 15.102,
+          "e": 15.269
+        },
+        {
+          "w": "as",
+          "s": 15.269,
+          "e": 15.436
+        },
+        {
+          "w": "far",
+          "s": 15.436,
+          "e": 15.687
+        },
+        {
+          "w": "as",
+          "s": 15.687,
+          "e": 15.854
+        },
+        {
+          "w": "it",
+          "s": 15.854,
+          "e": 16.022
+        },
+        {
+          "w": "could",
+          "s": 16.022,
+          "e": 16.44
+        },
+        {
+          "w": "go.",
+          "s": 16.44,
+          "e": 16.691
+        }
+      ]
+    },
+    {
+      "text": "Past that, airboats went house to house.",
+      "start": 16.911,
+      "end": 19.265,
+      "words": [
+        {
+          "w": "Past",
+          "s": 16.911,
+          "e": 17.188
+        },
+        {
+          "w": "that,",
+          "s": 17.188,
+          "e": 17.534
+        },
+        {
+          "w": "airboats",
+          "s": 17.534,
+          "e": 18.088
+        },
+        {
+          "w": "went",
+          "s": 18.088,
+          "e": 18.365
+        },
+        {
+          "w": "house",
+          "s": 18.365,
+          "e": 18.711
+        },
+        {
+          "w": "to",
+          "s": 18.711,
+          "e": 18.85
+        },
+        {
+          "w": "house.",
+          "s": 18.85,
+          "e": 19.265
+        }
+      ]
+    },
+    {
+      "text": "An airboat has a flat bottom and a giant fan on top, so it can skim water only inches deep without a propeller to snag on cars or fences.",
+      "start": 19.485,
+      "end": 29.336,
+      "words": [
+        {
+          "w": "An",
+          "s": 19.485,
+          "e": 19.661
+        },
+        {
+          "w": "airboat",
+          "s": 19.661,
+          "e": 20.277
+        },
+        {
+          "w": "has",
+          "s": 20.277,
+          "e": 20.541
+        },
+        {
+          "w": "a",
+          "s": 20.541,
+          "e": 20.716
+        },
+        {
+          "w": "flat",
+          "s": 20.716,
+          "e": 21.068
+        },
+        {
+          "w": "bottom",
+          "s": 21.068,
+          "e": 21.596
+        },
+        {
+          "w": "and",
+          "s": 21.596,
+          "e": 21.86
+        },
+        {
+          "w": "a",
+          "s": 21.86,
+          "e": 22.036
+        },
+        {
+          "w": "giant",
+          "s": 22.036,
+          "e": 22.476
+        },
+        {
+          "w": "fan",
+          "s": 22.476,
+          "e": 22.739
+        },
+        {
+          "w": "on",
+          "s": 22.739,
+          "e": 22.915
+        },
+        {
+          "w": "top,",
+          "s": 22.915,
+          "e": 23.267
+        },
+        {
+          "w": "so",
+          "s": 23.267,
+          "e": 23.443
+        },
+        {
+          "w": "it",
+          "s": 23.443,
+          "e": 23.619
+        },
+        {
+          "w": "can",
+          "s": 23.619,
+          "e": 23.883
+        },
+        {
+          "w": "skim",
+          "s": 23.883,
+          "e": 24.235
+        },
+        {
+          "w": "water",
+          "s": 24.235,
+          "e": 24.674
+        },
+        {
+          "w": "only",
+          "s": 24.674,
+          "e": 25.026
+        },
+        {
+          "w": "inches",
+          "s": 25.026,
+          "e": 25.554
+        },
+        {
+          "w": "deep",
+          "s": 25.554,
+          "e": 25.906
+        },
+        {
+          "w": "without",
+          "s": 25.906,
+          "e": 26.522
+        },
+        {
+          "w": "a",
+          "s": 26.522,
+          "e": 26.698
+        },
+        {
+          "w": "propeller",
+          "s": 26.698,
+          "e": 27.489
+        },
+        {
+          "w": "to",
+          "s": 27.489,
+          "e": 27.665
+        },
+        {
+          "w": "snag",
+          "s": 27.665,
+          "e": 28.017
+        },
+        {
+          "w": "on",
+          "s": 28.017,
+          "e": 28.193
+        },
+        {
+          "w": "cars",
+          "s": 28.193,
+          "e": 28.545
+        },
+        {
+          "w": "or",
+          "s": 28.545,
+          "e": 28.721
+        },
+        {
+          "w": "fences.",
+          "s": 28.721,
+          "e": 29.336
+        }
+      ]
+    },
+    {
+      "text": "Crews helped residents off their porches and onto the boat.",
+      "start": 29.556,
+      "end": 33.101,
+      "words": [
+        {
+          "w": "Crews",
+          "s": 29.556,
+          "e": 29.911
+        },
+        {
+          "w": "helped",
+          "s": 29.911,
+          "e": 30.336
+        },
+        {
+          "w": "residents",
+          "s": 30.336,
+          "e": 30.974
+        },
+        {
+          "w": "off",
+          "s": 30.974,
+          "e": 31.187
+        },
+        {
+          "w": "their",
+          "s": 31.187,
+          "e": 31.541
+        },
+        {
+          "w": "porches",
+          "s": 31.541,
+          "e": 32.037
+        },
+        {
+          "w": "and",
+          "s": 32.037,
+          "e": 32.25
+        },
+        {
+          "w": "onto",
+          "s": 32.25,
+          "e": 32.533
+        },
+        {
+          "w": "the",
+          "s": 32.533,
+          "e": 32.746
+        },
+        {
+          "w": "boat.",
+          "s": 32.746,
+          "e": 33.101
+        }
+      ]
+    },
+    {
+      "text": "Then the airboat ran them out to the waiting truck.",
+      "start": 33.321,
+      "end": 35.782,
+      "words": [
+        {
+          "w": "Then",
+          "s": 33.321,
+          "e": 33.555
+        },
+        {
+          "w": "the",
+          "s": 33.555,
+          "e": 33.731
+        },
+        {
+          "w": "airboat",
+          "s": 33.731,
+          "e": 34.141
+        },
+        {
+          "w": "ran",
+          "s": 34.141,
+          "e": 34.317
+        },
+        {
+          "w": "them",
+          "s": 34.317,
+          "e": 34.551
+        },
+        {
+          "w": "out",
+          "s": 34.551,
+          "e": 34.727
+        },
+        {
+          "w": "to",
+          "s": 34.727,
+          "e": 34.844
+        },
+        {
+          "w": "the",
+          "s": 34.844,
+          "e": 35.02
+        },
+        {
+          "w": "waiting",
+          "s": 35.02,
+          "e": 35.43
+        },
+        {
+          "w": "truck.",
+          "s": 35.43,
+          "e": 35.782
+        }
+      ]
+    },
+    {
+      "text": "Soldiers pulled the door open and helped each person up into the cab.",
+      "start": 36.002,
+      "end": 40.266,
+      "words": [
+        {
+          "w": "Soldiers",
+          "s": 36.002,
+          "e": 36.6
+        },
+        {
+          "w": "pulled",
+          "s": 36.6,
+          "e": 37.049
+        },
+        {
+          "w": "the",
+          "s": 37.049,
+          "e": 37.274
+        },
+        {
+          "w": "door",
+          "s": 37.274,
+          "e": 37.573
+        },
+        {
+          "w": "open",
+          "s": 37.573,
+          "e": 37.872
+        },
+        {
+          "w": "and",
+          "s": 37.872,
+          "e": 38.096
+        },
+        {
+          "w": "helped",
+          "s": 38.096,
+          "e": 38.545
+        },
+        {
+          "w": "each",
+          "s": 38.545,
+          "e": 38.844
+        },
+        {
+          "w": "person",
+          "s": 38.844,
+          "e": 39.293
+        },
+        {
+          "w": "up",
+          "s": 39.293,
+          "e": 39.443
+        },
+        {
+          "w": "into",
+          "s": 39.443,
+          "e": 39.742
+        },
+        {
+          "w": "the",
+          "s": 39.742,
+          "e": 39.966
+        },
+        {
+          "w": "cab.",
+          "s": 39.966,
+          "e": 40.266
+        }
+      ]
+    },
+    {
+      "text": "The soldiers evacuated the residents out of the flooded streets of Cocoa.",
+      "start": 40.486,
+      "end": 45.199,
+      "words": [
+        {
+          "w": "The",
+          "s": 40.486,
+          "e": 40.714
+        },
+        {
+          "w": "soldiers",
+          "s": 40.714,
+          "e": 41.322
+        },
+        {
+          "w": "evacuated",
+          "s": 41.322,
+          "e": 42.006
+        },
+        {
+          "w": "the",
+          "s": 42.006,
+          "e": 42.234
+        },
+        {
+          "w": "residents",
+          "s": 42.234,
+          "e": 42.918
+        },
+        {
+          "w": "out",
+          "s": 42.918,
+          "e": 43.146
+        },
+        {
+          "w": "of",
+          "s": 43.146,
+          "e": 43.298
+        },
+        {
+          "w": "the",
+          "s": 43.298,
+          "e": 43.526
+        },
+        {
+          "w": "flooded",
+          "s": 43.526,
+          "e": 44.058
+        },
+        {
+          "w": "streets",
+          "s": 44.058,
+          "e": 44.591
+        },
+        {
+          "w": "of",
+          "s": 44.591,
+          "e": 44.743
+        },
+        {
+          "w": "Cocoa.",
+          "s": 44.743,
+          "e": 45.199
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 45.4
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.001
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261123-21/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261123-21-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261123-21/ccf-20261123-21.mp4"
 }

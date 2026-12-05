@@ -1,7 +1,635 @@
 {
   "short_id": "ccf-20261123-26",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T00:53:03Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 257 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"b478f965ec89a265e62f259f7b2ecd4f\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T23:31:50Z",
+  "duration": 39.585,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This was more stressful than combat.",
+      "start": 0.05,
+      "end": 2.035,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.306
+        },
+        {
+          "w": "was",
+          "s": 0.306,
+          "e": 0.498
+        },
+        {
+          "w": "more",
+          "s": 0.498,
+          "e": 0.754
+        },
+        {
+          "w": "stressful",
+          "s": 0.754,
+          "e": 1.331
+        },
+        {
+          "w": "than",
+          "s": 1.331,
+          "e": 1.587
+        },
+        {
+          "w": "combat.",
+          "s": 1.587,
+          "e": 2.035
+        }
+      ]
+    },
+    {
+      "text": "In Vietnam, the story goes, aviators were wired with stress sensors.",
+      "start": 2.255,
+      "end": 6.881,
+      "words": [
+        {
+          "w": "In",
+          "s": 2.255,
+          "e": 2.414
+        },
+        {
+          "w": "Vietnam,",
+          "s": 2.414,
+          "e": 3.053
+        },
+        {
+          "w": "the",
+          "s": 3.053,
+          "e": 3.292
+        },
+        {
+          "w": "story",
+          "s": 3.292,
+          "e": 3.691
+        },
+        {
+          "w": "goes,",
+          "s": 3.691,
+          "e": 4.089
+        },
+        {
+          "w": "aviators",
+          "s": 4.089,
+          "e": 4.728
+        },
+        {
+          "w": "were",
+          "s": 4.728,
+          "e": 5.047
+        },
+        {
+          "w": "wired",
+          "s": 5.047,
+          "e": 5.445
+        },
+        {
+          "w": "with",
+          "s": 5.445,
+          "e": 5.764
+        },
+        {
+          "w": "stress",
+          "s": 5.764,
+          "e": 6.243
+        },
+        {
+          "w": "sensors.",
+          "s": 6.243,
+          "e": 6.881
+        }
+      ]
+    },
+    {
+      "text": "The worst readings came from landing on a carrier at night.",
+      "start": 7.101,
+      "end": 10.274,
+      "words": [
+        {
+          "w": "The",
+          "s": 7.101,
+          "e": 7.292
+        },
+        {
+          "w": "worst",
+          "s": 7.292,
+          "e": 7.609
+        },
+        {
+          "w": "readings",
+          "s": 7.609,
+          "e": 8.116
+        },
+        {
+          "w": "came",
+          "s": 8.116,
+          "e": 8.37
+        },
+        {
+          "w": "from",
+          "s": 8.37,
+          "e": 8.624
+        },
+        {
+          "w": "landing",
+          "s": 8.624,
+          "e": 9.068
+        },
+        {
+          "w": "on",
+          "s": 9.068,
+          "e": 9.195
+        },
+        {
+          "w": "a",
+          "s": 9.195,
+          "e": 9.322
+        },
+        {
+          "w": "carrier",
+          "s": 9.322,
+          "e": 9.766
+        },
+        {
+          "w": "at",
+          "s": 9.766,
+          "e": 9.893
+        },
+        {
+          "w": "night.",
+          "s": 9.893,
+          "e": 10.274
+        }
+      ]
+    },
+    {
+      "text": "This is the F-35C, tested aboard USS Abraham Lincoln in 2018.",
+      "start": 10.494,
+      "end": 16.812,
+      "words": [
+        {
+          "w": "This",
+          "s": 10.494,
+          "e": 10.99
+        },
+        {
+          "w": "is",
+          "s": 10.99,
+          "e": 11.237
+        },
+        {
+          "w": "the",
+          "s": 11.237,
+          "e": 11.609
+        },
+        {
+          "w": "F-35C,",
+          "s": 11.609,
+          "e": 12.352
+        },
+        {
+          "w": "tested",
+          "s": 12.352,
+          "e": 13.096
+        },
+        {
+          "w": "aboard",
+          "s": 13.096,
+          "e": 13.839
+        },
+        {
+          "w": "USS",
+          "s": 13.839,
+          "e": 14.21
+        },
+        {
+          "w": "Abraham",
+          "s": 14.21,
+          "e": 15.078
+        },
+        {
+          "w": "Lincoln",
+          "s": 15.078,
+          "e": 15.945
+        },
+        {
+          "w": "in",
+          "s": 15.945,
+          "e": 16.192
+        },
+        {
+          "w": "2018.",
+          "s": 16.192,
+          "e": 16.812
+        }
+      ]
+    },
+    {
+      "text": "Its tailhook must snag a steel wire that stops it in two seconds.",
+      "start": 17.032,
+      "end": 21.203,
+      "words": [
+        {
+          "w": "Its",
+          "s": 17.032,
+          "e": 17.264
+        },
+        {
+          "w": "tailhook",
+          "s": 17.264,
+          "e": 17.882
+        },
+        {
+          "w": "must",
+          "s": 17.882,
+          "e": 18.191
+        },
+        {
+          "w": "snag",
+          "s": 18.191,
+          "e": 18.5
+        },
+        {
+          "w": "a",
+          "s": 18.5,
+          "e": 18.654
+        },
+        {
+          "w": "steel",
+          "s": 18.654,
+          "e": 19.04
+        },
+        {
+          "w": "wire",
+          "s": 19.04,
+          "e": 19.349
+        },
+        {
+          "w": "that",
+          "s": 19.349,
+          "e": 19.658
+        },
+        {
+          "w": "stops",
+          "s": 19.658,
+          "e": 20.044
+        },
+        {
+          "w": "it",
+          "s": 20.044,
+          "e": 20.199
+        },
+        {
+          "w": "in",
+          "s": 20.199,
+          "e": 20.353
+        },
+        {
+          "w": "two",
+          "s": 20.353,
+          "e": 20.585
+        },
+        {
+          "w": "seconds.",
+          "s": 20.585,
+          "e": 21.203
+        }
+      ]
+    },
+    {
+      "text": "The Lincoln was testing a new landing system called JPALS.",
+      "start": 21.423,
+      "end": 25.203,
+      "words": [
+        {
+          "w": "The",
+          "s": 21.423,
+          "e": 21.65
+        },
+        {
+          "w": "Lincoln",
+          "s": 21.65,
+          "e": 22.179
+        },
+        {
+          "w": "was",
+          "s": 22.179,
+          "e": 22.406
+        },
+        {
+          "w": "testing",
+          "s": 22.406,
+          "e": 22.935
+        },
+        {
+          "w": "a",
+          "s": 22.935,
+          "e": 23.086
+        },
+        {
+          "w": "new",
+          "s": 23.086,
+          "e": 23.313
+        },
+        {
+          "w": "landing",
+          "s": 23.313,
+          "e": 23.842
+        },
+        {
+          "w": "system",
+          "s": 23.842,
+          "e": 24.296
+        },
+        {
+          "w": "called",
+          "s": 24.296,
+          "e": 24.749
+        },
+        {
+          "w": "JPALS.",
+          "s": 24.749,
+          "e": 25.203
+        }
+      ]
+    },
+    {
+      "text": "Five sensors on the ship turn GPS data into the ship's position and send it to the jet.",
+      "start": 25.423,
+      "end": 31.279,
+      "words": [
+        {
+          "w": "Five",
+          "s": 25.423,
+          "e": 25.757
+        },
+        {
+          "w": "sensors",
+          "s": 25.757,
+          "e": 26.343
+        },
+        {
+          "w": "on",
+          "s": 26.343,
+          "e": 26.51
+        },
+        {
+          "w": "the",
+          "s": 26.51,
+          "e": 26.761
+        },
+        {
+          "w": "ship",
+          "s": 26.761,
+          "e": 27.096
+        },
+        {
+          "w": "turn",
+          "s": 27.096,
+          "e": 27.431
+        },
+        {
+          "w": "GPS",
+          "s": 27.431,
+          "e": 27.682
+        },
+        {
+          "w": "data",
+          "s": 27.682,
+          "e": 28.016
+        },
+        {
+          "w": "into",
+          "s": 28.016,
+          "e": 28.351
+        },
+        {
+          "w": "the",
+          "s": 28.351,
+          "e": 28.602
+        },
+        {
+          "w": "ship's",
+          "s": 28.602,
+          "e": 29.104
+        },
+        {
+          "w": "position",
+          "s": 29.104,
+          "e": 29.773
+        },
+        {
+          "w": "and",
+          "s": 29.773,
+          "e": 30.024
+        },
+        {
+          "w": "send",
+          "s": 30.024,
+          "e": 30.359
+        },
+        {
+          "w": "it",
+          "s": 30.359,
+          "e": 30.526
+        },
+        {
+          "w": "to",
+          "s": 30.526,
+          "e": 30.693
+        },
+        {
+          "w": "the",
+          "s": 30.693,
+          "e": 30.944
+        },
+        {
+          "w": "jet.",
+          "s": 30.944,
+          "e": 31.279
+        }
+      ]
+    },
+    {
+      "text": "At the time, the Lincoln was the only carrier with it installed.",
+      "start": 31.499,
+      "end": 35.118,
+      "words": [
+        {
+          "w": "At",
+          "s": 31.499,
+          "e": 31.636
+        },
+        {
+          "w": "the",
+          "s": 31.636,
+          "e": 31.84
+        },
+        {
+          "w": "time,",
+          "s": 31.84,
+          "e": 32.182
+        },
+        {
+          "w": "the",
+          "s": 32.182,
+          "e": 32.387
+        },
+        {
+          "w": "Lincoln",
+          "s": 32.387,
+          "e": 32.865
+        },
+        {
+          "w": "was",
+          "s": 32.865,
+          "e": 33.07
+        },
+        {
+          "w": "the",
+          "s": 33.07,
+          "e": 33.275
+        },
+        {
+          "w": "only",
+          "s": 33.275,
+          "e": 33.548
+        },
+        {
+          "w": "carrier",
+          "s": 33.548,
+          "e": 34.026
+        },
+        {
+          "w": "with",
+          "s": 34.026,
+          "e": 34.299
+        },
+        {
+          "w": "it",
+          "s": 34.299,
+          "e": 34.435
+        },
+        {
+          "w": "installed.",
+          "s": 34.435,
+          "e": 35.118
+        }
+      ]
+    },
+    {
+      "text": "The F-35C caught the wire and stopped on the Lincoln's deck.",
+      "start": 35.338,
+      "end": 39.385,
+      "words": [
+        {
+          "w": "The",
+          "s": 35.338,
+          "e": 35.581
+        },
+        {
+          "w": "F-35C",
+          "s": 35.581,
+          "e": 35.986
+        },
+        {
+          "w": "caught",
+          "s": 35.986,
+          "e": 36.472
+        },
+        {
+          "w": "the",
+          "s": 36.472,
+          "e": 36.714
+        },
+        {
+          "w": "wire",
+          "s": 36.714,
+          "e": 37.038
+        },
+        {
+          "w": "and",
+          "s": 37.038,
+          "e": 37.281
+        },
+        {
+          "w": "stopped",
+          "s": 37.281,
+          "e": 37.847
+        },
+        {
+          "w": "on",
+          "s": 37.847,
+          "e": 38.009
+        },
+        {
+          "w": "the",
+          "s": 38.009,
+          "e": 38.252
+        },
+        {
+          "w": "Lincoln's",
+          "s": 38.252,
+          "e": 38.981
+        },
+        {
+          "w": "deck.",
+          "s": 38.981,
+          "e": 39.385
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 39.6
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.015
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.6
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261123-26/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261123-26-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261123-26/ccf-20261123-26.mp4"
 }

@@ -1,7 +1,531 @@
 {
   "short_id": "ccf-20261123-22",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-23T21:07:13Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 201 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"ee557024e82058e69f915d16a05adc91\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T23:39:06Z",
+  "duration": 31.131,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This fighter jet stops in midair, then lands straight down on a ship at sea.",
+      "start": 0.05,
+      "end": 4.749,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.348
+        },
+        {
+          "w": "fighter",
+          "s": 0.348,
+          "e": 0.871
+        },
+        {
+          "w": "jet",
+          "s": 0.871,
+          "e": 1.094
+        },
+        {
+          "w": "stops",
+          "s": 1.094,
+          "e": 1.467
+        },
+        {
+          "w": "in",
+          "s": 1.467,
+          "e": 1.616
+        },
+        {
+          "w": "midair,",
+          "s": 1.616,
+          "e": 2.139
+        },
+        {
+          "w": "then",
+          "s": 2.139,
+          "e": 2.437
+        },
+        {
+          "w": "lands",
+          "s": 2.437,
+          "e": 2.81
+        },
+        {
+          "w": "straight",
+          "s": 2.81,
+          "e": 3.407
+        },
+        {
+          "w": "down",
+          "s": 3.407,
+          "e": 3.705
+        },
+        {
+          "w": "on",
+          "s": 3.705,
+          "e": 3.854
+        },
+        {
+          "w": "a",
+          "s": 3.854,
+          "e": 4.004
+        },
+        {
+          "w": "ship",
+          "s": 4.004,
+          "e": 4.302
+        },
+        {
+          "w": "at",
+          "s": 4.302,
+          "e": 4.451
+        },
+        {
+          "w": "sea.",
+          "s": 4.451,
+          "e": 4.749
+        }
+      ]
+    },
+    {
+      "text": "It is the F-35B, tested aboard USS Wasp off North Carolina in 2013.",
+      "start": 4.969,
+      "end": 11.883,
+      "words": [
+        {
+          "w": "It",
+          "s": 4.969,
+          "e": 5.221
+        },
+        {
+          "w": "is",
+          "s": 5.221,
+          "e": 5.472
+        },
+        {
+          "w": "the",
+          "s": 5.472,
+          "e": 5.849
+        },
+        {
+          "w": "F-35B,",
+          "s": 5.849,
+          "e": 6.604
+        },
+        {
+          "w": "tested",
+          "s": 6.604,
+          "e": 7.358
+        },
+        {
+          "w": "aboard",
+          "s": 7.358,
+          "e": 8.112
+        },
+        {
+          "w": "USS",
+          "s": 8.112,
+          "e": 8.489
+        },
+        {
+          "w": "Wasp",
+          "s": 8.489,
+          "e": 8.992
+        },
+        {
+          "w": "off",
+          "s": 8.992,
+          "e": 9.369
+        },
+        {
+          "w": "North",
+          "s": 9.369,
+          "e": 9.997
+        },
+        {
+          "w": "Carolina",
+          "s": 9.997,
+          "e": 11.003
+        },
+        {
+          "w": "in",
+          "s": 11.003,
+          "e": 11.254
+        },
+        {
+          "w": "2013.",
+          "s": 11.254,
+          "e": 11.883
+        }
+      ]
+    },
+    {
+      "text": "First, a short takeoff, launched off the deck by a crewman's signal.",
+      "start": 12.103,
+      "end": 16.281,
+      "words": [
+        {
+          "w": "First,",
+          "s": 12.103,
+          "e": 12.528
+        },
+        {
+          "w": "a",
+          "s": 12.528,
+          "e": 12.669
+        },
+        {
+          "w": "short",
+          "s": 12.669,
+          "e": 13.023
+        },
+        {
+          "w": "takeoff,",
+          "s": 13.023,
+          "e": 13.59
+        },
+        {
+          "w": "launched",
+          "s": 13.59,
+          "e": 14.156
+        },
+        {
+          "w": "off",
+          "s": 14.156,
+          "e": 14.369
+        },
+        {
+          "w": "the",
+          "s": 14.369,
+          "e": 14.581
+        },
+        {
+          "w": "deck",
+          "s": 14.581,
+          "e": 14.864
+        },
+        {
+          "w": "by",
+          "s": 14.864,
+          "e": 15.006
+        },
+        {
+          "w": "a",
+          "s": 15.006,
+          "e": 15.148
+        },
+        {
+          "w": "crewman's",
+          "s": 15.148,
+          "e": 15.785
+        },
+        {
+          "w": "signal.",
+          "s": 15.785,
+          "e": 16.281
+        }
+      ]
+    },
+    {
+      "text": "To hover, its nozzle swings down while a lift fan blows air at the deck.",
+      "start": 16.501,
+      "end": 20.804,
+      "words": [
+        {
+          "w": "To",
+          "s": 16.501,
+          "e": 16.647
+        },
+        {
+          "w": "hover,",
+          "s": 16.647,
+          "e": 17.084
+        },
+        {
+          "w": "its",
+          "s": 17.084,
+          "e": 17.303
+        },
+        {
+          "w": "nozzle",
+          "s": 17.303,
+          "e": 17.741
+        },
+        {
+          "w": "swings",
+          "s": 17.741,
+          "e": 18.178
+        },
+        {
+          "w": "down",
+          "s": 18.178,
+          "e": 18.47
+        },
+        {
+          "w": "while",
+          "s": 18.47,
+          "e": 18.835
+        },
+        {
+          "w": "a",
+          "s": 18.835,
+          "e": 18.981
+        },
+        {
+          "w": "lift",
+          "s": 18.981,
+          "e": 19.272
+        },
+        {
+          "w": "fan",
+          "s": 19.272,
+          "e": 19.491
+        },
+        {
+          "w": "blows",
+          "s": 19.491,
+          "e": 19.856
+        },
+        {
+          "w": "air",
+          "s": 19.856,
+          "e": 20.075
+        },
+        {
+          "w": "at",
+          "s": 20.075,
+          "e": 20.22
+        },
+        {
+          "w": "the",
+          "s": 20.22,
+          "e": 20.439
+        },
+        {
+          "w": "deck.",
+          "s": 20.439,
+          "e": 20.804
+        }
+      ]
+    },
+    {
+      "text": "The pilot holds it still beside the ship, then slides sideways over the landing spot.",
+      "start": 21.024,
+      "end": 26.222,
+      "words": [
+        {
+          "w": "The",
+          "s": 21.024,
+          "e": 21.244
+        },
+        {
+          "w": "pilot",
+          "s": 21.244,
+          "e": 21.61
+        },
+        {
+          "w": "holds",
+          "s": 21.61,
+          "e": 21.976
+        },
+        {
+          "w": "it",
+          "s": 21.976,
+          "e": 22.122
+        },
+        {
+          "w": "still",
+          "s": 22.122,
+          "e": 22.488
+        },
+        {
+          "w": "beside",
+          "s": 22.488,
+          "e": 22.927
+        },
+        {
+          "w": "the",
+          "s": 22.927,
+          "e": 23.147
+        },
+        {
+          "w": "ship,",
+          "s": 23.147,
+          "e": 23.513
+        },
+        {
+          "w": "then",
+          "s": 23.513,
+          "e": 23.806
+        },
+        {
+          "w": "slides",
+          "s": 23.806,
+          "e": 24.245
+        },
+        {
+          "w": "sideways",
+          "s": 24.245,
+          "e": 24.831
+        },
+        {
+          "w": "over",
+          "s": 24.831,
+          "e": 25.124
+        },
+        {
+          "w": "the",
+          "s": 25.124,
+          "e": 25.343
+        },
+        {
+          "w": "landing",
+          "s": 25.343,
+          "e": 25.856
+        },
+        {
+          "w": "spot.",
+          "s": 25.856,
+          "e": 26.222
+        }
+      ]
+    },
+    {
+      "text": "It was the second of three planned sea trials.",
+      "start": 26.442,
+      "end": 28.966,
+      "words": [
+        {
+          "w": "It",
+          "s": 26.442,
+          "e": 26.574
+        },
+        {
+          "w": "was",
+          "s": 26.574,
+          "e": 26.774
+        },
+        {
+          "w": "the",
+          "s": 26.774,
+          "e": 26.973
+        },
+        {
+          "w": "second",
+          "s": 26.973,
+          "e": 27.372
+        },
+        {
+          "w": "of",
+          "s": 27.372,
+          "e": 27.504
+        },
+        {
+          "w": "three",
+          "s": 27.504,
+          "e": 27.837
+        },
+        {
+          "w": "planned",
+          "s": 27.837,
+          "e": 28.302
+        },
+        {
+          "w": "sea",
+          "s": 28.302,
+          "e": 28.501
+        },
+        {
+          "w": "trials.",
+          "s": 28.501,
+          "e": 28.966
+        }
+      ]
+    },
+    {
+      "text": "The jet landed on the Wasp.",
+      "start": 29.186,
+      "end": 30.931,
+      "words": [
+        {
+          "w": "The",
+          "s": 29.186,
+          "e": 29.424
+        },
+        {
+          "w": "jet",
+          "s": 29.424,
+          "e": 29.662
+        },
+        {
+          "w": "landed",
+          "s": 29.662,
+          "e": 30.138
+        },
+        {
+          "w": "on",
+          "s": 30.138,
+          "e": 30.296
+        },
+        {
+          "w": "the",
+          "s": 30.296,
+          "e": 30.534
+        },
+        {
+          "w": "Wasp.",
+          "s": 30.534,
+          "e": 30.931
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 31.13
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.002
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261123-22/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261123-22-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261123-22/ccf-20261123-22.mp4"
 }

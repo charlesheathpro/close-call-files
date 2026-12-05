@@ -1,7 +1,668 @@
 {
   "short_id": "ccf-20261123-24",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-23T21:11:22Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 282 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"58e83e128ffd4396b4944fb62387f5ab\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T23:35:23Z",
+  "duration": 42.092,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "These soldiers trained for war. That day, they walked into a burning forest.",
+      "start": 0.05,
+      "end": 4.853,
+      "words": [
+        {
+          "w": "These",
+          "s": 0.05,
+          "e": 0.419
+        },
+        {
+          "w": "soldiers",
+          "s": 0.419,
+          "e": 1.011
+        },
+        {
+          "w": "trained",
+          "s": 1.011,
+          "e": 1.528
+        },
+        {
+          "w": "for",
+          "s": 1.528,
+          "e": 1.749
+        },
+        {
+          "w": "war.",
+          "s": 1.749,
+          "e": 2.045
+        },
+        {
+          "w": "That",
+          "s": 2.045,
+          "e": 2.34
+        },
+        {
+          "w": "day,",
+          "s": 2.34,
+          "e": 2.636
+        },
+        {
+          "w": "they",
+          "s": 2.636,
+          "e": 2.932
+        },
+        {
+          "w": "walked",
+          "s": 2.932,
+          "e": 3.375
+        },
+        {
+          "w": "into",
+          "s": 3.375,
+          "e": 3.67
+        },
+        {
+          "w": "a",
+          "s": 3.67,
+          "e": 3.818
+        },
+        {
+          "w": "burning",
+          "s": 3.818,
+          "e": 4.335
+        },
+        {
+          "w": "forest.",
+          "s": 4.335,
+          "e": 4.853
+        }
+      ]
+    },
+    {
+      "text": "It was August 2015, and wildfires were tearing through northeast Washington.",
+      "start": 5.073,
+      "end": 10.522,
+      "words": [
+        {
+          "w": "It",
+          "s": 5.073,
+          "e": 5.238
+        },
+        {
+          "w": "was",
+          "s": 5.238,
+          "e": 5.485
+        },
+        {
+          "w": "August",
+          "s": 5.485,
+          "e": 5.981
+        },
+        {
+          "w": "2015,",
+          "s": 5.981,
+          "e": 6.394
+        },
+        {
+          "w": "and",
+          "s": 6.394,
+          "e": 6.641
+        },
+        {
+          "w": "wildfires",
+          "s": 6.641,
+          "e": 7.384
+        },
+        {
+          "w": "were",
+          "s": 7.384,
+          "e": 7.715
+        },
+        {
+          "w": "tearing",
+          "s": 7.715,
+          "e": 8.292
+        },
+        {
+          "w": "through",
+          "s": 8.292,
+          "e": 8.87
+        },
+        {
+          "w": "northeast",
+          "s": 8.87,
+          "e": 9.613
+        },
+        {
+          "w": "Washington.",
+          "s": 9.613,
+          "e": 10.522
+        }
+      ]
+    },
+    {
+      "text": "Soldiers from Joint Base Lewis McChord joined fire crews from Oregon and North Dakota.",
+      "start": 10.742,
+      "end": 16.587,
+      "words": [
+        {
+          "w": "Soldiers",
+          "s": 10.742,
+          "e": 11.382
+        },
+        {
+          "w": "from",
+          "s": 11.382,
+          "e": 11.702
+        },
+        {
+          "w": "Joint",
+          "s": 11.702,
+          "e": 12.103
+        },
+        {
+          "w": "Base",
+          "s": 12.103,
+          "e": 12.423
+        },
+        {
+          "w": "Lewis",
+          "s": 12.423,
+          "e": 12.823
+        },
+        {
+          "w": "McChord",
+          "s": 12.823,
+          "e": 13.384
+        },
+        {
+          "w": "joined",
+          "s": 13.384,
+          "e": 13.864
+        },
+        {
+          "w": "fire",
+          "s": 13.864,
+          "e": 14.185
+        },
+        {
+          "w": "crews",
+          "s": 14.185,
+          "e": 14.585
+        },
+        {
+          "w": "from",
+          "s": 14.585,
+          "e": 14.905
+        },
+        {
+          "w": "Oregon",
+          "s": 14.905,
+          "e": 15.386
+        },
+        {
+          "w": "and",
+          "s": 15.386,
+          "e": 15.626
+        },
+        {
+          "w": "North",
+          "s": 15.626,
+          "e": 16.026
+        },
+        {
+          "w": "Dakota.",
+          "s": 16.026,
+          "e": 16.587
+        }
+      ]
+    },
+    {
+      "text": "First they ran hose lines down the trail and coupled the sections together.",
+      "start": 16.807,
+      "end": 21.264,
+      "words": [
+        {
+          "w": "First",
+          "s": 16.807,
+          "e": 17.161
+        },
+        {
+          "w": "they",
+          "s": 17.161,
+          "e": 17.444
+        },
+        {
+          "w": "ran",
+          "s": 17.444,
+          "e": 17.656
+        },
+        {
+          "w": "hose",
+          "s": 17.656,
+          "e": 17.939
+        },
+        {
+          "w": "lines",
+          "s": 17.939,
+          "e": 18.292
+        },
+        {
+          "w": "down",
+          "s": 18.292,
+          "e": 18.575
+        },
+        {
+          "w": "the",
+          "s": 18.575,
+          "e": 18.788
+        },
+        {
+          "w": "trail",
+          "s": 18.788,
+          "e": 19.141
+        },
+        {
+          "w": "and",
+          "s": 19.141,
+          "e": 19.354
+        },
+        {
+          "w": "coupled",
+          "s": 19.354,
+          "e": 19.849
+        },
+        {
+          "w": "the",
+          "s": 19.849,
+          "e": 20.061
+        },
+        {
+          "w": "sections",
+          "s": 20.061,
+          "e": 20.627
+        },
+        {
+          "w": "together.",
+          "s": 20.627,
+          "e": 21.264
+        }
+      ]
+    },
+    {
+      "text": "Then came the fire break: a strip of ground stripped of anything that can burn, so the flames run out of fuel when they reach it.",
+      "start": 21.484,
+      "end": 29.31,
+      "words": [
+        {
+          "w": "Then",
+          "s": 21.484,
+          "e": 21.782
+        },
+        {
+          "w": "came",
+          "s": 21.782,
+          "e": 22.08
+        },
+        {
+          "w": "the",
+          "s": 22.08,
+          "e": 22.304
+        },
+        {
+          "w": "fire",
+          "s": 22.304,
+          "e": 22.602
+        },
+        {
+          "w": "break:",
+          "s": 22.602,
+          "e": 23.049
+        },
+        {
+          "w": "a",
+          "s": 23.049,
+          "e": 23.198
+        },
+        {
+          "w": "strip",
+          "s": 23.198,
+          "e": 23.571
+        },
+        {
+          "w": "of",
+          "s": 23.571,
+          "e": 23.72
+        },
+        {
+          "w": "ground",
+          "s": 23.72,
+          "e": 24.167
+        },
+        {
+          "w": "stripped",
+          "s": 24.167,
+          "e": 24.763
+        },
+        {
+          "w": "of",
+          "s": 24.763,
+          "e": 24.912
+        },
+        {
+          "w": "anything",
+          "s": 24.912,
+          "e": 25.509
+        },
+        {
+          "w": "that",
+          "s": 25.509,
+          "e": 25.807
+        },
+        {
+          "w": "can",
+          "s": 25.807,
+          "e": 26.031
+        },
+        {
+          "w": "burn,",
+          "s": 26.031,
+          "e": 26.403
+        },
+        {
+          "w": "so",
+          "s": 26.403,
+          "e": 26.552
+        },
+        {
+          "w": "the",
+          "s": 26.552,
+          "e": 26.776
+        },
+        {
+          "w": "flames",
+          "s": 26.776,
+          "e": 27.223
+        },
+        {
+          "w": "run",
+          "s": 27.223,
+          "e": 27.447
+        },
+        {
+          "w": "out",
+          "s": 27.447,
+          "e": 27.67
+        },
+        {
+          "w": "of",
+          "s": 27.67,
+          "e": 27.819
+        },
+        {
+          "w": "fuel",
+          "s": 27.819,
+          "e": 28.118
+        },
+        {
+          "w": "when",
+          "s": 28.118,
+          "e": 28.416
+        },
+        {
+          "w": "they",
+          "s": 28.416,
+          "e": 28.714
+        },
+        {
+          "w": "reach",
+          "s": 28.714,
+          "e": 29.087
+        },
+        {
+          "w": "it.",
+          "s": 29.087,
+          "e": 29.31
+        }
+      ]
+    },
+    {
+      "text": "The crews cut away brush and dragged downed branches out of the fire's path.",
+      "start": 29.53,
+      "end": 33.997,
+      "words": [
+        {
+          "w": "The",
+          "s": 29.53,
+          "e": 29.743
+        },
+        {
+          "w": "crews",
+          "s": 29.743,
+          "e": 30.097
+        },
+        {
+          "w": "cut",
+          "s": 30.097,
+          "e": 30.31
+        },
+        {
+          "w": "away",
+          "s": 30.31,
+          "e": 30.594
+        },
+        {
+          "w": "brush",
+          "s": 30.594,
+          "e": 30.948
+        },
+        {
+          "w": "and",
+          "s": 30.948,
+          "e": 31.161
+        },
+        {
+          "w": "dragged",
+          "s": 31.161,
+          "e": 31.657
+        },
+        {
+          "w": "downed",
+          "s": 31.657,
+          "e": 32.082
+        },
+        {
+          "w": "branches",
+          "s": 32.082,
+          "e": 32.65
+        },
+        {
+          "w": "out",
+          "s": 32.65,
+          "e": 32.862
+        },
+        {
+          "w": "of",
+          "s": 32.862,
+          "e": 33.004
+        },
+        {
+          "w": "the",
+          "s": 33.004,
+          "e": 33.217
+        },
+        {
+          "w": "fire's",
+          "s": 33.217,
+          "e": 33.642
+        },
+        {
+          "w": "path.",
+          "s": 33.642,
+          "e": 33.997
+        }
+      ]
+    },
+    {
+      "text": "Nearby, fallen logs still burned.",
+      "start": 34.217,
+      "end": 36.373,
+      "words": [
+        {
+          "w": "Nearby,",
+          "s": 34.217,
+          "e": 34.737
+        },
+        {
+          "w": "fallen",
+          "s": 34.737,
+          "e": 35.184
+        },
+        {
+          "w": "logs",
+          "s": 35.184,
+          "e": 35.481
+        },
+        {
+          "w": "still",
+          "s": 35.481,
+          "e": 35.853
+        },
+        {
+          "w": "burned.",
+          "s": 35.853,
+          "e": 36.373
+        }
+      ]
+    },
+    {
+      "text": "The soldiers laid out fire hose and cleared a fire break alongside the fire crews.",
+      "start": 36.593,
+      "end": 41.892,
+      "words": [
+        {
+          "w": "The",
+          "s": 36.593,
+          "e": 36.824
+        },
+        {
+          "w": "soldiers",
+          "s": 36.824,
+          "e": 37.438
+        },
+        {
+          "w": "laid",
+          "s": 37.438,
+          "e": 37.745
+        },
+        {
+          "w": "out",
+          "s": 37.745,
+          "e": 37.976
+        },
+        {
+          "w": "fire",
+          "s": 37.976,
+          "e": 38.283
+        },
+        {
+          "w": "hose",
+          "s": 38.283,
+          "e": 38.59
+        },
+        {
+          "w": "and",
+          "s": 38.59,
+          "e": 38.821
+        },
+        {
+          "w": "cleared",
+          "s": 38.821,
+          "e": 39.358
+        },
+        {
+          "w": "a",
+          "s": 39.358,
+          "e": 39.512
+        },
+        {
+          "w": "fire",
+          "s": 39.512,
+          "e": 39.819
+        },
+        {
+          "w": "break",
+          "s": 39.819,
+          "e": 40.203
+        },
+        {
+          "w": "alongside",
+          "s": 40.203,
+          "e": 40.894
+        },
+        {
+          "w": "the",
+          "s": 40.894,
+          "e": 41.124
+        },
+        {
+          "w": "fire",
+          "s": 41.124,
+          "e": 41.432
+        },
+        {
+          "w": "crews.",
+          "s": 41.432,
+          "e": 41.892
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 42.1
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.008
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261123-24/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261123-24-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261123-24/ccf-20261123-24.mp4"
 }

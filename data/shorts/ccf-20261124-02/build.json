@@ -1,7 +1,576 @@
 {
   "short_id": "ccf-20261124-02",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T08:57:44Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 233 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"0a5fc44d0897fbf7293ca3044f368611\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T23:21:44Z",
+  "duration": 34.394,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This child was carried through a flood, then lifted out in a basket.",
+      "start": 0.05,
+      "end": 3.977,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.321
+        },
+        {
+          "w": "child",
+          "s": 0.321,
+          "e": 0.659
+        },
+        {
+          "w": "was",
+          "s": 0.659,
+          "e": 0.862
+        },
+        {
+          "w": "carried",
+          "s": 0.862,
+          "e": 1.336
+        },
+        {
+          "w": "through",
+          "s": 1.336,
+          "e": 1.81
+        },
+        {
+          "w": "a",
+          "s": 1.81,
+          "e": 1.946
+        },
+        {
+          "w": "flood,",
+          "s": 1.946,
+          "e": 2.352
+        },
+        {
+          "w": "then",
+          "s": 2.352,
+          "e": 2.623
+        },
+        {
+          "w": "lifted",
+          "s": 2.623,
+          "e": 3.029
+        },
+        {
+          "w": "out",
+          "s": 3.029,
+          "e": 3.232
+        },
+        {
+          "w": "in",
+          "s": 3.232,
+          "e": 3.367
+        },
+        {
+          "w": "a",
+          "s": 3.367,
+          "e": 3.503
+        },
+        {
+          "w": "basket.",
+          "s": 3.503,
+          "e": 3.977
+        }
+      ]
+    },
+    {
+      "text": "It was Hurricane Harvey, near Port Arthur, Texas.",
+      "start": 4.197,
+      "end": 7.302,
+      "words": [
+        {
+          "w": "It",
+          "s": 4.197,
+          "e": 4.345
+        },
+        {
+          "w": "was",
+          "s": 4.345,
+          "e": 4.566
+        },
+        {
+          "w": "Hurricane",
+          "s": 4.566,
+          "e": 5.232
+        },
+        {
+          "w": "Harvey,",
+          "s": 5.232,
+          "e": 5.749
+        },
+        {
+          "w": "near",
+          "s": 5.749,
+          "e": 6.045
+        },
+        {
+          "w": "Port",
+          "s": 6.045,
+          "e": 6.341
+        },
+        {
+          "w": "Arthur,",
+          "s": 6.341,
+          "e": 6.858
+        },
+        {
+          "w": "Texas.",
+          "s": 6.858,
+          "e": 7.302
+        }
+      ]
+    },
+    {
+      "text": "An Air Force pararescueman set the child down inside the steel rescue basket.",
+      "start": 7.522,
+      "end": 12.362,
+      "words": [
+        {
+          "w": "An",
+          "s": 7.522,
+          "e": 7.67
+        },
+        {
+          "w": "Air",
+          "s": 7.67,
+          "e": 7.894
+        },
+        {
+          "w": "Force",
+          "s": 7.894,
+          "e": 8.266
+        },
+        {
+          "w": "pararescueman",
+          "s": 8.266,
+          "e": 9.234
+        },
+        {
+          "w": "set",
+          "s": 9.234,
+          "e": 9.458
+        },
+        {
+          "w": "the",
+          "s": 9.458,
+          "e": 9.681
+        },
+        {
+          "w": "child",
+          "s": 9.681,
+          "e": 10.054
+        },
+        {
+          "w": "down",
+          "s": 10.054,
+          "e": 10.352
+        },
+        {
+          "w": "inside",
+          "s": 10.352,
+          "e": 10.798
+        },
+        {
+          "w": "the",
+          "s": 10.798,
+          "e": 11.022
+        },
+        {
+          "w": "steel",
+          "s": 11.022,
+          "e": 11.394
+        },
+        {
+          "w": "rescue",
+          "s": 11.394,
+          "e": 11.841
+        },
+        {
+          "w": "basket.",
+          "s": 11.841,
+          "e": 12.362
+        }
+      ]
+    },
+    {
+      "text": "A basket is used because a small child can't be held safely in a sling. The steel frame keeps them inside.",
+      "start": 12.582,
+      "end": 19.727,
+      "words": [
+        {
+          "w": "A",
+          "s": 12.582,
+          "e": 12.743
+        },
+        {
+          "w": "basket",
+          "s": 12.743,
+          "e": 13.225
+        },
+        {
+          "w": "is",
+          "s": 13.225,
+          "e": 13.385
+        },
+        {
+          "w": "used",
+          "s": 13.385,
+          "e": 13.706
+        },
+        {
+          "w": "because",
+          "s": 13.706,
+          "e": 14.268
+        },
+        {
+          "w": "a",
+          "s": 14.268,
+          "e": 14.429
+        },
+        {
+          "w": "small",
+          "s": 14.429,
+          "e": 14.83
+        },
+        {
+          "w": "child",
+          "s": 14.83,
+          "e": 15.231
+        },
+        {
+          "w": "can't",
+          "s": 15.231,
+          "e": 15.633
+        },
+        {
+          "w": "be",
+          "s": 15.633,
+          "e": 15.793
+        },
+        {
+          "w": "held",
+          "s": 15.793,
+          "e": 16.114
+        },
+        {
+          "w": "safely",
+          "s": 16.114,
+          "e": 16.596
+        },
+        {
+          "w": "in",
+          "s": 16.596,
+          "e": 16.757
+        },
+        {
+          "w": "a",
+          "s": 16.757,
+          "e": 16.917
+        },
+        {
+          "w": "sling.",
+          "s": 16.917,
+          "e": 17.399
+        },
+        {
+          "w": "The",
+          "s": 17.399,
+          "e": 17.64
+        },
+        {
+          "w": "steel",
+          "s": 17.64,
+          "e": 18.041
+        },
+        {
+          "w": "frame",
+          "s": 18.041,
+          "e": 18.442
+        },
+        {
+          "w": "keeps",
+          "s": 18.442,
+          "e": 18.844
+        },
+        {
+          "w": "them",
+          "s": 18.844,
+          "e": 19.165
+        },
+        {
+          "w": "inside.",
+          "s": 19.165,
+          "e": 19.727
+        }
+      ]
+    },
+    {
+      "text": "Then the cable pulled tight, and the rooftops dropped away below.",
+      "start": 19.947,
+      "end": 23.68,
+      "words": [
+        {
+          "w": "Then",
+          "s": 19.947,
+          "e": 20.218
+        },
+        {
+          "w": "the",
+          "s": 20.218,
+          "e": 20.422
+        },
+        {
+          "w": "cable",
+          "s": 20.422,
+          "e": 20.761
+        },
+        {
+          "w": "pulled",
+          "s": 20.761,
+          "e": 21.169
+        },
+        {
+          "w": "tight,",
+          "s": 21.169,
+          "e": 21.576
+        },
+        {
+          "w": "and",
+          "s": 21.576,
+          "e": 21.78
+        },
+        {
+          "w": "the",
+          "s": 21.78,
+          "e": 21.983
+        },
+        {
+          "w": "rooftops",
+          "s": 21.983,
+          "e": 22.526
+        },
+        {
+          "w": "dropped",
+          "s": 22.526,
+          "e": 23.002
+        },
+        {
+          "w": "away",
+          "s": 23.002,
+          "e": 23.273
+        },
+        {
+          "w": "below.",
+          "s": 23.273,
+          "e": 23.68
+        }
+      ]
+    },
+    {
+      "text": "The camera was clipped to the basket, looking straight up at the Pave Hawk.",
+      "start": 23.9,
+      "end": 27.92,
+      "words": [
+        {
+          "w": "The",
+          "s": 23.9,
+          "e": 24.095
+        },
+        {
+          "w": "camera",
+          "s": 24.095,
+          "e": 24.484
+        },
+        {
+          "w": "was",
+          "s": 24.484,
+          "e": 24.678
+        },
+        {
+          "w": "clipped",
+          "s": 24.678,
+          "e": 25.132
+        },
+        {
+          "w": "to",
+          "s": 25.132,
+          "e": 25.262
+        },
+        {
+          "w": "the",
+          "s": 25.262,
+          "e": 25.456
+        },
+        {
+          "w": "basket,",
+          "s": 25.456,
+          "e": 25.91
+        },
+        {
+          "w": "looking",
+          "s": 25.91,
+          "e": 26.364
+        },
+        {
+          "w": "straight",
+          "s": 26.364,
+          "e": 26.882
+        },
+        {
+          "w": "up",
+          "s": 26.882,
+          "e": 27.012
+        },
+        {
+          "w": "at",
+          "s": 27.012,
+          "e": 27.142
+        },
+        {
+          "w": "the",
+          "s": 27.142,
+          "e": 27.336
+        },
+        {
+          "w": "Pave",
+          "s": 27.336,
+          "e": 27.596
+        },
+        {
+          "w": "Hawk.",
+          "s": 27.596,
+          "e": 27.92
+        }
+      ]
+    },
+    {
+      "text": "The child was brought up to a fellow pararescueman aboard the HH-60G Pave Hawk.",
+      "start": 28.14,
+      "end": 34.194,
+      "words": [
+        {
+          "w": "The",
+          "s": 28.14,
+          "e": 28.411
+        },
+        {
+          "w": "child",
+          "s": 28.411,
+          "e": 28.863
+        },
+        {
+          "w": "was",
+          "s": 28.863,
+          "e": 29.134
+        },
+        {
+          "w": "brought",
+          "s": 29.134,
+          "e": 29.766
+        },
+        {
+          "w": "up",
+          "s": 29.766,
+          "e": 29.947
+        },
+        {
+          "w": "to",
+          "s": 29.947,
+          "e": 30.128
+        },
+        {
+          "w": "a",
+          "s": 30.128,
+          "e": 30.308
+        },
+        {
+          "w": "fellow",
+          "s": 30.308,
+          "e": 30.85
+        },
+        {
+          "w": "pararescueman",
+          "s": 30.85,
+          "e": 32.025
+        },
+        {
+          "w": "aboard",
+          "s": 32.025,
+          "e": 32.567
+        },
+        {
+          "w": "the",
+          "s": 32.567,
+          "e": 32.838
+        },
+        {
+          "w": "HH-60G",
+          "s": 32.838,
+          "e": 33.38
+        },
+        {
+          "w": "Pave",
+          "s": 33.38,
+          "e": 33.742
+        },
+        {
+          "w": "Hawk.",
+          "s": 33.742,
+          "e": 34.194
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 34.4
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.006
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-02/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-02-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-02/ccf-20261124-02.mp4"
 }

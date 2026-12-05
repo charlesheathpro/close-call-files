@@ -1,7 +1,486 @@
 {
   "short_id": "ccf-20261123-25",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T00:53:02Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 202 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"215e8eadc2cb8f6b4863ba06bfa7968d\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T23:33:15Z",
+  "duration": 31.71,
+  "source_resolution": "1080x1920",
+  "timeline": [
+    {
+      "text": "Seven hundred nautical miles out at sea, they jumped.",
+      "start": 0.05,
+      "end": 3.543,
+      "words": [
+        {
+          "w": "Seven",
+          "s": 0.05,
+          "e": 0.438
+        },
+        {
+          "w": "hundred",
+          "s": 0.438,
+          "e": 0.981
+        },
+        {
+          "w": "nautical",
+          "s": 0.981,
+          "e": 1.602
+        },
+        {
+          "w": "miles",
+          "s": 1.602,
+          "e": 1.99
+        },
+        {
+          "w": "out",
+          "s": 1.99,
+          "e": 2.223
+        },
+        {
+          "w": "at",
+          "s": 2.223,
+          "e": 2.379
+        },
+        {
+          "w": "sea,",
+          "s": 2.379,
+          "e": 2.689
+        },
+        {
+          "w": "they",
+          "s": 2.689,
+          "e": 2.999
+        },
+        {
+          "w": "jumped.",
+          "s": 2.999,
+          "e": 3.543
+        }
+      ]
+    },
+    {
+      "text": "A crewman on this vessel was severely injured.",
+      "start": 3.763,
+      "end": 6.441,
+      "words": [
+        {
+          "w": "A",
+          "s": 3.763,
+          "e": 3.897
+        },
+        {
+          "w": "crewman",
+          "s": 3.897,
+          "e": 4.365
+        },
+        {
+          "w": "on",
+          "s": 4.365,
+          "e": 4.499
+        },
+        {
+          "w": "this",
+          "s": 4.499,
+          "e": 4.767
+        },
+        {
+          "w": "vessel",
+          "s": 4.767,
+          "e": 5.169
+        },
+        {
+          "w": "was",
+          "s": 5.169,
+          "e": 5.369
+        },
+        {
+          "w": "severely",
+          "s": 5.369,
+          "e": 5.905
+        },
+        {
+          "w": "injured.",
+          "s": 5.905,
+          "e": 6.441
+        }
+      ]
+    },
+    {
+      "text": "Mexico called for help, and California's 129th Rescue Wing took the call.",
+      "start": 6.661,
+      "end": 12.555,
+      "words": [
+        {
+          "w": "Mexico",
+          "s": 6.661,
+          "e": 7.231
+        },
+        {
+          "w": "called",
+          "s": 7.231,
+          "e": 7.801
+        },
+        {
+          "w": "for",
+          "s": 7.801,
+          "e": 8.087
+        },
+        {
+          "w": "help,",
+          "s": 8.087,
+          "e": 8.562
+        },
+        {
+          "w": "and",
+          "s": 8.562,
+          "e": 8.847
+        },
+        {
+          "w": "California's",
+          "s": 8.847,
+          "e": 9.988
+        },
+        {
+          "w": "129th",
+          "s": 9.988,
+          "e": 10.463
+        },
+        {
+          "w": "Rescue",
+          "s": 10.463,
+          "e": 11.034
+        },
+        {
+          "w": "Wing",
+          "s": 11.034,
+          "e": 11.414
+        },
+        {
+          "w": "took",
+          "s": 11.414,
+          "e": 11.794
+        },
+        {
+          "w": "the",
+          "s": 11.794,
+          "e": 12.08
+        },
+        {
+          "w": "call.",
+          "s": 12.08,
+          "e": 12.555
+        }
+      ]
+    },
+    {
+      "text": "Within a day, their HC-130J was over the ship.",
+      "start": 12.775,
+      "end": 16.538,
+      "words": [
+        {
+          "w": "Within",
+          "s": 12.775,
+          "e": 13.354
+        },
+        {
+          "w": "a",
+          "s": 13.354,
+          "e": 13.547
+        },
+        {
+          "w": "day,",
+          "s": 13.547,
+          "e": 13.933
+        },
+        {
+          "w": "their",
+          "s": 13.933,
+          "e": 14.415
+        },
+        {
+          "w": "HC-130J",
+          "s": 14.415,
+          "e": 15.09
+        },
+        {
+          "w": "was",
+          "s": 15.09,
+          "e": 15.38
+        },
+        {
+          "w": "over",
+          "s": 15.38,
+          "e": 15.766
+        },
+        {
+          "w": "the",
+          "s": 15.766,
+          "e": 16.055
+        },
+        {
+          "w": "ship.",
+          "s": 16.055,
+          "e": 16.538
+        }
+      ]
+    },
+    {
+      "text": "Pararescuemen are paramedics who parachute in.",
+      "start": 16.758,
+      "end": 19.657,
+      "words": [
+        {
+          "w": "Pararescuemen",
+          "s": 16.758,
+          "e": 17.677
+        },
+        {
+          "w": "are",
+          "s": 17.677,
+          "e": 17.889
+        },
+        {
+          "w": "paramedics",
+          "s": 17.889,
+          "e": 18.596
+        },
+        {
+          "w": "who",
+          "s": 18.596,
+          "e": 18.809
+        },
+        {
+          "w": "parachute",
+          "s": 18.809,
+          "e": 19.445
+        },
+        {
+          "w": "in.",
+          "s": 19.445,
+          "e": 19.657
+        }
+      ]
+    },
+    {
+      "text": "They hit the water beside the vessel and climbed aboard.",
+      "start": 19.877,
+      "end": 23.043,
+      "words": [
+        {
+          "w": "They",
+          "s": 19.877,
+          "e": 20.147
+        },
+        {
+          "w": "hit",
+          "s": 20.147,
+          "e": 20.349
+        },
+        {
+          "w": "the",
+          "s": 20.349,
+          "e": 20.551
+        },
+        {
+          "w": "water",
+          "s": 20.551,
+          "e": 20.887
+        },
+        {
+          "w": "beside",
+          "s": 20.887,
+          "e": 21.291
+        },
+        {
+          "w": "the",
+          "s": 21.291,
+          "e": 21.494
+        },
+        {
+          "w": "vessel",
+          "s": 21.494,
+          "e": 21.898
+        },
+        {
+          "w": "and",
+          "s": 21.898,
+          "e": 22.1
+        },
+        {
+          "w": "climbed",
+          "s": 22.1,
+          "e": 22.571
+        },
+        {
+          "w": "aboard.",
+          "s": 22.571,
+          "e": 23.043
+        }
+      ]
+    },
+    {
+      "text": "They kept him stable on remote Socorro Island and got him to care in Mazatlan, the wing's eleven hundred and ninetieth save.",
+      "start": 23.263,
+      "end": 31.51,
+      "words": [
+        {
+          "w": "They",
+          "s": 23.263,
+          "e": 23.583
+        },
+        {
+          "w": "kept",
+          "s": 23.583,
+          "e": 23.903
+        },
+        {
+          "w": "him",
+          "s": 23.903,
+          "e": 24.143
+        },
+        {
+          "w": "stable",
+          "s": 24.143,
+          "e": 24.624
+        },
+        {
+          "w": "on",
+          "s": 24.624,
+          "e": 24.784
+        },
+        {
+          "w": "remote",
+          "s": 24.784,
+          "e": 25.264
+        },
+        {
+          "w": "Socorro",
+          "s": 25.264,
+          "e": 25.825
+        },
+        {
+          "w": "Island",
+          "s": 25.825,
+          "e": 26.305
+        },
+        {
+          "w": "and",
+          "s": 26.305,
+          "e": 26.545
+        },
+        {
+          "w": "got",
+          "s": 26.545,
+          "e": 26.786
+        },
+        {
+          "w": "him",
+          "s": 26.786,
+          "e": 27.026
+        },
+        {
+          "w": "to",
+          "s": 27.026,
+          "e": 27.186
+        },
+        {
+          "w": "care",
+          "s": 27.186,
+          "e": 27.506
+        },
+        {
+          "w": "in",
+          "s": 27.506,
+          "e": 27.666
+        },
+        {
+          "w": "Mazatlan,",
+          "s": 27.666,
+          "e": 28.387
+        },
+        {
+          "w": "the",
+          "s": 28.387,
+          "e": 28.627
+        },
+        {
+          "w": "wing's",
+          "s": 28.627,
+          "e": 29.107
+        },
+        {
+          "w": "eleven",
+          "s": 29.107,
+          "e": 29.588
+        },
+        {
+          "w": "hundred",
+          "s": 29.588,
+          "e": 30.148
+        },
+        {
+          "w": "and",
+          "s": 30.148,
+          "e": 30.389
+        },
+        {
+          "w": "ninetieth",
+          "s": 30.389,
+          "e": 31.109
+        },
+        {
+          "w": "save.",
+          "s": 31.109,
+          "e": 31.51
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 31.73
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.023
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.4
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261123-25/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261123-25-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261123-25/ccf-20261123-25.mp4"
 }

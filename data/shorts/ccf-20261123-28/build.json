@@ -1,7 +1,820 @@
 {
   "short_id": "ccf-20261123-28",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T05:05:17Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 365 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"ee4066418924623aa6ac6444fda128c0\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T23:27:18Z",
+  "duration": 57.66,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This Moon rocket engine was scheduled to fire for its full duration. It fell short.",
+      "start": 0.05,
+      "end": 5.341,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.357
+        },
+        {
+          "w": "Moon",
+          "s": 0.357,
+          "e": 0.663
+        },
+        {
+          "w": "rocket",
+          "s": 0.663,
+          "e": 1.124
+        },
+        {
+          "w": "engine",
+          "s": 1.124,
+          "e": 1.584
+        },
+        {
+          "w": "was",
+          "s": 1.584,
+          "e": 1.814
+        },
+        {
+          "w": "scheduled",
+          "s": 1.814,
+          "e": 2.504
+        },
+        {
+          "w": "to",
+          "s": 2.504,
+          "e": 2.657
+        },
+        {
+          "w": "fire",
+          "s": 2.657,
+          "e": 2.964
+        },
+        {
+          "w": "for",
+          "s": 2.964,
+          "e": 3.194
+        },
+        {
+          "w": "its",
+          "s": 3.194,
+          "e": 3.424
+        },
+        {
+          "w": "full",
+          "s": 3.424,
+          "e": 3.731
+        },
+        {
+          "w": "duration.",
+          "s": 3.731,
+          "e": 4.421
+        },
+        {
+          "w": "It",
+          "s": 4.421,
+          "e": 4.574
+        },
+        {
+          "w": "fell",
+          "s": 4.574,
+          "e": 4.881
+        },
+        {
+          "w": "short.",
+          "s": 4.881,
+          "e": 5.341
+        }
+      ]
+    },
+    {
+      "text": "December fourteenth, 2022, on a test stand at NASA's Stennis Space Center in Mississippi.",
+      "start": 5.561,
+      "end": 12.427,
+      "words": [
+        {
+          "w": "December",
+          "s": 5.561,
+          "e": 6.275
+        },
+        {
+          "w": "fourteenth,",
+          "s": 6.275,
+          "e": 7.255
+        },
+        {
+          "w": "2022,",
+          "s": 7.255,
+          "e": 7.701
+        },
+        {
+          "w": "on",
+          "s": 7.701,
+          "e": 7.88
+        },
+        {
+          "w": "a",
+          "s": 7.88,
+          "e": 8.058
+        },
+        {
+          "w": "test",
+          "s": 8.058,
+          "e": 8.415
+        },
+        {
+          "w": "stand",
+          "s": 8.415,
+          "e": 8.86
+        },
+        {
+          "w": "at",
+          "s": 8.86,
+          "e": 9.039
+        },
+        {
+          "w": "NASA's",
+          "s": 9.039,
+          "e": 9.574
+        },
+        {
+          "w": "Stennis",
+          "s": 9.574,
+          "e": 10.198
+        },
+        {
+          "w": "Space",
+          "s": 10.198,
+          "e": 10.644
+        },
+        {
+          "w": "Center",
+          "s": 10.644,
+          "e": 11.179
+        },
+        {
+          "w": "in",
+          "s": 11.179,
+          "e": 11.357
+        },
+        {
+          "w": "Mississippi.",
+          "s": 11.357,
+          "e": 12.427
+        }
+      ]
+    },
+    {
+      "text": "It was an RS-25, the engine built for future flights of the Space Launch System.",
+      "start": 12.647,
+      "end": 18.322,
+      "words": [
+        {
+          "w": "It",
+          "s": 12.647,
+          "e": 12.819
+        },
+        {
+          "w": "was",
+          "s": 12.819,
+          "e": 13.077
+        },
+        {
+          "w": "an",
+          "s": 13.077,
+          "e": 13.249
+        },
+        {
+          "w": "RS-25,",
+          "s": 13.249,
+          "e": 13.765
+        },
+        {
+          "w": "the",
+          "s": 13.765,
+          "e": 14.023
+        },
+        {
+          "w": "engine",
+          "s": 14.023,
+          "e": 14.538
+        },
+        {
+          "w": "built",
+          "s": 14.538,
+          "e": 14.968
+        },
+        {
+          "w": "for",
+          "s": 14.968,
+          "e": 15.226
+        },
+        {
+          "w": "future",
+          "s": 15.226,
+          "e": 15.742
+        },
+        {
+          "w": "flights",
+          "s": 15.742,
+          "e": 16.344
+        },
+        {
+          "w": "of",
+          "s": 16.344,
+          "e": 16.516
+        },
+        {
+          "w": "the",
+          "s": 16.516,
+          "e": 16.774
+        },
+        {
+          "w": "Space",
+          "s": 16.774,
+          "e": 17.204
+        },
+        {
+          "w": "Launch",
+          "s": 17.204,
+          "e": 17.72
+        },
+        {
+          "w": "System.",
+          "s": 17.72,
+          "e": 18.322
+        }
+      ]
+    },
+    {
+      "text": "NASA modified sixteen engines left over from the shuttle program to fly the first four Artemis missions.",
+      "start": 18.542,
+      "end": 25.811,
+      "words": [
+        {
+          "w": "NASA",
+          "s": 18.542,
+          "e": 18.872
+        },
+        {
+          "w": "modified",
+          "s": 18.872,
+          "e": 19.533
+        },
+        {
+          "w": "sixteen",
+          "s": 19.533,
+          "e": 20.111
+        },
+        {
+          "w": "engines",
+          "s": 20.111,
+          "e": 20.689
+        },
+        {
+          "w": "left",
+          "s": 20.689,
+          "e": 21.02
+        },
+        {
+          "w": "over",
+          "s": 21.02,
+          "e": 21.35
+        },
+        {
+          "w": "from",
+          "s": 21.35,
+          "e": 21.68
+        },
+        {
+          "w": "the",
+          "s": 21.68,
+          "e": 21.928
+        },
+        {
+          "w": "shuttle",
+          "s": 21.928,
+          "e": 22.507
+        },
+        {
+          "w": "program",
+          "s": 22.507,
+          "e": 23.085
+        },
+        {
+          "w": "to",
+          "s": 23.085,
+          "e": 23.25
+        },
+        {
+          "w": "fly",
+          "s": 23.25,
+          "e": 23.498
+        },
+        {
+          "w": "the",
+          "s": 23.498,
+          "e": 23.746
+        },
+        {
+          "w": "first",
+          "s": 23.746,
+          "e": 24.159
+        },
+        {
+          "w": "four",
+          "s": 24.159,
+          "e": 24.489
+        },
+        {
+          "w": "Artemis",
+          "s": 24.489,
+          "e": 25.067
+        },
+        {
+          "w": "missions.",
+          "s": 25.067,
+          "e": 25.811
+        }
+      ]
+    },
+    {
+      "text": "This firing opened the testing for the engines that fly from Artemis Five on.",
+      "start": 26.031,
+      "end": 30.842,
+      "words": [
+        {
+          "w": "This",
+          "s": 26.031,
+          "e": 26.331
+        },
+        {
+          "w": "firing",
+          "s": 26.331,
+          "e": 26.782
+        },
+        {
+          "w": "opened",
+          "s": 26.782,
+          "e": 27.233
+        },
+        {
+          "w": "the",
+          "s": 27.233,
+          "e": 27.459
+        },
+        {
+          "w": "testing",
+          "s": 27.459,
+          "e": 27.985
+        },
+        {
+          "w": "for",
+          "s": 27.985,
+          "e": 28.211
+        },
+        {
+          "w": "the",
+          "s": 28.211,
+          "e": 28.436
+        },
+        {
+          "w": "engines",
+          "s": 28.436,
+          "e": 28.962
+        },
+        {
+          "w": "that",
+          "s": 28.962,
+          "e": 29.263
+        },
+        {
+          "w": "fly",
+          "s": 29.263,
+          "e": 29.489
+        },
+        {
+          "w": "from",
+          "s": 29.489,
+          "e": 29.789
+        },
+        {
+          "w": "Artemis",
+          "s": 29.789,
+          "e": 30.316
+        },
+        {
+          "w": "Five",
+          "s": 30.316,
+          "e": 30.616
+        },
+        {
+          "w": "on.",
+          "s": 30.616,
+          "e": 30.842
+        }
+      ]
+    },
+    {
+      "text": "It burns liquid hydrogen and liquid oxygen, so its exhaust is mostly water vapor. That is the white cloud.",
+      "start": 31.062,
+      "end": 38.767,
+      "words": [
+        {
+          "w": "It",
+          "s": 31.062,
+          "e": 31.237
+        },
+        {
+          "w": "burns",
+          "s": 31.237,
+          "e": 31.675
+        },
+        {
+          "w": "liquid",
+          "s": 31.675,
+          "e": 32.2
+        },
+        {
+          "w": "hydrogen",
+          "s": 32.2,
+          "e": 32.9
+        },
+        {
+          "w": "and",
+          "s": 32.9,
+          "e": 33.163
+        },
+        {
+          "w": "liquid",
+          "s": 33.163,
+          "e": 33.688
+        },
+        {
+          "w": "oxygen,",
+          "s": 33.688,
+          "e": 34.301
+        },
+        {
+          "w": "so",
+          "s": 34.301,
+          "e": 34.476
+        },
+        {
+          "w": "its",
+          "s": 34.476,
+          "e": 34.739
+        },
+        {
+          "w": "exhaust",
+          "s": 34.739,
+          "e": 35.352
+        },
+        {
+          "w": "is",
+          "s": 35.352,
+          "e": 35.527
+        },
+        {
+          "w": "mostly",
+          "s": 35.527,
+          "e": 36.052
+        },
+        {
+          "w": "water",
+          "s": 36.052,
+          "e": 36.49
+        },
+        {
+          "w": "vapor.",
+          "s": 36.49,
+          "e": 37.015
+        },
+        {
+          "w": "That",
+          "s": 37.015,
+          "e": 37.366
+        },
+        {
+          "w": "is",
+          "s": 37.366,
+          "e": 37.541
+        },
+        {
+          "w": "the",
+          "s": 37.541,
+          "e": 37.803
+        },
+        {
+          "w": "white",
+          "s": 37.803,
+          "e": 38.241
+        },
+        {
+          "w": "cloud.",
+          "s": 38.241,
+          "e": 38.767
+        }
+      ]
+    },
+    {
+      "text": "NASA called it a confidence test, a check that everything was ready for certification firings early the next year.",
+      "start": 38.987,
+      "end": 46.257,
+      "words": [
+        {
+          "w": "NASA",
+          "s": 38.987,
+          "e": 39.283
+        },
+        {
+          "w": "called",
+          "s": 39.283,
+          "e": 39.728
+        },
+        {
+          "w": "it",
+          "s": 39.728,
+          "e": 39.877
+        },
+        {
+          "w": "a",
+          "s": 39.877,
+          "e": 40.025
+        },
+        {
+          "w": "confidence",
+          "s": 40.025,
+          "e": 40.767
+        },
+        {
+          "w": "test,",
+          "s": 40.767,
+          "e": 41.138
+        },
+        {
+          "w": "a",
+          "s": 41.138,
+          "e": 41.286
+        },
+        {
+          "w": "check",
+          "s": 41.286,
+          "e": 41.657
+        },
+        {
+          "w": "that",
+          "s": 41.657,
+          "e": 41.954
+        },
+        {
+          "w": "everything",
+          "s": 41.954,
+          "e": 42.696
+        },
+        {
+          "w": "was",
+          "s": 42.696,
+          "e": 42.918
+        },
+        {
+          "w": "ready",
+          "s": 42.918,
+          "e": 43.289
+        },
+        {
+          "w": "for",
+          "s": 43.289,
+          "e": 43.512
+        },
+        {
+          "w": "certification",
+          "s": 43.512,
+          "e": 44.476
+        },
+        {
+          "w": "firings",
+          "s": 44.476,
+          "e": 44.996
+        },
+        {
+          "w": "early",
+          "s": 44.996,
+          "e": 45.367
+        },
+        {
+          "w": "the",
+          "s": 45.367,
+          "e": 45.589
+        },
+        {
+          "w": "next",
+          "s": 45.589,
+          "e": 45.886
+        },
+        {
+          "w": "year.",
+          "s": 45.886,
+          "e": 46.257
+        }
+      ]
+    },
+    {
+      "text": "Then, before the scheduled full duration, the engine shut down.",
+      "start": 46.477,
+      "end": 50.348,
+      "words": [
+        {
+          "w": "Then,",
+          "s": 46.477,
+          "e": 46.835
+        },
+        {
+          "w": "before",
+          "s": 46.835,
+          "e": 47.266
+        },
+        {
+          "w": "the",
+          "s": 47.266,
+          "e": 47.481
+        },
+        {
+          "w": "scheduled",
+          "s": 47.481,
+          "e": 48.126
+        },
+        {
+          "w": "full",
+          "s": 48.126,
+          "e": 48.413
+        },
+        {
+          "w": "duration,",
+          "s": 48.413,
+          "e": 49.058
+        },
+        {
+          "w": "the",
+          "s": 49.058,
+          "e": 49.273
+        },
+        {
+          "w": "engine",
+          "s": 49.273,
+          "e": 49.703
+        },
+        {
+          "w": "shut",
+          "s": 49.703,
+          "e": 49.99
+        },
+        {
+          "w": "down.",
+          "s": 49.99,
+          "e": 50.348
+        }
+      ]
+    },
+    {
+      "text": "The RS-25 fired for two hundred nine and a half seconds of its scheduled full duration test.",
+      "start": 50.568,
+      "end": 57.46,
+      "words": [
+        {
+          "w": "The",
+          "s": 50.568,
+          "e": 50.837
+        },
+        {
+          "w": "RS-25",
+          "s": 50.837,
+          "e": 51.284
+        },
+        {
+          "w": "fired",
+          "s": 51.284,
+          "e": 51.732
+        },
+        {
+          "w": "for",
+          "s": 51.732,
+          "e": 52.0
+        },
+        {
+          "w": "two",
+          "s": 52.0,
+          "e": 52.269
+        },
+        {
+          "w": "hundred",
+          "s": 52.269,
+          "e": 52.895
+        },
+        {
+          "w": "nine",
+          "s": 52.895,
+          "e": 53.253
+        },
+        {
+          "w": "and",
+          "s": 53.253,
+          "e": 53.522
+        },
+        {
+          "w": "a",
+          "s": 53.522,
+          "e": 53.701
+        },
+        {
+          "w": "half",
+          "s": 53.701,
+          "e": 54.059
+        },
+        {
+          "w": "seconds",
+          "s": 54.059,
+          "e": 54.685
+        },
+        {
+          "w": "of",
+          "s": 54.685,
+          "e": 54.864
+        },
+        {
+          "w": "its",
+          "s": 54.864,
+          "e": 55.133
+        },
+        {
+          "w": "scheduled",
+          "s": 55.133,
+          "e": 55.938
+        },
+        {
+          "w": "full",
+          "s": 55.938,
+          "e": 56.296
+        },
+        {
+          "w": "duration",
+          "s": 56.296,
+          "e": 57.012
+        },
+        {
+          "w": "test.",
+          "s": 57.012,
+          "e": 57.46
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 57.67
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.007
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.8
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261123-28/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261123-28-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261123-28/ccf-20261123-28.mp4"
 }

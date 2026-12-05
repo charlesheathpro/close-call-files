@@ -1,7 +1,780 @@
 {
   "short_id": "ccf-20261123-27",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T05:05:10Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 330 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"53c0084263d013efa6ac6444fda12a03\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T23:29:53Z",
+  "duration": 45.709,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "Seventy four miles off Kodiak, Alaska, a deckhand was hurt on a fishing boat at sea.",
+      "start": 0.05,
+      "end": 5.607,
+      "words": [
+        {
+          "w": "Seventy",
+          "s": 0.05,
+          "e": 0.598
+        },
+        {
+          "w": "four",
+          "s": 0.598,
+          "e": 0.911
+        },
+        {
+          "w": "miles",
+          "s": 0.911,
+          "e": 1.302
+        },
+        {
+          "w": "off",
+          "s": 1.302,
+          "e": 1.537
+        },
+        {
+          "w": "Kodiak,",
+          "s": 1.537,
+          "e": 2.085
+        },
+        {
+          "w": "Alaska,",
+          "s": 2.085,
+          "e": 2.633
+        },
+        {
+          "w": "a",
+          "s": 2.633,
+          "e": 2.789
+        },
+        {
+          "w": "deckhand",
+          "s": 2.789,
+          "e": 3.415
+        },
+        {
+          "w": "was",
+          "s": 3.415,
+          "e": 3.65
+        },
+        {
+          "w": "hurt",
+          "s": 3.65,
+          "e": 3.963
+        },
+        {
+          "w": "on",
+          "s": 3.963,
+          "e": 4.12
+        },
+        {
+          "w": "a",
+          "s": 4.12,
+          "e": 4.276
+        },
+        {
+          "w": "fishing",
+          "s": 4.276,
+          "e": 4.824
+        },
+        {
+          "w": "boat",
+          "s": 4.824,
+          "e": 5.137
+        },
+        {
+          "w": "at",
+          "s": 5.137,
+          "e": 5.294
+        },
+        {
+          "w": "sea.",
+          "s": 5.294,
+          "e": 5.607
+        }
+      ]
+    },
+    {
+      "text": "Deck rigging had struck him in the head aboard the seventy nine foot Pacific Star.",
+      "start": 5.827,
+      "end": 10.726,
+      "words": [
+        {
+          "w": "Deck",
+          "s": 5.827,
+          "e": 6.115
+        },
+        {
+          "w": "rigging",
+          "s": 6.115,
+          "e": 6.619
+        },
+        {
+          "w": "had",
+          "s": 6.619,
+          "e": 6.835
+        },
+        {
+          "w": "struck",
+          "s": 6.835,
+          "e": 7.268
+        },
+        {
+          "w": "him",
+          "s": 7.268,
+          "e": 7.484
+        },
+        {
+          "w": "in",
+          "s": 7.484,
+          "e": 7.628
+        },
+        {
+          "w": "the",
+          "s": 7.628,
+          "e": 7.844
+        },
+        {
+          "w": "head",
+          "s": 7.844,
+          "e": 8.132
+        },
+        {
+          "w": "aboard",
+          "s": 8.132,
+          "e": 8.564
+        },
+        {
+          "w": "the",
+          "s": 8.564,
+          "e": 8.781
+        },
+        {
+          "w": "seventy",
+          "s": 8.781,
+          "e": 9.285
+        },
+        {
+          "w": "nine",
+          "s": 9.285,
+          "e": 9.573
+        },
+        {
+          "w": "foot",
+          "s": 9.573,
+          "e": 9.861
+        },
+        {
+          "w": "Pacific",
+          "s": 9.861,
+          "e": 10.366
+        },
+        {
+          "w": "Star.",
+          "s": 10.366,
+          "e": 10.726
+        }
+      ]
+    },
+    {
+      "text": "The operator called the Coast Guard, and a Jayhawk crew from Air Station Kodiak flew out.",
+      "start": 10.946,
+      "end": 16.412,
+      "words": [
+        {
+          "w": "The",
+          "s": 10.946,
+          "e": 11.165
+        },
+        {
+          "w": "operator",
+          "s": 11.165,
+          "e": 11.748
+        },
+        {
+          "w": "called",
+          "s": 11.748,
+          "e": 12.185
+        },
+        {
+          "w": "the",
+          "s": 12.185,
+          "e": 12.404
+        },
+        {
+          "w": "Coast",
+          "s": 12.404,
+          "e": 12.768
+        },
+        {
+          "w": "Guard,",
+          "s": 12.768,
+          "e": 13.205
+        },
+        {
+          "w": "and",
+          "s": 13.205,
+          "e": 13.424
+        },
+        {
+          "w": "a",
+          "s": 13.424,
+          "e": 13.57
+        },
+        {
+          "w": "Jayhawk",
+          "s": 13.57,
+          "e": 14.08
+        },
+        {
+          "w": "crew",
+          "s": 14.08,
+          "e": 14.372
+        },
+        {
+          "w": "from",
+          "s": 14.372,
+          "e": 14.663
+        },
+        {
+          "w": "Air",
+          "s": 14.663,
+          "e": 14.882
+        },
+        {
+          "w": "Station",
+          "s": 14.882,
+          "e": 15.392
+        },
+        {
+          "w": "Kodiak",
+          "s": 15.392,
+          "e": 15.829
+        },
+        {
+          "w": "flew",
+          "s": 15.829,
+          "e": 16.121
+        },
+        {
+          "w": "out.",
+          "s": 16.121,
+          "e": 16.412
+        }
+      ]
+    },
+    {
+      "text": "First, the flight mechanic lowered a rescue swimmer down to the deck.",
+      "start": 16.632,
+      "end": 20.639,
+      "words": [
+        {
+          "w": "First,",
+          "s": 16.632,
+          "e": 17.04
+        },
+        {
+          "w": "the",
+          "s": 17.04,
+          "e": 17.244
+        },
+        {
+          "w": "flight",
+          "s": 17.244,
+          "e": 17.651
+        },
+        {
+          "w": "mechanic",
+          "s": 17.651,
+          "e": 18.194
+        },
+        {
+          "w": "lowered",
+          "s": 18.194,
+          "e": 18.67
+        },
+        {
+          "w": "a",
+          "s": 18.67,
+          "e": 18.805
+        },
+        {
+          "w": "rescue",
+          "s": 18.805,
+          "e": 19.213
+        },
+        {
+          "w": "swimmer",
+          "s": 19.213,
+          "e": 19.688
+        },
+        {
+          "w": "down",
+          "s": 19.688,
+          "e": 19.96
+        },
+        {
+          "w": "to",
+          "s": 19.96,
+          "e": 20.096
+        },
+        {
+          "w": "the",
+          "s": 20.096,
+          "e": 20.299
+        },
+        {
+          "w": "deck.",
+          "s": 20.299,
+          "e": 20.639
+        }
+      ]
+    },
+    {
+      "text": "The pilots cannot see straight down, so the mechanic talks them over the boat, one command at a time.",
+      "start": 20.859,
+      "end": 27.047,
+      "words": [
+        {
+          "w": "The",
+          "s": 20.859,
+          "e": 21.08
+        },
+        {
+          "w": "pilots",
+          "s": 21.08,
+          "e": 21.522
+        },
+        {
+          "w": "cannot",
+          "s": 21.522,
+          "e": 21.964
+        },
+        {
+          "w": "see",
+          "s": 21.964,
+          "e": 22.185
+        },
+        {
+          "w": "straight",
+          "s": 22.185,
+          "e": 22.774
+        },
+        {
+          "w": "down,",
+          "s": 22.774,
+          "e": 23.143
+        },
+        {
+          "w": "so",
+          "s": 23.143,
+          "e": 23.29
+        },
+        {
+          "w": "the",
+          "s": 23.29,
+          "e": 23.511
+        },
+        {
+          "w": "mechanic",
+          "s": 23.511,
+          "e": 24.1
+        },
+        {
+          "w": "talks",
+          "s": 24.1,
+          "e": 24.469
+        },
+        {
+          "w": "them",
+          "s": 24.469,
+          "e": 24.763
+        },
+        {
+          "w": "over",
+          "s": 24.763,
+          "e": 25.058
+        },
+        {
+          "w": "the",
+          "s": 25.058,
+          "e": 25.279
+        },
+        {
+          "w": "boat,",
+          "s": 25.279,
+          "e": 25.647
+        },
+        {
+          "w": "one",
+          "s": 25.647,
+          "e": 25.868
+        },
+        {
+          "w": "command",
+          "s": 25.868,
+          "e": 26.384
+        },
+        {
+          "w": "at",
+          "s": 26.384,
+          "e": 26.531
+        },
+        {
+          "w": "a",
+          "s": 26.531,
+          "e": 26.679
+        },
+        {
+          "w": "time.",
+          "s": 26.679,
+          "e": 27.047
+        }
+      ]
+    },
+    {
+      "text": "Then a rescue litter went down, onto a deck stacked high with pots.",
+      "start": 27.267,
+      "end": 31.3,
+      "words": [
+        {
+          "w": "Then",
+          "s": 27.267,
+          "e": 27.55
+        },
+        {
+          "w": "a",
+          "s": 27.55,
+          "e": 27.691
+        },
+        {
+          "w": "rescue",
+          "s": 27.691,
+          "e": 28.116
+        },
+        {
+          "w": "litter",
+          "s": 28.116,
+          "e": 28.54
+        },
+        {
+          "w": "went",
+          "s": 28.54,
+          "e": 28.823
+        },
+        {
+          "w": "down,",
+          "s": 28.823,
+          "e": 29.177
+        },
+        {
+          "w": "onto",
+          "s": 29.177,
+          "e": 29.46
+        },
+        {
+          "w": "a",
+          "s": 29.46,
+          "e": 29.602
+        },
+        {
+          "w": "deck",
+          "s": 29.602,
+          "e": 29.885
+        },
+        {
+          "w": "stacked",
+          "s": 29.885,
+          "e": 30.38
+        },
+        {
+          "w": "high",
+          "s": 30.38,
+          "e": 30.663
+        },
+        {
+          "w": "with",
+          "s": 30.663,
+          "e": 30.946
+        },
+        {
+          "w": "pots.",
+          "s": 30.946,
+          "e": 31.3
+        }
+      ]
+    },
+    {
+      "text": "The swells kept shifting the boat under the cable.",
+      "start": 31.52,
+      "end": 33.898,
+      "words": [
+        {
+          "w": "The",
+          "s": 31.52,
+          "e": 31.69
+        },
+        {
+          "w": "swells",
+          "s": 31.69,
+          "e": 32.029
+        },
+        {
+          "w": "kept",
+          "s": 32.029,
+          "e": 32.256
+        },
+        {
+          "w": "shifting",
+          "s": 32.256,
+          "e": 32.709
+        },
+        {
+          "w": "the",
+          "s": 32.709,
+          "e": 32.879
+        },
+        {
+          "w": "boat",
+          "s": 32.879,
+          "e": 33.105
+        },
+        {
+          "w": "under",
+          "s": 33.105,
+          "e": 33.389
+        },
+        {
+          "w": "the",
+          "s": 33.389,
+          "e": 33.559
+        },
+        {
+          "w": "cable.",
+          "s": 33.559,
+          "e": 33.898
+        }
+      ]
+    },
+    {
+      "text": "The swimmer strapped the deckhand in, and the litter rose off the deck.",
+      "start": 34.118,
+      "end": 37.858,
+      "words": [
+        {
+          "w": "The",
+          "s": 34.118,
+          "e": 34.309
+        },
+        {
+          "w": "swimmer",
+          "s": 34.309,
+          "e": 34.752
+        },
+        {
+          "w": "strapped",
+          "s": 34.752,
+          "e": 35.259
+        },
+        {
+          "w": "the",
+          "s": 35.259,
+          "e": 35.449
+        },
+        {
+          "w": "deckhand",
+          "s": 35.449,
+          "e": 35.957
+        },
+        {
+          "w": "in,",
+          "s": 35.957,
+          "e": 36.147
+        },
+        {
+          "w": "and",
+          "s": 36.147,
+          "e": 36.337
+        },
+        {
+          "w": "the",
+          "s": 36.337,
+          "e": 36.527
+        },
+        {
+          "w": "litter",
+          "s": 36.527,
+          "e": 36.907
+        },
+        {
+          "w": "rose",
+          "s": 36.907,
+          "e": 37.161
+        },
+        {
+          "w": "off",
+          "s": 37.161,
+          "e": 37.351
+        },
+        {
+          "w": "the",
+          "s": 37.351,
+          "e": 37.541
+        },
+        {
+          "w": "deck.",
+          "s": 37.541,
+          "e": 37.858
+        }
+      ]
+    },
+    {
+      "text": "The Air Station Kodiak crew hoisted the injured deckhand off the Pacific Star, then brought their swimmer back up.",
+      "start": 38.078,
+      "end": 45.509,
+      "words": [
+        {
+          "w": "The",
+          "s": 38.078,
+          "e": 38.31
+        },
+        {
+          "w": "Air",
+          "s": 38.31,
+          "e": 38.543
+        },
+        {
+          "w": "Station",
+          "s": 38.543,
+          "e": 39.084
+        },
+        {
+          "w": "Kodiak",
+          "s": 39.084,
+          "e": 39.549
+        },
+        {
+          "w": "crew",
+          "s": 39.549,
+          "e": 39.859
+        },
+        {
+          "w": "hoisted",
+          "s": 39.859,
+          "e": 40.4
+        },
+        {
+          "w": "the",
+          "s": 40.4,
+          "e": 40.633
+        },
+        {
+          "w": "injured",
+          "s": 40.633,
+          "e": 41.175
+        },
+        {
+          "w": "deckhand",
+          "s": 41.175,
+          "e": 41.794
+        },
+        {
+          "w": "off",
+          "s": 41.794,
+          "e": 42.026
+        },
+        {
+          "w": "the",
+          "s": 42.026,
+          "e": 42.258
+        },
+        {
+          "w": "Pacific",
+          "s": 42.258,
+          "e": 42.8
+        },
+        {
+          "w": "Star,",
+          "s": 42.8,
+          "e": 43.187
+        },
+        {
+          "w": "then",
+          "s": 43.187,
+          "e": 43.497
+        },
+        {
+          "w": "brought",
+          "s": 43.497,
+          "e": 44.039
+        },
+        {
+          "w": "their",
+          "s": 44.039,
+          "e": 44.426
+        },
+        {
+          "w": "swimmer",
+          "s": 44.426,
+          "e": 44.968
+        },
+        {
+          "w": "back",
+          "s": 44.968,
+          "e": 45.277
+        },
+        {
+          "w": "up.",
+          "s": 45.277,
+          "e": 45.509
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 45.7
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.009
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.19
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.4
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261123-27/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261123-27-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261123-27/ccf-20261123-27.mp4"
 }

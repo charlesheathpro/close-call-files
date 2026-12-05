@@ -1,7 +1,753 @@
 {
   "short_id": "ccf-20261124-01",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-24T08:57:43Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 292 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"a708c1a03a1dd901e3198e6d7bf41585\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T23:24:05Z",
+  "duration": 47.696,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Seven and a half million pounds of thrust, chained to the ground.",
+      "start": 0.05,
+      "end": 3.902,
+      "words": [
+        {
+          "w": "Seven",
+          "s": 0.05,
+          "e": 0.4
+        },
+        {
+          "w": "and",
+          "s": 0.4,
+          "e": 0.61
+        },
+        {
+          "w": "a",
+          "s": 0.61,
+          "e": 0.75
+        },
+        {
+          "w": "half",
+          "s": 0.75,
+          "e": 1.031
+        },
+        {
+          "w": "million",
+          "s": 1.031,
+          "e": 1.521
+        },
+        {
+          "w": "pounds",
+          "s": 1.521,
+          "e": 1.941
+        },
+        {
+          "w": "of",
+          "s": 1.941,
+          "e": 2.081
+        },
+        {
+          "w": "thrust,",
+          "s": 2.081,
+          "e": 2.572
+        },
+        {
+          "w": "chained",
+          "s": 2.572,
+          "e": 3.062
+        },
+        {
+          "w": "to",
+          "s": 3.062,
+          "e": 3.202
+        },
+        {
+          "w": "the",
+          "s": 3.202,
+          "e": 3.412
+        },
+        {
+          "w": "ground.",
+          "s": 3.412,
+          "e": 3.902
+        }
+      ]
+    },
+    {
+      "text": "This is the first stage of the Saturn V moon rocket, fired in a test stand in 1965.",
+      "start": 4.122,
+      "end": 11.059,
+      "words": [
+        {
+          "w": "This",
+          "s": 4.122,
+          "e": 4.53
+        },
+        {
+          "w": "is",
+          "s": 4.53,
+          "e": 4.735
+        },
+        {
+          "w": "the",
+          "s": 4.735,
+          "e": 5.041
+        },
+        {
+          "w": "first",
+          "s": 5.041,
+          "e": 5.551
+        },
+        {
+          "w": "stage",
+          "s": 5.551,
+          "e": 6.061
+        },
+        {
+          "w": "of",
+          "s": 6.061,
+          "e": 6.265
+        },
+        {
+          "w": "the",
+          "s": 6.265,
+          "e": 6.571
+        },
+        {
+          "w": "Saturn",
+          "s": 6.571,
+          "e": 7.183
+        },
+        {
+          "w": "V",
+          "s": 7.183,
+          "e": 7.387
+        },
+        {
+          "w": "moon",
+          "s": 7.387,
+          "e": 7.795
+        },
+        {
+          "w": "rocket,",
+          "s": 7.795,
+          "e": 8.509
+        },
+        {
+          "w": "fired",
+          "s": 8.509,
+          "e": 9.019
+        },
+        {
+          "w": "in",
+          "s": 9.019,
+          "e": 9.223
+        },
+        {
+          "w": "a",
+          "s": 9.223,
+          "e": 9.427
+        },
+        {
+          "w": "test",
+          "s": 9.427,
+          "e": 9.835
+        },
+        {
+          "w": "stand",
+          "s": 9.835,
+          "e": 10.345
+        },
+        {
+          "w": "in",
+          "s": 10.345,
+          "e": 10.549
+        },
+        {
+          "w": "1965.",
+          "s": 10.549,
+          "e": 11.059
+        }
+      ]
+    },
+    {
+      "text": "Five F-1 engines. Full duration tests ran for more than a hundred and fifty seconds.",
+      "start": 11.279,
+      "end": 17.615,
+      "words": [
+        {
+          "w": "Five",
+          "s": 11.279,
+          "e": 11.636
+        },
+        {
+          "w": "F-1",
+          "s": 11.636,
+          "e": 11.904
+        },
+        {
+          "w": "engines.",
+          "s": 11.904,
+          "e": 12.618
+        },
+        {
+          "w": "Full",
+          "s": 12.618,
+          "e": 12.975
+        },
+        {
+          "w": "duration",
+          "s": 12.975,
+          "e": 13.689
+        },
+        {
+          "w": "tests",
+          "s": 13.689,
+          "e": 14.135
+        },
+        {
+          "w": "ran",
+          "s": 14.135,
+          "e": 14.402
+        },
+        {
+          "w": "for",
+          "s": 14.402,
+          "e": 14.67
+        },
+        {
+          "w": "more",
+          "s": 14.67,
+          "e": 15.027
+        },
+        {
+          "w": "than",
+          "s": 15.027,
+          "e": 15.384
+        },
+        {
+          "w": "a",
+          "s": 15.384,
+          "e": 15.562
+        },
+        {
+          "w": "hundred",
+          "s": 15.562,
+          "e": 16.187
+        },
+        {
+          "w": "and",
+          "s": 16.187,
+          "e": 16.455
+        },
+        {
+          "w": "fifty",
+          "s": 16.455,
+          "e": 16.901
+        },
+        {
+          "w": "seconds.",
+          "s": 16.901,
+          "e": 17.615
+        }
+      ]
+    },
+    {
+      "text": "A static fire straps the stage down, so all that power pushes against the earth instead of lifting off.",
+      "start": 17.835,
+      "end": 24.301,
+      "words": [
+        {
+          "w": "A",
+          "s": 17.835,
+          "e": 17.985
+        },
+        {
+          "w": "static",
+          "s": 17.985,
+          "e": 18.436
+        },
+        {
+          "w": "fire",
+          "s": 18.436,
+          "e": 18.737
+        },
+        {
+          "w": "straps",
+          "s": 18.737,
+          "e": 19.188
+        },
+        {
+          "w": "the",
+          "s": 19.188,
+          "e": 19.414
+        },
+        {
+          "w": "stage",
+          "s": 19.414,
+          "e": 19.789
+        },
+        {
+          "w": "down,",
+          "s": 19.789,
+          "e": 20.165
+        },
+        {
+          "w": "so",
+          "s": 20.165,
+          "e": 20.316
+        },
+        {
+          "w": "all",
+          "s": 20.316,
+          "e": 20.541
+        },
+        {
+          "w": "that",
+          "s": 20.541,
+          "e": 20.842
+        },
+        {
+          "w": "power",
+          "s": 20.842,
+          "e": 21.218
+        },
+        {
+          "w": "pushes",
+          "s": 21.218,
+          "e": 21.669
+        },
+        {
+          "w": "against",
+          "s": 21.669,
+          "e": 22.195
+        },
+        {
+          "w": "the",
+          "s": 22.195,
+          "e": 22.421
+        },
+        {
+          "w": "earth",
+          "s": 22.421,
+          "e": 22.797
+        },
+        {
+          "w": "instead",
+          "s": 22.797,
+          "e": 23.323
+        },
+        {
+          "w": "of",
+          "s": 23.323,
+          "e": 23.474
+        },
+        {
+          "w": "lifting",
+          "s": 23.474,
+          "e": 24.0
+        },
+        {
+          "w": "off.",
+          "s": 24.0,
+          "e": 24.301
+        }
+      ]
+    },
+    {
+      "text": "In California, the second stage lit its five hydrogen burning J-2 engines at full thrust.",
+      "start": 24.521,
+      "end": 30.975,
+      "words": [
+        {
+          "w": "In",
+          "s": 24.521,
+          "e": 24.693
+        },
+        {
+          "w": "California,",
+          "s": 24.693,
+          "e": 25.639
+        },
+        {
+          "w": "the",
+          "s": 25.639,
+          "e": 25.897
+        },
+        {
+          "w": "second",
+          "s": 25.897,
+          "e": 26.414
+        },
+        {
+          "w": "stage",
+          "s": 26.414,
+          "e": 26.844
+        },
+        {
+          "w": "lit",
+          "s": 26.844,
+          "e": 27.102
+        },
+        {
+          "w": "its",
+          "s": 27.102,
+          "e": 27.36
+        },
+        {
+          "w": "five",
+          "s": 27.36,
+          "e": 27.705
+        },
+        {
+          "w": "hydrogen",
+          "s": 27.705,
+          "e": 28.393
+        },
+        {
+          "w": "burning",
+          "s": 28.393,
+          "e": 28.996
+        },
+        {
+          "w": "J-2",
+          "s": 28.996,
+          "e": 29.254
+        },
+        {
+          "w": "engines",
+          "s": 29.254,
+          "e": 29.856
+        },
+        {
+          "w": "at",
+          "s": 29.856,
+          "e": 30.028
+        },
+        {
+          "w": "full",
+          "s": 30.028,
+          "e": 30.372
+        },
+        {
+          "w": "thrust.",
+          "s": 30.372,
+          "e": 30.975
+        }
+      ]
+    },
+    {
+      "text": "The third stage had a harder job. It would have to restart in space, on the way to the moon.",
+      "start": 31.195,
+      "end": 36.982,
+      "words": [
+        {
+          "w": "The",
+          "s": 31.195,
+          "e": 31.429
+        },
+        {
+          "w": "third",
+          "s": 31.429,
+          "e": 31.821
+        },
+        {
+          "w": "stage",
+          "s": 31.821,
+          "e": 32.212
+        },
+        {
+          "w": "had",
+          "s": 32.212,
+          "e": 32.446
+        },
+        {
+          "w": "a",
+          "s": 32.446,
+          "e": 32.603
+        },
+        {
+          "w": "harder",
+          "s": 32.603,
+          "e": 33.072
+        },
+        {
+          "w": "job.",
+          "s": 33.072,
+          "e": 33.385
+        },
+        {
+          "w": "It",
+          "s": 33.385,
+          "e": 33.541
+        },
+        {
+          "w": "would",
+          "s": 33.541,
+          "e": 33.932
+        },
+        {
+          "w": "have",
+          "s": 33.932,
+          "e": 34.245
+        },
+        {
+          "w": "to",
+          "s": 34.245,
+          "e": 34.401
+        },
+        {
+          "w": "restart",
+          "s": 34.401,
+          "e": 34.949
+        },
+        {
+          "w": "in",
+          "s": 34.949,
+          "e": 35.105
+        },
+        {
+          "w": "space,",
+          "s": 35.105,
+          "e": 35.574
+        },
+        {
+          "w": "on",
+          "s": 35.574,
+          "e": 35.731
+        },
+        {
+          "w": "the",
+          "s": 35.731,
+          "e": 35.965
+        },
+        {
+          "w": "way",
+          "s": 35.965,
+          "e": 36.2
+        },
+        {
+          "w": "to",
+          "s": 36.2,
+          "e": 36.357
+        },
+        {
+          "w": "the",
+          "s": 36.357,
+          "e": 36.591
+        },
+        {
+          "w": "moon.",
+          "s": 36.591,
+          "e": 36.982
+        }
+      ]
+    },
+    {
+      "text": "So engineers fired it, shut it down for an hour and a half, then lit it again.",
+      "start": 37.202,
+      "end": 41.834,
+      "words": [
+        {
+          "w": "So",
+          "s": 37.202,
+          "e": 37.349
+        },
+        {
+          "w": "engineers",
+          "s": 37.349,
+          "e": 38.011
+        },
+        {
+          "w": "fired",
+          "s": 38.011,
+          "e": 38.379
+        },
+        {
+          "w": "it,",
+          "s": 38.379,
+          "e": 38.599
+        },
+        {
+          "w": "shut",
+          "s": 38.599,
+          "e": 38.893
+        },
+        {
+          "w": "it",
+          "s": 38.893,
+          "e": 39.04
+        },
+        {
+          "w": "down",
+          "s": 39.04,
+          "e": 39.334
+        },
+        {
+          "w": "for",
+          "s": 39.334,
+          "e": 39.555
+        },
+        {
+          "w": "an",
+          "s": 39.555,
+          "e": 39.702
+        },
+        {
+          "w": "hour",
+          "s": 39.702,
+          "e": 39.996
+        },
+        {
+          "w": "and",
+          "s": 39.996,
+          "e": 40.217
+        },
+        {
+          "w": "a",
+          "s": 40.217,
+          "e": 40.364
+        },
+        {
+          "w": "half,",
+          "s": 40.364,
+          "e": 40.731
+        },
+        {
+          "w": "then",
+          "s": 40.731,
+          "e": 41.025
+        },
+        {
+          "w": "lit",
+          "s": 41.025,
+          "e": 41.246
+        },
+        {
+          "w": "it",
+          "s": 41.246,
+          "e": 41.393
+        },
+        {
+          "w": "again.",
+          "s": 41.393,
+          "e": 41.834
+        }
+      ]
+    },
+    {
+      "text": "In 1965, every stage of the Saturn V passed its static firing.",
+      "start": 42.054,
+      "end": 47.496,
+      "words": [
+        {
+          "w": "In",
+          "s": 42.054,
+          "e": 42.263
+        },
+        {
+          "w": "1965,",
+          "s": 42.263,
+          "e": 42.787
+        },
+        {
+          "w": "every",
+          "s": 42.787,
+          "e": 43.31
+        },
+        {
+          "w": "stage",
+          "s": 43.31,
+          "e": 43.833
+        },
+        {
+          "w": "of",
+          "s": 43.833,
+          "e": 44.042
+        },
+        {
+          "w": "the",
+          "s": 44.042,
+          "e": 44.356
+        },
+        {
+          "w": "Saturn",
+          "s": 44.356,
+          "e": 44.984
+        },
+        {
+          "w": "V",
+          "s": 44.984,
+          "e": 45.194
+        },
+        {
+          "w": "passed",
+          "s": 45.194,
+          "e": 45.821
+        },
+        {
+          "w": "its",
+          "s": 45.821,
+          "e": 46.135
+        },
+        {
+          "w": "static",
+          "s": 46.135,
+          "e": 46.763
+        },
+        {
+          "w": "firing.",
+          "s": 46.763,
+          "e": 47.496
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 47.7
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.004
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261124-01/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261124-01-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261124-01/ccf-20261124-01.mp4"
 }

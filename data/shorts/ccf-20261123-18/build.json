@@ -1,7 +1,437 @@
 {
   "short_id": "ccf-20261123-18",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-23T17:01:30Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 174 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"b0bc29bda920dcdf79ce7112acd6e99d\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T23:46:55Z",
+  "duration": 24.273,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "Their boat flipped near Anacapa Island, and three people ended up in the water.",
+      "start": 0.05,
+      "end": 4.594,
+      "words": [
+        {
+          "w": "Their",
+          "s": 0.05,
+          "e": 0.394
+        },
+        {
+          "w": "boat",
+          "s": 0.394,
+          "e": 0.67
+        },
+        {
+          "w": "flipped",
+          "s": 0.67,
+          "e": 1.151
+        },
+        {
+          "w": "near",
+          "s": 1.151,
+          "e": 1.427
+        },
+        {
+          "w": "Anacapa",
+          "s": 1.427,
+          "e": 1.909
+        },
+        {
+          "w": "Island,",
+          "s": 1.909,
+          "e": 2.391
+        },
+        {
+          "w": "and",
+          "s": 2.391,
+          "e": 2.597
+        },
+        {
+          "w": "three",
+          "s": 2.597,
+          "e": 2.941
+        },
+        {
+          "w": "people",
+          "s": 2.941,
+          "e": 3.354
+        },
+        {
+          "w": "ended",
+          "s": 3.354,
+          "e": 3.699
+        },
+        {
+          "w": "up",
+          "s": 3.699,
+          "e": 3.836
+        },
+        {
+          "w": "in",
+          "s": 3.836,
+          "e": 3.974
+        },
+        {
+          "w": "the",
+          "s": 3.974,
+          "e": 4.181
+        },
+        {
+          "w": "water.",
+          "s": 4.181,
+          "e": 4.594
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard boat crew from Station Channel Islands Harbor reached the overturned hull.",
+      "start": 4.814,
+      "end": 10.228,
+      "words": [
+        {
+          "w": "A",
+          "s": 4.814,
+          "e": 4.956
+        },
+        {
+          "w": "Coast",
+          "s": 4.956,
+          "e": 5.312
+        },
+        {
+          "w": "Guard",
+          "s": 5.312,
+          "e": 5.668
+        },
+        {
+          "w": "boat",
+          "s": 5.668,
+          "e": 5.953
+        },
+        {
+          "w": "crew",
+          "s": 5.953,
+          "e": 6.238
+        },
+        {
+          "w": "from",
+          "s": 6.238,
+          "e": 6.523
+        },
+        {
+          "w": "Station",
+          "s": 6.523,
+          "e": 7.022
+        },
+        {
+          "w": "Channel",
+          "s": 7.022,
+          "e": 7.521
+        },
+        {
+          "w": "Islands",
+          "s": 7.521,
+          "e": 8.019
+        },
+        {
+          "w": "Harbor",
+          "s": 8.019,
+          "e": 8.447
+        },
+        {
+          "w": "reached",
+          "s": 8.447,
+          "e": 8.945
+        },
+        {
+          "w": "the",
+          "s": 8.945,
+          "e": 9.159
+        },
+        {
+          "w": "overturned",
+          "s": 9.159,
+          "e": 9.871
+        },
+        {
+          "w": "hull.",
+          "s": 9.871,
+          "e": 10.228
+        }
+      ]
+    },
+    {
+      "text": "A rescue swimmer from Point Mugu was there to help them.",
+      "start": 10.448,
+      "end": 13.807,
+      "words": [
+        {
+          "w": "A",
+          "s": 10.448,
+          "e": 10.591
+        },
+        {
+          "w": "rescue",
+          "s": 10.591,
+          "e": 11.019
+        },
+        {
+          "w": "swimmer",
+          "s": 11.019,
+          "e": 11.52
+        },
+        {
+          "w": "from",
+          "s": 11.52,
+          "e": 11.806
+        },
+        {
+          "w": "Point",
+          "s": 11.806,
+          "e": 12.163
+        },
+        {
+          "w": "Mugu",
+          "s": 12.163,
+          "e": 12.449
+        },
+        {
+          "w": "was",
+          "s": 12.449,
+          "e": 12.664
+        },
+        {
+          "w": "there",
+          "s": 12.664,
+          "e": 13.021
+        },
+        {
+          "w": "to",
+          "s": 13.021,
+          "e": 13.164
+        },
+        {
+          "w": "help",
+          "s": 13.164,
+          "e": 13.45
+        },
+        {
+          "w": "them.",
+          "s": 13.45,
+          "e": 13.807
+        }
+      ]
+    },
+    {
+      "text": "A flipped hull still floats, so crews tell boaters to stay with the boat.",
+      "start": 14.027,
+      "end": 18.275,
+      "words": [
+        {
+          "w": "A",
+          "s": 14.027,
+          "e": 14.166
+        },
+        {
+          "w": "flipped",
+          "s": 14.166,
+          "e": 14.654
+        },
+        {
+          "w": "hull",
+          "s": 14.654,
+          "e": 14.933
+        },
+        {
+          "w": "still",
+          "s": 14.933,
+          "e": 15.281
+        },
+        {
+          "w": "floats,",
+          "s": 15.281,
+          "e": 15.768
+        },
+        {
+          "w": "so",
+          "s": 15.768,
+          "e": 15.908
+        },
+        {
+          "w": "crews",
+          "s": 15.908,
+          "e": 16.256
+        },
+        {
+          "w": "tell",
+          "s": 16.256,
+          "e": 16.534
+        },
+        {
+          "w": "boaters",
+          "s": 16.534,
+          "e": 17.022
+        },
+        {
+          "w": "to",
+          "s": 17.022,
+          "e": 17.161
+        },
+        {
+          "w": "stay",
+          "s": 17.161,
+          "e": 17.44
+        },
+        {
+          "w": "with",
+          "s": 17.44,
+          "e": 17.718
+        },
+        {
+          "w": "the",
+          "s": 17.718,
+          "e": 17.927
+        },
+        {
+          "w": "boat.",
+          "s": 17.927,
+          "e": 18.275
+        }
+      ]
+    },
+    {
+      "text": "All three were pulled from the water and taken to Station Channel Islands, where medics waited.",
+      "start": 18.495,
+      "end": 24.073,
+      "words": [
+        {
+          "w": "All",
+          "s": 18.495,
+          "e": 18.705
+        },
+        {
+          "w": "three",
+          "s": 18.705,
+          "e": 19.053
+        },
+        {
+          "w": "were",
+          "s": 19.053,
+          "e": 19.332
+        },
+        {
+          "w": "pulled",
+          "s": 19.332,
+          "e": 19.75
+        },
+        {
+          "w": "from",
+          "s": 19.75,
+          "e": 20.029
+        },
+        {
+          "w": "the",
+          "s": 20.029,
+          "e": 20.239
+        },
+        {
+          "w": "water",
+          "s": 20.239,
+          "e": 20.587
+        },
+        {
+          "w": "and",
+          "s": 20.587,
+          "e": 20.796
+        },
+        {
+          "w": "taken",
+          "s": 20.796,
+          "e": 21.145
+        },
+        {
+          "w": "to",
+          "s": 21.145,
+          "e": 21.284
+        },
+        {
+          "w": "Station",
+          "s": 21.284,
+          "e": 21.772
+        },
+        {
+          "w": "Channel",
+          "s": 21.772,
+          "e": 22.26
+        },
+        {
+          "w": "Islands,",
+          "s": 22.26,
+          "e": 22.818
+        },
+        {
+          "w": "where",
+          "s": 22.818,
+          "e": 23.167
+        },
+        {
+          "w": "medics",
+          "s": 23.167,
+          "e": 23.585
+        },
+        {
+          "w": "waited.",
+          "s": 23.585,
+          "e": 24.073
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 24.3
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.027
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261123-18/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261123-18-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261123-18/ccf-20261123-18.mp4"
 }
