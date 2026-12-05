@@ -1,33 +1,33 @@
-# Playbook (computed 2026-12-04T22:42:53Z from 311 Shorts older than 48 hours)
+# Playbook (computed 2026-12-05T04:41:50Z from 313 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
 ## Do more of
-- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.65, 1 Shorts)
-- music: naval (+0.63, 15 Shorts)
-- story: army engineers' demolition training ends in a record blast (+0.42, 1 Shorts)
+- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.64, 1 Shorts)
+- music: naval (+0.62, 15 Shorts)
+- story: electromagnetic railgun test shot, muzzle fireball, high-speed camera of the projectile (+0.42, 1 Shorts)
 - story: pararescue team parachutes from an hc-130j into the open north pacific to reach a sick sailor (+0.42, 1 Shorts)
+- story: army engineers' demolition training ends in a record blast (+0.41, 1 Shorts)
 - story: nasa engineer rides the back seat of an f/a-18: afterburner takeoff, roll and loop, cockpit camera (+0.41, 1 Shorts)
 - story: three men on a capsized hull in open water, life ring and line to a rescue boat (+0.41, 1 Shorts)
-- story: experimental jet first supersonic flight (+0.4, 1 Shorts)
-- story: tsunami ghost ship sunk by coast guard cutter gunfire (+0.39, 1 Shorts)
+- story: experimental jet first supersonic flight (+0.39, 1 Shorts)
 
 ## Do less of
-- story: dog hoist from sinking boat (-0.54, 1 Shorts)
+- story: dog hoist from sinking boat (-0.55, 1 Shorts)
 - story: historic rocket test stand implosion (-0.49, 1 Shorts)
 - story: missing boaters clinging to a capsized hull (-0.47, 1 Shorts)
 - story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.46, 1 Shorts)
-- story: hurricane flood day, kids, elders and dogs airlifted by helicopter crews (-0.43, 1 Shorts)
+- story: hurricane flood day, kids, elders and dogs airlifted by helicopter crews (-0.42, 1 Shorts)
 - story: volcano eruption (-0.4, 2 Shorts)
 - story: security camera catches a tornado strike (-0.4, 1 Shorts)
 - story: katrina rooftop hoist, man and boy pulled out through a roof (-0.4, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 173524 views, 102% watched
-- Parachuting to a sick sailor at sea: 48914 views, 78% watched
-- Biggest blast on an Army base in 10 years: 24258 views, 89% watched
+- Raft in heavy seas, 40 miles out: 173576 views, 102% watched
+- Parachuting to a sick sailor at sea: 48915 views, 78% watched
+- Navy railgun fires with no gunpowder: 2032 views, 140% watched
+- Biggest blast on an Army base in 10 years: 24259 views, 89% watched
 - Flipped hull 11 miles out, 3 men on top: 47533 views, 81% watched
-- Engineer rides an F/A-18 through a loop: 41440 views, 83% watched
 
 ## Weakest Shorts
 - Florence: 67 people, 12 pets in one day: 131 views, 45% watched
@@ -36,5 +36,19 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - Saturn V test tower comes down: 59 views, 49% watched
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
 
-## Changed tonight
-- query weights for 103 searches
+## QA rejections this week (do not repeat these)
+- ccf-20261203-42: Vertical phone source where the underwater blasts are tiny and far away; the opening "spray" is barely visible.
+- ccf-20261203-43: Strong first frame, but then the same static launcher repeats, two blurry letterboxed shots follow, and the drone being hit is never shown.
+- ccf-20261203-44: Green water over the bow is good, but it is one fixed phone camera for 43 s with nothing changing between cuts.
+- ccf-20261203-45: Low-res FLIR; the same life-jacket shot repeats four times and one shot is abstract water texture.
+- ccf-20261203-47: The hoist cam shows the cable and empty water; the sailboat is only briefly visible and the person is never seen.
+- ccf-20261203-48: Opens on an empty field, mostly prep close-ups, and ends on an empty range with an inspection line that does not resolve.
+- ccf-20261204-02: The same night shot of the shrimp boat repeats five times in 19 s, and the sinking is never shown (ends on a letterboxed wide shot).
+- ccf-20261204-06: Mostly smoke and burned hillside with a soft opening frame, and the last line ("straight back over the fire") plays over a lake refill. It also repeats the Black Hawk bucket story of ccf-20261204-05, which is stronger.
+- ccf-20261204-08: The same bow shot repeats six times and the FLIR shots are letterboxed; the ship mostly sits at anchor.
+- ccf-20261204-09: The same spillway gates fill almost every frame for 28 s; there is no human hook or turn, and the outcome is just a flow number.
+- ccf-20261204-10: Opens on a blurry frame, then a routine training jump into a calm lake; the "specks" line plays over a letterboxed shot. Falls below the viral bar.
+- ccf-20261204-11: The same sandbag setup appears four times; mid-Short blasts are distant, and the outcome ("trained before taking part") does not resolve anything on screen.
+- ccf-20261204-16: Thirty-six seconds of the same window view of the eye, mostly in letterboxed fit layout. Striking image, but nothing changes from cut to cut.
+- ccf-20261204-17: The source is one 40 s static pier camera, so every cut is the same view, several in letterbox. Big story, but the footage cannot hold a Short; a different Bonhomme Richard video would be needed.
+- ccf-20261204-22: Good edit, but the same MOAB 2003 test drop was already uploaded as ccf-20261119-41.
