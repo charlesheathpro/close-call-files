@@ -1,9 +1,9 @@
 {
   "short_id": "ccf-20261202-35",
   "revision": 1,
-  "status": "ok",
-  "built_at": "2026-12-05T02:31:55Z",
-  "duration": 34.762,
+  "status": "checks_failed",
+  "built_at": "2026-12-05T02:56:34Z",
+  "duration": 34.759,
   "source_resolution": "1280x720",
   "timeline": [
     {
@@ -372,7 +372,7 @@
     {
       "text": "When the spray settled, only debris and foam were left.",
       "start": 26.721,
-      "end": 30.11,
+      "end": 30.108,
       "words": [
         {
           "w": "When",
@@ -392,99 +392,99 @@
         {
           "w": "settled,",
           "s": 27.605,
-          "e": 28.195
+          "e": 28.194
         },
         {
           "w": "only",
-          "s": 28.195,
-          "e": 28.489
+          "s": 28.194,
+          "e": 28.488
         },
         {
           "w": "debris",
-          "s": 28.489,
-          "e": 28.931
+          "s": 28.488,
+          "e": 28.93
         },
         {
           "w": "and",
-          "s": 28.931,
-          "e": 29.152
+          "s": 28.93,
+          "e": 29.151
         },
         {
           "w": "foam",
-          "s": 29.152,
-          "e": 29.447
+          "s": 29.151,
+          "e": 29.445
         },
         {
           "w": "were",
-          "s": 29.447,
-          "e": 29.741
+          "s": 29.445,
+          "e": 29.74
         },
         {
           "w": "left.",
-          "s": 29.741,
-          "e": 30.11
+          "s": 29.74,
+          "e": 30.108
         }
       ]
     },
     {
       "text": "The QUICKSINK test succeeded, and the full scale vessel was destroyed.",
-      "start": 30.33,
-      "end": 34.562,
+      "start": 30.328,
+      "end": 34.559,
       "words": [
         {
           "w": "The",
-          "s": 30.33,
-          "e": 30.541
+          "s": 30.328,
+          "e": 30.539
         },
         {
           "w": "QUICKSINK",
-          "s": 30.541,
-          "e": 31.176
+          "s": 30.539,
+          "e": 31.174
         },
         {
           "w": "test",
-          "s": 31.176,
-          "e": 31.458
+          "s": 31.174,
+          "e": 31.456
         },
         {
           "w": "succeeded,",
-          "s": 31.458,
-          "e": 32.163
+          "s": 31.456,
+          "e": 32.161
         },
         {
           "w": "and",
-          "s": 32.163,
-          "e": 32.375
+          "s": 32.161,
+          "e": 32.373
         },
         {
           "w": "the",
-          "s": 32.375,
-          "e": 32.587
+          "s": 32.373,
+          "e": 32.585
         },
         {
           "w": "full",
-          "s": 32.587,
-          "e": 32.869
+          "s": 32.585,
+          "e": 32.867
         },
         {
           "w": "scale",
-          "s": 32.869,
-          "e": 33.221
+          "s": 32.867,
+          "e": 33.219
         },
         {
           "w": "vessel",
-          "s": 33.221,
-          "e": 33.645
+          "s": 33.219,
+          "e": 33.643
         },
         {
           "w": "was",
-          "s": 33.645,
-          "e": 33.856
+          "s": 33.643,
+          "e": 33.854
         },
         {
           "w": "destroyed.",
-          "s": 33.856,
-          "e": 34.562
+          "s": 33.854,
+          "e": 34.559
         }
       ]
     }
@@ -500,19 +500,19 @@
     },
     "av_sync": {
       "ok": true,
-      "value": 0.004
+      "value": 0.007
     },
     "fits_narration": {
       "ok": true,
-      "value": 0.2
+      "value": 0.21
     },
     "loudness": {
       "ok": true,
       "value": -14.0
     },
     "true_peak": {
-      "ok": true,
-      "value": -2.3
+      "ok": false,
+      "value": -0.5
     },
     "dead_air": {
       "ok": true,
@@ -532,8 +532,10 @@
       "value": []
     }
   },
-  "failed_checks": [],
+  "failed_checks": [
+    "true_peak"
+  ],
   "render_sheet": "data/shorts/ccf-20261202-35/render_sheet.jpg",
-  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261202-35-r1.mp4",
+  "asset_url": null,
   "local_path": "/home/runner/work/_temp/ccf/ccf-20261202-35/ccf-20261202-35.mp4"
 }
