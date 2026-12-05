@@ -1,7 +1,661 @@
 {
   "short_id": "ccf-20261130-28",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T01:04:06Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 268 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"7afbe62d1855040fc257e8f2979ecd7c\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T09:40:41Z",
+  "duration": 42.887,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "One Army crew member called this one of the most dangerous runways in the world.",
+      "start": 0.05,
+      "end": 5.394,
+      "words": [
+        {
+          "w": "One",
+          "s": 0.05,
+          "e": 0.293
+        },
+        {
+          "w": "Army",
+          "s": 0.293,
+          "e": 0.617
+        },
+        {
+          "w": "crew",
+          "s": 0.617,
+          "e": 0.941
+        },
+        {
+          "w": "member",
+          "s": 0.941,
+          "e": 1.427
+        },
+        {
+          "w": "called",
+          "s": 1.427,
+          "e": 1.912
+        },
+        {
+          "w": "this",
+          "s": 1.912,
+          "e": 2.236
+        },
+        {
+          "w": "one",
+          "s": 2.236,
+          "e": 2.479
+        },
+        {
+          "w": "of",
+          "s": 2.479,
+          "e": 2.641
+        },
+        {
+          "w": "the",
+          "s": 2.641,
+          "e": 2.884
+        },
+        {
+          "w": "most",
+          "s": 2.884,
+          "e": 3.208
+        },
+        {
+          "w": "dangerous",
+          "s": 3.208,
+          "e": 3.937
+        },
+        {
+          "w": "runways",
+          "s": 3.937,
+          "e": 4.503
+        },
+        {
+          "w": "in",
+          "s": 4.503,
+          "e": 4.665
+        },
+        {
+          "w": "the",
+          "s": 4.665,
+          "e": 4.908
+        },
+        {
+          "w": "world.",
+          "s": 4.908,
+          "e": 5.394
+        }
+      ]
+    },
+    {
+      "text": "It is the deck of the USS Essex, an amphibious assault ship in the Pacific near Hawaii.",
+      "start": 5.614,
+      "end": 11.595,
+      "words": [
+        {
+          "w": "It",
+          "s": 5.614,
+          "e": 5.783
+        },
+        {
+          "w": "is",
+          "s": 5.783,
+          "e": 5.951
+        },
+        {
+          "w": "the",
+          "s": 5.951,
+          "e": 6.204
+        },
+        {
+          "w": "deck",
+          "s": 6.204,
+          "e": 6.541
+        },
+        {
+          "w": "of",
+          "s": 6.541,
+          "e": 6.709
+        },
+        {
+          "w": "the",
+          "s": 6.709,
+          "e": 6.962
+        },
+        {
+          "w": "USS",
+          "s": 6.962,
+          "e": 7.215
+        },
+        {
+          "w": "Essex,",
+          "s": 7.215,
+          "e": 7.72
+        },
+        {
+          "w": "an",
+          "s": 7.72,
+          "e": 7.889
+        },
+        {
+          "w": "amphibious",
+          "s": 7.889,
+          "e": 8.731
+        },
+        {
+          "w": "assault",
+          "s": 8.731,
+          "e": 9.321
+        },
+        {
+          "w": "ship",
+          "s": 9.321,
+          "e": 9.658
+        },
+        {
+          "w": "in",
+          "s": 9.658,
+          "e": 9.826
+        },
+        {
+          "w": "the",
+          "s": 9.826,
+          "e": 10.079
+        },
+        {
+          "w": "Pacific",
+          "s": 10.079,
+          "e": 10.669
+        },
+        {
+          "w": "near",
+          "s": 10.669,
+          "e": 11.006
+        },
+        {
+          "w": "Hawaii.",
+          "s": 11.006,
+          "e": 11.595
+        }
+      ]
+    },
+    {
+      "text": "In July twenty twenty six, Army Apaches, a Black Hawk and a Chinook practiced landing on it during RIMPAC, the world's largest maritime exercise.",
+      "start": 11.815,
+      "end": 22.59,
+      "words": [
+        {
+          "w": "In",
+          "s": 11.815,
+          "e": 11.989
+        },
+        {
+          "w": "July",
+          "s": 11.989,
+          "e": 12.337
+        },
+        {
+          "w": "twenty",
+          "s": 12.337,
+          "e": 12.858
+        },
+        {
+          "w": "twenty",
+          "s": 12.858,
+          "e": 13.379
+        },
+        {
+          "w": "six,",
+          "s": 13.379,
+          "e": 13.727
+        },
+        {
+          "w": "Army",
+          "s": 13.727,
+          "e": 14.075
+        },
+        {
+          "w": "Apaches,",
+          "s": 14.075,
+          "e": 14.77
+        },
+        {
+          "w": "a",
+          "s": 14.77,
+          "e": 14.943
+        },
+        {
+          "w": "Black",
+          "s": 14.943,
+          "e": 15.378
+        },
+        {
+          "w": "Hawk",
+          "s": 15.378,
+          "e": 15.725
+        },
+        {
+          "w": "and",
+          "s": 15.725,
+          "e": 15.986
+        },
+        {
+          "w": "a",
+          "s": 15.986,
+          "e": 16.16
+        },
+        {
+          "w": "Chinook",
+          "s": 16.16,
+          "e": 16.768
+        },
+        {
+          "w": "practiced",
+          "s": 16.768,
+          "e": 17.55
+        },
+        {
+          "w": "landing",
+          "s": 17.55,
+          "e": 18.158
+        },
+        {
+          "w": "on",
+          "s": 18.158,
+          "e": 18.332
+        },
+        {
+          "w": "it",
+          "s": 18.332,
+          "e": 18.506
+        },
+        {
+          "w": "during",
+          "s": 18.506,
+          "e": 19.027
+        },
+        {
+          "w": "RIMPAC,",
+          "s": 19.027,
+          "e": 19.636
+        },
+        {
+          "w": "the",
+          "s": 19.636,
+          "e": 19.896
+        },
+        {
+          "w": "world's",
+          "s": 19.896,
+          "e": 20.505
+        },
+        {
+          "w": "largest",
+          "s": 20.505,
+          "e": 21.113
+        },
+        {
+          "w": "maritime",
+          "s": 21.113,
+          "e": 21.808
+        },
+        {
+          "w": "exercise.",
+          "s": 21.808,
+          "e": 22.59
+        }
+      ]
+    },
+    {
+      "text": "On land, a runway holds still. Out here, as one aviator put it, the airport is moving.",
+      "start": 22.81,
+      "end": 28.947,
+      "words": [
+        {
+          "w": "On",
+          "s": 22.81,
+          "e": 22.983
+        },
+        {
+          "w": "land,",
+          "s": 22.983,
+          "e": 23.415
+        },
+        {
+          "w": "a",
+          "s": 23.415,
+          "e": 23.588
+        },
+        {
+          "w": "runway",
+          "s": 23.588,
+          "e": 24.107
+        },
+        {
+          "w": "holds",
+          "s": 24.107,
+          "e": 24.539
+        },
+        {
+          "w": "still.",
+          "s": 24.539,
+          "e": 25.057
+        },
+        {
+          "w": "Out",
+          "s": 25.057,
+          "e": 25.317
+        },
+        {
+          "w": "here,",
+          "s": 25.317,
+          "e": 25.749
+        },
+        {
+          "w": "as",
+          "s": 25.749,
+          "e": 25.922
+        },
+        {
+          "w": "one",
+          "s": 25.922,
+          "e": 26.181
+        },
+        {
+          "w": "aviator",
+          "s": 26.181,
+          "e": 26.786
+        },
+        {
+          "w": "put",
+          "s": 26.786,
+          "e": 27.045
+        },
+        {
+          "w": "it,",
+          "s": 27.045,
+          "e": 27.305
+        },
+        {
+          "w": "the",
+          "s": 27.305,
+          "e": 27.564
+        },
+        {
+          "w": "airport",
+          "s": 27.564,
+          "e": 28.169
+        },
+        {
+          "w": "is",
+          "s": 28.169,
+          "e": 28.342
+        },
+        {
+          "w": "moving.",
+          "s": 28.342,
+          "e": 28.947
+        }
+      ]
+    },
+    {
+      "text": "A sailor on deck guides every pilot down with hand signals, because the crew cannot see the spot under the aircraft.",
+      "start": 29.167,
+      "end": 36.717,
+      "words": [
+        {
+          "w": "A",
+          "s": 29.167,
+          "e": 29.322
+        },
+        {
+          "w": "sailor",
+          "s": 29.322,
+          "e": 29.789
+        },
+        {
+          "w": "on",
+          "s": 29.789,
+          "e": 29.945
+        },
+        {
+          "w": "deck",
+          "s": 29.945,
+          "e": 30.256
+        },
+        {
+          "w": "guides",
+          "s": 30.256,
+          "e": 30.723
+        },
+        {
+          "w": "every",
+          "s": 30.723,
+          "e": 31.113
+        },
+        {
+          "w": "pilot",
+          "s": 31.113,
+          "e": 31.502
+        },
+        {
+          "w": "down",
+          "s": 31.502,
+          "e": 31.813
+        },
+        {
+          "w": "with",
+          "s": 31.813,
+          "e": 32.125
+        },
+        {
+          "w": "hand",
+          "s": 32.125,
+          "e": 32.436
+        },
+        {
+          "w": "signals,",
+          "s": 32.436,
+          "e": 33.059
+        },
+        {
+          "w": "because",
+          "s": 33.059,
+          "e": 33.603
+        },
+        {
+          "w": "the",
+          "s": 33.603,
+          "e": 33.837
+        },
+        {
+          "w": "crew",
+          "s": 33.837,
+          "e": 34.148
+        },
+        {
+          "w": "cannot",
+          "s": 34.148,
+          "e": 34.615
+        },
+        {
+          "w": "see",
+          "s": 34.615,
+          "e": 34.849
+        },
+        {
+          "w": "the",
+          "s": 34.849,
+          "e": 35.082
+        },
+        {
+          "w": "spot",
+          "s": 35.082,
+          "e": 35.394
+        },
+        {
+          "w": "under",
+          "s": 35.394,
+          "e": 35.783
+        },
+        {
+          "w": "the",
+          "s": 35.783,
+          "e": 36.016
+        },
+        {
+          "w": "aircraft.",
+          "s": 36.016,
+          "e": 36.717
+        }
+      ]
+    },
+    {
+      "text": "The aviators called each deck landing a no fail task.",
+      "start": 36.937,
+      "end": 40.296,
+      "words": [
+        {
+          "w": "The",
+          "s": 36.937,
+          "e": 37.161
+        },
+        {
+          "w": "aviators",
+          "s": 37.161,
+          "e": 37.758
+        },
+        {
+          "w": "called",
+          "s": 37.758,
+          "e": 38.206
+        },
+        {
+          "w": "each",
+          "s": 38.206,
+          "e": 38.504
+        },
+        {
+          "w": "deck",
+          "s": 38.504,
+          "e": 38.803
+        },
+        {
+          "w": "landing",
+          "s": 38.803,
+          "e": 39.325
+        },
+        {
+          "w": "a",
+          "s": 39.325,
+          "e": 39.475
+        },
+        {
+          "w": "no",
+          "s": 39.475,
+          "e": 39.624
+        },
+        {
+          "w": "fail",
+          "s": 39.624,
+          "e": 39.922
+        },
+        {
+          "w": "task.",
+          "s": 39.922,
+          "e": 40.296
+        }
+      ]
+    },
+    {
+      "text": "All of them landed aboard the Essex.",
+      "start": 40.516,
+      "end": 42.687,
+      "words": [
+        {
+          "w": "All",
+          "s": 40.516,
+          "e": 40.733
+        },
+        {
+          "w": "of",
+          "s": 40.733,
+          "e": 40.877
+        },
+        {
+          "w": "them",
+          "s": 40.877,
+          "e": 41.167
+        },
+        {
+          "w": "landed",
+          "s": 41.167,
+          "e": 41.601
+        },
+        {
+          "w": "aboard",
+          "s": 41.601,
+          "e": 42.036
+        },
+        {
+          "w": "the",
+          "s": 42.036,
+          "e": 42.253
+        },
+        {
+          "w": "Essex.",
+          "s": 42.253,
+          "e": 42.687
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 42.9
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.013
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-28/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-28-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-28/ccf-20261130-28.mp4"
 }

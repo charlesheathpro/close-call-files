@@ -1,7 +1,626 @@
 {
   "short_id": "ccf-20261130-23",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T21:04:29Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 267 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"d46f389b97d5f4162a95ad5bc512eae9\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T09:51:32Z",
+  "duration": 39.549,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "The space station flew right over the eye of a Category 4 hurricane.",
+      "start": 0.05,
+      "end": 4.273,
+      "words": [
+        {
+          "w": "The",
+          "s": 0.05,
+          "e": 0.268
+        },
+        {
+          "w": "space",
+          "s": 0.268,
+          "e": 0.633
+        },
+        {
+          "w": "station",
+          "s": 0.633,
+          "e": 1.142
+        },
+        {
+          "w": "flew",
+          "s": 1.142,
+          "e": 1.434
+        },
+        {
+          "w": "right",
+          "s": 1.434,
+          "e": 1.798
+        },
+        {
+          "w": "over",
+          "s": 1.798,
+          "e": 2.089
+        },
+        {
+          "w": "the",
+          "s": 2.089,
+          "e": 2.307
+        },
+        {
+          "w": "eye",
+          "s": 2.307,
+          "e": 2.526
+        },
+        {
+          "w": "of",
+          "s": 2.526,
+          "e": 2.671
+        },
+        {
+          "w": "a",
+          "s": 2.671,
+          "e": 2.817
+        },
+        {
+          "w": "Category",
+          "s": 2.817,
+          "e": 3.4
+        },
+        {
+          "w": "4",
+          "s": 3.4,
+          "e": 3.545
+        },
+        {
+          "w": "hurricane.",
+          "s": 3.545,
+          "e": 4.273
+        }
+      ]
+    },
+    {
+      "text": "This was Hurricane Milton on October ninth, twenty twenty four, over the eastern Gulf of Mexico.",
+      "start": 4.493,
+      "end": 11.019,
+      "words": [
+        {
+          "w": "This",
+          "s": 4.493,
+          "e": 4.816
+        },
+        {
+          "w": "was",
+          "s": 4.816,
+          "e": 5.057
+        },
+        {
+          "w": "Hurricane",
+          "s": 5.057,
+          "e": 5.782
+        },
+        {
+          "w": "Milton",
+          "s": 5.782,
+          "e": 6.266
+        },
+        {
+          "w": "on",
+          "s": 6.266,
+          "e": 6.427
+        },
+        {
+          "w": "October",
+          "s": 6.427,
+          "e": 6.991
+        },
+        {
+          "w": "ninth,",
+          "s": 6.991,
+          "e": 7.474
+        },
+        {
+          "w": "twenty",
+          "s": 7.474,
+          "e": 7.958
+        },
+        {
+          "w": "twenty",
+          "s": 7.958,
+          "e": 8.441
+        },
+        {
+          "w": "four,",
+          "s": 8.441,
+          "e": 8.844
+        },
+        {
+          "w": "over",
+          "s": 8.844,
+          "e": 9.166
+        },
+        {
+          "w": "the",
+          "s": 9.166,
+          "e": 9.408
+        },
+        {
+          "w": "eastern",
+          "s": 9.408,
+          "e": 9.972
+        },
+        {
+          "w": "Gulf",
+          "s": 9.972,
+          "e": 10.294
+        },
+        {
+          "w": "of",
+          "s": 10.294,
+          "e": 10.455
+        },
+        {
+          "w": "Mexico.",
+          "s": 10.455,
+          "e": 11.019
+        }
+      ]
+    },
+    {
+      "text": "At the moment of the flyover, its winds were one hundred fifty five miles an hour.",
+      "start": 11.239,
+      "end": 16.227,
+      "words": [
+        {
+          "w": "At",
+          "s": 11.239,
+          "e": 11.388
+        },
+        {
+          "w": "the",
+          "s": 11.388,
+          "e": 11.611
+        },
+        {
+          "w": "moment",
+          "s": 11.611,
+          "e": 12.058
+        },
+        {
+          "w": "of",
+          "s": 12.058,
+          "e": 12.207
+        },
+        {
+          "w": "the",
+          "s": 12.207,
+          "e": 12.43
+        },
+        {
+          "w": "flyover,",
+          "s": 12.43,
+          "e": 13.026
+        },
+        {
+          "w": "its",
+          "s": 13.026,
+          "e": 13.249
+        },
+        {
+          "w": "winds",
+          "s": 13.249,
+          "e": 13.621
+        },
+        {
+          "w": "were",
+          "s": 13.621,
+          "e": 13.919
+        },
+        {
+          "w": "one",
+          "s": 13.919,
+          "e": 14.142
+        },
+        {
+          "w": "hundred",
+          "s": 14.142,
+          "e": 14.664
+        },
+        {
+          "w": "fifty",
+          "s": 14.664,
+          "e": 15.036
+        },
+        {
+          "w": "five",
+          "s": 15.036,
+          "e": 15.334
+        },
+        {
+          "w": "miles",
+          "s": 15.334,
+          "e": 15.706
+        },
+        {
+          "w": "an",
+          "s": 15.706,
+          "e": 15.855
+        },
+        {
+          "w": "hour.",
+          "s": 15.855,
+          "e": 16.227
+        }
+      ]
+    },
+    {
+      "text": "It was moving northeast at sixteen miles an hour, toward the west central coast of Florida.",
+      "start": 16.447,
+      "end": 22.164,
+      "words": [
+        {
+          "w": "It",
+          "s": 16.447,
+          "e": 16.597
+        },
+        {
+          "w": "was",
+          "s": 16.597,
+          "e": 16.823
+        },
+        {
+          "w": "moving",
+          "s": 16.823,
+          "e": 17.274
+        },
+        {
+          "w": "northeast",
+          "s": 17.274,
+          "e": 17.951
+        },
+        {
+          "w": "at",
+          "s": 17.951,
+          "e": 18.102
+        },
+        {
+          "w": "sixteen",
+          "s": 18.102,
+          "e": 18.628
+        },
+        {
+          "w": "miles",
+          "s": 18.628,
+          "e": 19.004
+        },
+        {
+          "w": "an",
+          "s": 19.004,
+          "e": 19.155
+        },
+        {
+          "w": "hour,",
+          "s": 19.155,
+          "e": 19.531
+        },
+        {
+          "w": "toward",
+          "s": 19.531,
+          "e": 19.982
+        },
+        {
+          "w": "the",
+          "s": 19.982,
+          "e": 20.208
+        },
+        {
+          "w": "west",
+          "s": 20.208,
+          "e": 20.509
+        },
+        {
+          "w": "central",
+          "s": 20.509,
+          "e": 21.035
+        },
+        {
+          "w": "coast",
+          "s": 21.035,
+          "e": 21.411
+        },
+        {
+          "w": "of",
+          "s": 21.411,
+          "e": 21.562
+        },
+        {
+          "w": "Florida.",
+          "s": 21.562,
+          "e": 22.164
+        }
+      ]
+    },
+    {
+      "text": "Those rings are bands of thunderstorms spiraling around the eye, where sinking air keeps the center clear.",
+      "start": 22.384,
+      "end": 28.851,
+      "words": [
+        {
+          "w": "Those",
+          "s": 22.384,
+          "e": 22.743
+        },
+        {
+          "w": "rings",
+          "s": 22.743,
+          "e": 23.102
+        },
+        {
+          "w": "are",
+          "s": 23.102,
+          "e": 23.318
+        },
+        {
+          "w": "bands",
+          "s": 23.318,
+          "e": 23.677
+        },
+        {
+          "w": "of",
+          "s": 23.677,
+          "e": 23.821
+        },
+        {
+          "w": "thunderstorms",
+          "s": 23.821,
+          "e": 24.755
+        },
+        {
+          "w": "spiraling",
+          "s": 24.755,
+          "e": 25.402
+        },
+        {
+          "w": "around",
+          "s": 25.402,
+          "e": 25.833
+        },
+        {
+          "w": "the",
+          "s": 25.833,
+          "e": 26.048
+        },
+        {
+          "w": "eye,",
+          "s": 26.048,
+          "e": 26.336
+        },
+        {
+          "w": "where",
+          "s": 26.336,
+          "e": 26.695
+        },
+        {
+          "w": "sinking",
+          "s": 26.695,
+          "e": 27.198
+        },
+        {
+          "w": "air",
+          "s": 27.198,
+          "e": 27.414
+        },
+        {
+          "w": "keeps",
+          "s": 27.414,
+          "e": 27.773
+        },
+        {
+          "w": "the",
+          "s": 27.773,
+          "e": 27.989
+        },
+        {
+          "w": "center",
+          "s": 27.989,
+          "e": 28.42
+        },
+        {
+          "w": "clear.",
+          "s": 28.42,
+          "e": 28.851
+        }
+      ]
+    },
+    {
+      "text": "The station's outside cameras caught it that morning, at eight fifty one.",
+      "start": 29.071,
+      "end": 33.195,
+      "words": [
+        {
+          "w": "The",
+          "s": 29.071,
+          "e": 29.27
+        },
+        {
+          "w": "station's",
+          "s": 29.27,
+          "e": 29.869
+        },
+        {
+          "w": "outside",
+          "s": 29.869,
+          "e": 30.335
+        },
+        {
+          "w": "cameras",
+          "s": 30.335,
+          "e": 30.8
+        },
+        {
+          "w": "caught",
+          "s": 30.8,
+          "e": 31.199
+        },
+        {
+          "w": "it",
+          "s": 31.199,
+          "e": 31.332
+        },
+        {
+          "w": "that",
+          "s": 31.332,
+          "e": 31.598
+        },
+        {
+          "w": "morning,",
+          "s": 31.598,
+          "e": 32.13
+        },
+        {
+          "w": "at",
+          "s": 32.13,
+          "e": 32.263
+        },
+        {
+          "w": "eight",
+          "s": 32.263,
+          "e": 32.596
+        },
+        {
+          "w": "fifty",
+          "s": 32.596,
+          "e": 32.929
+        },
+        {
+          "w": "one.",
+          "s": 32.929,
+          "e": 33.195
+        }
+      ]
+    },
+    {
+      "text": "That night, Milton made landfall near Siesta Key, Florida, as a Category 3 hurricane.",
+      "start": 33.415,
+      "end": 39.349,
+      "words": [
+        {
+          "w": "That",
+          "s": 33.415,
+          "e": 33.735
+        },
+        {
+          "w": "night,",
+          "s": 33.735,
+          "e": 34.217
+        },
+        {
+          "w": "Milton",
+          "s": 34.217,
+          "e": 34.698
+        },
+        {
+          "w": "made",
+          "s": 34.698,
+          "e": 35.018
+        },
+        {
+          "w": "landfall",
+          "s": 35.018,
+          "e": 35.66
+        },
+        {
+          "w": "near",
+          "s": 35.66,
+          "e": 35.981
+        },
+        {
+          "w": "Siesta",
+          "s": 35.981,
+          "e": 36.462
+        },
+        {
+          "w": "Key,",
+          "s": 36.462,
+          "e": 36.783
+        },
+        {
+          "w": "Florida,",
+          "s": 36.783,
+          "e": 37.424
+        },
+        {
+          "w": "as",
+          "s": 37.424,
+          "e": 37.585
+        },
+        {
+          "w": "a",
+          "s": 37.585,
+          "e": 37.745
+        },
+        {
+          "w": "Category",
+          "s": 37.745,
+          "e": 38.387
+        },
+        {
+          "w": "3",
+          "s": 38.387,
+          "e": 38.547
+        },
+        {
+          "w": "hurricane.",
+          "s": 38.547,
+          "e": 39.349
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 39.57
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.017
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-23/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-23-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-23/ccf-20261130-23.mp4"
 }

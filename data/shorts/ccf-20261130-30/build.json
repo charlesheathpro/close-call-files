@@ -1,7 +1,661 @@
 {
   "short_id": "ccf-20261130-30",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T05:03:45Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 284 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"6c37840485bd4fe284c05e7606d2ac1a\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T09:36:37Z",
+  "duration": 42.103,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "The patient was the captain, and his ship was an oil tanker one thousand ninety-two feet long.",
+      "start": 0.05,
+      "end": 5.658,
+      "words": [
+        {
+          "w": "The",
+          "s": 0.05,
+          "e": 0.266
+        },
+        {
+          "w": "patient",
+          "s": 0.266,
+          "e": 0.769
+        },
+        {
+          "w": "was",
+          "s": 0.769,
+          "e": 0.985
+        },
+        {
+          "w": "the",
+          "s": 0.985,
+          "e": 1.2
+        },
+        {
+          "w": "captain,",
+          "s": 1.2,
+          "e": 1.776
+        },
+        {
+          "w": "and",
+          "s": 1.776,
+          "e": 1.991
+        },
+        {
+          "w": "his",
+          "s": 1.991,
+          "e": 2.207
+        },
+        {
+          "w": "ship",
+          "s": 2.207,
+          "e": 2.495
+        },
+        {
+          "w": "was",
+          "s": 2.495,
+          "e": 2.71
+        },
+        {
+          "w": "an",
+          "s": 2.71,
+          "e": 2.854
+        },
+        {
+          "w": "oil",
+          "s": 2.854,
+          "e": 3.07
+        },
+        {
+          "w": "tanker",
+          "s": 3.07,
+          "e": 3.501
+        },
+        {
+          "w": "one",
+          "s": 3.501,
+          "e": 3.717
+        },
+        {
+          "w": "thousand",
+          "s": 3.717,
+          "e": 4.292
+        },
+        {
+          "w": "ninety-two",
+          "s": 4.292,
+          "e": 5.011
+        },
+        {
+          "w": "feet",
+          "s": 5.011,
+          "e": 5.299
+        },
+        {
+          "w": "long.",
+          "s": 5.299,
+          "e": 5.658
+        }
+      ]
+    },
+    {
+      "text": "About forty miles west of Escondido, California, the master of the Genmar Zeus was in constant, severe stomach pain.",
+      "start": 5.878,
+      "end": 14.028,
+      "words": [
+        {
+          "w": "About",
+          "s": 5.878,
+          "e": 6.294
+        },
+        {
+          "w": "forty",
+          "s": 6.294,
+          "e": 6.71
+        },
+        {
+          "w": "miles",
+          "s": 6.71,
+          "e": 7.126
+        },
+        {
+          "w": "west",
+          "s": 7.126,
+          "e": 7.458
+        },
+        {
+          "w": "of",
+          "s": 7.458,
+          "e": 7.625
+        },
+        {
+          "w": "Escondido,",
+          "s": 7.625,
+          "e": 8.456
+        },
+        {
+          "w": "California,",
+          "s": 8.456,
+          "e": 9.371
+        },
+        {
+          "w": "the",
+          "s": 9.371,
+          "e": 9.621
+        },
+        {
+          "w": "master",
+          "s": 9.621,
+          "e": 10.119
+        },
+        {
+          "w": "of",
+          "s": 10.119,
+          "e": 10.286
+        },
+        {
+          "w": "the",
+          "s": 10.286,
+          "e": 10.535
+        },
+        {
+          "w": "Genmar",
+          "s": 10.535,
+          "e": 11.034
+        },
+        {
+          "w": "Zeus",
+          "s": 11.034,
+          "e": 11.367
+        },
+        {
+          "w": "was",
+          "s": 11.367,
+          "e": 11.616
+        },
+        {
+          "w": "in",
+          "s": 11.616,
+          "e": 11.783
+        },
+        {
+          "w": "constant,",
+          "s": 11.783,
+          "e": 12.531
+        },
+        {
+          "w": "severe",
+          "s": 12.531,
+          "e": 13.03
+        },
+        {
+          "w": "stomach",
+          "s": 13.03,
+          "e": 13.612
+        },
+        {
+          "w": "pain.",
+          "s": 13.612,
+          "e": 14.028
+        }
+      ]
+    },
+    {
+      "text": "His chief mate called the Coast Guard on radio channel sixteen.",
+      "start": 14.248,
+      "end": 18.126,
+      "words": [
+        {
+          "w": "His",
+          "s": 14.248,
+          "e": 14.467
+        },
+        {
+          "w": "chief",
+          "s": 14.467,
+          "e": 14.833
+        },
+        {
+          "w": "mate",
+          "s": 14.833,
+          "e": 15.126
+        },
+        {
+          "w": "called",
+          "s": 15.126,
+          "e": 15.565
+        },
+        {
+          "w": "the",
+          "s": 15.565,
+          "e": 15.784
+        },
+        {
+          "w": "Coast",
+          "s": 15.784,
+          "e": 16.15
+        },
+        {
+          "w": "Guard",
+          "s": 16.15,
+          "e": 16.516
+        },
+        {
+          "w": "on",
+          "s": 16.516,
+          "e": 16.662
+        },
+        {
+          "w": "radio",
+          "s": 16.662,
+          "e": 17.028
+        },
+        {
+          "w": "channel",
+          "s": 17.028,
+          "e": 17.54
+        },
+        {
+          "w": "sixteen.",
+          "s": 17.54,
+          "e": 18.126
+        }
+      ]
+    },
+    {
+      "text": "Channel sixteen is the marine distress and calling channel, and the Coast Guard listens to it around the clock.",
+      "start": 18.346,
+      "end": 25.347,
+      "words": [
+        {
+          "w": "Channel",
+          "s": 18.346,
+          "e": 18.873
+        },
+        {
+          "w": "sixteen",
+          "s": 18.873,
+          "e": 19.4
+        },
+        {
+          "w": "is",
+          "s": 19.4,
+          "e": 19.55
+        },
+        {
+          "w": "the",
+          "s": 19.55,
+          "e": 19.776
+        },
+        {
+          "w": "marine",
+          "s": 19.776,
+          "e": 20.228
+        },
+        {
+          "w": "distress",
+          "s": 20.228,
+          "e": 20.83
+        },
+        {
+          "w": "and",
+          "s": 20.83,
+          "e": 21.056
+        },
+        {
+          "w": "calling",
+          "s": 21.056,
+          "e": 21.583
+        },
+        {
+          "w": "channel,",
+          "s": 21.583,
+          "e": 22.185
+        },
+        {
+          "w": "and",
+          "s": 22.185,
+          "e": 22.411
+        },
+        {
+          "w": "the",
+          "s": 22.411,
+          "e": 22.637
+        },
+        {
+          "w": "Coast",
+          "s": 22.637,
+          "e": 23.013
+        },
+        {
+          "w": "Guard",
+          "s": 23.013,
+          "e": 23.39
+        },
+        {
+          "w": "listens",
+          "s": 23.39,
+          "e": 23.916
+        },
+        {
+          "w": "to",
+          "s": 23.916,
+          "e": 24.067
+        },
+        {
+          "w": "it",
+          "s": 24.067,
+          "e": 24.218
+        },
+        {
+          "w": "around",
+          "s": 24.218,
+          "e": 24.669
+        },
+        {
+          "w": "the",
+          "s": 24.669,
+          "e": 24.895
+        },
+        {
+          "w": "clock.",
+          "s": 24.895,
+          "e": 25.347
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard helicopter crew from Sector San Diego lowered a rescue swimmer down onto the deck.",
+      "start": 25.567,
+      "end": 31.847,
+      "words": [
+        {
+          "w": "A",
+          "s": 25.567,
+          "e": 25.72
+        },
+        {
+          "w": "Coast",
+          "s": 25.72,
+          "e": 26.103
+        },
+        {
+          "w": "Guard",
+          "s": 26.103,
+          "e": 26.486
+        },
+        {
+          "w": "helicopter",
+          "s": 26.486,
+          "e": 27.252
+        },
+        {
+          "w": "crew",
+          "s": 27.252,
+          "e": 27.558
+        },
+        {
+          "w": "from",
+          "s": 27.558,
+          "e": 27.865
+        },
+        {
+          "w": "Sector",
+          "s": 27.865,
+          "e": 28.324
+        },
+        {
+          "w": "San",
+          "s": 28.324,
+          "e": 28.554
+        },
+        {
+          "w": "Diego",
+          "s": 28.554,
+          "e": 28.937
+        },
+        {
+          "w": "lowered",
+          "s": 28.937,
+          "e": 29.473
+        },
+        {
+          "w": "a",
+          "s": 29.473,
+          "e": 29.626
+        },
+        {
+          "w": "rescue",
+          "s": 29.626,
+          "e": 30.086
+        },
+        {
+          "w": "swimmer",
+          "s": 30.086,
+          "e": 30.622
+        },
+        {
+          "w": "down",
+          "s": 30.622,
+          "e": 30.928
+        },
+        {
+          "w": "onto",
+          "s": 30.928,
+          "e": 31.234
+        },
+        {
+          "w": "the",
+          "s": 31.234,
+          "e": 31.464
+        },
+        {
+          "w": "deck.",
+          "s": 31.464,
+          "e": 31.847
+        }
+      ]
+    },
+    {
+      "text": "Then they sent down a litter and landed it right beside the ship's helicopter pad.",
+      "start": 32.067,
+      "end": 36.869,
+      "words": [
+        {
+          "w": "Then",
+          "s": 32.067,
+          "e": 32.346
+        },
+        {
+          "w": "they",
+          "s": 32.346,
+          "e": 32.624
+        },
+        {
+          "w": "sent",
+          "s": 32.624,
+          "e": 32.902
+        },
+        {
+          "w": "down",
+          "s": 32.902,
+          "e": 33.181
+        },
+        {
+          "w": "a",
+          "s": 33.181,
+          "e": 33.32
+        },
+        {
+          "w": "litter",
+          "s": 33.32,
+          "e": 33.737
+        },
+        {
+          "w": "and",
+          "s": 33.737,
+          "e": 33.946
+        },
+        {
+          "w": "landed",
+          "s": 33.946,
+          "e": 34.364
+        },
+        {
+          "w": "it",
+          "s": 34.364,
+          "e": 34.503
+        },
+        {
+          "w": "right",
+          "s": 34.503,
+          "e": 34.851
+        },
+        {
+          "w": "beside",
+          "s": 34.851,
+          "e": 35.269
+        },
+        {
+          "w": "the",
+          "s": 35.269,
+          "e": 35.477
+        },
+        {
+          "w": "ship's",
+          "s": 35.477,
+          "e": 35.895
+        },
+        {
+          "w": "helicopter",
+          "s": 35.895,
+          "e": 36.591
+        },
+        {
+          "w": "pad.",
+          "s": 36.591,
+          "e": 36.869
+        }
+      ]
+    },
+    {
+      "text": "The aircrew hoisted the captain up off the tanker and medically evacuated him.",
+      "start": 37.089,
+      "end": 41.903,
+      "words": [
+        {
+          "w": "The",
+          "s": 37.089,
+          "e": 37.308
+        },
+        {
+          "w": "aircrew",
+          "s": 37.308,
+          "e": 37.819
+        },
+        {
+          "w": "hoisted",
+          "s": 37.819,
+          "e": 38.329
+        },
+        {
+          "w": "the",
+          "s": 38.329,
+          "e": 38.548
+        },
+        {
+          "w": "captain",
+          "s": 38.548,
+          "e": 39.059
+        },
+        {
+          "w": "up",
+          "s": 39.059,
+          "e": 39.204
+        },
+        {
+          "w": "off",
+          "s": 39.204,
+          "e": 39.423
+        },
+        {
+          "w": "the",
+          "s": 39.423,
+          "e": 39.642
+        },
+        {
+          "w": "tanker",
+          "s": 39.642,
+          "e": 40.08
+        },
+        {
+          "w": "and",
+          "s": 40.08,
+          "e": 40.299
+        },
+        {
+          "w": "medically",
+          "s": 40.299,
+          "e": 40.955
+        },
+        {
+          "w": "evacuated",
+          "s": 40.955,
+          "e": 41.612
+        },
+        {
+          "w": "him.",
+          "s": 41.612,
+          "e": 41.903
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 42.13
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.03
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-30/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-30-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-30/ccf-20261130-30.mp4"
 }

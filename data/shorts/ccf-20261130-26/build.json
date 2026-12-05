@@ -1,7 +1,711 @@
 {
   "short_id": "ccf-20261130-26",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T00:58:08Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 304 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"ec81aadf59cf122aa4f2e16c1d65583d\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T09:44:51Z",
+  "duration": 46.643,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This F-22 Raptor left the runway in Alaska on full afterburner.",
+      "start": 0.05,
+      "end": 4.768,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.406
+        },
+        {
+          "w": "F-22",
+          "s": 0.406,
+          "e": 0.762
+        },
+        {
+          "w": "Raptor",
+          "s": 0.762,
+          "e": 1.296
+        },
+        {
+          "w": "left",
+          "s": 1.296,
+          "e": 1.652
+        },
+        {
+          "w": "the",
+          "s": 1.652,
+          "e": 1.919
+        },
+        {
+          "w": "runway",
+          "s": 1.919,
+          "e": 2.454
+        },
+        {
+          "w": "in",
+          "s": 2.454,
+          "e": 2.632
+        },
+        {
+          "w": "Alaska",
+          "s": 2.632,
+          "e": 3.166
+        },
+        {
+          "w": "on",
+          "s": 3.166,
+          "e": 3.344
+        },
+        {
+          "w": "full",
+          "s": 3.344,
+          "e": 3.7
+        },
+        {
+          "w": "afterburner.",
+          "s": 3.7,
+          "e": 4.768
+        }
+      ]
+    },
+    {
+      "text": "It was April seventh, twenty twenty two, at Joint Base Elmendorf-Richardson, during an exercise called Polar Force.",
+      "start": 4.988,
+      "end": 13.015,
+      "words": [
+        {
+          "w": "It",
+          "s": 4.988,
+          "e": 5.15
+        },
+        {
+          "w": "was",
+          "s": 5.15,
+          "e": 5.394
+        },
+        {
+          "w": "April",
+          "s": 5.394,
+          "e": 5.799
+        },
+        {
+          "w": "seventh,",
+          "s": 5.799,
+          "e": 6.448
+        },
+        {
+          "w": "twenty",
+          "s": 6.448,
+          "e": 6.934
+        },
+        {
+          "w": "twenty",
+          "s": 6.934,
+          "e": 7.421
+        },
+        {
+          "w": "two,",
+          "s": 7.421,
+          "e": 7.745
+        },
+        {
+          "w": "at",
+          "s": 7.745,
+          "e": 7.907
+        },
+        {
+          "w": "Joint",
+          "s": 7.907,
+          "e": 8.313
+        },
+        {
+          "w": "Base",
+          "s": 8.313,
+          "e": 8.637
+        },
+        {
+          "w": "Elmendorf-Richardson,",
+          "s": 8.637,
+          "e": 10.34
+        },
+        {
+          "w": "during",
+          "s": 10.34,
+          "e": 10.826
+        },
+        {
+          "w": "an",
+          "s": 10.826,
+          "e": 10.988
+        },
+        {
+          "w": "exercise",
+          "s": 10.988,
+          "e": 11.637
+        },
+        {
+          "w": "called",
+          "s": 11.637,
+          "e": 12.124
+        },
+        {
+          "w": "Polar",
+          "s": 12.124,
+          "e": 12.529
+        },
+        {
+          "w": "Force.",
+          "s": 12.529,
+          "e": 13.015
+        }
+      ]
+    },
+    {
+      "text": "An afterburner sprays extra fuel into the hot exhaust behind the engine. It burns fuel fast, and adds a huge kick of thrust.",
+      "start": 13.235,
+      "end": 22.027,
+      "words": [
+        {
+          "w": "An",
+          "s": 13.235,
+          "e": 13.406
+        },
+        {
+          "w": "afterburner",
+          "s": 13.406,
+          "e": 14.345
+        },
+        {
+          "w": "sprays",
+          "s": 14.345,
+          "e": 14.857
+        },
+        {
+          "w": "extra",
+          "s": 14.857,
+          "e": 15.284
+        },
+        {
+          "w": "fuel",
+          "s": 15.284,
+          "e": 15.625
+        },
+        {
+          "w": "into",
+          "s": 15.625,
+          "e": 15.967
+        },
+        {
+          "w": "the",
+          "s": 15.967,
+          "e": 16.223
+        },
+        {
+          "w": "hot",
+          "s": 16.223,
+          "e": 16.479
+        },
+        {
+          "w": "exhaust",
+          "s": 16.479,
+          "e": 17.076
+        },
+        {
+          "w": "behind",
+          "s": 17.076,
+          "e": 17.589
+        },
+        {
+          "w": "the",
+          "s": 17.589,
+          "e": 17.845
+        },
+        {
+          "w": "engine.",
+          "s": 17.845,
+          "e": 18.442
+        },
+        {
+          "w": "It",
+          "s": 18.442,
+          "e": 18.613
+        },
+        {
+          "w": "burns",
+          "s": 18.613,
+          "e": 19.04
+        },
+        {
+          "w": "fuel",
+          "s": 19.04,
+          "e": 19.381
+        },
+        {
+          "w": "fast,",
+          "s": 19.381,
+          "e": 19.808
+        },
+        {
+          "w": "and",
+          "s": 19.808,
+          "e": 20.064
+        },
+        {
+          "w": "adds",
+          "s": 20.064,
+          "e": 20.405
+        },
+        {
+          "w": "a",
+          "s": 20.405,
+          "e": 20.576
+        },
+        {
+          "w": "huge",
+          "s": 20.576,
+          "e": 20.917
+        },
+        {
+          "w": "kick",
+          "s": 20.917,
+          "e": 21.259
+        },
+        {
+          "w": "of",
+          "s": 21.259,
+          "e": 21.429
+        },
+        {
+          "w": "thrust.",
+          "s": 21.429,
+          "e": 22.027
+        }
+      ]
+    },
+    {
+      "text": "Snow-covered peaks rise right behind the base.",
+      "start": 22.247,
+      "end": 25.268,
+      "words": [
+        {
+          "w": "Snow-covered",
+          "s": 22.247,
+          "e": 23.153
+        },
+        {
+          "w": "peaks",
+          "s": 23.153,
+          "e": 23.531
+        },
+        {
+          "w": "rise",
+          "s": 23.531,
+          "e": 23.833
+        },
+        {
+          "w": "right",
+          "s": 23.833,
+          "e": 24.211
+        },
+        {
+          "w": "behind",
+          "s": 24.211,
+          "e": 24.664
+        },
+        {
+          "w": "the",
+          "s": 24.664,
+          "e": 24.89
+        },
+        {
+          "w": "base.",
+          "s": 24.89,
+          "e": 25.268
+        }
+      ]
+    },
+    {
+      "text": "Some of the jets pulled almost straight up. Those white streaks are moisture, squeezed out of the air by the low pressure over the wings.",
+      "start": 25.488,
+      "end": 33.577,
+      "words": [
+        {
+          "w": "Some",
+          "s": 25.488,
+          "e": 25.774
+        },
+        {
+          "w": "of",
+          "s": 25.774,
+          "e": 25.917
+        },
+        {
+          "w": "the",
+          "s": 25.917,
+          "e": 26.132
+        },
+        {
+          "w": "jets",
+          "s": 26.132,
+          "e": 26.418
+        },
+        {
+          "w": "pulled",
+          "s": 26.418,
+          "e": 26.848
+        },
+        {
+          "w": "almost",
+          "s": 26.848,
+          "e": 27.277
+        },
+        {
+          "w": "straight",
+          "s": 27.277,
+          "e": 27.85
+        },
+        {
+          "w": "up.",
+          "s": 27.85,
+          "e": 28.065
+        },
+        {
+          "w": "Those",
+          "s": 28.065,
+          "e": 28.423
+        },
+        {
+          "w": "white",
+          "s": 28.423,
+          "e": 28.781
+        },
+        {
+          "w": "streaks",
+          "s": 28.781,
+          "e": 29.282
+        },
+        {
+          "w": "are",
+          "s": 29.282,
+          "e": 29.497
+        },
+        {
+          "w": "moisture,",
+          "s": 29.497,
+          "e": 30.141
+        },
+        {
+          "w": "squeezed",
+          "s": 30.141,
+          "e": 30.713
+        },
+        {
+          "w": "out",
+          "s": 30.713,
+          "e": 30.928
+        },
+        {
+          "w": "of",
+          "s": 30.928,
+          "e": 31.071
+        },
+        {
+          "w": "the",
+          "s": 31.071,
+          "e": 31.286
+        },
+        {
+          "w": "air",
+          "s": 31.286,
+          "e": 31.501
+        },
+        {
+          "w": "by",
+          "s": 31.501,
+          "e": 31.644
+        },
+        {
+          "w": "the",
+          "s": 31.644,
+          "e": 31.859
+        },
+        {
+          "w": "low",
+          "s": 31.859,
+          "e": 32.074
+        },
+        {
+          "w": "pressure",
+          "s": 32.074,
+          "e": 32.646
+        },
+        {
+          "w": "over",
+          "s": 32.646,
+          "e": 32.933
+        },
+        {
+          "w": "the",
+          "s": 32.933,
+          "e": 33.147
+        },
+        {
+          "w": "wings.",
+          "s": 33.147,
+          "e": 33.577
+        }
+      ]
+    },
+    {
+      "text": "The Raptor was built to be hard to track on radar, and it can fly faster than sound without the afterburner.",
+      "start": 33.797,
+      "end": 40.575,
+      "words": [
+        {
+          "w": "The",
+          "s": 33.797,
+          "e": 34.028
+        },
+        {
+          "w": "Raptor",
+          "s": 34.028,
+          "e": 34.49
+        },
+        {
+          "w": "was",
+          "s": 34.49,
+          "e": 34.721
+        },
+        {
+          "w": "built",
+          "s": 34.721,
+          "e": 35.106
+        },
+        {
+          "w": "to",
+          "s": 35.106,
+          "e": 35.26
+        },
+        {
+          "w": "be",
+          "s": 35.26,
+          "e": 35.414
+        },
+        {
+          "w": "hard",
+          "s": 35.414,
+          "e": 35.723
+        },
+        {
+          "w": "to",
+          "s": 35.723,
+          "e": 35.877
+        },
+        {
+          "w": "track",
+          "s": 35.877,
+          "e": 36.262
+        },
+        {
+          "w": "on",
+          "s": 36.262,
+          "e": 36.416
+        },
+        {
+          "w": "radar,",
+          "s": 36.416,
+          "e": 36.878
+        },
+        {
+          "w": "and",
+          "s": 36.878,
+          "e": 37.109
+        },
+        {
+          "w": "it",
+          "s": 37.109,
+          "e": 37.263
+        },
+        {
+          "w": "can",
+          "s": 37.263,
+          "e": 37.494
+        },
+        {
+          "w": "fly",
+          "s": 37.494,
+          "e": 37.725
+        },
+        {
+          "w": "faster",
+          "s": 37.725,
+          "e": 38.187
+        },
+        {
+          "w": "than",
+          "s": 38.187,
+          "e": 38.495
+        },
+        {
+          "w": "sound",
+          "s": 38.495,
+          "e": 38.881
+        },
+        {
+          "w": "without",
+          "s": 38.881,
+          "e": 39.42
+        },
+        {
+          "w": "the",
+          "s": 39.42,
+          "e": 39.651
+        },
+        {
+          "w": "afterburner.",
+          "s": 39.651,
+          "e": 40.575
+        }
+      ]
+    },
+    {
+      "text": "One after another, the Raptors of the 3rd Wing took off and climbed away over the mountains.",
+      "start": 40.795,
+      "end": 46.443,
+      "words": [
+        {
+          "w": "One",
+          "s": 40.795,
+          "e": 41.018
+        },
+        {
+          "w": "after",
+          "s": 41.018,
+          "e": 41.39
+        },
+        {
+          "w": "another,",
+          "s": 41.39,
+          "e": 41.984
+        },
+        {
+          "w": "the",
+          "s": 41.984,
+          "e": 42.207
+        },
+        {
+          "w": "Raptors",
+          "s": 42.207,
+          "e": 42.727
+        },
+        {
+          "w": "of",
+          "s": 42.727,
+          "e": 42.876
+        },
+        {
+          "w": "the",
+          "s": 42.876,
+          "e": 43.099
+        },
+        {
+          "w": "3rd",
+          "s": 43.099,
+          "e": 43.322
+        },
+        {
+          "w": "Wing",
+          "s": 43.322,
+          "e": 43.619
+        },
+        {
+          "w": "took",
+          "s": 43.619,
+          "e": 43.916
+        },
+        {
+          "w": "off",
+          "s": 43.916,
+          "e": 44.139
+        },
+        {
+          "w": "and",
+          "s": 44.139,
+          "e": 44.362
+        },
+        {
+          "w": "climbed",
+          "s": 44.362,
+          "e": 44.883
+        },
+        {
+          "w": "away",
+          "s": 44.883,
+          "e": 45.18
+        },
+        {
+          "w": "over",
+          "s": 45.18,
+          "e": 45.477
+        },
+        {
+          "w": "the",
+          "s": 45.477,
+          "e": 45.7
+        },
+        {
+          "w": "mountains.",
+          "s": 45.7,
+          "e": 46.443
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 46.67
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.024
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-26/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-26-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-26/ccf-20261130-26.mp4"
 }

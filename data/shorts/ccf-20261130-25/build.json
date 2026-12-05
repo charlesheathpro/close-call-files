@@ -1,7 +1,661 @@
 {
   "short_id": "ccf-20261130-25",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T21:14:03Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 287 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"afc9d4367e295b2140ff566d0966b6ba\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T09:46:59Z",
+  "duration": 43.674,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "The space station flew two hundred sixty miles above this eye, about two hours before it hit land.",
+      "start": 0.05,
+      "end": 6.37,
+      "words": [
+        {
+          "w": "The",
+          "s": 0.05,
+          "e": 0.284
+        },
+        {
+          "w": "space",
+          "s": 0.284,
+          "e": 0.674
+        },
+        {
+          "w": "station",
+          "s": 0.674,
+          "e": 1.22
+        },
+        {
+          "w": "flew",
+          "s": 1.22,
+          "e": 1.532
+        },
+        {
+          "w": "two",
+          "s": 1.532,
+          "e": 1.767
+        },
+        {
+          "w": "hundred",
+          "s": 1.767,
+          "e": 2.313
+        },
+        {
+          "w": "sixty",
+          "s": 2.313,
+          "e": 2.703
+        },
+        {
+          "w": "miles",
+          "s": 2.703,
+          "e": 3.093
+        },
+        {
+          "w": "above",
+          "s": 3.093,
+          "e": 3.483
+        },
+        {
+          "w": "this",
+          "s": 3.483,
+          "e": 3.795
+        },
+        {
+          "w": "eye,",
+          "s": 3.795,
+          "e": 4.107
+        },
+        {
+          "w": "about",
+          "s": 4.107,
+          "e": 4.497
+        },
+        {
+          "w": "two",
+          "s": 4.497,
+          "e": 4.732
+        },
+        {
+          "w": "hours",
+          "s": 4.732,
+          "e": 5.122
+        },
+        {
+          "w": "before",
+          "s": 5.122,
+          "e": 5.59
+        },
+        {
+          "w": "it",
+          "s": 5.59,
+          "e": 5.746
+        },
+        {
+          "w": "hit",
+          "s": 5.746,
+          "e": 5.98
+        },
+        {
+          "w": "land.",
+          "s": 5.98,
+          "e": 6.37
+        }
+      ]
+    },
+    {
+      "text": "This was Hurricane Beryl on July first, twenty twenty four, crossing the Caribbean near the Windward Islands.",
+      "start": 6.59,
+      "end": 13.757,
+      "words": [
+        {
+          "w": "This",
+          "s": 6.59,
+          "e": 6.898
+        },
+        {
+          "w": "was",
+          "s": 6.898,
+          "e": 7.129
+        },
+        {
+          "w": "Hurricane",
+          "s": 7.129,
+          "e": 7.823
+        },
+        {
+          "w": "Beryl",
+          "s": 7.823,
+          "e": 8.208
+        },
+        {
+          "w": "on",
+          "s": 8.208,
+          "e": 8.363
+        },
+        {
+          "w": "July",
+          "s": 8.363,
+          "e": 8.671
+        },
+        {
+          "w": "first,",
+          "s": 8.671,
+          "e": 9.133
+        },
+        {
+          "w": "twenty",
+          "s": 9.133,
+          "e": 9.596
+        },
+        {
+          "w": "twenty",
+          "s": 9.596,
+          "e": 10.058
+        },
+        {
+          "w": "four,",
+          "s": 10.058,
+          "e": 10.443
+        },
+        {
+          "w": "crossing",
+          "s": 10.443,
+          "e": 11.06
+        },
+        {
+          "w": "the",
+          "s": 11.06,
+          "e": 11.291
+        },
+        {
+          "w": "Caribbean",
+          "s": 11.291,
+          "e": 11.984
+        },
+        {
+          "w": "near",
+          "s": 11.984,
+          "e": 12.293
+        },
+        {
+          "w": "the",
+          "s": 12.293,
+          "e": 12.524
+        },
+        {
+          "w": "Windward",
+          "s": 12.524,
+          "e": 13.14
+        },
+        {
+          "w": "Islands.",
+          "s": 13.14,
+          "e": 13.757
+        }
+      ]
+    },
+    {
+      "text": "It was a Category 4 hurricane, with winds around one hundred thirty miles an hour.",
+      "start": 13.977,
+      "end": 19.399,
+      "words": [
+        {
+          "w": "It",
+          "s": 13.977,
+          "e": 14.132
+        },
+        {
+          "w": "was",
+          "s": 14.132,
+          "e": 14.364
+        },
+        {
+          "w": "a",
+          "s": 14.364,
+          "e": 14.519
+        },
+        {
+          "w": "Category",
+          "s": 14.519,
+          "e": 15.139
+        },
+        {
+          "w": "4",
+          "s": 15.139,
+          "e": 15.294
+        },
+        {
+          "w": "hurricane,",
+          "s": 15.294,
+          "e": 16.068
+        },
+        {
+          "w": "with",
+          "s": 16.068,
+          "e": 16.378
+        },
+        {
+          "w": "winds",
+          "s": 16.378,
+          "e": 16.765
+        },
+        {
+          "w": "around",
+          "s": 16.765,
+          "e": 17.23
+        },
+        {
+          "w": "one",
+          "s": 17.23,
+          "e": 17.462
+        },
+        {
+          "w": "hundred",
+          "s": 17.462,
+          "e": 18.004
+        },
+        {
+          "w": "thirty",
+          "s": 18.004,
+          "e": 18.469
+        },
+        {
+          "w": "miles",
+          "s": 18.469,
+          "e": 18.856
+        },
+        {
+          "w": "an",
+          "s": 18.856,
+          "e": 19.011
+        },
+        {
+          "w": "hour.",
+          "s": 19.011,
+          "e": 19.399
+        }
+      ]
+    },
+    {
+      "text": "That clear hole is the eye. The ring of towering storms around it is the eyewall, where the strongest winds blow.",
+      "start": 19.619,
+      "end": 26.971,
+      "words": [
+        {
+          "w": "That",
+          "s": 19.619,
+          "e": 19.935
+        },
+        {
+          "w": "clear",
+          "s": 19.935,
+          "e": 20.33
+        },
+        {
+          "w": "hole",
+          "s": 20.33,
+          "e": 20.646
+        },
+        {
+          "w": "is",
+          "s": 20.646,
+          "e": 20.804
+        },
+        {
+          "w": "the",
+          "s": 20.804,
+          "e": 21.042
+        },
+        {
+          "w": "eye.",
+          "s": 21.042,
+          "e": 21.358
+        },
+        {
+          "w": "The",
+          "s": 21.358,
+          "e": 21.595
+        },
+        {
+          "w": "ring",
+          "s": 21.595,
+          "e": 21.911
+        },
+        {
+          "w": "of",
+          "s": 21.911,
+          "e": 22.069
+        },
+        {
+          "w": "towering",
+          "s": 22.069,
+          "e": 22.702
+        },
+        {
+          "w": "storms",
+          "s": 22.702,
+          "e": 23.176
+        },
+        {
+          "w": "around",
+          "s": 23.176,
+          "e": 23.651
+        },
+        {
+          "w": "it",
+          "s": 23.651,
+          "e": 23.809
+        },
+        {
+          "w": "is",
+          "s": 23.809,
+          "e": 23.967
+        },
+        {
+          "w": "the",
+          "s": 23.967,
+          "e": 24.204
+        },
+        {
+          "w": "eyewall,",
+          "s": 24.204,
+          "e": 24.837
+        },
+        {
+          "w": "where",
+          "s": 24.837,
+          "e": 25.232
+        },
+        {
+          "w": "the",
+          "s": 25.232,
+          "e": 25.469
+        },
+        {
+          "w": "strongest",
+          "s": 25.469,
+          "e": 26.181
+        },
+        {
+          "w": "winds",
+          "s": 26.181,
+          "e": 26.576
+        },
+        {
+          "w": "blow.",
+          "s": 26.576,
+          "e": 26.971
+        }
+      ]
+    },
+    {
+      "text": "From orbit, the whole storm fit inside a single camera frame.",
+      "start": 27.191,
+      "end": 31.002,
+      "words": [
+        {
+          "w": "From",
+          "s": 27.191,
+          "e": 27.484
+        },
+        {
+          "w": "orbit,",
+          "s": 27.484,
+          "e": 27.924
+        },
+        {
+          "w": "the",
+          "s": 27.924,
+          "e": 28.144
+        },
+        {
+          "w": "whole",
+          "s": 28.144,
+          "e": 28.51
+        },
+        {
+          "w": "storm",
+          "s": 28.51,
+          "e": 28.877
+        },
+        {
+          "w": "fit",
+          "s": 28.877,
+          "e": 29.097
+        },
+        {
+          "w": "inside",
+          "s": 29.097,
+          "e": 29.536
+        },
+        {
+          "w": "a",
+          "s": 29.536,
+          "e": 29.683
+        },
+        {
+          "w": "single",
+          "s": 29.683,
+          "e": 30.123
+        },
+        {
+          "w": "camera",
+          "s": 30.123,
+          "e": 30.563
+        },
+        {
+          "w": "frame.",
+          "s": 30.563,
+          "e": 31.002
+        }
+      ]
+    },
+    {
+      "text": "Then Air Force reconnaissance aircraft found Beryl getting stronger.",
+      "start": 31.222,
+      "end": 35.273,
+      "words": [
+        {
+          "w": "Then",
+          "s": 31.222,
+          "e": 31.492
+        },
+        {
+          "w": "Air",
+          "s": 31.492,
+          "e": 31.695
+        },
+        {
+          "w": "Force",
+          "s": 31.695,
+          "e": 32.032
+        },
+        {
+          "w": "reconnaissance",
+          "s": 32.032,
+          "e": 32.978
+        },
+        {
+          "w": "aircraft",
+          "s": 32.978,
+          "e": 33.518
+        },
+        {
+          "w": "found",
+          "s": 33.518,
+          "e": 33.855
+        },
+        {
+          "w": "Beryl",
+          "s": 33.855,
+          "e": 34.193
+        },
+        {
+          "w": "getting",
+          "s": 34.193,
+          "e": 34.665
+        },
+        {
+          "w": "stronger.",
+          "s": 34.665,
+          "e": 35.273
+        }
+      ]
+    },
+    {
+      "text": "At eleven ten that morning, Beryl's eye made landfall on Carriacou Island with one hundred fifty mile an hour winds.",
+      "start": 35.493,
+      "end": 43.474,
+      "words": [
+        {
+          "w": "At",
+          "s": 35.493,
+          "e": 35.658
+        },
+        {
+          "w": "eleven",
+          "s": 35.658,
+          "e": 36.151
+        },
+        {
+          "w": "ten",
+          "s": 36.151,
+          "e": 36.398
+        },
+        {
+          "w": "that",
+          "s": 36.398,
+          "e": 36.727
+        },
+        {
+          "w": "morning,",
+          "s": 36.727,
+          "e": 37.386
+        },
+        {
+          "w": "Beryl's",
+          "s": 37.386,
+          "e": 37.962
+        },
+        {
+          "w": "eye",
+          "s": 37.962,
+          "e": 38.208
+        },
+        {
+          "w": "made",
+          "s": 38.208,
+          "e": 38.537
+        },
+        {
+          "w": "landfall",
+          "s": 38.537,
+          "e": 39.196
+        },
+        {
+          "w": "on",
+          "s": 39.196,
+          "e": 39.36
+        },
+        {
+          "w": "Carriacou",
+          "s": 39.36,
+          "e": 40.101
+        },
+        {
+          "w": "Island",
+          "s": 40.101,
+          "e": 40.595
+        },
+        {
+          "w": "with",
+          "s": 40.595,
+          "e": 40.924
+        },
+        {
+          "w": "one",
+          "s": 40.924,
+          "e": 41.171
+        },
+        {
+          "w": "hundred",
+          "s": 41.171,
+          "e": 41.746
+        },
+        {
+          "w": "fifty",
+          "s": 41.746,
+          "e": 42.158
+        },
+        {
+          "w": "mile",
+          "s": 42.158,
+          "e": 42.487
+        },
+        {
+          "w": "an",
+          "s": 42.487,
+          "e": 42.652
+        },
+        {
+          "w": "hour",
+          "s": 42.652,
+          "e": 42.981
+        },
+        {
+          "w": "winds.",
+          "s": 42.981,
+          "e": 43.474
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 43.7
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.026
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-25/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-25-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-25/ccf-20261130-25.mp4"
 }

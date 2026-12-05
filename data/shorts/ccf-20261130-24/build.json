@@ -1,7 +1,678 @@
 {
   "short_id": "ccf-20261130-24",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-30T21:10:04Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 303 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"c7d8cd762b93c7e1adf64d044c945d8e\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T09:49:41Z",
+  "duration": 46.622,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "Five months after his rocket failed on the way up, NASA astronaut Nick Hague strapped in again.",
+      "start": 0.05,
+      "end": 5.937,
+      "words": [
+        {
+          "w": "Five",
+          "s": 0.05,
+          "e": 0.348
+        },
+        {
+          "w": "months",
+          "s": 0.348,
+          "e": 0.795
+        },
+        {
+          "w": "after",
+          "s": 0.795,
+          "e": 1.168
+        },
+        {
+          "w": "his",
+          "s": 1.168,
+          "e": 1.391
+        },
+        {
+          "w": "rocket",
+          "s": 1.391,
+          "e": 1.839
+        },
+        {
+          "w": "failed",
+          "s": 1.839,
+          "e": 2.286
+        },
+        {
+          "w": "on",
+          "s": 2.286,
+          "e": 2.435
+        },
+        {
+          "w": "the",
+          "s": 2.435,
+          "e": 2.658
+        },
+        {
+          "w": "way",
+          "s": 2.658,
+          "e": 2.882
+        },
+        {
+          "w": "up,",
+          "s": 2.882,
+          "e": 3.105
+        },
+        {
+          "w": "NASA",
+          "s": 3.105,
+          "e": 3.404
+        },
+        {
+          "w": "astronaut",
+          "s": 3.404,
+          "e": 4.074
+        },
+        {
+          "w": "Nick",
+          "s": 4.074,
+          "e": 4.372
+        },
+        {
+          "w": "Hague",
+          "s": 4.372,
+          "e": 4.745
+        },
+        {
+          "w": "strapped",
+          "s": 4.745,
+          "e": 5.341
+        },
+        {
+          "w": "in",
+          "s": 5.341,
+          "e": 5.49
+        },
+        {
+          "w": "again.",
+          "s": 5.49,
+          "e": 5.937
+        }
+      ]
+    },
+    {
+      "text": "On October eleventh, twenty eighteen, Hague and cosmonaut Alexey Ovchinin launched on Soyuz MS-10.",
+      "start": 6.157,
+      "end": 13.362,
+      "words": [
+        {
+          "w": "On",
+          "s": 6.157,
+          "e": 6.327
+        },
+        {
+          "w": "October",
+          "s": 6.327,
+          "e": 6.92
+        },
+        {
+          "w": "eleventh,",
+          "s": 6.92,
+          "e": 7.683
+        },
+        {
+          "w": "twenty",
+          "s": 7.683,
+          "e": 8.191
+        },
+        {
+          "w": "eighteen,",
+          "s": 8.191,
+          "e": 8.954
+        },
+        {
+          "w": "Hague",
+          "s": 8.954,
+          "e": 9.378
+        },
+        {
+          "w": "and",
+          "s": 9.378,
+          "e": 9.632
+        },
+        {
+          "w": "cosmonaut",
+          "s": 9.632,
+          "e": 10.395
+        },
+        {
+          "w": "Alexey",
+          "s": 10.395,
+          "e": 10.904
+        },
+        {
+          "w": "Ovchinin",
+          "s": 10.904,
+          "e": 11.582
+        },
+        {
+          "w": "launched",
+          "s": 11.582,
+          "e": 12.26
+        },
+        {
+          "w": "on",
+          "s": 12.26,
+          "e": 12.429
+        },
+        {
+          "w": "Soyuz",
+          "s": 12.429,
+          "e": 12.853
+        },
+        {
+          "w": "MS-10.",
+          "s": 12.853,
+          "e": 13.362
+        }
+      ]
+    },
+    {
+      "text": "Shortly after launch, the booster had an anomaly, and the climb was aborted.",
+      "start": 13.582,
+      "end": 18.501,
+      "words": [
+        {
+          "w": "Shortly",
+          "s": 13.582,
+          "e": 14.12
+        },
+        {
+          "w": "after",
+          "s": 14.12,
+          "e": 14.504
+        },
+        {
+          "w": "launch,",
+          "s": 14.504,
+          "e": 15.042
+        },
+        {
+          "w": "the",
+          "s": 15.042,
+          "e": 15.273
+        },
+        {
+          "w": "booster",
+          "s": 15.273,
+          "e": 15.811
+        },
+        {
+          "w": "had",
+          "s": 15.811,
+          "e": 16.041
+        },
+        {
+          "w": "an",
+          "s": 16.041,
+          "e": 16.195
+        },
+        {
+          "w": "anomaly,",
+          "s": 16.195,
+          "e": 16.81
+        },
+        {
+          "w": "and",
+          "s": 16.81,
+          "e": 17.04
+        },
+        {
+          "w": "the",
+          "s": 17.04,
+          "e": 17.271
+        },
+        {
+          "w": "climb",
+          "s": 17.271,
+          "e": 17.655
+        },
+        {
+          "w": "was",
+          "s": 17.655,
+          "e": 17.886
+        },
+        {
+          "w": "aborted.",
+          "s": 17.886,
+          "e": 18.501
+        }
+      ]
+    },
+    {
+      "text": "Their capsule came down in a ballistic landing, a steep fall with no gentle glide and far heavier g forces.",
+      "start": 18.721,
+      "end": 26.385,
+      "words": [
+        {
+          "w": "Their",
+          "s": 18.721,
+          "e": 19.142
+        },
+        {
+          "w": "capsule",
+          "s": 19.142,
+          "e": 19.731
+        },
+        {
+          "w": "came",
+          "s": 19.731,
+          "e": 20.068
+        },
+        {
+          "w": "down",
+          "s": 20.068,
+          "e": 20.405
+        },
+        {
+          "w": "in",
+          "s": 20.405,
+          "e": 20.574
+        },
+        {
+          "w": "a",
+          "s": 20.574,
+          "e": 20.742
+        },
+        {
+          "w": "ballistic",
+          "s": 20.742,
+          "e": 21.5
+        },
+        {
+          "w": "landing,",
+          "s": 21.5,
+          "e": 22.174
+        },
+        {
+          "w": "a",
+          "s": 22.174,
+          "e": 22.342
+        },
+        {
+          "w": "steep",
+          "s": 22.342,
+          "e": 22.763
+        },
+        {
+          "w": "fall",
+          "s": 22.763,
+          "e": 23.1
+        },
+        {
+          "w": "with",
+          "s": 23.1,
+          "e": 23.437
+        },
+        {
+          "w": "no",
+          "s": 23.437,
+          "e": 23.605
+        },
+        {
+          "w": "gentle",
+          "s": 23.605,
+          "e": 24.111
+        },
+        {
+          "w": "glide",
+          "s": 24.111,
+          "e": 24.532
+        },
+        {
+          "w": "and",
+          "s": 24.532,
+          "e": 24.784
+        },
+        {
+          "w": "far",
+          "s": 24.784,
+          "e": 25.037
+        },
+        {
+          "w": "heavier",
+          "s": 25.037,
+          "e": 25.627
+        },
+        {
+          "w": "g",
+          "s": 25.627,
+          "e": 25.795
+        },
+        {
+          "w": "forces.",
+          "s": 25.795,
+          "e": 26.385
+        }
+      ]
+    },
+    {
+      "text": "Both men came through it in good condition.",
+      "start": 26.605,
+      "end": 29.061,
+      "words": [
+        {
+          "w": "Both",
+          "s": 26.605,
+          "e": 26.878
+        },
+        {
+          "w": "men",
+          "s": 26.878,
+          "e": 27.082
+        },
+        {
+          "w": "came",
+          "s": 27.082,
+          "e": 27.355
+        },
+        {
+          "w": "through",
+          "s": 27.355,
+          "e": 27.833
+        },
+        {
+          "w": "it",
+          "s": 27.833,
+          "e": 27.969
+        },
+        {
+          "w": "in",
+          "s": 27.969,
+          "e": 28.106
+        },
+        {
+          "w": "good",
+          "s": 28.106,
+          "e": 28.379
+        },
+        {
+          "w": "condition.",
+          "s": 28.379,
+          "e": 29.061
+        }
+      ]
+    },
+    {
+      "text": "On March fourteenth, twenty nineteen, Hague and Ovchinin climbed aboard Soyuz MS-12 with Christina Koch.",
+      "start": 29.281,
+      "end": 36.958,
+      "words": [
+        {
+          "w": "On",
+          "s": 29.281,
+          "e": 29.452
+        },
+        {
+          "w": "March",
+          "s": 29.452,
+          "e": 29.878
+        },
+        {
+          "w": "fourteenth,",
+          "s": 29.878,
+          "e": 30.816
+        },
+        {
+          "w": "twenty",
+          "s": 30.816,
+          "e": 31.328
+        },
+        {
+          "w": "nineteen,",
+          "s": 31.328,
+          "e": 32.096
+        },
+        {
+          "w": "Hague",
+          "s": 32.096,
+          "e": 32.523
+        },
+        {
+          "w": "and",
+          "s": 32.523,
+          "e": 32.778
+        },
+        {
+          "w": "Ovchinin",
+          "s": 32.778,
+          "e": 33.461
+        },
+        {
+          "w": "climbed",
+          "s": 33.461,
+          "e": 34.058
+        },
+        {
+          "w": "aboard",
+          "s": 34.058,
+          "e": 34.57
+        },
+        {
+          "w": "Soyuz",
+          "s": 34.57,
+          "e": 34.996
+        },
+        {
+          "w": "MS-12",
+          "s": 34.996,
+          "e": 35.423
+        },
+        {
+          "w": "with",
+          "s": 35.423,
+          "e": 35.764
+        },
+        {
+          "w": "Christina",
+          "s": 35.764,
+          "e": 36.532
+        },
+        {
+          "w": "Koch.",
+          "s": 36.532,
+          "e": 36.958
+        }
+      ]
+    },
+    {
+      "text": "At night, in Kazakhstan, the engines lit. This time the climb kept going.",
+      "start": 37.178,
+      "end": 42.175,
+      "words": [
+        {
+          "w": "At",
+          "s": 37.178,
+          "e": 37.342
+        },
+        {
+          "w": "night,",
+          "s": 37.342,
+          "e": 37.834
+        },
+        {
+          "w": "in",
+          "s": 37.834,
+          "e": 37.998
+        },
+        {
+          "w": "Kazakhstan,",
+          "s": 37.998,
+          "e": 38.898
+        },
+        {
+          "w": "the",
+          "s": 38.898,
+          "e": 39.144
+        },
+        {
+          "w": "engines",
+          "s": 39.144,
+          "e": 39.718
+        },
+        {
+          "w": "lit.",
+          "s": 39.718,
+          "e": 40.045
+        },
+        {
+          "w": "This",
+          "s": 40.045,
+          "e": 40.373
+        },
+        {
+          "w": "time",
+          "s": 40.373,
+          "e": 40.7
+        },
+        {
+          "w": "the",
+          "s": 40.7,
+          "e": 40.946
+        },
+        {
+          "w": "climb",
+          "s": 40.946,
+          "e": 41.356
+        },
+        {
+          "w": "kept",
+          "s": 41.356,
+          "e": 41.683
+        },
+        {
+          "w": "going.",
+          "s": 41.683,
+          "e": 42.175
+        }
+      ]
+    },
+    {
+      "text": "They launched safely and began a six hour journey to the space station.",
+      "start": 42.395,
+      "end": 46.422,
+      "words": [
+        {
+          "w": "They",
+          "s": 42.395,
+          "e": 42.663
+        },
+        {
+          "w": "launched",
+          "s": 42.663,
+          "e": 43.2
+        },
+        {
+          "w": "safely",
+          "s": 43.2,
+          "e": 43.603
+        },
+        {
+          "w": "and",
+          "s": 43.603,
+          "e": 43.804
+        },
+        {
+          "w": "began",
+          "s": 43.804,
+          "e": 44.14
+        },
+        {
+          "w": "a",
+          "s": 44.14,
+          "e": 44.274
+        },
+        {
+          "w": "six",
+          "s": 44.274,
+          "e": 44.476
+        },
+        {
+          "w": "hour",
+          "s": 44.476,
+          "e": 44.744
+        },
+        {
+          "w": "journey",
+          "s": 44.744,
+          "e": 45.214
+        },
+        {
+          "w": "to",
+          "s": 45.214,
+          "e": 45.348
+        },
+        {
+          "w": "the",
+          "s": 45.348,
+          "e": 45.549
+        },
+        {
+          "w": "space",
+          "s": 45.549,
+          "e": 45.885
+        },
+        {
+          "w": "station.",
+          "s": 45.885,
+          "e": 46.422
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 46.63
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.011
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-24/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-24-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-24/ccf-20261130-24.mp4"
 }

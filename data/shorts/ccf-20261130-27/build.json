@@ -1,7 +1,594 @@
 {
   "short_id": "ccf-20261130-27",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T00:58:09Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 260 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"95e66ab63fd933ac74ad3056114ad76e\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T09:42:40Z",
+  "duration": 40.615,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This rescue helicopter is taking fuel from a plane, in midair.",
+      "start": 0.05,
+      "end": 4.209,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.364
+        },
+        {
+          "w": "rescue",
+          "s": 0.364,
+          "e": 0.835
+        },
+        {
+          "w": "helicopter",
+          "s": 0.835,
+          "e": 1.619
+        },
+        {
+          "w": "is",
+          "s": 1.619,
+          "e": 1.776
+        },
+        {
+          "w": "taking",
+          "s": 1.776,
+          "e": 2.247
+        },
+        {
+          "w": "fuel",
+          "s": 2.247,
+          "e": 2.561
+        },
+        {
+          "w": "from",
+          "s": 2.561,
+          "e": 2.875
+        },
+        {
+          "w": "a",
+          "s": 2.875,
+          "e": 3.032
+        },
+        {
+          "w": "plane,",
+          "s": 3.032,
+          "e": 3.503
+        },
+        {
+          "w": "in",
+          "s": 3.503,
+          "e": 3.659
+        },
+        {
+          "w": "midair.",
+          "s": 3.659,
+          "e": 4.209
+        }
+      ]
+    },
+    {
+      "text": "It was September sixteenth, twenty eighteen, over Kinston, North Carolina, for the Hurricane Florence relief effort.",
+      "start": 4.429,
+      "end": 11.827,
+      "words": [
+        {
+          "w": "It",
+          "s": 4.429,
+          "e": 4.575
+        },
+        {
+          "w": "was",
+          "s": 4.575,
+          "e": 4.795
+        },
+        {
+          "w": "September",
+          "s": 4.795,
+          "e": 5.454
+        },
+        {
+          "w": "sixteenth,",
+          "s": 5.454,
+          "e": 6.187
+        },
+        {
+          "w": "twenty",
+          "s": 6.187,
+          "e": 6.626
+        },
+        {
+          "w": "eighteen,",
+          "s": 6.626,
+          "e": 7.285
+        },
+        {
+          "w": "over",
+          "s": 7.285,
+          "e": 7.578
+        },
+        {
+          "w": "Kinston,",
+          "s": 7.578,
+          "e": 8.164
+        },
+        {
+          "w": "North",
+          "s": 8.164,
+          "e": 8.531
+        },
+        {
+          "w": "Carolina,",
+          "s": 8.531,
+          "e": 9.19
+        },
+        {
+          "w": "for",
+          "s": 9.19,
+          "e": 9.409
+        },
+        {
+          "w": "the",
+          "s": 9.409,
+          "e": 9.629
+        },
+        {
+          "w": "Hurricane",
+          "s": 9.629,
+          "e": 10.288
+        },
+        {
+          "w": "Florence",
+          "s": 10.288,
+          "e": 10.874
+        },
+        {
+          "w": "relief",
+          "s": 10.874,
+          "e": 11.314
+        },
+        {
+          "w": "effort.",
+          "s": 11.314,
+          "e": 11.827
+        }
+      ]
+    },
+    {
+      "text": "Crews from the 106th Rescue Wing trailed a fuel hose out behind their C-130, with a basket on the end.",
+      "start": 12.047,
+      "end": 19.912,
+      "words": [
+        {
+          "w": "Crews",
+          "s": 12.047,
+          "e": 12.509
+        },
+        {
+          "w": "from",
+          "s": 12.509,
+          "e": 12.879
+        },
+        {
+          "w": "the",
+          "s": 12.879,
+          "e": 13.157
+        },
+        {
+          "w": "106th",
+          "s": 13.157,
+          "e": 13.62
+        },
+        {
+          "w": "Rescue",
+          "s": 13.62,
+          "e": 14.175
+        },
+        {
+          "w": "Wing",
+          "s": 14.175,
+          "e": 14.545
+        },
+        {
+          "w": "trailed",
+          "s": 14.545,
+          "e": 15.193
+        },
+        {
+          "w": "a",
+          "s": 15.193,
+          "e": 15.378
+        },
+        {
+          "w": "fuel",
+          "s": 15.378,
+          "e": 15.748
+        },
+        {
+          "w": "hose",
+          "s": 15.748,
+          "e": 16.118
+        },
+        {
+          "w": "out",
+          "s": 16.118,
+          "e": 16.396
+        },
+        {
+          "w": "behind",
+          "s": 16.396,
+          "e": 16.951
+        },
+        {
+          "w": "their",
+          "s": 16.951,
+          "e": 17.414
+        },
+        {
+          "w": "C-130,",
+          "s": 17.414,
+          "e": 17.969
+        },
+        {
+          "w": "with",
+          "s": 17.969,
+          "e": 18.339
+        },
+        {
+          "w": "a",
+          "s": 18.339,
+          "e": 18.524
+        },
+        {
+          "w": "basket",
+          "s": 18.524,
+          "e": 19.079
+        },
+        {
+          "w": "on",
+          "s": 19.079,
+          "e": 19.264
+        },
+        {
+          "w": "the",
+          "s": 19.264,
+          "e": 19.542
+        },
+        {
+          "w": "end.",
+          "s": 19.542,
+          "e": 19.912
+        }
+      ]
+    },
+    {
+      "text": "The helicopter pilots had to fly a long probe into that basket. The probe reaches out past their spinning rotor tips.",
+      "start": 20.132,
+      "end": 27.544,
+      "words": [
+        {
+          "w": "The",
+          "s": 20.132,
+          "e": 20.359
+        },
+        {
+          "w": "helicopter",
+          "s": 20.359,
+          "e": 21.115
+        },
+        {
+          "w": "pilots",
+          "s": 21.115,
+          "e": 21.569
+        },
+        {
+          "w": "had",
+          "s": 21.569,
+          "e": 21.796
+        },
+        {
+          "w": "to",
+          "s": 21.796,
+          "e": 21.947
+        },
+        {
+          "w": "fly",
+          "s": 21.947,
+          "e": 22.174
+        },
+        {
+          "w": "a",
+          "s": 22.174,
+          "e": 22.325
+        },
+        {
+          "w": "long",
+          "s": 22.325,
+          "e": 22.628
+        },
+        {
+          "w": "probe",
+          "s": 22.628,
+          "e": 23.006
+        },
+        {
+          "w": "into",
+          "s": 23.006,
+          "e": 23.308
+        },
+        {
+          "w": "that",
+          "s": 23.308,
+          "e": 23.611
+        },
+        {
+          "w": "basket.",
+          "s": 23.611,
+          "e": 24.14
+        },
+        {
+          "w": "The",
+          "s": 24.14,
+          "e": 24.367
+        },
+        {
+          "w": "probe",
+          "s": 24.367,
+          "e": 24.745
+        },
+        {
+          "w": "reaches",
+          "s": 24.745,
+          "e": 25.275
+        },
+        {
+          "w": "out",
+          "s": 25.275,
+          "e": 25.502
+        },
+        {
+          "w": "past",
+          "s": 25.502,
+          "e": 25.804
+        },
+        {
+          "w": "their",
+          "s": 25.804,
+          "e": 26.182
+        },
+        {
+          "w": "spinning",
+          "s": 26.182,
+          "e": 26.787
+        },
+        {
+          "w": "rotor",
+          "s": 26.787,
+          "e": 27.166
+        },
+        {
+          "w": "tips.",
+          "s": 27.166,
+          "e": 27.544
+        }
+      ]
+    },
+    {
+      "text": "Refueling in the air lets a rescue helicopter stay out far longer without landing for fuel.",
+      "start": 27.764,
+      "end": 33.974,
+      "words": [
+        {
+          "w": "Refueling",
+          "s": 27.764,
+          "e": 28.49
+        },
+        {
+          "w": "in",
+          "s": 28.49,
+          "e": 28.651
+        },
+        {
+          "w": "the",
+          "s": 28.651,
+          "e": 28.893
+        },
+        {
+          "w": "air",
+          "s": 28.893,
+          "e": 29.135
+        },
+        {
+          "w": "lets",
+          "s": 29.135,
+          "e": 29.457
+        },
+        {
+          "w": "a",
+          "s": 29.457,
+          "e": 29.619
+        },
+        {
+          "w": "rescue",
+          "s": 29.619,
+          "e": 30.102
+        },
+        {
+          "w": "helicopter",
+          "s": 30.102,
+          "e": 30.909
+        },
+        {
+          "w": "stay",
+          "s": 30.909,
+          "e": 31.232
+        },
+        {
+          "w": "out",
+          "s": 31.232,
+          "e": 31.473
+        },
+        {
+          "w": "far",
+          "s": 31.473,
+          "e": 31.715
+        },
+        {
+          "w": "longer",
+          "s": 31.715,
+          "e": 32.199
+        },
+        {
+          "w": "without",
+          "s": 32.199,
+          "e": 32.764
+        },
+        {
+          "w": "landing",
+          "s": 32.764,
+          "e": 33.328
+        },
+        {
+          "w": "for",
+          "s": 33.328,
+          "e": 33.57
+        },
+        {
+          "w": "fuel.",
+          "s": 33.57,
+          "e": 33.974
+        }
+      ]
+    },
+    {
+      "text": "The HH-60 plugged in and took on fuel from the C-130, high over North Carolina.",
+      "start": 34.194,
+      "end": 40.415,
+      "words": [
+        {
+          "w": "The",
+          "s": 34.194,
+          "e": 34.481
+        },
+        {
+          "w": "HH-60",
+          "s": 34.481,
+          "e": 34.959
+        },
+        {
+          "w": "plugged",
+          "s": 34.959,
+          "e": 35.629
+        },
+        {
+          "w": "in",
+          "s": 35.629,
+          "e": 35.821
+        },
+        {
+          "w": "and",
+          "s": 35.821,
+          "e": 36.108
+        },
+        {
+          "w": "took",
+          "s": 36.108,
+          "e": 36.491
+        },
+        {
+          "w": "on",
+          "s": 36.491,
+          "e": 36.682
+        },
+        {
+          "w": "fuel",
+          "s": 36.682,
+          "e": 37.065
+        },
+        {
+          "w": "from",
+          "s": 37.065,
+          "e": 37.448
+        },
+        {
+          "w": "the",
+          "s": 37.448,
+          "e": 37.735
+        },
+        {
+          "w": "C-130,",
+          "s": 37.735,
+          "e": 38.309
+        },
+        {
+          "w": "high",
+          "s": 38.309,
+          "e": 38.692
+        },
+        {
+          "w": "over",
+          "s": 38.692,
+          "e": 39.075
+        },
+        {
+          "w": "North",
+          "s": 39.075,
+          "e": 39.554
+        },
+        {
+          "w": "Carolina.",
+          "s": 39.554,
+          "e": 40.415
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 40.63
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.018
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-27/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-27-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-27/ccf-20261130-27.mp4"
 }

@@ -1,7 +1,574 @@
 {
   "short_id": "ccf-20261130-29",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-01T05:03:44Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 234 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"0a9a1dce0df9f60bd947c1288498e8b4\"}}"
+  "status": "ok",
+  "built_at": "2026-12-05T09:38:48Z",
+  "duration": 33.997,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "He had stroke symptoms on a sportfishing boat, twenty-two miles south of San Diego.",
+      "start": 0.05,
+      "end": 5.169,
+      "words": [
+        {
+          "w": "He",
+          "s": 0.05,
+          "e": 0.194
+        },
+        {
+          "w": "had",
+          "s": 0.194,
+          "e": 0.411
+        },
+        {
+          "w": "stroke",
+          "s": 0.411,
+          "e": 0.843
+        },
+        {
+          "w": "symptoms",
+          "s": 0.843,
+          "e": 1.42
+        },
+        {
+          "w": "on",
+          "s": 1.42,
+          "e": 1.564
+        },
+        {
+          "w": "a",
+          "s": 1.564,
+          "e": 1.708
+        },
+        {
+          "w": "sportfishing",
+          "s": 1.708,
+          "e": 2.574
+        },
+        {
+          "w": "boat,",
+          "s": 2.574,
+          "e": 2.934
+        },
+        {
+          "w": "twenty-two",
+          "s": 2.934,
+          "e": 3.655
+        },
+        {
+          "w": "miles",
+          "s": 3.655,
+          "e": 4.016
+        },
+        {
+          "w": "south",
+          "s": 4.016,
+          "e": 4.376
+        },
+        {
+          "w": "of",
+          "s": 4.376,
+          "e": 4.52
+        },
+        {
+          "w": "San",
+          "s": 4.52,
+          "e": 4.737
+        },
+        {
+          "w": "Diego.",
+          "s": 4.737,
+          "e": 5.169
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard Jayhawk crew from Sector San Diego flew out to the Royal Polaris.",
+      "start": 5.389,
+      "end": 10.903,
+      "words": [
+        {
+          "w": "A",
+          "s": 5.389,
+          "e": 5.556
+        },
+        {
+          "w": "Coast",
+          "s": 5.556,
+          "e": 5.974
+        },
+        {
+          "w": "Guard",
+          "s": 5.974,
+          "e": 6.392
+        },
+        {
+          "w": "Jayhawk",
+          "s": 6.392,
+          "e": 6.977
+        },
+        {
+          "w": "crew",
+          "s": 6.977,
+          "e": 7.311
+        },
+        {
+          "w": "from",
+          "s": 7.311,
+          "e": 7.645
+        },
+        {
+          "w": "Sector",
+          "s": 7.645,
+          "e": 8.146
+        },
+        {
+          "w": "San",
+          "s": 8.146,
+          "e": 8.397
+        },
+        {
+          "w": "Diego",
+          "s": 8.397,
+          "e": 8.815
+        },
+        {
+          "w": "flew",
+          "s": 8.815,
+          "e": 9.149
+        },
+        {
+          "w": "out",
+          "s": 9.149,
+          "e": 9.399
+        },
+        {
+          "w": "to",
+          "s": 9.399,
+          "e": 9.566
+        },
+        {
+          "w": "the",
+          "s": 9.566,
+          "e": 9.817
+        },
+        {
+          "w": "Royal",
+          "s": 9.817,
+          "e": 10.235
+        },
+        {
+          "w": "Polaris.",
+          "s": 10.235,
+          "e": 10.903
+        }
+      ]
+    },
+    {
+      "text": "With a stroke, every minute matters, and a helicopter hoist skips the long ride back to port.",
+      "start": 11.123,
+      "end": 16.946,
+      "words": [
+        {
+          "w": "With",
+          "s": 11.123,
+          "e": 11.418
+        },
+        {
+          "w": "a",
+          "s": 11.418,
+          "e": 11.565
+        },
+        {
+          "w": "stroke,",
+          "s": 11.565,
+          "e": 12.081
+        },
+        {
+          "w": "every",
+          "s": 12.081,
+          "e": 12.45
+        },
+        {
+          "w": "minute",
+          "s": 12.45,
+          "e": 12.892
+        },
+        {
+          "w": "matters,",
+          "s": 12.892,
+          "e": 13.482
+        },
+        {
+          "w": "and",
+          "s": 13.482,
+          "e": 13.703
+        },
+        {
+          "w": "a",
+          "s": 13.703,
+          "e": 13.85
+        },
+        {
+          "w": "helicopter",
+          "s": 13.85,
+          "e": 14.588
+        },
+        {
+          "w": "hoist",
+          "s": 14.588,
+          "e": 14.956
+        },
+        {
+          "w": "skips",
+          "s": 14.956,
+          "e": 15.325
+        },
+        {
+          "w": "the",
+          "s": 15.325,
+          "e": 15.546
+        },
+        {
+          "w": "long",
+          "s": 15.546,
+          "e": 15.841
+        },
+        {
+          "w": "ride",
+          "s": 15.841,
+          "e": 16.136
+        },
+        {
+          "w": "back",
+          "s": 16.136,
+          "e": 16.43
+        },
+        {
+          "w": "to",
+          "s": 16.43,
+          "e": 16.578
+        },
+        {
+          "w": "port.",
+          "s": 16.578,
+          "e": 16.946
+        }
+      ]
+    },
+    {
+      "text": "The flight mechanic sent the rescue basket down toward the stern, while the boat kept moving through the white water.",
+      "start": 17.166,
+      "end": 23.962,
+      "words": [
+        {
+          "w": "The",
+          "s": 17.166,
+          "e": 17.374
+        },
+        {
+          "w": "flight",
+          "s": 17.374,
+          "e": 17.79
+        },
+        {
+          "w": "mechanic",
+          "s": 17.79,
+          "e": 18.345
+        },
+        {
+          "w": "sent",
+          "s": 18.345,
+          "e": 18.622
+        },
+        {
+          "w": "the",
+          "s": 18.622,
+          "e": 18.831
+        },
+        {
+          "w": "rescue",
+          "s": 18.831,
+          "e": 19.247
+        },
+        {
+          "w": "basket",
+          "s": 19.247,
+          "e": 19.663
+        },
+        {
+          "w": "down",
+          "s": 19.663,
+          "e": 19.94
+        },
+        {
+          "w": "toward",
+          "s": 19.94,
+          "e": 20.356
+        },
+        {
+          "w": "the",
+          "s": 20.356,
+          "e": 20.564
+        },
+        {
+          "w": "stern,",
+          "s": 20.564,
+          "e": 20.98
+        },
+        {
+          "w": "while",
+          "s": 20.98,
+          "e": 21.327
+        },
+        {
+          "w": "the",
+          "s": 21.327,
+          "e": 21.535
+        },
+        {
+          "w": "boat",
+          "s": 21.535,
+          "e": 21.812
+        },
+        {
+          "w": "kept",
+          "s": 21.812,
+          "e": 22.09
+        },
+        {
+          "w": "moving",
+          "s": 22.09,
+          "e": 22.506
+        },
+        {
+          "w": "through",
+          "s": 22.506,
+          "e": 22.991
+        },
+        {
+          "w": "the",
+          "s": 22.991,
+          "e": 23.199
+        },
+        {
+          "w": "white",
+          "s": 23.199,
+          "e": 23.546
+        },
+        {
+          "w": "water.",
+          "s": 23.546,
+          "e": 23.962
+        }
+      ]
+    },
+    {
+      "text": "He climbed in, and the basket rose back up over the churning wake.",
+      "start": 24.182,
+      "end": 28.147,
+      "words": [
+        {
+          "w": "He",
+          "s": 24.182,
+          "e": 24.329
+        },
+        {
+          "w": "climbed",
+          "s": 24.329,
+          "e": 24.843
+        },
+        {
+          "w": "in,",
+          "s": 24.843,
+          "e": 25.063
+        },
+        {
+          "w": "and",
+          "s": 25.063,
+          "e": 25.283
+        },
+        {
+          "w": "the",
+          "s": 25.283,
+          "e": 25.504
+        },
+        {
+          "w": "basket",
+          "s": 25.504,
+          "e": 25.944
+        },
+        {
+          "w": "rose",
+          "s": 25.944,
+          "e": 26.238
+        },
+        {
+          "w": "back",
+          "s": 26.238,
+          "e": 26.532
+        },
+        {
+          "w": "up",
+          "s": 26.532,
+          "e": 26.678
+        },
+        {
+          "w": "over",
+          "s": 26.678,
+          "e": 26.972
+        },
+        {
+          "w": "the",
+          "s": 26.972,
+          "e": 27.192
+        },
+        {
+          "w": "churning",
+          "s": 27.192,
+          "e": 27.78
+        },
+        {
+          "w": "wake.",
+          "s": 27.78,
+          "e": 28.147
+        }
+      ]
+    },
+    {
+      "text": "The Jayhawk crew pulled him in through the door and medevaced him off the Royal Polaris.",
+      "start": 28.367,
+      "end": 33.797,
+      "words": [
+        {
+          "w": "The",
+          "s": 28.367,
+          "e": 28.59
+        },
+        {
+          "w": "Jayhawk",
+          "s": 28.59,
+          "e": 29.111
+        },
+        {
+          "w": "crew",
+          "s": 29.111,
+          "e": 29.408
+        },
+        {
+          "w": "pulled",
+          "s": 29.408,
+          "e": 29.855
+        },
+        {
+          "w": "him",
+          "s": 29.855,
+          "e": 30.078
+        },
+        {
+          "w": "in",
+          "s": 30.078,
+          "e": 30.227
+        },
+        {
+          "w": "through",
+          "s": 30.227,
+          "e": 30.747
+        },
+        {
+          "w": "the",
+          "s": 30.747,
+          "e": 30.97
+        },
+        {
+          "w": "door",
+          "s": 30.97,
+          "e": 31.268
+        },
+        {
+          "w": "and",
+          "s": 31.268,
+          "e": 31.491
+        },
+        {
+          "w": "medevaced",
+          "s": 31.491,
+          "e": 32.16
+        },
+        {
+          "w": "him",
+          "s": 32.16,
+          "e": 32.383
+        },
+        {
+          "w": "off",
+          "s": 32.383,
+          "e": 32.607
+        },
+        {
+          "w": "the",
+          "s": 32.607,
+          "e": 32.83
+        },
+        {
+          "w": "Royal",
+          "s": 32.83,
+          "e": 33.202
+        },
+        {
+          "w": "Polaris.",
+          "s": 33.202,
+          "e": 33.797
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 34.0
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.003
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261130-29/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261130-29-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261130-29/ccf-20261130-29.mp4"
 }
