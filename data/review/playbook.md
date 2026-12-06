@@ -1,39 +1,39 @@
-# Playbook (computed 2026-12-05T16:32:27Z from 316 Shorts older than 48 hours)
+# Playbook (computed 2026-12-06T04:15:58Z from 323 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
 ## Do more of
-- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.64, 1 Shorts)
-- story: pararescue team parachutes from an hc-130j into the open north pacific to reach a sick sailor (+0.42, 1 Shorts)
-- music: naval (+0.41, 17 Shorts)
-- story: army engineers' demolition training ends in a record blast (+0.41, 1 Shorts)
-- story: nasa engineer rides the back seat of an f/a-18: afterburner takeoff, roll and loop, cockpit camera (+0.41, 1 Shorts)
-- story: three men on a capsized hull in open water, life ring and line to a rescue boat (+0.41, 1 Shorts)
-- story: electromagnetic railgun test shot, muzzle fireball, high-speed camera of the projectile (+0.4, 1 Shorts)
-- story: experimental jet first supersonic flight (+0.39, 1 Shorts)
+- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.66, 1 Shorts)
+- music: naval (+0.47, 19 Shorts)
+- story: pararescue team parachutes from an hc-130j into the open north pacific to reach a sick sailor (+0.43, 1 Shorts)
+- story: army engineers' demolition training ends in a record blast (+0.42, 1 Shorts)
+- story: nasa engineer rides the back seat of an f/a-18: afterburner takeoff, roll and loop, cockpit camera (+0.42, 1 Shorts)
+- story: three men on a capsized hull in open water, life ring and line to a rescue boat (+0.42, 1 Shorts)
+- story: experimental jet first supersonic flight (+0.4, 1 Shorts)
+- story: tsunami ghost ship sunk by coast guard cutter gunfire (+0.4, 1 Shorts)
 
 ## Do less of
-- story: dog hoist from sinking boat (-0.54, 1 Shorts)
-- story: historic rocket test stand implosion (-0.48, 1 Shorts)
-- story: missing boaters clinging to a capsized hull (-0.47, 1 Shorts)
-- story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.45, 1 Shorts)
-- story: hurricane flood day, kids, elders and dogs airlifted by helicopter crews (-0.41, 1 Shorts)
-- story: volcano eruption (-0.39, 2 Shorts)
-- story: security camera catches a tornado strike (-0.39, 1 Shorts)
-- story: katrina rooftop hoist, man and boy pulled out through a roof (-0.39, 1 Shorts)
+- story: dog hoist from sinking boat (-0.55, 1 Shorts)
+- story: historic rocket test stand implosion (-0.49, 1 Shorts)
+- story: missing boaters clinging to a capsized hull (-0.48, 1 Shorts)
+- story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.46, 1 Shorts)
+- story: hurricane flood day, kids, elders and dogs airlifted by helicopter crews (-0.43, 1 Shorts)
+- story: volcano eruption (-0.4, 2 Shorts)
+- story: security camera catches a tornado strike (-0.4, 1 Shorts)
+- story: katrina rooftop hoist, man and boy pulled out through a roof (-0.4, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 173689 views, 102% watched
-- Parachuting to a sick sailor at sea: 48919 views, 78% watched
-- Biggest blast on an Army base in 10 years: 24259 views, 89% watched
+- Raft in heavy seas, 40 miles out: 173768 views, 102% watched
+- Parachuting to a sick sailor at sea: 48916 views, 78% watched
+- Biggest blast on an Army base in 10 years: 24261 views, 89% watched
 - Flipped hull 11 miles out, 3 men on top: 47533 views, 81% watched
-- Engineer rides an F/A-18 through a loop: 41445 views, 83% watched
+- Engineer rides an F/A-18 through a loop: 41449 views, 83% watched
 
 ## Weakest Shorts
 - Florence: 67 people, 12 pets in one day: 131 views, 45% watched
 - Crab boat sank at night off Washington: 95 views, 45% watched
 - Clinging to a flipped boat 12 miles out: 33 views, 64% watched
-- Saturn V test tower comes down: 59 views, 49% watched
+- Saturn V test tower comes down: 60 views, 49% watched
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
 
 ## QA rejections this week (do not repeat these)
@@ -52,3 +52,6 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261205-02: Routine C-17 landing on a reopened strip; no danger, and a C-17 dust landing is already on the channel.
 - ccf-20261205-03: Clean pararescue drill footage, but it is a training hoist with nothing going wrong; fails the viral bar.
 - ccf-20261205-04: Commercial 'BORA Speedhorse' product label fills the frame in every blast shot, 15 to 27 s is formless smoke, and four EOD blast Shorts are already queued.
+
+## Changed tonight
+- query weights for 104 searches
