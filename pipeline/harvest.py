@@ -426,7 +426,21 @@ def main():
         queries = [(dq[(day * n + k) % len(dq)], None, 2) for k in range(n)] + queries
     dvids_blocked = False
     firepower_q = {q["q"] for q in cfg.get("drama_queries", []) if q.get("firepower")}
+    # DVIDS blocks the key (403) after roughly 700 calls; a full archive sweep used ~714 search pages and left
+    # no quota for the assets themselves (Dec 5: 5 candidates from 7,959 unseen). Search the recent queries
+    # first, then a daily rotation of the archive searches, within a page budget.
+    budget = int(cfg.get("max_search_pages", 200))
+    if args.archive or first:
+        recent = [x for x in queries if x[1] is not None]
+        archive = [x for x in queries if x[1] is None]
+        off = int(now_utc().strftime("%j")) * 7 % max(1, len(archive))
+        queries = recent + archive[off:] + archive[:off]
+    used = 0
     for q, q_since, pages in queries:
+        if used >= budget:
+            print(f"search budget of {budget} pages used; the other searches wait for the next run")
+            break
+        pages = min(pages, budget - used)
         try:
             results = search(q, q_since, cfg, max_pages=pages)
         except DvidsBlocked as e:
@@ -435,7 +449,9 @@ def main():
             break
         except Exception as e:  # keep going on one bad query
             print(f"query {q['q']!r} failed: {e}")
+            used += 1
             continue
+        used += min(pages, len(results) // 50 + 1)
         for r in results:
             aid = r.get("id")
             if not aid or aid in found:
