@@ -2,30 +2,39 @@
   "asset_id": "video:404534",
   "source": "dvids",
   "lane": "rescue",
-  "matched_query": {
-    "q": "editor rss"
-  },
+  "matched_query": "Air Station Corpus Christi rescue",
   "title": "Coast Guard Medevacs Man off Sailboat 120 Miles off Corpus Christi, Texas",
   "description": "A South Texas Coast Guard aircrew medically evacuated a 29-year-old man off a sailing vessel approximately 120 miles southeast of Corpus Christi, Friday, May 15, 2015. Coast Guard watchstanders diverted an HC-144 Ocean Sentry aircrw, to provide communications and launched an MH-65 rescue crew to medevac the man off the vessel. U.S. Coast Guard Video.",
-  "keywords": "",
-  "date": "05.15.2015",
-  "credit": "Courtesy Video, U.S. Coast Guard PADET Texas, via DVIDS (https://www.dvidshub.site/video/404534/coast-guard-medevacs-man-off-sailboat-120-miles-off-corpus-christi-texas).",
+  "keywords": "Coast Guard rescue, Sector Corpus Christi, Air Station Corpus CHristi, medevac, rescue",
+  "date": "2015-05-15T00:00:00-04:00",
+  "date_published": "2015-05-15T19:11:39-04:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard PADET Texas",
+  "credit": "Courtesy",
+  "category": "B-Roll",
+  "virin": "150515-G-XX999-001",
+  "location": {
+    "city": "Corpus Christi",
+    "state": "Texas",
+    "country": "United States",
+    "state_abbreviation": "TX",
+    "country_abbreviation": "US"
+  },
   "page_url": "https://www.dvidshub.net/video/404534/coast-guard-medevacs-man-off-sailboat-120-miles-off-corpus-christi-texas",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
-  "location": {
-    "text": null
-  },
-  "virin": "150515-G-XX999-001",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-404534",
-  "status": "passed_over",
-  "harvested_at": "2026-12-04T08:56:33Z",
-  "duration": 130.32,
+  "status": "new",
+  "harvested_at": "2026-12-06T09:02:22Z",
+  "duration": 130.31,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1505/DOD_102441323/DOD_102441323-1024x576-1769k.mp4",
-    "width": 1024,
-    "height": 576
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1505/DOD_102441323/DOD_102441323.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 9863,
+    "size": 160992868
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -51,20 +60,19 @@
   "sheet_times": [
     4.06,
     12.17,
-    20.29,
+    20.28,
     28.4,
     36.51,
-    44.63,
+    44.62,
     52.74,
-    60.86,
-    68.97,
-    77.08,
-    85.2,
-    93.31,
-    101.43,
-    109.54,
-    117.65,
-    125.77
-  ],
-  "pass_reason": "routine medevac, washed-out hoist cam"
+    60.85,
+    68.96,
+    77.07,
+    85.19,
+    93.3,
+    101.41,
+    109.53,
+    117.64,
+    125.75
+  ]
 }
