@@ -2,31 +2,39 @@
   "asset_id": "video:1022822",
   "source": "dvids",
   "lane": "rescue",
-  "matched_query": "manual",
+  "matched_query": "hiker rescue",
   "title": "Coast Guard, Michigan State Police rescue missing hiker from Lake Superior island",
   "description": "Members of a U.S. Coast Guard Air Station Traverse City MH-60 Jayhawk helicopter crew hoist a 70-year-old man from Isle Royale in Lake Superior Sept. 12, 2026. The man went missing on Sept. 5 while hiking in Isle Royale National Park, prompting a search and rescue effort by the Michigan State Police, Michigan Department of Natural Resources, and the Coast Guard. (U.S. Coast Guard video, courtesy Air Station Traverse City)",
-  "keywords": "",
-  "date": "09.12.2026",
-  "branch": "",
+  "keywords": "Great Lakes District",
+  "date": "2026-09-12T00:00:00-04:00",
+  "date_published": "2026-09-12T20:22:28-04:00",
+  "branch": "Coast Guard",
   "unit_name": "U.S. Coast Guard Great Lakes",
   "credit": "Courtesy",
   "category": "B-Roll",
+  "virin": "260912-G-G0109-1003",
   "location": {
-    "city": "Michigan",
-    "raw": "MICHIGAN, UNITED STATES"
+    "city": "",
+    "state": "Michigan",
+    "country": "United States",
+    "state_abbreviation": "MI",
+    "country_abbreviation": "US"
   },
   "page_url": "https://www.dvidshub.net/video/1022822/coast-guard-michigan-state-police-rescue-missing-hiker-lake-superior-island",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "4:3",
   "id": "dvids-video-1022822",
-  "status": "passed_over",
-  "harvested_at": "2026-11-19T01:50:45Z",
+  "status": "new",
+  "harvested_at": "2026-12-06T08:49:33Z",
   "duration": 190.75,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2609/DOD_111971833/DOD_111971833.mp4",
-    "width": 640,
-    "height": 480
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2609/DOD_111971833/DOD_111971833-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 190890795
   },
   "transcript_source": "whisper",
   "transcript": [
@@ -44,7 +52,7 @@
   "scene_cuts": [
     0.1
   ],
-  "drama_score": 57,
+  "drama_score": 58,
   "audio": {
     "silence_starts": [
       0.0,
@@ -123,6 +131,5 @@
     160.52,
     172.41,
     184.31
-  ],
-  "pass_reason": "static blown-out cabin camera for three minutes, no outside view"
+  ]
 }

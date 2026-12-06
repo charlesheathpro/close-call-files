@@ -2,35 +2,112 @@
   "asset_id": "video:1022821",
   "source": "dvids",
   "lane": "rescue",
-  "matched_query": "editor web search",
+  "matched_query": "hiker rescue",
   "title": "Coast Guard, Michigan State Police rescue missing hiker from Lake Superior island",
   "description": "Members assigned to a U.S. Coast Guard Air Station Traverse City MH-60 Jayhawk helicopter crew hoist a 70-year-old man from Isle Royale National Park in Lake Superior Sept. 12, 2026. Good Samaritan backpackers and Michigan State Police troopers located the man, who had been missing for a week and was injured and hypothermic. (U.S. Coast Guard video, courtesy Air Station Traverse City)",
-  "keywords": "",
-  "date": "09.12.2026",
-  "branch": "",
-  "unit_name": "",
+  "keywords": "US Coast Guard Air Station Traverse City, Great Lakes District",
+  "date": "2026-09-12T00:00:00-04:00",
+  "date_published": "2026-09-12T20:22:27-04:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Great Lakes",
   "credit": "Courtesy",
-  "location": {},
+  "category": "B-Roll",
+  "virin": "260912-G-G0109-1002",
+  "location": {
+    "city": "",
+    "state": "Michigan",
+    "country": "United States",
+    "state_abbreviation": "MI",
+    "country_abbreviation": "US"
+  },
   "page_url": "https://www.dvidshub.net/video/1022821/coast-guard-michigan-state-police-rescue-missing-hiker-lake-superior-island",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "4:3",
   "id": "dvids-video-1022821",
-  "status": "passed_over",
-  "harvested_at": "2026-12-05T04:50:08Z",
+  "status": "new",
+  "harvested_at": "2026-12-06T08:49:12Z",
   "duration": 190.75,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2609/DOD_111971830/DOD_111971830.mp4",
-    "width": 640,
-    "height": 480,
-    "duration": 190.750667
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2609/DOD_111971830/DOD_111971830-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 216323581
   },
   "transcript_source": "whisper",
-  "transcript": [],
+  "transcript": [
+    {
+      "s": 0.24,
+      "e": 3.24,
+      "text": "and wait on pictures, the virus in the basket."
+    },
+    {
+      "s": 3.24,
+      "e": 12.62,
+      "text": "Ready for ticket?"
+    },
+    {
+      "s": 12.62,
+      "e": 13.62,
+      "text": "Not here."
+    },
+    {
+      "s": 13.62,
+      "e": 14.62,
+      "text": "Easy, right?"
+    },
+    {
+      "s": 14.62,
+      "e": 101.2,
+      "text": "He's just a person in the cabin door."
+    },
+    {
+      "s": 101.2,
+      "e": 103.2,
+      "text": "Get him out of the basket real quick."
+    },
+    {
+      "s": 103.2,
+      "e": 106.2,
+      "text": "What's going on with the trailer?"
+    },
+    {
+      "s": 106.2,
+      "e": 108.2,
+      "text": "I have eyes inside."
+    },
+    {
+      "s": 108.2,
+      "e": 110.2,
+      "text": "I'm going to leave him right there for now."
+    },
+    {
+      "s": 110.2,
+      "e": 135.74,
+      "text": "We're going to kill him."
+    },
+    {
+      "s": 135.74,
+      "e": 145.9,
+      "text": "He'll be better defeated."
+    },
+    {
+      "s": 145.9,
+      "e": 146.9,
+      "text": "I'm sure he's fine."
+    },
+    {
+      "s": 146.9,
+      "e": 190.88,
+      "text": "Nobody gets him defeated real quick."
+    }
+  ],
   "scene_cuts": [
     0.1
   ],
-  "drama_score": 77,
+  "drama_score": 76,
   "audio": {
     "silence_starts": [
       3.3,
@@ -107,6 +184,5 @@
     160.52,
     172.41,
     184.31
-  ],
-  "pass_reason": "640x480 tinted hoist cam over trees, litter patient; calm"
+  ]
 }
