@@ -254,6 +254,17 @@ def has_audio(path):
     return any(s["codec_type"] == "audio" for s in ffprobe(path)["streams"])
 
 
+def audio_end(path):
+    """Duration of the audio stream (some sources have audio shorter than the video)."""
+    for s in ffprobe(path)["streams"]:
+        if s["codec_type"] == "audio":
+            try:
+                return float(s.get("duration"))
+            except (TypeError, ValueError):
+                return None
+    return 0.0
+
+
 def video_size(path):
     v = next(s for s in ffprobe(path)["streams"] if s["codec_type"] == "video")
     w, h = int(v["width"]), int(v["height"])
@@ -332,6 +343,7 @@ def atempo(speed):
 def cut_segments(src, segments, work):
     fw, fh = video_size(src)
     audio = has_audio(src)
+    a_end = audio_end(src) if audio else 0.0
     parts = []
     for i, seg in enumerate(segments):
         out = work / f"seg{i:02d}.mp4"
@@ -348,9 +360,11 @@ def cut_segments(src, segments, work):
         if seg.get("_dur"):
             b = min(b, a + float(seg["_dur"]) * float(seg.get("speed", 1.0)) + 0.05)
         cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", a, "-to", b, "-i", src]
-        if not audio:
-            cmd += ["-f", "lavfi", "-i", f"anullsrc=r={SR}:cl=stereo"]
-        fc = f"[0:v]{vf}[v];" + (f"[0:a]{af}[a]" if audio else f"[1:a]{af}[a]")
+        # Use silence where the source audio track ends before this segment does.
+        seg_audio = audio and (a_end is None or b <= a_end - 0.05)
+        if not seg_audio:
+            cmd += ["-f", "lavfi", "-t", f"{b - a + 0.5:.3f}", "-i", f"anullsrc=r={SR}:cl=stereo"]
+        fc = f"[0:v]{vf}[v];" + (f"[0:a]{af}[a]" if seg_audio else f"[1:a]{af}[a]")
         if seg.get("_dur"):
             cmd += ["-t", f"{float(seg['_dur']):.3f}"]
         cmd += ["-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-shortest",
