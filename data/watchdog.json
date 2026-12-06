@@ -1,21 +1,23 @@
 {
-  "at": "2026-12-06T06:20:00Z",
+  "at": "2026-12-06T10:33:45Z",
   "healthy": true,
   "numbers": {
-    "dropped": 287,
+    "dropped": 288,
     "uploaded": 356,
-    "passed": 157,
-    "needs_qa": 0,
-    "needs_build": 0,
-    "build_failed": 0,
-    "scheduled_next_48h": 11,
-    "scheduled_by_mt_day_future": {"2026-12-06": 10, "2026-12-07": 1}
+    "passed": 164,
+    "scheduled_by_mt_day_future": {
+      "2026-12-06": 10,
+      "2026-12-07": 1
+    }
   },
   "found": [
-    "No Shorts in needs_qa or build_failed; 157 passed waiting",
-    "YouTube uploadLimitExceeded active until 2026-12-07T02:44Z; upload run in progress at 04:15Z",
-    "Harvest 18:42Z Dec 5 and stats 04:15Z Dec 6 landed; builds succeeding"
+    "7 needs_qa and 1 build_failed (ccf-20261206-03 true_peak -0.5 dB twice, single Short, not systemic)",
+    "YouTube uploadLimitExceeded active until 2026-12-07T02:44Z; Dec 7 MT has few scheduled only because of the daily cap; 160+ passed waiting fill it once the cap resets",
+    "Harvest 08:42Z, stats 04:15Z, builds succeeding; last upload run 04:15Z (cap active, nothing to upload until 02:44Z Dec 7)"
   ],
-  "fixed": [],
-  "note": "Dec 7 MT shows 1 scheduled only because of YouTube's daily upload cap; uploads after 02:44Z Dec 7 (7:44 PM MT Dec 6) fill it from 157 passed. No editor pass needed."
+  "fixed": [
+    "Lowered final alimiter limit 0.84 to 0.75 in build.py; ccf-20261206-03 rebuilt at true peak -1.8 dB and passed",
+    "Reshot ccf-20261206-05 opener and empty-water shots (rev 2), rebuilt and passed"
+  ],
+  "note": "No editor pass needed: the gap is YouTube's upload cap, not supply."
 }
