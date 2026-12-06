@@ -1,50 +1,76 @@
 {
- "asset_id": "video:988017",
- "source": "dvids",
- "lane": "rescue",
- "matched_query": "hand-harvest",
- "title": "Coast Guard Air Station Cape Cop crew rescue the sole mariner aboard the disabled sailing vessel PORTO with the help of a Good Samaritan",
- "description": "A Coast Guard MH-60 Jayhawk helicopter crew from Air Station Cape Cod hoists a mariner from the disabled sailing vessel PORTO approximately 255 miles southeast of Chatham, Massachusetts, Nov. 21, 2024. The Coast Guard launched an MH-60 and an HC-144 Ocean Sentry aircraft after the PORTO reported loss of rudder control and engine while carrying no survival gear and only a handheld VHF radio for communication. The crew of the nearby sailing vessel Life of Reily III remained on scene and maintained contact with the mariner until Coast Guard crews arrived. The MH-60 crew transported the mariner safely to Hyannis Regional Airport. (U.S. Coast Guard video Air Station Cape Cod)",
- "credit": "",
- "byline": "",
- "unit_name": "",
- "page_url": "https://www.dvidshub.net/video/988017/coast-guard-air-station-cape-cop-crew-rescue-sole-mariner-aboard-disabled-sailing-vessel-porto-with-help",
- "via": "DVIDS",
- "license": "public domain",
- "id": "dvids-video-988017",
- "status": "passed_over",
- "harvested_at": "2026-11-20T00:50:47Z",
- "duration": 31.467,
- "source_file": {
-  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2511/DOD_111404652/DOD_111404652.mp4",
-  "width": 654,
-  "height": 480
- },
- "scene_cuts": [],
- "drama_score": 89,
- "sheet": "data/candidates/dvids-video-988017.jpg",
- "sheet_times": [
-  0.77,
-  2.32,
-  3.87,
-  5.42,
-  6.97,
-  8.52,
-  10.06,
-  11.61,
-  13.16,
-  14.71,
-  16.26,
-  17.81,
-  19.35,
-  20.9,
-  22.45,
-  24.0,
-  25.55,
-  27.1,
-  28.64,
-  30.19
- ],
- "copyright_flags": [],
- "pass_reason": "31 s, 654x480, single hoist"
+  "asset_id": "video:988017",
+  "source": "dvids",
+  "lane": "rescue",
+  "matched_query": "Air Station Cape Cod rescue",
+  "title": "Coast Guard Air Station Cape Cop crew rescue the sole mariner aboard the disabled sailing vessel PORTO with the help of a Good Samaritan",
+  "description": "A Coast Guard MH-60 Jayhawk helicopter crew from Air Station Cape Cod hoists a mariner from the disabled sailing vessel PORTO approximately 255 miles southeast of Chatham, Massachusetts, Nov. 21, 2024. The Coast Guard launched an MH-60 and an HC-144 Ocean Sentry aircraft after the PORTO reported loss of rudder control and engine while carrying no survival gear and only a handheld VHF radio for communication. The crew of the nearby sailing vessel Life of Reily III remained on scene and maintained contact with the mariner until Coast Guard crews arrived. The MH-60 crew transported the mariner safely to Hyannis Regional Airport. (U.S. Coast Guard video Air Station Cape Cod)",
+  "keywords": null,
+  "date": "2025-11-21T00:00:00-05:00",
+  "date_published": "2025-11-26T22:25:18-05:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Northeast",
+  "credit": "Petty Officer 3rd Class Breanna Boardman",
+  "category": "B-Roll",
+  "virin": "251121-G-YJ966-5655",
+  "location": {
+    "city": "Chatham",
+    "state": "Massachusetts",
+    "country": "United States",
+    "state_abbreviation": "MA",
+    "country_abbreviation": "US"
+  },
+  "page_url": "https://www.dvidshub.net/video/988017/coast-guard-air-station-cape-cop-crew-rescue-sole-mariner-aboard-disabled-sailing-vessel-porto-with-help",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "aspect_ratio": "4:3",
+  "id": "dvids-video-988017",
+  "status": "new",
+  "harvested_at": "2026-12-06T09:00:44Z",
+  "duration": 31.47,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2511/DOD_111404652/DOD_111404652-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 32722856
+  },
+  "transcript_source": "whisper",
+  "transcript": [
+    {
+      "s": 0.62,
+      "e": 12.83,
+      "text": "The storage survivors are small, they're clear to the water, they're at the park, they're still well clear to the boat, storage is over halfway up."
+    }
+  ],
+  "scene_cuts": [],
+  "drama_score": 85,
+  "audio": {
+    "silence_starts": [
+      28.8
+    ],
+    "silence_ends": [
+      29.4
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-988017.jpg",
+  "sheet_times": [
+    0.97,
+    2.9,
+    4.84,
+    6.77,
+    8.71,
+    10.64,
+    12.58,
+    14.52,
+    16.45,
+    18.39,
+    20.32,
+    22.26,
+    24.19,
+    26.13,
+    28.06,
+    30.0
+  ]
 }
