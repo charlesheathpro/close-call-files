@@ -26,7 +26,7 @@
   "time_start": 0.0,
   "aspect_ratio": "4:3",
   "id": "dvids-video-943504",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-06T08:54:47Z",
   "duration": 295.56,
   "source_file": {
@@ -471,5 +471,6 @@
     248.96,
     267.4,
     285.84
-  ]
+  ],
+  "pass_reason": "Already made into a Short (re-harvested after prune)"
 }

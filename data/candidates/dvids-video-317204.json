@@ -26,7 +26,7 @@
   "time_start": 0.0,
   "aspect_ratio": "16:9",
   "id": "dvids-video-317204",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-06T08:56:07Z",
   "duration": 161.91,
   "source_file": {
@@ -87,5 +87,6 @@
     136.19,
     146.28,
     156.37
-  ]
+  ],
+  "pass_reason": "Infrared 960x540: in vertical crop the sailboat is tiny and the helicopter a speck; mostly wave texture"
 }
