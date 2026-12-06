@@ -1,7 +1,698 @@
 {
   "short_id": "ccf-20261206-12",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-06T13:08:41Z",
-  "error": "command failed (234): ffmpeg -hide_banner -loglevel error -y -ss 78.5 -to 80.893 -i /home/runner/work/_temp/ccf/src/dvids-video-345181.mp4 -t 2.343 -filter_complex [0:v]scale='trunc(iw*sar/2)*2':ih,setsar=1,setpts=(PTS-STARTPTS)/1.0,fps=30,scale=w=1080:h=1920:force_original_aspect_ratio=increase,crop=1080:1920:x='(iw-1080)*0.5':y='(ih-1920)/2',setsar=1,format=yuv420p[v];[0:a]asetpts=PTS-STARTPTS,aresample=48000,aformat\n[aost#0:1/pcm_s16le @ 0x5f742737f880] [enc:pcm_s16le @ 0x5f742751a2c0] Could not open encoder before EOF\n[aost#0:1/pcm_s16le @ 0x5f742737f880] Task finished with error code: -22 (Invalid argument)\n[aost#0:1/pcm_s16le @ 0x5f742737f880] Terminating thread with return code -22 (Invalid argument)\n[out#0/mp4 @ 0x5f742729cc40] Nothing was written into output file, because at least one of its streams received no packets.\n"
+  "status": "ok",
+  "built_at": "2026-12-06T14:31:30Z",
+  "duration": 43.081,
+  "source_resolution": "640x480",
+  "timeline": [
+    {
+      "text": "He was rowing alone to Hawaii, and the Pacific kept flipping his boat.",
+      "start": 0.05,
+      "end": 4.305,
+      "words": [
+        {
+          "w": "He",
+          "s": 0.05,
+          "e": 0.197
+        },
+        {
+          "w": "was",
+          "s": 0.197,
+          "e": 0.417
+        },
+        {
+          "w": "rowing",
+          "s": 0.417,
+          "e": 0.857
+        },
+        {
+          "w": "alone",
+          "s": 0.857,
+          "e": 1.224
+        },
+        {
+          "w": "to",
+          "s": 1.224,
+          "e": 1.371
+        },
+        {
+          "w": "Hawaii,",
+          "s": 1.371,
+          "e": 1.884
+        },
+        {
+          "w": "and",
+          "s": 1.884,
+          "e": 2.104
+        },
+        {
+          "w": "the",
+          "s": 2.104,
+          "e": 2.324
+        },
+        {
+          "w": "Pacific",
+          "s": 2.324,
+          "e": 2.838
+        },
+        {
+          "w": "kept",
+          "s": 2.838,
+          "e": 3.131
+        },
+        {
+          "w": "flipping",
+          "s": 3.131,
+          "e": 3.718
+        },
+        {
+          "w": "his",
+          "s": 3.718,
+          "e": 3.938
+        },
+        {
+          "w": "boat.",
+          "s": 3.938,
+          "e": 4.305
+        }
+      ]
+    },
+    {
+      "text": "The solo rower was racing in the Great Pacific Race, from Monterey to Honolulu.",
+      "start": 4.525,
+      "end": 9.983,
+      "words": [
+        {
+          "w": "The",
+          "s": 4.525,
+          "e": 4.773
+        },
+        {
+          "w": "solo",
+          "s": 4.773,
+          "e": 5.104
+        },
+        {
+          "w": "rower",
+          "s": 5.104,
+          "e": 5.517
+        },
+        {
+          "w": "was",
+          "s": 5.517,
+          "e": 5.766
+        },
+        {
+          "w": "racing",
+          "s": 5.766,
+          "e": 6.262
+        },
+        {
+          "w": "in",
+          "s": 6.262,
+          "e": 6.427
+        },
+        {
+          "w": "the",
+          "s": 6.427,
+          "e": 6.675
+        },
+        {
+          "w": "Great",
+          "s": 6.675,
+          "e": 7.089
+        },
+        {
+          "w": "Pacific",
+          "s": 7.089,
+          "e": 7.668
+        },
+        {
+          "w": "Race,",
+          "s": 7.668,
+          "e": 8.081
+        },
+        {
+          "w": "from",
+          "s": 8.081,
+          "e": 8.412
+        },
+        {
+          "w": "Monterey",
+          "s": 8.412,
+          "e": 9.074
+        },
+        {
+          "w": "to",
+          "s": 9.074,
+          "e": 9.239
+        },
+        {
+          "w": "Honolulu.",
+          "s": 9.239,
+          "e": 9.983
+        }
+      ]
+    },
+    {
+      "text": "Fifty-two miles west of Morro Bay, rough seas and high winds capsized him again and again.",
+      "start": 10.203,
+      "end": 16.272,
+      "words": [
+        {
+          "w": "Fifty-two",
+          "s": 10.203,
+          "e": 10.932
+        },
+        {
+          "w": "miles",
+          "s": 10.932,
+          "e": 11.336
+        },
+        {
+          "w": "west",
+          "s": 11.336,
+          "e": 11.66
+        },
+        {
+          "w": "of",
+          "s": 11.66,
+          "e": 11.822
+        },
+        {
+          "w": "Morro",
+          "s": 11.822,
+          "e": 12.226
+        },
+        {
+          "w": "Bay,",
+          "s": 12.226,
+          "e": 12.55
+        },
+        {
+          "w": "rough",
+          "s": 12.55,
+          "e": 12.954
+        },
+        {
+          "w": "seas",
+          "s": 12.954,
+          "e": 13.278
+        },
+        {
+          "w": "and",
+          "s": 13.278,
+          "e": 13.521
+        },
+        {
+          "w": "high",
+          "s": 13.521,
+          "e": 13.844
+        },
+        {
+          "w": "winds",
+          "s": 13.844,
+          "e": 14.249
+        },
+        {
+          "w": "capsized",
+          "s": 14.249,
+          "e": 14.896
+        },
+        {
+          "w": "him",
+          "s": 14.896,
+          "e": 15.139
+        },
+        {
+          "w": "again",
+          "s": 15.139,
+          "e": 15.544
+        },
+        {
+          "w": "and",
+          "s": 15.544,
+          "e": 15.786
+        },
+        {
+          "w": "again.",
+          "s": 15.786,
+          "e": 16.272
+        }
+      ]
+    },
+    {
+      "text": "At two in the morning he called the Coast Guard, and he stayed in contact until help arrived.",
+      "start": 16.492,
+      "end": 21.98,
+      "words": [
+        {
+          "w": "At",
+          "s": 16.492,
+          "e": 16.636
+        },
+        {
+          "w": "two",
+          "s": 16.636,
+          "e": 16.853
+        },
+        {
+          "w": "in",
+          "s": 16.853,
+          "e": 16.997
+        },
+        {
+          "w": "the",
+          "s": 16.997,
+          "e": 17.214
+        },
+        {
+          "w": "morning",
+          "s": 17.214,
+          "e": 17.72
+        },
+        {
+          "w": "he",
+          "s": 17.72,
+          "e": 17.864
+        },
+        {
+          "w": "called",
+          "s": 17.864,
+          "e": 18.297
+        },
+        {
+          "w": "the",
+          "s": 18.297,
+          "e": 18.514
+        },
+        {
+          "w": "Coast",
+          "s": 18.514,
+          "e": 18.875
+        },
+        {
+          "w": "Guard,",
+          "s": 18.875,
+          "e": 19.308
+        },
+        {
+          "w": "and",
+          "s": 19.308,
+          "e": 19.525
+        },
+        {
+          "w": "he",
+          "s": 19.525,
+          "e": 19.669
+        },
+        {
+          "w": "stayed",
+          "s": 19.669,
+          "e": 20.102
+        },
+        {
+          "w": "in",
+          "s": 20.102,
+          "e": 20.247
+        },
+        {
+          "w": "contact",
+          "s": 20.247,
+          "e": 20.752
+        },
+        {
+          "w": "until",
+          "s": 20.752,
+          "e": 21.113
+        },
+        {
+          "w": "help",
+          "s": 21.113,
+          "e": 21.402
+        },
+        {
+          "w": "arrived.",
+          "s": 21.402,
+          "e": 21.98
+        }
+      ]
+    },
+    {
+      "text": "Crews lower a swimmer first, to check on a survivor before anyone rides the cable.",
+      "start": 22.2,
+      "end": 27.508,
+      "words": [
+        {
+          "w": "Crews",
+          "s": 22.2,
+          "e": 22.579
+        },
+        {
+          "w": "lower",
+          "s": 22.579,
+          "e": 22.958
+        },
+        {
+          "w": "a",
+          "s": 22.958,
+          "e": 23.11
+        },
+        {
+          "w": "swimmer",
+          "s": 23.11,
+          "e": 23.641
+        },
+        {
+          "w": "first,",
+          "s": 23.641,
+          "e": 24.096
+        },
+        {
+          "w": "to",
+          "s": 24.096,
+          "e": 24.247
+        },
+        {
+          "w": "check",
+          "s": 24.247,
+          "e": 24.627
+        },
+        {
+          "w": "on",
+          "s": 24.627,
+          "e": 24.778
+        },
+        {
+          "w": "a",
+          "s": 24.778,
+          "e": 24.93
+        },
+        {
+          "w": "survivor",
+          "s": 24.93,
+          "e": 25.537
+        },
+        {
+          "w": "before",
+          "s": 25.537,
+          "e": 25.992
+        },
+        {
+          "w": "anyone",
+          "s": 25.992,
+          "e": 26.447
+        },
+        {
+          "w": "rides",
+          "s": 26.447,
+          "e": 26.826
+        },
+        {
+          "w": "the",
+          "s": 26.826,
+          "e": 27.053
+        },
+        {
+          "w": "cable.",
+          "s": 27.053,
+          "e": 27.508
+        }
+      ]
+    },
+    {
+      "text": "The pilot said low visibility and challenging weather meant a lot of planning.",
+      "start": 27.728,
+      "end": 32.529,
+      "words": [
+        {
+          "w": "The",
+          "s": 27.728,
+          "e": 27.943
+        },
+        {
+          "w": "pilot",
+          "s": 27.943,
+          "e": 28.302
+        },
+        {
+          "w": "said",
+          "s": 28.302,
+          "e": 28.588
+        },
+        {
+          "w": "low",
+          "s": 28.588,
+          "e": 28.803
+        },
+        {
+          "w": "visibility",
+          "s": 28.803,
+          "e": 29.52
+        },
+        {
+          "w": "and",
+          "s": 29.52,
+          "e": 29.735
+        },
+        {
+          "w": "challenging",
+          "s": 29.735,
+          "e": 30.523
+        },
+        {
+          "w": "weather",
+          "s": 30.523,
+          "e": 31.024
+        },
+        {
+          "w": "meant",
+          "s": 31.024,
+          "e": 31.383
+        },
+        {
+          "w": "a",
+          "s": 31.383,
+          "e": 31.526
+        },
+        {
+          "w": "lot",
+          "s": 31.526,
+          "e": 31.741
+        },
+        {
+          "w": "of",
+          "s": 31.741,
+          "e": 31.884
+        },
+        {
+          "w": "planning.",
+          "s": 31.884,
+          "e": 32.529
+        }
+      ]
+    },
+    {
+      "text": "The swimmer found him stable, and the basket brought him up.",
+      "start": 32.749,
+      "end": 36.069,
+      "words": [
+        {
+          "w": "The",
+          "s": 32.749,
+          "e": 32.948
+        },
+        {
+          "w": "swimmer",
+          "s": 32.948,
+          "e": 33.413
+        },
+        {
+          "w": "found",
+          "s": 33.413,
+          "e": 33.745
+        },
+        {
+          "w": "him",
+          "s": 33.745,
+          "e": 33.944
+        },
+        {
+          "w": "stable,",
+          "s": 33.944,
+          "e": 34.409
+        },
+        {
+          "w": "and",
+          "s": 34.409,
+          "e": 34.608
+        },
+        {
+          "w": "the",
+          "s": 34.608,
+          "e": 34.808
+        },
+        {
+          "w": "basket",
+          "s": 34.808,
+          "e": 35.206
+        },
+        {
+          "w": "brought",
+          "s": 35.206,
+          "e": 35.671
+        },
+        {
+          "w": "him",
+          "s": 35.671,
+          "e": 35.87
+        },
+        {
+          "w": "up.",
+          "s": 35.87,
+          "e": 36.069
+        }
+      ]
+    },
+    {
+      "text": "The Air Station San Francisco crew hoisted the rower and handed him to medical crews in Monterey.",
+      "start": 36.289,
+      "end": 42.881,
+      "words": [
+        {
+          "w": "The",
+          "s": 36.289,
+          "e": 36.533
+        },
+        {
+          "w": "Air",
+          "s": 36.533,
+          "e": 36.777
+        },
+        {
+          "w": "Station",
+          "s": 36.777,
+          "e": 37.347
+        },
+        {
+          "w": "San",
+          "s": 37.347,
+          "e": 37.591
+        },
+        {
+          "w": "Francisco",
+          "s": 37.591,
+          "e": 38.324
+        },
+        {
+          "w": "crew",
+          "s": 38.324,
+          "e": 38.649
+        },
+        {
+          "w": "hoisted",
+          "s": 38.649,
+          "e": 39.219
+        },
+        {
+          "w": "the",
+          "s": 39.219,
+          "e": 39.463
+        },
+        {
+          "w": "rower",
+          "s": 39.463,
+          "e": 39.87
+        },
+        {
+          "w": "and",
+          "s": 39.87,
+          "e": 40.114
+        },
+        {
+          "w": "handed",
+          "s": 40.114,
+          "e": 40.602
+        },
+        {
+          "w": "him",
+          "s": 40.602,
+          "e": 40.846
+        },
+        {
+          "w": "to",
+          "s": 40.846,
+          "e": 41.009
+        },
+        {
+          "w": "medical",
+          "s": 41.009,
+          "e": 41.579
+        },
+        {
+          "w": "crews",
+          "s": 41.579,
+          "e": 41.986
+        },
+        {
+          "w": "in",
+          "s": 41.986,
+          "e": 42.148
+        },
+        {
+          "w": "Monterey.",
+          "s": 42.148,
+          "e": 42.881
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 43.1
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.019
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261206-12/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders-2/ccf-20261206-12-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261206-12/ccf-20261206-12.mp4"
 }
