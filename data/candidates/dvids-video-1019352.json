@@ -2,30 +2,39 @@
   "asset_id": "video:1019352",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": "tag scan",
+  "matched_query": "night carrier landing",
   "title": "200,000th Aircraft Lands aboard George Washington",
   "description": "The 200,000th aircraft lands aboard Nimitz-class aircraft carrier USS George Washington (CVN 73) during night flight operations in the Indian Ocean, Aug. 18. 2026. George Washington, operating in the U.S. 7th Fleet area of operations, is the U.S. Navy's premier forward-deployed aircraft carrier, a long-standing symbol of the United States' commitment to maintaining a free and open Indo-Pacific, while operating alongside allies and partners across the U.S. Navy's largest numbered fleet. (U.S. Navy video by Mass Communication Specialist 1st Class Robert S. Price)",
-  "keywords": "",
-  "date": "08.17.2026",
-  "branch": "",
+  "keywords": "USS George Washington (CVN 73), night flight operations, historic milestone, 200000 Trap, 200000 landing",
+  "date": "2026-08-17T12:00:00-04:00",
+  "date_published": "2026-08-18T22:02:01-04:00",
+  "branch": "Navy",
   "unit_name": "USS GEORGE WASHINGTON (CVN 73)",
-  "credit": "Petty Officer 1st Class Robert Price, USS GEORGE WASHINGTON (CVN 73)",
+  "credit": "Petty Officer 1st Class Robert Price",
+  "category": "B-Roll",
+  "virin": "260818-N-FQ994-1016",
   "location": {
-    "text": "INDIAN OCEAN"
+    "city": "",
+    "state": "",
+    "country": "Indian Ocean",
+    "state_abbreviation": null,
+    "country_abbreviation": "I0"
   },
   "page_url": "https://www.dvidshub.net/video/1019352/200000th-aircraft-lands-aboard-george-washington",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-1019352",
-  "status": "passed_over",
-  "harvested_at": "2026-12-03T21:20:10Z",
+  "status": "new",
+  "harvested_at": "2026-12-06T18:56:17Z",
   "duration": 60.06,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2608/DOD_111911405/DOD_111911405.mp4",
-    "width": 1280,
-    "height": 720,
-    "size": 36552471
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2608/DOD_111911405/DOD_111911405-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 63259979
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -53,6 +62,5 @@
     50.25,
     53.98,
     57.7
-  ],
-  "pass_reason": "murky night deck, distant landings"
+  ]
 }
