@@ -1,7 +1,599 @@
 {
   "short_id": "ccf-20261122-32",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-23T05:28:28Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 4 credits remaining, while 247 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"e40b9e9edced3fc5f03b3e8d1ab5c2e1\"}}"
+  "status": "ok",
+  "built_at": "2026-12-06T01:20:10Z",
+  "duration": 38.139,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "Two and a half million pounds of thrust, and a trail of flame six hundred feet long.",
+      "start": 0.05,
+      "end": 5.258,
+      "words": [
+        {
+          "w": "Two",
+          "s": 0.05,
+          "e": 0.273
+        },
+        {
+          "w": "and",
+          "s": 0.273,
+          "e": 0.496
+        },
+        {
+          "w": "a",
+          "s": 0.496,
+          "e": 0.645
+        },
+        {
+          "w": "half",
+          "s": 0.645,
+          "e": 0.943
+        },
+        {
+          "w": "million",
+          "s": 0.943,
+          "e": 1.464
+        },
+        {
+          "w": "pounds",
+          "s": 1.464,
+          "e": 1.91
+        },
+        {
+          "w": "of",
+          "s": 1.91,
+          "e": 2.059
+        },
+        {
+          "w": "thrust,",
+          "s": 2.059,
+          "e": 2.58
+        },
+        {
+          "w": "and",
+          "s": 2.58,
+          "e": 2.803
+        },
+        {
+          "w": "a",
+          "s": 2.803,
+          "e": 2.952
+        },
+        {
+          "w": "trail",
+          "s": 2.952,
+          "e": 3.324
+        },
+        {
+          "w": "of",
+          "s": 3.324,
+          "e": 3.473
+        },
+        {
+          "w": "flame",
+          "s": 3.473,
+          "e": 3.845
+        },
+        {
+          "w": "six",
+          "s": 3.845,
+          "e": 4.068
+        },
+        {
+          "w": "hundred",
+          "s": 4.068,
+          "e": 4.589
+        },
+        {
+          "w": "feet",
+          "s": 4.589,
+          "e": 4.886
+        },
+        {
+          "w": "long.",
+          "s": 4.886,
+          "e": 5.258
+        }
+      ]
+    },
+    {
+      "text": "This was the Air Force Titan Three C, launching from Cape Kennedy in 1965.",
+      "start": 5.478,
+      "end": 11.551,
+      "words": [
+        {
+          "w": "This",
+          "s": 5.478,
+          "e": 5.877
+        },
+        {
+          "w": "was",
+          "s": 5.877,
+          "e": 6.175
+        },
+        {
+          "w": "the",
+          "s": 6.175,
+          "e": 6.474
+        },
+        {
+          "w": "Air",
+          "s": 6.474,
+          "e": 6.773
+        },
+        {
+          "w": "Force",
+          "s": 6.773,
+          "e": 7.27
+        },
+        {
+          "w": "Titan",
+          "s": 7.27,
+          "e": 7.768
+        },
+        {
+          "w": "Three",
+          "s": 7.768,
+          "e": 8.266
+        },
+        {
+          "w": "C,",
+          "s": 8.266,
+          "e": 8.465
+        },
+        {
+          "w": "launching",
+          "s": 8.465,
+          "e": 9.361
+        },
+        {
+          "w": "from",
+          "s": 9.361,
+          "e": 9.759
+        },
+        {
+          "w": "Cape",
+          "s": 9.759,
+          "e": 10.157
+        },
+        {
+          "w": "Kennedy",
+          "s": 10.157,
+          "e": 10.854
+        },
+        {
+          "w": "in",
+          "s": 10.854,
+          "e": 11.053
+        },
+        {
+          "w": "1965.",
+          "s": 11.053,
+          "e": 11.551
+        }
+      ]
+    },
+    {
+      "text": "It strapped two huge solid fueled boosters to a liquid fueled core, a combination built to lift heavy loads into orbit.",
+      "start": 11.771,
+      "end": 19.86,
+      "words": [
+        {
+          "w": "It",
+          "s": 11.771,
+          "e": 11.931
+        },
+        {
+          "w": "strapped",
+          "s": 11.931,
+          "e": 12.572
+        },
+        {
+          "w": "two",
+          "s": 12.572,
+          "e": 12.812
+        },
+        {
+          "w": "huge",
+          "s": 12.812,
+          "e": 13.132
+        },
+        {
+          "w": "solid",
+          "s": 13.132,
+          "e": 13.533
+        },
+        {
+          "w": "fueled",
+          "s": 13.533,
+          "e": 14.013
+        },
+        {
+          "w": "boosters",
+          "s": 14.013,
+          "e": 14.654
+        },
+        {
+          "w": "to",
+          "s": 14.654,
+          "e": 14.814
+        },
+        {
+          "w": "a",
+          "s": 14.814,
+          "e": 14.975
+        },
+        {
+          "w": "liquid",
+          "s": 14.975,
+          "e": 15.455
+        },
+        {
+          "w": "fueled",
+          "s": 15.455,
+          "e": 15.936
+        },
+        {
+          "w": "core,",
+          "s": 15.936,
+          "e": 16.336
+        },
+        {
+          "w": "a",
+          "s": 16.336,
+          "e": 16.496
+        },
+        {
+          "w": "combination",
+          "s": 16.496,
+          "e": 17.377
+        },
+        {
+          "w": "built",
+          "s": 17.377,
+          "e": 17.778
+        },
+        {
+          "w": "to",
+          "s": 17.778,
+          "e": 17.938
+        },
+        {
+          "w": "lift",
+          "s": 17.938,
+          "e": 18.258
+        },
+        {
+          "w": "heavy",
+          "s": 18.258,
+          "e": 18.659
+        },
+        {
+          "w": "loads",
+          "s": 18.659,
+          "e": 19.059
+        },
+        {
+          "w": "into",
+          "s": 19.059,
+          "e": 19.379
+        },
+        {
+          "w": "orbit.",
+          "s": 19.379,
+          "e": 19.86
+        }
+      ]
+    },
+    {
+      "text": "The launch team ran the countdown from a control center inside the assembly building.",
+      "start": 20.08,
+      "end": 25.213,
+      "words": [
+        {
+          "w": "The",
+          "s": 20.08,
+          "e": 20.291
+        },
+        {
+          "w": "launch",
+          "s": 20.291,
+          "e": 20.713
+        },
+        {
+          "w": "team",
+          "s": 20.713,
+          "e": 20.994
+        },
+        {
+          "w": "ran",
+          "s": 20.994,
+          "e": 21.205
+        },
+        {
+          "w": "the",
+          "s": 21.205,
+          "e": 21.416
+        },
+        {
+          "w": "countdown",
+          "s": 21.416,
+          "e": 22.049
+        },
+        {
+          "w": "from",
+          "s": 22.049,
+          "e": 22.33
+        },
+        {
+          "w": "a",
+          "s": 22.33,
+          "e": 22.471
+        },
+        {
+          "w": "control",
+          "s": 22.471,
+          "e": 22.963
+        },
+        {
+          "w": "center",
+          "s": 22.963,
+          "e": 23.385
+        },
+        {
+          "w": "inside",
+          "s": 23.385,
+          "e": 23.807
+        },
+        {
+          "w": "the",
+          "s": 23.807,
+          "e": 24.018
+        },
+        {
+          "w": "assembly",
+          "s": 24.018,
+          "e": 24.58
+        },
+        {
+          "w": "building.",
+          "s": 24.58,
+          "e": 25.213
+        }
+      ]
+    },
+    {
+      "text": "Twenty eight miles up, the spent solid motors were ejected and the liquid fueled core took over.",
+      "start": 25.433,
+      "end": 31.795,
+      "words": [
+        {
+          "w": "Twenty",
+          "s": 25.433,
+          "e": 25.91
+        },
+        {
+          "w": "eight",
+          "s": 25.91,
+          "e": 26.308
+        },
+        {
+          "w": "miles",
+          "s": 26.308,
+          "e": 26.706
+        },
+        {
+          "w": "up,",
+          "s": 26.706,
+          "e": 26.944
+        },
+        {
+          "w": "the",
+          "s": 26.944,
+          "e": 27.183
+        },
+        {
+          "w": "spent",
+          "s": 27.183,
+          "e": 27.58
+        },
+        {
+          "w": "solid",
+          "s": 27.58,
+          "e": 27.978
+        },
+        {
+          "w": "motors",
+          "s": 27.978,
+          "e": 28.455
+        },
+        {
+          "w": "were",
+          "s": 28.455,
+          "e": 28.773
+        },
+        {
+          "w": "ejected",
+          "s": 28.773,
+          "e": 29.33
+        },
+        {
+          "w": "and",
+          "s": 29.33,
+          "e": 29.569
+        },
+        {
+          "w": "the",
+          "s": 29.569,
+          "e": 29.807
+        },
+        {
+          "w": "liquid",
+          "s": 29.807,
+          "e": 30.284
+        },
+        {
+          "w": "fueled",
+          "s": 30.284,
+          "e": 30.762
+        },
+        {
+          "w": "core",
+          "s": 30.762,
+          "e": 31.08
+        },
+        {
+          "w": "took",
+          "s": 31.08,
+          "e": 31.398
+        },
+        {
+          "w": "over.",
+          "s": 31.398,
+          "e": 31.795
+        }
+      ]
+    },
+    {
+      "text": "In its weightlifting test, the first Titan Three put twenty one thousand pounds of lead into orbit.",
+      "start": 32.015,
+      "end": 37.939,
+      "words": [
+        {
+          "w": "In",
+          "s": 32.015,
+          "e": 32.158
+        },
+        {
+          "w": "its",
+          "s": 32.158,
+          "e": 32.372
+        },
+        {
+          "w": "weightlifting",
+          "s": 32.372,
+          "e": 33.3
+        },
+        {
+          "w": "test,",
+          "s": 33.3,
+          "e": 33.657
+        },
+        {
+          "w": "the",
+          "s": 33.657,
+          "e": 33.871
+        },
+        {
+          "w": "first",
+          "s": 33.871,
+          "e": 34.228
+        },
+        {
+          "w": "Titan",
+          "s": 34.228,
+          "e": 34.585
+        },
+        {
+          "w": "Three",
+          "s": 34.585,
+          "e": 34.942
+        },
+        {
+          "w": "put",
+          "s": 34.942,
+          "e": 35.156
+        },
+        {
+          "w": "twenty",
+          "s": 35.156,
+          "e": 35.584
+        },
+        {
+          "w": "one",
+          "s": 35.584,
+          "e": 35.798
+        },
+        {
+          "w": "thousand",
+          "s": 35.798,
+          "e": 36.369
+        },
+        {
+          "w": "pounds",
+          "s": 36.369,
+          "e": 36.798
+        },
+        {
+          "w": "of",
+          "s": 36.798,
+          "e": 36.94
+        },
+        {
+          "w": "lead",
+          "s": 36.94,
+          "e": 37.226
+        },
+        {
+          "w": "into",
+          "s": 37.226,
+          "e": 37.511
+        },
+        {
+          "w": "orbit.",
+          "s": 37.511,
+          "e": 37.94
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 38.17
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.028
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261122-32/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261122-32-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261122-32/ccf-20261122-32.mp4"
 }

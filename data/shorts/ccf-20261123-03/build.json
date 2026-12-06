@@ -1,7 +1,636 @@
 {
   "short_id": "ccf-20261123-03",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-23T08:52:29Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 261 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"57e0cb87654c62fdf419e2aedc7de073\"}}"
+  "status": "ok",
+  "built_at": "2026-12-06T01:25:33Z",
+  "duration": 39.581,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "Eighty five miles out in the Atlantic, their fishing boat was on fire.",
+      "start": 0.05,
+      "end": 4.554,
+      "words": [
+        {
+          "w": "Eighty",
+          "s": 0.05,
+          "e": 0.516
+        },
+        {
+          "w": "five",
+          "s": 0.516,
+          "e": 0.827
+        },
+        {
+          "w": "miles",
+          "s": 0.827,
+          "e": 1.215
+        },
+        {
+          "w": "out",
+          "s": 1.215,
+          "e": 1.448
+        },
+        {
+          "w": "in",
+          "s": 1.448,
+          "e": 1.603
+        },
+        {
+          "w": "the",
+          "s": 1.603,
+          "e": 1.836
+        },
+        {
+          "w": "Atlantic,",
+          "s": 1.836,
+          "e": 2.535
+        },
+        {
+          "w": "their",
+          "s": 2.535,
+          "e": 2.923
+        },
+        {
+          "w": "fishing",
+          "s": 2.923,
+          "e": 3.467
+        },
+        {
+          "w": "boat",
+          "s": 3.467,
+          "e": 3.778
+        },
+        {
+          "w": "was",
+          "s": 3.778,
+          "e": 4.011
+        },
+        {
+          "w": "on",
+          "s": 4.011,
+          "e": 4.166
+        },
+        {
+          "w": "fire.",
+          "s": 4.166,
+          "e": 4.554
+        }
+      ]
+    },
+    {
+      "text": "Five fishermen had been aboard the Nobska. Now an orange life raft sat right beside the flames.",
+      "start": 4.774,
+      "end": 11.366,
+      "words": [
+        {
+          "w": "Five",
+          "s": 4.774,
+          "e": 5.108
+        },
+        {
+          "w": "fishermen",
+          "s": 5.108,
+          "e": 5.859
+        },
+        {
+          "w": "had",
+          "s": 5.859,
+          "e": 6.109
+        },
+        {
+          "w": "been",
+          "s": 6.109,
+          "e": 6.443
+        },
+        {
+          "w": "aboard",
+          "s": 6.443,
+          "e": 6.944
+        },
+        {
+          "w": "the",
+          "s": 6.944,
+          "e": 7.194
+        },
+        {
+          "w": "Nobska.",
+          "s": 7.194,
+          "e": 7.778
+        },
+        {
+          "w": "Now",
+          "s": 7.778,
+          "e": 8.028
+        },
+        {
+          "w": "an",
+          "s": 8.028,
+          "e": 8.195
+        },
+        {
+          "w": "orange",
+          "s": 8.195,
+          "e": 8.696
+        },
+        {
+          "w": "life",
+          "s": 8.696,
+          "e": 9.03
+        },
+        {
+          "w": "raft",
+          "s": 9.03,
+          "e": 9.363
+        },
+        {
+          "w": "sat",
+          "s": 9.363,
+          "e": 9.614
+        },
+        {
+          "w": "right",
+          "s": 9.614,
+          "e": 10.031
+        },
+        {
+          "w": "beside",
+          "s": 10.031,
+          "e": 10.531
+        },
+        {
+          "w": "the",
+          "s": 10.531,
+          "e": 10.782
+        },
+        {
+          "w": "flames.",
+          "s": 10.782,
+          "e": 11.366
+        }
+      ]
+    },
+    {
+      "text": "Smoke kept pouring off the hull as a Coast Guard Jayhawk from Air Station Cape Cod arrived.",
+      "start": 11.586,
+      "end": 17.548,
+      "words": [
+        {
+          "w": "Smoke",
+          "s": 11.586,
+          "e": 11.978
+        },
+        {
+          "w": "kept",
+          "s": 11.978,
+          "e": 12.292
+        },
+        {
+          "w": "pouring",
+          "s": 12.292,
+          "e": 12.841
+        },
+        {
+          "w": "off",
+          "s": 12.841,
+          "e": 13.076
+        },
+        {
+          "w": "the",
+          "s": 13.076,
+          "e": 13.312
+        },
+        {
+          "w": "hull",
+          "s": 13.312,
+          "e": 13.626
+        },
+        {
+          "w": "as",
+          "s": 13.626,
+          "e": 13.782
+        },
+        {
+          "w": "a",
+          "s": 13.782,
+          "e": 13.939
+        },
+        {
+          "w": "Coast",
+          "s": 13.939,
+          "e": 14.332
+        },
+        {
+          "w": "Guard",
+          "s": 14.332,
+          "e": 14.724
+        },
+        {
+          "w": "Jayhawk",
+          "s": 14.724,
+          "e": 15.273
+        },
+        {
+          "w": "from",
+          "s": 15.273,
+          "e": 15.587
+        },
+        {
+          "w": "Air",
+          "s": 15.587,
+          "e": 15.822
+        },
+        {
+          "w": "Station",
+          "s": 15.822,
+          "e": 16.371
+        },
+        {
+          "w": "Cape",
+          "s": 16.371,
+          "e": 16.685
+        },
+        {
+          "w": "Cod",
+          "s": 16.685,
+          "e": 16.92
+        },
+        {
+          "w": "arrived.",
+          "s": 16.92,
+          "e": 17.548
+        }
+      ]
+    },
+    {
+      "text": "A hovering Jayhawk throws so much rotor wash that the sea goes white beneath it, and the rescue swimmer works inside that spray.",
+      "start": 17.768,
+      "end": 26.198,
+      "words": [
+        {
+          "w": "A",
+          "s": 17.768,
+          "e": 17.926
+        },
+        {
+          "w": "hovering",
+          "s": 17.926,
+          "e": 18.556
+        },
+        {
+          "w": "Jayhawk",
+          "s": 18.556,
+          "e": 19.107
+        },
+        {
+          "w": "throws",
+          "s": 19.107,
+          "e": 19.58
+        },
+        {
+          "w": "so",
+          "s": 19.58,
+          "e": 19.738
+        },
+        {
+          "w": "much",
+          "s": 19.738,
+          "e": 20.053
+        },
+        {
+          "w": "rotor",
+          "s": 20.053,
+          "e": 20.447
+        },
+        {
+          "w": "wash",
+          "s": 20.447,
+          "e": 20.762
+        },
+        {
+          "w": "that",
+          "s": 20.762,
+          "e": 21.077
+        },
+        {
+          "w": "the",
+          "s": 21.077,
+          "e": 21.313
+        },
+        {
+          "w": "sea",
+          "s": 21.313,
+          "e": 21.549
+        },
+        {
+          "w": "goes",
+          "s": 21.549,
+          "e": 21.865
+        },
+        {
+          "w": "white",
+          "s": 21.865,
+          "e": 22.259
+        },
+        {
+          "w": "beneath",
+          "s": 22.259,
+          "e": 22.81
+        },
+        {
+          "w": "it,",
+          "s": 22.81,
+          "e": 23.046
+        },
+        {
+          "w": "and",
+          "s": 23.046,
+          "e": 23.283
+        },
+        {
+          "w": "the",
+          "s": 23.283,
+          "e": 23.519
+        },
+        {
+          "w": "rescue",
+          "s": 23.519,
+          "e": 23.992
+        },
+        {
+          "w": "swimmer",
+          "s": 23.992,
+          "e": 24.543
+        },
+        {
+          "w": "works",
+          "s": 24.543,
+          "e": 24.937
+        },
+        {
+          "w": "inside",
+          "s": 24.937,
+          "e": 25.41
+        },
+        {
+          "w": "that",
+          "s": 25.41,
+          "e": 25.725
+        },
+        {
+          "w": "spray.",
+          "s": 25.725,
+          "e": 26.198
+        }
+      ]
+    },
+    {
+      "text": "One by one, the crew brought all five fishermen up into the helicopter.",
+      "start": 26.418,
+      "end": 30.861,
+      "words": [
+        {
+          "w": "One",
+          "s": 26.418,
+          "e": 26.643
+        },
+        {
+          "w": "by",
+          "s": 26.643,
+          "e": 26.794
+        },
+        {
+          "w": "one,",
+          "s": 26.794,
+          "e": 27.095
+        },
+        {
+          "w": "the",
+          "s": 27.095,
+          "e": 27.321
+        },
+        {
+          "w": "crew",
+          "s": 27.321,
+          "e": 27.622
+        },
+        {
+          "w": "brought",
+          "s": 27.622,
+          "e": 28.15
+        },
+        {
+          "w": "all",
+          "s": 28.15,
+          "e": 28.375
+        },
+        {
+          "w": "five",
+          "s": 28.375,
+          "e": 28.677
+        },
+        {
+          "w": "fishermen",
+          "s": 28.677,
+          "e": 29.354
+        },
+        {
+          "w": "up",
+          "s": 29.354,
+          "e": 29.505
+        },
+        {
+          "w": "into",
+          "s": 29.505,
+          "e": 29.806
+        },
+        {
+          "w": "the",
+          "s": 29.806,
+          "e": 30.032
+        },
+        {
+          "w": "helicopter.",
+          "s": 30.032,
+          "e": 30.861
+        }
+      ]
+    },
+    {
+      "text": "Behind them, the Nobska was still smoking.",
+      "start": 31.081,
+      "end": 33.462,
+      "words": [
+        {
+          "w": "Behind",
+          "s": 31.081,
+          "e": 31.477
+        },
+        {
+          "w": "them,",
+          "s": 31.477,
+          "e": 31.808
+        },
+        {
+          "w": "the",
+          "s": 31.808,
+          "e": 32.007
+        },
+        {
+          "w": "Nobska",
+          "s": 32.007,
+          "e": 32.404
+        },
+        {
+          "w": "was",
+          "s": 32.404,
+          "e": 32.602
+        },
+        {
+          "w": "still",
+          "s": 32.602,
+          "e": 32.933
+        },
+        {
+          "w": "smoking.",
+          "s": 32.933,
+          "e": 33.462
+        }
+      ]
+    },
+    {
+      "text": "The Cape Cod aircrew flew all five fishermen back to shore, and no injuries were reported.",
+      "start": 33.682,
+      "end": 39.381,
+      "words": [
+        {
+          "w": "The",
+          "s": 33.682,
+          "e": 33.91
+        },
+        {
+          "w": "Cape",
+          "s": 33.91,
+          "e": 34.214
+        },
+        {
+          "w": "Cod",
+          "s": 34.214,
+          "e": 34.442
+        },
+        {
+          "w": "aircrew",
+          "s": 34.442,
+          "e": 34.974
+        },
+        {
+          "w": "flew",
+          "s": 34.974,
+          "e": 35.278
+        },
+        {
+          "w": "all",
+          "s": 35.278,
+          "e": 35.506
+        },
+        {
+          "w": "five",
+          "s": 35.506,
+          "e": 35.81
+        },
+        {
+          "w": "fishermen",
+          "s": 35.81,
+          "e": 36.494
+        },
+        {
+          "w": "back",
+          "s": 36.494,
+          "e": 36.798
+        },
+        {
+          "w": "to",
+          "s": 36.798,
+          "e": 36.95
+        },
+        {
+          "w": "shore,",
+          "s": 36.95,
+          "e": 37.406
+        },
+        {
+          "w": "and",
+          "s": 37.406,
+          "e": 37.634
+        },
+        {
+          "w": "no",
+          "s": 37.634,
+          "e": 37.786
+        },
+        {
+          "w": "injuries",
+          "s": 37.786,
+          "e": 38.393
+        },
+        {
+          "w": "were",
+          "s": 38.393,
+          "e": 38.697
+        },
+        {
+          "w": "reported.",
+          "s": 38.697,
+          "e": 39.381
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 39.6
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.019
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.4
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261123-03/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261123-03-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261123-03/ccf-20261123-03.mp4"
 }

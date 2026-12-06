@@ -1,7 +1,604 @@
 {
   "short_id": "ccf-20261122-30",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-23T05:27:44Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 4 credits remaining, while 259 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"d069727952a1ae2601527ebb9c303abb\"}}"
+  "status": "ok",
+  "built_at": "2026-12-06T01:15:44Z",
+  "duration": 39.909,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "This missile could strike more than seven thousand miles away, and it launched out of a hole in the ground.",
+      "start": 0.05,
+      "end": 6.249,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.329
+        },
+        {
+          "w": "missile",
+          "s": 0.329,
+          "e": 0.816
+        },
+        {
+          "w": "could",
+          "s": 0.816,
+          "e": 1.165
+        },
+        {
+          "w": "strike",
+          "s": 1.165,
+          "e": 1.582
+        },
+        {
+          "w": "more",
+          "s": 1.582,
+          "e": 1.861
+        },
+        {
+          "w": "than",
+          "s": 1.861,
+          "e": 2.14
+        },
+        {
+          "w": "seven",
+          "s": 2.14,
+          "e": 2.488
+        },
+        {
+          "w": "thousand",
+          "s": 2.488,
+          "e": 3.045
+        },
+        {
+          "w": "miles",
+          "s": 3.045,
+          "e": 3.394
+        },
+        {
+          "w": "away,",
+          "s": 3.394,
+          "e": 3.742
+        },
+        {
+          "w": "and",
+          "s": 3.742,
+          "e": 3.951
+        },
+        {
+          "w": "it",
+          "s": 3.951,
+          "e": 4.09
+        },
+        {
+          "w": "launched",
+          "s": 4.09,
+          "e": 4.647
+        },
+        {
+          "w": "out",
+          "s": 4.647,
+          "e": 4.856
+        },
+        {
+          "w": "of",
+          "s": 4.856,
+          "e": 4.996
+        },
+        {
+          "w": "a",
+          "s": 4.996,
+          "e": 5.135
+        },
+        {
+          "w": "hole",
+          "s": 5.135,
+          "e": 5.414
+        },
+        {
+          "w": "in",
+          "s": 5.414,
+          "e": 5.553
+        },
+        {
+          "w": "the",
+          "s": 5.553,
+          "e": 5.762
+        },
+        {
+          "w": "ground.",
+          "s": 5.762,
+          "e": 6.249
+        }
+      ]
+    },
+    {
+      "text": "It was Minuteman Two, America's most advanced intercontinental ballistic missile, in testing at the Cape in 1965.",
+      "start": 6.469,
+      "end": 15.461,
+      "words": [
+        {
+          "w": "It",
+          "s": 6.469,
+          "e": 6.655
+        },
+        {
+          "w": "was",
+          "s": 6.655,
+          "e": 6.933
+        },
+        {
+          "w": "Minuteman",
+          "s": 6.933,
+          "e": 7.767
+        },
+        {
+          "w": "Two,",
+          "s": 7.767,
+          "e": 8.138
+        },
+        {
+          "w": "America's",
+          "s": 8.138,
+          "e": 8.972
+        },
+        {
+          "w": "most",
+          "s": 8.972,
+          "e": 9.343
+        },
+        {
+          "w": "advanced",
+          "s": 9.343,
+          "e": 10.085
+        },
+        {
+          "w": "intercontinental",
+          "s": 10.085,
+          "e": 11.568
+        },
+        {
+          "w": "ballistic",
+          "s": 11.568,
+          "e": 12.402
+        },
+        {
+          "w": "missile,",
+          "s": 12.402,
+          "e": 13.144
+        },
+        {
+          "w": "in",
+          "s": 13.144,
+          "e": 13.329
+        },
+        {
+          "w": "testing",
+          "s": 13.329,
+          "e": 13.978
+        },
+        {
+          "w": "at",
+          "s": 13.978,
+          "e": 14.163
+        },
+        {
+          "w": "the",
+          "s": 14.163,
+          "e": 14.441
+        },
+        {
+          "w": "Cape",
+          "s": 14.441,
+          "e": 14.812
+        },
+        {
+          "w": "in",
+          "s": 14.812,
+          "e": 14.998
+        },
+        {
+          "w": "1965.",
+          "s": 14.998,
+          "e": 15.461
+        }
+      ]
+    },
+    {
+      "text": "A Minuteman waits sealed in an underground silo, ready to fly within minutes, which is where the name comes from.",
+      "start": 15.681,
+      "end": 22.628,
+      "words": [
+        {
+          "w": "A",
+          "s": 15.681,
+          "e": 15.827
+        },
+        {
+          "w": "Minuteman",
+          "s": 15.827,
+          "e": 16.485
+        },
+        {
+          "w": "waits",
+          "s": 16.485,
+          "e": 16.851
+        },
+        {
+          "w": "sealed",
+          "s": 16.851,
+          "e": 17.29
+        },
+        {
+          "w": "in",
+          "s": 17.29,
+          "e": 17.436
+        },
+        {
+          "w": "an",
+          "s": 17.436,
+          "e": 17.582
+        },
+        {
+          "w": "underground",
+          "s": 17.582,
+          "e": 18.387
+        },
+        {
+          "w": "silo,",
+          "s": 18.387,
+          "e": 18.752
+        },
+        {
+          "w": "ready",
+          "s": 18.752,
+          "e": 19.118
+        },
+        {
+          "w": "to",
+          "s": 19.118,
+          "e": 19.264
+        },
+        {
+          "w": "fly",
+          "s": 19.264,
+          "e": 19.483
+        },
+        {
+          "w": "within",
+          "s": 19.483,
+          "e": 19.922
+        },
+        {
+          "w": "minutes,",
+          "s": 19.922,
+          "e": 20.507
+        },
+        {
+          "w": "which",
+          "s": 20.507,
+          "e": 20.873
+        },
+        {
+          "w": "is",
+          "s": 20.873,
+          "e": 21.019
+        },
+        {
+          "w": "where",
+          "s": 21.019,
+          "e": 21.385
+        },
+        {
+          "w": "the",
+          "s": 21.385,
+          "e": 21.604
+        },
+        {
+          "w": "name",
+          "s": 21.604,
+          "e": 21.897
+        },
+        {
+          "w": "comes",
+          "s": 21.897,
+          "e": 22.262
+        },
+        {
+          "w": "from.",
+          "s": 22.262,
+          "e": 22.628
+        }
+      ]
+    },
+    {
+      "text": "Test shots flew from the Cape to a target near Ascension Island, five thousand miles away.",
+      "start": 22.848,
+      "end": 28.561,
+      "words": [
+        {
+          "w": "Test",
+          "s": 22.848,
+          "e": 23.148
+        },
+        {
+          "w": "shots",
+          "s": 23.148,
+          "e": 23.524
+        },
+        {
+          "w": "flew",
+          "s": 23.524,
+          "e": 23.825
+        },
+        {
+          "w": "from",
+          "s": 23.825,
+          "e": 24.126
+        },
+        {
+          "w": "the",
+          "s": 24.126,
+          "e": 24.351
+        },
+        {
+          "w": "Cape",
+          "s": 24.351,
+          "e": 24.652
+        },
+        {
+          "w": "to",
+          "s": 24.652,
+          "e": 24.802
+        },
+        {
+          "w": "a",
+          "s": 24.802,
+          "e": 24.953
+        },
+        {
+          "w": "target",
+          "s": 24.953,
+          "e": 25.404
+        },
+        {
+          "w": "near",
+          "s": 25.404,
+          "e": 25.704
+        },
+        {
+          "w": "Ascension",
+          "s": 25.704,
+          "e": 26.381
+        },
+        {
+          "w": "Island,",
+          "s": 26.381,
+          "e": 26.907
+        },
+        {
+          "w": "five",
+          "s": 26.907,
+          "e": 27.208
+        },
+        {
+          "w": "thousand",
+          "s": 27.208,
+          "e": 27.809
+        },
+        {
+          "w": "miles",
+          "s": 27.809,
+          "e": 28.185
+        },
+        {
+          "w": "away.",
+          "s": 28.185,
+          "e": 28.561
+        }
+      ]
+    },
+    {
+      "text": "The crew counted down, turned the switches, and the silo erupted.",
+      "start": 28.781,
+      "end": 32.528,
+      "words": [
+        {
+          "w": "The",
+          "s": 28.781,
+          "e": 28.985
+        },
+        {
+          "w": "crew",
+          "s": 28.985,
+          "e": 29.258
+        },
+        {
+          "w": "counted",
+          "s": 29.258,
+          "e": 29.735
+        },
+        {
+          "w": "down,",
+          "s": 29.735,
+          "e": 30.075
+        },
+        {
+          "w": "turned",
+          "s": 30.075,
+          "e": 30.484
+        },
+        {
+          "w": "the",
+          "s": 30.484,
+          "e": 30.689
+        },
+        {
+          "w": "switches,",
+          "s": 30.689,
+          "e": 31.302
+        },
+        {
+          "w": "and",
+          "s": 31.302,
+          "e": 31.506
+        },
+        {
+          "w": "the",
+          "s": 31.506,
+          "e": 31.711
+        },
+        {
+          "w": "silo",
+          "s": 31.711,
+          "e": 31.983
+        },
+        {
+          "w": "erupted.",
+          "s": 31.983,
+          "e": 32.528
+        }
+      ]
+    },
+    {
+      "text": "Seven Minuteman missiles were fired from the Cape in 1965, and every one of them was successful.",
+      "start": 32.748,
+      "end": 39.709,
+      "words": [
+        {
+          "w": "Seven",
+          "s": 32.748,
+          "e": 33.183
+        },
+        {
+          "w": "Minuteman",
+          "s": 33.183,
+          "e": 33.966
+        },
+        {
+          "w": "missiles",
+          "s": 33.966,
+          "e": 34.662
+        },
+        {
+          "w": "were",
+          "s": 34.662,
+          "e": 35.01
+        },
+        {
+          "w": "fired",
+          "s": 35.01,
+          "e": 35.445
+        },
+        {
+          "w": "from",
+          "s": 35.445,
+          "e": 35.793
+        },
+        {
+          "w": "the",
+          "s": 35.793,
+          "e": 36.054
+        },
+        {
+          "w": "Cape",
+          "s": 36.054,
+          "e": 36.402
+        },
+        {
+          "w": "in",
+          "s": 36.402,
+          "e": 36.576
+        },
+        {
+          "w": "1965,",
+          "s": 36.576,
+          "e": 37.011
+        },
+        {
+          "w": "and",
+          "s": 37.011,
+          "e": 37.272
+        },
+        {
+          "w": "every",
+          "s": 37.272,
+          "e": 37.707
+        },
+        {
+          "w": "one",
+          "s": 37.707,
+          "e": 37.968
+        },
+        {
+          "w": "of",
+          "s": 37.968,
+          "e": 38.142
+        },
+        {
+          "w": "them",
+          "s": 38.142,
+          "e": 38.491
+        },
+        {
+          "w": "was",
+          "s": 38.491,
+          "e": 38.752
+        },
+        {
+          "w": "successful.",
+          "s": 38.752,
+          "e": 39.709
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 39.93
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.024
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261122-30/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261122-30-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261122-30/ccf-20261122-30.mp4"
 }

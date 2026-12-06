@@ -1,7 +1,594 @@
 {
   "short_id": "ccf-20261123-02",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-23T08:52:26Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 252 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"da8d0cd159e454b6f595793948b8d5d7\"}}"
+  "status": "ok",
+  "built_at": "2026-12-06T01:23:37Z",
+  "duration": 37.319,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "Thanksgiving Day, a hundred and seventy miles out to sea, and his sailboat's main mast broke.",
+      "start": 0.05,
+      "end": 6.118,
+      "words": [
+        {
+          "w": "Thanksgiving",
+          "s": 0.05,
+          "e": 0.972
+        },
+        {
+          "w": "Day,",
+          "s": 0.972,
+          "e": 1.279
+        },
+        {
+          "w": "a",
+          "s": 1.279,
+          "e": 1.433
+        },
+        {
+          "w": "hundred",
+          "s": 1.433,
+          "e": 1.97
+        },
+        {
+          "w": "and",
+          "s": 1.97,
+          "e": 2.201
+        },
+        {
+          "w": "seventy",
+          "s": 2.201,
+          "e": 2.738
+        },
+        {
+          "w": "miles",
+          "s": 2.738,
+          "e": 3.122
+        },
+        {
+          "w": "out",
+          "s": 3.122,
+          "e": 3.353
+        },
+        {
+          "w": "to",
+          "s": 3.353,
+          "e": 3.506
+        },
+        {
+          "w": "sea,",
+          "s": 3.506,
+          "e": 3.814
+        },
+        {
+          "w": "and",
+          "s": 3.814,
+          "e": 4.044
+        },
+        {
+          "w": "his",
+          "s": 4.044,
+          "e": 4.274
+        },
+        {
+          "w": "sailboat's",
+          "s": 4.274,
+          "e": 5.043
+        },
+        {
+          "w": "main",
+          "s": 5.043,
+          "e": 5.35
+        },
+        {
+          "w": "mast",
+          "s": 5.35,
+          "e": 5.657
+        },
+        {
+          "w": "broke.",
+          "s": 5.657,
+          "e": 6.118
+        }
+      ]
+    },
+    {
+      "text": "With the boat disabled, he activated his personal locator beacon.",
+      "start": 6.338,
+      "end": 10.6,
+      "words": [
+        {
+          "w": "With",
+          "s": 6.338,
+          "e": 6.642
+        },
+        {
+          "w": "the",
+          "s": 6.642,
+          "e": 6.871
+        },
+        {
+          "w": "boat",
+          "s": 6.871,
+          "e": 7.175
+        },
+        {
+          "w": "disabled,",
+          "s": 7.175,
+          "e": 7.86
+        },
+        {
+          "w": "he",
+          "s": 7.86,
+          "e": 8.012
+        },
+        {
+          "w": "activated",
+          "s": 8.012,
+          "e": 8.697
+        },
+        {
+          "w": "his",
+          "s": 8.697,
+          "e": 8.926
+        },
+        {
+          "w": "personal",
+          "s": 8.926,
+          "e": 9.534
+        },
+        {
+          "w": "locator",
+          "s": 9.534,
+          "e": 10.067
+        },
+        {
+          "w": "beacon.",
+          "s": 10.067,
+          "e": 10.6
+        }
+      ]
+    },
+    {
+      "text": "A beacon like that sends a distress signal and his position up to satellites, and from there to rescuers on shore.",
+      "start": 10.82,
+      "end": 18.182,
+      "words": [
+        {
+          "w": "A",
+          "s": 10.82,
+          "e": 10.973
+        },
+        {
+          "w": "beacon",
+          "s": 10.973,
+          "e": 11.433
+        },
+        {
+          "w": "like",
+          "s": 11.433,
+          "e": 11.74
+        },
+        {
+          "w": "that",
+          "s": 11.74,
+          "e": 12.047
+        },
+        {
+          "w": "sends",
+          "s": 12.047,
+          "e": 12.43
+        },
+        {
+          "w": "a",
+          "s": 12.43,
+          "e": 12.584
+        },
+        {
+          "w": "distress",
+          "s": 12.584,
+          "e": 13.197
+        },
+        {
+          "w": "signal",
+          "s": 13.197,
+          "e": 13.657
+        },
+        {
+          "w": "and",
+          "s": 13.657,
+          "e": 13.887
+        },
+        {
+          "w": "his",
+          "s": 13.887,
+          "e": 14.118
+        },
+        {
+          "w": "position",
+          "s": 14.118,
+          "e": 14.731
+        },
+        {
+          "w": "up",
+          "s": 14.731,
+          "e": 14.884
+        },
+        {
+          "w": "to",
+          "s": 14.884,
+          "e": 15.038
+        },
+        {
+          "w": "satellites,",
+          "s": 15.038,
+          "e": 15.881
+        },
+        {
+          "w": "and",
+          "s": 15.881,
+          "e": 16.111
+        },
+        {
+          "w": "from",
+          "s": 16.111,
+          "e": 16.418
+        },
+        {
+          "w": "there",
+          "s": 16.418,
+          "e": 16.802
+        },
+        {
+          "w": "to",
+          "s": 16.802,
+          "e": 16.955
+        },
+        {
+          "w": "rescuers",
+          "s": 16.955,
+          "e": 17.568
+        },
+        {
+          "w": "on",
+          "s": 17.568,
+          "e": 17.722
+        },
+        {
+          "w": "shore.",
+          "s": 17.722,
+          "e": 18.182
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard Jayhawk came in low over the sailboat and lowered its rescue basket on the cable.",
+      "start": 18.402,
+      "end": 24.353,
+      "words": [
+        {
+          "w": "A",
+          "s": 18.402,
+          "e": 18.553
+        },
+        {
+          "w": "Coast",
+          "s": 18.553,
+          "e": 18.929
+        },
+        {
+          "w": "Guard",
+          "s": 18.929,
+          "e": 19.306
+        },
+        {
+          "w": "Jayhawk",
+          "s": 19.306,
+          "e": 19.833
+        },
+        {
+          "w": "came",
+          "s": 19.833,
+          "e": 20.135
+        },
+        {
+          "w": "in",
+          "s": 20.135,
+          "e": 20.285
+        },
+        {
+          "w": "low",
+          "s": 20.285,
+          "e": 20.511
+        },
+        {
+          "w": "over",
+          "s": 20.511,
+          "e": 20.813
+        },
+        {
+          "w": "the",
+          "s": 20.813,
+          "e": 21.039
+        },
+        {
+          "w": "sailboat",
+          "s": 21.039,
+          "e": 21.641
+        },
+        {
+          "w": "and",
+          "s": 21.641,
+          "e": 21.867
+        },
+        {
+          "w": "lowered",
+          "s": 21.867,
+          "e": 22.395
+        },
+        {
+          "w": "its",
+          "s": 22.395,
+          "e": 22.621
+        },
+        {
+          "w": "rescue",
+          "s": 22.621,
+          "e": 23.073
+        },
+        {
+          "w": "basket",
+          "s": 23.073,
+          "e": 23.525
+        },
+        {
+          "w": "on",
+          "s": 23.525,
+          "e": 23.675
+        },
+        {
+          "w": "the",
+          "s": 23.675,
+          "e": 23.901
+        },
+        {
+          "w": "cable.",
+          "s": 23.901,
+          "e": 24.353
+        }
+      ]
+    },
+    {
+      "text": "At the door, the flight mechanic hauled the basket in with the sailor still sitting inside.",
+      "start": 24.573,
+      "end": 29.63,
+      "words": [
+        {
+          "w": "At",
+          "s": 24.573,
+          "e": 24.706
+        },
+        {
+          "w": "the",
+          "s": 24.706,
+          "e": 24.906
+        },
+        {
+          "w": "door,",
+          "s": 24.906,
+          "e": 25.239
+        },
+        {
+          "w": "the",
+          "s": 25.239,
+          "e": 25.438
+        },
+        {
+          "w": "flight",
+          "s": 25.438,
+          "e": 25.837
+        },
+        {
+          "w": "mechanic",
+          "s": 25.837,
+          "e": 26.37
+        },
+        {
+          "w": "hauled",
+          "s": 26.37,
+          "e": 26.769
+        },
+        {
+          "w": "the",
+          "s": 26.769,
+          "e": 26.968
+        },
+        {
+          "w": "basket",
+          "s": 26.968,
+          "e": 27.367
+        },
+        {
+          "w": "in",
+          "s": 27.367,
+          "e": 27.501
+        },
+        {
+          "w": "with",
+          "s": 27.501,
+          "e": 27.767
+        },
+        {
+          "w": "the",
+          "s": 27.767,
+          "e": 27.966
+        },
+        {
+          "w": "sailor",
+          "s": 27.966,
+          "e": 28.365
+        },
+        {
+          "w": "still",
+          "s": 28.365,
+          "e": 28.698
+        },
+        {
+          "w": "sitting",
+          "s": 28.698,
+          "e": 29.164
+        },
+        {
+          "w": "inside.",
+          "s": 29.164,
+          "e": 29.63
+        }
+      ]
+    },
+    {
+      "text": "The Coast Guard aircrew hoisted him off his disabled sailboat, a hundred and seventy miles from Pamlico Sound.",
+      "start": 29.849,
+      "end": 37.119,
+      "words": [
+        {
+          "w": "The",
+          "s": 29.849,
+          "e": 30.082
+        },
+        {
+          "w": "Coast",
+          "s": 30.082,
+          "e": 30.468
+        },
+        {
+          "w": "Guard",
+          "s": 30.468,
+          "e": 30.855
+        },
+        {
+          "w": "aircrew",
+          "s": 30.855,
+          "e": 31.396
+        },
+        {
+          "w": "hoisted",
+          "s": 31.396,
+          "e": 31.938
+        },
+        {
+          "w": "him",
+          "s": 31.938,
+          "e": 32.17
+        },
+        {
+          "w": "off",
+          "s": 32.17,
+          "e": 32.402
+        },
+        {
+          "w": "his",
+          "s": 32.402,
+          "e": 32.634
+        },
+        {
+          "w": "disabled",
+          "s": 32.634,
+          "e": 33.252
+        },
+        {
+          "w": "sailboat,",
+          "s": 33.252,
+          "e": 33.948
+        },
+        {
+          "w": "a",
+          "s": 33.948,
+          "e": 34.103
+        },
+        {
+          "w": "hundred",
+          "s": 34.103,
+          "e": 34.644
+        },
+        {
+          "w": "and",
+          "s": 34.644,
+          "e": 34.876
+        },
+        {
+          "w": "seventy",
+          "s": 34.876,
+          "e": 35.418
+        },
+        {
+          "w": "miles",
+          "s": 35.418,
+          "e": 35.804
+        },
+        {
+          "w": "from",
+          "s": 35.804,
+          "e": 36.114
+        },
+        {
+          "w": "Pamlico",
+          "s": 36.114,
+          "e": 36.655
+        },
+        {
+          "w": "Sound.",
+          "s": 36.655,
+          "e": 37.119
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 37.33
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.014
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261123-02/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261123-02-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261123-02/ccf-20261123-02.mp4"
 }

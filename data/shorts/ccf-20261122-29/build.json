@@ -1,7 +1,584 @@
 {
   "short_id": "ccf-20261122-29",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-23T05:24:19Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 4 credits remaining, while 229 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"0a797535f253debbe7f19b63a440be0e\"}}"
+  "status": "ok",
+  "built_at": "2026-12-06T01:13:35Z",
+  "duration": 36.299,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "The last flight to the Moon lifted off at night.",
+      "start": 0.05,
+      "end": 2.39,
+      "words": [
+        {
+          "w": "The",
+          "s": 0.05,
+          "e": 0.23
+        },
+        {
+          "w": "last",
+          "s": 0.23,
+          "e": 0.47
+        },
+        {
+          "w": "flight",
+          "s": 0.47,
+          "e": 0.83
+        },
+        {
+          "w": "to",
+          "s": 0.83,
+          "e": 0.95
+        },
+        {
+          "w": "the",
+          "s": 0.95,
+          "e": 1.13
+        },
+        {
+          "w": "Moon",
+          "s": 1.13,
+          "e": 1.37
+        },
+        {
+          "w": "lifted",
+          "s": 1.37,
+          "e": 1.73
+        },
+        {
+          "w": "off",
+          "s": 1.73,
+          "e": 1.91
+        },
+        {
+          "w": "at",
+          "s": 1.91,
+          "e": 2.03
+        },
+        {
+          "w": "night.",
+          "s": 2.03,
+          "e": 2.39
+        }
+      ]
+    },
+    {
+      "text": "It was Apollo 17, and even the hardened veterans of the space program felt the awe as it climbed.",
+      "start": 2.61,
+      "end": 9.269,
+      "words": [
+        {
+          "w": "It",
+          "s": 2.61,
+          "e": 2.778
+        },
+        {
+          "w": "was",
+          "s": 2.778,
+          "e": 3.031
+        },
+        {
+          "w": "Apollo",
+          "s": 3.031,
+          "e": 3.537
+        },
+        {
+          "w": "17,",
+          "s": 3.537,
+          "e": 3.79
+        },
+        {
+          "w": "and",
+          "s": 3.79,
+          "e": 4.043
+        },
+        {
+          "w": "even",
+          "s": 4.043,
+          "e": 4.38
+        },
+        {
+          "w": "the",
+          "s": 4.38,
+          "e": 4.633
+        },
+        {
+          "w": "hardened",
+          "s": 4.633,
+          "e": 5.307
+        },
+        {
+          "w": "veterans",
+          "s": 5.307,
+          "e": 5.982
+        },
+        {
+          "w": "of",
+          "s": 5.982,
+          "e": 6.15
+        },
+        {
+          "w": "the",
+          "s": 6.15,
+          "e": 6.403
+        },
+        {
+          "w": "space",
+          "s": 6.403,
+          "e": 6.825
+        },
+        {
+          "w": "program",
+          "s": 6.825,
+          "e": 7.415
+        },
+        {
+          "w": "felt",
+          "s": 7.415,
+          "e": 7.752
+        },
+        {
+          "w": "the",
+          "s": 7.752,
+          "e": 8.005
+        },
+        {
+          "w": "awe",
+          "s": 8.005,
+          "e": 8.258
+        },
+        {
+          "w": "as",
+          "s": 8.258,
+          "e": 8.426
+        },
+        {
+          "w": "it",
+          "s": 8.426,
+          "e": 8.595
+        },
+        {
+          "w": "climbed.",
+          "s": 8.595,
+          "e": 9.269
+        }
+      ]
+    },
+    {
+      "text": "The flame was so bright it lit the clouds and turned the dark sky over the pad orange.",
+      "start": 9.489,
+      "end": 15.062,
+      "words": [
+        {
+          "w": "The",
+          "s": 9.489,
+          "e": 9.732
+        },
+        {
+          "w": "flame",
+          "s": 9.732,
+          "e": 10.135
+        },
+        {
+          "w": "was",
+          "s": 10.135,
+          "e": 10.378
+        },
+        {
+          "w": "so",
+          "s": 10.378,
+          "e": 10.539
+        },
+        {
+          "w": "bright",
+          "s": 10.539,
+          "e": 11.024
+        },
+        {
+          "w": "it",
+          "s": 11.024,
+          "e": 11.185
+        },
+        {
+          "w": "lit",
+          "s": 11.185,
+          "e": 11.428
+        },
+        {
+          "w": "the",
+          "s": 11.428,
+          "e": 11.67
+        },
+        {
+          "w": "clouds",
+          "s": 11.67,
+          "e": 12.155
+        },
+        {
+          "w": "and",
+          "s": 12.155,
+          "e": 12.397
+        },
+        {
+          "w": "turned",
+          "s": 12.397,
+          "e": 12.882
+        },
+        {
+          "w": "the",
+          "s": 12.882,
+          "e": 13.124
+        },
+        {
+          "w": "dark",
+          "s": 13.124,
+          "e": 13.447
+        },
+        {
+          "w": "sky",
+          "s": 13.447,
+          "e": 13.689
+        },
+        {
+          "w": "over",
+          "s": 13.689,
+          "e": 14.012
+        },
+        {
+          "w": "the",
+          "s": 14.012,
+          "e": 14.255
+        },
+        {
+          "w": "pad",
+          "s": 14.255,
+          "e": 14.497
+        },
+        {
+          "w": "orange.",
+          "s": 14.497,
+          "e": 15.062
+        }
+      ]
+    },
+    {
+      "text": "On the Moon, geologist Harrison Schmitt stepped out into a magnificent valley.",
+      "start": 15.282,
+      "end": 20.171,
+      "words": [
+        {
+          "w": "On",
+          "s": 15.282,
+          "e": 15.426
+        },
+        {
+          "w": "the",
+          "s": 15.426,
+          "e": 15.642
+        },
+        {
+          "w": "Moon,",
+          "s": 15.642,
+          "e": 16.001
+        },
+        {
+          "w": "geologist",
+          "s": 16.001,
+          "e": 16.648
+        },
+        {
+          "w": "Harrison",
+          "s": 16.648,
+          "e": 17.224
+        },
+        {
+          "w": "Schmitt",
+          "s": 17.224,
+          "e": 17.727
+        },
+        {
+          "w": "stepped",
+          "s": 17.727,
+          "e": 18.23
+        },
+        {
+          "w": "out",
+          "s": 18.23,
+          "e": 18.446
+        },
+        {
+          "w": "into",
+          "s": 18.446,
+          "e": 18.733
+        },
+        {
+          "w": "a",
+          "s": 18.733,
+          "e": 18.877
+        },
+        {
+          "w": "magnificent",
+          "s": 18.877,
+          "e": 19.668
+        },
+        {
+          "w": "valley.",
+          "s": 19.668,
+          "e": 20.171
+        }
+      ]
+    },
+    {
+      "text": "He saw rolling hills, blocky fields of rocks around large craters, and bright mountain slopes rising in the distance.",
+      "start": 20.391,
+      "end": 28.315,
+      "words": [
+        {
+          "w": "He",
+          "s": 20.391,
+          "e": 20.551
+        },
+        {
+          "w": "saw",
+          "s": 20.551,
+          "e": 20.791
+        },
+        {
+          "w": "rolling",
+          "s": 20.791,
+          "e": 21.352
+        },
+        {
+          "w": "hills,",
+          "s": 21.352,
+          "e": 21.832
+        },
+        {
+          "w": "blocky",
+          "s": 21.832,
+          "e": 22.312
+        },
+        {
+          "w": "fields",
+          "s": 22.312,
+          "e": 22.792
+        },
+        {
+          "w": "of",
+          "s": 22.792,
+          "e": 22.952
+        },
+        {
+          "w": "rocks",
+          "s": 22.952,
+          "e": 23.353
+        },
+        {
+          "w": "around",
+          "s": 23.353,
+          "e": 23.833
+        },
+        {
+          "w": "large",
+          "s": 23.833,
+          "e": 24.233
+        },
+        {
+          "w": "craters,",
+          "s": 24.233,
+          "e": 24.873
+        },
+        {
+          "w": "and",
+          "s": 24.873,
+          "e": 25.113
+        },
+        {
+          "w": "bright",
+          "s": 25.113,
+          "e": 25.594
+        },
+        {
+          "w": "mountain",
+          "s": 25.594,
+          "e": 26.234
+        },
+        {
+          "w": "slopes",
+          "s": 26.234,
+          "e": 26.714
+        },
+        {
+          "w": "rising",
+          "s": 26.714,
+          "e": 27.194
+        },
+        {
+          "w": "in",
+          "s": 27.194,
+          "e": 27.355
+        },
+        {
+          "w": "the",
+          "s": 27.355,
+          "e": 27.595
+        },
+        {
+          "w": "distance.",
+          "s": 27.595,
+          "e": 28.315
+        }
+      ]
+    },
+    {
+      "text": "Apollo 17 was the last time anyone walked on the Moon, and the crew left it in late 1972.",
+      "start": 28.535,
+      "end": 36.099,
+      "words": [
+        {
+          "w": "Apollo",
+          "s": 28.535,
+          "e": 29.174
+        },
+        {
+          "w": "17",
+          "s": 29.174,
+          "e": 29.387
+        },
+        {
+          "w": "was",
+          "s": 29.387,
+          "e": 29.707
+        },
+        {
+          "w": "the",
+          "s": 29.707,
+          "e": 30.026
+        },
+        {
+          "w": "last",
+          "s": 30.026,
+          "e": 30.452
+        },
+        {
+          "w": "time",
+          "s": 30.452,
+          "e": 30.879
+        },
+        {
+          "w": "anyone",
+          "s": 30.879,
+          "e": 31.518
+        },
+        {
+          "w": "walked",
+          "s": 31.518,
+          "e": 32.157
+        },
+        {
+          "w": "on",
+          "s": 32.157,
+          "e": 32.37
+        },
+        {
+          "w": "the",
+          "s": 32.37,
+          "e": 32.69
+        },
+        {
+          "w": "Moon,",
+          "s": 32.69,
+          "e": 33.222
+        },
+        {
+          "w": "and",
+          "s": 33.222,
+          "e": 33.542
+        },
+        {
+          "w": "the",
+          "s": 33.542,
+          "e": 33.861
+        },
+        {
+          "w": "crew",
+          "s": 33.861,
+          "e": 34.288
+        },
+        {
+          "w": "left",
+          "s": 34.288,
+          "e": 34.714
+        },
+        {
+          "w": "it",
+          "s": 34.714,
+          "e": 34.927
+        },
+        {
+          "w": "in",
+          "s": 34.927,
+          "e": 35.14
+        },
+        {
+          "w": "late",
+          "s": 35.14,
+          "e": 35.566
+        },
+        {
+          "w": "1972.",
+          "s": 35.566,
+          "e": 36.099
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 36.3
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.001
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.1
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261122-29/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261122-29-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261122-29/ccf-20261122-29.mp4"
 }

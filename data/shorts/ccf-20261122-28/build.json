@@ -1,7 +1,621 @@
 {
   "short_id": "ccf-20261122-28",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-23T05:24:03Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 4 credits remaining, while 252 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"149ca4fd8c4562d9b40101b382b92085\"}}"
+  "status": "ok",
+  "built_at": "2026-12-06T01:11:29Z",
+  "duration": 40.354,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This space shuttle had no engines, and the jumbo jet carrying it just let it go.",
+      "start": 0.05,
+      "end": 5.276,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.372
+        },
+        {
+          "w": "space",
+          "s": 0.372,
+          "e": 0.774
+        },
+        {
+          "w": "shuttle",
+          "s": 0.774,
+          "e": 1.336
+        },
+        {
+          "w": "had",
+          "s": 1.336,
+          "e": 1.578
+        },
+        {
+          "w": "no",
+          "s": 1.578,
+          "e": 1.738
+        },
+        {
+          "w": "engines,",
+          "s": 1.738,
+          "e": 2.382
+        },
+        {
+          "w": "and",
+          "s": 2.382,
+          "e": 2.623
+        },
+        {
+          "w": "the",
+          "s": 2.623,
+          "e": 2.864
+        },
+        {
+          "w": "jumbo",
+          "s": 2.864,
+          "e": 3.266
+        },
+        {
+          "w": "jet",
+          "s": 3.266,
+          "e": 3.507
+        },
+        {
+          "w": "carrying",
+          "s": 3.507,
+          "e": 4.15
+        },
+        {
+          "w": "it",
+          "s": 4.15,
+          "e": 4.311
+        },
+        {
+          "w": "just",
+          "s": 4.311,
+          "e": 4.633
+        },
+        {
+          "w": "let",
+          "s": 4.633,
+          "e": 4.874
+        },
+        {
+          "w": "it",
+          "s": 4.874,
+          "e": 5.035
+        },
+        {
+          "w": "go.",
+          "s": 5.035,
+          "e": 5.276
+        }
+      ]
+    },
+    {
+      "text": "It was Enterprise, NASA's first shuttle orbiter, riding on the back of a Boeing 747 over the California desert in 1977.",
+      "start": 5.496,
+      "end": 16.283,
+      "words": [
+        {
+          "w": "It",
+          "s": 5.496,
+          "e": 5.712
+        },
+        {
+          "w": "was",
+          "s": 5.712,
+          "e": 6.035
+        },
+        {
+          "w": "Enterprise,",
+          "s": 6.035,
+          "e": 7.222
+        },
+        {
+          "w": "NASA's",
+          "s": 7.222,
+          "e": 7.869
+        },
+        {
+          "w": "first",
+          "s": 7.869,
+          "e": 8.408
+        },
+        {
+          "w": "shuttle",
+          "s": 8.408,
+          "e": 9.163
+        },
+        {
+          "w": "orbiter,",
+          "s": 9.163,
+          "e": 10.026
+        },
+        {
+          "w": "riding",
+          "s": 10.026,
+          "e": 10.674
+        },
+        {
+          "w": "on",
+          "s": 10.674,
+          "e": 10.889
+        },
+        {
+          "w": "the",
+          "s": 10.889,
+          "e": 11.213
+        },
+        {
+          "w": "back",
+          "s": 11.213,
+          "e": 11.644
+        },
+        {
+          "w": "of",
+          "s": 11.644,
+          "e": 11.86
+        },
+        {
+          "w": "a",
+          "s": 11.86,
+          "e": 12.076
+        },
+        {
+          "w": "Boeing",
+          "s": 12.076,
+          "e": 12.723
+        },
+        {
+          "w": "747",
+          "s": 12.723,
+          "e": 13.047
+        },
+        {
+          "w": "over",
+          "s": 13.047,
+          "e": 13.478
+        },
+        {
+          "w": "the",
+          "s": 13.478,
+          "e": 13.802
+        },
+        {
+          "w": "California",
+          "s": 13.802,
+          "e": 14.881
+        },
+        {
+          "w": "desert",
+          "s": 14.881,
+          "e": 15.528
+        },
+        {
+          "w": "in",
+          "s": 15.528,
+          "e": 15.743
+        },
+        {
+          "w": "1977.",
+          "s": 15.743,
+          "e": 16.283
+        }
+      ]
+    },
+    {
+      "text": "It had no air breathing engines, so it would have to land like a glider.",
+      "start": 16.503,
+      "end": 20.774,
+      "words": [
+        {
+          "w": "It",
+          "s": 16.503,
+          "e": 16.648
+        },
+        {
+          "w": "had",
+          "s": 16.648,
+          "e": 16.865
+        },
+        {
+          "w": "no",
+          "s": 16.865,
+          "e": 17.01
+        },
+        {
+          "w": "air",
+          "s": 17.01,
+          "e": 17.227
+        },
+        {
+          "w": "breathing",
+          "s": 17.227,
+          "e": 17.878
+        },
+        {
+          "w": "engines,",
+          "s": 17.878,
+          "e": 18.458
+        },
+        {
+          "w": "so",
+          "s": 18.458,
+          "e": 18.602
+        },
+        {
+          "w": "it",
+          "s": 18.602,
+          "e": 18.747
+        },
+        {
+          "w": "would",
+          "s": 18.747,
+          "e": 19.109
+        },
+        {
+          "w": "have",
+          "s": 19.109,
+          "e": 19.399
+        },
+        {
+          "w": "to",
+          "s": 19.399,
+          "e": 19.543
+        },
+        {
+          "w": "land",
+          "s": 19.543,
+          "e": 19.833
+        },
+        {
+          "w": "like",
+          "s": 19.833,
+          "e": 20.123
+        },
+        {
+          "w": "a",
+          "s": 20.123,
+          "e": 20.267
+        },
+        {
+          "w": "glider.",
+          "s": 20.267,
+          "e": 20.774
+        }
+      ]
+    },
+    {
+      "text": "The crew armed the release. Houston called go.",
+      "start": 20.994,
+      "end": 24.019,
+      "words": [
+        {
+          "w": "The",
+          "s": 20.994,
+          "e": 21.227
+        },
+        {
+          "w": "crew",
+          "s": 21.227,
+          "e": 21.537
+        },
+        {
+          "w": "armed",
+          "s": 21.537,
+          "e": 21.925
+        },
+        {
+          "w": "the",
+          "s": 21.925,
+          "e": 22.158
+        },
+        {
+          "w": "release.",
+          "s": 22.158,
+          "e": 22.778
+        },
+        {
+          "w": "Houston",
+          "s": 22.778,
+          "e": 23.321
+        },
+        {
+          "w": "called",
+          "s": 23.321,
+          "e": 23.786
+        },
+        {
+          "w": "go.",
+          "s": 23.786,
+          "e": 24.019
+        }
+      ]
+    },
+    {
+      "text": "Enterprise dropped away and sank toward the dry lakebed with a chase jet beside it.",
+      "start": 24.239,
+      "end": 29.501,
+      "words": [
+        {
+          "w": "Enterprise",
+          "s": 24.239,
+          "e": 24.991
+        },
+        {
+          "w": "dropped",
+          "s": 24.991,
+          "e": 25.517
+        },
+        {
+          "w": "away",
+          "s": 25.517,
+          "e": 25.818
+        },
+        {
+          "w": "and",
+          "s": 25.818,
+          "e": 26.043
+        },
+        {
+          "w": "sank",
+          "s": 26.043,
+          "e": 26.344
+        },
+        {
+          "w": "toward",
+          "s": 26.344,
+          "e": 26.795
+        },
+        {
+          "w": "the",
+          "s": 26.795,
+          "e": 27.021
+        },
+        {
+          "w": "dry",
+          "s": 27.021,
+          "e": 27.246
+        },
+        {
+          "w": "lakebed",
+          "s": 27.246,
+          "e": 27.772
+        },
+        {
+          "w": "with",
+          "s": 27.772,
+          "e": 28.073
+        },
+        {
+          "w": "a",
+          "s": 28.073,
+          "e": 28.223
+        },
+        {
+          "w": "chase",
+          "s": 28.223,
+          "e": 28.599
+        },
+        {
+          "w": "jet",
+          "s": 28.599,
+          "e": 28.825
+        },
+        {
+          "w": "beside",
+          "s": 28.825,
+          "e": 29.276
+        },
+        {
+          "w": "it.",
+          "s": 29.276,
+          "e": 29.501
+        }
+      ]
+    },
+    {
+      "text": "Over the radio, the call came back that she was flying good.",
+      "start": 29.721,
+      "end": 33.389,
+      "words": [
+        {
+          "w": "Over",
+          "s": 29.721,
+          "e": 30.021
+        },
+        {
+          "w": "the",
+          "s": 30.021,
+          "e": 30.245
+        },
+        {
+          "w": "radio,",
+          "s": 30.245,
+          "e": 30.694
+        },
+        {
+          "w": "the",
+          "s": 30.694,
+          "e": 30.919
+        },
+        {
+          "w": "call",
+          "s": 30.919,
+          "e": 31.218
+        },
+        {
+          "w": "came",
+          "s": 31.218,
+          "e": 31.518
+        },
+        {
+          "w": "back",
+          "s": 31.518,
+          "e": 31.817
+        },
+        {
+          "w": "that",
+          "s": 31.817,
+          "e": 32.117
+        },
+        {
+          "w": "she",
+          "s": 32.117,
+          "e": 32.341
+        },
+        {
+          "w": "was",
+          "s": 32.341,
+          "e": 32.566
+        },
+        {
+          "w": "flying",
+          "s": 32.566,
+          "e": 33.015
+        },
+        {
+          "w": "good.",
+          "s": 33.015,
+          "e": 33.389
+        }
+      ]
+    },
+    {
+      "text": "Enterprise glided down to the lakebed, and the tests showed the shuttle had acceptable landing performance.",
+      "start": 33.609,
+      "end": 40.154,
+      "words": [
+        {
+          "w": "Enterprise",
+          "s": 33.609,
+          "e": 34.32
+        },
+        {
+          "w": "glided",
+          "s": 34.32,
+          "e": 34.747
+        },
+        {
+          "w": "down",
+          "s": 34.747,
+          "e": 35.032
+        },
+        {
+          "w": "to",
+          "s": 35.032,
+          "e": 35.174
+        },
+        {
+          "w": "the",
+          "s": 35.174,
+          "e": 35.388
+        },
+        {
+          "w": "lakebed,",
+          "s": 35.388,
+          "e": 35.957
+        },
+        {
+          "w": "and",
+          "s": 35.957,
+          "e": 36.17
+        },
+        {
+          "w": "the",
+          "s": 36.17,
+          "e": 36.384
+        },
+        {
+          "w": "tests",
+          "s": 36.384,
+          "e": 36.739
+        },
+        {
+          "w": "showed",
+          "s": 36.739,
+          "e": 37.166
+        },
+        {
+          "w": "the",
+          "s": 37.166,
+          "e": 37.38
+        },
+        {
+          "w": "shuttle",
+          "s": 37.38,
+          "e": 37.878
+        },
+        {
+          "w": "had",
+          "s": 37.878,
+          "e": 38.091
+        },
+        {
+          "w": "acceptable",
+          "s": 38.091,
+          "e": 38.803
+        },
+        {
+          "w": "landing",
+          "s": 38.803,
+          "e": 39.301
+        },
+        {
+          "w": "performance.",
+          "s": 39.301,
+          "e": 40.154
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 40.37
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.012
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261122-28/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261122-28-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261122-28/ccf-20261122-28.mp4"
 }

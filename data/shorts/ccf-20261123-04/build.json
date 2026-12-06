@@ -1,7 +1,671 @@
 {
   "short_id": "ccf-20261123-04",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-23T08:56:13Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 271 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"919b1d059e803bba4475782ce1e48b68\"}}"
+  "status": "ok",
+  "built_at": "2026-12-06T01:28:04Z",
+  "duration": 42.356,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "Before this woman could leave her cruise ship, the CDC had to weigh in.",
+      "start": 0.05,
+      "end": 4.364,
+      "words": [
+        {
+          "w": "Before",
+          "s": 0.05,
+          "e": 0.496
+        },
+        {
+          "w": "this",
+          "s": 0.496,
+          "e": 0.794
+        },
+        {
+          "w": "woman",
+          "s": 0.794,
+          "e": 1.166
+        },
+        {
+          "w": "could",
+          "s": 1.166,
+          "e": 1.537
+        },
+        {
+          "w": "leave",
+          "s": 1.537,
+          "e": 1.909
+        },
+        {
+          "w": "her",
+          "s": 1.909,
+          "e": 2.132
+        },
+        {
+          "w": "cruise",
+          "s": 2.132,
+          "e": 2.579
+        },
+        {
+          "w": "ship,",
+          "s": 2.579,
+          "e": 2.951
+        },
+        {
+          "w": "the",
+          "s": 2.951,
+          "e": 3.174
+        },
+        {
+          "w": "CDC",
+          "s": 3.174,
+          "e": 3.397
+        },
+        {
+          "w": "had",
+          "s": 3.397,
+          "e": 3.62
+        },
+        {
+          "w": "to",
+          "s": 3.62,
+          "e": 3.769
+        },
+        {
+          "w": "weigh",
+          "s": 3.769,
+          "e": 4.141
+        },
+        {
+          "w": "in.",
+          "s": 4.141,
+          "e": 4.364
+        }
+      ]
+    },
+    {
+      "text": "It was March 2020, and the ship was the Grand Princess.",
+      "start": 4.584,
+      "end": 8.751,
+      "words": [
+        {
+          "w": "It",
+          "s": 4.584,
+          "e": 4.769
+        },
+        {
+          "w": "was",
+          "s": 4.769,
+          "e": 5.047
+        },
+        {
+          "w": "March",
+          "s": 5.047,
+          "e": 5.51
+        },
+        {
+          "w": "2020,",
+          "s": 5.51,
+          "e": 5.973
+        },
+        {
+          "w": "and",
+          "s": 5.973,
+          "e": 6.251
+        },
+        {
+          "w": "the",
+          "s": 6.251,
+          "e": 6.528
+        },
+        {
+          "w": "ship",
+          "s": 6.528,
+          "e": 6.899
+        },
+        {
+          "w": "was",
+          "s": 6.899,
+          "e": 7.177
+        },
+        {
+          "w": "the",
+          "s": 7.177,
+          "e": 7.455
+        },
+        {
+          "w": "Grand",
+          "s": 7.455,
+          "e": 7.918
+        },
+        {
+          "w": "Princess.",
+          "s": 7.918,
+          "e": 8.751
+        }
+      ]
+    },
+    {
+      "text": "A passenger in her mid seventies had a medical problem that was not related to COVID nineteen.",
+      "start": 8.971,
+      "end": 15.215,
+      "words": [
+        {
+          "w": "A",
+          "s": 8.971,
+          "e": 9.127
+        },
+        {
+          "w": "passenger",
+          "s": 9.127,
+          "e": 9.83
+        },
+        {
+          "w": "in",
+          "s": 9.83,
+          "e": 9.986
+        },
+        {
+          "w": "her",
+          "s": 9.986,
+          "e": 10.22
+        },
+        {
+          "w": "mid",
+          "s": 10.22,
+          "e": 10.454
+        },
+        {
+          "w": "seventies",
+          "s": 10.454,
+          "e": 11.156
+        },
+        {
+          "w": "had",
+          "s": 11.156,
+          "e": 11.391
+        },
+        {
+          "w": "a",
+          "s": 11.391,
+          "e": 11.547
+        },
+        {
+          "w": "medical",
+          "s": 11.547,
+          "e": 12.093
+        },
+        {
+          "w": "problem",
+          "s": 12.093,
+          "e": 12.639
+        },
+        {
+          "w": "that",
+          "s": 12.639,
+          "e": 12.951
+        },
+        {
+          "w": "was",
+          "s": 12.951,
+          "e": 13.185
+        },
+        {
+          "w": "not",
+          "s": 13.185,
+          "e": 13.42
+        },
+        {
+          "w": "related",
+          "s": 13.42,
+          "e": 13.966
+        },
+        {
+          "w": "to",
+          "s": 13.966,
+          "e": 14.122
+        },
+        {
+          "w": "COVID",
+          "s": 14.122,
+          "e": 14.512
+        },
+        {
+          "w": "nineteen.",
+          "s": 14.512,
+          "e": 15.215
+        }
+      ]
+    },
+    {
+      "text": "Coast Guard watchstanders call the duty flight surgeon, a doctor on call, to decide whether a patient at sea needs to come off. This time they called the CDC too.",
+      "start": 15.435,
+      "end": 26.858,
+      "words": [
+        {
+          "w": "Coast",
+          "s": 15.435,
+          "e": 15.858
+        },
+        {
+          "w": "Guard",
+          "s": 15.858,
+          "e": 16.281
+        },
+        {
+          "w": "watchstanders",
+          "s": 16.281,
+          "e": 17.381
+        },
+        {
+          "w": "call",
+          "s": 17.381,
+          "e": 17.719
+        },
+        {
+          "w": "the",
+          "s": 17.719,
+          "e": 17.973
+        },
+        {
+          "w": "duty",
+          "s": 17.973,
+          "e": 18.312
+        },
+        {
+          "w": "flight",
+          "s": 18.312,
+          "e": 18.819
+        },
+        {
+          "w": "surgeon,",
+          "s": 18.819,
+          "e": 19.496
+        },
+        {
+          "w": "a",
+          "s": 19.496,
+          "e": 19.665
+        },
+        {
+          "w": "doctor",
+          "s": 19.665,
+          "e": 20.173
+        },
+        {
+          "w": "on",
+          "s": 20.173,
+          "e": 20.342
+        },
+        {
+          "w": "call,",
+          "s": 20.342,
+          "e": 20.765
+        },
+        {
+          "w": "to",
+          "s": 20.765,
+          "e": 20.935
+        },
+        {
+          "w": "decide",
+          "s": 20.935,
+          "e": 21.442
+        },
+        {
+          "w": "whether",
+          "s": 21.442,
+          "e": 22.035
+        },
+        {
+          "w": "a",
+          "s": 22.035,
+          "e": 22.204
+        },
+        {
+          "w": "patient",
+          "s": 22.204,
+          "e": 22.796
+        },
+        {
+          "w": "at",
+          "s": 22.796,
+          "e": 22.965
+        },
+        {
+          "w": "sea",
+          "s": 22.965,
+          "e": 23.219
+        },
+        {
+          "w": "needs",
+          "s": 23.219,
+          "e": 23.642
+        },
+        {
+          "w": "to",
+          "s": 23.642,
+          "e": 23.812
+        },
+        {
+          "w": "come",
+          "s": 23.812,
+          "e": 24.15
+        },
+        {
+          "w": "off.",
+          "s": 24.15,
+          "e": 24.489
+        },
+        {
+          "w": "This",
+          "s": 24.489,
+          "e": 24.827
+        },
+        {
+          "w": "time",
+          "s": 24.827,
+          "e": 25.166
+        },
+        {
+          "w": "they",
+          "s": 25.166,
+          "e": 25.504
+        },
+        {
+          "w": "called",
+          "s": 25.504,
+          "e": 26.012
+        },
+        {
+          "w": "the",
+          "s": 26.012,
+          "e": 26.266
+        },
+        {
+          "w": "CDC",
+          "s": 26.266,
+          "e": 26.519
+        },
+        {
+          "w": "too.",
+          "s": 26.519,
+          "e": 26.858
+        }
+      ]
+    },
+    {
+      "text": "Crews in protective suits moved her and her husband from the ship's launch onto Coast Guard Cutter Tern.",
+      "start": 27.078,
+      "end": 33.673,
+      "words": [
+        {
+          "w": "Crews",
+          "s": 27.078,
+          "e": 27.457
+        },
+        {
+          "w": "in",
+          "s": 27.457,
+          "e": 27.609
+        },
+        {
+          "w": "protective",
+          "s": 27.609,
+          "e": 28.367
+        },
+        {
+          "w": "suits",
+          "s": 28.367,
+          "e": 28.746
+        },
+        {
+          "w": "moved",
+          "s": 28.746,
+          "e": 29.125
+        },
+        {
+          "w": "her",
+          "s": 29.125,
+          "e": 29.352
+        },
+        {
+          "w": "and",
+          "s": 29.352,
+          "e": 29.58
+        },
+        {
+          "w": "her",
+          "s": 29.58,
+          "e": 29.807
+        },
+        {
+          "w": "husband",
+          "s": 29.807,
+          "e": 30.338
+        },
+        {
+          "w": "from",
+          "s": 30.338,
+          "e": 30.641
+        },
+        {
+          "w": "the",
+          "s": 30.641,
+          "e": 30.868
+        },
+        {
+          "w": "ship's",
+          "s": 30.868,
+          "e": 31.323
+        },
+        {
+          "w": "launch",
+          "s": 31.323,
+          "e": 31.778
+        },
+        {
+          "w": "onto",
+          "s": 31.778,
+          "e": 32.081
+        },
+        {
+          "w": "Coast",
+          "s": 32.081,
+          "e": 32.46
+        },
+        {
+          "w": "Guard",
+          "s": 32.46,
+          "e": 32.839
+        },
+        {
+          "w": "Cutter",
+          "s": 32.839,
+          "e": 33.294
+        },
+        {
+          "w": "Tern.",
+          "s": 33.294,
+          "e": 33.673
+        }
+      ]
+    },
+    {
+      "text": "Then the Tern ran for shore.",
+      "start": 33.893,
+      "end": 35.458,
+      "words": [
+        {
+          "w": "Then",
+          "s": 33.893,
+          "e": 34.165
+        },
+        {
+          "w": "the",
+          "s": 34.165,
+          "e": 34.369
+        },
+        {
+          "w": "Tern",
+          "s": 34.369,
+          "e": 34.642
+        },
+        {
+          "w": "ran",
+          "s": 34.642,
+          "e": 34.846
+        },
+        {
+          "w": "for",
+          "s": 34.846,
+          "e": 35.05
+        },
+        {
+          "w": "shore.",
+          "s": 35.05,
+          "e": 35.458
+        }
+      ]
+    },
+    {
+      "text": "The Tern crew delivered her and her husband to waiting EMS at Coast Guard Sector San Francisco.",
+      "start": 35.678,
+      "end": 42.156,
+      "words": [
+        {
+          "w": "The",
+          "s": 35.678,
+          "e": 35.924
+        },
+        {
+          "w": "Tern",
+          "s": 35.924,
+          "e": 36.252
+        },
+        {
+          "w": "crew",
+          "s": 36.252,
+          "e": 36.58
+        },
+        {
+          "w": "delivered",
+          "s": 36.58,
+          "e": 37.318
+        },
+        {
+          "w": "her",
+          "s": 37.318,
+          "e": 37.564
+        },
+        {
+          "w": "and",
+          "s": 37.564,
+          "e": 37.81
+        },
+        {
+          "w": "her",
+          "s": 37.81,
+          "e": 38.056
+        },
+        {
+          "w": "husband",
+          "s": 38.056,
+          "e": 38.63
+        },
+        {
+          "w": "to",
+          "s": 38.63,
+          "e": 38.794
+        },
+        {
+          "w": "waiting",
+          "s": 38.794,
+          "e": 39.368
+        },
+        {
+          "w": "EMS",
+          "s": 39.368,
+          "e": 39.614
+        },
+        {
+          "w": "at",
+          "s": 39.614,
+          "e": 39.778
+        },
+        {
+          "w": "Coast",
+          "s": 39.778,
+          "e": 40.188
+        },
+        {
+          "w": "Guard",
+          "s": 40.188,
+          "e": 40.598
+        },
+        {
+          "w": "Sector",
+          "s": 40.598,
+          "e": 41.09
+        },
+        {
+          "w": "San",
+          "s": 41.09,
+          "e": 41.336
+        },
+        {
+          "w": "Francisco.",
+          "s": 41.336,
+          "e": 42.156
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 42.37
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.01
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.9
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261123-04/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261123-04-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261123-04/ccf-20261123-04.mp4"
 }

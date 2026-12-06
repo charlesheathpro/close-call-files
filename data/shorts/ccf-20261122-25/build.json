@@ -1,7 +1,669 @@
 {
   "short_id": "ccf-20261122-25",
   "revision": 3,
-  "status": "error",
-  "built_at": "2026-11-23T03:02:58Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 256 credits remaining, while 276 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"5e3f7c79dde15b1ad729f7439bf1c842\"}}"
+  "status": "ok",
+  "built_at": "2026-12-06T01:08:30Z",
+  "duration": 44.891,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "These two spacecraft flew within one foot of each other, a hundred and eighty five miles above the Pacific.",
+      "start": 0.05,
+      "end": 6.407,
+      "words": [
+        {
+          "w": "These",
+          "s": 0.05,
+          "e": 0.403
+        },
+        {
+          "w": "two",
+          "s": 0.403,
+          "e": 0.615
+        },
+        {
+          "w": "spacecraft",
+          "s": 0.615,
+          "e": 1.321
+        },
+        {
+          "w": "flew",
+          "s": 1.321,
+          "e": 1.604
+        },
+        {
+          "w": "within",
+          "s": 1.604,
+          "e": 2.028
+        },
+        {
+          "w": "one",
+          "s": 2.028,
+          "e": 2.24
+        },
+        {
+          "w": "foot",
+          "s": 2.24,
+          "e": 2.522
+        },
+        {
+          "w": "of",
+          "s": 2.522,
+          "e": 2.663
+        },
+        {
+          "w": "each",
+          "s": 2.663,
+          "e": 2.946
+        },
+        {
+          "w": "other,",
+          "s": 2.946,
+          "e": 3.37
+        },
+        {
+          "w": "a",
+          "s": 3.37,
+          "e": 3.511
+        },
+        {
+          "w": "hundred",
+          "s": 3.511,
+          "e": 4.005
+        },
+        {
+          "w": "and",
+          "s": 4.005,
+          "e": 4.217
+        },
+        {
+          "w": "eighty",
+          "s": 4.217,
+          "e": 4.641
+        },
+        {
+          "w": "five",
+          "s": 4.641,
+          "e": 4.924
+        },
+        {
+          "w": "miles",
+          "s": 4.924,
+          "e": 5.277
+        },
+        {
+          "w": "above",
+          "s": 5.277,
+          "e": 5.63
+        },
+        {
+          "w": "the",
+          "s": 5.63,
+          "e": 5.842
+        },
+        {
+          "w": "Pacific.",
+          "s": 5.842,
+          "e": 6.407
+        }
+      ]
+    },
+    {
+      "text": "It was December 1965. Gemini 7 had launched first, with Frank Borman and Jim Lovell, for fourteen days in orbit.",
+      "start": 6.627,
+      "end": 16.097,
+      "words": [
+        {
+          "w": "It",
+          "s": 6.627,
+          "e": 6.828
+        },
+        {
+          "w": "was",
+          "s": 6.828,
+          "e": 7.131
+        },
+        {
+          "w": "December",
+          "s": 7.131,
+          "e": 7.937
+        },
+        {
+          "w": "1965.",
+          "s": 7.937,
+          "e": 8.44
+        },
+        {
+          "w": "Gemini",
+          "s": 8.44,
+          "e": 9.045
+        },
+        {
+          "w": "7",
+          "s": 9.045,
+          "e": 9.246
+        },
+        {
+          "w": "had",
+          "s": 9.246,
+          "e": 9.549
+        },
+        {
+          "w": "launched",
+          "s": 9.549,
+          "e": 10.355
+        },
+        {
+          "w": "first,",
+          "s": 10.355,
+          "e": 10.959
+        },
+        {
+          "w": "with",
+          "s": 10.959,
+          "e": 11.362
+        },
+        {
+          "w": "Frank",
+          "s": 11.362,
+          "e": 11.866
+        },
+        {
+          "w": "Borman",
+          "s": 11.866,
+          "e": 12.47
+        },
+        {
+          "w": "and",
+          "s": 12.47,
+          "e": 12.773
+        },
+        {
+          "w": "Jim",
+          "s": 12.773,
+          "e": 13.075
+        },
+        {
+          "w": "Lovell,",
+          "s": 13.075,
+          "e": 13.78
+        },
+        {
+          "w": "for",
+          "s": 13.78,
+          "e": 14.082
+        },
+        {
+          "w": "fourteen",
+          "s": 14.082,
+          "e": 14.888
+        },
+        {
+          "w": "days",
+          "s": 14.888,
+          "e": 15.291
+        },
+        {
+          "w": "in",
+          "s": 15.291,
+          "e": 15.493
+        },
+        {
+          "w": "orbit.",
+          "s": 15.493,
+          "e": 16.097
+        }
+      ]
+    },
+    {
+      "text": "Launch crews moved a second Titan rocket onto the same pad and worked around the clock to get Gemini 6 ready.",
+      "start": 16.317,
+      "end": 23.664,
+      "words": [
+        {
+          "w": "Launch",
+          "s": 16.317,
+          "e": 16.802
+        },
+        {
+          "w": "crews",
+          "s": 16.802,
+          "e": 17.205
+        },
+        {
+          "w": "moved",
+          "s": 17.205,
+          "e": 17.609
+        },
+        {
+          "w": "a",
+          "s": 17.609,
+          "e": 17.771
+        },
+        {
+          "w": "second",
+          "s": 17.771,
+          "e": 18.255
+        },
+        {
+          "w": "Titan",
+          "s": 18.255,
+          "e": 18.659
+        },
+        {
+          "w": "rocket",
+          "s": 18.659,
+          "e": 19.143
+        },
+        {
+          "w": "onto",
+          "s": 19.143,
+          "e": 19.466
+        },
+        {
+          "w": "the",
+          "s": 19.466,
+          "e": 19.708
+        },
+        {
+          "w": "same",
+          "s": 19.708,
+          "e": 20.031
+        },
+        {
+          "w": "pad",
+          "s": 20.031,
+          "e": 20.273
+        },
+        {
+          "w": "and",
+          "s": 20.273,
+          "e": 20.516
+        },
+        {
+          "w": "worked",
+          "s": 20.516,
+          "e": 21.0
+        },
+        {
+          "w": "around",
+          "s": 21.0,
+          "e": 21.485
+        },
+        {
+          "w": "the",
+          "s": 21.485,
+          "e": 21.727
+        },
+        {
+          "w": "clock",
+          "s": 21.727,
+          "e": 22.13
+        },
+        {
+          "w": "to",
+          "s": 22.13,
+          "e": 22.292
+        },
+        {
+          "w": "get",
+          "s": 22.292,
+          "e": 22.534
+        },
+        {
+          "w": "Gemini",
+          "s": 22.534,
+          "e": 23.019
+        },
+        {
+          "w": "6",
+          "s": 23.019,
+          "e": 23.18
+        },
+        {
+          "w": "ready.",
+          "s": 23.18,
+          "e": 23.664
+        }
+      ]
+    },
+    {
+      "text": "On December fifteenth, after a frustrating delay, Gemini 6 finally roared away to chase them.",
+      "start": 23.884,
+      "end": 30.43,
+      "words": [
+        {
+          "w": "On",
+          "s": 23.884,
+          "e": 24.046
+        },
+        {
+          "w": "December",
+          "s": 24.046,
+          "e": 24.692
+        },
+        {
+          "w": "fifteenth,",
+          "s": 24.692,
+          "e": 25.501
+        },
+        {
+          "w": "after",
+          "s": 25.501,
+          "e": 25.905
+        },
+        {
+          "w": "a",
+          "s": 25.905,
+          "e": 26.066
+        },
+        {
+          "w": "frustrating",
+          "s": 26.066,
+          "e": 26.955
+        },
+        {
+          "w": "delay,",
+          "s": 26.955,
+          "e": 27.44
+        },
+        {
+          "w": "Gemini",
+          "s": 27.44,
+          "e": 27.925
+        },
+        {
+          "w": "6",
+          "s": 27.925,
+          "e": 28.086
+        },
+        {
+          "w": "finally",
+          "s": 28.086,
+          "e": 28.652
+        },
+        {
+          "w": "roared",
+          "s": 28.652,
+          "e": 29.137
+        },
+        {
+          "w": "away",
+          "s": 29.137,
+          "e": 29.46
+        },
+        {
+          "w": "to",
+          "s": 29.46,
+          "e": 29.622
+        },
+        {
+          "w": "chase",
+          "s": 29.622,
+          "e": 30.026
+        },
+        {
+          "w": "them.",
+          "s": 30.026,
+          "e": 30.43
+        }
+      ]
+    },
+    {
+      "text": "To catch another spacecraft, you have to match its orbit and its speed, about seventeen thousand miles an hour.",
+      "start": 30.65,
+      "end": 37.833,
+      "words": [
+        {
+          "w": "To",
+          "s": 30.65,
+          "e": 30.804
+        },
+        {
+          "w": "catch",
+          "s": 30.804,
+          "e": 31.19
+        },
+        {
+          "w": "another",
+          "s": 31.19,
+          "e": 31.731
+        },
+        {
+          "w": "spacecraft,",
+          "s": 31.731,
+          "e": 32.581
+        },
+        {
+          "w": "you",
+          "s": 32.581,
+          "e": 32.812
+        },
+        {
+          "w": "have",
+          "s": 32.812,
+          "e": 33.121
+        },
+        {
+          "w": "to",
+          "s": 33.121,
+          "e": 33.276
+        },
+        {
+          "w": "match",
+          "s": 33.276,
+          "e": 33.662
+        },
+        {
+          "w": "its",
+          "s": 33.662,
+          "e": 33.894
+        },
+        {
+          "w": "orbit",
+          "s": 33.894,
+          "e": 34.28
+        },
+        {
+          "w": "and",
+          "s": 34.28,
+          "e": 34.512
+        },
+        {
+          "w": "its",
+          "s": 34.512,
+          "e": 34.744
+        },
+        {
+          "w": "speed,",
+          "s": 34.744,
+          "e": 35.207
+        },
+        {
+          "w": "about",
+          "s": 35.207,
+          "e": 35.593
+        },
+        {
+          "w": "seventeen",
+          "s": 35.593,
+          "e": 36.288
+        },
+        {
+          "w": "thousand",
+          "s": 36.288,
+          "e": 36.906
+        },
+        {
+          "w": "miles",
+          "s": 36.906,
+          "e": 37.293
+        },
+        {
+          "w": "an",
+          "s": 37.293,
+          "e": 37.447
+        },
+        {
+          "w": "hour.",
+          "s": 37.447,
+          "e": 37.833
+        }
+      ]
+    },
+    {
+      "text": "Gemini 6 closed to within one foot of Gemini 7, a space age first on the road to the Moon.",
+      "start": 38.053,
+      "end": 44.691,
+      "words": [
+        {
+          "w": "Gemini",
+          "s": 38.053,
+          "e": 38.599
+        },
+        {
+          "w": "6",
+          "s": 38.599,
+          "e": 38.781
+        },
+        {
+          "w": "closed",
+          "s": 38.781,
+          "e": 39.326
+        },
+        {
+          "w": "to",
+          "s": 39.326,
+          "e": 39.508
+        },
+        {
+          "w": "within",
+          "s": 39.508,
+          "e": 40.054
+        },
+        {
+          "w": "one",
+          "s": 40.054,
+          "e": 40.326
+        },
+        {
+          "w": "foot",
+          "s": 40.326,
+          "e": 40.69
+        },
+        {
+          "w": "of",
+          "s": 40.69,
+          "e": 40.872
+        },
+        {
+          "w": "Gemini",
+          "s": 40.872,
+          "e": 41.418
+        },
+        {
+          "w": "7,",
+          "s": 41.418,
+          "e": 41.599
+        },
+        {
+          "w": "a",
+          "s": 41.599,
+          "e": 41.781
+        },
+        {
+          "w": "space",
+          "s": 41.781,
+          "e": 42.236
+        },
+        {
+          "w": "age",
+          "s": 42.236,
+          "e": 42.509
+        },
+        {
+          "w": "first",
+          "s": 42.509,
+          "e": 42.963
+        },
+        {
+          "w": "on",
+          "s": 42.963,
+          "e": 43.145
+        },
+        {
+          "w": "the",
+          "s": 43.145,
+          "e": 43.418
+        },
+        {
+          "w": "road",
+          "s": 43.418,
+          "e": 43.782
+        },
+        {
+          "w": "to",
+          "s": 43.782,
+          "e": 43.963
+        },
+        {
+          "w": "the",
+          "s": 43.963,
+          "e": 44.236
+        },
+        {
+          "w": "Moon.",
+          "s": 44.236,
+          "e": 44.691
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 44.9
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.009
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.2
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261122-25/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261122-25-r3.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261122-25/ccf-20261122-25.mp4"
 }

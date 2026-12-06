@@ -1,7 +1,604 @@
 {
   "short_id": "ccf-20261122-31",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-23T05:28:28Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 4 credits remaining, while 239 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"83302ba1174e163c93a96c8e1f3b3064\"}}"
+  "status": "ok",
+  "built_at": "2026-12-06T01:18:01Z",
+  "duration": 35.6,
+  "source_resolution": "1280x720",
+  "timeline": [
+    {
+      "text": "This jet was trying to stop on a runway that had been flooded on purpose.",
+      "start": 0.05,
+      "end": 4.392,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.339
+        },
+        {
+          "w": "jet",
+          "s": 0.339,
+          "e": 0.557
+        },
+        {
+          "w": "was",
+          "s": 0.557,
+          "e": 0.774
+        },
+        {
+          "w": "trying",
+          "s": 0.774,
+          "e": 1.208
+        },
+        {
+          "w": "to",
+          "s": 1.208,
+          "e": 1.353
+        },
+        {
+          "w": "stop",
+          "s": 1.353,
+          "e": 1.642
+        },
+        {
+          "w": "on",
+          "s": 1.642,
+          "e": 1.787
+        },
+        {
+          "w": "a",
+          "s": 1.787,
+          "e": 1.932
+        },
+        {
+          "w": "runway",
+          "s": 1.932,
+          "e": 2.366
+        },
+        {
+          "w": "that",
+          "s": 2.366,
+          "e": 2.655
+        },
+        {
+          "w": "had",
+          "s": 2.655,
+          "e": 2.873
+        },
+        {
+          "w": "been",
+          "s": 2.873,
+          "e": 3.162
+        },
+        {
+          "w": "flooded",
+          "s": 3.162,
+          "e": 3.669
+        },
+        {
+          "w": "on",
+          "s": 3.669,
+          "e": 3.813
+        },
+        {
+          "w": "purpose.",
+          "s": 3.813,
+          "e": 4.392
+        }
+      ]
+    },
+    {
+      "text": "NASA's Langley experts wanted to know how long a jet takes to stop on a wet runway.",
+      "start": 4.612,
+      "end": 9.97,
+      "words": [
+        {
+          "w": "NASA's",
+          "s": 4.612,
+          "e": 5.078
+        },
+        {
+          "w": "Langley",
+          "s": 5.078,
+          "e": 5.622
+        },
+        {
+          "w": "experts",
+          "s": 5.622,
+          "e": 6.165
+        },
+        {
+          "w": "wanted",
+          "s": 6.165,
+          "e": 6.631
+        },
+        {
+          "w": "to",
+          "s": 6.631,
+          "e": 6.787
+        },
+        {
+          "w": "know",
+          "s": 6.787,
+          "e": 7.097
+        },
+        {
+          "w": "how",
+          "s": 7.097,
+          "e": 7.33
+        },
+        {
+          "w": "long",
+          "s": 7.33,
+          "e": 7.641
+        },
+        {
+          "w": "a",
+          "s": 7.641,
+          "e": 7.796
+        },
+        {
+          "w": "jet",
+          "s": 7.796,
+          "e": 8.029
+        },
+        {
+          "w": "takes",
+          "s": 8.029,
+          "e": 8.417
+        },
+        {
+          "w": "to",
+          "s": 8.417,
+          "e": 8.573
+        },
+        {
+          "w": "stop",
+          "s": 8.573,
+          "e": 8.883
+        },
+        {
+          "w": "on",
+          "s": 8.883,
+          "e": 9.039
+        },
+        {
+          "w": "a",
+          "s": 9.039,
+          "e": 9.194
+        },
+        {
+          "w": "wet",
+          "s": 9.194,
+          "e": 9.427
+        },
+        {
+          "w": "runway.",
+          "s": 9.427,
+          "e": 9.97
+        }
+      ]
+    },
+    {
+      "text": "A layer of water can get between a tire and the pavement, so the brakes grip less and the stop gets longer.",
+      "start": 10.19,
+      "end": 17.021,
+      "words": [
+        {
+          "w": "A",
+          "s": 10.19,
+          "e": 10.346
+        },
+        {
+          "w": "layer",
+          "s": 10.346,
+          "e": 10.734
+        },
+        {
+          "w": "of",
+          "s": 10.734,
+          "e": 10.889
+        },
+        {
+          "w": "water",
+          "s": 10.889,
+          "e": 11.277
+        },
+        {
+          "w": "can",
+          "s": 11.277,
+          "e": 11.51
+        },
+        {
+          "w": "get",
+          "s": 11.51,
+          "e": 11.743
+        },
+        {
+          "w": "between",
+          "s": 11.743,
+          "e": 12.286
+        },
+        {
+          "w": "a",
+          "s": 12.286,
+          "e": 12.441
+        },
+        {
+          "w": "tire",
+          "s": 12.441,
+          "e": 12.752
+        },
+        {
+          "w": "and",
+          "s": 12.752,
+          "e": 12.985
+        },
+        {
+          "w": "the",
+          "s": 12.985,
+          "e": 13.217
+        },
+        {
+          "w": "pavement,",
+          "s": 13.217,
+          "e": 13.916
+        },
+        {
+          "w": "so",
+          "s": 13.916,
+          "e": 14.071
+        },
+        {
+          "w": "the",
+          "s": 14.071,
+          "e": 14.304
+        },
+        {
+          "w": "brakes",
+          "s": 14.304,
+          "e": 14.77
+        },
+        {
+          "w": "grip",
+          "s": 14.77,
+          "e": 15.08
+        },
+        {
+          "w": "less",
+          "s": 15.08,
+          "e": 15.391
+        },
+        {
+          "w": "and",
+          "s": 15.391,
+          "e": 15.624
+        },
+        {
+          "w": "the",
+          "s": 15.624,
+          "e": 15.856
+        },
+        {
+          "w": "stop",
+          "s": 15.856,
+          "e": 16.167
+        },
+        {
+          "w": "gets",
+          "s": 16.167,
+          "e": 16.477
+        },
+        {
+          "w": "longer.",
+          "s": 16.477,
+          "e": 17.021
+        }
+      ]
+    },
+    {
+      "text": "With the Air Force and the FAA, they flooded runways at several airports, time after time.",
+      "start": 17.241,
+      "end": 23.454,
+      "words": [
+        {
+          "w": "With",
+          "s": 17.241,
+          "e": 17.572
+        },
+        {
+          "w": "the",
+          "s": 17.572,
+          "e": 17.821
+        },
+        {
+          "w": "Air",
+          "s": 17.821,
+          "e": 18.069
+        },
+        {
+          "w": "Force",
+          "s": 18.069,
+          "e": 18.483
+        },
+        {
+          "w": "and",
+          "s": 18.483,
+          "e": 18.732
+        },
+        {
+          "w": "the",
+          "s": 18.732,
+          "e": 18.98
+        },
+        {
+          "w": "FAA,",
+          "s": 18.98,
+          "e": 19.312
+        },
+        {
+          "w": "they",
+          "s": 19.312,
+          "e": 19.643
+        },
+        {
+          "w": "flooded",
+          "s": 19.643,
+          "e": 20.223
+        },
+        {
+          "w": "runways",
+          "s": 20.223,
+          "e": 20.803
+        },
+        {
+          "w": "at",
+          "s": 20.803,
+          "e": 20.968
+        },
+        {
+          "w": "several",
+          "s": 20.968,
+          "e": 21.548
+        },
+        {
+          "w": "airports,",
+          "s": 21.548,
+          "e": 22.294
+        },
+        {
+          "w": "time",
+          "s": 22.294,
+          "e": 22.625
+        },
+        {
+          "w": "after",
+          "s": 22.625,
+          "e": 23.039
+        },
+        {
+          "w": "time.",
+          "s": 23.039,
+          "e": 23.454
+        }
+      ]
+    },
+    {
+      "text": "Then ground vehicles and the test aircraft tried stopping on the wet pavement.",
+      "start": 23.674,
+      "end": 28.372,
+      "words": [
+        {
+          "w": "Then",
+          "s": 23.674,
+          "e": 23.958
+        },
+        {
+          "w": "ground",
+          "s": 23.958,
+          "e": 24.385
+        },
+        {
+          "w": "vehicles",
+          "s": 24.385,
+          "e": 24.955
+        },
+        {
+          "w": "and",
+          "s": 24.955,
+          "e": 25.168
+        },
+        {
+          "w": "the",
+          "s": 25.168,
+          "e": 25.382
+        },
+        {
+          "w": "test",
+          "s": 25.382,
+          "e": 25.667
+        },
+        {
+          "w": "aircraft",
+          "s": 25.667,
+          "e": 26.236
+        },
+        {
+          "w": "tried",
+          "s": 26.236,
+          "e": 26.592
+        },
+        {
+          "w": "stopping",
+          "s": 26.592,
+          "e": 27.162
+        },
+        {
+          "w": "on",
+          "s": 27.162,
+          "e": 27.304
+        },
+        {
+          "w": "the",
+          "s": 27.304,
+          "e": 27.517
+        },
+        {
+          "w": "wet",
+          "s": 27.517,
+          "e": 27.731
+        },
+        {
+          "w": "pavement.",
+          "s": 27.731,
+          "e": 28.372
+        }
+      ]
+    },
+    {
+      "text": "The tests gave engineers new knowledge of runway friction, aimed at safer stops for aircraft in bad weather.",
+      "start": 28.592,
+      "end": 35.4,
+      "words": [
+        {
+          "w": "The",
+          "s": 28.592,
+          "e": 28.816
+        },
+        {
+          "w": "tests",
+          "s": 28.816,
+          "e": 29.19
+        },
+        {
+          "w": "gave",
+          "s": 29.19,
+          "e": 29.489
+        },
+        {
+          "w": "engineers",
+          "s": 29.489,
+          "e": 30.163
+        },
+        {
+          "w": "new",
+          "s": 30.163,
+          "e": 30.387
+        },
+        {
+          "w": "knowledge",
+          "s": 30.387,
+          "e": 31.061
+        },
+        {
+          "w": "of",
+          "s": 31.061,
+          "e": 31.21
+        },
+        {
+          "w": "runway",
+          "s": 31.21,
+          "e": 31.659
+        },
+        {
+          "w": "friction,",
+          "s": 31.659,
+          "e": 32.333
+        },
+        {
+          "w": "aimed",
+          "s": 32.333,
+          "e": 32.707
+        },
+        {
+          "w": "at",
+          "s": 32.707,
+          "e": 32.856
+        },
+        {
+          "w": "safer",
+          "s": 32.856,
+          "e": 33.23
+        },
+        {
+          "w": "stops",
+          "s": 33.23,
+          "e": 33.604
+        },
+        {
+          "w": "for",
+          "s": 33.604,
+          "e": 33.829
+        },
+        {
+          "w": "aircraft",
+          "s": 33.829,
+          "e": 34.427
+        },
+        {
+          "w": "in",
+          "s": 34.427,
+          "e": 34.577
+        },
+        {
+          "w": "bad",
+          "s": 34.577,
+          "e": 34.801
+        },
+        {
+          "w": "weather.",
+          "s": 34.801,
+          "e": 35.4
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 35.6
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.0
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.0
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261122-31/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261122-31-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261122-31/ccf-20261122-31.mp4"
 }
