@@ -1,28 +1,21 @@
 {
-  "at": "2026-12-06T03:21:42Z",
-  "healthy": false,
+  "at": "2026-12-06T06:20:00Z",
+  "healthy": true,
   "numbers": {
     "dropped": 287,
     "uploaded": 356,
     "passed": 157,
     "needs_qa": 0,
+    "needs_build": 0,
     "build_failed": 0,
     "scheduled_next_48h": 11,
-    "scheduled_by_mt_day_future": {
-      "2026-12-06": 10,
-      "2026-12-07": 1
-    }
+    "scheduled_by_mt_day_future": {"2026-12-06": 10, "2026-12-07": 1}
   },
   "found": [
-    "Release 'renders' hit GitHub's 1000-asset cap: 7 builds failed at gh release upload (HTTP 422 file_count limited)",
-    "11 build_failed were stale ElevenLabs quota errors from Nov 23",
-    "build-ids left filled, which blocked ccf-20261124-09 rev 3 from building",
-    "MLRS Romania ccf-20261129-04 failed black_frames a third time"
+    "No Shorts in needs_qa or build_failed; 157 passed waiting",
+    "YouTube uploadLimitExceeded active until 2026-12-07T02:44Z; upload run in progress at 04:15Z",
+    "Harvest 18:42Z Dec 5 and stats 04:15Z Dec 6 landed; builds succeeding"
   ],
-  "fixed": [
-    "build.py publish_render now rolls over to renders-2, renders-3 when a release is full (verified: 7 rebuilds landed on renders-2)",
-    "Rebuilt the 11 quota failures and ccf-20261124-09",
-    "Dropped ccf-20261129-04"
-  ],
-  "note": "Dec 7 MT has 1 scheduled because YouTube's daily uploadLimitExceeded cap is active until 02:45Z Dec 7; the next upload after that fills Dec 7 from 157 passed Shorts. No editor pass needed. Deleting old assets from the full 'renders' release was not done (needs owner approval); the rollover makes it unnecessary."
+  "fixed": [],
+  "note": "Dec 7 MT shows 1 scheduled only because of YouTube's daily upload cap; uploads after 02:44Z Dec 7 (7:44 PM MT Dec 6) fill it from 157 passed. No editor pass needed."
 }
