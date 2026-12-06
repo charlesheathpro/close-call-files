@@ -1,0 +1,7 @@
+{
+  "short_id": "ccf-20261206-12",
+  "revision": 1,
+  "status": "error",
+  "built_at": "2026-12-06T13:00:52Z",
+  "error": "command failed (234): ffmpeg -hide_banner -loglevel error -y -ss 78.5 -to 80.893 -i /home/runner/work/_temp/ccf/src/dvids-video-345181.mp4 -t 2.343 -filter_complex [0:v]scale='trunc(iw*sar/2)*2':ih,setsar=1,setpts=(PTS-STARTPTS)/1.0,fps=30,scale=w=1080:h=1920:force_original_aspect_ratio=increase,crop=1080:1920:x='(iw-1080)*0.5':y='(ih-1920)/2',setsar=1,format=yuv420p[v];[0:a]asetpts=PTS-STARTPTS,aresample=48000,aformat\n[aost#0:1/pcm_s16le @ 0x600dc873d880] [enc:pcm_s16le @ 0x600dc88d82c0] Could not open encoder before EOF\n[aost#0:1/pcm_s16le @ 0x600dc873d880] Task finished with error code: -22 (Invalid argument)\n[aost#0:1/pcm_s16le @ 0x600dc873d880] Terminating thread with return code -22 (Invalid argument)\n[out#0/mp4 @ 0x600dc865ac40] Nothing was written into output file, because at least one of its streams received no packets.\n"
+}
