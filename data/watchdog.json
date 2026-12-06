@@ -1,23 +1,19 @@
 {
-  "at": "2026-12-06T10:33:45Z",
-  "healthy": true,
+  "at": "2026-12-06T14:48:21Z",
+  "healthy": false,
   "numbers": {
-    "dropped": 288,
+    "dropped": 289,
     "uploaded": 356,
-    "passed": 164,
-    "scheduled_by_mt_day_future": {
-      "2026-12-06": 10,
-      "2026-12-07": 1
-    }
+    "passed": 171,
+    "scheduled_next_48h": 9,
+    "scheduled_dec6_mt": 10,
+    "scheduled_dec7_mt": 1
   },
   "found": [
-    "7 needs_qa and 1 build_failed (ccf-20261206-03 true_peak -0.5 dB twice, single Short, not systemic)",
-    "YouTube uploadLimitExceeded active until 2026-12-07T02:44Z; Dec 7 MT has few scheduled only because of the daily cap; 160+ passed waiting fill it once the cap resets",
-    "Harvest 08:42Z, stats 04:15Z, builds succeeding; last upload run 04:15Z (cap active, nothing to upload until 02:44Z Dec 7)"
+    "Scheduled for the next 48h is below 20 because YouTube's daily uploadLimitExceeded is active until 2026-12-07T02:44Z; supply is not the constraint (170+ passed waiting), so no editor pass was needed",
+    "ccf-20261206-12 build failed: source audio (49.4s) is shorter than its video (83.8s), so shots after 49s had no audio packets"
   ],
   "fixed": [
-    "Lowered final alimiter limit 0.84 to 0.75 in build.py; ccf-20261206-03 rebuilt at true peak -1.8 dB and passed",
-    "Reshot ccf-20261206-05 opener and empty-water shots (rev 2), rebuilt and passed"
-  ],
-  "note": "No editor pass needed: the gap is YouTube's upload cap, not supply."
+    "pipeline/build.py cut_segments now fills silence of a set length where the source audio ends early; ccf-20261206-12 rebuilt OK and passed"
+  ]
 }
