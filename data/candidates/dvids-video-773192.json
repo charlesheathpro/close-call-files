@@ -1,0 +1,71 @@
+{
+  "asset_id": "video:773192",
+  "source": "dvids",
+  "lane": "aviation_naval",
+  "matched_query": "rss",
+  "title": "Stubby Rocket Test Fire",
+  "description": "Stubby Rocket Test Fire",
+  "keywords": "",
+  "date": "2020-07-07T00:00:00",
+  "date_published": "2020-07-07T00:00:00",
+  "branch": "",
+  "unit_name": "",
+  "credit": "Courtesy",
+  "category": "",
+  "virin": "202707-F-NQ323-1001",
+  "location": {
+    "city": "",
+    "state": "US Video Analytics Downloads: 11 High-Res. Downloads: 11 PUB",
+    "country": "",
+    "state_abbreviation": null,
+    "country_abbreviation": null
+  },
+  "page_url": "https://www.dvidshub.net/video/773192/stubby-rocket-test-fire",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "aspect_ratio": "",
+  "id": "dvids-video-773192",
+  "status": "passed_over",
+  "harvested_at": "2026-12-06T20:55:57Z",
+  "duration": 85.5,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2011/DOD_108068113/DOD_108068113-1024x576-1769k.mp4",
+    "width": 1024,
+    "height": 576
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    70.4
+  ],
+  "drama_score": 66,
+  "audio": {
+    "silence_starts": [
+      84.3
+    ],
+    "silence_ends": [
+      85.5
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-773192.jpg",
+  "sheet_times": [
+    2.66,
+    7.97,
+    13.28,
+    18.59,
+    23.91,
+    29.22,
+    34.53,
+    39.85,
+    45.16,
+    50.47,
+    55.78,
+    61.1,
+    66.41,
+    71.72,
+    77.03,
+    82.35
+  ],
+  "pass_reason": "single fixed angle for the whole test"
+}
