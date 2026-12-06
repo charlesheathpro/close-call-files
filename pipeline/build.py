@@ -909,14 +909,24 @@ def publish_render(path, name):
     repo = os.environ.get("GITHUB_REPOSITORY")
     if not repo:
         return None
-    if subprocess.run(["gh", "release", "view", RELEASE_TAG], capture_output=True).returncode != 0:
-        run(["gh", "release", "create", RELEASE_TAG, "--title", "Rendered Shorts",
-             "--notes", "Rendered Shorts waiting for QA and upload. Built automatically."])
     named = path.with_name(name)
     if named != path:
         named.write_bytes(path.read_bytes())
-    run(["gh", "release", "upload", RELEASE_TAG, named, "--clobber"])
-    return f"https://github.com/{repo}/releases/download/{RELEASE_TAG}/{name}"
+    # GitHub caps a release at 1000 assets. When one fills up, roll over to renders-2, renders-3, ...
+    # (asset_url in build.json records the exact release, so upload.py follows it.)
+    for n in range(1, 50):
+        tag = RELEASE_TAG if n == 1 else f"{RELEASE_TAG}-{n}"
+        if subprocess.run(["gh", "release", "view", tag], capture_output=True).returncode != 0:
+            run(["gh", "release", "create", tag, "--title", "Rendered Shorts" + ("" if n == 1 else f" {n}"),
+                 "--notes", "Rendered Shorts waiting for QA and upload. Built automatically."])
+        r = subprocess.run(["gh", "release", "upload", tag, str(named), "--clobber"],
+                           capture_output=True, text=True)
+        if r.returncode == 0:
+            return f"https://github.com/{repo}/releases/download/{tag}/{name}"
+        if "file_count limited" not in (r.stdout + r.stderr):
+            raise RuntimeError(f"gh release upload {tag} failed: {(r.stderr or r.stdout)[-800:]}")
+        print(f"release {tag} is full; trying the next one")
+    raise RuntimeError("all render releases are full")
 
 
 def main():
