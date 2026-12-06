@@ -1,7 +1,437 @@
 {
   "short_id": "ccf-20261123-14",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-06T02:54:36Z",
-  "error": "command failed (1): gh release upload renders /home/runner/work/_temp/ccf/ccf-20261123-14/ccf-20261123-14-r1.mp4 --clobber\nHTTP 422: Validation Failed (https://uploads.github.com/repos/charlesheathpro/close-call-files/releases/425002320/assets?label=&name=ccf-20261123-14-r1.mp4)\nfile_count limited to 1000 assets per release\n"
+  "status": "ok",
+  "built_at": "2026-12-06T03:08:33Z",
+  "duration": 24.907,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "Sixty five miles off Cape Cod, the fishing boat Rose Marie was burning.",
+      "start": 0.05,
+      "end": 4.889,
+      "words": [
+        {
+          "w": "Sixty",
+          "s": 0.05,
+          "e": 0.46
+        },
+        {
+          "w": "five",
+          "s": 0.46,
+          "e": 0.788
+        },
+        {
+          "w": "miles",
+          "s": 0.788,
+          "e": 1.198
+        },
+        {
+          "w": "off",
+          "s": 1.198,
+          "e": 1.444
+        },
+        {
+          "w": "Cape",
+          "s": 1.444,
+          "e": 1.772
+        },
+        {
+          "w": "Cod,",
+          "s": 1.772,
+          "e": 2.1
+        },
+        {
+          "w": "the",
+          "s": 2.1,
+          "e": 2.346
+        },
+        {
+          "w": "fishing",
+          "s": 2.346,
+          "e": 2.92
+        },
+        {
+          "w": "boat",
+          "s": 2.92,
+          "e": 3.248
+        },
+        {
+          "w": "Rose",
+          "s": 3.248,
+          "e": 3.576
+        },
+        {
+          "w": "Marie",
+          "s": 3.576,
+          "e": 3.986
+        },
+        {
+          "w": "was",
+          "s": 3.986,
+          "e": 4.233
+        },
+        {
+          "w": "burning.",
+          "s": 4.233,
+          "e": 4.889
+        }
+      ]
+    },
+    {
+      "text": "Four fishermen were aboard when the fire took hold.",
+      "start": 5.109,
+      "end": 8.084,
+      "words": [
+        {
+          "w": "Four",
+          "s": 5.109,
+          "e": 5.385
+        },
+        {
+          "w": "fishermen",
+          "s": 5.385,
+          "e": 6.008
+        },
+        {
+          "w": "were",
+          "s": 6.008,
+          "e": 6.285
+        },
+        {
+          "w": "aboard",
+          "s": 6.285,
+          "e": 6.7
+        },
+        {
+          "w": "when",
+          "s": 6.7,
+          "e": 6.977
+        },
+        {
+          "w": "the",
+          "s": 6.977,
+          "e": 7.184
+        },
+        {
+          "w": "fire",
+          "s": 7.184,
+          "e": 7.461
+        },
+        {
+          "w": "took",
+          "s": 7.461,
+          "e": 7.738
+        },
+        {
+          "w": "hold.",
+          "s": 7.738,
+          "e": 8.084
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard plane from Air Station Cape Cod and the cutter Legare were diverted to the scene.",
+      "start": 8.304,
+      "end": 14.301,
+      "words": [
+        {
+          "w": "A",
+          "s": 8.304,
+          "e": 8.455
+        },
+        {
+          "w": "Coast",
+          "s": 8.455,
+          "e": 8.835
+        },
+        {
+          "w": "Guard",
+          "s": 8.835,
+          "e": 9.215
+        },
+        {
+          "w": "plane",
+          "s": 9.215,
+          "e": 9.594
+        },
+        {
+          "w": "from",
+          "s": 9.594,
+          "e": 9.898
+        },
+        {
+          "w": "Air",
+          "s": 9.898,
+          "e": 10.126
+        },
+        {
+          "w": "Station",
+          "s": 10.126,
+          "e": 10.657
+        },
+        {
+          "w": "Cape",
+          "s": 10.657,
+          "e": 10.961
+        },
+        {
+          "w": "Cod",
+          "s": 10.961,
+          "e": 11.188
+        },
+        {
+          "w": "and",
+          "s": 11.188,
+          "e": 11.416
+        },
+        {
+          "w": "the",
+          "s": 11.416,
+          "e": 11.644
+        },
+        {
+          "w": "cutter",
+          "s": 11.644,
+          "e": 12.099
+        },
+        {
+          "w": "Legare",
+          "s": 12.099,
+          "e": 12.555
+        },
+        {
+          "w": "were",
+          "s": 12.555,
+          "e": 12.859
+        },
+        {
+          "w": "diverted",
+          "s": 12.859,
+          "e": 13.466
+        },
+        {
+          "w": "to",
+          "s": 13.466,
+          "e": 13.618
+        },
+        {
+          "w": "the",
+          "s": 13.618,
+          "e": 13.846
+        },
+        {
+          "w": "scene.",
+          "s": 13.846,
+          "e": 14.301
+        }
+      ]
+    },
+    {
+      "text": "Out there, the law of the sea says any vessel nearby must answer a call for help.",
+      "start": 14.521,
+      "end": 19.528,
+      "words": [
+        {
+          "w": "Out",
+          "s": 14.521,
+          "e": 14.749
+        },
+        {
+          "w": "there,",
+          "s": 14.749,
+          "e": 15.204
+        },
+        {
+          "w": "the",
+          "s": 15.204,
+          "e": 15.431
+        },
+        {
+          "w": "law",
+          "s": 15.431,
+          "e": 15.659
+        },
+        {
+          "w": "of",
+          "s": 15.659,
+          "e": 15.811
+        },
+        {
+          "w": "the",
+          "s": 15.811,
+          "e": 16.038
+        },
+        {
+          "w": "sea",
+          "s": 16.038,
+          "e": 16.266
+        },
+        {
+          "w": "says",
+          "s": 16.266,
+          "e": 16.569
+        },
+        {
+          "w": "any",
+          "s": 16.569,
+          "e": 16.797
+        },
+        {
+          "w": "vessel",
+          "s": 16.797,
+          "e": 17.252
+        },
+        {
+          "w": "nearby",
+          "s": 17.252,
+          "e": 17.707
+        },
+        {
+          "w": "must",
+          "s": 17.707,
+          "e": 18.011
+        },
+        {
+          "w": "answer",
+          "s": 18.011,
+          "e": 18.466
+        },
+        {
+          "w": "a",
+          "s": 18.466,
+          "e": 18.617
+        },
+        {
+          "w": "call",
+          "s": 18.617,
+          "e": 18.921
+        },
+        {
+          "w": "for",
+          "s": 18.921,
+          "e": 19.148
+        },
+        {
+          "w": "help.",
+          "s": 19.148,
+          "e": 19.528
+        }
+      ]
+    },
+    {
+      "text": "Three good Samaritan fishing crews answered, and they rescued all four fishermen.",
+      "start": 19.748,
+      "end": 24.707,
+      "words": [
+        {
+          "w": "Three",
+          "s": 19.748,
+          "e": 20.102
+        },
+        {
+          "w": "good",
+          "s": 20.102,
+          "e": 20.385
+        },
+        {
+          "w": "Samaritan",
+          "s": 20.385,
+          "e": 21.023
+        },
+        {
+          "w": "fishing",
+          "s": 21.023,
+          "e": 21.519
+        },
+        {
+          "w": "crews",
+          "s": 21.519,
+          "e": 21.873
+        },
+        {
+          "w": "answered,",
+          "s": 21.873,
+          "e": 22.511
+        },
+        {
+          "w": "and",
+          "s": 22.511,
+          "e": 22.724
+        },
+        {
+          "w": "they",
+          "s": 22.724,
+          "e": 23.007
+        },
+        {
+          "w": "rescued",
+          "s": 23.007,
+          "e": 23.503
+        },
+        {
+          "w": "all",
+          "s": 23.503,
+          "e": 23.716
+        },
+        {
+          "w": "four",
+          "s": 23.716,
+          "e": 23.999
+        },
+        {
+          "w": "fishermen.",
+          "s": 23.999,
+          "e": 24.708
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 24.93
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.026
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.23
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.5
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261123-14/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders-2/ccf-20261123-14-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261123-14/ccf-20261123-14.mp4"
 }

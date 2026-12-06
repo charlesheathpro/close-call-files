@@ -1,7 +1,598 @@
 {
   "short_id": "ccf-20261123-16",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-06T02:57:57Z",
-  "error": "command failed (1): gh release upload renders /home/runner/work/_temp/ccf/ccf-20261123-16/ccf-20261123-16-r1.mp4 --clobber\nHTTP 422: Validation Failed (https://uploads.github.com/repos/charlesheathpro/close-call-files/releases/425002320/assets?label=&name=ccf-20261123-16-r1.mp4)\nfile_count limited to 1000 assets per release\n"
+  "status": "ok",
+  "built_at": "2026-12-06T03:13:03Z",
+  "duration": 34.851,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "Their forty foot boat was on fire, so all three people aboard went over the side in survival suits.",
+      "start": 0.05,
+      "end": 6.479,
+      "words": [
+        {
+          "w": "Their",
+          "s": 0.05,
+          "e": 0.447
+        },
+        {
+          "w": "forty",
+          "s": 0.447,
+          "e": 0.844
+        },
+        {
+          "w": "foot",
+          "s": 0.844,
+          "e": 1.161
+        },
+        {
+          "w": "boat",
+          "s": 1.161,
+          "e": 1.479
+        },
+        {
+          "w": "was",
+          "s": 1.479,
+          "e": 1.717
+        },
+        {
+          "w": "on",
+          "s": 1.717,
+          "e": 1.876
+        },
+        {
+          "w": "fire,",
+          "s": 1.876,
+          "e": 2.272
+        },
+        {
+          "w": "so",
+          "s": 2.272,
+          "e": 2.431
+        },
+        {
+          "w": "all",
+          "s": 2.431,
+          "e": 2.669
+        },
+        {
+          "w": "three",
+          "s": 2.669,
+          "e": 3.066
+        },
+        {
+          "w": "people",
+          "s": 3.066,
+          "e": 3.542
+        },
+        {
+          "w": "aboard",
+          "s": 3.542,
+          "e": 4.019
+        },
+        {
+          "w": "went",
+          "s": 4.019,
+          "e": 4.336
+        },
+        {
+          "w": "over",
+          "s": 4.336,
+          "e": 4.654
+        },
+        {
+          "w": "the",
+          "s": 4.654,
+          "e": 4.892
+        },
+        {
+          "w": "side",
+          "s": 4.892,
+          "e": 5.209
+        },
+        {
+          "w": "in",
+          "s": 5.209,
+          "e": 5.368
+        },
+        {
+          "w": "survival",
+          "s": 5.368,
+          "e": 6.003
+        },
+        {
+          "w": "suits.",
+          "s": 6.003,
+          "e": 6.479
+        }
+      ]
+    },
+    {
+      "text": "It happened near Protection Island, Washington.",
+      "start": 6.699,
+      "end": 9.558,
+      "words": [
+        {
+          "w": "It",
+          "s": 6.699,
+          "e": 6.835
+        },
+        {
+          "w": "happened",
+          "s": 6.835,
+          "e": 7.38
+        },
+        {
+          "w": "near",
+          "s": 7.38,
+          "e": 7.652
+        },
+        {
+          "w": "Protection",
+          "s": 7.652,
+          "e": 8.333
+        },
+        {
+          "w": "Island,",
+          "s": 8.333,
+          "e": 8.809
+        },
+        {
+          "w": "Washington.",
+          "s": 8.809,
+          "e": 9.558
+        }
+      ]
+    },
+    {
+      "text": "A survival suit is a full body foam suit that keeps a person floating and holds off the cold water.",
+      "start": 9.778,
+      "end": 16.415,
+      "words": [
+        {
+          "w": "A",
+          "s": 9.778,
+          "e": 9.938
+        },
+        {
+          "w": "survival",
+          "s": 9.938,
+          "e": 10.578
+        },
+        {
+          "w": "suit",
+          "s": 10.578,
+          "e": 10.897
+        },
+        {
+          "w": "is",
+          "s": 10.897,
+          "e": 11.057
+        },
+        {
+          "w": "a",
+          "s": 11.057,
+          "e": 11.217
+        },
+        {
+          "w": "full",
+          "s": 11.217,
+          "e": 11.537
+        },
+        {
+          "w": "body",
+          "s": 11.537,
+          "e": 11.857
+        },
+        {
+          "w": "foam",
+          "s": 11.857,
+          "e": 12.177
+        },
+        {
+          "w": "suit",
+          "s": 12.177,
+          "e": 12.497
+        },
+        {
+          "w": "that",
+          "s": 12.497,
+          "e": 12.817
+        },
+        {
+          "w": "keeps",
+          "s": 12.817,
+          "e": 13.216
+        },
+        {
+          "w": "a",
+          "s": 13.216,
+          "e": 13.376
+        },
+        {
+          "w": "person",
+          "s": 13.376,
+          "e": 13.856
+        },
+        {
+          "w": "floating",
+          "s": 13.856,
+          "e": 14.496
+        },
+        {
+          "w": "and",
+          "s": 14.496,
+          "e": 14.736
+        },
+        {
+          "w": "holds",
+          "s": 14.736,
+          "e": 15.135
+        },
+        {
+          "w": "off",
+          "s": 15.135,
+          "e": 15.375
+        },
+        {
+          "w": "the",
+          "s": 15.375,
+          "e": 15.615
+        },
+        {
+          "w": "cold",
+          "s": 15.615,
+          "e": 15.935
+        },
+        {
+          "w": "water.",
+          "s": 15.935,
+          "e": 16.415
+        }
+      ]
+    },
+    {
+      "text": "A good Samaritan boat was close by.",
+      "start": 16.635,
+      "end": 18.871,
+      "words": [
+        {
+          "w": "A",
+          "s": 16.635,
+          "e": 16.784
+        },
+        {
+          "w": "good",
+          "s": 16.784,
+          "e": 17.082
+        },
+        {
+          "w": "Samaritan",
+          "s": 17.082,
+          "e": 17.753
+        },
+        {
+          "w": "boat",
+          "s": 17.753,
+          "e": 18.051
+        },
+        {
+          "w": "was",
+          "s": 18.051,
+          "e": 18.275
+        },
+        {
+          "w": "close",
+          "s": 18.275,
+          "e": 18.648
+        },
+        {
+          "w": "by.",
+          "s": 18.648,
+          "e": 18.871
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard response boat from Station Port Angeles raced out to meet it.",
+      "start": 19.091,
+      "end": 23.695,
+      "words": [
+        {
+          "w": "A",
+          "s": 19.091,
+          "e": 19.238
+        },
+        {
+          "w": "Coast",
+          "s": 19.238,
+          "e": 19.603
+        },
+        {
+          "w": "Guard",
+          "s": 19.603,
+          "e": 19.968
+        },
+        {
+          "w": "response",
+          "s": 19.968,
+          "e": 20.553
+        },
+        {
+          "w": "boat",
+          "s": 20.553,
+          "e": 20.845
+        },
+        {
+          "w": "from",
+          "s": 20.845,
+          "e": 21.137
+        },
+        {
+          "w": "Station",
+          "s": 21.137,
+          "e": 21.649
+        },
+        {
+          "w": "Port",
+          "s": 21.649,
+          "e": 21.941
+        },
+        {
+          "w": "Angeles",
+          "s": 21.941,
+          "e": 22.453
+        },
+        {
+          "w": "raced",
+          "s": 22.453,
+          "e": 22.818
+        },
+        {
+          "w": "out",
+          "s": 22.818,
+          "e": 23.037
+        },
+        {
+          "w": "to",
+          "s": 23.037,
+          "e": 23.183
+        },
+        {
+          "w": "meet",
+          "s": 23.183,
+          "e": 23.476
+        },
+        {
+          "w": "it.",
+          "s": 23.476,
+          "e": 23.695
+        }
+      ]
+    },
+    {
+      "text": "The two crews came alongside each other on open water.",
+      "start": 23.915,
+      "end": 27.422,
+      "words": [
+        {
+          "w": "The",
+          "s": 23.915,
+          "e": 24.149
+        },
+        {
+          "w": "two",
+          "s": 24.149,
+          "e": 24.382
+        },
+        {
+          "w": "crews",
+          "s": 24.382,
+          "e": 24.772
+        },
+        {
+          "w": "came",
+          "s": 24.772,
+          "e": 25.084
+        },
+        {
+          "w": "alongside",
+          "s": 25.084,
+          "e": 25.785
+        },
+        {
+          "w": "each",
+          "s": 25.785,
+          "e": 26.097
+        },
+        {
+          "w": "other",
+          "s": 26.097,
+          "e": 26.487
+        },
+        {
+          "w": "on",
+          "s": 26.487,
+          "e": 26.643
+        },
+        {
+          "w": "open",
+          "s": 26.643,
+          "e": 26.955
+        },
+        {
+          "w": "water.",
+          "s": 26.955,
+          "e": 27.422
+        }
+      ]
+    },
+    {
+      "text": "Behind them, the boat they had escaped kept burning.",
+      "start": 27.642,
+      "end": 30.535,
+      "words": [
+        {
+          "w": "Behind",
+          "s": 27.642,
+          "e": 28.037
+        },
+        {
+          "w": "them,",
+          "s": 28.037,
+          "e": 28.365
+        },
+        {
+          "w": "the",
+          "s": 28.365,
+          "e": 28.563
+        },
+        {
+          "w": "boat",
+          "s": 28.563,
+          "e": 28.826
+        },
+        {
+          "w": "they",
+          "s": 28.826,
+          "e": 29.089
+        },
+        {
+          "w": "had",
+          "s": 29.089,
+          "e": 29.286
+        },
+        {
+          "w": "escaped",
+          "s": 29.286,
+          "e": 29.746
+        },
+        {
+          "w": "kept",
+          "s": 29.746,
+          "e": 30.009
+        },
+        {
+          "w": "burning.",
+          "s": 30.009,
+          "e": 30.535
+        }
+      ]
+    },
+    {
+      "text": "The good Samaritan crew had pulled all three people from the water.",
+      "start": 30.755,
+      "end": 34.651,
+      "words": [
+        {
+          "w": "The",
+          "s": 30.755,
+          "e": 30.964
+        },
+        {
+          "w": "good",
+          "s": 30.964,
+          "e": 31.242
+        },
+        {
+          "w": "Samaritan",
+          "s": 31.242,
+          "e": 31.868
+        },
+        {
+          "w": "crew",
+          "s": 31.868,
+          "e": 32.147
+        },
+        {
+          "w": "had",
+          "s": 32.147,
+          "e": 32.355
+        },
+        {
+          "w": "pulled",
+          "s": 32.355,
+          "e": 32.773
+        },
+        {
+          "w": "all",
+          "s": 32.773,
+          "e": 32.981
+        },
+        {
+          "w": "three",
+          "s": 32.981,
+          "e": 33.329
+        },
+        {
+          "w": "people",
+          "s": 33.329,
+          "e": 33.747
+        },
+        {
+          "w": "from",
+          "s": 33.747,
+          "e": 34.025
+        },
+        {
+          "w": "the",
+          "s": 34.025,
+          "e": 34.234
+        },
+        {
+          "w": "water.",
+          "s": 34.234,
+          "e": 34.651
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 34.87
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.016
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261123-16/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders-2/ccf-20261123-16-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261123-16/ccf-20261123-16.mp4"
 }
