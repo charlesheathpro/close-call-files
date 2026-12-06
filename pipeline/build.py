@@ -771,7 +771,7 @@ def mix_audio(spec, cfg, footage, src_audio, voice_wav, timeline, total, work):
     gain = -14.0 - (lufs if lufs is not None else -14.0)
     final = work / "mix.wav"
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", raw, "-af",
-         f"volume={gain:.2f}dB,alimiter=limit=0.84:attack=3:release=60:level=disabled", "-ar", SR, final])
+         f"volume={gain:.2f}dB,alimiter=limit=0.75:attack=3:release=60:level=disabled", "-ar", SR, final])
     with open(work / "mix.json", "w") as f:
         json.dump({"track": track and track["id"], "pre_lufs": lufs, "gain_db": round(gain, 2)}, f)
     return final
