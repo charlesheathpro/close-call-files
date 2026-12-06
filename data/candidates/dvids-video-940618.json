@@ -2,35 +2,43 @@
   "asset_id": "video:940618",
   "source": "dvids",
   "lane": "rescue",
-  "matched_query": "editor web search",
+  "matched_query": "clinging to",
   "title": "Coast Guard, partners, good Samaritan rescue missing 17-year-old kayaker off Honolulu",
   "description": "An HC-130 Hercules airplane crew from Coast Guard Air Station Barbers Point directs good Samaritans to the location of a 17-year-old clinging to a kayak offshore the War Memorial Natatorium in Honolulu, Hawaii, Oct. 17, 2024. An off-duty Honolulu Ocean Safety Department lifeguard rescued the teenager, who got separated from his paddling group and had been missing since about 6:30 p.m. on Oct. 16. (U.S. Coast Guard video, courtesy Air Station Barbers Point)",
-  "keywords": "",
-  "date": "10.17.2024",
-  "branch": "",
-  "unit_name": "",
+  "keywords": "ASBP, Hawaii, SAR, USCG",
+  "date": "2024-10-17T00:00:00-04:00",
+  "date_published": "2024-10-17T20:41:06-04:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Oceania",
   "credit": "Courtesy",
-  "location": {},
+  "category": "B-Roll",
+  "virin": "241017-G-G0214-1002",
+  "location": {
+    "city": "",
+    "state": "Hawaii",
+    "country": "United States",
+    "state_abbreviation": "HI",
+    "country_abbreviation": "US"
+  },
   "page_url": "https://www.dvidshub.net/video/940618/coast-guard-partners-good-samaritan-rescue-missing-17-year-old-kayaker-off-honolulu",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-940618",
-  "status": "used",
-  "harvested_at": "2026-12-05T05:18:15Z",
+  "status": "new",
+  "harvested_at": "2026-12-06T08:51:44Z",
   "duration": 39.7,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2410/DOD_110629970/DOD_110629970.mp4",
-    "width": 1860,
-    "height": 892,
-    "duration": 39.7
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2410/DOD_110629970/DOD_110629970-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 41418465
   },
   "transcript_source": "whisper",
   "transcript": [],
   "scene_cuts": [
-    0.73,
-    0.83,
-    0.93,
     2.93,
     9.17,
     33.83
@@ -62,6 +70,5 @@
     33.08,
     35.53,
     37.98
-  ],
-  "used_by": "ccf-20261204-25"
+  ]
 }

@@ -2,22 +2,127 @@
   "asset_id": "video:776408",
   "source": "dvids",
   "lane": "rescue",
-  "matched_query": "hand-harvest",
+  "matched_query": "clinging to",
   "title": "Coast Guard rescues 2 after boat sinks 40 miles west of Bradenton",
   "description": "A Coast Guard Air Station Clearwater, Florida, MH-60 Jayhawk helicopter crew rescues two men from a sinking boat 40 miles west of Bradenton, Florida, Dec. 12, 2020. A Coast Guard Auxiliary plane located the men clinging to their boat after the men activated their personal locator beacon. (U.S. Coast Guard video by Petty Officer 2nd Class Ashley J. Johnson)",
-  "credit": "U.S. Coast Guard video by Petty Officer 2nd Class Ashley J. Johnson",
+  "keywords": "Auxiliary, EPIRB, CGAUX, PLB, Coast Guard, USCG",
+  "date": "2020-12-12T00:00:00-05:00",
+  "date_published": "2020-12-12T17:28:09-05:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard PADET Tampa Bay",
+  "credit": "Petty Officer 2nd Class Ashley Johnson",
+  "category": "B-Roll",
+  "virin": "201212-G-G0107-8001",
+  "location": {
+    "city": "Bradenton",
+    "state": "Florida",
+    "country": "United States",
+    "state_abbreviation": "FL",
+    "country_abbreviation": "US"
+  },
   "page_url": "https://www.dvidshub.net/video/776408/coast-guard-rescues-2-after-boat-sinks-40-miles-west-bradenton",
   "via": "DVIDS",
-  "license": "public domain",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-776408",
-  "status": "passed_over",
-  "harvested_at": "2026-11-19T21:01:31.253836Z",
-  "duration": 34.346,
+  "status": "new",
+  "harvested_at": "2026-12-06T08:51:42Z",
+  "duration": 34.32,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2012/DOD_108101781/DOD_108101781.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "bitrate": 10058,
+    "size": 43724085
   },
-  "scene_cuts": [],
-  "pass_reason": "hoist-cam with heavy color noise, purple cabin footage"
+  "transcript_source": "whisper",
+  "transcript": [
+    {
+      "s": 0.21,
+      "e": 1.89,
+      "text": "The basket is clear of the water."
+    },
+    {
+      "s": 1.89,
+      "e": 3.05,
+      "text": "We're back in West Azure wire."
+    },
+    {
+      "s": 3.05,
+      "e": 5.73,
+      "text": "The bucket is halfway up."
+    },
+    {
+      "s": 5.73,
+      "e": 8.62,
+      "text": "Sees the van."
+    },
+    {
+      "s": 8.62,
+      "e": 9.62,
+      "text": "Roger."
+    },
+    {
+      "s": 9.62,
+      "e": 11.78,
+      "text": "The basket is below the cabin."
+    },
+    {
+      "s": 11.78,
+      "e": 16.02,
+      "text": "The basket is coming up."
+    },
+    {
+      "s": 16.02,
+      "e": 27.99,
+      "text": "We have both people in the cabin."
+    },
+    {
+      "s": 27.99,
+      "e": 30.58,
+      "text": "We have the casket."
+    },
+    {
+      "s": 30.58,
+      "e": 31.06,
+      "text": "4-6."
+    },
+    {
+      "s": 31.06,
+      "e": 33.34,
+      "text": "We have both survivors in the cabin."
+    }
+  ],
+  "scene_cuts": [
+    21.59
+  ],
+  "drama_score": 88,
+  "audio": {
+    "silence_starts": [
+      33.6
+    ],
+    "silence_ends": [
+      34.3
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-776408.jpg",
+  "sheet_times": [
+    1.06,
+    3.17,
+    5.28,
+    7.4,
+    9.51,
+    11.63,
+    13.74,
+    15.85,
+    17.97,
+    20.08,
+    22.19,
+    24.31,
+    26.42,
+    28.53,
+    30.65,
+    32.76
+  ]
 }
