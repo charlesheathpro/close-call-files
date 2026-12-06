@@ -2,28 +2,112 @@
   "asset_id": "video:946728",
   "source": "dvids",
   "lane": "rescue",
-  "matched_query": "hand-harvest",
+  "matched_query": "MH-60 Jayhawk rescue",
   "title": "Coast Guard rescues 3 mariners 154 miles southeast of Cape Hatteras",
   "description": "An MH-60 Jayhawk helicopter rescue crew from Air Station Elizabeth City rescued three mariners from the sailing vessel TIME-AUT 154 miles southeast of Cape Hatteras, North Carolina on Thursday, December 12, 2024. The mariners aboard the vessel initially stated that they were not in distress, however early Thursday morning the mariners aboard the sailing vessel requested to abandon their vessel, prompting watchstanders to direct the launch of an HC-130 Hercules airplane crew and an MH-60 Jayhawk helicopter crew from Coast Guard Air Station Elizabeth City, and the Coast Guard Cutter Richard Snyder crew. (U.S. Coast Guard Video by Petty Officer 2nd Class Ryan L. Noel)",
-  "credit": "",
+  "keywords": "Air Station, hoisting, ELIZABETH CITY, fifth district",
+  "date": "2024-12-12T00:00:00-05:00",
+  "date_published": "2024-12-12T21:35:40-05:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard East",
+  "credit": "Petty Officer 2nd Class Ryan Noel",
+  "category": "Video Productions",
+  "virin": "241212-G-IY621-3891",
+  "location": {
+    "city": "Portsmouth",
+    "state": "Virginia",
+    "country": "United States",
+    "state_abbreviation": "VA",
+    "country_abbreviation": "US"
+  },
   "page_url": "https://www.dvidshub.net/video/946728/coast-guard-rescues-3-mariners-154-miles-southeast-cape-hatteras",
   "via": "DVIDS",
-  "license": "public domain",
-  "date": "12.12.2024",
-  "location_text": "PORTSMOUTH, VIRGINIA, US",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "aspect_ratio": "4:3",
   "id": "dvids-video-946728",
-  "status": "passed_over",
-  "harvested_at": "2026-11-20T09:03:35Z",
-  "duration": 103.303,
+  "status": "new",
+  "harvested_at": "2026-12-06T18:49:08Z",
+  "duration": 103.3,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2412/DOD_110732090/DOD_110732090-1024x576-2000k.mp4",
-    "width": 1024,
-    "height": 576
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2412/DOD_110732090/DOD_110732090-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 112464396
   },
+  "transcript_source": "captions",
+  "transcript": [
+    {
+      "s": 1.52,
+      "e": 5.14,
+      "text": "Separate with the vessel . So C"
+    },
+    {
+      "s": 5.36,
+      "e": 5.71,
+      "text": "man"
+    },
+    {
+      "s": 25.04,
+      "e": 26.65,
+      "text": "for Survivor , that aircraft"
+    },
+    {
+      "s": 45.1,
+      "e": 48.23,
+      "text": "and low tech swimmer Roger"
+    },
+    {
+      "s": 51.08,
+      "e": 53.19,
+      "text": "her nose coming slightly right , just"
+    },
+    {
+      "s": 53.19,
+      "e": 53.18,
+      "text": "so I can see the boat"
+    },
+    {
+      "s": 57.83,
+      "e": 59.53,
+      "text": "4825"
+    },
+    {
+      "s": 63.74,
+      "e": 65.55,
+      "text": "right to left at home ."
+    },
+    {
+      "s": 68.0,
+      "e": 69.0,
+      "text": "36 . The"
+    },
+    {
+      "s": 71.87,
+      "e": 72.87,
+      "text": "Hello"
+    },
+    {
+      "s": 77.48,
+      "e": 78.48,
+      "text": "just below cabin"
+    },
+    {
+      "s": 87.96,
+      "e": 88.96,
+      "text": "C"
+    },
+    {
+      "s": 96.13,
+      "e": 96.15,
+      "text": "you ?"
+    }
+  ],
   "scene_cuts": [
     95.7
   ],
-  "drama_score": 78,
+  "drama_score": 84,
   "audio": {
     "silence_starts": [
       8.7,
@@ -82,32 +166,21 @@
   },
   "sheet": "data/candidates/dvids-video-946728.jpg",
   "sheet_times": [
-    2.14,
-    6.43,
-    10.71,
-    14.99,
-    19.28,
-    23.56,
-    27.84,
-    32.13,
-    36.41,
-    40.69,
-    44.98,
-    49.26,
-    53.54,
-    57.83,
-    62.11,
-    66.39,
-    70.68,
-    74.96,
-    79.24,
-    83.53,
-    87.81,
-    92.09,
-    96.38,
-    100.66
-  ],
-  "copyright_flags": [],
-  "transcript": [],
-  "pass_reason": "calm hoist cam and fisheye cabin; sailboat never shown"
+    3.21,
+    9.64,
+    16.06,
+    22.49,
+    28.91,
+    35.34,
+    41.76,
+    48.19,
+    54.61,
+    61.04,
+    67.46,
+    73.89,
+    80.31,
+    86.74,
+    93.17,
+    99.59
+  ]
 }

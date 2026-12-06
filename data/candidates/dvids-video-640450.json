@@ -2,22 +2,72 @@
   "asset_id": "video:640450",
   "source": "dvids",
   "lane": "rescue",
-  "matched_query": "hand-harvest",
+  "matched_query": "MH-60 Jayhawk rescue",
   "title": "Coast Guard rescues 4 fishermen 60 miles off Maine coast",
   "description": "Video of Air Station Cape Cod MH-60 Jayhawk helicopter crew rescuing four fishermen 60 miles off the coast of Maine, Wednesday, Nov. 14, 2018. The fishermen abandoned ship after the boat started taking on water. (U.S. Coast Guard video)",
-  "credit": "U.S. Coast Guard video",
+  "keywords": "Air Station Cape Cod, Rockland, Aaron & Melissa II, SAR, search and rescue, Maine, cape cod, fishermen",
+  "date": "2018-11-14T00:00:00-05:00",
+  "date_published": "2018-11-14T21:02:05-05:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Northeast",
+  "credit": "Courtesy",
+  "category": "B-Roll",
+  "virin": "181114-G-G0101-1001",
+  "location": {
+    "city": "Rockland",
+    "state": "Maine",
+    "country": "United States",
+    "state_abbreviation": "ME",
+    "country_abbreviation": "US"
+  },
   "page_url": "https://www.dvidshub.net/video/640450/coast-guard-rescues-4-fishermen-60-miles-off-maine-coast",
   "via": "DVIDS",
-  "license": "public domain",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "aspect_ratio": "4:3",
   "id": "dvids-video-640450",
-  "status": "passed_over",
-  "harvested_at": "2026-11-19T21:10:49.852204Z",
-  "duration": 84.928,
+  "status": "new",
+  "harvested_at": "2026-12-06T18:48:22Z",
+  "duration": 84.93,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106217143/DOD_106217143.mp4",
     "width": 720,
-    "height": 480
+    "height": 480,
+    "bitrate": 10047,
+    "size": 107816712
   },
-  "scene_cuts": [],
-  "pass_reason": "small letterboxed telephoto with HUD, boat a speck"
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    61.56,
+    61.9
+  ],
+  "drama_score": 74,
+  "audio": {
+    "silence_starts": [
+      0.0
+    ],
+    "silence_ends": [
+      84.9
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-640450.jpg",
+  "sheet_times": [
+    2.64,
+    7.92,
+    13.19,
+    18.47,
+    23.75,
+    29.02,
+    34.3,
+    39.58,
+    44.85,
+    50.13,
+    55.41,
+    60.68,
+    65.96,
+    71.24,
+    76.51,
+    81.79
+  ]
 }
