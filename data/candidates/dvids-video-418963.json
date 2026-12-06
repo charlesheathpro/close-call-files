@@ -2,33 +2,39 @@
   "asset_id": "video:418963",
   "source": "dvids",
   "lane": "rescue",
-  "matched_query": "rss-tag",
+  "matched_query": "Air Station Astoria rescue",
   "title": "Coast Guard Rescues 2 Men from Grounded Vessel Near Ocean Shores, Wash.",
-  "description": "An MH-60 Jayhawk helicopter crew, from Coast Guard Air Station Astoria, Ore., rescue two mariners from a grounded 42-foot commercial fishing vessel near Ocean Shores, Wash., Aug. 11, 2015.\n \nThe aircrew hoisted and safely transferred the mariners to local EMS personnel at Ocean Park, Wash., for evaluation.\n \nU.S. Coast Guard video courtesy of Air Station Astoria.",
-  "keywords": "",
-  "date": "08.11.2015",
-  "date_published": "08.11.2015 16:01",
-  "branch": "",
+  "description": "An MH-60 Jayhawk helicopter crew, from Coast Guard Air Station Astoria, Ore., rescue two mariners from a grounded 42-foot commercial fishing vessel near Ocean Shores, Wash., Aug. 11, 2015.\r\n \r\nThe aircrew hoisted and safely transferred the mariners to local EMS personnel at Ocean Park, Wash., for evaluation.\r\n \r\nU.S. Coast Guard video courtesy of Air Station Astoria.",
+  "keywords": "grounding, hoist, fishing vessel, pollution, Coast Guard rescue, IMD, OCEAN SHORES, hoist cam, invesitfation, helicopter, rescue, USCG, fishermen",
+  "date": "2015-08-11T00:00:00-04:00",
+  "date_published": "2015-08-11T16:01:19-04:00",
+  "branch": "Coast Guard",
   "unit_name": "U.S. Coast Guard Northwest",
-  "credit": "Courtesy Video, U.S. Coast Guard Northwest",
-  "category": "",
+  "credit": "Courtesy",
+  "category": "B-Roll",
   "virin": "150811-G-ZZ999-001",
   "location": {
-    "text": "OCEAN SHORES, WASHINGTON, US"
+    "city": "Ocean Shores",
+    "state": "Washington",
+    "country": "United States",
+    "state_abbreviation": "WA",
+    "country_abbreviation": "US"
   },
   "page_url": "https://www.dvidshub.net/video/418963/coast-guard-rescues-2-men-grounded-vessel-near-ocean-shores-wash",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
-  "aspect_ratio": "",
+  "aspect_ratio": "16:9",
   "id": "dvids-video-418963",
-  "status": "passed_over",
-  "harvested_at": "2026-12-01T17:09:57Z",
-  "duration": 50.47,
+  "status": "new",
+  "harvested_at": "2026-12-06T08:56:14Z",
+  "duration": 50.48,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1508/DOD_102652675/DOD_102652675-1024x576-1769k.mp4",
-    "width": 1024,
-    "height": 576
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1508/DOD_102652675/DOD_102652675.mp4",
+    "width": 1280,
+    "height": 720,
+    "bitrate": 7554,
+    "size": 47718075
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -60,6 +66,5 @@
     42.17,
     45.29,
     48.41
-  ],
-  "pass_reason": "grounded boat in calm shallows, short hoist, 1024x576 artifacts"
+  ]
 }
