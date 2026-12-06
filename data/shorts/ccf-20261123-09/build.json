@@ -1,7 +1,681 @@
 {
   "short_id": "ccf-20261123-09",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-23T13:11:17Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 281 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"0f6ff9cfa17584bfd3d54d24bdb434ee\"}}"
+  "status": "ok",
+  "built_at": "2026-12-06T02:24:20Z",
+  "duration": 39.058,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "Thirty miles south of San Diego, a fisherman collapsed with symptoms like a heart attack.",
+      "start": 0.05,
+      "end": 5.448,
+      "words": [
+        {
+          "w": "Thirty",
+          "s": 0.05,
+          "e": 0.471
+        },
+        {
+          "w": "miles",
+          "s": 0.471,
+          "e": 0.821
+        },
+        {
+          "w": "south",
+          "s": 0.821,
+          "e": 1.172
+        },
+        {
+          "w": "of",
+          "s": 1.172,
+          "e": 1.312
+        },
+        {
+          "w": "San",
+          "s": 1.312,
+          "e": 1.522
+        },
+        {
+          "w": "Diego,",
+          "s": 1.522,
+          "e": 1.943
+        },
+        {
+          "w": "a",
+          "s": 1.943,
+          "e": 2.083
+        },
+        {
+          "w": "fisherman",
+          "s": 2.083,
+          "e": 2.714
+        },
+        {
+          "w": "collapsed",
+          "s": 2.714,
+          "e": 3.345
+        },
+        {
+          "w": "with",
+          "s": 3.345,
+          "e": 3.625
+        },
+        {
+          "w": "symptoms",
+          "s": 3.625,
+          "e": 4.186
+        },
+        {
+          "w": "like",
+          "s": 4.186,
+          "e": 4.466
+        },
+        {
+          "w": "a",
+          "s": 4.466,
+          "e": 4.607
+        },
+        {
+          "w": "heart",
+          "s": 4.607,
+          "e": 4.957
+        },
+        {
+          "w": "attack.",
+          "s": 4.957,
+          "e": 5.448
+        }
+      ]
+    },
+    {
+      "text": "At eleven fifty-six in the morning, the crew of the fifty-six foot Seeker called the Coast Guard.",
+      "start": 5.668,
+      "end": 11.349,
+      "words": [
+        {
+          "w": "At",
+          "s": 5.668,
+          "e": 5.808
+        },
+        {
+          "w": "eleven",
+          "s": 5.808,
+          "e": 6.229
+        },
+        {
+          "w": "fifty-six",
+          "s": 6.229,
+          "e": 6.86
+        },
+        {
+          "w": "in",
+          "s": 6.86,
+          "e": 7.0
+        },
+        {
+          "w": "the",
+          "s": 7.0,
+          "e": 7.211
+        },
+        {
+          "w": "morning,",
+          "s": 7.211,
+          "e": 7.772
+        },
+        {
+          "w": "the",
+          "s": 7.772,
+          "e": 7.982
+        },
+        {
+          "w": "crew",
+          "s": 7.982,
+          "e": 8.263
+        },
+        {
+          "w": "of",
+          "s": 8.263,
+          "e": 8.403
+        },
+        {
+          "w": "the",
+          "s": 8.403,
+          "e": 8.613
+        },
+        {
+          "w": "fifty-six",
+          "s": 8.613,
+          "e": 9.245
+        },
+        {
+          "w": "foot",
+          "s": 9.245,
+          "e": 9.525
+        },
+        {
+          "w": "Seeker",
+          "s": 9.525,
+          "e": 9.946
+        },
+        {
+          "w": "called",
+          "s": 9.946,
+          "e": 10.367
+        },
+        {
+          "w": "the",
+          "s": 10.367,
+          "e": 10.577
+        },
+        {
+          "w": "Coast",
+          "s": 10.577,
+          "e": 10.928
+        },
+        {
+          "w": "Guard.",
+          "s": 10.928,
+          "e": 11.349
+        }
+      ]
+    },
+    {
+      "text": "A Jayhawk from Sector San Diego lowered its rescue swimmer on the cable, out over the whitecaps and down to the moving boat.",
+      "start": 11.569,
+      "end": 19.46,
+      "words": [
+        {
+          "w": "A",
+          "s": 11.569,
+          "e": 11.722
+        },
+        {
+          "w": "Jayhawk",
+          "s": 11.722,
+          "e": 12.258
+        },
+        {
+          "w": "from",
+          "s": 12.258,
+          "e": 12.565
+        },
+        {
+          "w": "Sector",
+          "s": 12.565,
+          "e": 13.024
+        },
+        {
+          "w": "San",
+          "s": 13.024,
+          "e": 13.254
+        },
+        {
+          "w": "Diego",
+          "s": 13.254,
+          "e": 13.637
+        },
+        {
+          "w": "lowered",
+          "s": 13.637,
+          "e": 14.174
+        },
+        {
+          "w": "its",
+          "s": 14.174,
+          "e": 14.403
+        },
+        {
+          "w": "rescue",
+          "s": 14.403,
+          "e": 14.863
+        },
+        {
+          "w": "swimmer",
+          "s": 14.863,
+          "e": 15.399
+        },
+        {
+          "w": "on",
+          "s": 15.399,
+          "e": 15.553
+        },
+        {
+          "w": "the",
+          "s": 15.553,
+          "e": 15.782
+        },
+        {
+          "w": "cable,",
+          "s": 15.782,
+          "e": 16.242
+        },
+        {
+          "w": "out",
+          "s": 16.242,
+          "e": 16.472
+        },
+        {
+          "w": "over",
+          "s": 16.472,
+          "e": 16.778
+        },
+        {
+          "w": "the",
+          "s": 16.778,
+          "e": 17.008
+        },
+        {
+          "w": "whitecaps",
+          "s": 17.008,
+          "e": 17.698
+        },
+        {
+          "w": "and",
+          "s": 17.698,
+          "e": 17.928
+        },
+        {
+          "w": "down",
+          "s": 17.928,
+          "e": 18.234
+        },
+        {
+          "w": "to",
+          "s": 18.234,
+          "e": 18.387
+        },
+        {
+          "w": "the",
+          "s": 18.387,
+          "e": 18.617
+        },
+        {
+          "w": "moving",
+          "s": 18.617,
+          "e": 19.077
+        },
+        {
+          "w": "boat.",
+          "s": 19.077,
+          "e": 19.46
+        }
+      ]
+    },
+    {
+      "text": "A swimmer straps a patient into a rigid litter, so he can be lifted flat and steady even when the deck is rolling.",
+      "start": 19.68,
+      "end": 26.803,
+      "words": [
+        {
+          "w": "A",
+          "s": 19.68,
+          "e": 19.83
+        },
+        {
+          "w": "swimmer",
+          "s": 19.83,
+          "e": 20.355
+        },
+        {
+          "w": "straps",
+          "s": 20.355,
+          "e": 20.805
+        },
+        {
+          "w": "a",
+          "s": 20.805,
+          "e": 20.955
+        },
+        {
+          "w": "patient",
+          "s": 20.955,
+          "e": 21.479
+        },
+        {
+          "w": "into",
+          "s": 21.479,
+          "e": 21.779
+        },
+        {
+          "w": "a",
+          "s": 21.779,
+          "e": 21.929
+        },
+        {
+          "w": "rigid",
+          "s": 21.929,
+          "e": 22.304
+        },
+        {
+          "w": "litter,",
+          "s": 22.304,
+          "e": 22.829
+        },
+        {
+          "w": "so",
+          "s": 22.829,
+          "e": 22.979
+        },
+        {
+          "w": "he",
+          "s": 22.979,
+          "e": 23.129
+        },
+        {
+          "w": "can",
+          "s": 23.129,
+          "e": 23.354
+        },
+        {
+          "w": "be",
+          "s": 23.354,
+          "e": 23.504
+        },
+        {
+          "w": "lifted",
+          "s": 23.504,
+          "e": 23.954
+        },
+        {
+          "w": "flat",
+          "s": 23.954,
+          "e": 24.254
+        },
+        {
+          "w": "and",
+          "s": 24.254,
+          "e": 24.479
+        },
+        {
+          "w": "steady",
+          "s": 24.479,
+          "e": 24.929
+        },
+        {
+          "w": "even",
+          "s": 24.929,
+          "e": 25.228
+        },
+        {
+          "w": "when",
+          "s": 25.228,
+          "e": 25.528
+        },
+        {
+          "w": "the",
+          "s": 25.528,
+          "e": 25.753
+        },
+        {
+          "w": "deck",
+          "s": 25.753,
+          "e": 26.053
+        },
+        {
+          "w": "is",
+          "s": 26.053,
+          "e": 26.203
+        },
+        {
+          "w": "rolling.",
+          "s": 26.203,
+          "e": 26.803
+        }
+      ]
+    },
+    {
+      "text": "Then the litter came up, swinging over the wake toward the door.",
+      "start": 27.023,
+      "end": 30.5,
+      "words": [
+        {
+          "w": "Then",
+          "s": 27.023,
+          "e": 27.285
+        },
+        {
+          "w": "the",
+          "s": 27.285,
+          "e": 27.482
+        },
+        {
+          "w": "litter",
+          "s": 27.482,
+          "e": 27.876
+        },
+        {
+          "w": "came",
+          "s": 27.876,
+          "e": 28.138
+        },
+        {
+          "w": "up,",
+          "s": 28.138,
+          "e": 28.335
+        },
+        {
+          "w": "swinging",
+          "s": 28.335,
+          "e": 28.86
+        },
+        {
+          "w": "over",
+          "s": 28.86,
+          "e": 29.122
+        },
+        {
+          "w": "the",
+          "s": 29.122,
+          "e": 29.319
+        },
+        {
+          "w": "wake",
+          "s": 29.319,
+          "e": 29.581
+        },
+        {
+          "w": "toward",
+          "s": 29.581,
+          "e": 29.975
+        },
+        {
+          "w": "the",
+          "s": 29.975,
+          "e": 30.172
+        },
+        {
+          "w": "door.",
+          "s": 30.172,
+          "e": 30.5
+        }
+      ]
+    },
+    {
+      "text": "Last, the cable went back down for the swimmer.",
+      "start": 30.72,
+      "end": 33.188,
+      "words": [
+        {
+          "w": "Last,",
+          "s": 30.72,
+          "e": 31.036
+        },
+        {
+          "w": "the",
+          "s": 31.036,
+          "e": 31.226
+        },
+        {
+          "w": "cable",
+          "s": 31.226,
+          "e": 31.543
+        },
+        {
+          "w": "went",
+          "s": 31.543,
+          "e": 31.796
+        },
+        {
+          "w": "back",
+          "s": 31.796,
+          "e": 32.049
+        },
+        {
+          "w": "down",
+          "s": 32.049,
+          "e": 32.302
+        },
+        {
+          "w": "for",
+          "s": 32.302,
+          "e": 32.492
+        },
+        {
+          "w": "the",
+          "s": 32.492,
+          "e": 32.682
+        },
+        {
+          "w": "swimmer.",
+          "s": 32.682,
+          "e": 33.188
+        }
+      ]
+    },
+    {
+      "text": "The Jayhawk crew hoisted the fisherman aboard, then reeled their swimmer back up through the air.",
+      "start": 33.408,
+      "end": 38.858,
+      "words": [
+        {
+          "w": "The",
+          "s": 33.408,
+          "e": 33.608
+        },
+        {
+          "w": "Jayhawk",
+          "s": 33.608,
+          "e": 34.073
+        },
+        {
+          "w": "crew",
+          "s": 34.073,
+          "e": 34.339
+        },
+        {
+          "w": "hoisted",
+          "s": 34.339,
+          "e": 34.804
+        },
+        {
+          "w": "the",
+          "s": 34.804,
+          "e": 35.003
+        },
+        {
+          "w": "fisherman",
+          "s": 35.003,
+          "e": 35.602
+        },
+        {
+          "w": "aboard,",
+          "s": 35.602,
+          "e": 36.067
+        },
+        {
+          "w": "then",
+          "s": 36.067,
+          "e": 36.333
+        },
+        {
+          "w": "reeled",
+          "s": 36.333,
+          "e": 36.731
+        },
+        {
+          "w": "their",
+          "s": 36.731,
+          "e": 37.064
+        },
+        {
+          "w": "swimmer",
+          "s": 37.064,
+          "e": 37.529
+        },
+        {
+          "w": "back",
+          "s": 37.529,
+          "e": 37.795
+        },
+        {
+          "w": "up",
+          "s": 37.795,
+          "e": 37.928
+        },
+        {
+          "w": "through",
+          "s": 37.928,
+          "e": 38.393
+        },
+        {
+          "w": "the",
+          "s": 38.393,
+          "e": 38.593
+        },
+        {
+          "w": "air.",
+          "s": 38.593,
+          "e": 38.858
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 39.07
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.009
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.4
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261123-09/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261123-09-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261123-09/ccf-20261123-09.mp4"
 }

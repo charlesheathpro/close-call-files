@@ -1,7 +1,584 @@
 {
   "short_id": "ccf-20261123-07",
   "revision": 1,
-  "status": "error",
-  "built_at": "2026-11-23T12:55:39Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 227 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"94c3fcfd9644b77628339ee3bb48451c\"}}"
+  "status": "ok",
+  "built_at": "2026-12-06T02:19:19Z",
+  "duration": 32.164,
+  "source_resolution": "720x480",
+  "timeline": [
+    {
+      "text": "Sixty-five miles off Virginia Beach, a man on this fishing boat was having symptoms of a heart attack.",
+      "start": 0.05,
+      "end": 6.758,
+      "words": [
+        {
+          "w": "Sixty-five",
+          "s": 0.05,
+          "e": 0.821
+        },
+        {
+          "w": "miles",
+          "s": 0.821,
+          "e": 1.207
+        },
+        {
+          "w": "off",
+          "s": 1.207,
+          "e": 1.438
+        },
+        {
+          "w": "Virginia",
+          "s": 1.438,
+          "e": 2.055
+        },
+        {
+          "w": "Beach,",
+          "s": 2.055,
+          "e": 2.517
+        },
+        {
+          "w": "a",
+          "s": 2.517,
+          "e": 2.672
+        },
+        {
+          "w": "man",
+          "s": 2.672,
+          "e": 2.903
+        },
+        {
+          "w": "on",
+          "s": 2.903,
+          "e": 3.057
+        },
+        {
+          "w": "this",
+          "s": 3.057,
+          "e": 3.366
+        },
+        {
+          "w": "fishing",
+          "s": 3.366,
+          "e": 3.905
+        },
+        {
+          "w": "boat",
+          "s": 3.905,
+          "e": 4.214
+        },
+        {
+          "w": "was",
+          "s": 4.214,
+          "e": 4.445
+        },
+        {
+          "w": "having",
+          "s": 4.445,
+          "e": 4.908
+        },
+        {
+          "w": "symptoms",
+          "s": 4.908,
+          "e": 5.525
+        },
+        {
+          "w": "of",
+          "s": 5.525,
+          "e": 5.679
+        },
+        {
+          "w": "a",
+          "s": 5.679,
+          "e": 5.833
+        },
+        {
+          "w": "heart",
+          "s": 5.833,
+          "e": 6.219
+        },
+        {
+          "w": "attack.",
+          "s": 6.219,
+          "e": 6.758
+        }
+      ]
+    },
+    {
+      "text": "A Coast Guard helicopter crew came in over the boat and lowered a rescue litter to the deck.",
+      "start": 6.978,
+      "end": 12.359,
+      "words": [
+        {
+          "w": "A",
+          "s": 6.978,
+          "e": 7.118
+        },
+        {
+          "w": "Coast",
+          "s": 7.118,
+          "e": 7.467
+        },
+        {
+          "w": "Guard",
+          "s": 7.467,
+          "e": 7.817
+        },
+        {
+          "w": "helicopter",
+          "s": 7.817,
+          "e": 8.516
+        },
+        {
+          "w": "crew",
+          "s": 8.516,
+          "e": 8.795
+        },
+        {
+          "w": "came",
+          "s": 8.795,
+          "e": 9.075
+        },
+        {
+          "w": "in",
+          "s": 9.075,
+          "e": 9.214
+        },
+        {
+          "w": "over",
+          "s": 9.214,
+          "e": 9.494
+        },
+        {
+          "w": "the",
+          "s": 9.494,
+          "e": 9.704
+        },
+        {
+          "w": "boat",
+          "s": 9.704,
+          "e": 9.983
+        },
+        {
+          "w": "and",
+          "s": 9.983,
+          "e": 10.193
+        },
+        {
+          "w": "lowered",
+          "s": 10.193,
+          "e": 10.682
+        },
+        {
+          "w": "a",
+          "s": 10.682,
+          "e": 10.822
+        },
+        {
+          "w": "rescue",
+          "s": 10.822,
+          "e": 11.241
+        },
+        {
+          "w": "litter",
+          "s": 11.241,
+          "e": 11.66
+        },
+        {
+          "w": "to",
+          "s": 11.66,
+          "e": 11.8
+        },
+        {
+          "w": "the",
+          "s": 11.8,
+          "e": 12.01
+        },
+        {
+          "w": "deck.",
+          "s": 12.01,
+          "e": 12.359
+        }
+      ]
+    },
+    {
+      "text": "A litter keeps a patient lying flat and strapped in, so he never has to sit up or hold on during the lift.",
+      "start": 12.579,
+      "end": 18.987,
+      "words": [
+        {
+          "w": "A",
+          "s": 12.579,
+          "e": 12.728
+        },
+        {
+          "w": "litter",
+          "s": 12.728,
+          "e": 13.175
+        },
+        {
+          "w": "keeps",
+          "s": 13.175,
+          "e": 13.548
+        },
+        {
+          "w": "a",
+          "s": 13.548,
+          "e": 13.697
+        },
+        {
+          "w": "patient",
+          "s": 13.697,
+          "e": 14.218
+        },
+        {
+          "w": "lying",
+          "s": 14.218,
+          "e": 14.591
+        },
+        {
+          "w": "flat",
+          "s": 14.591,
+          "e": 14.889
+        },
+        {
+          "w": "and",
+          "s": 14.889,
+          "e": 15.112
+        },
+        {
+          "w": "strapped",
+          "s": 15.112,
+          "e": 15.709
+        },
+        {
+          "w": "in,",
+          "s": 15.709,
+          "e": 15.932
+        },
+        {
+          "w": "so",
+          "s": 15.932,
+          "e": 16.081
+        },
+        {
+          "w": "he",
+          "s": 16.081,
+          "e": 16.23
+        },
+        {
+          "w": "never",
+          "s": 16.23,
+          "e": 16.603
+        },
+        {
+          "w": "has",
+          "s": 16.603,
+          "e": 16.826
+        },
+        {
+          "w": "to",
+          "s": 16.826,
+          "e": 16.975
+        },
+        {
+          "w": "sit",
+          "s": 16.975,
+          "e": 17.199
+        },
+        {
+          "w": "up",
+          "s": 17.199,
+          "e": 17.348
+        },
+        {
+          "w": "or",
+          "s": 17.348,
+          "e": 17.497
+        },
+        {
+          "w": "hold",
+          "s": 17.497,
+          "e": 17.795
+        },
+        {
+          "w": "on",
+          "s": 17.795,
+          "e": 17.944
+        },
+        {
+          "w": "during",
+          "s": 17.944,
+          "e": 18.391
+        },
+        {
+          "w": "the",
+          "s": 18.391,
+          "e": 18.615
+        },
+        {
+          "w": "lift.",
+          "s": 18.615,
+          "e": 18.987
+        }
+      ]
+    },
+    {
+      "text": "The flight mechanic guided it up toward the open door while the boat kept moving below.",
+      "start": 19.207,
+      "end": 24.408,
+      "words": [
+        {
+          "w": "The",
+          "s": 19.207,
+          "e": 19.424
+        },
+        {
+          "w": "flight",
+          "s": 19.424,
+          "e": 19.857
+        },
+        {
+          "w": "mechanic",
+          "s": 19.857,
+          "e": 20.435
+        },
+        {
+          "w": "guided",
+          "s": 20.435,
+          "e": 20.868
+        },
+        {
+          "w": "it",
+          "s": 20.868,
+          "e": 21.013
+        },
+        {
+          "w": "up",
+          "s": 21.013,
+          "e": 21.157
+        },
+        {
+          "w": "toward",
+          "s": 21.157,
+          "e": 21.591
+        },
+        {
+          "w": "the",
+          "s": 21.591,
+          "e": 21.807
+        },
+        {
+          "w": "open",
+          "s": 21.807,
+          "e": 22.096
+        },
+        {
+          "w": "door",
+          "s": 22.096,
+          "e": 22.385
+        },
+        {
+          "w": "while",
+          "s": 22.385,
+          "e": 22.746
+        },
+        {
+          "w": "the",
+          "s": 22.746,
+          "e": 22.963
+        },
+        {
+          "w": "boat",
+          "s": 22.963,
+          "e": 23.252
+        },
+        {
+          "w": "kept",
+          "s": 23.252,
+          "e": 23.541
+        },
+        {
+          "w": "moving",
+          "s": 23.541,
+          "e": 23.974
+        },
+        {
+          "w": "below.",
+          "s": 23.974,
+          "e": 24.408
+        }
+      ]
+    },
+    {
+      "text": "Then the crew pulled the litter inside.",
+      "start": 24.628,
+      "end": 26.523,
+      "words": [
+        {
+          "w": "Then",
+          "s": 24.628,
+          "e": 24.858
+        },
+        {
+          "w": "the",
+          "s": 24.858,
+          "e": 25.03
+        },
+        {
+          "w": "crew",
+          "s": 25.03,
+          "e": 25.259
+        },
+        {
+          "w": "pulled",
+          "s": 25.259,
+          "e": 25.604
+        },
+        {
+          "w": "the",
+          "s": 25.604,
+          "e": 25.776
+        },
+        {
+          "w": "litter",
+          "s": 25.776,
+          "e": 26.121
+        },
+        {
+          "w": "inside.",
+          "s": 26.121,
+          "e": 26.523
+        }
+      ]
+    },
+    {
+      "text": "The aircrew hoisted him aboard and flew him to Sentara Hospital in Norfolk for care.",
+      "start": 26.743,
+      "end": 31.964,
+      "words": [
+        {
+          "w": "The",
+          "s": 26.743,
+          "e": 26.966
+        },
+        {
+          "w": "aircrew",
+          "s": 26.966,
+          "e": 27.489
+        },
+        {
+          "w": "hoisted",
+          "s": 27.489,
+          "e": 28.011
+        },
+        {
+          "w": "him",
+          "s": 28.011,
+          "e": 28.235
+        },
+        {
+          "w": "aboard",
+          "s": 28.235,
+          "e": 28.682
+        },
+        {
+          "w": "and",
+          "s": 28.682,
+          "e": 28.906
+        },
+        {
+          "w": "flew",
+          "s": 28.906,
+          "e": 29.204
+        },
+        {
+          "w": "him",
+          "s": 29.204,
+          "e": 29.428
+        },
+        {
+          "w": "to",
+          "s": 29.428,
+          "e": 29.577
+        },
+        {
+          "w": "Sentara",
+          "s": 29.577,
+          "e": 30.099
+        },
+        {
+          "w": "Hospital",
+          "s": 30.099,
+          "e": 30.696
+        },
+        {
+          "w": "in",
+          "s": 30.696,
+          "e": 30.845
+        },
+        {
+          "w": "Norfolk",
+          "s": 30.845,
+          "e": 31.367
+        },
+        {
+          "w": "for",
+          "s": 31.367,
+          "e": 31.591
+        },
+        {
+          "w": "care.",
+          "s": 31.591,
+          "e": 31.964
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 32.17
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.003
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261123-07/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders/ccf-20261123-07-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261123-07/ccf-20261123-07.mp4"
 }

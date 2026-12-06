@@ -2,6 +2,6 @@
   "short_id": "ccf-20261123-12",
   "revision": 1,
   "status": "error",
-  "built_at": "2026-11-23T13:12:48Z",
-  "error": "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 168649. You have 0 credits remaining, while 255 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"6a78ae912d96cbf1856d104d9f36fa4b\"}}"
+  "built_at": "2026-12-06T02:31:23Z",
+  "error": "command failed (1): gh release upload renders /home/runner/work/_temp/ccf/ccf-20261123-12/ccf-20261123-12-r1.mp4 --clobber\nHTTP 422: Validation Failed (https://uploads.github.com/repos/charlesheathpro/close-call-files/releases/425002320/assets?label=&name=ccf-20261123-12-r1.mp4)\nfile_count limited to 1000 assets per release\n"
 }
