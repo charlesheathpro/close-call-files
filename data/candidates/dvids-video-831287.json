@@ -1,59 +1,116 @@
 {
- "asset_id": "video:831287",
- "source": "dvids",
- "lane": "rescue",
- "matched_query": "hand-harvest",
- "title": "Coast Guard rescues 4 from a life raft 60 miles west of St. Petersburg",
- "description": "The crew of a Coast Guard Air Station Clearwater MH-60 Jayhawk helicopter hoists four survivors from a life raft after their fishing vessel sank Feb. 13, 2022, 60 miles west of St. Petersburg. The four survivors were transported to Air Station Clearwater where they were transferred to awaiting Emergency Medical Services personnel for evaluations. (U.S. Coast Guard photo)",
- "credit": "",
- "page_url": "https://www.dvidshub.net/video/831287/coast-guard-rescues-4-life-raft-60-miles-west-st-petersburg",
- "via": "DVIDS",
- "license": "public domain",
- "date": "02.13.2022",
- "location_text": "ST PETERSBURG, FLORIDA, US",
- "id": "dvids-video-831287",
- "status": "passed_over",
- "harvested_at": "2026-11-20T04:57:04Z",
- "duration": 27.2,
- "source_file": {
-  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2202/DOD_108811955/DOD_108811955.mp4",
-  "width": 1920,
-  "height": 1080
- },
- "scene_cuts": [],
- "drama_score": 92,
- "audio": {
-  "silence_starts": [
-   25.1
+  "asset_id": "video:831287",
+  "source": "dvids",
+  "lane": "rescue",
+  "matched_query": "Air Station Clearwater rescue",
+  "title": "Coast Guard rescues 4 from a life raft 60 miles west of St. Petersburg",
+  "description": "The crew of a Coast Guard Air Station Clearwater MH-60 Jayhawk helicopter hoists four survivors from a life raft after their fishing vessel sank Feb. 13, 2022, 60 miles west of St. Petersburg. The four survivors were transported to Air Station Clearwater where they were transferred to awaiting Emergency Medical Services personnel for evaluations. (U.S. Coast Guard photo)",
+  "keywords": "hoist, CoastGuardNewsWire",
+  "date": "2022-02-13T00:00:00-05:00",
+  "date_published": "2022-02-14T11:29:05-05:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Southeast",
+  "credit": "Courtesy",
+  "category": "B-Roll",
+  "virin": "220213-G-G0107-1001",
+  "location": {
+    "city": "St Petersburg",
+    "state": "Florida",
+    "country": "United States",
+    "state_abbreviation": "FL",
+    "country_abbreviation": "US"
+  },
+  "page_url": "https://www.dvidshub.net/video/831287/coast-guard-rescues-4-life-raft-60-miles-west-st-petersburg",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "aspect_ratio": "16:9",
+  "id": "dvids-video-831287",
+  "status": "new",
+  "harvested_at": "2026-12-06T18:51:39Z",
+  "duration": 27.2,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2202/DOD_108811955/DOD_108811955.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 35436289
+  },
+  "transcript_source": "whisper",
+  "transcript": [
+    {
+      "s": 0.0,
+      "e": 1.0,
+      "text": "9-3."
+    },
+    {
+      "s": 1.0,
+      "e": 2.0,
+      "text": "And taking the load."
+    },
+    {
+      "s": 2.0,
+      "e": 4.0,
+      "text": "Back it is through the water."
+    },
+    {
+      "s": 4.0,
+      "e": 6.0,
+      "text": "Your clear back of the 30."
+    },
+    {
+      "s": 6.0,
+      "e": 9.0,
+      "text": "The subvert is at your speed 2-clock."
+    },
+    {
+      "s": 9.0,
+      "e": 12.0,
+      "text": "And you're going through the rest."
+    },
+    {
+      "s": 12.0,
+      "e": 14.0,
+      "text": "Alright, back is halfway up."
+    },
+    {
+      "s": 14.0,
+      "e": 15.0,
+      "text": "Roger."
+    },
+    {
+      "s": 15.0,
+      "e": 21.61,
+      "text": "Back with the cabin."
+    }
   ],
-  "silence_ends": [
-   25.9
+  "scene_cuts": [],
+  "drama_score": 90,
+  "audio": {
+    "silence_starts": [
+      25.1
+    ],
+    "silence_ends": [
+      25.9
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-831287.jpg",
+  "sheet_times": [
+    0.83,
+    2.5,
+    4.17,
+    5.84,
+    7.51,
+    9.18,
+    10.85,
+    12.52,
+    14.18,
+    15.85,
+    17.52,
+    19.19,
+    20.86,
+    22.53,
+    24.2,
+    25.87
   ]
- },
- "sheet": "data/candidates/dvids-video-831287.jpg",
- "sheet_times": [
-  0.67,
-  2.0,
-  3.34,
-  4.67,
-  6.01,
-  7.34,
-  8.68,
-  10.01,
-  11.35,
-  12.68,
-  14.02,
-  15.35,
-  16.69,
-  18.02,
-  19.36,
-  20.69,
-  22.03,
-  23.36,
-  24.7,
-  26.03
- ],
- "copyright_flags": [],
- "transcript": [],
- "pass_reason": "Night IR hoist cam, survivors barely visible"
 }
