@@ -2,40 +2,46 @@
   "asset_id": "video:868617",
   "source": "dvids",
   "lane": "rescue",
-  "matched_query": "rss-tag",
+  "matched_query": "Air Station New Orleans rescue",
   "title": "Coast Guard rescues three passengers from downed helicopter near Terrebonne Bay, La.",
   "description": "A Coast Guard Air Station New Orleans MH-60T Jayhawk aircrew rescues three passengers from a downed helicopter in the Gulf of Mexico near Terrebonne Bay, Louisiana on Dec. 15, 2022. The three passengers were transported to the Houma-Terrebonne Airport to awaiting medical services personnel in stable condition. (U.S. Coast Guard courtesy photo by Air Station New Orleans)",
-  "keywords": "",
-  "date": "12.15.2022",
-  "date_published": "12.15.2022 18:15",
-  "branch": "",
+  "keywords": "crash, swimmer, Terrebonne Bay, helicopter, rescue, Louisiana",
+  "date": "2022-12-15T00:00:00-05:00",
+  "date_published": "2022-12-15T18:15:40-05:00",
+  "branch": "Coast Guard",
   "unit_name": "U.S. Coast Guard Heartland",
-  "credit": "Courtesy Video, U.S. Coast Guard Heartland",
-  "category": "",
+  "credit": "Courtesy",
+  "category": "B-Roll",
   "virin": "221215-G-G0108-1001",
   "location": {
-    "text": "LOUISIANA, US"
+    "city": "",
+    "state": "Louisiana",
+    "country": "United States",
+    "state_abbreviation": "LA",
+    "country_abbreviation": "US"
   },
   "page_url": "https://www.dvidshub.net/video/868617/coast-guard-rescues-three-passengers-downed-helicopter-near-terrebonne-bay-la",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
-  "aspect_ratio": "",
+  "aspect_ratio": "16:9",
   "id": "dvids-video-868617",
-  "status": "used",
-  "harvested_at": "2026-12-01T16:59:09Z",
+  "status": "new",
+  "harvested_at": "2026-12-06T18:41:25Z",
   "duration": 73.84,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2212/DOD_109376070/DOD_109376070.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "bitrate": 0,
+    "size": 86616246
   },
   "transcript_source": "whisper",
   "transcript": [],
   "scene_cuts": [
     68.7
   ],
-  "drama_score": 71,
+  "drama_score": 70,
   "audio": {
     "silence_starts": [
       0.0
@@ -62,6 +68,5 @@
     61.88,
     66.46,
     71.05
-  ],
-  "used_by": "ccf-20261201-16"
+  ]
 }

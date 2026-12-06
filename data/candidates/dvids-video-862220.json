@@ -2,33 +2,39 @@
   "asset_id": "video:862220",
   "source": "dvids",
   "lane": "rescue",
-  "matched_query": "rss-tag",
+  "matched_query": "Air Station New Orleans rescue",
   "title": "Coast Guard rescues 2 from downed helicopter 46 miles offshore Morgan City, La.",
   "description": "A Coast Guard Air Station New Orleans MH-60 Jayhawk aircrew responds to a report of a downed helicopter seen here flipped upside down with flotation devices and a life raft deployed offshore Morgan City, Louisiana on Oct. 26, 2022. Two of the three crewmembers were hoisted and transferred to University Medical Center New Orleans in critical condition. (U.S. Coast Guard courtesy video by Air Station New Orleans)",
-  "keywords": "",
-  "date": "10.26.2022",
-  "date_published": "10.27.2022 13:27",
-  "branch": "",
+  "keywords": "crash, hoist, Morgan City, CoastGuardNewsWire, helicopter, rescue, Louisiana",
+  "date": "2022-10-26T00:00:00-04:00",
+  "date_published": "2022-10-27T13:27:04-04:00",
+  "branch": "Coast Guard",
   "unit_name": "U.S. Coast Guard Heartland",
-  "credit": "Courtesy Video, U.S. Coast Guard Heartland",
-  "category": "",
+  "credit": "Courtesy",
+  "category": "B-Roll",
   "virin": "221026-G-G0108-1001",
   "location": {
-    "text": "LOUISIANA, US"
+    "city": "",
+    "state": "Louisiana",
+    "country": "United States",
+    "state_abbreviation": "LA",
+    "country_abbreviation": "US"
   },
   "page_url": "https://www.dvidshub.net/video/862220/coast-guard-rescues-2-downed-helicopter-46-miles-offshore-morgan-city-la",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
-  "aspect_ratio": "",
+  "aspect_ratio": "16:9",
   "id": "dvids-video-862220",
-  "status": "passed_over",
-  "harvested_at": "2026-12-01T16:56:56Z",
+  "status": "new",
+  "harvested_at": "2026-12-06T18:41:21Z",
   "duration": 51.08,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2210/DOD_109290647/DOD_109290647.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "bitrate": 0,
+    "size": 64648170
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -36,7 +42,7 @@
     1.77,
     23.49
   ],
-  "drama_score": 84,
+  "drama_score": 83,
   "audio": {
     "silence_starts": [
       0.0
@@ -63,6 +69,5 @@
     42.68,
     45.84,
     49.0
-  ],
-  "pass_reason": "survivors in critical condition, litter hoists (medical)"
+  ]
 }

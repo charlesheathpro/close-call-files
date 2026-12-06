@@ -2,30 +2,39 @@
   "asset_id": "video:871832",
   "source": "dvids",
   "lane": "rescue",
-  "matched_query": "tag scan",
+  "matched_query": "Air Station New Orleans rescue",
   "title": "Coast Guard rescues 2 from vessel taking on water near the Chandeleur Islands, Louisiana.",
   "description": "Coast Guard Station Gulfport rescues two boaters Jan. 28, 2023 near the Chandeleur Island, Louisiana. The boatcrew arrived on scene and embarked the two boaters aboard and transported them to Bay of St. Louis, Mississippi.",
-  "keywords": "",
-  "date": "01.28.2023",
-  "branch": "",
+  "keywords": "District 8, Sector Mobile, Coast Guard, Air Station New Orleans",
+  "date": "2023-01-28T00:00:00-05:00",
+  "date_published": "2023-01-29T03:40:18-05:00",
+  "branch": "Coast Guard",
   "unit_name": "U.S. Coast Guard Heartland",
-  "credit": "Petty Officer 3rd Class James Hague, U.S. Coast Guard Heartland",
+  "credit": "Petty Officer 3rd Class James Hague",
+  "category": "B-Roll",
+  "virin": "230128-G-JR369-1002",
   "location": {
-    "text": "LOUISIANA, US"
+    "city": "",
+    "state": "Louisiana",
+    "country": "United States",
+    "state_abbreviation": "LA",
+    "country_abbreviation": "US"
   },
   "page_url": "https://www.dvidshub.net/video/871832/coast-guard-rescues-2-vessel-taking-water-near-chandeleur-islands-louisiana",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "4:3",
   "id": "dvids-video-871832",
-  "status": "passed_over",
-  "harvested_at": "2026-12-03T20:44:27Z",
+  "status": "new",
+  "harvested_at": "2026-12-06T18:42:17Z",
   "duration": 33.87,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2301/DOD_109429298/DOD_109429298.mp4",
-    "width": 720,
-    "height": 480,
-    "size": 23175281
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2301/DOD_109429298/DOD_109429298-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 36065248
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -57,6 +66,5 @@
     28.15,
     30.24,
     32.32
-  ],
-  "pass_reason": "murky green FLIR, 480p, no drama"
+  ]
 }

@@ -2,33 +2,39 @@
   "asset_id": "video:733667",
   "source": "dvids",
   "lane": "rescue",
-  "matched_query": "rss-tag",
+  "matched_query": "Air Station Elizabeth City rescue",
   "title": "Coast Guard rescues survivor from life raft in Pamlico Sound, North Carolina",
   "description": "Chief Petty Officer David Downham, a Coast Guard rescue swimmer at Coast Guard Air Station Elizabeth City, pulls a survivor from a life raft and helps him into a MH-60 Jaywalk's hoisting basket in the Pamlico River, North Carolina, Jan. 7, 2020. The survivor was one of four people aboard a 42-foot commercial fishing vessel when it capsized earlier that night. (U.S. Coast Guard video courtesy of Coast Guard Air Station Elizabeth City)",
-  "keywords": "",
-  "date": "01.07.2020",
-  "date_published": "01.09.2020 12:27",
-  "branch": "",
+  "keywords": "capsized vessel, rescue swimmer, survivor, capsized, AST, commercial fishing vessel, Downham, rescue footage, Coast Guard, US Coast Guard, rescue, chief, life raft",
+  "date": "2020-01-07T00:00:00-05:00",
+  "date_published": "2020-01-09T12:27:05-05:00",
+  "branch": "Coast Guard",
   "unit_name": "U.S. Coast Guard East",
-  "credit": "Courtesy Video, U.S. Coast Guard East",
-  "category": "",
+  "credit": "Courtesy",
+  "category": "B-Roll",
   "virin": "200107-G-G0105-1001",
   "location": {
-    "text": "PAMLICO SOUND, NORTH CAROLINA, US"
+    "city": "Pamlico Sound",
+    "state": "North Carolina",
+    "country": "United States",
+    "state_abbreviation": "NC",
+    "country_abbreviation": "US"
   },
   "page_url": "https://www.dvidshub.net/video/733667/coast-guard-rescues-survivor-life-raft-pamlico-sound-north-carolina",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
-  "aspect_ratio": "",
+  "aspect_ratio": "4:3",
   "id": "dvids-video-733667",
-  "status": "passed_over",
-  "harvested_at": "2026-12-01T16:43:10Z",
+  "status": "new",
+  "harvested_at": "2026-12-06T18:42:55Z",
   "duration": 78.78,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2001/DOD_107576291/DOD_107576291-640x480-922k.mp4",
-    "width": 640,
-    "height": 480
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2001/DOD_107576291/DOD_107576291.mp4",
+    "width": 720,
+    "height": 480,
+    "bitrate": 10109,
+    "size": 99660547
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -62,6 +68,5 @@
     66.05,
     70.94,
     75.83
-  ],
-  "pass_reason": "fatal capsizing (one dead, two missing per Coast Guard); survivor-only Short would misrepresent it"
+  ]
 }
