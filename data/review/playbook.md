@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-06T04:15:58Z from 323 Shorts older than 48 hours)
+# Playbook (computed 2026-12-06T11:39:35Z from 323 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -23,11 +23,11 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: katrina rooftop hoist, man and boy pulled out through a roof (-0.4, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 173768 views, 102% watched
+- Raft in heavy seas, 40 miles out: 173842 views, 102% watched
 - Parachuting to a sick sailor at sea: 48916 views, 78% watched
 - Biggest blast on an Army base in 10 years: 24261 views, 89% watched
 - Flipped hull 11 miles out, 3 men on top: 47533 views, 81% watched
-- Engineer rides an F/A-18 through a loop: 41449 views, 83% watched
+- Engineer rides an F/A-18 through a loop: 41452 views, 83% watched
 
 ## Weakest Shorts
 - Florence: 67 people, 12 pets in one day: 131 views, 45% watched
@@ -37,7 +37,6 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
 
 ## QA rejections this week (do not repeat these)
-- ccf-20261203-48: Opens on an empty field, mostly prep close-ups, and ends on an empty range with an inspection line that does not resolve.
 - ccf-20261204-02: The same night shot of the shrimp boat repeats five times in 19 s, and the sinking is never shown (ends on a letterboxed wide shot).
 - ccf-20261204-06: Mostly smoke and burned hillside with a soft opening frame, and the last line ("straight back over the fire") plays over a lake refill. It also repeats the Black Hawk bucket story of ccf-20261204-05, which is stronger.
 - ccf-20261204-08: The same bow shot repeats six times and the FLIR shots are letterboxed; the ship mostly sits at anchor.
@@ -52,6 +51,4 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261205-02: Routine C-17 landing on a reopened strip; no danger, and a C-17 dust landing is already on the channel.
 - ccf-20261205-03: Clean pararescue drill footage, but it is a training hoist with nothing going wrong; fails the viral bar.
 - ccf-20261205-04: Commercial 'BORA Speedhorse' product label fills the frame in every blast shot, 15 to 27 s is formless smoke, and four EOD blast Shorts are already queued.
-
-## Changed tonight
-- query weights for 104 searches
+- ccf-20261206-02: Grounded boat sits still in calm shallow water for the first 15 s with the hull cut off the frame edge, and the helmet-cam hoist that follows is routine. No visible danger, so it fails the viral bar.

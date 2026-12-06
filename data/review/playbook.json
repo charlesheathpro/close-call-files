@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T04:15:58Z",
+  "at": "2026-12-06T11:39:35Z",
   "mature": 323,
   "features": [
     {
@@ -663,6 +663,11 @@
       "effect": 0.02
     },
     {
+      "feature": "story: ground-based interceptor fired from a silo at a ballistic missile target",
+      "n": 1,
+      "effect": 0.02
+    },
+    {
       "feature": "story: parachute team pov jump into a stadium",
       "n": 1,
       "effect": 0.02
@@ -689,11 +694,6 @@
     },
     {
       "feature": "story: crew leaps from a disabled tall ship onto a motor lifeboat in heavy seas",
-      "n": 1,
-      "effect": 0.01
-    },
-    {
-      "feature": "story: ground-based interceptor fired from a silo at a ballistic missile target",
       "n": 1,
       "effect": 0.01
     },
@@ -793,11 +793,6 @@
       "effect": -0.01
     },
     {
-      "feature": "story: mountain hoist",
-      "n": 2,
-      "effect": -0.01
-    },
-    {
       "feature": "story: offshore oil platform on fire, helicopter hoists two workers",
       "n": 1,
       "effect": -0.01
@@ -840,6 +835,11 @@
     {
       "feature": "story: missile defense intercept test, target air-dropped then thaad launch",
       "n": 1,
+      "effect": -0.02
+    },
+    {
+      "feature": "story: mountain hoist",
+      "n": 2,
       "effect": -0.02
     },
     {
@@ -888,11 +888,6 @@
       "effect": -0.03
     },
     {
-      "feature": "story: flood vehicle hoist",
-      "n": 1,
-      "effect": -0.03
-    },
-    {
       "feature": "story: hurricane hunter turbulence inside the cabin",
       "n": 1,
       "effect": -0.03
@@ -924,6 +919,11 @@
     },
     {
       "feature": "story: dog rescue hurricane",
+      "n": 1,
+      "effect": -0.04
+    },
+    {
+      "feature": "story: flood vehicle hoist",
       "n": 1,
       "effect": -0.04
     },
@@ -1243,11 +1243,6 @@
       "effect": -0.1
     },
     {
-      "feature": "story: dog rescue flood",
-      "n": 2,
-      "effect": -0.11
-    },
-    {
       "feature": "story: helicopter rescue school in heavy surf and cliffs",
       "n": 1,
       "effect": -0.11
@@ -1265,6 +1260,11 @@
     {
       "feature": "story: cliff hoist (ground camera)",
       "n": 1,
+      "effect": -0.12
+    },
+    {
+      "feature": "story: dog rescue flood",
+      "n": 2,
       "effect": -0.12
     },
     {
@@ -1478,6 +1478,11 @@
       "effect": -0.18
     },
     {
+      "feature": "source: commons",
+      "n": 21,
+      "effect": -0.19
+    },
+    {
       "feature": "story: basket hoist from a fishing boat pitching in gray atlantic seas, swimmer rides up last (hoist cam)",
       "n": 1,
       "effect": -0.19
@@ -1496,11 +1501,6 @@
       "feature": "story: marines on a wildfire line",
       "n": 1,
       "effect": -0.19
-    },
-    {
-      "feature": "source: commons",
-      "n": 21,
-      "effect": -0.2
     },
     {
       "feature": "story: castaways on a remote cay for weeks, supply drop then basket hoist",
@@ -1712,7 +1712,7 @@
     {
       "short_id": "ccf-20261119-10",
       "title": "Raft in heavy seas, 40 miles out",
-      "views": 173768.0,
+      "views": 173842.0,
       "ret": 102.2,
       "score": 2.618
     },
@@ -1740,7 +1740,7 @@
     {
       "short_id": "ccf-20261115-53",
       "title": "Engineer rides an F/A-18 through a loop",
-      "views": 41449.0,
+      "views": 41452.0,
       "ret": 82.94,
       "score": 1.666
     }
@@ -1758,14 +1758,14 @@
       "title": "Crab boat sank at night off Washington",
       "views": 95.0,
       "ret": 44.7,
-      "score": -1.84
+      "score": -1.841
     },
     {
       "short_id": "ccf-20261102-07",
       "title": "Clinging to a flipped boat 12 miles out",
       "views": 33.0,
       "ret": 64.08,
-      "score": -1.9
+      "score": -1.901
     },
     {
       "short_id": "ccf-20261108-24",
@@ -1779,7 +1779,7 @@
       "title": "Dog hoisted from a sinking catamaran",
       "views": 14.0,
       "ret": 67.2,
-      "score": -2.191
+      "score": -2.192
     }
   ],
   "query_weights": {
@@ -1872,13 +1872,18 @@
     "Mars parachute test": 0.86,
     "editor manual": 1.31,
     "manual editor search": 1.15,
-    "manual": 1.14,
+    "Air Station Savannah rescue": 0.91,
+    "Air Station Miami rescue": 0.98,
+    "manual": 1.31,
     "Polar Star": 1.13,
     "editor web search": 1.3,
     "editor nasa search (long video, added by hand)": 1.09,
     "manual web search": 1.39,
     "hand": 1.27,
-    "hand-harvest": 1.0,
+    "hand-harvest": 1.01,
+    "Air Station Corpus Christi rescue": 0.9,
+    "Air Station Sitka rescue": 1.07,
+    "Air Station Astoria rescue": 0.97,
     "Navy flight deck": 1.09,
     "Saturn V launch": 0.84,
     "Space Shuttle launch": 1.05,
@@ -1894,10 +1899,6 @@
     "aviation_naval": 0.21
   },
   "qa_rejections_7d": [
-    {
-      "short_id": "ccf-20261203-48",
-      "notes": "Opens on an empty field, mostly prep close-ups, and ends on an empty range with an inspection line that does not resolve."
-    },
     {
       "short_id": "ccf-20261204-02",
       "notes": "The same night shot of the shrimp boat repeats five times in 19 s, and the sinking is never shown (ends on a letterboxed wide shot)."
@@ -1953,10 +1954,12 @@
     {
       "short_id": "ccf-20261205-04",
       "notes": "Commercial 'BORA Speedhorse' product label fills the frame in every blast shot, 15 to 27 s is formless smoke, and four EOD blast Shorts are already queued."
+    },
+    {
+      "short_id": "ccf-20261206-02",
+      "notes": "Grounded boat sits still in calm shallow water for the first 15 s with the hull cut off the frame edge, and the helmet-cam hoist that follows is routine. No visible danger, so it fails the viral bar."
     }
   ],
   "config_changed_at": "2026-12-06T04:15:58Z",
-  "changed": [
-    "query weights for 104 searches"
-  ]
+  "changed": []
 }
