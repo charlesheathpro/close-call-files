@@ -26,7 +26,7 @@
   "time_start": 4.02533,
   "aspect_ratio": "16:9",
   "id": "dvids-video-404941",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-06T08:50:20Z",
   "duration": 121.86,
   "source_file": {
@@ -82,5 +82,6 @@
     103.02,
     110.36,
     117.69
-  ]
+  ],
+  "pass_reason": "Vertical phone video pillarboxed in 720p, about 400 px wide once cropped; soft"
 }
