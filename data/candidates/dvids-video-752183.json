@@ -2,31 +2,63 @@
   "asset_id": "video:752183",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": "manual",
+  "matched_query": "EOD detonation",
   "title": "EOD detonates UXO at Edwards AFB",
   "description": "Members of the Explosive Ordnance Disposal unit, 812th Civil Engineer Squadron, 412th Test Wing, prepare unexploded ordnance and training munitions for demolition at the Precision Impact Range Area at Edwards Air Force Base, California, May 7. The 412th Test Wing uses the PIRA to conduct weapons and payload drops for flight tests. (Air Force video by Giancarlo Casem)",
-  "keywords": "",
-  "date": "",
-  "branch": "",
-  "unit_name": "",
-  "credit": "Giancarlo Casem, 412th Test Wing, via DVIDS (https://www.dvidshub.site/video/752183/eod-detonates-uxo-edwards-afb).';\n                navigator.clipboard.writeText(`${longForm ? boilerplate + ' ' : ''}${attribution}`);\n                return false;\n            };",
-  "category": "",
-  "page_url": "https://www.dvidshub.net/video/752183",
+  "keywords": "AFMC, Air Force Materiel Command, AFTC, 412th Test Wing, Air Force Test Center, 412TW, EOD, explosive ordnance disposal",
+  "date": "2020-05-07T00:00:00-04:00",
+  "date_published": "2020-05-11T17:53:18-04:00",
+  "branch": "Air Force",
+  "unit_name": "412th Test Wing",
+  "credit": "Giancarlo Casem",
+  "category": "Video Productions",
+  "virin": "200507-F-HC101-2001",
+  "location": {
+    "city": "Edwards Air Force Base",
+    "state": "California",
+    "country": "United States",
+    "state_abbreviation": "CA",
+    "country_abbreviation": "US"
+  },
+  "page_url": "https://www.dvidshub.net/video/752183/eod-detonates-uxo-edwards-afb",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-752183",
-  "status": "passed_over",
-  "harvested_at": "2026-12-05T09:34:34Z",
+  "status": "new",
+  "harvested_at": "2026-12-07T13:16:56Z",
   "duration": 59.86,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2005/DOD_107809877/DOD_107809877-1024x576-1769k.mp4",
-    "width": 1024,
-    "height": 576,
-    "duration": 59.861
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2005/DOD_107809877/DOD_107809877.mp4",
+    "width": 1440,
+    "height": 1080,
+    "bitrate": 9685,
+    "size": 73466925
   },
-  "transcript_source": "whisper",
-  "transcript": [],
+  "transcript_source": "captions",
+  "transcript": [
+    {
+      "s": 0.14,
+      "e": 2.97,
+      "text": "(energetic music)"
+    },
+    {
+      "s": 52.28,
+      "e": 53.61,
+      "text": "(bomb bangs)"
+    },
+    {
+      "s": 53.61,
+      "e": 56.44,
+      "text": "(energetic music)"
+    },
+    {
+      "s": 57.39,
+      "e": 59.74,
+      "text": "(screen beeps)"
+    }
+  ],
   "scene_cuts": [
     6.05,
     6.46,
@@ -64,6 +96,5 @@
     50.09,
     53.8,
     57.51
-  ],
-  "pass_reason": "576p, burned-in captions on most shots, distant smoke column"
+  ]
 }
