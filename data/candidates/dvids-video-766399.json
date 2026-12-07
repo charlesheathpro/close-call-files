@@ -1,37 +1,49 @@
 {
   "asset_id": "video:766399",
   "source": "dvids",
-  "lane": "hazards",
-  "matched_query": "rss-tag",
+  "lane": "aviation_naval",
+  "matched_query": "controlled detonation",
   "title": "EOD detonation",
   "description": "A U.S. Air Force Explosive Ordnance Disposal team with the 379th Expeditionary Civil Engineer Squadron perform a controlled detonation at Al Udeid Air Base, Qatar, Sept. 4, 2020. EOD Airmen are trained to detect, disarm, detonate and dispose of explosive threats all over the world. (U.S. Air Force video by Senior Airman Frank Rohrig)",
-  "keywords": "",
-  "date": "09.04.2020",
-  "date_published": "09.20.2020 04:20",
-  "branch": "",
+  "keywords": "detonation, Al Udeid, 379th ECES, EOD",
+  "date": "2020-09-04T00:00:00-04:00",
+  "date_published": "2020-09-20T04:20:52-04:00",
+  "branch": "Air Force",
   "unit_name": "United States Air Forces Central",
-  "credit": "Video by Senior Airman Frank Rohrig, United States Air Forces Central",
-  "category": "",
+  "credit": "Senior Airman Frank Rohrig",
+  "category": "B-Roll",
   "virin": "200904-F-EM228-7001",
   "location": {
-    "text": "QA"
+    "city": "",
+    "state": "",
+    "country": "Qatar",
+    "state_abbreviation": null,
+    "country_abbreviation": "QA"
   },
   "page_url": "https://www.dvidshub.net/video/766399/eod-detonation",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
-  "aspect_ratio": "",
+  "aspect_ratio": "16:9",
   "id": "dvids-video-766399",
-  "status": "passed_over",
-  "harvested_at": "2026-12-01T16:49:09Z",
+  "status": "new",
+  "harvested_at": "2026-12-07T13:04:43Z",
   "duration": 40.43,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2009/DOD_107979368/DOD_107979368-1024x576-1769k.mp4",
-    "width": 1024,
-    "height": 576
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2009/DOD_107979368/DOD_107979368.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 9861,
+    "size": 50445488
   },
   "transcript_source": "whisper",
-  "transcript": [],
+  "transcript": [
+    {
+      "s": 3.95,
+      "e": 8.07,
+      "text": "Hey, hey, y'all remember message."
+    }
+  ],
   "scene_cuts": [
     2.2,
     3.5,
@@ -86,6 +98,5 @@
     33.69,
     36.18,
     38.68
-  ],
-  "pass_reason": "small distant blast, thin story"
+  ]
 }
