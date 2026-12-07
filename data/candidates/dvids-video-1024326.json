@@ -1,37 +1,84 @@
 {
   "asset_id": "video:1024326",
   "source": "dvids",
-  "lane": "hazards",
-  "matched_query": "rss-tag",
+  "lane": "aviation_naval",
+  "matched_query": "explosive breach",
   "title": "41st CEC-A Demolition Range",
   "description": "Soldiers assigned to the 41st Combat Engineer Company - Armored, 1st Armored Brigade Combat Team, 1st Infantry Division, certify Soldiers detonating the Antipersonnel Obstacle Breaching System (ABOPS), Improvised platter explosive, and M1A2E1 Bangalore Torpedo during a demolition range at Fort Riley, Kansas, Sept. 23, 2026. These detonation systems allow the engineers to clear minefields, pathway obstructions, and attacks from any side of a light armored vehicle with or without a drone. (U.S. Army video by Sgt. Chase Murray)",
-  "keywords": "",
-  "date": "09.23.2026",
-  "date_published": "09.24.2026 11:34",
-  "branch": "",
+  "keywords": "demolition, Big Red One, 1ID, engineer, 1st Infantry Division, 41st CEC-A",
+  "date": "2026-09-23T00:00:00-04:00",
+  "date_published": "2026-09-24T11:34:31-04:00",
+  "branch": "Army",
   "unit_name": "19th Public Affairs Detachment",
-  "credit": "Video by Sgt. Chase Murray, 19th Public Affairs Detachment",
-  "category": "",
+  "credit": "Sgt. Chase Murray",
+  "category": "Video Productions",
   "virin": "260923-A-OX940-7821",
   "location": {
-    "text": "FORT RILEY, KANSAS, US"
+    "city": "Fort Riley",
+    "state": "Kansas",
+    "country": "United States",
+    "state_abbreviation": "KS",
+    "country_abbreviation": "US"
   },
   "page_url": "https://www.dvidshub.net/video/1024326/41st-cec-demolition-range",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
-  "aspect_ratio": "",
+  "aspect_ratio": "16:9",
   "id": "dvids-video-1024326",
-  "status": "passed_over",
-  "harvested_at": "2026-12-01T16:53:10Z",
+  "status": "new",
+  "harvested_at": "2026-12-07T14:14:11Z",
   "duration": 52.82,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2609/DOD_112005102/DOD_112005102.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "bitrate": 0,
+    "size": 63148032
   },
-  "transcript_source": "whisper",
-  "transcript": [],
+  "transcript_source": "captions",
+  "transcript": [
+    {
+      "s": 10.34,
+      "e": 12.34,
+      "text": "One team leader , you're gonna walk"
+    },
+    {
+      "s": 12.34,
+      "e": 11.92,
+      "text": "with her back ."
+    },
+    {
+      "s": 16.17,
+      "e": 18.23,
+      "text": "Emergency safety pin , pull it out ."
+    },
+    {
+      "s": 23.67,
+      "e": 25.89,
+      "text": "If you pull the safety pin and you pull"
+    },
+    {
+      "s": 25.89,
+      "e": 28.22,
+      "text": "that pin , you have 25 seconds to move"
+    },
+    {
+      "s": 28.22,
+      "e": 29.42,
+      "text": "back 25 m ."
+    },
+    {
+      "s": 43.93,
+      "e": 44.93,
+      "text": "Oh"
+    },
+    {
+      "s": 48.0,
+      "e": 49.48,
+      "text": "Another single blast , yep ."
+    }
+  ],
   "scene_cuts": [
     0.4,
     3.14,
@@ -67,6 +114,5 @@
     44.14,
     47.41,
     50.68
-  ],
-  "pass_reason": "watermark bug on every shot, small blasts, mostly soldiers walking"
+  ]
 }
