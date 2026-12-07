@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261207-08",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "dvids-video-652550",
   "lane": "aviation_naval",
   "story_type": "Air Force Reserve bomb disposal team detonates a 500 lb MK-82 bomb on a range, fireballs filmed across the field",
@@ -43,7 +43,7 @@
     },
     {
       "claim": "Patriot Warrior is the Air Force Reserve's premier exercise",
-      "source_quote": "Patriot Warrior is Air Force Reserve Command\u2019s premier exercise"
+      "source_quote": "Patriot Warrior is Air Force Reserve Command’s premier exercise"
     }
   ],
   "line_shots": [
@@ -153,14 +153,14 @@
       {
         "start": 276.0,
         "end": 278.4,
-        "layout": "fit",
+        "layout": "crop",
         "crop_x": 0.5
       },
       {
         "start": 240.6,
         "end": 243.6,
-        "layout": "fit",
-        "crop_x": 0.5
+        "layout": "crop",
+        "crop_x": 0.45
       }
     ]
   ]
