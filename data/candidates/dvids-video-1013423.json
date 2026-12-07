@@ -2,34 +2,48 @@
   "asset_id": "video:1013423",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": "manual",
+  "matched_query": "SINKEX",
   "title": "U.S. joint forces and allies conduct SINKEX in support of VALIANT SHIELD 2026",
   "description": "U.S. joint forces and allies conduct a live-fire sinking exercise (SINKEX) in support of VALIANT SHIELD 2026 while underway in the Philippine Sea, June 27, 2026. Air, surface and subsurface assets conducted coordinated strikes, allowing crews to sharpen critical skills in weapons employment and target engagement under realistic conditions that no simulator can fully replicate. (U.S. Navy video by Chief Mass Communication Specialist Ramon Go)",
-  "keywords": "",
-  "date": "07.02.2026",
-  "branch": "",
-  "unit_name": "Ramon Go",
-  "credit": "U.S. Navy video by Chief Mass Communication Specialist Ramon Go",
+  "keywords": "sinking, sunk, SINKEX, Valiant Shield, guam, Pacific",
+  "date": "2026-07-02T00:00:00-04:00",
+  "date_published": "2026-07-02T22:18:42-04:00",
+  "branch": "Navy",
+  "unit_name": "Commander, U.S. Pacific Fleet",
+  "credit": "Ramon Go",
   "category": "Video Productions",
+  "virin": "260702-N-N0801-1001",
   "location": {
-    "city": "United States",
-    "raw": "UNITED STATES"
+    "city": "",
+    "state": "",
+    "country": "United States",
+    "state_abbreviation": null,
+    "country_abbreviation": "US"
   },
   "page_url": "https://www.dvidshub.net/video/1013423/us-joint-forces-and-allies-conduct-sinkex-support-valiant-shield-2026",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-1013423",
-  "status": "used",
-  "harvested_at": "2026-11-19T01:22:29Z",
+  "status": "new",
+  "harvested_at": "2026-12-07T23:54:06Z",
   "duration": 93.7,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2607/DOD_111817859/DOD_111817859.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "bitrate": 0,
+    "size": 99362129
   },
-  "transcript_source": "whisper",
-  "transcript": [],
+  "transcript_source": "captions",
+  "transcript": [
+    {
+      "s": 26.15,
+      "e": 26.46,
+      "text": "Is that"
+    }
+  ],
   "scene_cuts": [
     7.07,
     9.27,
@@ -37,6 +51,7 @@
     33.47,
     35.6,
     38.8,
+    54.8,
     56.33,
     58.8,
     61.2,
@@ -73,6 +88,5 @@
     78.64,
     84.46,
     90.29
-  ],
-  "used_by": "ccf-20261118-10"
+  ]
 }

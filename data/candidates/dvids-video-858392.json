@@ -2,33 +2,39 @@
   "asset_id": "video:858392",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": "rss-tag",
+  "matched_query": "SINKEX",
   "title": "Atlantic Thunder 2022",
   "description": "Combined U.S. and U.K. forces fired upon and sunk the decommissioned ex-USS Boone (FFG 28), Sept. 7 during Atlantic Thunder 22, a sinking exercise (SINKEX) to gain proficiency in tactics, targeting and live firing against a surface target at sea. Prior to being transported for participation in a sinking exercise, each vessel undergoes a rigorous cleaning process for environmental safety. Aligned with U.K. Ministry of Defense environmental policy, robust monitoring was conducted above and below the sea’s surface with trained personnel using specialized equipment to reduce the overall risk of inadvertently impacting the marine environment and marine mammals during the SINKEX. For over 80 years, U.S. Naval Forces Europe-U.S. Naval Forces Africa (NAVEUR-NAVAF) has forged strategic relationships with allies and partners, leveraging a foundation of shared values to preserve security and stability.",
-  "keywords": "",
-  "date": "09.07.2022",
-  "date_published": "09.07.2022",
-  "branch": "",
+  "keywords": "SINKEX, United States, United Kingdom",
+  "date": "2022-09-07T00:00:00-04:00",
+  "date_published": "2022-09-23T05:39:45-04:00",
+  "branch": "Navy",
   "unit_name": "U.S. Naval Forces Europe-Africa/U.S. Sixth Fleet",
-  "credit": "Video by Petty Officer 2nd Class Kaila Rasmussen, U.S. Naval Forces Europe-Africa/U.S. Sixth Fleet",
-  "category": "",
+  "credit": "Petty Officer 2nd Class Kaila Rasmussen",
+  "category": "Video Productions",
   "virin": "220907-N-NO901-2001",
   "location": {
-    "text": "ATLANTIC OCEAN"
+    "city": "",
+    "state": "",
+    "country": "Atlantic Ocean",
+    "state_abbreviation": null,
+    "country_abbreviation": "A9"
   },
   "page_url": "https://www.dvidshub.net/video/858392/atlantic-thunder-2022",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
-  "aspect_ratio": "",
+  "aspect_ratio": "16:9",
   "id": "dvids-video-858392",
-  "status": "used",
-  "harvested_at": "2026-12-02T00:42:44Z",
+  "status": "new",
+  "harvested_at": "2026-12-07T23:54:52Z",
   "duration": 53.92,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2209/DOD_109233709/DOD_109233709.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "bitrate": 0,
+    "size": 40325994
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -78,6 +84,5 @@
     45.07,
     48.41,
     51.75
-  ],
-  "used_by": "ccf-20261201-27"
+  ]
 }
