@@ -1,37 +1,49 @@
 {
   "asset_id": "video:792225",
   "source": "dvids",
-  "lane": "hazards",
-  "matched_query": "rss-tag",
+  "lane": "aviation_naval",
+  "matched_query": "controlled detonation",
   "title": "EOD detonations (b-roll)",
   "description": "The 386th Expeditionary Civil Engineer Squadron Explosive Ordnance Disposal flight completed a controlled detonation at Ali Al Salem Air Base, Kuwait, April 2, 2021.",
-  "keywords": "",
-  "date": "04.02.2021",
-  "date_published": "04.30.2021 06:23",
-  "branch": "",
+  "keywords": "detonation, 386 AEW, 386 ECES, ASAB, EOD, Kuwait",
+  "date": "2021-04-02T00:00:00-04:00",
+  "date_published": "2021-04-30T06:23:37-04:00",
+  "branch": "Air Force",
   "unit_name": "386th Air Expeditionary Wing",
-  "credit": "Video by Airman 1st Class Kaitlyn Ergish, 386th Air Expeditionary Wing",
-  "category": "",
+  "credit": "Airman 1st Class Kaitlyn Ergish",
+  "category": "B-Roll",
   "virin": "210402-F-CL785-001",
   "location": {
-    "text": "KW"
+    "city": "",
+    "state": "",
+    "country": "Kuwait",
+    "state_abbreviation": null,
+    "country_abbreviation": "KW"
   },
   "page_url": "https://www.dvidshub.net/video/792225/eod-detonations-b-roll",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
-  "aspect_ratio": "",
+  "aspect_ratio": "16:9",
   "id": "dvids-video-792225",
-  "status": "passed_over",
-  "harvested_at": "2026-12-01T16:48:35Z",
+  "status": "new",
+  "harvested_at": "2026-12-07T13:05:23Z",
   "duration": 137.11,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2104/DOD_108302610/DOD_108302610-1024x576-1769k.mp4",
-    "width": 1024,
-    "height": 576
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2104/DOD_108302610/DOD_108302610-1920x1080-6221k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 6224,
+    "size": 109668155
   },
   "transcript_source": "whisper",
-  "transcript": [],
+  "transcript": [
+    {
+      "s": 92.98,
+      "e": 94.98,
+      "text": "He said it's always easy."
+    }
+  ],
   "scene_cuts": [
     11.38,
     17.1,
@@ -80,6 +92,5 @@
     115.26,
     123.8,
     132.34
-  ],
-  "pass_reason": "same event as ccf-20261126-18 (blasting caps at sunset, Ali Al Salem)"
+  ]
 }
