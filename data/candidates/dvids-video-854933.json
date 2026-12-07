@@ -1,37 +1,49 @@
 {
   "asset_id": "video:854933",
   "source": "dvids",
-  "lane": "hazards",
-  "matched_query": "rss-tag",
+  "lane": "aviation_naval",
+  "matched_query": "EOD detonation",
   "title": "378th ECES - EOD conducts thermal effects detonation",
   "description": "The 378th Expeditionary Civil Engineer Squadron, hosted leadership team members from the 378th Air Expeditionary Wing for an immersion tour and detonation demonstrations, Aug. 18, 2022, at Prince Sultan Air Base, Kingdom of Saudi Arabia. (U.S. Air Force video Shannon Bowman)",
-  "keywords": "",
-  "date": "08.18.2022",
-  "date_published": "08.22.2022 01:56",
-  "branch": "",
+  "keywords": "378th Air Expeditionary Wing, 378th Expeditionary Civil Engineer Squadron, EOD, explosion",
+  "date": "2022-08-18T00:00:00-04:00",
+  "date_published": "2022-08-22T01:56:56-04:00",
+  "branch": "Air Force",
   "unit_name": "378th Air Expeditionary Wing",
-  "credit": "Video by Staff Sgt. Shannon Bowman, 378th Air Expeditionary Wing",
-  "category": "",
+  "credit": "Staff Sgt. Shannon Bowman",
+  "category": "Package",
   "virin": "220818-F-FT779-1015",
   "location": {
-    "text": "PRINCE SULTAN AIR BASE, SA"
+    "city": "Prince Sultan Air Base",
+    "state": "",
+    "country": "Saudi Arabia",
+    "state_abbreviation": null,
+    "country_abbreviation": "SA"
   },
   "page_url": "https://www.dvidshub.net/video/854933/378th-eces-eod-conducts-thermal-effects-detonation",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
-  "aspect_ratio": "",
+  "aspect_ratio": "16:9",
   "id": "dvids-video-854933",
-  "status": "passed_over",
-  "harvested_at": "2026-12-01T16:50:40Z",
+  "status": "new",
+  "harvested_at": "2026-12-07T13:19:19Z",
   "duration": 15.64,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2208/DOD_109178243/DOD_109178243.mp4",
-    "width": 3840,
-    "height": 2160
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2208/DOD_109178243/DOD_109178243-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 12978295
   },
-  "transcript_source": "whisper",
-  "transcript": [],
+  "transcript_source": "captions",
+  "transcript": [
+    {
+      "s": 0.0,
+      "e": 0.14,
+      "text": "Yeah ."
+    }
+  ],
   "scene_cuts": [
     4.71,
     7.59,
@@ -60,6 +72,5 @@
     12.77,
     13.72,
     14.67
-  ],
-  "pass_reason": "15 s with motion graphics"
+  ]
 }
