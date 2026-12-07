@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-06T22:50:00Z",
+  "at": "2026-12-07T02:16:43Z",
   "healthy": false,
   "numbers": {
     "dropped": 294,
     "uploaded": 356,
-    "passed": 177,
-    "needs_qa_at_start": 3,
-    "scheduled_next_48h": 4,
-    "scheduled_dec6_mt": 10,
-    "scheduled_dec7_mt": 1
+    "passed": 178,
+    "needs_qa_at_start": 1,
+    "scheduled_next_48h": 2
   },
   "found": [
-    "Dec 7 MT has 1 of 10 scheduled because YouTube's daily uploadLimitExceeded is active until 2026-12-07T02:44Z. That is an account cap, not a supply gap: 177 passed Shorts are waiting, so no editor pass was needed. The hourly upload run picks up again when the window reopens",
-    "Harvest (18:58Z), build, upload (22:03Z) and stats runs all landed in the last 30 hours; no build errors, no auth or upload_error alerts"
+    "Only 2 scheduled in the next 48h because YouTube's daily uploadLimitExceeded window runs until 2026-12-07T02:44Z (the account takes 10 uploads a day). That is an account cap, not a supply gap: 178 passed Shorts are waiting, so no editor pass was needed",
+    "Harvest (18:58Z), build (01:02Z), upload (01:03Z) and stats runs all landed; no build errors, no auth or upload_error alerts"
   ],
-  "fixed": []
+  "fixed": [
+    "Upload run triggered after the limit window reopened so Dec 7 fills right away"
+  ]
 }
