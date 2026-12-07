@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-07T04:26:27Z from 333 Shorts older than 48 hours)
+# Playbook (computed 2026-12-07T04:32:16Z from 333 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -52,6 +52,3 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261206-20: The launch itself crosses the vertical crop in under a second, so the hook's jet is barely seen; and ccf-20261206-24 tells the same catapult launch story with a clear afterburner shot. Dropped as the weaker duplicate.
 - ccf-20261206-21: Calm-water hoist cam with no sailboat or danger on screen, 22 seconds long; a routine hoist below the viral bar. Dropped.
 - ccf-20261206-26: Beautiful 4K slow motion, but it is a product demo: a drone boat making turns with no danger, no people and no turn in the story, so the outcome ('came through every turn upright') resolves nothing. No re-cut fixes that.
-
-## Changed tonight
-- query weights for 113 searches
