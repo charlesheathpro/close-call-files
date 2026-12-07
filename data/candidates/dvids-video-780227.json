@@ -26,7 +26,7 @@
   "time_start": 0.0,
   "aspect_ratio": "16:9",
   "id": "dvids-video-780227",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-07T13:10:59Z",
   "duration": 75.93,
   "source_file": {
@@ -90,5 +90,6 @@
     63.64,
     68.36,
     73.07
-  ]
+  ],
+  "pass_reason": "same MRAP blast test as ccf-20261207-04 (version with lower thirds)"
 }

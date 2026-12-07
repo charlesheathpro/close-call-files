@@ -26,7 +26,7 @@
   "time_start": 0.0,
   "aspect_ratio": "16:9",
   "id": "dvids-video-705185",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-07T13:06:45Z",
   "duration": 118.7,
   "source_file": {
@@ -311,5 +311,6 @@
     99.73,
     107.12,
     114.51
-  ]
+  ],
+  "pass_reason": "training feature"
 }

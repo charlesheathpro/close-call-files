@@ -26,7 +26,7 @@
   "time_start": 10.0434,
   "aspect_ratio": "16:9",
   "id": "dvids-video-350345",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-07T13:11:18Z",
   "duration": 75.21,
   "source_file": {
@@ -115,5 +115,6 @@
     64.61,
     68.65,
     72.69
-  ]
+  ],
+  "pass_reason": "training b-roll"
 }
