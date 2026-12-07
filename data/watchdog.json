@@ -1,10 +1,18 @@
 {
-  "at": "2026-12-07T06:30:00Z",
+  "at": "2026-12-07T10:25:44Z",
   "healthy": true,
-  "numbers": {"dropped": 294, "uploaded": 366, "passed": 168, "needs_qa_at_start": 3, "scheduled_next_48h": 11, "scheduled_by_day_mt": {"2026-12-06": 10, "2026-12-07": 10, "2026-12-08": 1}},
+  "numbers": {
+    "dropped": 295,
+    "uploaded": 366,
+    "passed": 171,
+    "scheduled_future_by_day_mt": {
+      "2026-12-08": 1,
+      "2026-12-07": 10
+    }
+  },
   "found": [
-    "Dec 8 has 1 scheduled only because YouTube's daily uploadLimitExceeded window runs until 2026-12-08T02:50Z; 168 passed Shorts are waiting and the upload run is on watch to fill Dec 8 when it reopens. Not a supply gap, so no editor pass",
-    "Harvest, build, upload and stats all landed in the last 30 h; no build errors; no auth or upload_error alerts"
+    "Dec 8 has 1 scheduled only because YouTube's uploadLimitExceeded window runs until 2026-12-08T02:50Z; 170+ passed Shorts are waiting and the 08:36Z upload run is on watch to fill Dec 8 when it reopens. Not a supply gap, so no editor pass",
+    "Harvest (Dec 6), builds, uploads and stats all landed in the last 30 h; no build errors; no auth or upload_error alerts"
   ],
   "fixed": []
 }
