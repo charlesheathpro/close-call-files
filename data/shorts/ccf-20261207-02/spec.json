@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261207-02",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "dvids-video-895078",
   "lane": "aviation_naval",
   "story_type": "vehicle airdrop test, camera rides the load out of a C-130 under cargo parachutes, one load lands on its side",
@@ -172,10 +172,16 @@
     ],
     [
       {
-        "start": 166.0,
-        "end": 168.4,
+        "start": 400.6,
+        "end": 403.2,
         "layout": "crop",
-        "crop_x": 0.5
+        "crop_x": 0.42
+      },
+      {
+        "start": 404.4,
+        "end": 407.0,
+        "layout": "crop",
+        "crop_x": 0.4
       },
       {
         "start": 173.6,
