@@ -26,7 +26,7 @@
   "time_start": 0.0,
   "aspect_ratio": "4:3",
   "id": "dvids-video-314971",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-07T12:57:31Z",
   "duration": 177.17,
   "source_file": {
@@ -69,5 +69,6 @@
     149.06,
     160.11,
     171.15
-  ]
+  ],
+  "pass_reason": "washed-out 640x480 hoist-cam fisheye; sea cliff hoists already saturated on the channel"
 }
