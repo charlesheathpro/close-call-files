@@ -1,36 +1,46 @@
 {
   "asset_id": "video:634130",
   "source": "dvids",
-  "lane": "hazards",
-  "matched_query": "rss",
+  "lane": "aviation_naval",
+  "matched_query": "water landing helicopter",
   "title": "Llano Flooding October 2018B-Roll",
   "description": "Members from the Texas Army National Guard and Texas Task Force 1 survey the area around the Llano River, October 2018. Members conducted rescue missions and assisted first responders in the area. (Video by Spc. Jason Archer, 100th MPAD)",
-  "keywords": "",
-  "date": "2018-10-19",
+  "keywords": "helicopter rescue, 100th MPAD, TXTF-1, Llano, texas task force 1, 2-149 Aviation, Texas Military Department, TMD, Swift Water, Texas Strong, rescue landing, 36th aviation, helicopter, National Guard, Army, Texas, Black Hawk, rescue, blackhawk, UH-60, fire fighters, ambulance",
+  "date": "2018-10-19T00:00:00-04:00",
+  "date_published": "2018-10-22T10:34:40-04:00",
+  "branch": "Army",
+  "unit_name": "100th Mobile Public Affairs Detachment",
+  "credit": "Spc. Jason Archer",
+  "category": "B-Roll",
   "virin": "181019-A-KI797-811",
-  "credit": "Video by Spc. Jason Archer, 100th Mobile Public Affairs Detachment",
   "location": {
-    "city": "LLANO, TEXAS, US"
+    "city": "Llano",
+    "state": "Texas",
+    "country": "United States",
+    "state_abbreviation": "TX",
+    "country_abbreviation": "US"
   },
-  "page_url": "https://www.dvidshub.net/video/634130",
+  "page_url": "https://www.dvidshub.net/video/634130/llano-flooding-october-2018b-roll",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-634130",
-  "status": "passed_over",
-  "harvested_at": "2026-12-04T13:02:20Z",
+  "status": "new",
+  "harvested_at": "2026-12-07T12:46:31Z",
   "duration": 361.34,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/1810/DOD_106136432/DOD_106136432.mp4",
     "width": 1920,
     "height": 1080,
-    "size": 395523332
+    "bitrate": 8650,
+    "size": 395518001
   },
   "transcript_source": "whisper",
   "transcript": [],
   "scene_cuts": [
     84.38,
-    104.81,
+    104.8,
     123.49,
     152.15,
     215.88,
@@ -45,7 +55,7 @@
     "silence_starts": [
       197.5,
       234.0,
-      327.0
+      327.1
     ],
     "silence_ends": [
       215.9,
@@ -71,6 +81,5 @@
     304.46,
     327.01,
     349.57
-  ],
-  "pass_reason": "aerial survey of the Llano River, no rescue on screen and no stated outcome"
+  ]
 }
