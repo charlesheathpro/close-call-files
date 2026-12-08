@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261208-02",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "dvids-video-1024746",
   "lane": "aviation_naval",
   "story_type": "night aerial refueling through night vision, Strike Eagles and a P-8 under a tanker boom",
@@ -68,16 +68,10 @@
     ],
     [
       {
-        "start": 86.0,
-        "end": 89.0,
+        "start": 85.5,
+        "end": 89.1,
         "layout": "crop",
         "crop_x": 0.15
-      },
-      {
-        "start": 56.0,
-        "end": 59.0,
-        "layout": "crop",
-        "crop_x": 0.52
       }
     ],
     [
@@ -138,32 +132,32 @@
     ],
     [
       {
-        "start": 148.4,
-        "end": 152.0,
+        "start": 146.0,
+        "end": 149.0,
         "layout": "crop",
         "crop_x": 0.5
       },
       {
-        "start": 162.4,
-        "end": 166.0,
+        "start": 161.4,
+        "end": 164.6,
         "layout": "crop",
         "crop_x": 0.5
       }
     ],
     [
       {
-        "start": 154.6,
-        "end": 158.0,
+        "start": 150.0,
+        "end": 153.8,
         "layout": "crop",
         "crop_x": 0.5
       },
       {
         "start": 143.0,
-        "end": 145.2,
+        "end": 145.6,
         "layout": "crop",
         "crop_x": 0.5
       }
     ]
   ],
-  "preview_ok": "Night vision footage is single-colour green and the tanker shots are dusk; checked every flagged frame: the jet, boom or P-8 is in frame in each."
+  "preview_ok": "QA r2: line 2 is now the Strike Eagles behind the tanker (jet was cut off the top edge), the boom-light blob in line 8 replaced with the P-8 under the boom. Night vision is single-colour green; jet, boom or P-8 in frame in every shot."
 }
