@@ -2,7 +2,7 @@
   "asset_id": "nasa:GRC-2024-CM-0121.1",
   "source": "nasa",
   "lane": "aviation_naval",
-  "matched_query": "drop test",
+  "matched_query": "editor nasa search",
   "title": "Zero-G Drop Tower (VOTY Cut)",
   "description": "A short version of the Zero-G Drop Tower capabilities documenting the unique experiment package drop process.",
   "keywords": "GRC-2024-CM-0121, Zero Gravity Research Facility, VOTY, Videographer of the Year Award Submission, documentation, drop tower, experiment, testing, facility, Zero G, 0g, short version, public tour video, lobby video",
@@ -17,12 +17,13 @@
   "time_start": 0.0,
   "id": "nasa-GRC-2024-CM-0121-1",
   "status": "passed_over",
-  "harvested_at": "2026-10-28T01:29:13Z",
+  "harvested_at": "2026-12-08T08:42:49Z",
   "duration": 196.91,
   "source_file": {
     "src": "https://images-assets.nasa.gov/video/GRC-2024-CM-0121.1/GRC-2024-CM-0121.1~orig.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "duration": 196.896708
   },
   "transcript_source": "whisper",
   "transcript": [
@@ -54,57 +55,37 @@
     {
       "s": 50.9,
       "e": 56.4,
-      "text": "The crane operator picks up the release mechanism, or A-frame, and positions it over the drop vehicle."
+      "text": "The crane operator picks up the release mechanism or A-frame and positions it over the drop vehicle."
     },
     {
       "s": 56.4,
       "e": 62.4,
-      "text": "The A-frame and drop vehicle are hooked together, and the crane operator moves the pair to the top of the vacuum chamber."
+      "text": "The A-frame and drop vehicle are hooked together and the crane operator moves the pair to the top of the vacuum chamber."
     },
     {
       "s": 63.4,
-      "e": 69.4,
-      "text": "The drop vehicle is suspended at the top of the chamber by a hinged plate, held closed by a specially designed bolt,"
-    },
-    {
-      "s": 69.4,
       "e": 71.9,
-      "text": "which will be fractured when the drop vehicle is released."
+      "text": "The drop vehicle is suspended at the top of the chamber by a hinged plate held closed by a specially designed bolt which will be fractured when the drop vehicle is released."
     },
     {
       "s": 71.9,
       "e": 78.9,
-      "text": "The crane lifts, moves, and lowers a steel dome over the A-frame and drop vehicle, sealing the vacuum chamber."
+      "text": "The crane lifts, moves, and lowers a steel dome over the A-frame and drop vehicle sealing the vacuum chamber."
     },
     {
       "s": 78.9,
-      "e": 84.9,
-      "text": "Two keyed steel rods are inserted through the dome to allow the technicians to pull the safety pins"
-    },
-    {
-      "s": 84.9,
       "e": 88.9,
-      "text": "once the air is removed from the chamber and the experiment is prepped."
+      "text": "Two keyed steel rods are inserted through the dome to allow the technicians to pull the safety pins once the air is removed from the chamber and the experiment is prepped."
     },
     {
       "s": 88.9,
-      "e": 94.9,
-      "text": "With five vacuum pumps located in the facility and the help of GRC's central process services,"
-    },
-    {
-      "s": 94.9,
       "e": 97.9,
-      "text": "air is pumped out to produce a vacuum."
+      "text": "With five vacuum pumps located in the facility and the help of GRC's central process services, air is pumped out to produce a vacuum."
     },
     {
       "s": 97.9,
-      "e": 104.4,
-      "text": "During the hour-long process, technicians monitor air pressure, which is reduced from normal atmospheric pressure,"
-    },
-    {
-      "s": 104.4,
       "e": 108.4,
-      "text": "about 760 tor, to about 0.1 tor."
+      "text": "During the hour-long process, technicians monitor air pressure which is reduced from normal atmospheric pressure, about 760 tor, to about 0.1 tor."
     },
     {
       "s": 108.4,
@@ -118,57 +99,47 @@
     },
     {
       "s": 120.4,
-      "e": 124.4,
-      "text": "The large electrical connector is pulled from the top of the drop vehicle,"
-    },
-    {
-      "s": 124.4,
       "e": 130.4,
-      "text": "and a hydraulic cylinder is activated that applies a load to the top of the hinged plate release mechanism."
+      "text": "The large electrical connector is pulled from the top of the drop vehicle and a hydraulic cylinder is activated that applies a load to the top of the hinged plate release mechanism."
     },
     {
       "s": 130.4,
-      "e": 135.9,
-      "text": "This load, combined with the weight of the drop vehicle, breaks the bolt holding the hinged plates closed,"
+      "e": 135.4,
+      "text": "This load, combined with the weight of the drop vehicle, breaks the bolt holding the hinged plates closed."
     },
     {
-      "s": 135.9,
-      "e": 139.9,
-      "text": "the drop vehicle free falls 432 feet."
+      "s": 135.4,
+      "e": 139.4,
+      "text": "The drop vehicle free falls 432 feet."
     },
     {
-      "s": 139.9,
-      "e": 145.9,
-      "text": "The experiment ends when it lands in a 20-foot-deep container full of expanded polystyrene beads."
+      "s": 139.4,
+      "e": 145.4,
+      "text": "The experiment ends when it lands in a 20-foot deep container full of expanded polystyrene beads."
     },
     {
-      "s": 145.9,
-      "e": 152.9,
+      "s": 145.4,
+      "e": 152.4,
       "text": "It's traveling about 113 miles per hour when it hits the deceleration material and is stopped in 12 to 15 feet."
     },
     {
-      "s": 152.9,
-      "e": 156.9,
-      "text": "Once the vacuum chamber has been vented back to standard atmospheric pressure,"
+      "s": 152.4,
+      "e": 163.4,
+      "text": "Once the vacuum chamber has been vented back to standard atmospheric pressure, the crane operator takes off the dome in A-frame and lowers a cable to the decelerator to retrieve the drop vehicle."
     },
     {
-      "s": 156.9,
-      "e": 163.9,
-      "text": "the crane operator takes off the dome in A-frame and lowers a cable to the decelerator to retrieve the drop vehicle."
-    },
-    {
-      "s": 163.9,
-      "e": 170.9,
+      "s": 163.4,
+      "e": 170.4,
       "text": "Technicians descend to the bottom of the shaft in an elevator and vacuum up the deceleration material around the drop vehicle."
     },
     {
-      "s": 170.9,
-      "e": 176.9,
+      "s": 170.4,
+      "e": 177.4,
       "text": "They attach the crane to the drop vehicle and lift it up through the vacuum chamber and back over to its stand on the shop floor."
     },
     {
-      "s": 176.9,
-      "e": 189.9,
+      "s": 177.4,
+      "e": 189.4,
       "text": "Next, the skins are removed and experiment data is downloaded to a hard drive and provided to the scientist or researcher to analyze exactly what happened during those 5.18 seconds of microgravity."
     }
   ],
@@ -265,5 +236,5 @@
     177.99,
     190.27
   ],
-  "pass_reason": "facility documentary, no event"
+  "pass_reason": "facility documentary, no drop on screen"
 }
