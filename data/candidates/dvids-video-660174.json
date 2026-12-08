@@ -1,34 +1,59 @@
 {
   "asset_id": "video:660174",
   "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": {
-    "q": "editor rss"
-  },
+  "lane": "hazards",
+  "matched_query": "demolition range",
   "title": "8th ESB Demolition Range",
   "description": "U.S. Marines with 8th Engineer Support Battalion, 2nd Marine Logistics Group conducted a live demolition range at Camp Lejeune, North Carolina, Feb. 7, 2019. Marines held the demolition familiarization range to sustain critical engineering knowledge and techniques. (U.S. Marine Corps video by Cpl. Jared Siniscalchi)",
-  "keywords": "",
-  "date": "02.07.2019",
-  "credit": "Video by Cpl. Jared Siniscalchi, 2nd Marine Logistics Group, via DVIDS (https://www.dvidshub.site/video/660174/8th-esb-demolition-range).",
+  "keywords": "demolition, 2nd Marine Logistics Group, 8th ESB, APOBS, explosives",
+  "date": "2019-02-07T00:00:00-05:00",
+  "date_published": "2019-02-16T09:49:41-05:00",
+  "branch": "Marines",
+  "unit_name": "2nd Marine Logistics Group",
+  "credit": "Cpl. Jared Siniscalchi",
+  "category": "Package",
+  "virin": "190207-M-NP551-0001",
+  "location": {
+    "city": "Camp Lejeune",
+    "state": "North Carolina",
+    "country": "United States",
+    "state_abbreviation": "NC",
+    "country_abbreviation": "US"
+  },
   "page_url": "https://www.dvidshub.net/video/660174/8th-esb-demolition-range",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
-  "location": {
-    "text": null
-  },
-  "virin": "190207-M-NP551-0001",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-660174",
-  "status": "passed_over",
-  "harvested_at": "2026-12-04T09:04:02Z",
+  "status": "new",
+  "harvested_at": "2026-12-08T04:55:44Z",
   "duration": 28.84,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1902/DOD_106458078/DOD_106458078-1024x576-1769k.mp4",
-    "width": 1024,
-    "height": 576
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1902/DOD_106458078/DOD_106458078.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 10116,
+    "size": 36907850
   },
-  "transcript_source": "whisper",
-  "transcript": [],
+  "transcript_source": "captions",
+  "transcript": [
+    {
+      "s": 0.36,
+      "e": 1.38,
+      "text": "(upbeat rock music)"
+    },
+    {
+      "s": 1.38,
+      "e": 6.38,
+      "text": "- Pull."
+    },
+    {
+      "s": 23.71,
+      "e": 26.55,
+      "text": "(loud explosions)"
+    }
+  ],
   "scene_cuts": [
     2.2,
     5.14,
@@ -58,7 +83,7 @@
     7.97,
     9.74,
     11.51,
-    13.29,
+    13.28,
     15.06,
     16.83,
     18.6,
@@ -66,7 +91,6 @@
     22.14,
     23.91,
     25.68,
-    27.46
-  ],
-  "pass_reason": "burned-in captions, 28 s"
+    27.45
+  ]
 }
