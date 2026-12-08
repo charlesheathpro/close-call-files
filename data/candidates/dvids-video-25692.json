@@ -1,73 +1,74 @@
 {
-  "asset_id": "video:25692",
-  "source": "dvids",
-  "lane": "hazards",
-  "matched_query": "detonation",
-  "title": "SVBIED Detonation",
-  "description": "B-roll of stationary vehicle borne improvised explosive device (SVBIED) being neutralized. Scenes include an Army robot attaching explosives to the SVBIED and the SVBIED exploding.",
-  "keywords": "Fort Stewart, 3rd Infantry Division, 3-17 Calvary",
-  "date": "2007-06-28T00:00:00-04:00",
-  "date_published": "2007-06-28T14:09:25-04:00",
-  "branch": "Army",
-  "unit_name": "1st Cavalry Division",
-  "credit": "Courtesy",
-  "category": "B-Roll",
-  "virin": null,
-  "location": {
-    "city": "Baghdad",
-    "state": "",
-    "country": "Iraq",
-    "state_abbreviation": null,
-    "country_abbreviation": "IQ"
-  },
-  "page_url": "https://www.dvidshub.net/video/25692/svbied-detonation",
-  "via": "DVIDS",
-  "license": "Public domain (U.S. government work)",
-  "time_start": 4.004,
-  "aspect_ratio": "4:3",
-  "id": "dvids-video-25692",
-  "status": "new",
-  "harvested_at": "2026-12-08T05:14:22Z",
-  "duration": 49.05,
-  "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/0706/DOD_100004944/DOD_100004944.mpg",
-    "width": 720,
-    "height": 480,
-    "bitrate": null,
-    "size": null
-  },
-  "transcript_source": "whisper",
-  "transcript": [],
-  "scene_cuts": [
-    4.0,
-    37.0
+ "asset_id": "video:25692",
+ "source": "dvids",
+ "lane": "hazards",
+ "matched_query": "detonation",
+ "title": "SVBIED Detonation",
+ "description": "B-roll of stationary vehicle borne improvised explosive device (SVBIED) being neutralized. Scenes include an Army robot attaching explosives to the SVBIED and the SVBIED exploding.",
+ "keywords": "Fort Stewart, 3rd Infantry Division, 3-17 Calvary",
+ "date": "2007-06-28T00:00:00-04:00",
+ "date_published": "2007-06-28T14:09:25-04:00",
+ "branch": "Army",
+ "unit_name": "1st Cavalry Division",
+ "credit": "Courtesy",
+ "category": "B-Roll",
+ "virin": null,
+ "location": {
+  "city": "Baghdad",
+  "state": "",
+  "country": "Iraq",
+  "state_abbreviation": null,
+  "country_abbreviation": "IQ"
+ },
+ "page_url": "https://www.dvidshub.net/video/25692/svbied-detonation",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "time_start": 4.004,
+ "aspect_ratio": "4:3",
+ "id": "dvids-video-25692",
+ "status": "passed_over",
+ "harvested_at": "2026-12-08T05:14:22Z",
+ "duration": 49.05,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/0706/DOD_100004944/DOD_100004944.mpg",
+  "width": 720,
+  "height": 480,
+  "bitrate": null,
+  "size": null
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  4.0,
+  37.0
+ ],
+ "drama_score": 100,
+ "audio": {
+  "silence_starts": [
+   0.0
   ],
-  "drama_score": 100,
-  "audio": {
-    "silence_starts": [
-      0.0
-    ],
-    "silence_ends": [
-      49.1
-    ]
-  },
-  "sheet": "data/candidates/dvids-video-25692.jpg",
-  "sheet_times": [
-    5.4,
-    8.18,
-    10.96,
-    13.75,
-    16.53,
-    19.32,
-    22.1,
-    24.88,
-    27.67,
-    30.45,
-    33.24,
-    36.02,
-    38.8,
-    41.59,
-    44.37,
-    47.16
+  "silence_ends": [
+   49.1
   ]
+ },
+ "sheet": "data/candidates/dvids-video-25692.jpg",
+ "sheet_times": [
+  5.4,
+  8.18,
+  10.96,
+  13.75,
+  16.53,
+  19.32,
+  22.1,
+  24.88,
+  27.67,
+  30.45,
+  33.24,
+  36.02,
+  38.8,
+  41.59,
+  44.37,
+  47.16
+ ],
+ "pass_reason": "grainy 2007 telephoto B&W, car bomb barely readable"
 }

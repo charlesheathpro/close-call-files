@@ -1,76 +1,77 @@
 {
-  "asset_id": "video:667112",
-  "source": "dvids",
-  "lane": "rescue",
-  "matched_query": "boat fire rescue",
-  "title": "Offutt Flood 20 Mar",
-  "description": "Shots of Missouri river flood waters on Offutt AFB Nebraska.  Video was shot from an Offutt AFB fire department rescue boat on 20 Mar 2019.",
-  "keywords": "Offutt AFB, Missouri River",
-  "date": "2019-03-20T00:00:00-04:00",
-  "date_published": "2019-03-22T13:16:34-04:00",
-  "branch": "Air Force",
-  "unit_name": "55th Wing",
-  "credit": "Kevin Schwandt",
-  "category": "B-Roll",
-  "virin": "190320-F-CV998-048",
-  "location": {
-    "city": "",
-    "state": "Nebraska",
-    "country": "United States",
-    "state_abbreviation": "NE",
-    "country_abbreviation": "US"
-  },
-  "page_url": "https://www.dvidshub.net/video/667112/offutt-flood-20-mar",
-  "via": "DVIDS",
-  "license": "Public domain (U.S. government work)",
-  "time_start": 0.0,
-  "aspect_ratio": "16:9",
-  "id": "dvids-video-667112",
-  "status": "new",
-  "harvested_at": "2026-12-06T08:51:48Z",
-  "duration": 264.21,
-  "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1903/DOD_106562978/DOD_106562978.mp4",
-    "width": 1280,
-    "height": 720,
-    "bitrate": 6935,
-    "size": 233568161
-  },
-  "transcript_source": "whisper",
-  "transcript": [
-    {
-      "s": 4.08,
-      "e": 6.08,
-      "text": "That one is great."
-    }
-  ],
-  "scene_cuts": [
-    57.69,
-    74.11,
-    203.67
-  ],
-  "drama_score": 62,
-  "audio": {
-    "silence_starts": [],
-    "silence_ends": []
-  },
-  "sheet": "data/candidates/dvids-video-667112.jpg",
-  "sheet_times": [
-    8.24,
-    24.72,
-    41.21,
-    57.69,
-    74.17,
-    90.65,
-    107.13,
-    123.62,
-    140.1,
-    156.58,
-    173.06,
-    189.54,
-    206.03,
-    222.51,
-    238.99,
-    255.47
-  ]
+ "asset_id": "video:667112",
+ "source": "dvids",
+ "lane": "rescue",
+ "matched_query": "boat fire rescue",
+ "title": "Offutt Flood 20 Mar",
+ "description": "Shots of Missouri river flood waters on Offutt AFB Nebraska.  Video was shot from an Offutt AFB fire department rescue boat on 20 Mar 2019.",
+ "keywords": "Offutt AFB, Missouri River",
+ "date": "2019-03-20T00:00:00-04:00",
+ "date_published": "2019-03-22T13:16:34-04:00",
+ "branch": "Air Force",
+ "unit_name": "55th Wing",
+ "credit": "Kevin Schwandt",
+ "category": "B-Roll",
+ "virin": "190320-F-CV998-048",
+ "location": {
+  "city": "",
+  "state": "Nebraska",
+  "country": "United States",
+  "state_abbreviation": "NE",
+  "country_abbreviation": "US"
+ },
+ "page_url": "https://www.dvidshub.net/video/667112/offutt-flood-20-mar",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "time_start": 0.0,
+ "aspect_ratio": "16:9",
+ "id": "dvids-video-667112",
+ "status": "passed_over",
+ "harvested_at": "2026-12-06T08:51:48Z",
+ "duration": 264.21,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/1903/DOD_106562978/DOD_106562978.mp4",
+  "width": 1280,
+  "height": 720,
+  "bitrate": 6935,
+  "size": 233568161
+ },
+ "transcript_source": "whisper",
+ "transcript": [
+  {
+   "s": 4.08,
+   "e": 6.08,
+   "text": "That one is great."
+  }
+ ],
+ "scene_cuts": [
+  57.69,
+  74.11,
+  203.67
+ ],
+ "drama_score": 62,
+ "audio": {
+  "silence_starts": [],
+  "silence_ends": []
+ },
+ "sheet": "data/candidates/dvids-video-667112.jpg",
+ "sheet_times": [
+  8.24,
+  24.72,
+  41.21,
+  57.69,
+  74.17,
+  90.65,
+  107.13,
+  123.62,
+  140.1,
+  156.58,
+  173.06,
+  189.54,
+  206.03,
+  222.51,
+  238.99,
+  255.47
+ ],
+ "pass_reason": "flood water from a boat, nothing resolves"
 }

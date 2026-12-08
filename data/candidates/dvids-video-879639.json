@@ -1,70 +1,71 @@
 {
-  "asset_id": "video:879639",
-  "source": "dvids",
-  "lane": "hazards",
-  "matched_query": "detonation",
-  "title": "Rotating Detonation Rocket Engine",
-  "description": "AFRL’s Rotating Detonation Rocket Engine (RDRE) program is developing more efficient, compact and stable combustor designs for Liquid Rocket Engines (LREs).\r\nThe technology development approach integrates the state-of-the-art Modeling & Simulation (M&S) and experiments. A combination of DoD High Performance Computing Center clusters and cutting-edge diagnostics are employed to advance this revolutionary technology as quickly as possible for transition to the warfighter.",
-  "keywords": "space, AFRL, RV, innovation, AFRLTECH, Rocket",
-  "date": "2023-04-12T00:00:00-04:00",
-  "date_published": "2023-04-14T11:42:07-04:00",
-  "branch": "Air Force",
-  "unit_name": "Air Force Research Laboratory",
-  "credit": "Bradley T Bowman",
-  "category": "Video Productions",
-  "virin": "230412-O-HW161-601",
-  "location": {
-    "city": "",
-    "state": "",
-    "country": "United States",
-    "state_abbreviation": null,
-    "country_abbreviation": "US"
-  },
-  "page_url": "https://www.dvidshub.net/video/879639/rotating-detonation-rocket-engine",
-  "via": "DVIDS",
-  "license": "Public domain (U.S. government work)",
-  "time_start": 0.0,
-  "aspect_ratio": "16:9",
-  "id": "dvids-video-879639",
-  "status": "new",
-  "harvested_at": "2026-12-08T05:15:05Z",
-  "duration": 89.1,
-  "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2304/DOD_109574837/DOD_109574837-1920x1080-9000k.mp4",
-    "width": 1920,
-    "height": 1080,
-    "bitrate": 0,
-    "size": 49692156
-  },
-  "transcript_source": "whisper",
-  "transcript": [],
-  "scene_cuts": [],
-  "drama_score": 100,
-  "audio": {
-    "silence_starts": [
-      79.8
-    ],
-    "silence_ends": [
-      89.1
-    ]
-  },
-  "sheet": "data/candidates/dvids-video-879639.jpg",
-  "sheet_times": [
-    2.77,
-    8.31,
-    13.84,
-    19.38,
-    24.92,
-    30.46,
-    35.99,
-    41.53,
-    47.07,
-    52.61,
-    58.14,
-    63.68,
-    69.22,
-    74.76,
-    80.29,
-    85.83
+ "asset_id": "video:879639",
+ "source": "dvids",
+ "lane": "hazards",
+ "matched_query": "detonation",
+ "title": "Rotating Detonation Rocket Engine",
+ "description": "AFRL\u2019s Rotating Detonation Rocket Engine (RDRE) program is developing more efficient, compact and stable combustor designs for Liquid Rocket Engines (LREs).\r\nThe technology development approach integrates the state-of-the-art Modeling & Simulation (M&S) and experiments. A combination of DoD High Performance Computing Center clusters and cutting-edge diagnostics are employed to advance this revolutionary technology as quickly as possible for transition to the warfighter.",
+ "keywords": "space, AFRL, RV, innovation, AFRLTECH, Rocket",
+ "date": "2023-04-12T00:00:00-04:00",
+ "date_published": "2023-04-14T11:42:07-04:00",
+ "branch": "Air Force",
+ "unit_name": "Air Force Research Laboratory",
+ "credit": "Bradley T Bowman",
+ "category": "Video Productions",
+ "virin": "230412-O-HW161-601",
+ "location": {
+  "city": "",
+  "state": "",
+  "country": "United States",
+  "state_abbreviation": null,
+  "country_abbreviation": "US"
+ },
+ "page_url": "https://www.dvidshub.net/video/879639/rotating-detonation-rocket-engine",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "time_start": 0.0,
+ "aspect_ratio": "16:9",
+ "id": "dvids-video-879639",
+ "status": "passed_over",
+ "harvested_at": "2026-12-08T05:15:05Z",
+ "duration": 89.1,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2304/DOD_109574837/DOD_109574837-1920x1080-9000k.mp4",
+  "width": 1920,
+  "height": 1080,
+  "bitrate": 0,
+  "size": 49692156
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [],
+ "drama_score": 100,
+ "audio": {
+  "silence_starts": [
+   79.8
+  ],
+  "silence_ends": [
+   89.1
   ]
+ },
+ "sheet": "data/candidates/dvids-video-879639.jpg",
+ "sheet_times": [
+  2.77,
+  8.31,
+  13.84,
+  19.38,
+  24.92,
+  30.46,
+  35.99,
+  41.53,
+  47.07,
+  52.61,
+  58.14,
+  63.68,
+  69.22,
+  74.76,
+  80.29,
+  85.83
+ ],
+ "pass_reason": "AFRL promo animation, no real engine footage"
 }
