@@ -1,7 +1,656 @@
 {
   "short_id": "ccf-20261208-18",
-  "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-08T21:37:14Z",
-  "error": "line 2: shots are 3.0, 3.4s even after extending, but the line needs 7.8s; give that line longer or more shots"
+  "revision": 2,
+  "status": "ok",
+  "built_at": "2026-12-08T21:51:02Z",
+  "duration": 40.416,
+  "source_resolution": "1920x1080",
+  "timeline": [
+    {
+      "text": "This stealth fighter is taking on fuel through a pipe, a few feet under a flying tanker.",
+      "start": 0.05,
+      "end": 5.27,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.328
+        },
+        {
+          "w": "stealth",
+          "s": 0.328,
+          "e": 0.816
+        },
+        {
+          "w": "fighter",
+          "s": 0.816,
+          "e": 1.303
+        },
+        {
+          "w": "is",
+          "s": 1.303,
+          "e": 1.442
+        },
+        {
+          "w": "taking",
+          "s": 1.442,
+          "e": 1.86
+        },
+        {
+          "w": "on",
+          "s": 1.86,
+          "e": 1.999
+        },
+        {
+          "w": "fuel",
+          "s": 1.999,
+          "e": 2.277
+        },
+        {
+          "w": "through",
+          "s": 2.277,
+          "e": 2.765
+        },
+        {
+          "w": "a",
+          "s": 2.765,
+          "e": 2.904
+        },
+        {
+          "w": "pipe,",
+          "s": 2.904,
+          "e": 3.252
+        },
+        {
+          "w": "a",
+          "s": 3.252,
+          "e": 3.391
+        },
+        {
+          "w": "few",
+          "s": 3.391,
+          "e": 3.6
+        },
+        {
+          "w": "feet",
+          "s": 3.6,
+          "e": 3.878
+        },
+        {
+          "w": "under",
+          "s": 3.878,
+          "e": 4.226
+        },
+        {
+          "w": "a",
+          "s": 4.226,
+          "e": 4.366
+        },
+        {
+          "w": "flying",
+          "s": 4.366,
+          "e": 4.783
+        },
+        {
+          "w": "tanker.",
+          "s": 4.783,
+          "e": 5.27
+        }
+      ]
+    },
+    {
+      "text": "A KC-135 tanker crew was refueling F-35s, November fourteenth, twenty twenty six.",
+      "start": 5.49,
+      "end": 13.316,
+      "words": [
+        {
+          "w": "A",
+          "s": 5.49,
+          "e": 5.711
+        },
+        {
+          "w": "KC-135",
+          "s": 5.711,
+          "e": 6.372
+        },
+        {
+          "w": "tanker",
+          "s": 6.372,
+          "e": 7.034
+        },
+        {
+          "w": "crew",
+          "s": 7.034,
+          "e": 7.474
+        },
+        {
+          "w": "was",
+          "s": 7.474,
+          "e": 7.805
+        },
+        {
+          "w": "refueling",
+          "s": 7.805,
+          "e": 8.797
+        },
+        {
+          "w": "F-35s,",
+          "s": 8.797,
+          "e": 9.458
+        },
+        {
+          "w": "November",
+          "s": 9.458,
+          "e": 10.34
+        },
+        {
+          "w": "fourteenth,",
+          "s": 10.34,
+          "e": 11.553
+        },
+        {
+          "w": "twenty",
+          "s": 11.553,
+          "e": 12.214
+        },
+        {
+          "w": "twenty",
+          "s": 12.214,
+          "e": 12.875
+        },
+        {
+          "w": "six.",
+          "s": 12.875,
+          "e": 13.316
+        }
+      ]
+    },
+    {
+      "text": "The boom operator steers a rigid boom with small wings on it and plugs it into a fuel door on top of the jet.",
+      "start": 13.536,
+      "end": 20.485,
+      "words": [
+        {
+          "w": "The",
+          "s": 13.536,
+          "e": 13.773
+        },
+        {
+          "w": "boom",
+          "s": 13.773,
+          "e": 14.089
+        },
+        {
+          "w": "operator",
+          "s": 14.089,
+          "e": 14.721
+        },
+        {
+          "w": "steers",
+          "s": 14.721,
+          "e": 15.194
+        },
+        {
+          "w": "a",
+          "s": 15.194,
+          "e": 15.352
+        },
+        {
+          "w": "rigid",
+          "s": 15.352,
+          "e": 15.747
+        },
+        {
+          "w": "boom",
+          "s": 15.747,
+          "e": 16.063
+        },
+        {
+          "w": "with",
+          "s": 16.063,
+          "e": 16.379
+        },
+        {
+          "w": "small",
+          "s": 16.379,
+          "e": 16.774
+        },
+        {
+          "w": "wings",
+          "s": 16.774,
+          "e": 17.168
+        },
+        {
+          "w": "on",
+          "s": 17.168,
+          "e": 17.326
+        },
+        {
+          "w": "it",
+          "s": 17.326,
+          "e": 17.484
+        },
+        {
+          "w": "and",
+          "s": 17.484,
+          "e": 17.721
+        },
+        {
+          "w": "plugs",
+          "s": 17.721,
+          "e": 18.116
+        },
+        {
+          "w": "it",
+          "s": 18.116,
+          "e": 18.274
+        },
+        {
+          "w": "into",
+          "s": 18.274,
+          "e": 18.59
+        },
+        {
+          "w": "a",
+          "s": 18.59,
+          "e": 18.748
+        },
+        {
+          "w": "fuel",
+          "s": 18.748,
+          "e": 19.064
+        },
+        {
+          "w": "door",
+          "s": 19.064,
+          "e": 19.379
+        },
+        {
+          "w": "on",
+          "s": 19.379,
+          "e": 19.537
+        },
+        {
+          "w": "top",
+          "s": 19.537,
+          "e": 19.774
+        },
+        {
+          "w": "of",
+          "s": 19.774,
+          "e": 19.932
+        },
+        {
+          "w": "the",
+          "s": 19.932,
+          "e": 20.169
+        },
+        {
+          "w": "jet.",
+          "s": 20.169,
+          "e": 20.485
+        }
+      ]
+    },
+    {
+      "text": "The F-35 pilot has to hold that exact spot under the tanker the whole time the fuel flows.",
+      "start": 20.705,
+      "end": 27.457,
+      "words": [
+        {
+          "w": "The",
+          "s": 20.705,
+          "e": 20.982
+        },
+        {
+          "w": "F-35",
+          "s": 20.982,
+          "e": 21.352
+        },
+        {
+          "w": "pilot",
+          "s": 21.352,
+          "e": 21.815
+        },
+        {
+          "w": "has",
+          "s": 21.815,
+          "e": 22.092
+        },
+        {
+          "w": "to",
+          "s": 22.092,
+          "e": 22.277
+        },
+        {
+          "w": "hold",
+          "s": 22.277,
+          "e": 22.647
+        },
+        {
+          "w": "that",
+          "s": 22.647,
+          "e": 23.017
+        },
+        {
+          "w": "exact",
+          "s": 23.017,
+          "e": 23.48
+        },
+        {
+          "w": "spot",
+          "s": 23.48,
+          "e": 23.85
+        },
+        {
+          "w": "under",
+          "s": 23.85,
+          "e": 24.312
+        },
+        {
+          "w": "the",
+          "s": 24.312,
+          "e": 24.59
+        },
+        {
+          "w": "tanker",
+          "s": 24.59,
+          "e": 25.144
+        },
+        {
+          "w": "the",
+          "s": 25.144,
+          "e": 25.422
+        },
+        {
+          "w": "whole",
+          "s": 25.422,
+          "e": 25.884
+        },
+        {
+          "w": "time",
+          "s": 25.884,
+          "e": 26.254
+        },
+        {
+          "w": "the",
+          "s": 26.254,
+          "e": 26.532
+        },
+        {
+          "w": "fuel",
+          "s": 26.532,
+          "e": 26.902
+        },
+        {
+          "w": "flows.",
+          "s": 26.902,
+          "e": 27.457
+        }
+      ]
+    },
+    {
+      "text": "Then the next jet slid in as the sun went down.",
+      "start": 27.677,
+      "end": 30.479,
+      "words": [
+        {
+          "w": "Then",
+          "s": 27.677,
+          "e": 27.98
+        },
+        {
+          "w": "the",
+          "s": 27.98,
+          "e": 28.207
+        },
+        {
+          "w": "next",
+          "s": 28.207,
+          "e": 28.51
+        },
+        {
+          "w": "jet",
+          "s": 28.51,
+          "e": 28.737
+        },
+        {
+          "w": "slid",
+          "s": 28.737,
+          "e": 29.04
+        },
+        {
+          "w": "in",
+          "s": 29.04,
+          "e": 29.192
+        },
+        {
+          "w": "as",
+          "s": 29.192,
+          "e": 29.343
+        },
+        {
+          "w": "the",
+          "s": 29.343,
+          "e": 29.57
+        },
+        {
+          "w": "sun",
+          "s": 29.57,
+          "e": 29.798
+        },
+        {
+          "w": "went",
+          "s": 29.798,
+          "e": 30.101
+        },
+        {
+          "w": "down.",
+          "s": 30.101,
+          "e": 30.479
+        }
+      ]
+    },
+    {
+      "text": "By the time the last fighter took its turn, it was dark.",
+      "start": 30.699,
+      "end": 34.066,
+      "words": [
+        {
+          "w": "By",
+          "s": 30.699,
+          "e": 30.849
+        },
+        {
+          "w": "the",
+          "s": 30.849,
+          "e": 31.074
+        },
+        {
+          "w": "time",
+          "s": 31.074,
+          "e": 31.373
+        },
+        {
+          "w": "the",
+          "s": 31.373,
+          "e": 31.597
+        },
+        {
+          "w": "last",
+          "s": 31.597,
+          "e": 31.897
+        },
+        {
+          "w": "fighter",
+          "s": 31.897,
+          "e": 32.42
+        },
+        {
+          "w": "took",
+          "s": 32.42,
+          "e": 32.72
+        },
+        {
+          "w": "its",
+          "s": 32.72,
+          "e": 32.944
+        },
+        {
+          "w": "turn,",
+          "s": 32.944,
+          "e": 33.318
+        },
+        {
+          "w": "it",
+          "s": 33.318,
+          "e": 33.468
+        },
+        {
+          "w": "was",
+          "s": 33.468,
+          "e": 33.692
+        },
+        {
+          "w": "dark.",
+          "s": 33.692,
+          "e": 34.066
+        }
+      ]
+    },
+    {
+      "text": "The tanker crew kept the F-35s fueled from daylight, through the sunset and into the night.",
+      "start": 34.286,
+      "end": 40.216,
+      "words": [
+        {
+          "w": "The",
+          "s": 34.286,
+          "e": 34.52
+        },
+        {
+          "w": "tanker",
+          "s": 34.52,
+          "e": 34.989
+        },
+        {
+          "w": "crew",
+          "s": 34.989,
+          "e": 35.301
+        },
+        {
+          "w": "kept",
+          "s": 35.301,
+          "e": 35.613
+        },
+        {
+          "w": "the",
+          "s": 35.613,
+          "e": 35.847
+        },
+        {
+          "w": "F-35s",
+          "s": 35.847,
+          "e": 36.237
+        },
+        {
+          "w": "fueled",
+          "s": 36.237,
+          "e": 36.705
+        },
+        {
+          "w": "from",
+          "s": 36.705,
+          "e": 37.017
+        },
+        {
+          "w": "daylight,",
+          "s": 37.017,
+          "e": 37.72
+        },
+        {
+          "w": "through",
+          "s": 37.72,
+          "e": 38.266
+        },
+        {
+          "w": "the",
+          "s": 38.266,
+          "e": 38.5
+        },
+        {
+          "w": "sunset",
+          "s": 38.5,
+          "e": 38.968
+        },
+        {
+          "w": "and",
+          "s": 38.968,
+          "e": 39.202
+        },
+        {
+          "w": "into",
+          "s": 39.202,
+          "e": 39.514
+        },
+        {
+          "w": "the",
+          "s": 39.514,
+          "e": 39.748
+        },
+        {
+          "w": "night.",
+          "s": 39.748,
+          "e": 40.216
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 40.43
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.017
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.3
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261208-18/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders-2/ccf-20261208-18-r2.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261208-18/ccf-20261208-18.mp4"
 }
