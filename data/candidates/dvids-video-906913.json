@@ -1,46 +1,133 @@
 {
   "asset_id": "video:906913",
   "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": "manual",
+  "lane": "hazards",
+  "matched_query": "demolition range",
   "title": "10th Brigade Engineer Battalion demolition range",
   "description": "Soldiers with the 10th Brigade Engineer Battalion, 1st Brigade, 3rd Infantry Division, conduct a demolition range at Fort Stewart, Georgia, Dec. 5, 2023. Combat engineers trained with infantry Soldiers to practice multiple types of breaching, trench making and wire clearing drills. (U.S. Army video by Pfc. Benjamin Hale)",
-  "keywords": "",
-  "date": "",
-  "branch": "",
-  "unit_name": "",
-  "credit": "U.S. Army video by Pfc. Benjamin Hale",
-  "category": "",
-  "page_url": "https://www.dvidshub.net/video/906913",
+  "keywords": "demolition, 3ID, Combat Engineer, 3rd ID, #ROTM",
+  "date": "2023-12-05T00:00:00-05:00",
+  "date_published": "2023-12-07T15:08:35-05:00",
+  "branch": "Army",
+  "unit_name": "50th Public Affairs Detachment",
+  "credit": "Pvt. Benjamin Hale",
+  "category": "Video Productions",
+  "virin": "231205-A-GJ082-3405",
+  "location": {
+    "city": "Fort Stewart",
+    "state": "Georgia",
+    "country": "United States",
+    "state_abbreviation": "GA",
+    "country_abbreviation": "US"
+  },
+  "page_url": "https://www.dvidshub.net/video/906913/10th-brigade-engineer-battalion-demolition-range",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "4:3",
   "id": "dvids-video-906913",
-  "status": "passed_over",
-  "harvested_at": "2026-12-05T08:52:16Z",
+  "status": "new",
+  "harvested_at": "2026-12-08T05:01:42Z",
   "duration": 51.21,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2312/DOD_110034058/DOD_110034058.mp4",
     "width": 1080,
     "height": 1980,
-    "duration": 51.208333
+    "bitrate": 0,
+    "size": 41083915
   },
-  "transcript_source": "whisper",
-  "transcript": [],
-  "scene_cuts": [
-    0.04,
-    8.33,
-    16.54,
-    19.46,
-    22.08,
-    25.42,
-    28.88,
-    32.62,
-    36.0,
-    41.21,
-    43.42
+  "transcript_source": "captions",
+  "transcript": [
+    {
+      "s": 8.42,
+      "e": 10.53,
+      "text": "We just did bangalore , uh improvised"
+    },
+    {
+      "s": 10.53,
+      "e": 12.97,
+      "text": "bangalore and improvised razer charges"
+    },
+    {
+      "s": 13.52,
+      "e": 15.63,
+      "text": "so the infantry company can breach uh"
+    },
+    {
+      "s": 15.63,
+      "e": 17.87,
+      "text": "concertina wire . And next , we're"
+    },
+    {
+      "s": 17.88,
+      "e": 20.39,
+      "text": "about to do some decor linear charges ."
+    },
+    {
+      "s": 20.48,
+      "e": 22.42,
+      "text": "Typically you'll have a task force"
+    },
+    {
+      "s": 22.42,
+      "e": 24.59,
+      "text": "engineer with an infantry company or a"
+    },
+    {
+      "s": 24.59,
+      "e": 26.65,
+      "text": "platoon or squad , but sometimes you"
+    },
+    {
+      "s": 26.65,
+      "e": 28.65,
+      "text": "don't . So this training right here"
+    },
+    {
+      "s": 28.65,
+      "e": 30.88,
+      "text": "just familiarizes the infantry on how"
+    },
+    {
+      "s": 30.89,
+      "e": 33.0,
+      "text": "to use these charges in the case that"
+    },
+    {
+      "s": 33.0,
+      "e": 35.11,
+      "text": "they don't have us . The objective of"
+    },
+    {
+      "s": 35.11,
+      "e": 37.33,
+      "text": "this training is to facilitate 16 fours"
+    },
+    {
+      "s": 37.33,
+      "e": 39.37,
+      "text": "infantry on how to reduce a wire"
+    },
+    {
+      "s": 39.38,
+      "e": 42.47,
+      "text": "obstacle and set off a razor charge"
+    },
+    {
+      "s": 42.48,
+      "e": 44.92,
+      "text": "properly . Hello . Hello . Hello ,"
+    },
+    {
+      "s": 49.46,
+      "e": 50.64,
+      "text": "that was so cool ."
+    }
   ],
-  "drama_score": 100,
+  "scene_cuts": [
+    0.04
+  ],
+  "drama_score": 84,
   "audio": {
     "silence_starts": [],
     "silence_ends": []
@@ -63,6 +150,5 @@
     42.79,
     45.95,
     49.12
-  ],
-  "pass_reason": "vertical feature, interviews and hand close-ups; single small distant blast"
+  ]
 }
