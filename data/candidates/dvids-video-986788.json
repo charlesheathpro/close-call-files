@@ -1,37 +1,74 @@
 {
   "asset_id": "video:986788",
   "source": "dvids",
-  "lane": "hazards",
-  "matched_query": "rss-tag",
+  "lane": "aviation_naval",
+  "matched_query": "demolition charge",
   "title": "U.S. Marines deployed to the Baltic Sea hone demolition capabilities",
   "description": "U.S. Marines with Combat Logistics Battalion 6, Combat Logistics Regiment 2, 2nd Marine Logistics Group, execute a demolition range during Exercise Freezing Winds 2025 in Syndalen, Finland, Nov. 10, 2025. CLB-6 conducted a demolition range to improve the battalion’s ability to clear obstacles and familiarize Marines with different types of explosive charges. Freezing Winds is conducted to increase interoperability between Marines, Finland, and NATO Allies by executing combined amphibious operations in and around the Baltic Sea littorals, and is part of a regularly occurring series of exercises in northern Europe that demonstrates the capability to deploy and train Marines and Sailors in support of the NATO Alliance. (U.S. Marine Corps video by Cpl. Apollo Wilson)",
-  "keywords": "",
-  "date": "11.10.2025",
-  "date_published": "11.10.2025",
-  "branch": "",
-  "unit_name": "Europe and Africa",
-  "credit": "Video by Cpl. Apollo Wilson, U.S. Marine Corps Forces, Europe and Africa",
-  "category": "",
+  "keywords": "demolition, Marine Rotational Force Europe, usmcnews, Freezing Winds, smoke, FW25, Freezing Winds 25",
+  "date": "2025-11-10T00:00:00-05:00",
+  "date_published": "2025-11-18T07:45:30-05:00",
+  "branch": "Marines",
+  "unit_name": "U.S. Marine Corps Forces, Europe and Africa",
+  "credit": "Cpl. Apollo Wilson",
+  "category": "B-Roll",
   "virin": "251110-M-RU058-1000",
   "location": {
-    "text": "FI"
+    "city": "",
+    "state": "",
+    "country": "Finland",
+    "state_abbreviation": null,
+    "country_abbreviation": "FI"
   },
   "page_url": "https://www.dvidshub.net/video/986788/us-marines-deployed-baltic-sea-hone-demolition-capabilities",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
-  "aspect_ratio": "",
+  "aspect_ratio": "16:9",
   "id": "dvids-video-986788",
-  "status": "used",
-  "harvested_at": "2026-12-02T00:43:59Z",
+  "status": "new",
+  "harvested_at": "2026-12-08T21:59:46Z",
   "duration": 30.61,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2511/DOD_111385444/DOD_111385444.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "bitrate": 0,
+    "size": 35951259
   },
   "transcript_source": "whisper",
-  "transcript": [],
+  "transcript": [
+    {
+      "s": 0.02,
+      "e": 10.79,
+      "text": "I'm not even kidding."
+    },
+    {
+      "s": 10.79,
+      "e": 15.79,
+      "text": "Oh, we don't actually compress it enough?"
+    },
+    {
+      "s": 15.79,
+      "e": 16.79,
+      "text": "We don't have to."
+    },
+    {
+      "s": 16.79,
+      "e": 17.79,
+      "text": "Okay, they're starting to compress it."
+    },
+    {
+      "s": 17.79,
+      "e": 18.79,
+      "text": "No, they're not."
+    },
+    {
+      "s": 18.79,
+      "e": 19.79,
+      "text": "Yeah, that's the most it's gonna."
+    }
+  ],
   "scene_cuts": [
     5.86,
     13.73,
@@ -67,6 +104,5 @@
     25.41,
     27.29,
     29.17
-  ],
-  "used_by": "ccf-20261201-28"
+  ]
 }
