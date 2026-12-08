@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-08T08:32:13Z from 343 Shorts older than 48 hours)
+# Playbook (computed 2026-12-08T14:08:43Z from 345 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -9,7 +9,7 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: army engineers' demolition training ends in a record blast (+0.42, 1 Shorts)
 - story: nasa engineer rides the back seat of an f/a-18: afterburner takeoff, roll and loop, cockpit camera (+0.42, 1 Shorts)
 - story: three men on a capsized hull in open water, life ring and line to a rescue boat (+0.42, 1 Shorts)
-- music: naval (+0.4, 20 Shorts)
+- music: naval (+0.41, 20 Shorts)
 - story: experimental jet first supersonic flight (+0.4, 1 Shorts)
 
 ## Do less of
@@ -17,15 +17,15 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: historic rocket test stand implosion (-0.48, 1 Shorts)
 - story: missing boaters clinging to a capsized hull (-0.47, 1 Shorts)
 - story: fighter intercept damages a drone, onboard camera (-0.47, 1 Shorts)
-- story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.46, 1 Shorts)
+- story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.45, 1 Shorts)
 - story: hurricane flood day, kids, elders and dogs airlifted by helicopter crews (-0.42, 1 Shorts)
-- story: volcano eruption (-0.4, 2 Shorts)
-- story: security camera catches a tornado strike (-0.4, 1 Shorts)
+- story: small plane down in a marsh, two people basket-hoisted, door camera (-0.41, 1 Shorts)
+- story: volcano eruption (-0.39, 2 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 174154 views, 102% watched
-- Whale dragging rope and a buoy off Maui: 20722 views, 109% watched
-- Parachuting to a sick sailor at sea: 48920 views, 78% watched
+- Raft in heavy seas, 40 miles out: 174166 views, 102% watched
+- Whale dragging rope and a buoy off Maui: 20807 views, 109% watched
+- Parachuting to a sick sailor at sea: 48923 views, 78% watched
 - Biggest blast on an Army base in 10 years: 24261 views, 89% watched
 - Flipped hull 11 miles out, 3 men on top: 47536 views, 81% watched
 
