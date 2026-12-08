@@ -1,83 +1,84 @@
 {
-  "asset_id": "video:37574",
-  "source": "dvids",
-  "lane": "hazards",
-  "matched_query": "detonation",
-  "title": "Soldiers Detonate Landmines",
-  "description": "B-roll of U.S. Army Soldiers detonating a large cashe of landmines. Scenes include Soldiers stacking up landmines, placing explosives between them and then detonating them which results in a large explosion.",
-  "keywords": "789th Ordance Company",
-  "date": "2008-04-13T00:00:00-04:00",
-  "date_published": "2008-04-13T15:35:18-04:00",
-  "branch": "Army",
-  "unit_name": "3rd Brigade Combat Team, 3rd Infantry Division",
-  "credit": "Courtesy",
-  "category": "B-Roll",
-  "virin": null,
-  "location": {
-    "city": "Besmayah",
-    "state": "",
-    "country": "Iraq",
-    "state_abbreviation": null,
-    "country_abbreviation": "IQ"
-  },
-  "page_url": "https://www.dvidshub.net/video/37574/soldiers-detonate-landmines",
-  "via": "DVIDS",
-  "license": "Public domain (U.S. government work)",
-  "time_start": 0.0,
-  "aspect_ratio": "4:3",
-  "id": "dvids-video-37574",
-  "status": "new",
-  "harvested_at": "2026-12-08T05:14:34Z",
-  "duration": 240.48,
-  "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/0804/DOD_100017754/DOD_100017754.mpg",
-    "width": 720,
-    "height": 480,
-    "bitrate": null,
-    "size": null
-  },
-  "transcript_source": "whisper",
-  "transcript": [],
-  "scene_cuts": [
-    2.7,
-    6.67,
-    9.94,
-    13.35,
-    17.75,
-    20.25,
-    38.84,
-    52.79,
-    75.78,
-    107.87,
-    133.63,
-    186.09
+ "asset_id": "video:37574",
+ "source": "dvids",
+ "lane": "hazards",
+ "matched_query": "detonation",
+ "title": "Soldiers Detonate Landmines",
+ "description": "B-roll of U.S. Army Soldiers detonating a large cashe of landmines. Scenes include Soldiers stacking up landmines, placing explosives between them and then detonating them which results in a large explosion.",
+ "keywords": "789th Ordance Company",
+ "date": "2008-04-13T00:00:00-04:00",
+ "date_published": "2008-04-13T15:35:18-04:00",
+ "branch": "Army",
+ "unit_name": "3rd Brigade Combat Team, 3rd Infantry Division",
+ "credit": "Courtesy",
+ "category": "B-Roll",
+ "virin": null,
+ "location": {
+  "city": "Besmayah",
+  "state": "",
+  "country": "Iraq",
+  "state_abbreviation": null,
+  "country_abbreviation": "IQ"
+ },
+ "page_url": "https://www.dvidshub.net/video/37574/soldiers-detonate-landmines",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "time_start": 0.0,
+ "aspect_ratio": "4:3",
+ "id": "dvids-video-37574",
+ "status": "used",
+ "harvested_at": "2026-12-08T05:14:34Z",
+ "duration": 240.48,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/0804/DOD_100017754/DOD_100017754.mpg",
+  "width": 720,
+  "height": 480,
+  "bitrate": null,
+  "size": null
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  2.7,
+  6.67,
+  9.94,
+  13.35,
+  17.75,
+  20.25,
+  38.84,
+  52.79,
+  75.78,
+  107.87,
+  133.63,
+  186.09
+ ],
+ "drama_score": 100,
+ "audio": {
+  "silence_starts": [
+   0.0
   ],
-  "drama_score": 100,
-  "audio": {
-    "silence_starts": [
-      0.0
-    ],
-    "silence_ends": [
-      2.7
-    ]
-  },
-  "sheet": "data/candidates/dvids-video-37574.jpg",
-  "sheet_times": [
-    7.5,
-    22.5,
-    37.5,
-    52.5,
-    67.49,
-    82.49,
-    97.49,
-    112.49,
-    127.49,
-    142.49,
-    157.49,
-    172.49,
-    187.48,
-    202.48,
-    217.48,
-    232.48
+  "silence_ends": [
+   2.7
   ]
+ },
+ "sheet": "data/candidates/dvids-video-37574.jpg",
+ "sheet_times": [
+  7.5,
+  22.5,
+  37.5,
+  52.5,
+  67.49,
+  82.49,
+  97.49,
+  112.49,
+  127.49,
+  142.49,
+  157.49,
+  172.49,
+  187.48,
+  202.48,
+  217.48,
+  232.48
+ ],
+ "used_by": "ccf-20261208-05"
 }
