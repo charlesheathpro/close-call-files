@@ -3,14 +3,14 @@
   "healthy": false,
   "numbers": {
     "dropped": 296,
-    "uploaded": 366,
-    "passed": 182,
+    "uploaded": 376,
+    "passed": 172,
     "needs_qa": 0,
     "needs_build": 0,
-    "scheduled_next_48h": 2,
+    "scheduled_next_48h": 11,
     "scheduled_future_by_day_mt": {
-      "2026-12-07": 2,
-      "2026-12-08": 1
+      "2026-12-08": 10,
+      "2026-12-09": 1
     }
   },
   "found": [
@@ -18,6 +18,6 @@
     "No upload run since 20:41Z (scheduled runs skipped or idle under the limit); harvest 23:42Z, stats 20:58Z and builds all landed; no build errors; no auth or upload_error alerts"
   ],
   "fixed": [
-    "Pushed triggers/upload after 02:50Z so uploads resume as soon as the limit lifts"
+    "Pushed triggers/upload at 02:48Z; the run uploaded 10 at 03:06Z, so Dec 8 (MT) now has 10 scheduled and 172 passed remain waiting"
   ]
 }
