@@ -2,7 +2,7 @@
   "asset_id": "nasa:cmasaw1_20260402015754_3",
   "source": "nasa",
   "lane": "aviation_naval",
-  "matched_query": "stage separation",
+  "matched_query": "Artemis II Orion",
   "title": "Artemis II Upper Stage Separation ",
   "description": "cmasaw1_20260402015754_3 (April 1, 2026) - The upper stage – or interim cryogenic propulsion stage – of the SLS (Space Launch System) rocket separates from the Orion spacecraft after helping to deliver Orion to space on April 1, 2026, for the Artemis II mission. The upper stage was then used as a target for Orion to maneuver around in a demonstration of the spacecraft's ability to perform proximity operations.",
   "keywords": "Artemis II, Artemis II mission, Artemis 2 mission, Orion, Space Launch System, Upper stage separation",
@@ -17,7 +17,7 @@
   "time_start": 0.0,
   "id": "nasa-cmasaw1-20260402015754-3",
   "status": "passed_over",
-  "harvested_at": "2026-11-19T01:59:29Z",
+  "harvested_at": "2026-12-08T05:06:59Z",
   "duration": 20.97,
   "source_file": {
     "src": "https://images-assets.nasa.gov/video/cmasaw1_20260402015754_3/cmasaw1_20260402015754_3~large.mp4",
@@ -62,5 +62,5 @@
     18.55,
     19.83
   ],
-  "pass_reason": "about ten seconds of action, then a static view of empty space; space queue already heavy"
+  "pass_reason": "striking but only 21 seconds; validator cannot fill even a 25 second Short without reusing shots"
 }
