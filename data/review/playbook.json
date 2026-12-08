@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-08T04:27:37Z",
+  "at": "2026-12-08T08:32:13Z",
   "mature": 343,
   "features": [
     {
@@ -113,6 +113,11 @@
       "effect": 0.32
     },
     {
+      "feature": "story: first flight of an experimental jet",
+      "n": 1,
+      "effect": 0.32
+    },
+    {
       "feature": "story: high-altitude jet in a pressure suit",
       "n": 1,
       "effect": 0.32
@@ -134,11 +139,6 @@
     },
     {
       "feature": "story: capsized boat, people in the water",
-      "n": 1,
-      "effect": 0.31
-    },
-    {
-      "feature": "story: first flight of an experimental jet",
       "n": 1,
       "effect": 0.31
     },
@@ -188,14 +188,14 @@
       "effect": 0.29
     },
     {
-      "feature": "story: submarine breaks up through arctic sea ice",
-      "n": 1,
+      "feature": "lane: aviation_naval",
+      "n": 128,
       "effect": 0.28
     },
     {
-      "feature": "lane: aviation_naval",
-      "n": 128,
-      "effect": 0.27
+      "feature": "story: submarine breaks up through arctic sea ice",
+      "n": 1,
+      "effect": 0.28
     },
     {
       "feature": "story: giant cargo plane",
@@ -803,11 +803,6 @@
       "effect": 0.0
     },
     {
-      "feature": "story: crippled spacecraft comes home: parachutes, splashdown, swimmers and helicopter pickup, historic tv",
-      "n": 1,
-      "effect": -0.0
-    },
-    {
       "feature": "story: offshore sailboat hoist with a destroyer refueling stop",
       "n": 1,
       "effect": -0.0
@@ -821,6 +816,11 @@
       "feature": "story: teens stranded on a navigation marker, swimmer tows them clear, basket hoist",
       "n": 1,
       "effect": -0.0
+    },
+    {
+      "feature": "story: crippled spacecraft comes home: parachutes, splashdown, swimmers and helicopter pickup, historic tv",
+      "n": 1,
+      "effect": -0.01
     },
     {
       "feature": "story: hoist from water",
@@ -1408,11 +1408,6 @@
       "effect": -0.13
     },
     {
-      "feature": "story: boater in the water hauled in on a heaving line and dragged over the rail of a rescue boat",
-      "n": 1,
-      "effect": -0.14
-    },
-    {
       "feature": "story: crewed moon rocket liftoff seen from a camera on the capsule",
       "n": 1,
       "effect": -0.14
@@ -1439,6 +1434,11 @@
     },
     {
       "feature": "story: aircraft firefighting drill on a burning mock mv-22 osprey",
+      "n": 1,
+      "effect": -0.15
+    },
+    {
+      "feature": "story: boater in the water hauled in on a heaving line and dragged over the rail of a rescue boat",
       "n": 1,
       "effect": -0.15
     },
@@ -1603,11 +1603,6 @@
       "effect": -0.19
     },
     {
-      "feature": "lane: rescue",
-      "n": 195,
-      "effect": -0.2
-    },
-    {
       "feature": "story: castaways on a remote cay for weeks, supply drop then basket hoist",
       "n": 1,
       "effect": -0.2
@@ -1621,6 +1616,11 @@
       "feature": "story: elderly man swept from his car into a flooded river, guard rescuer rides the hoist into the current",
       "n": 1,
       "effect": -0.2
+    },
+    {
+      "feature": "lane: rescue",
+      "n": 195,
+      "effect": -0.21
     },
     {
       "feature": "story: yacht sinking stern first, 13 people taken off by cutter",
@@ -1788,14 +1788,14 @@
       "effect": -0.46
     },
     {
-      "feature": "story: missing boaters clinging to a capsized hull",
+      "feature": "story: fighter intercept damages a drone, onboard camera",
       "n": 1,
       "effect": -0.47
     },
     {
-      "feature": "story: fighter intercept damages a drone, onboard camera",
+      "feature": "story: missing boaters clinging to a capsized hull",
       "n": 1,
-      "effect": -0.48
+      "effect": -0.47
     },
     {
       "feature": "story: historic rocket test stand implosion",
@@ -1812,37 +1812,37 @@
     {
       "short_id": "ccf-20261119-10",
       "title": "Raft in heavy seas, 40 miles out",
-      "views": 174127.0,
+      "views": 174154.0,
       "ret": 102.17,
-      "score": 2.603
+      "score": 2.604
     },
     {
       "short_id": "ccf-20261203-29",
       "title": "Whale dragging rope and a buoy off Maui",
-      "views": 20532.0,
+      "views": 20722.0,
       "ret": 109.43,
-      "score": 1.79
+      "score": 1.794
     },
     {
       "short_id": "ccf-20261115-27",
       "title": "Parachuting to a sick sailor at sea",
       "views": 48920.0,
       "ret": 77.79,
-      "score": 1.696
+      "score": 1.697
     },
     {
       "short_id": "ccf-20261117-26",
       "title": "Biggest blast on an Army base in 10 years",
       "views": 24261.0,
       "ret": 88.65,
-      "score": 1.689
+      "score": 1.69
     },
     {
       "short_id": "ccf-20261107-62",
       "title": "Flipped hull 11 miles out, 3 men on top",
       "views": 47536.0,
       "ret": 80.89,
-      "score": 1.67
+      "score": 1.671
     }
   ],
   "bottom": [
@@ -1854,32 +1854,32 @@
       "score": -1.823
     },
     {
+      "short_id": "ccf-20261203-01",
+      "title": "Russian jet dumps fuel on a US drone",
+      "views": 25.0,
+      "ret": 70.78,
+      "score": -1.862
+    },
+    {
       "short_id": "ccf-20261102-07",
       "title": "Clinging to a flipped boat 12 miles out",
       "views": 33.0,
       "ret": 64.08,
-      "score": -1.88
-    },
-    {
-      "short_id": "ccf-20261203-01",
-      "title": "Russian jet dumps fuel on a US drone",
-      "views": 23.0,
-      "ret": 70.78,
-      "score": -1.895
+      "score": -1.881
     },
     {
       "short_id": "ccf-20261108-24",
       "title": "Saturn V test tower comes down",
       "views": 60.0,
       "ret": 49.3,
-      "score": -1.925
+      "score": -1.926
     },
     {
       "short_id": "ccf-20261101-07",
       "title": "Dog hoisted from a sinking catamaran",
       "views": 14.0,
       "ret": 67.2,
-      "score": -2.168
+      "score": -2.169
     }
   ],
   "query_weights": {
@@ -2008,10 +2008,6 @@
   },
   "qa_rejections_7d": [
     {
-      "short_id": "ccf-20261204-22",
-      "notes": "Good edit, but the same MOAB 2003 test drop was already uploaded as ccf-20261119-41."
-    },
-    {
       "short_id": "ccf-20261204-26",
       "notes": "Same story and title as the uploaded 'Submarine breaks through Arctic ice' (ccf-20261119-32), and the sail is cut off the left edge in the opener."
     },
@@ -2066,10 +2062,12 @@
     {
       "short_id": "ccf-20261207-09",
       "notes": "Third SINKEX in this batch and the weakest: opens on a blurry thermal close-up with black redaction boxes, a split frame at 23 s, and the line about Japanese and U.S. forces firing from land, air and sea has no source quote. Ex-Fresno and ex-Ogden cover this story type with far better footage."
+    },
+    {
+      "short_id": "ccf-20261207-14",
+      "notes": "The whole source is ten minutes of the same smoking hulk from the air: no missile hit, no explosion, no sinking on screen, so the strike and sinking lines play over near-identical drifting smoke. A fifth SINKEX in the queue (19-22, 27-03, 07-11, 07-13 already passed), and two of its eight lines are "
     }
   ],
   "config_changed_at": "2026-12-08T04:27:37Z",
-  "changed": [
-    "query weights for 117 searches"
-  ]
+  "changed": []
 }
