@@ -1,32 +1,49 @@
 {
   "asset_id": "video:1006818",
   "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": "manual",
+  "lane": "hazards",
+  "matched_query": "demolition range",
   "title": "Secret Service Live-Fire Demolition Range B-Roll",
   "description": "Technical security investigators with the United States Secret Service conduct a demolition range on Marine Corps Base Quantico, May 11, 2026. This exercise showcased various explosive threats, including car bombs, pressure cooker bombs, explosive-vests, and C4, to help Secret Service and Department of Homeland Security employees better recognize and understand their effects. (U.S. Marine Corps video by Cpl. William Tucker)",
-  "keywords": "",
-  "date": "",
-  "branch": "",
-  "unit_name": "",
-  "credit": "U.S. Marine Corps video by Cpl. William Tucker",
-  "category": "",
-  "page_url": "https://www.dvidshub.net/video/1006818",
+  "keywords": "MCB Quantico, USSS; Demolition; Exercise; Security",
+  "date": "2026-05-11T00:00:00-04:00",
+  "date_published": "2026-05-14T10:58:17-04:00",
+  "branch": "Marines",
+  "unit_name": "Marine Corps Base Quantico",
+  "credit": "Cpl. William Tucker",
+  "category": "B-Roll",
+  "virin": "260511-M-VQ608-1001",
+  "location": {
+    "city": "Quantico",
+    "state": "Virginia",
+    "country": "United States",
+    "state_abbreviation": "VA",
+    "country_abbreviation": "US"
+  },
+  "page_url": "https://www.dvidshub.net/video/1006818/secret-service-live-fire-demolition-range-b-roll",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-1006818",
-  "status": "used",
-  "harvested_at": "2026-12-05T09:20:21Z",
+  "status": "new",
+  "harvested_at": "2026-12-08T05:04:36Z",
   "duration": 244.37,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2605/DOD_111702817/DOD_111702817.mp4",
     "width": 1920,
     "height": 1080,
-    "duration": 244.369125
+    "bitrate": 0,
+    "size": 298776651
   },
   "transcript_source": "whisper",
-  "transcript": [],
+  "transcript": [
+    {
+      "s": 0.0,
+      "e": 17.98,
+      "text": "Okay."
+    }
+  ],
   "scene_cuts": [
     8.88,
     15.89,
@@ -35,6 +52,7 @@
     37.29,
     50.38,
     56.39,
+    75.99,
     122.87,
     136.18,
     142.48,
@@ -157,6 +175,5 @@
     205.76,
     221.01,
     236.25
-  ],
-  "used_by": "ccf-20261205-04"
+  ]
 }
