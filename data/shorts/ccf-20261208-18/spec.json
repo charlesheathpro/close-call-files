@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261208-18",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "dvids-video-1031221",
   "lane": "aviation_naval",
   "story_type": "stealth fighters refuel from a tanker's boom from daylight through sunset into night, boom operator's window",
@@ -9,7 +9,7 @@
   "hook": "A stealth fighter, drinking fuel a few feet under a tanker.",
   "narration": [
     "This stealth fighter is taking on fuel through a pipe, a few feet under a flying tanker.",
-    "A KC-135 tanker was refueling F-35s on November fourteenth, twenty twenty six.",
+    "A KC-135 tanker crew was refueling F-35s, November fourteenth, twenty twenty six.",
     "The boom operator steers a rigid boom with small wings on it and plugs it into a fuel door on top of the jet.",
     "The F-35 pilot has to hold that exact spot under the tanker the whole time the fuel flows.",
     "[short pause] Then the next jet slid in as the sun went down.",
@@ -69,6 +69,18 @@
       {
         "start": 0.2,
         "end": 3.4,
+        "layout": "crop",
+        "crop_x": 0.5
+      },
+      {
+        "start": 7.3,
+        "end": 9.6,
+        "layout": "crop",
+        "crop_x": 0.65
+      },
+      {
+        "start": 13.4,
+        "end": 15.7,
         "layout": "crop",
         "crop_x": 0.5
       }
