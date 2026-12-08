@@ -1,17 +1,15 @@
 {
- "at": "2026-12-08T06:16:25Z",
+ "at": "2026-12-08T10:33:27Z",
  "healthy": true,
  "numbers": {
   "dropped": 297,
   "uploaded": 376,
-  "passed": 172,
-  "needs_qa": 0,
-  "needs_build": 0,
+  "passed": 173,
   "scheduled_next_48h": 11,
   "scheduled_by_day_mt": {
    "2026-12-08": 10,
    "2026-12-09": 1
   }
  },
- "notes": "Dec 9 gap is the YouTube daily upload limit (until 2026-12-09T03:07Z), with 172 passed Shorts waiting; the upload run after the window will fill it. No build errors, harvest 05:21Z, stats and uploads landed in the last 30 h."
+ "notes": "Dec 9 gap is the YouTube daily upload limit (until 2026-12-09T03:07Z) with 173 passed Shorts waiting; the upload run on watch fills it when the window reopens. No build errors; harvest 05:21Z, stats 08:30Z, upload run on watch since 05:23Z."
 }
