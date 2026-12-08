@@ -1,15 +1,16 @@
 {
- "at": "2026-12-08T14:25:26Z",
+ "at": "2026-12-08T18:19:51Z",
  "healthy": true,
  "numbers": {
-  "dropped": 298,
+  "dropped": 302,
   "uploaded": 376,
-  "passed": 174,
-  "scheduled_next_48h": 9,
+  "passed": 177,
+  "needs_build": 1,
+  "scheduled_next_48h": 7,
   "scheduled_by_day_mt": {
-   "2026-12-08": 8,
+   "2026-12-08": 10,
    "2026-12-09": 1
   }
  },
- "notes": "Dec 9 gap is the YouTube daily upload limit (until 2026-12-09T03:07Z), not supply: 174 passed Shorts waiting; the upload run fills Dec 9 when the window reopens. No repeated build errors (one line-length error on 08-03, dropped). Harvest 05:21Z, stats today, upload run 12:08Z."
+ "notes": "Dec 8 fully scheduled (10). Dec 9 gap is the YouTube daily upload limit (until 2026-12-09T03:07Z), not supply: 177 passed Shorts waiting, so no editor pass needed; the upload run fills Dec 9 when the window reopens. One build failure (ccf-20261208-10, line too long for footage), dropped. Harvest 05:21Z, stats and upload runs landing."
 }
