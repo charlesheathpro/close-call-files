@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-GSFC-20150501-SDO-m11864-Phoenix",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-09T01:12:34Z",
   "duration": 125.53,
   "source_file": {
@@ -68,5 +68,6 @@
     105.5,
     113.31,
     121.13
-  ]
+  ],
+  "pass_reason": "same story type as ccf-20261208-24 (solar edge eruption) and today's flare; release is two sentences"
 }
