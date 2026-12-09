@@ -1,9 +1,9 @@
 {
   "short_id": "ccf-20261208-26",
-  "revision": 1,
+  "revision": 2,
   "status": "ok",
-  "built_at": "2026-12-09T01:33:30Z",
-  "duration": 35.907,
+  "built_at": "2026-12-09T02:33:21Z",
+  "duration": 35.757,
   "source_resolution": "1920x1080",
   "timeline": [
     {
@@ -128,7 +128,7 @@
     {
       "text": "Engineers with Second Battalion, Second Marines were running a demolition range, turning factory made charges into whatever explosives they needed.",
       "start": 8.661,
-      "end": 18.462,
+      "end": 18.461,
       "words": [
         {
           "w": "Engineers",
@@ -228,18 +228,18 @@
         {
           "w": "needed.",
           "s": 17.93,
-          "e": 18.462
+          "e": 18.461
         }
       ]
     },
     {
       "text": "That black sheet is a blast blanket. It catches debris, so the team can stack in tight.",
-      "start": 18.682,
+      "start": 18.681,
       "end": 24.301,
       "words": [
         {
           "w": "That",
-          "s": 18.682,
+          "s": 18.681,
           "e": 18.994
         },
         {
@@ -265,11 +265,11 @@
         {
           "w": "blast",
           "s": 20.086,
-          "e": 20.477
+          "e": 20.476
         },
         {
           "w": "blanket.",
-          "s": 20.477,
+          "s": 20.476,
           "e": 21.101
         },
         {
@@ -429,11 +429,11 @@
         {
           "w": "the",
           "s": 30.147,
-          "e": 30.334
+          "e": 30.333
         },
         {
           "w": "hole",
-          "s": 30.334,
+          "s": 30.333,
           "e": 30.583
         },
         {
@@ -454,74 +454,74 @@
       ]
     },
     {
-      "text": "The second charge went off, and the Marines pushed forward through the smoke.",
+      "text": "The second charge went off, and the team moved out across the range.",
       "start": 31.426,
-      "end": 35.707,
+      "end": 35.557,
       "words": [
         {
           "w": "The",
           "s": 31.426,
-          "e": 31.623
+          "e": 31.647
         },
         {
           "w": "second",
-          "s": 31.623,
-          "e": 32.018
+          "s": 31.647,
+          "e": 32.09
         },
         {
           "w": "charge",
-          "s": 32.018,
-          "e": 32.414
+          "s": 32.09,
+          "e": 32.532
         },
         {
           "w": "went",
-          "s": 32.414,
-          "e": 32.677
+          "s": 32.532,
+          "e": 32.828
         },
         {
           "w": "off,",
-          "s": 32.677,
-          "e": 32.941
+          "s": 32.828,
+          "e": 33.123
         },
         {
           "w": "and",
-          "s": 32.941,
-          "e": 33.138
+          "s": 33.123,
+          "e": 33.344
         },
         {
           "w": "the",
-          "s": 33.138,
-          "e": 33.336
+          "s": 33.344,
+          "e": 33.565
         },
         {
-          "w": "Marines",
-          "s": 33.336,
-          "e": 33.797
+          "w": "team",
+          "s": 33.565,
+          "e": 33.86
         },
         {
-          "w": "pushed",
-          "s": 33.797,
-          "e": 34.192
+          "w": "moved",
+          "s": 33.86,
+          "e": 34.229
         },
         {
-          "w": "forward",
-          "s": 34.192,
-          "e": 34.653
+          "w": "out",
+          "s": 34.229,
+          "e": 34.451
         },
         {
-          "w": "through",
-          "s": 34.653,
-          "e": 35.114
+          "w": "across",
+          "s": 34.451,
+          "e": 34.893
         },
         {
           "w": "the",
-          "s": 35.114,
-          "e": 35.312
+          "s": 34.893,
+          "e": 35.115
         },
         {
-          "w": "smoke.",
-          "s": 35.312,
-          "e": 35.707
+          "w": "range.",
+          "s": 35.115,
+          "e": 35.558
         }
       ]
     }
@@ -533,15 +533,15 @@
     },
     "duration": {
       "ok": true,
-      "value": 35.93
+      "value": 35.77
     },
     "av_sync": {
       "ok": true,
-      "value": 0.026
+      "value": 0.009
     },
     "fits_narration": {
       "ok": true,
-      "value": 0.23
+      "value": 0.21
     },
     "loudness": {
       "ok": true,
@@ -549,7 +549,7 @@
     },
     "true_peak": {
       "ok": true,
-      "value": -2.4
+      "value": -2.2
     },
     "dead_air": {
       "ok": true,
@@ -571,6 +571,6 @@
   },
   "failed_checks": [],
   "render_sheet": "data/shorts/ccf-20261208-26/render_sheet.jpg",
-  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders-2/ccf-20261208-26-r1.mp4",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders-2/ccf-20261208-26-r2.mp4",
   "local_path": "/home/runner/work/_temp/ccf/ccf-20261208-26/ccf-20261208-26.mp4"
 }
