@@ -1,17 +1,17 @@
 {
- "at": "2026-12-08T22:18:29Z",
+ "at": "2026-12-09T02:35:00Z",
  "healthy": true,
  "numbers": {
-  "dropped": 306,
+  "dropped": 307,
   "uploaded": 376,
-  "passed": 182,
+  "passed": 185,
   "needs_qa": 0,
-  "needs_build": 0,
-  "scheduled_next_48h": 4,
+  "needs_build": 4,
+  "scheduled_next_48h": 2,
   "scheduled_by_day_mt": {
    "2026-12-08": 10,
    "2026-12-09": 1
   }
  },
- "notes": "Dec 8 fully scheduled (10). Dec 9 and Dec 10 gaps are the YouTube daily upload limit (until 2026-12-09T03:07Z), not supply: 182 passed Shorts waiting, so no editor pass. Upload 22:10Z, harvest 22:12Z (150 new candidates), stats Dec 8 all landing; no build errors. QA passed 13 15 16 18, dropped 12 14 17 19."
+ "notes": "Supply is ample (185 passed waiting, about 18 days). Dec 9 and Dec 10 gaps are the YouTube daily upload limit (until 2026-12-09T03:07Z), which an editor pass cannot fix; the next upload run after the limit lifts should schedule about 10. Harvest 22:12Z, stats and builds landing, no build errors, no auth alerts. No editor pass. QA passed 20 23 24 27; fixed 21 22 25 26 for rebuild."
 }
