@@ -2,7 +2,7 @@
   "asset_id": "nasa:AFRC-2024-14154-01_DC-8 Final_Flight_BRoll_Sequence",
   "source": "nasa",
   "lane": "aviation_naval",
-  "matched_query": "editor-local",
+  "matched_query": "DC-8 flight",
   "title": "NASA’s DC-8 aircraft flies low on its final flight from Armstrong Flight Research Center",
   "description": "After 37 years of serving the world’s scientific community, the DC-8 continues its educational legacy as it retires from an airborne science platform to a hands-on classroom tool.  The DC-8 made its final flight from NASA’s Armstrong Flight Research Center Building 703 in Palmdale, California to Idaho State University in Pocatello, Idaho on May 15, 2024",
   "keywords": "DC-8, Armstrong Flight Research Center, Aeronautics, Airborne Research",
@@ -16,8 +16,8 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-AFRC-2024-14154-01-DC-8-Final-Flight-BRoll-Sequence",
-  "status": "passed_over",
-  "harvested_at": "2026-11-18T20:46:43Z",
+  "status": "used",
+  "harvested_at": "2026-12-09T20:45:10Z",
   "duration": 171.53,
   "source_file": {
     "src": "https://images-assets.nasa.gov/video/AFRC-2024-14154-01_DC-8%20Final_Flight_BRoll_Sequence/AFRC-2024-14154-01_DC-8%20Final_Flight_BRoll_Sequence~large.mp4",
@@ -72,5 +72,5 @@
     155.0,
     165.69
   ],
-  "pass_reason": "calm flyover, distant specks in sky"
+  "used_by": "ccf-20261209-04"
 }

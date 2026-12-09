@@ -1,0 +1,72 @@
+{
+  "asset_id": "nasa:GSFC_20170725_m12179_EclipseJets",
+  "source": "nasa",
+  "lane": "aviation_naval",
+  "matched_query": "jet",
+  "title": "NASA Jets Chase The Total Solar Eclipse",
+  "description": "For most viewers, the Aug. 21, 2017, total solar eclipse will last less than two and half minutes. But for one team of NASA-funded scientists, the eclipse will last over seven minutes. Their secret? Following the shadow of the Moon in two retrofitted WB-57F jet planes. Amir Caspi of the Southwest Research Institute in Boulder, Colorado, and his team will use two of NASA’s WB-57F research jets to chase the darkness across America on Aug. 21. Taking observations from twin telescopes mounted on the noses of the planes, Caspi will capture the clearest images of the Sun’s outer atmosphere — the corona — to date and the first-ever thermal images of Mercury, revealing how temperature varies across the planet’s surface.",
+  "keywords": "Solar Eclipse, Eclipse, Sun, Johnson Space Center, Total Solar Eclipse, Jet Planes",
+  "date": "2017-07-25T00:00:00Z",
+  "branch": "NASA",
+  "unit_name": "NASA GSFC",
+  "credit": "NASA GSFC video",
+  "page_url": "https://images.nasa.gov/details/GSFC_20170725_m12179_EclipseJets",
+  "via": "the NASA Image and Video Library",
+  "license": "Public domain (NASA work, U.S. government)",
+  "location": {},
+  "time_start": 0.0,
+  "id": "nasa-GSFC-20170725-m12179-EclipseJets",
+  "status": "passed_over",
+  "harvested_at": "2026-12-09T20:49:25Z",
+  "duration": 72.21,
+  "source_file": {
+    "src": "https://images-assets.nasa.gov/video/GSFC_20170725_m12179_EclipseJets/GSFC_20170725_m12179_EclipseJets~orig.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 72.213333
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    6.03,
+    12.03,
+    16.03,
+    21.1,
+    26.5,
+    32.53,
+    38.17,
+    42.43,
+    50.53,
+    56.97,
+    65.17
+  ],
+  "drama_score": 73,
+  "audio": {
+    "silence_starts": [
+      71.5
+    ],
+    "silence_ends": [
+      72.2
+    ]
+  },
+  "sheet": "data/candidates/nasa-GSFC-20170725-m12179-EclipseJets.jpg",
+  "sheet_times": [
+    2.24,
+    6.72,
+    11.21,
+    15.69,
+    20.17,
+    24.65,
+    29.13,
+    33.62,
+    38.1,
+    42.58,
+    47.06,
+    51.54,
+    56.03,
+    60.51,
+    64.99,
+    69.47
+  ],
+  "pass_reason": "release is written before the eclipse chase; no stated outcome"
+}
