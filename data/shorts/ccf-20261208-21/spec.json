@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261208-21",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "dvids-video-604347",
   "lane": "hazards",
   "story_type": "amphibious assault vehicle fires a rocket-towed mine clearing line charge, fireball beside the vehicle, single locked-off camera",
@@ -10,10 +10,9 @@
   "narration": [
     "One rocket, one rope of explosives, and then this.",
     "Fort Stewart, Georgia, May twenty ninth, twenty eighteen.",
-    "Marines from the Second Assault Amphibian Battalion lined up their armored vehicle to fire a mine clearing line charge.",
-    "[short pause] The rocket launched and dragged the charge out across the field ahead.",
-    "The line charge is built to clear buried bombs with one blast, so troops can move through behind it.",
-    "The smoke drifted off the vehicle. For a few seconds, nothing happened."
+    "Marines from the Second Assault Amphibian Battalion aimed their armored vehicle down the range.",
+    "[short pause] The rocket launched and dragged a line charge out across the field. It is built to clear homemade bombs in one blast.",
+    "[short pause] For a few seconds, nothing happened."
   ],
   "outcome": "The line charge went off in one giant fireball, and black smoke rolled across the range.",
   "location_card": {
@@ -41,7 +40,7 @@
       "source_quote": "U.S. Marines with Mobility and Counter-Mobility Platoon, 2nd Assault Amphibian Battalion, 2nd Marine Division, fire a mine clearing line charge (MICLIC) during a deployment for training (DFT) exercise at Fort Stewart, Ga., May 29, 2018."
     },
     {
-      "claim": "The MICLIC clears improvised explosive devices so troops can move",
+      "claim": "The MICLIC clears improvised (homemade) explosive devices",
       "source_quote": "When employed, the MICLIC clears improvised explosive devices, improving troop mobility on the battlefield."
     }
   ],
@@ -64,34 +63,28 @@
       {
         "start": 1.5,
         "end": 4.5,
-        "layout": "crop",
-        "crop_x": 0.55
+        "layout": "fit",
+        "crop_x": 0.5
       },
-      {
-        "start": 5.0,
-        "end": 8.0,
-        "layout": "crop",
-        "crop_x": 0.6
-      }
-    ],
-    [
       {
         "start": 12.0,
         "end": 15.0,
         "layout": "crop",
         "crop_x": 0.5
-      },
-      {
-        "start": 18.0,
-        "end": 21.0,
-        "layout": "crop",
-        "crop_x": 0.6
-      },
+      }
+    ],
+    [
       {
         "start": 24.0,
         "end": 27.0,
         "layout": "crop",
         "crop_x": 0.55
+      },
+      {
+        "start": 18.0,
+        "end": 21.0,
+        "layout": "crop",
+        "crop_x": 0.65
       }
     ],
     [
@@ -110,36 +103,10 @@
     ],
     [
       {
-        "start": 8.5,
-        "end": 11.5,
-        "layout": "crop",
-        "crop_x": 0.55
-      },
-      {
-        "start": 21.2,
-        "end": 23.8,
-        "layout": "crop",
-        "crop_x": 0.5
-      },
-      {
-        "start": 15.2,
-        "end": 17.8,
-        "layout": "crop",
-        "crop_x": 0.55
-      }
-    ],
-    [
-      {
         "start": 40.1,
         "end": 43.6,
         "layout": "crop",
         "crop_x": 0.6
-      },
-      {
-        "start": 27.5,
-        "end": 30.8,
-        "layout": "crop",
-        "crop_x": 0.65
       }
     ],
     [
@@ -151,15 +118,9 @@
       },
       {
         "start": 49.7,
-        "end": 52.3,
-        "layout": "crop",
-        "crop_x": 0.35
-      },
-      {
-        "start": 52.4,
         "end": 54.0,
         "layout": "crop",
-        "crop_x": 0.45
+        "crop_x": 0.4
       }
     ]
   ]

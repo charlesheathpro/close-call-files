@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261208-22",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "nasa-ArtemisIIEclipseVideo",
   "lane": "aviation_naval",
   "story_type": "astronauts behind the Moon watch a total solar eclipse for 54 minutes, corona streamers and earthshine, crew photos",
@@ -16,7 +16,7 @@
     "And the Moon never went fully dark. Sunlight reflecting off Earth, called earthshine, lit its face.",
     "[short pause] Commander Reid Wiseman said it looked unreal, like it could not physically be happening."
   ],
-  "outcome": "The Artemis II crew watched fifty four minutes of totality from behind the Moon, a view no humans had ever had.",
+  "outcome": "The crew watched fifty four minutes of totality from behind the Moon, a view no humans had ever had.",
   "location_card": {
     "place": "Behind the Moon, Artemis II",
     "date": "2026"
@@ -97,14 +97,8 @@
       {
         "start": 64.6,
         "end": 68.9,
-        "layout": "crop",
+        "layout": "fit",
         "crop_x": 0.5
-      },
-      {
-        "start": 40.0,
-        "end": 41.3,
-        "layout": "crop",
-        "crop_x": 0.4
       }
     ],
     [
@@ -117,12 +111,6 @@
       {
         "start": 131.5,
         "end": 134.5,
-        "layout": "crop",
-        "crop_x": 0.75
-      },
-      {
-        "start": 134.6,
-        "end": 136.3,
         "layout": "crop",
         "crop_x": 0.75
       },
@@ -189,14 +177,20 @@
     ],
     [
       {
-        "start": 192.0,
-        "end": 195.8,
+        "start": 193.6,
+        "end": 196.3,
         "layout": "fit",
         "crop_x": 0.5
       },
       {
-        "start": 0.3,
-        "end": 3.2,
+        "start": 41.4,
+        "end": 44.4,
+        "layout": "fit",
+        "crop_x": 0.5
+      },
+      {
+        "start": 74.0,
+        "end": 76.3,
         "layout": "fit",
         "crop_x": 0.5
       }

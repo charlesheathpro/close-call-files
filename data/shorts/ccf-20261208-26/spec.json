@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261208-26",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "dvids-video-805271",
   "lane": "hazards",
   "story_type": "Marines stacked feet from a breaching charge behind a blast blanket, door blown open, expedient demolition range in Japan",
@@ -15,7 +15,7 @@
     "Out on the range, bigger charges blew holes in the dirt.",
     "[short pause] Then they packed a new charge into the hole in the door."
   ],
-  "outcome": "The second charge went off, and the Marines pushed forward through the smoke.",
+  "outcome": "The second charge went off, and the team moved out across the range.",
   "location_card": {
     "place": "Camp Fuji, Japan",
     "date": "June 21, 2021"
@@ -102,9 +102,9 @@
         "crop_x": 0.5
       },
       {
-        "start": 84.0,
-        "end": 86.9,
-        "layout": "crop",
+        "start": 83.6,
+        "end": 86.1,
+        "layout": "fit",
         "crop_x": 0.5
       },
       {
@@ -123,7 +123,7 @@
       },
       {
         "start": 30.0,
-        "end": 32.4,
+        "end": 32.0,
         "layout": "crop",
         "crop_x": 0.45
       }
@@ -144,20 +144,20 @@
     ],
     [
       {
-        "start": 87.2,
+        "start": 86.2,
         "end": 88.6,
-        "layout": "crop",
-        "crop_x": 0.4
+        "layout": "fit",
+        "crop_x": 0.45
       },
       {
         "start": 49.3,
-        "end": 52.9,
+        "end": 51.5,
         "layout": "crop",
         "crop_x": 0.35
       },
       {
-        "start": 53.2,
-        "end": 55.1,
+        "start": 52.9,
+        "end": 55.0,
         "layout": "crop",
         "crop_x": 0.45
       }
