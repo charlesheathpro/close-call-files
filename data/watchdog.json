@@ -1,16 +1,16 @@
 {
- "at": "2026-12-09T06:36:36Z",
+ "at": "2026-12-09T10:18:48Z",
  "healthy": true,
  "numbers": {
   "dropped": 312,
   "uploaded": 386,
   "passed": 182,
+  "needs_qa": 2,
   "scheduled_next_48h": 11,
-  "scheduled_by_day_et": {
-   "2026-12-08": 6,
+  "scheduled_by_day_mt": {
    "2026-12-09": 10,
    "2026-12-10": 1
   }
  },
- "notes": "Supply ample (passed buffer about 18 days). Dec 10 gap (1 of 10) is the YouTube daily upload limit until 2026-12-10T03:11Z, which an editor pass cannot fix; the next upload run after it lifts fills Dec 10. Last upload run 03:24Z, harvest 22:12Z Dec 8, builds landing, no build errors, no auth alerts. No editor pass. QA passed 29 34 35 after fixes; dropped 28 30 31 32 33."
+ "notes": "Supply ample (182 passed, about 18 days). Dec 10 gap (1 of 10) is the YouTube daily upload limit until 2026-12-10T03:11Z; an editor pass cannot fix it. GitHub is skipping most hourly upload crons (last run 02:53Z), so the evening run should push triggers/upload after 03:11Z if no scheduled run lands. Harvest 22:12Z Dec 8, stats 01:25Z, builds succeeding, no build errors, no auth alerts. No editor pass."
 }
