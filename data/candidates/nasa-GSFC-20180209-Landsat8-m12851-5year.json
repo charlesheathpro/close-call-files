@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-GSFC-20180209-Landsat8-m12851-5year",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-05T01:37:23Z",
   "duration": 155.6,
   "source_file": {
@@ -202,5 +202,6 @@
     130.87,
     140.56,
     150.25
-  ]
+  ],
+  "pass_reason": "ceremony or feature, no event (editor Dec 9 run 3)"
 }

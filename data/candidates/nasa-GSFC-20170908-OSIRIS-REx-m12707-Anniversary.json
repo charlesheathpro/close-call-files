@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-GSFC-20170908-OSIRIS-REx-m12707-Anniversary",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-05T01:07:25Z",
   "duration": 250.73,
   "source_file": {
@@ -538,5 +538,6 @@
     211.13,
     226.77,
     242.41
-  ]
+  ],
+  "pass_reason": "ceremony or feature, no event (editor Dec 9 run 3)"
 }
