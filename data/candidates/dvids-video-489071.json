@@ -26,7 +26,7 @@
   "time_start": 4.02533,
   "aspect_ratio": "4:3",
   "id": "dvids-video-489071",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-06T08:59:05Z",
   "duration": 353.34,
   "source_file": {
@@ -242,5 +242,6 @@
     298.34,
     320.14,
     341.94
-  ]
+  ],
+  "pass_reason": "routine medevac, no visible danger (QA drops these)"
 }

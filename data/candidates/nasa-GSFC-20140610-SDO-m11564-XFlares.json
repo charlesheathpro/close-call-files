@@ -1,0 +1,62 @@
+{
+  "asset_id": "nasa:GSFC_20140610_SDO_m11564_XFlares",
+  "source": "nasa",
+  "lane": "hazards",
+  "matched_query": "X-class flare",
+  "title": "Sun Emits 3 X-class Flares in 2 Days",
+  "description": "The sun emitted a significant solar flare, peaking at 7:42 a.m. EDT on June 10, 2014. NASA's Solar Dynamics Observatory – which typically observes the entire sun 24 hours a day — captured images of the flare.   This flare is classified as an X2.2 flare. X-class denotes the most intense flares, while the number provides more information about its strength. An X2 is twice as intense as an X1, an X3 is three times as intense, etc.  About one hour later, the sun released a second X-class flare, peaking at 8:52 a.m. EDT on June 10, 2014. This is classified as an X1.5 flare.",
+  "keywords": "Sun, Solar Flares, Solar Ultraviolet, Space Weather, SDO, Solar Dynamics Observatory, Heliophysics, Coronal Mass Ejections",
+  "date": "2014-06-10T00:00:00Z",
+  "branch": "NASA",
+  "unit_name": "NASA GSFC",
+  "credit": "NASA GSFC video",
+  "page_url": "https://images.nasa.gov/details/GSFC_20140610_SDO_m11564_XFlares",
+  "via": "the NASA Image and Video Library",
+  "license": "Public domain (NASA work, U.S. government)",
+  "location": {},
+  "time_start": 0.0,
+  "id": "nasa-GSFC-20140610-SDO-m11564-XFlares",
+  "status": "passed_over",
+  "harvested_at": "2026-12-09T12:46:37Z",
+  "duration": 55.2,
+  "source_file": {
+    "src": "https://images-assets.nasa.gov/video/GSFC_20140610_SDO_m11564_XFlares/GSFC_20140610_SDO_m11564_XFlares~orig.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 55.188467
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    22.03
+  ],
+  "drama_score": 41,
+  "audio": {
+    "silence_starts": [
+      0.0
+    ],
+    "silence_ends": [
+      55.2
+    ]
+  },
+  "sheet": "data/candidates/nasa-GSFC-20140610-SDO-m11564-XFlares.jpg",
+  "sheet_times": [
+    1.71,
+    5.13,
+    8.55,
+    11.97,
+    15.38,
+    18.8,
+    22.22,
+    25.64,
+    29.06,
+    32.48,
+    35.9,
+    39.32,
+    42.73,
+    46.15,
+    49.57,
+    52.99
+  ],
+  "pass_reason": "third solar flare Short in two days (08-24, 09-01, 09-03); hold for a later week"
+}
