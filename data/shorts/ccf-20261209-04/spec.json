@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261209-04",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "nasa-AFRC-2024-14154-01-DC-8-Final-Flight-BRoll-Sequence",
   "lane": "aviation_naval",
   "story_type": "retiring nasa research jetliner makes a low farewell pass over the hangars on its final flight",
@@ -82,64 +82,58 @@
     ],
     [
       {
-        "start": 24.0,
-        "end": 27.0,
+        "start": 60.9,
+        "end": 63.7,
         "layout": "crop",
-        "crop_x": 0.55
+        "crop_x": 0.5
       },
       {
-        "start": 27.5,
-        "end": 30.5,
-        "layout": "crop",
-        "crop_x": 0.45
-      }
-    ],
-    [
-      {
-        "start": 44.6,
-        "end": 47.0,
-        "layout": "crop",
-        "crop_x": 0.44
-      },
-      {
-        "start": 47.0,
-        "end": 50.4,
-        "layout": "crop",
-        "crop_x": 0.45
-      }
-    ],
-    [
-      {
-        "start": 50.5,
-        "end": 53.0,
-        "layout": "crop",
-        "crop_x": 0.52
-      },
-      {
-        "start": 53.5,
-        "end": 56.0,
-        "layout": "crop",
-        "crop_x": 0.6
-      },
-      {
-        "start": 59.0,
-        "end": 61.5,
+        "start": 20.0,
+        "end": 23.0,
         "layout": "crop",
         "crop_x": 0.5
       }
     ],
     [
       {
-        "start": 125.8,
-        "end": 128.8,
+        "start": 8.5,
+        "end": 11.5,
         "layout": "crop",
-        "crop_x": 0.3
+        "crop_x": 0.75
       },
       {
-        "start": 129.0,
-        "end": 132.0,
+        "start": 45.5,
+        "end": 50.0,
+        "layout": "crop",
+        "crop_x": 0.45
+      }
+    ],
+    [
+      {
+        "start": 52.0,
+        "end": 54.5,
+        "layout": "crop",
+        "crop_x": 0.55
+      },
+      {
+        "start": 56.0,
+        "end": 59.0,
         "layout": "crop",
         "crop_x": 0.4
+      }
+    ],
+    [
+      {
+        "start": 93.0,
+        "end": 95.5,
+        "layout": "crop",
+        "crop_x": 0.75
+      },
+      {
+        "start": 95.5,
+        "end": 98.5,
+        "layout": "crop",
+        "crop_x": 0.8
       }
     ],
     [
@@ -171,5 +165,5 @@
       }
     ]
   ],
-  "preview_ok": "EMPTY flags are clear blue sky around the DC-8 and its chase jet; the aircraft is in frame in every flagged shot."
+  "preview_ok": "EMPTY flags are clear blue sky around the DC-8 and its chase jet; the aircraft is in frame in every flagged shot (QA r2: line 6 now shows both jets together)."
 }
