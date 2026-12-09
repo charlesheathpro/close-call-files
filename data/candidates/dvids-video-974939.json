@@ -26,7 +26,7 @@
   "time_start": 0.0,
   "aspect_ratio": "16:9",
   "id": "dvids-video-974939",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-08T22:08:14Z",
   "duration": 89.49,
   "source_file": {
@@ -94,5 +94,6 @@
     75.08,
     80.65,
     86.21
-  ]
+  ],
+  "pass_reason": "Night launches are noisy and the jets cross the vertical frame in under a second; fit layout leaves them tiny (same failure as dropped 20261206-20)"
 }
