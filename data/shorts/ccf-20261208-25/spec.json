@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261208-25",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "nasa-SSC-2023-11-29-RS-25-Engine-Test",
   "lane": "aviation_naval",
   "story_type": "moon rocket engine swiveled while firing for almost 11 minutes on a test stand, gimbal test, engine cameras and steam plume",
@@ -38,7 +38,7 @@
   "facts": [
     {
       "claim": "Crews gimbaled the RS-25 during an almost 11-minute (650 seconds) hot fire at Stennis on Nov. 29",
-      "source_quote": "Crews gimbaled, or pivoted, the RS-25 engine around a central point during an almost 11-minute (650 seconds) hot fire on the Fred Haise Test Stand at NASA’s Stennis Space Center near Bay St. Louis, Mississippi."
+      "source_quote": "Crews gimbaled, or pivoted, the RS-25 engine around a central point during an almost 11-minute (650 seconds) hot fire on the Fred Haise Test Stand at NASA\u2019s Stennis Space Center near Bay St. Louis, Mississippi."
     },
     {
       "claim": "Gimbaling steers and stabilizes SLS",
@@ -52,16 +52,16 @@
   "line_shots": [
     [
       {
-        "start": 786.0,
-        "end": 789.5,
-        "layout": "crop",
-        "crop_x": 0.35
-      },
-      {
         "start": 776.0,
         "end": 779.5,
         "layout": "crop",
         "crop_x": 0.5
+      },
+      {
+        "start": 786.0,
+        "end": 789.5,
+        "layout": "crop",
+        "crop_x": 0.35
       }
     ],
     [
@@ -134,16 +134,16 @@
     ],
     [
       {
-        "start": 922.0,
-        "end": 925.5,
+        "start": 690.0,
+        "end": 693.5,
         "layout": "crop",
         "crop_x": 0.6
       },
       {
-        "start": 930.0,
-        "end": 933.5,
+        "start": 582.0,
+        "end": 585.5,
         "layout": "crop",
-        "crop_x": 0.6
+        "crop_x": 0.35
       }
     ],
     [
@@ -154,10 +154,10 @@
         "crop_x": 0.45
       },
       {
-        "start": 585.0,
-        "end": 588.5,
+        "start": 792.0,
+        "end": 795.5,
         "layout": "crop",
-        "crop_x": 0.25
+        "crop_x": 0.35
       }
     ]
   ]
