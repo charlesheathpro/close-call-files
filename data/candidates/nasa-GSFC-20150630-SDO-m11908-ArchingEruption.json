@@ -1,0 +1,74 @@
+{
+  "asset_id": "nasa:GSFC_20150630_SDO_m11908_ArchingEruption",
+  "source": "nasa",
+  "lane": "hazards",
+  "matched_query": "editor hand search: ejection",
+  "title": "Arching Eruption",
+  "description": "NASA’s Solar Dynamics Observatory caught this image of an eruption on the side of the sun over June 18, 2015. The eruption ultimately escaped the sun, growing into a substantial coronal mass ejection, or CME — a giant cloud of solar material traveling through space. This imagery is shown in the 304 angstrom wavelength of extreme ultraviolet light, a wavelength that highlights material in the low parts of the sun’s atmosphere and that is typically colorized in red. The video clip covers about four hours of the event.",
+  "keywords": "Solar Wind, Sun, Solar Flares, Solar Ultraviolet, Space Weather, SDO, Solar Dynamics Observatory, Heliophysics, Corona, Coronal Mass Ejections",
+  "date": "2015-06-30T00:00:00Z",
+  "branch": "NASA",
+  "unit_name": "NASA GSFC",
+  "credit": "NASA GSFC video",
+  "page_url": "https://images.nasa.gov/details/GSFC_20150630_SDO_m11908_ArchingEruption",
+  "via": "the NASA Image and Video Library",
+  "license": "Public domain (NASA work, U.S. government)",
+  "location": {},
+  "time_start": 0.0,
+  "id": "nasa-GSFC-20150630-SDO-m11908-ArchingEruption",
+  "status": "used",
+  "harvested_at": "2026-12-09T01:12:43Z",
+  "duration": 93.37,
+  "source_file": {
+    "src": "https://images-assets.nasa.gov/video/GSFC_20150630_SDO_m11908_ArchingEruption/GSFC_20150630_SDO_m11908_ArchingEruption~orig.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 93.309896
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    22.57,
+    44.43,
+    83.13
+  ],
+  "drama_score": 56,
+  "audio": {
+    "silence_starts": [
+      5.4,
+      82.1,
+      84.6,
+      85.5,
+      86.5,
+      87.4
+    ],
+    "silence_ends": [
+      6.4,
+      83.5,
+      85.2,
+      86.2,
+      87.4,
+      93.4
+    ]
+  },
+  "sheet": "data/candidates/nasa-GSFC-20150630-SDO-m11908-ArchingEruption.jpg",
+  "sheet_times": [
+    2.9,
+    8.71,
+    14.51,
+    20.31,
+    26.12,
+    31.92,
+    37.73,
+    43.53,
+    49.34,
+    55.14,
+    60.94,
+    66.75,
+    72.55,
+    78.36,
+    84.16,
+    89.96
+  ],
+  "used_by": "ccf-20261208-24"
+}

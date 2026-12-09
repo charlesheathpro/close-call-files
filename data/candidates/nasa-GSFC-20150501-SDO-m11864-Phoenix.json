@@ -1,0 +1,72 @@
+{
+  "asset_id": "nasa:GSFC_20150501_SDO_m11864_Phoenix",
+  "source": "nasa",
+  "lane": "hazards",
+  "matched_query": "editor hand search: ejection",
+  "title": "Phoenix Prominence Eruption",
+  "description": "Over a six-hour period on April 21, 2015, NASA's Solar Dyanmics Observatory (SDO) observed a wing-like prominence eruption. SDO views the sun in various wavelegnths of the extreme ultravoilet, including 171 (shown in gold) and 304 (shown in orange) angstroms.",
+  "keywords": "Sun, Solar Flares, Solar Ultraviolet, Space Weather, SDO, Solar Dynamics Observatory, Heliophysics, Corona, Coronal Mass Ejections",
+  "date": "2015-05-01T00:00:00Z",
+  "branch": "NASA",
+  "unit_name": "NASA GSFC",
+  "credit": "NASA GSFC video",
+  "page_url": "https://images.nasa.gov/details/GSFC_20150501_SDO_m11864_Phoenix",
+  "via": "the NASA Image and Video Library",
+  "license": "Public domain (NASA work, U.S. government)",
+  "location": {},
+  "time_start": 0.0,
+  "id": "nasa-GSFC-20150501-SDO-m11864-Phoenix",
+  "status": "new",
+  "harvested_at": "2026-12-09T01:12:34Z",
+  "duration": 125.53,
+  "source_file": {
+    "src": "https://images-assets.nasa.gov/video/GSFC_20150501_SDO_m11864_Phoenix/GSFC_20150501_SDO_m11864_Phoenix~orig.mp4",
+    "width": 1280,
+    "height": 720,
+    "duration": 125.475354
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    26.23,
+    116.53
+  ],
+  "drama_score": 59,
+  "audio": {
+    "silence_starts": [
+      6.1,
+      114.2,
+      117.7,
+      118.6,
+      119.6,
+      120.5
+    ],
+    "silence_ends": [
+      6.9,
+      116.6,
+      118.3,
+      119.3,
+      120.5,
+      125.5
+    ]
+  },
+  "sheet": "data/candidates/nasa-GSFC-20150501-SDO-m11864-Phoenix.jpg",
+  "sheet_times": [
+    3.91,
+    11.72,
+    19.54,
+    27.35,
+    35.17,
+    42.98,
+    50.79,
+    58.61,
+    66.42,
+    74.24,
+    82.05,
+    89.87,
+    97.68,
+    105.5,
+    113.31,
+    121.13
+  ]
+}
