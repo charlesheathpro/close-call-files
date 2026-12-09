@@ -1,14 +1,14 @@
 {
   "short_id": "ccf-20261209-03",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "nasa-GSFC-20141024-SDO-m11718-Flares",
   "lane": "hazards",
   "story_type": "giant sunspot fires a week of x-class flares, solar observatory close ups",
   "music_mood": "hazards",
-  "priority": 6,
+  "priority": 7,
   "hook": "The biggest sunspot in 24 years started firing flares.",
   "narration": [
-    "The biggest sunspot in twenty four years turned toward Earth and started firing.",
+    "The biggest sunspot in twenty four years started firing flares.",
     "Scientists labeled it active region one two one nine two.",
     "NASA's Solar Dynamics Observatory kept its cameras on it.",
     "The flares began on October nineteenth.",
@@ -58,8 +58,14 @@
   "line_shots": [
     [
       {
+        "start": 70.0,
+        "end": 72.2,
+        "layout": "crop",
+        "crop_x": 0.58
+      },
+      {
         "start": 131.0,
-        "end": 134.0,
+        "end": 133.0,
         "layout": "crop",
         "crop_x": 0.5
       }
@@ -74,32 +80,32 @@
     ],
     [
       {
-        "start": 17.6,
-        "end": 19.7,
-        "layout": "fit",
-        "crop_x": 0.5
-      },
-      {
-        "start": 24.7,
-        "end": 27.6,
-        "layout": "fit",
-        "crop_x": 0.5
-      }
-    ],
-    [
-      {
-        "start": 68.8,
-        "end": 72.0,
+        "start": 86.0,
+        "end": 88.6,
         "layout": "crop",
         "crop_x": 0.55
+      },
+      {
+        "start": 162.7,
+        "end": 164.9,
+        "layout": "crop",
+        "crop_x": 0.6
       }
     ],
     [
       {
-        "start": 72.1,
-        "end": 76.0,
+        "start": 99.3,
+        "end": 102.0,
         "layout": "crop",
-        "crop_x": 0.6
+        "crop_x": 0.5
+      }
+    ],
+    [
+      {
+        "start": 76.0,
+        "end": 80.5,
+        "layout": "crop",
+        "crop_x": 0.58
       },
       {
         "start": 81.0,
@@ -171,5 +177,5 @@
       }
     ]
   ],
-  "preview_ok": "Line 2 is the sunspot close up on the uniform orange photosphere; the dark spots fill the frame from 21 s."
+  "preview_ok": "Opens on the X1.6 flash at 70 s; no letterboxed fit shots. Line 2 EMPTY flag is the sunspot close up: dark spots on the uniform photosphere are the subject."
 }
