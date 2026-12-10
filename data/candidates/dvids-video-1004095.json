@@ -1,0 +1,88 @@
+{
+  "asset_id": "video:1004095",
+  "source": "dvids",
+  "lane": "aviation_naval",
+  "matched_query": "editor id scan",
+  "title": "MQ-25A Stingray First Flight",
+  "description": "",
+  "keywords": "",
+  "date": "04.25.2026",
+  "branch": "",
+  "unit_name": "",
+  "credit": "Courtesy Video, Naval Air Warfare Center Aircraft Division",
+  "location": {
+    "raw": ""
+  },
+  "page_url": "https://www.dvidshub.net/video/1004095",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "id": "dvids-video-1004095",
+  "status": "passed_over",
+  "harvested_at": "2026-12-10T13:23:16Z",
+  "duration": 64.67,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2604/DOD_111656884/DOD_111656884.mp4",
+    "width": 1280,
+    "height": 720,
+    "duration": 64.666667
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    0.79,
+    2.0,
+    4.25,
+    5.5,
+    7.46,
+    9.38,
+    11.33,
+    13.21,
+    14.71,
+    15.75,
+    16.75,
+    18.08,
+    20.29,
+    21.33,
+    21.67,
+    23.92,
+    25.79,
+    30.29,
+    33.79,
+    36.83,
+    40.75,
+    44.17,
+    52.12,
+    53.83,
+    55.5
+  ],
+  "drama_score": 100,
+  "audio": {
+    "silence_starts": [
+      63.0
+    ],
+    "silence_ends": [
+      64.6
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-1004095.jpg",
+  "sheet_times": [
+    2.01,
+    6.02,
+    10.03,
+    14.04,
+    18.05,
+    22.06,
+    26.07,
+    30.08,
+    34.09,
+    38.1,
+    42.11,
+    46.12,
+    50.13,
+    54.14,
+    58.15,
+    62.16
+  ],
+  "pass_reason": "contractor-branded production (Boeing title card), 720p letterboxed"
+}
