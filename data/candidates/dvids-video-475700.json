@@ -26,7 +26,7 @@
   "time_start": 4.22553,
   "aspect_ratio": "16:9",
   "id": "dvids-video-475700",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-10T01:08:06Z",
   "duration": 82.62,
   "source_file": {
@@ -219,5 +219,6 @@
     69.95,
     74.81,
     79.68
-  ]
+  ],
+  "pass_reason": "training feature with talking heads, small smoke puff (editor Dec 10 run 4)"
 }
