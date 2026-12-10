@@ -2,31 +2,68 @@
   "asset_id": "video:682215",
   "source": "dvids",
   "lane": "hazards",
-  "matched_query": "editor web search",
+  "matched_query": "explosive ordnance disposal",
   "title": "Explosive Ordnance Disposal",
   "description": "U.S. Air Force Staff Sgt. Ashton Flynt, an explosive ordnance disposal technician with the 1st Special Operations Civil Engineer Squadron, removes simulated improvised explosive devices during an exercise at Hurlburt Field, Florida, May 16, 2019. EOD conducted a three-day IED exercise in conjunction with Hurlburt Field’s Office of Special Investigations, Santa Rosa Sheriff’s Department, Federal Bureau of Investigation and Santa Rosa Fire Department. The training consisted of three teams operating simultaneously, with three different scenarios to develop tactics, techniques and procedures, that will enhance interagency cohesion for emerging threats.  (U.S. Air Force video by Staff Sgt. Tarelle Walker)",
-  "keywords": "",
-  "date": "05.15.2019",
-  "branch": "",
+  "keywords": "AFSOC, 1 SOW, training, EOD, explosive ordnance disposal, bombs",
+  "date": "2019-05-15T00:00:00-04:00",
+  "date_published": "2019-05-21T17:08:07-04:00",
+  "branch": "Air Force",
   "unit_name": "1st Special Operations Wing",
-  "credit": "Staff Sgt. Tarelle Walker, 1st Special Operations Wing",
-  "location": {},
+  "credit": "Staff Sgt. Tarelle Walker",
+  "category": "Package",
+  "virin": "190515-F-KI337-732",
+  "location": {
+    "city": "Fort Walton Beach",
+    "state": "Florida",
+    "country": "United States",
+    "state_abbreviation": "FL",
+    "country_abbreviation": "US"
+  },
   "page_url": "https://www.dvidshub.net/video/682215/explosive-ordnance-disposal",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-682215",
-  "status": "passed_over",
-  "harvested_at": "2026-12-05T05:06:57Z",
+  "status": "new",
+  "harvested_at": "2026-12-10T00:48:20Z",
   "duration": 118.21,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1905/DOD_106781634/DOD_106781634-1024x576-1769k.mp4",
-    "width": 1024,
-    "height": 576,
-    "duration": 118.208333
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1905/DOD_106781634/DOD_106781634-1920x1080-6221k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 6091,
+    "size": 92449511
   },
   "transcript_source": "whisper",
-  "transcript": [],
+  "transcript": [
+    {
+      "s": 0.0,
+      "e": 39.7,
+      "text": "The rear passenger seat with some unload liquid."
+    },
+    {
+      "s": 39.7,
+      "e": 41.7,
+      "text": "Remember right there?"
+    },
+    {
+      "s": 41.7,
+      "e": 47.48,
+      "text": "That hole right there?"
+    },
+    {
+      "s": 47.48,
+      "e": 48.48,
+      "text": "Yeah, awesome."
+    },
+    {
+      "s": 48.48,
+      "e": 50.48,
+      "text": "I spent the feeling of it."
+    }
+  ],
   "scene_cuts": [
     3.75,
     6.88,
@@ -62,37 +99,27 @@
       0.0,
       3.2,
       10.6,
-      11.8,
-      14.0,
-      19.1,
-      30.7,
-      31.5,
-      87.4,
-      88.2,
+      30.4,
+      86.8,
       90.0,
       91.0,
       93.5,
-      95.5,
-      97.4,
-      110.6
+      100.0,
+      110.1,
+      116.2
     ],
     "silence_ends": [
       3.2,
       10.6,
-      11.8,
-      14.0,
-      19.1,
       30.4,
-      31.4,
       34.2,
-      88.2,
       89.2,
       90.7,
-      92.4,
-      95.3,
-      97.0,
-      99.3,
-      111.4
+      93.0,
+      99.4,
+      101.4,
+      112.5,
+      118.2
     ]
   },
   "sheet": "data/candidates/dvids-video-682215.jpg",
@@ -113,6 +140,5 @@
     99.32,
     106.67,
     114.03
-  ],
-  "pass_reason": "simulated IED exercise, robot and suits, no blast"
+  ]
 }
