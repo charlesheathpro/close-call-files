@@ -21,10 +21,10 @@
   "harvested_at": "2026-12-10T01:32:13Z",
   "duration": 28.7,
   "source_file": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/U_S_Coast_Guard_Cutter_Hamilton_interdicts_over_4%2C475_pounds_of_illicit_drugs_in_Eastern_Pacific_%28974642%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/79/U_S_Coast_Guard_Cutter_Hamilton_interdicts_over_4%2C475_pounds_of_illicit_drugs_in_Eastern_Pacific_%28974642%29.webm/U_S_Coast_Guard_Cutter_Hamilton_interdicts_over_4%2C475_pounds_of_illicit_drugs_in_Eastern_Pacific_%28974642%29.webm.1080p.vp9.webm",
     "width": 1920,
     "height": 1080,
-    "size": 32586621
+    "note": "editor Dec 9: original left the build's concat empty (same as ccf-20261209-05); 1080p transcode fixed 05"
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -53,5 +53,11 @@
     25.56,
     27.32
   ],
-  "used_by": "ccf-20261209-08"
+  "used_by": "ccf-20261209-08",
+  "source_file_original": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/U_S_Coast_Guard_Cutter_Hamilton_interdicts_over_4%2C475_pounds_of_illicit_drugs_in_Eastern_Pacific_%28974642%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1920,
+    "height": 1080,
+    "size": 32586621
+  }
 }
