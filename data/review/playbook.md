@@ -1,10 +1,10 @@
-# Playbook (computed 2026-12-09T22:44:07Z from 360 Shorts older than 48 hours)
+# Playbook (computed 2026-12-10T11:32:05Z from 363 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
 ## Do more of
-- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.66, 1 Shorts)
-- music: naval (+0.47, 22 Shorts)
+- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.65, 1 Shorts)
+- music: naval (+0.48, 22 Shorts)
 - story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.46, 1 Shorts)
 - story: army engineers' demolition training ends in a record blast (+0.42, 1 Shorts)
 - story: entangled humpback whale dragging rope and a buoy, boat crew holds the line, inflatable alongside the whale, gear cut away (+0.42, 1 Shorts)
@@ -19,14 +19,14 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: missing boaters clinging to a capsized hull (-0.47, 1 Shorts)
 - story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.46, 1 Shorts)
 - story: hurricane flood day, kids, elders and dogs airlifted by helicopter crews (-0.42, 1 Shorts)
-- story: volcano eruption (-0.4, 2 Shorts)
 - story: security camera catches a tornado strike (-0.4, 1 Shorts)
+- story: katrina rooftop hoist, man and boy pulled out through a roof (-0.4, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 174261 views, 102% watched
-- Go-fast boat chased with 20,000 lb of drugs: 51596 views, 88% watched
+- Raft in heavy seas, 40 miles out: 174331 views, 102% watched
+- Go-fast boat chased with 20,000 lb of drugs: 56461 views, 88% watched
 - Parachuting to a sick sailor at sea: 48924 views, 78% watched
-- Biggest blast on an Army base in 10 years: 24262 views, 89% watched
+- Biggest blast on an Army base in 10 years: 24263 views, 89% watched
 - Flipped hull 11 miles out, 3 men on top: 47536 views, 81% watched
 
 ## Weakest Shorts
@@ -37,8 +37,6 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
 
 ## QA rejections this week (do not repeat these)
-- ccf-20261207-09: Third SINKEX in this batch and the weakest: opens on a blurry thermal close-up with black redaction boxes, a split frame at 23 s, and the line about Japanese and U.S. forces firing from land, air and sea has no source quote. Ex-Fresno and ex-Ogden cover this story type with far better footage.
-- ccf-20261207-14: The whole source is ten minutes of the same smoking hulk from the air: no missile hit, no explosion, no sinking on screen, so the strike and sinking lines play over near-identical drifting smoke. A fifth SINKEX in the queue (19-22, 27-03, 07-11, 07-13 already passed), and two of its eight lines are 
 - ccf-20261208-04: Strong three-attempt story, but the 2007 SD footage is low energy: the opening is a small distant canister puff, the blasts are faint, and about a third of the 50 s runtime is talking heads and binoculars.
 - ccf-20261208-06: Calm routine hoist: 25 of 30 seconds are the same downward shot of a gloved arm and cable over a white roof, and it repeats the flood-hoist story type uploaded today (Imelda, Texas).
 - ccf-20261208-10: Build failed on line 3 (needs 5.1 s, 4.0 s of footage), and the source is under a minute of dust-cloud training blasts with no turn or resolution beyond dust over the lens; shots already repeat.
@@ -52,6 +50,5 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261208-31: Strong opener under the Super Stallion, then hazy, flat footage, a 6 s hand-signal close-up, and an ending that only says the passes were flown. Routine helicopter quals with no turn.
 - ccf-20261208-32: Source is letterboxed for the key first-trap shots (subject tiny in a band), burned-in title cards ('First Arrested Landing', '4 Completed Launches') collide with captions, and 5 to 7 s is open sea with the carrier on the horizon.
 - ccf-20261208-33: Jet streak opener lasts under 2 s, then empty deck under 'carrier deck', static deck crew and LSO shots for about 9 s, and a non-ending ('kept launching and trapping'). Routine CQ.
-
-## Changed tonight
-- query weights for 122 searches
+- ccf-20261209-08: Distant footage: the go-fasts are specks for most of the Short, no visible danger, and it is the third interdiction in this batch next to stronger 05 and 06. Dropped.
+- ccf-20261210-01: Clean, pretty footage of routine F-22 takeoffs, but nothing goes wrong and there is no human hook, so it fails the viral bar. The crop also cuts jets to tail-only or nose-off at 6.8s, 10.9s, 15s, 21.5s and 22.9s. Dropped.
