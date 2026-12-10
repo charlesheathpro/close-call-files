@@ -1,25 +1,69 @@
 {
   "asset_id": "video:1009741",
   "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": "hand-harvest",
+  "lane": "hazards",
+  "matched_query": "explosive ordnance disposal",
   "title": "EOD Marines conduct an explosive disposal operation at Ie Shima",
   "description": "U.S. Marines assigned to Explosive Ordnance Disposal, Marine Corps Base Camp Butler, conduct a EOD response, May 28, 2026. EOD Marines disposed of numerous pieces of unexploded ordnance, discovered by local farmers, in order to preserve the safety of the local community. (U.S. Marine Corps video by Lance Cpl. Kaylinn Martinez)",
-  "credit": "",
+  "keywords": "Ie Shima, mcipac, training, Okinawa, Japan, USMC",
+  "date": "2026-05-28T00:00:00-04:00",
+  "date_published": "2026-06-09T21:43:02-04:00",
+  "branch": "Marines",
+  "unit_name": "Marine Corps Installations Pacific",
+  "credit": "Lance Cpl. Kaylinn Martinez",
+  "category": "B-Roll",
+  "virin": "260529-M-CR181-1001",
+  "location": {
+    "city": "Ieshima, Hyogo",
+    "state": "Okinawa",
+    "country": "Japan",
+    "state_abbreviation": "Okinawa",
+    "country_abbreviation": "JP"
+  },
   "page_url": "https://www.dvidshub.net/video/1009741/eod-marines-conduct-explosive-disposal-operation-ie-shima",
   "via": "DVIDS",
-  "license": "public domain",
-  "date": "05.28.2026",
-  "location_text": "IESHIMA, HYOGO, OKINAWA, JP",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-1009741",
-  "status": "passed_over",
-  "harvested_at": "2026-11-20T08:46:58Z",
-  "duration": 91.758,
+  "status": "new",
+  "harvested_at": "2026-12-10T01:06:00Z",
+  "duration": 91.76,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111755873/DOD_111755873.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "bitrate": 0,
+    "size": 103301295
   },
+  "transcript_source": "whisper",
+  "transcript": [
+    {
+      "s": 1.58,
+      "e": 13.9,
+      "text": "So, coming in and out they will not come back to the command post because I have them on radio."
+    },
+    {
+      "s": 13.9,
+      "e": 18.66,
+      "text": "They will merely come out on this main road and come just outside the red circle to come"
+    },
+    {
+      "s": 18.66,
+      "e": 23.62,
+      "text": "here and kind of cut down some of these weeds to allow us to have access."
+    },
+    {
+      "s": 23.62,
+      "e": 58.21,
+      "text": "I'm glad you're clear. Check my shop."
+    },
+    {
+      "s": 58.21,
+      "e": 76.06,
+      "text": "Yeah. Let's take a piece."
+    }
+  ],
   "scene_cuts": [
     10.89,
     17.73,
@@ -68,32 +112,21 @@
   },
   "sheet": "data/candidates/dvids-video-1009741.jpg",
   "sheet_times": [
-    1.9,
-    5.7,
-    9.51,
-    13.31,
-    17.11,
-    20.91,
-    24.72,
-    28.52,
-    32.32,
-    36.12,
-    39.93,
-    43.73,
-    47.53,
-    51.33,
-    55.14,
-    58.94,
-    62.74,
-    66.54,
-    70.34,
-    74.15,
-    77.95,
-    81.75,
-    85.55,
-    89.36
-  ],
-  "copyright_flags": [],
-  "transcript": [],
-  "pass_reason": "blast tiny and distant or no blast on screen; low stakes"
+    2.85,
+    8.56,
+    14.26,
+    19.96,
+    25.67,
+    31.37,
+    37.07,
+    42.78,
+    48.48,
+    54.18,
+    59.89,
+    65.59,
+    71.3,
+    77.0,
+    82.7,
+    88.41
+  ]
 }
