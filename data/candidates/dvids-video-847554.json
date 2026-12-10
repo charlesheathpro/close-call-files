@@ -1,33 +1,89 @@
 {
   "asset_id": "video:847554",
   "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": "rss",
+  "lane": "hazards",
+  "matched_query": "explosive ordnance disposal",
   "title": "115th Explosive Ordnance Disposal technicians destroy unserviceable ordnance at Fort McCoy, Wisconsin",
   "description": "Airmen from the 115th Fighter Wing Explosive Ordnance Disposal and Munitions Flight units perform an Ammunition Disposition Request using Deta sheet plastic explosives, Sept. 21, 2021, at Fort McCoy, Wisconsin. Aircraft explosive hazards have very specific life spans and when they expire, EOD technicians work with Munitions to destroy them. These ADR requests also provide a great training opportunity to hone EOD skillsets.",
-  "keywords": "",
-  "date": "2021-09-21",
+  "keywords": "ordnance disposal, 115th Fighter Wing, Fort McCoy WI, Fort Mccoy MVI, EOD",
+  "date": "2021-09-21T00:00:00-04:00",
+  "date_published": "2022-06-16T15:18:04-04:00",
+  "branch": "Army",
+  "unit_name": "Fort McCoy Multimedia Visual Information Branch",
+  "credit": "Cedar Wolf",
+  "category": "B-Roll",
   "virin": "210921-A-CX732-510",
-  "credit": "Video by Cedar Wolf, Fort McCoy Multimedia Visual Information Branch",
   "location": {
-    "city": "FORT MCCOY, WISCONSIN, US"
+    "city": "Fort McCoy",
+    "state": "Wisconsin",
+    "country": "United States",
+    "state_abbreviation": "WI",
+    "country_abbreviation": "US"
   },
-  "page_url": "https://www.dvidshub.net/video/847554",
+  "page_url": "https://www.dvidshub.net/video/847554/115th-explosive-ordnance-disposal-technicians-destroy-unserviceable-ordnance-fort-mccoy-wisconsin",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-847554",
-  "status": "used",
-  "harvested_at": "2026-12-04T13:10:30Z",
+  "status": "new",
+  "harvested_at": "2026-12-10T01:01:28Z",
   "duration": 289.96,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2206/DOD_109062147/DOD_109062147.mp4",
     "width": 1920,
     "height": 1080,
+    "bitrate": 0,
     "size": 312788837
   },
   "transcript_source": "whisper",
-  "transcript": [],
+  "transcript": [
+    {
+      "s": 31.38,
+      "e": 34.66,
+      "text": "We're into the second layer. We just haven't made it past the second layer."
+    },
+    {
+      "s": 39.33,
+      "e": 39.81,
+      "text": "You're learning."
+    },
+    {
+      "s": 47.54,
+      "e": 103.22,
+      "text": "That's the last one."
+    },
+    {
+      "s": 105.82,
+      "e": 107.66,
+      "text": "So thanks, keep going. Oh yeah."
+    },
+    {
+      "s": 119.58,
+      "e": 121.18,
+      "text": "Oh, come on, man."
+    },
+    {
+      "s": 124.19,
+      "e": 124.83,
+      "text": "Taking a nap."
+    },
+    {
+      "s": 140.86,
+      "e": 160.35,
+      "text": "No matter how tough it was."
+    },
+    {
+      "s": 196.0,
+      "e": 198.08,
+      "text": "Just cut it, Serena, and we'll just say that for the coming up."
+    },
+    {
+      "s": 198.08,
+      "e": 198.88,
+      "text": "Okay."
+    }
+  ],
   "scene_cuts": [
     11.08,
     23.99,
@@ -44,7 +100,6 @@
     118.99,
     125.66,
     135.17,
-    163.33,
     177.38,
     186.35,
     199.2,
@@ -164,6 +219,5 @@
     244.23,
     262.32,
     280.41
-  ],
-  "used_by": "ccf-20261204-13"
+  ]
 }
