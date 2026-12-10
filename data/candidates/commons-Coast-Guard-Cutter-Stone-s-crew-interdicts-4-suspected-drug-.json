@@ -21,10 +21,10 @@
   "harvested_at": "2026-12-10T01:12:25Z",
   "duration": 52.05,
   "source_file": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Coast_Guard_Cutter_Stone%27s_crew_interdicts_4_suspected_drug_smuggling_vessels_off_Ecuador_%28955958%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1707,
+    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/74/Coast_Guard_Cutter_Stone%27s_crew_interdicts_4_suspected_drug_smuggling_vessels_off_Ecuador_%28955958%29.webm/Coast_Guard_Cutter_Stone%27s_crew_interdicts_4_suspected_drug_smuggling_vessels_off_Ecuador_%28955958%29.webm.1080p.vp9.webm",
+    "width": 1708,
     "height": 1080,
-    "size": 22750360
+    "note": "editor Dec 9: original 1707-wide file left concat empty in build; Commons 1080p transcode (even width, no audio) cuts cleanly in a local test"
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -57,5 +57,11 @@
     46.72,
     49.94
   ],
-  "used_by": "ccf-20261209-05"
+  "used_by": "ccf-20261209-05",
+  "source_file_original": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Coast_Guard_Cutter_Stone%27s_crew_interdicts_4_suspected_drug_smuggling_vessels_off_Ecuador_%28955958%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1707,
+    "height": 1080,
+    "size": 22750360
+  }
 }
