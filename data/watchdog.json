@@ -1,7 +1,7 @@
 {
- "at": "2026-12-10T10:20:00Z",
+ "at": "2026-12-10T14:27:14Z",
  "healthy": false,
- "numbers": {"dropped": 314, "uploaded": 396, "passed": 180, "needs_qa": 0, "scheduled_next_48h": 11,
+ "numbers": {"dropped": 314, "uploaded": 396, "passed": 182, "needs_qa": 2, "scheduled_next_48h": 9,
   "scheduled_by_day_mt": {"2026-12-10": 10, "2026-12-11": 1}},
- "notes": "Dec 10 MT is full (10). Dec 11 shows 1 only because YouTube's daily upload limit holds until 2026-12-11T03:21Z; the evening upload run fills it after that. 180 passed are waiting, so an editor pass would not help. Upload run 03:35Z, harvest 01:10Z Dec 10, stats Dec 9 evening, no build errors, no auth or upload_error alerts. QA dropped ccf-20261210-01 (routine takeoffs)."
+ "notes": "Only gap is Dec 11 MT (1 scheduled), caused by YouTube's daily upload limit (uploadLimitExceeded, holds until 2026-12-11T03:21Z); the evening upload run after that fills it. 180+ passed Shorts are waiting, so an editor pass would not close it. Harvest 01:10Z, upload 12:06Z, stats Dec 10, no build errors, no auth or upload_error alerts."
 }
