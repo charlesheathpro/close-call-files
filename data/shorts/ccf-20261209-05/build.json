@@ -1,7 +1,457 @@
 {
   "short_id": "ccf-20261209-05",
-  "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-10T01:31:47Z",
-  "error": "command failed (234): ffmpeg -hide_banner -loglevel error -y -f concat -safe 0 -i /home/runner/work/_temp/ccf/ccf-20261209-05/concat.txt -c copy /home/runner/work/_temp/ccf/ccf-20261209-05/footage.mkv\n[out#0/matroska @ 0x59c64b93af00] Output file does not contain any stream\nError opening output file /home/runner/work/_temp/ccf/ccf-20261209-05/footage.mkv.\nError opening output files: Invalid argument\n"
+  "revision": 2,
+  "status": "ok",
+  "built_at": "2026-12-10T01:49:55Z",
+  "duration": 30.081,
+  "source_resolution": "1708x1080",
+  "timeline": [
+    {
+      "text": "Four drug boats, running together across the open Pacific.",
+      "start": 0.05,
+      "end": 3.911,
+      "words": [
+        {
+          "w": "Four",
+          "s": 0.05,
+          "e": 0.359
+        },
+        {
+          "w": "drug",
+          "s": 0.359,
+          "e": 0.668
+        },
+        {
+          "w": "boats,",
+          "s": 0.668,
+          "e": 1.131
+        },
+        {
+          "w": "running",
+          "s": 1.131,
+          "e": 1.672
+        },
+        {
+          "w": "together",
+          "s": 1.672,
+          "e": 2.289
+        },
+        {
+          "w": "across",
+          "s": 2.289,
+          "e": 2.753
+        },
+        {
+          "w": "the",
+          "s": 2.753,
+          "e": 2.984
+        },
+        {
+          "w": "open",
+          "s": 2.984,
+          "e": 3.293
+        },
+        {
+          "w": "Pacific.",
+          "s": 3.293,
+          "e": 3.911
+        }
+      ]
+    },
+    {
+      "text": "A drone from the Coast Guard cutter Stone found them a hundred and ten miles south of the Galapagos Islands.",
+      "start": 4.131,
+      "end": 10.796,
+      "words": [
+        {
+          "w": "A",
+          "s": 4.131,
+          "e": 4.277
+        },
+        {
+          "w": "drone",
+          "s": 4.277,
+          "e": 4.644
+        },
+        {
+          "w": "from",
+          "s": 4.644,
+          "e": 4.937
+        },
+        {
+          "w": "the",
+          "s": 4.937,
+          "e": 5.156
+        },
+        {
+          "w": "Coast",
+          "s": 5.156,
+          "e": 5.523
+        },
+        {
+          "w": "Guard",
+          "s": 5.523,
+          "e": 5.889
+        },
+        {
+          "w": "cutter",
+          "s": 5.889,
+          "e": 6.328
+        },
+        {
+          "w": "Stone",
+          "s": 6.328,
+          "e": 6.695
+        },
+        {
+          "w": "found",
+          "s": 6.695,
+          "e": 7.061
+        },
+        {
+          "w": "them",
+          "s": 7.061,
+          "e": 7.354
+        },
+        {
+          "w": "a",
+          "s": 7.354,
+          "e": 7.5
+        },
+        {
+          "w": "hundred",
+          "s": 7.5,
+          "e": 8.013
+        },
+        {
+          "w": "and",
+          "s": 8.013,
+          "e": 8.233
+        },
+        {
+          "w": "ten",
+          "s": 8.233,
+          "e": 8.453
+        },
+        {
+          "w": "miles",
+          "s": 8.453,
+          "e": 8.819
+        },
+        {
+          "w": "south",
+          "s": 8.819,
+          "e": 9.185
+        },
+        {
+          "w": "of",
+          "s": 9.185,
+          "e": 9.332
+        },
+        {
+          "w": "the",
+          "s": 9.332,
+          "e": 9.551
+        },
+        {
+          "w": "Galapagos",
+          "s": 9.551,
+          "e": 10.21
+        },
+        {
+          "w": "Islands.",
+          "s": 10.21,
+          "e": 10.796
+        }
+      ]
+    },
+    {
+      "text": "These are go-fast boats: low open hulls with big outboard engines, built to outrun almost anything at sea.",
+      "start": 11.016,
+      "end": 18.84,
+      "words": [
+        {
+          "w": "These",
+          "s": 11.016,
+          "e": 11.456
+        },
+        {
+          "w": "are",
+          "s": 11.456,
+          "e": 11.72
+        },
+        {
+          "w": "go-fast",
+          "s": 11.72,
+          "e": 12.335
+        },
+        {
+          "w": "boats:",
+          "s": 12.335,
+          "e": 12.862
+        },
+        {
+          "w": "low",
+          "s": 12.862,
+          "e": 13.126
+        },
+        {
+          "w": "open",
+          "s": 13.126,
+          "e": 13.478
+        },
+        {
+          "w": "hulls",
+          "s": 13.478,
+          "e": 13.917
+        },
+        {
+          "w": "with",
+          "s": 13.917,
+          "e": 14.269
+        },
+        {
+          "w": "big",
+          "s": 14.269,
+          "e": 14.532
+        },
+        {
+          "w": "outboard",
+          "s": 14.532,
+          "e": 15.236
+        },
+        {
+          "w": "engines,",
+          "s": 15.236,
+          "e": 15.939
+        },
+        {
+          "w": "built",
+          "s": 15.939,
+          "e": 16.378
+        },
+        {
+          "w": "to",
+          "s": 16.378,
+          "e": 16.554
+        },
+        {
+          "w": "outrun",
+          "s": 16.554,
+          "e": 17.082
+        },
+        {
+          "w": "almost",
+          "s": 17.082,
+          "e": 17.609
+        },
+        {
+          "w": "anything",
+          "s": 17.609,
+          "e": 18.312
+        },
+        {
+          "w": "at",
+          "s": 18.312,
+          "e": 18.488
+        },
+        {
+          "w": "sea.",
+          "s": 18.488,
+          "e": 18.84
+        }
+      ]
+    },
+    {
+      "text": "They would not stop, so the cutter's helicopter crew forced them to.",
+      "start": 19.06,
+      "end": 22.957,
+      "words": [
+        {
+          "w": "They",
+          "s": 19.06,
+          "e": 19.333
+        },
+        {
+          "w": "would",
+          "s": 19.333,
+          "e": 19.675
+        },
+        {
+          "w": "not",
+          "s": 19.675,
+          "e": 19.88
+        },
+        {
+          "w": "stop,",
+          "s": 19.88,
+          "e": 20.222
+        },
+        {
+          "w": "so",
+          "s": 20.222,
+          "e": 20.359
+        },
+        {
+          "w": "the",
+          "s": 20.359,
+          "e": 20.564
+        },
+        {
+          "w": "cutter's",
+          "s": 20.564,
+          "e": 21.111
+        },
+        {
+          "w": "helicopter",
+          "s": 21.111,
+          "e": 21.795
+        },
+        {
+          "w": "crew",
+          "s": 21.795,
+          "e": 22.068
+        },
+        {
+          "w": "forced",
+          "s": 22.068,
+          "e": 22.479
+        },
+        {
+          "w": "them",
+          "s": 22.479,
+          "e": 22.752
+        },
+        {
+          "w": "to.",
+          "s": 22.752,
+          "e": 22.957
+        }
+      ]
+    },
+    {
+      "text": "Boarding teams seized nearly eleven thousand pounds of cocaine and arrested eight suspected smugglers.",
+      "start": 23.177,
+      "end": 29.881,
+      "words": [
+        {
+          "w": "Boarding",
+          "s": 23.177,
+          "e": 23.78
+        },
+        {
+          "w": "teams",
+          "s": 23.78,
+          "e": 24.157
+        },
+        {
+          "w": "seized",
+          "s": 24.157,
+          "e": 24.609
+        },
+        {
+          "w": "nearly",
+          "s": 24.609,
+          "e": 25.06
+        },
+        {
+          "w": "eleven",
+          "s": 25.06,
+          "e": 25.512
+        },
+        {
+          "w": "thousand",
+          "s": 25.512,
+          "e": 26.115
+        },
+        {
+          "w": "pounds",
+          "s": 26.115,
+          "e": 26.567
+        },
+        {
+          "w": "of",
+          "s": 26.567,
+          "e": 26.718
+        },
+        {
+          "w": "cocaine",
+          "s": 26.718,
+          "e": 27.245
+        },
+        {
+          "w": "and",
+          "s": 27.245,
+          "e": 27.471
+        },
+        {
+          "w": "arrested",
+          "s": 27.471,
+          "e": 28.073
+        },
+        {
+          "w": "eight",
+          "s": 28.073,
+          "e": 28.45
+        },
+        {
+          "w": "suspected",
+          "s": 28.45,
+          "e": 29.128
+        },
+        {
+          "w": "smugglers.",
+          "s": 29.128,
+          "e": 29.881
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 30.1
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.019
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.4
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261209-05/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders-2/ccf-20261209-05-r2.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261209-05/ccf-20261209-05.mp4"
 }

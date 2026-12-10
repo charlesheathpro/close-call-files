@@ -2,6 +2,6 @@
   "short_id": "ccf-20261209-08",
   "revision": 1,
   "status": "error",
-  "built_at": "2026-12-10T01:47:10Z",
-  "error": "command failed (234): ffmpeg -hide_banner -loglevel error -y -f concat -safe 0 -i /home/runner/work/_temp/ccf/ccf-20261209-08/concat.txt -c copy /home/runner/work/_temp/ccf/ccf-20261209-08/footage.mkv\n[out#0/matroska @ 0x62130ecf4d80] Output file does not contain any stream\nError opening output file /home/runner/work/_temp/ccf/ccf-20261209-08/footage.mkv.\nError opening output files: Invalid argument\n"
+  "built_at": "2026-12-10T01:52:23Z",
+  "error": "command failed (234): ffmpeg -hide_banner -loglevel error -y -f concat -safe 0 -i /home/runner/work/_temp/ccf/ccf-20261209-08/concat.txt -c copy /home/runner/work/_temp/ccf/ccf-20261209-08/footage.mkv\n[out#0/matroska @ 0x562a76787d80] Output file does not contain any stream\nError opening output file /home/runner/work/_temp/ccf/ccf-20261209-08/footage.mkv.\nError opening output files: Invalid argument\n"
 }
