@@ -1,0 +1,7 @@
+{
+  "short_id": "ccf-20261209-05",
+  "revision": 1,
+  "status": "error",
+  "built_at": "2026-12-10T01:31:47Z",
+  "error": "command failed (234): ffmpeg -hide_banner -loglevel error -y -f concat -safe 0 -i /home/runner/work/_temp/ccf/ccf-20261209-05/concat.txt -c copy /home/runner/work/_temp/ccf/ccf-20261209-05/footage.mkv\n[out#0/matroska @ 0x59c64b93af00] Output file does not contain any stream\nError opening output file /home/runner/work/_temp/ccf/ccf-20261209-05/footage.mkv.\nError opening output files: Invalid argument\n"
+}
