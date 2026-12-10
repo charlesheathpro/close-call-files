@@ -1,16 +1,16 @@
 {
- "at": "2026-12-09T22:26:58Z",
- "healthy": true,
+ "at": "2026-12-10T02:18:00Z",
+ "healthy": false,
  "numbers": {
-  "dropped": 312,
+  "dropped": 313,
   "uploaded": 386,
-  "passed": 186,
-  "scheduled_next_48h": 4,
+  "passed": 189,
+  "needs_qa": 0,
+  "scheduled_next_48h": 2,
   "scheduled_by_day_mt": {
-   "2026-12-08": 7,
-   "2026-12-09": 10,
+   "2026-12-09": 1,
    "2026-12-10": 1
   }
  },
- "notes": "Supply ample (186 passed, about 18 days). Dec 10 gap (1 of 10 scheduled) is the YouTube daily upload limit until 2026-12-10T03:11Z; an editor pass cannot fix it, so none was done. Uploads landing (22:04Z), harvest 22:12Z Dec 8, stats Dec 9, no build errors, no auth or upload_error alerts. QA fixed and passed ccf-20261209-04 r2. The next run should push triggers/upload after 03:11Z if no scheduled upload run lands."
+ "notes": "Dec 10 gap (1 of 10 scheduled) is the YouTube daily upload limit until 2026-12-10T03:11Z; supply is ample (189 passed), so no editor pass. Last upload run started 17:18Z and its watch has ended, so pushed triggers/upload: the new run stays on watch about 5.5 h and uploads as soon as the window reopens. Harvest landed 01:10Z Dec 10, stats Dec 9, no build errors, no auth or upload_error alerts. QA passed 05, 06, 07 and dropped 08."
 }
