@@ -1,7 +1,7 @@
 {
- "at": "2026-12-10T18:26:00Z",
+ "at": "2026-12-10T22:17:00Z",
  "healthy": false,
- "numbers": {"dropped": 314, "uploaded": 396, "passed": 184, "needs_qa": 0, "needs_build": 0, "build_failed": 0, "scheduled_next_48h": 7,
-  "scheduled_by_day_mt": {"2026-12-10": 10, "2026-12-11": 1}},
- "notes": "Only gap is Dec 11 MT (1 scheduled), caused by YouTube's daily upload limit (uploadLimitExceeded until 2026-12-11T03:21Z); the evening upload run after that fills it from 184 passed Shorts, so an editor pass would not help. Harvest 01:10Z, stats 17:54Z, builds all succeeding, no auth or upload_error alerts. No Shorts needed QA this run."
+ "numbers": {"dropped": 314, "uploaded": 396, "passed": 184, "needs_qa": 0, "needs_build": 0, "build_failed": 0, "scheduled_next_48h": 4,
+  "scheduled_by_day_mt": {"2026-12-10": 10, "2026-12-11": 1, "2026-12-12": 0}},
+ "notes": "Gap on Dec 11 and Dec 12 MT is YouTube's daily upload limit (uploadLimitExceeded until 2026-12-11T03:21Z), not supply: 184 passed Shorts are waiting, so no editor pass. No upload run had landed since the 07:05Z run's watch ended (~12:35Z) because GitHub skipped the hourly cron; pushed triggers/upload at 22:17Z so a run is on watch (about 5h15m, to ~03:35Z) when the window reopens. Harvest 01:10Z, stats 17:54Z, all builds succeeding, no auth or upload_error alerts."
 }
