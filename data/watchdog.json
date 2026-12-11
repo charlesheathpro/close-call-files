@@ -1,7 +1,7 @@
 {
- "at": "2026-12-11T18:20:00Z",
+ "at": "2026-12-11T22:45:00Z",
  "healthy": false,
- "numbers": {"dropped": 314, "uploaded": 406, "passed": 175, "needs_qa": 0, "needs_build": 0, "build_failed": 0, "scheduled_next_48h": 7,
+ "numbers": {"dropped": 315, "uploaded": 406, "passed": 176, "needs_qa": 0, "needs_build": 0, "build_failed": 0, "scheduled_next_48h": 4,
   "scheduled_by_day_mt": {"2026-12-11": 10, "2026-12-12": 1, "2026-12-13": 0}},
- "notes": "Dec 12 MT gap (1 scheduled) is YouTube's daily upload limit (uploadLimitExceeded until 2026-12-12T03:34Z), not supply: 175 passed waiting, so no editor pass. Push-started upload run (14:16Z) is on watch until about 19:45Z and the queued scheduled run would end about 01:15Z, so neither spans 03:34Z: the evening QA run must push triggers/upload after about 22:00Z. Harvest 03:11Z, stats 07:46Z, builds succeeding, no auth or upload_error alerts. Nothing in needs_qa. Control Room refreshed."
+ "notes": "Dec 12 and 13 MT gaps are YouTube's daily upload limit (uploadLimitExceeded until 2026-12-12T03:34Z), not supply: 176 passed waiting, so no editor pass. Pushed triggers/upload at about 22:20Z; it queues behind the scheduled run on watch (ends about 00:50Z) and then watches until about 06:10Z, spanning the 03:34Z reopening. Harvest 03:33Z, stats 19:14Z, builds succeeding, no auth or upload_error alerts. QA: ccf-20261211-02 fixed to r2 and passed (7); ccf-20261211-03 dropped (blasts too distant, no trees seen falling)."
 }
