@@ -1,40 +1,40 @@
-# Playbook (computed 2026-12-10T17:55:25Z from 367 Shorts older than 48 hours)
+# Playbook (computed 2026-12-11T07:47:49Z from 373 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
 ## Do more of
 - story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.64, 1 Shorts)
-- story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.46, 1 Shorts)
+- story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.48, 1 Shorts)
 - story: army engineers' demolition training ends in a record blast (+0.42, 1 Shorts)
+- story: entangled humpback whale dragging rope and a buoy, boat crew holds the line, inflatable alongside the whale, gear cut away (+0.42, 1 Shorts)
 - story: pararescue team parachutes from an hc-130j into the open north pacific to reach a sick sailor (+0.42, 1 Shorts)
-- story: three men on a capsized hull in open water, life ring and line to a rescue boat (+0.42, 1 Shorts)
-- story: entangled humpback whale dragging rope and a buoy, boat crew holds the line, inflatable alongside the whale, gear cut away (+0.41, 1 Shorts)
 - story: nasa engineer rides the back seat of an f/a-18: afterburner takeoff, roll and loop, cockpit camera (+0.41, 1 Shorts)
-- story: first flight of an experimental jet (+0.4, 1 Shorts)
+- story: three men on a capsized hull in open water, life ring and line to a rescue boat (+0.41, 1 Shorts)
+- story: experimental jet first supersonic flight (+0.4, 1 Shorts)
 
 ## Do less of
-- story: spacecraft spins out of control after the first docking, emergency splashdown, 1966 mission film (-0.62, 1 Shorts)
-- story: three men in a life raft after their boat sank offshore, hypothermia, helicopter hoists (-0.6, 1 Shorts)
-- story: disabled sailboat far offshore, passing tanker's lifeboat takes the crew off (-0.59, 1 Shorts)
-- story: dog hoist from sinking boat (-0.53, 1 Shorts)
-- story: fighter intercept damages a drone, onboard camera (-0.48, 1 Shorts)
+- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.52, 1 Shorts)
+- story: dog hoist from sinking boat (-0.52, 1 Shorts)
 - story: historic rocket test stand implosion (-0.47, 1 Shorts)
-- story: missing boaters clinging to a capsized hull (-0.46, 1 Shorts)
+- story: fighter intercept damages a drone, onboard camera (-0.47, 1 Shorts)
+- story: missing boaters clinging to a capsized hull (-0.45, 1 Shorts)
+- story: flood hoist camera: basket and rescue swimmer lift two survivors out of a flooded texas street after tropical depression imelda (-0.44, 1 Shorts)
 - story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.44, 1 Shorts)
+- story: hurricane flood day, kids, elders and dogs airlifted by helicopter crews (-0.41, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 174340 views, 102% watched
-- Go-fast boat chased with 20,000 lb of drugs: 59577 views, 88% watched
-- Parachuting to a sick sailor at sea: 48924 views, 78% watched
+- Raft in heavy seas, 40 miles out: 174387 views, 102% watched
+- Go-fast boat chased with 20,000 lb of drugs: 71995 views, 87% watched
+- Parachuting to a sick sailor at sea: 48926 views, 78% watched
 - Biggest blast on an Army base in 10 years: 24264 views, 89% watched
-- Flipped hull 11 miles out, 3 men on top: 47536 views, 81% watched
+- Whale dragging rope and a buoy off Maui: 25137 views, 94% watched
 
 ## Weakest Shorts
-- Russian jet dumps fuel on a US drone: 26 views, 64% watched
+- Clinging to a flipped boat 12 miles out: 33 views, 64% watched
+- Saturn V test tower comes down: 60 views, 49% watched
+- Russian jet dumps fuel on a US drone: 27 views, 64% watched
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
-- Adrift 580 miles off Bermuda: 164 views, 0% watched
-- Boat sank 23 miles out, 3 men, one raft: 142 views, 0% watched
-- Gemini 8 spun out of control: 125 views, 0% watched
+- Warship on fire at the pier: 21 views, 59% watched
 
 ## QA rejections this week (do not repeat these)
 - ccf-20261208-04: Strong three-attempt story, but the 2007 SD footage is low energy: the opening is a small distant canister puff, the blasts are faint, and about a third of the 50 s runtime is talking heads and binoculars.
@@ -52,3 +52,6 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261208-33: Jet streak opener lasts under 2 s, then empty deck under 'carrier deck', static deck crew and LSO shots for about 9 s, and a non-ending ('kept launching and trapping'). Routine CQ.
 - ccf-20261209-08: Distant footage: the go-fasts are specks for most of the Short, no visible danger, and it is the third interdiction in this batch next to stronger 05 and 06. Dropped.
 - ccf-20261210-01: Clean, pretty footage of routine F-22 takeoffs, but nothing goes wrong and there is no human hook, so it fails the viral bar. The crop also cuts jets to tail-only or nose-off at 6.8s, 10.9s, 15s, 21.5s and 22.9s. Dropped.
+
+## Changed tonight
+- query weights for 126 searches
