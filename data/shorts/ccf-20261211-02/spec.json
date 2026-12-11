@@ -46,7 +46,7 @@
       "source_quote": "This is the first time a Marine Corps HIMARS battery has completed a live-fire air raid exercise using M31 Guided Multiple Launch Rocket System unitary rounds."
     }
   ],
-  "revision": 1,
+  "revision": 2,
   "priority": 5,
   "line_shots": [
     [
@@ -67,8 +67,8 @@
       {
         "start": 10.4,
         "end": 13.4,
-        "layout": "fit",
-        "crop_x": 0.5
+        "layout": "crop",
+        "crop_x": 0.3
       },
       {
         "start": 14.0,
@@ -79,38 +79,38 @@
     ],
     [
       {
-        "start": 17.5,
-        "end": 20.5,
+        "start": 18.3,
+        "end": 20.6,
         "layout": "crop",
-        "crop_x": 0.35
+        "crop_x": 0.45
       }
     ],
     [
       {
-        "start": 30.2,
-        "end": 33.0,
+        "start": 29.0,
+        "end": 32.8,
         "layout": "crop",
-        "crop_x": 0.35
+        "crop_x": 0.2
       },
       {
-        "start": 49.6,
+        "start": 49.8,
         "end": 52.6,
         "layout": "crop",
-        "crop_x": 0.65
+        "crop_x": 0.68
       }
     ],
     [
       {
-        "start": 76.0,
-        "end": 78.5,
+        "start": 36.5,
+        "end": 39.5,
         "layout": "crop",
-        "crop_x": 0.72
+        "crop_x": 0.25
       },
       {
-        "start": 78.5,
-        "end": 81.5,
+        "start": 59.4,
+        "end": 62.2,
         "layout": "crop",
-        "crop_x": 0.72
+        "crop_x": 0.45
       }
     ],
     [
@@ -123,14 +123,14 @@
     ],
     [
       {
-        "start": 36.5,
-        "end": 39.5,
+        "start": 43.0,
+        "end": 46.0,
         "layout": "crop",
-        "crop_x": 0.25
+        "crop_x": 0.6
       },
       {
         "start": 39.5,
-        "end": 42.5,
+        "end": 42.3,
         "layout": "crop",
         "crop_x": 0.3
       }
@@ -141,15 +141,15 @@
         "end": 76.0,
         "layout": "crop",
         "crop_x": 0.45
-      },
-      {
-        "start": 88.5,
-        "end": 91.5,
-        "layout": "crop",
-        "crop_x": 0.45
       }
     ],
     [
+      {
+        "start": 76.0,
+        "end": 78.5,
+        "layout": "crop",
+        "crop_x": 0.72
+      },
       {
         "start": 82.5,
         "end": 85.0,
@@ -157,12 +157,12 @@
         "crop_x": 0.45
       },
       {
-        "start": 59.6,
-        "end": 62.2,
+        "start": 88.5,
+        "end": 91.5,
         "layout": "crop",
-        "crop_x": 0.5
+        "crop_x": 0.45
       }
     ]
   ],
-  "preview_ok": "EMPTY flags are false positives: plain desert behind the C-130 (L2, L3) and pale sky behind the rocket launch (L6); plane and rocket are clearly in frame"
+  "preview_ok": "EMPTY flags are false positives: plain desert behind the C-130 (L2, L3) and pale sky behind the rocket launches; plane, launcher and rockets are clearly in frame"
 }
