@@ -25,24 +25,23 @@
   "default_language": "en",
   "contains_synthetic_media": false,
   "voice": {
-    "engine": "kokoro",
-    "voice": "am_michael",
-    "speed": 1.0,
-    "note": "Kokoro fallback (watchdog, Dec 4 2026): ElevenLabs is at 0 credits and 321 specs were stuck in build_failed. To go back to Brian once credits are added, copy elevenlabs_backup over this block.",
+    "engine": "elevenlabs",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "voice_name": "Brian",
+    "model_id": "eleven_v4",
+    "single_take": true,
+    "voice_settings": {
+      "stability": 0.7,
+      "similarity_boost": 0.8
+    },
+    "note": "Calm storyteller read: even, restrained, no acted emotion, about 160 words a minute. Only [short pause] tags are sent; all other tags are stripped by the build. Falls back to Kokoro am_michael automatically if ElevenLabs refuses (out of credits); passed fallback Shorts are re-voiced with Brian, 12 per build run, once credits are back.",
     "allowed_tags": [
       "short pause"
     ],
-    "elevenlabs_backup": {
-      "engine": "elevenlabs",
-      "voice_id": "nPczCjzI2devNBz1zQrb",
-      "voice_name": "Brian",
-      "model_id": "eleven_v4",
-      "single_take": true,
-      "voice_settings": {
-        "stability": 0.7,
-        "similarity_boost": 0.8
-      },
-      "note": "Calm storyteller read: even, restrained, no acted emotion, about 160 words a minute. Only [short pause] tags are sent; all other tags are stripped by the build.",
+    "fallback": {
+      "engine": "kokoro",
+      "voice": "am_michael",
+      "speed": 1.0,
       "allowed_tags": [
         "short pause"
       ]
@@ -2109,5 +2108,6 @@
       "fyp"
     ],
     "note": "Cross-posts each Short to TikTok once it is public on YouTube. Needs secrets TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, TIKTOK_REFRESH_TOKEN; until then it skips. start_at is reset to the day the secrets go in so it starts with new Shorts."
-  }
+  },
+  "revoice_per_run": 12
 }

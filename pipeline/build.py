@@ -41,6 +41,9 @@ RELEASE_TAG = "renders"
 # ---------------------------------------------------------------- narration
 
 
+ELEVEN_OUT = {"out": ""}   # set once ElevenLabs refuses in this run, so later Shorts skip straight to the fallback
+
+
 class Voice:
     def __init__(self, cfg):
         self.cfg = cfg
@@ -873,9 +876,22 @@ def build_one(d, voice_cfg, cfg, upload=True):
     work = WORK / sid
     work.mkdir(parents=True, exist_ok=True)
     voice = Voice(voice_cfg)
+    if voice.engine == "elevenlabs" and ELEVEN_OUT["out"] and voice_cfg.get("fallback"):
+        voice = Voice(voice_cfg["fallback"])
 
     src = fetch_source(cand)
-    voice_wav, timeline, total = narration_track(spec, voice, work)
+    try:
+        voice_wav, timeline, total = narration_track(spec, voice, work)
+    except RuntimeError as e:
+        # ElevenLabs out of credits or key refused: narrate with the fallback voice so the Short still
+        # ships, and try ElevenLabs again on the next build run (Brian comes back on his own once
+        # credits are added).
+        if voice.engine != "elevenlabs" or not voice_cfg.get("fallback") or not re.search(
+                r"ElevenLabs (401|402|429).*|quota|credit", str(e), re.I):
+            raise
+        ELEVEN_OUT["out"] = str(e)[:200]
+        voice = Voice(voice_cfg["fallback"])
+        voice_wav, timeline, total = narration_track(spec, voice, work)
     shots = plan_shots(spec, timeline, total, cand) if spec.get("line_shots") else spec["segments"]
     footage, (sw, sh), src_audio = cut_segments(src, shots, work)
     fdur = media_duration(footage)
@@ -908,6 +924,7 @@ def build_one(d, voice_cfg, cfg, upload=True):
         "built_at": iso(),
         "duration": total,
         "source_resolution": f"{sw}x{sh}",
+        "voice": voice.engine,
         "timeline": [{k: v for k, v in t.items() if k != "wav"} for t in timeline],
         "checks": checks,
         "failed_checks": [k for k, c in checks.items() if not c["ok"]],
@@ -961,7 +978,17 @@ def main():
                      and "ElevenLabs" in str((load_json(d / "build.json") or {}).get("error", ""))]
             dirs += sorted(quota, key=lambda d: d.name, reverse=True)
     dirs = dirs[: args.max]
-    print(f"{len(dirs)} to build")
+    revoice = []
+    if not args.ids and cfg["voice"].get("engine") == "elevenlabs":
+        # Passed Shorts narrated by the fallback voice while ElevenLabs was out: re-render the ones next in
+        # line for upload with the main narrator. The new render replaces the old only if it passes every check.
+        try:
+            from upload import ready_shorts
+        except Exception:  # noqa: BLE001
+            ready_shorts = lambda: []  # noqa: E731
+        revoice = [d for d in ready_shorts() if (load_json(d / "build.json") or {}).get("voice", "kokoro") != "elevenlabs"
+                   and (load_json(d / "build.json") or {}).get("built_at", "") >= "2026-12-04"][: int(cfg.get("revoice_per_run", 12))]
+    print(f"{len(dirs)} to build, {len(revoice)} to re-voice")
     failures = 0
     for d in dirs:
         try:
@@ -973,6 +1000,21 @@ def main():
             save_json(d / "build.json", {"short_id": d.name, "revision": spec.get("revision", 1), "status": "error",
                                          "built_at": iso(), "error": str(e)[-1500:]})
             print(f"{d.name}: ERROR {e}")
+    for d in revoice:
+        if ELEVEN_OUT["out"]:
+            print("ElevenLabs is out; re-voicing waits for the next run")
+            break
+        old = load_json(d / "build.json")
+        try:
+            r = build_one(d, cfg["voice"], cfg, upload=not args.local)
+            if r["status"] != "ok" or r.get("voice") != "elevenlabs":
+                save_json(d / "build.json", old)
+                print(f"{d.name}: re-voice kept the old render ({r['status']}, {r.get('voice')})")
+            else:
+                print(f"{d.name}: re-voiced with the main narrator")
+        except Exception as e:  # noqa: BLE001
+            save_json(d / "build.json", old)
+            print(f"{d.name}: re-voice failed, old render kept: {e}")
             traceback.print_exc()
     print(json.dumps({"built": len(dirs), "errors": failures}))
 
