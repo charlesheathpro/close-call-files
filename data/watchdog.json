@@ -1,7 +1,7 @@
 {
- "at": "2026-12-11T10:28:21Z",
+ "at": "2026-12-11T14:20:00Z",
  "healthy": false,
- "numbers": {"dropped": 314, "uploaded": 406, "passed": 175, "needs_qa": 0, "needs_build": 0, "build_failed": 0, "scheduled_next_48h": 11,
+ "numbers": {"dropped": 314, "uploaded": 406, "passed": 175, "needs_qa": 0, "needs_build": 0, "build_failed": 0, "scheduled_next_48h": 9,
   "scheduled_by_day_mt": {"2026-12-11": 10, "2026-12-12": 1}},
- "notes": "Dec 12 MT has 1 scheduled; cause is YouTube's daily upload limit (uploadLimitExceeded until 2026-12-12T03:34Z), not supply: 175 passed Shorts waiting, so no editor pass. Hourly upload workflow with watch loop will retry when the window reopens. Harvest 03:33Z (150 new), stats 07:46Z, builds succeeding, no auth or upload_error alerts. QA fixed and passed ccf-20261211-01 (r2)."
+ "notes": "Dec 12 MT has 1 scheduled; cause is YouTube's daily upload limit (uploadLimitExceeded until 2026-12-12T03:34Z), not supply: 175 passed Shorts waiting, so no editor pass. GitHub has skipped every scheduled hourly upload run since 00:36Z, so pushed triggers/upload to restart it; the evening QA run should push it again so a watch run spans 03:34Z. Harvest 03:11Z, stats 07:46Z, builds succeeding, no auth or upload_error alerts. Nothing in needs_qa."
 }
