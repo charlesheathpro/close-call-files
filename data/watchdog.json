@@ -1,7 +1,7 @@
 {
- "at": "2026-12-11T06:17:00Z",
+ "at": "2026-12-11T10:28:21Z",
  "healthy": false,
- "numbers": {"dropped": 314, "uploaded": 406, "passed": 174, "needs_qa": 0, "needs_build": 0, "build_failed": 0, "scheduled_next_48h": 11,
-  "scheduled_by_day_mt": {"2026-12-10": 10, "2026-12-11": 10, "2026-12-12": 1}},
- "notes": "Only gap is Dec 12 MT (1 scheduled), caused by YouTube's daily upload limit (uploadLimitExceeded until 2026-12-12T03:34Z), not supply: 174 passed Shorts waiting, so no editor pass. Upload runs landing every few hours (last 03:33Z), harvest 03:33Z (150 new candidates), stats 2026-12-10T17:55Z, no build errors, no auth or upload_error alerts."
+ "numbers": {"dropped": 314, "uploaded": 406, "passed": 175, "needs_qa": 0, "needs_build": 0, "build_failed": 0, "scheduled_next_48h": 11,
+  "scheduled_by_day_mt": {"2026-12-11": 10, "2026-12-12": 1}},
+ "notes": "Dec 12 MT has 1 scheduled; cause is YouTube's daily upload limit (uploadLimitExceeded until 2026-12-12T03:34Z), not supply: 175 passed Shorts waiting, so no editor pass. Hourly upload workflow with watch loop will retry when the window reopens. Harvest 03:33Z (150 new), stats 07:46Z, builds succeeding, no auth or upload_error alerts. QA fixed and passed ccf-20261211-01 (r2)."
 }
