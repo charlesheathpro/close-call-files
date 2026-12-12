@@ -26,7 +26,7 @@
   "time_start": 0.0,
   "aspect_ratio": "4:3",
   "id": "dvids-video-958898",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-12T12:57:23Z",
   "duration": 64.6,
   "source_file": {
@@ -118,5 +118,6 @@
     54.08,
     58.09,
     62.09
-  ]
+  ],
+  "pass_reason": "night FLIR, slow pickup from a grounded boat, heavy blur"
 }
