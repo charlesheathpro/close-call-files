@@ -2,28 +2,39 @@
   "asset_id": "video:1021410",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": "manual",
+  "matched_query": "first landing",
   "title": "B-Roll: First landing at Davis Airfield South of a C-17 Globemaster III since resurfacing",
   "description": "A U.S. Air Force C-17 Globemaster III, operated by airmen with 15th Airlift Squadron, 437th Airlift Wing, 21st Air Force, Air Mobility Command, lands at Camp Davis South on Marine Corps Base Camp Lejeune, North Carolina, Sep 1, 2026. Davis Airfield South serves as a premier, multi-domain training complex capable of hosting every airframe in the Marine Corps inventory and joint heavy-lift assets as large as the Air Force’s C-17 Globemaster III, directly expanding the expeditionary reach of II MEF and the Joint Force. (U.S. Marine Corps video by Cpl. Devaraja Renshaw)",
-  "keywords": "",
-  "date": "",
-  "branch": "",
-  "unit_name": "",
-  "credit": "U.S. Marine Corps video by Cpl. Devaraja Renshaw",
-  "category": "",
-  "page_url": "https://www.dvidshub.net/video/1021410",
+  "keywords": "Davis Airfield South, USMC, C-17 Globemaster III, Joint  Forces",
+  "date": "2026-09-01T00:00:00-04:00",
+  "date_published": "2026-09-01T10:05:59-04:00",
+  "branch": "Marines",
+  "unit_name": "Marine Corps Installations East",
+  "credit": "Cpl. Devaraja Renshaw",
+  "category": "B-Roll",
+  "virin": "260901-M-DR024-1001",
+  "location": {
+    "city": "Camp Lejeune",
+    "state": "North Carolina",
+    "country": "United States",
+    "state_abbreviation": "NC",
+    "country_abbreviation": "US"
+  },
+  "page_url": "https://www.dvidshub.net/video/1021410/b-roll-first-landing-davis-airfield-south-c-17-globemaster-iii-since-resurfacing",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-1021410",
-  "status": "used",
-  "harvested_at": "2026-12-05T09:05:07Z",
+  "status": "new",
+  "harvested_at": "2026-12-12T12:55:23Z",
   "duration": 93.99,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2609/DOD_111941929/DOD_111941929.mp4",
     "width": 1920,
     "height": 1080,
-    "duration": 93.9939
+    "bitrate": 0,
+    "size": 111707718
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -32,7 +43,7 @@
     53.55,
     93.89
   ],
-  "drama_score": 71,
+  "drama_score": 72,
   "audio": {
     "silence_starts": [],
     "silence_ends": []
@@ -55,6 +66,5 @@
     78.89,
     84.73,
     90.57
-  ],
-  "used_by": "ccf-20261205-02"
+  ]
 }
