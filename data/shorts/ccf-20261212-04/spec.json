@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261212-04",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "dvids-video-809244",
   "lane": "aviation_naval",
   "story_type": "first ever military jet landing on a U.S. public highway, cockpit camera",
@@ -51,79 +51,68 @@
   "line_shots": [
     [
       {
-        "start": 54.0,
-        "end": 56.1,
+        "start": 56.25,
+        "end": 59.8,
+        "layout": "crop",
+        "crop_x": 0.45
+      }
+    ],
+    [
+      {
+        "start": 65.0,
+        "end": 67.35,
         "layout": "crop",
         "crop_x": 0.55
       },
       {
-        "start": 41.0,
-        "end": 43.6,
-        "layout": "crop",
-        "crop_x": 0.5
-      }
-    ],
-    [
-      {
-        "start": 56.4,
-        "end": 59.4,
-        "layout": "crop",
-        "crop_x": 0.45
-      },
-      {
-        "start": 37.8,
-        "end": 40.8,
-        "layout": "fit",
-        "crop_x": 0.5
-      }
-    ],
-    [
-      {
-        "start": 43.8,
-        "end": 46.8,
-        "layout": "crop",
-        "crop_x": 0.5
-      },
-      {
-        "start": 47.0,
-        "end": 49.6,
-        "layout": "crop",
-        "crop_x": 0.5
-      },
-      {
-        "start": 49.8,
-        "end": 52.4,
-        "layout": "crop",
-        "crop_x": 0.5
-      }
-    ],
-    [
-      {
-        "start": 60.0,
-        "end": 63.0,
-        "layout": "fit",
-        "crop_x": 0.5
-      },
-      {
-        "start": 67.6,
-        "end": 69.3,
-        "layout": "fit",
-        "crop_x": 0.5
-      }
-    ],
-    [
-      {
-        "start": 70.0,
-        "end": 72.6,
-        "layout": "crop",
-        "crop_x": 0.45
-      },
-      {
-        "start": 64.8,
-        "end": 67.4,
+        "start": 69.4,
+        "end": 71.9,
         "layout": "crop",
         "crop_x": 0.55
+      }
+    ],
+    [
+      {
+        "start": 47.8,
+        "end": 50.6,
+        "layout": "crop",
+        "crop_x": 0.2
+      },
+      {
+        "start": 33.0,
+        "end": 35.8,
+        "layout": "crop",
+        "crop_x": 0.5
+      },
+      {
+        "start": 26.0,
+        "end": 28.8,
+        "layout": "crop",
+        "crop_x": 0.5
+      }
+    ],
+    [
+      {
+        "start": 59.95,
+        "end": 62.6,
+        "layout": "crop",
+        "crop_x": 0.62
+      },
+      {
+        "start": 53.6,
+        "end": 56.15,
+        "layout": "crop",
+        "crop_x": 0.55
+      }
+    ],
+    [
+      {
+        "start": 44.0,
+        "end": 47.6,
+        "layout": "crop",
+        "crop_x": 0.5
       }
     ]
-  ]
+  ],
+  "preview_ok": "QA r2: only highway footage under highway lines; base-ramp shots under the history line; no empty sky"
 }
