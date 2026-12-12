@@ -1,17 +1,17 @@
 {
- "at": "2026-12-12T10:20:04Z",
- "healthy": false,
+ "at": "2026-12-12T14:26:00Z",
+ "healthy": true,
  "numbers": {
-  "dropped": 316,
+  "dropped": 319,
   "uploaded": 416,
-  "passed": 169,
+  "passed": 174,
   "needs_qa": 0,
   "needs_build": 0,
-  "scheduled_next_48h": 11,
+  "scheduled_next_48h": 9,
   "scheduled_by_day_mt": {
    "2026-12-12": 10,
    "2026-12-13": 1
   }
  },
- "notes": "Dec 13 MT gap is YouTube's daily upload limit (uploadLimitExceeded until 2026-12-13T03:38Z), not supply: 169 passed waiting, so no editor pass; upload run from 08:24Z still in progress. Fixed: stats workflow failing in learn.py (TypeError on candidates whose matched_query is a dict {'q': ...}); normalized in pipeline/learn.py and reran stats, which succeeded. Harvest 03:35Z ok (150 new), builds succeeding, no auth or upload_error alerts. No Shorts needed QA this run."
+ "notes": "Only gap is Dec 13 MT, caused by YouTube's daily upload cap (uploadLimitExceeded until 2026-12-13T03:38Z), not supply: 173 passed waiting, so no editor pass. Upload ran 12:10Z, harvest 13:14Z (250 new), stats landed today, no build errors, no auth or upload_error alerts."
 }
