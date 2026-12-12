@@ -1,7 +1,7 @@
 {
- "at": "2026-12-11T22:45:00Z",
+ "at": "2026-12-12T03:14:00Z",
  "healthy": false,
- "numbers": {"dropped": 315, "uploaded": 406, "passed": 176, "needs_qa": 0, "needs_build": 0, "build_failed": 0, "scheduled_next_48h": 4,
-  "scheduled_by_day_mt": {"2026-12-11": 10, "2026-12-12": 1, "2026-12-13": 0}},
- "notes": "Dec 12 and 13 MT gaps are YouTube's daily upload limit (uploadLimitExceeded until 2026-12-12T03:34Z), not supply: 176 passed waiting, so no editor pass. Pushed triggers/upload at about 22:20Z; it queues behind the scheduled run on watch (ends about 00:50Z) and then watches until about 06:10Z, spanning the 03:34Z reopening. Harvest 03:33Z, stats 19:14Z, builds succeeding, no auth or upload_error alerts. QA: ccf-20261211-02 fixed to r2 and passed (7); ccf-20261211-03 dropped (blasts too distant, no trees seen falling)."
+ "numbers": {"dropped": 315, "uploaded": 406, "passed": 177, "needs_qa": 0, "needs_build": 0, "build_failed": 0, "scheduled_next_48h": 1,
+  "scheduled_by_day_mt": {"2026-12-12": 1, "2026-12-13": 0}},
+ "notes": "Dec 12 and 13 MT gaps are YouTube's daily upload limit (uploadLimitExceeded until 2026-12-12T03:34Z), not supply: 177 passed waiting, so no editor pass. The upload run pushed at 22:20Z is still in progress and spans the 03:34Z reopening. Builds succeeding with ElevenLabs voice, harvest running now (03:08Z), stats 19:14Z, no auth or upload_error alerts. QA: ccf-20261211-04 fixed to r3 and passed (7)."
 }
