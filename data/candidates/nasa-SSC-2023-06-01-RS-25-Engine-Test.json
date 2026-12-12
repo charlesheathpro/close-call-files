@@ -4,7 +4,7 @@
   "lane": "aviation_naval",
   "matched_query": "engine test fire",
   "title": "S23-000 NASA Enters Stretch Run in Critical Moon Rocket Engine Test Series",
-  "description": "NASA entered the stretch run of a key RS-25 certification engine test series with a successful hot fire June 1, continuing to set the stage for future Artemis missions to the Moon. The test on the Fred Haise Test Stand at NASA’s Stennis Space Center near Bay St. Louis, Mississippi, marked the ninth in a critical 12-test series. The series is designed to certify production of new RS-25 engines by lead contractor Aerojet Rocketdyne for future deep space missions, beginning with Artemis V. Operators powered the RS-25 engine for more than eight minutes (500 seconds), the same amount of time needed to help launch the SLS (Space Launch System) rocket and lift astronauts and the Orion spacecraft into orbit. The engine also was fired up to 113% power, exceeding the 111% needed to lift astronauts to provide engineers with a margin of operational safety. Four RS-25 engines fire simultaneously to help launch each SLS rocket, producing up to 2 million pounds of combined thrust.",
+  "description": "NASA entered the stretch run of a key RS-25 certification engine test series with a successful hot fire June 1, continuing to set the stage for future Artemis missions to the Moon. The test on the Fred Haise Test Stand at NASA\u2019s Stennis Space Center near Bay St. Louis, Mississippi, marked the ninth in a critical 12-test series. The series is designed to certify production of new RS-25 engines by lead contractor Aerojet Rocketdyne for future deep space missions, beginning with Artemis V. Operators powered the RS-25 engine for more than eight minutes (500 seconds), the same amount of time needed to help launch the SLS (Space Launch System) rocket and lift astronauts and the Orion spacecraft into orbit. The engine also was fired up to 113% power, exceeding the 111% needed to lift astronauts to provide engineers with a margin of operational safety. Four RS-25 engines fire simultaneously to help launch each SLS rocket, producing up to 2 million pounds of combined thrust.",
   "keywords": "RS-25, propulsion test, Space Launch System, SLS, Artemis, Stennis Space Center, engine test, Stennis, SSC",
   "date": "2023-06-01T00:00:00Z",
   "branch": "NASA",
@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-SSC-2023-06-01-RS-25-Engine-Test",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-02T09:18:53Z",
   "duration": 1441.5,
   "source_file": {
@@ -29,7 +29,7 @@
     {
       "s": 1.0,
       "e": 177.64,
-      "text": "♪"
+      "text": "\u266a"
     },
     {
       "s": 180.45,
@@ -1551,5 +1551,6 @@
     1215.84,
     1305.91,
     1395.97
-  ]
+  ],
+  "pass_reason": "RS-25 tests already heavily covered (8 specs, several dropped)"
 }
