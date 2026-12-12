@@ -26,7 +26,7 @@
   "time_start": 0.0,
   "aspect_ratio": "16:9",
   "id": "dvids-video-931592",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-12T03:31:12Z",
   "duration": 30.26,
   "source_file": {
@@ -62,5 +62,6 @@
     25.11,
     26.97,
     28.83
-  ]
+  ],
+  "pass_reason": "two static angles of one launch, 30 s; too thin"
 }
