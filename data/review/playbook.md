@@ -1,44 +1,42 @@
-# Playbook (computed 2026-12-11T19:15:15Z from 378 Shorts older than 48 hours)
+# Playbook (computed 2026-12-12T10:17:48Z from 383 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
 ## Do more of
-- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.63, 1 Shorts)
-- story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.48, 1 Shorts)
+- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.64, 1 Shorts)
+- story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.5, 1 Shorts)
+- story: army engineers' demolition training ends in a record blast (+0.42, 1 Shorts)
+- story: entangled humpback whale dragging rope and a buoy, boat crew holds the line, inflatable alongside the whale, gear cut away (+0.42, 1 Shorts)
 - story: pararescue team parachutes from an hc-130j into the open north pacific to reach a sick sailor (+0.42, 1 Shorts)
-- story: army engineers' demolition training ends in a record blast (+0.41, 1 Shorts)
-- story: entangled humpback whale dragging rope and a buoy, boat crew holds the line, inflatable alongside the whale, gear cut away (+0.41, 1 Shorts)
+- story: three men on a capsized hull in open water, life ring and line to a rescue boat (+0.42, 1 Shorts)
+- story: first flight of an experimental jet (+0.41, 1 Shorts)
 - story: nasa engineer rides the back seat of an f/a-18: afterburner takeoff, roll and loop, cockpit camera (+0.41, 1 Shorts)
-- story: three men on a capsized hull in open water, life ring and line to a rescue boat (+0.41, 1 Shorts)
-- story: experimental jet first supersonic flight (+0.39, 1 Shorts)
 
 ## Do less of
-- story: astronauts behind the moon watch a total solar eclipse for 54 minutes, corona streamers and earthshine, crew photos (-0.62, 1 Shorts)
-- story: helicopter rotor wash clears pack ice to free a stuck boat (-0.58, 1 Shorts)
-- story: night mayday from a grounded sailboat with cut masts, phone dead, helicopter lands on the beach then basket hoists, infrared (-0.52, 1 Shorts)
-- story: dog hoist from sinking boat (-0.51, 1 Shorts)
-- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.49, 1 Shorts)
-- story: fighter intercept damages a drone, onboard camera (-0.46, 1 Shorts)
-- story: historic rocket test stand implosion (-0.45, 1 Shorts)
-- story: missing boaters clinging to a capsized hull (-0.44, 1 Shorts)
+- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.53, 1 Shorts)
+- story: dog hoist from sinking boat (-0.52, 1 Shorts)
+- story: fighter intercept damages a drone, onboard camera (-0.49, 1 Shorts)
+- story: historic rocket test stand implosion (-0.46, 1 Shorts)
+- story: missing boaters clinging to a capsized hull (-0.45, 1 Shorts)
+- story: astronauts behind the moon watch a total solar eclipse for 54 minutes, corona streamers and earthshine, crew photos (-0.44, 1 Shorts)
+- story: flood hoist camera: basket and rescue swimmer lift two survivors out of a flooded texas street after tropical depression imelda (-0.43, 1 Shorts)
+- story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.43, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 174413 views, 102% watched
-- Go-fast boat chased with 20,000 lb of drugs: 76863 views, 87% watched
-- Parachuting to a sick sailor at sea: 48926 views, 78% watched
+- Raft in heavy seas, 40 miles out: 174465 views, 102% watched
+- Go-fast boat chased with 20,000 lb of drugs: 84702 views, 86% watched
+- Parachuting to a sick sailor at sea: 48928 views, 78% watched
 - Biggest blast on an Army base in 10 years: 24264 views, 89% watched
-- Flipped hull 11 miles out, 3 men on top: 47536 views, 81% watched
+- Whale dragging rope and a buoy off Maui: 26736 views, 93% watched
 
 ## Weakest Shorts
-- Warship on fire at the pier: 27 views, 59% watched
+- Clinging to a flipped boat 12 miles out: 33 views, 64% watched
+- Saturn V test tower comes down: 60 views, 49% watched
+- Russian jet dumps fuel on a US drone: 27 views, 60% watched
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
-- Dead phone, mayday on the radio: 266 views, 0% watched
-- Helicopter blows a boat out of the ice: 155 views, 0% watched
-- 54 minutes of eclipse behind the Moon: 107 views, 0% watched
+- Warship on fire at the pier: 27 views, 51% watched
 
 ## QA rejections this week (do not repeat these)
-- ccf-20261208-04: Strong three-attempt story, but the 2007 SD footage is low energy: the opening is a small distant canister puff, the blasts are faint, and about a third of the 50 s runtime is talking heads and binoculars.
-- ccf-20261208-06: Calm routine hoist: 25 of 30 seconds are the same downward shot of a gloved arm and cable over a white roof, and it repeats the flood-hoist story type uploaded today (Imelda, Texas).
 - ccf-20261208-10: Build failed on line 3 (needs 5.1 s, 4.0 s of footage), and the source is under a minute of dust-cloud training blasts with no turn or resolution beyond dust over the lens; shots already repeat.
 - ccf-20261208-11: Opens on empty desert before the blast, the 24.6 s shot is empty desert again, and the blasts are distant dust puffs from a training rehearsal; it is the sixth demolition Short in this batch and the weakest.
 - ccf-20261208-12: Opens on a real blast, but 23 of 47 seconds are Marines standing at a table and wiring snow blocks, the outcome is just smoke drifting, and it is the same built-by-hand demolition story as 06-18 and 08-09 already in the queue.
@@ -52,3 +50,8 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261208-33: Jet streak opener lasts under 2 s, then empty deck under 'carrier deck', static deck crew and LSO shots for about 9 s, and a non-ending ('kept launching and trapping'). Routine CQ.
 - ccf-20261209-08: Distant footage: the go-fasts are specks for most of the Short, no visible danger, and it is the third interdiction in this batch next to stronger 05 and 06. Dropped.
 - ccf-20261210-01: Clean, pretty footage of routine F-22 takeoffs, but nothing goes wrong and there is no human hook, so it fails the viral bar. The crop also cuts jets to tail-only or nose-off at 6.8s, 10.9s, 15s, 21.5s and 22.9s. Dropped.
+- ccf-20261211-03: Blasts are far-off smoke plumes in a treeline with no flash and no visible trees falling, so the hook and outcome overpromise. First frame is a calm treeline. Dropped; reshooting the edit cannot add what the source lacks.
+- ccf-20261211-07: Scheduled SM-3 test launch with no stakes (review notes: do less of intercepts with no stakes), and it repeats ccf-20261211-05's destroyer missile launch. 'Heavy seas' and 'rolling' are not in the release, and lines 2 and 3 sit on a static CIC face and a static gun mount for 10 s.
+
+## Changed tonight
+- query weights for 129 searches
