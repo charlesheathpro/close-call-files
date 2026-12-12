@@ -64,6 +64,13 @@ def features(spec, cand, build):
     return {k for k, v in f.items() if v}
 
 
+
+def _qstr(q):
+    """matched_query is usually a string; editor-added candidates store {"q": ...}."""
+    if isinstance(q, dict):
+        q = q.get("q")
+    return q if isinstance(q, str) and q else None
+
 def main():
     stats = load_json(DATA / "stats" / "latest.json") or {}
     by_id = {s.get("short_id"): s for s in stats.get("shorts", []) if s.get("short_id")}
@@ -82,7 +89,7 @@ def main():
         rows.append({
             "short_id": d.name, "title": spec.get("title"), "views": views,
             "ret": float(st.get("avg_view_pct") or 0), "subs_k": 1000 * float(st.get("subs_gained") or 0) / max(views, 1),
-            "query": cand.get("matched_query"), "lane": spec.get("lane"),
+            "query": _qstr(cand.get("matched_query")), "lane": spec.get("lane"),
             "features": features(spec, cand, build),
         })
     out = {"at": now().strftime("%Y-%m-%dT%H:%M:%SZ"), "mature": len(rows)}
