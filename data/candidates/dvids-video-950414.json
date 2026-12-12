@@ -2,31 +2,39 @@
   "asset_id": "video:950414",
   "source": "dvids",
   "lane": "rescue",
-  "matched_query": "manual",
+  "matched_query": "rescues 4",
   "title": "Coast Guard rescues 4 from sinking boat after collision south of Block Island, RI",
   "description": "The Coast Guard rescued four people on January 23, 2025 from a fishing boat after a collision between two fishing boats approximately 10 miles south of Block Island, Rhode Island. All four passengers aboard the Mattie and Maren II were transferred to the Coast Guard Station Montauk 47-foot motor lifeboat and taken to Station Montauk with no reported injuries. (U.S. Coast Guard courtesy video)",
-  "keywords": "",
-  "date": "01.23.2025",
-  "branch": "",
+  "keywords": null,
+  "date": "2025-01-23T00:00:00-05:00",
+  "date_published": "2025-01-24T12:38:40-05:00",
+  "branch": "Coast Guard",
   "unit_name": "U.S. Coast Guard PADET New York",
   "credit": "Courtesy",
   "category": "B-Roll",
+  "virin": "250123-G-G0101-1001",
   "location": {
-    "city": "United States",
-    "raw": "UNITED STATES"
+    "city": "",
+    "state": "",
+    "country": "United States",
+    "state_abbreviation": null,
+    "country_abbreviation": "US"
   },
   "page_url": "https://www.dvidshub.net/video/950414/coast-guard-rescues-4-sinking-boat-after-collision-south-block-island-ri",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "4:3",
   "id": "dvids-video-950414",
-  "status": "passed_over",
-  "harvested_at": "2026-11-19T01:14:42Z",
+  "status": "new",
+  "harvested_at": "2026-12-12T16:54:28Z",
   "duration": 60.19,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2501/DOD_110781245/DOD_110781245.mp4",
-    "width": 720,
-    "height": 480
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2501/DOD_110781245/DOD_110781245-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 57799161
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -61,6 +69,5 @@
     50.37,
     54.1,
     57.83
-  ],
-  "pass_reason": "black and white FLIR at 480p with blurred overlays; no sinking visible"
+  ]
 }
