@@ -1,50 +1,92 @@
 {
- "asset_id": "video:935382",
- "source": "dvids",
- "lane": "rescue",
- "matched_query": "hand-harvest",
- "title": "Coast Guard, Navy rescue woman, child, pets from sailboat beset by weather 925 miles off Honolulu",
- "description": "USS William P. Lawrence (DDG 110), an Arleigh Burke-class guided-missile destroyer, returns to Joint Base Pearl Harbor-Hickam after rescuing a woman, child, cat and tortoise from their sailing vessel 925 miles off Honolulu, Hawaii, Aug. 29, 2024. Joint Rescue Coordination Center Honolulu watchstanders received an emergency position indicating radio beacon alert from a French-flagged sailboat beset by weather and requested the assistance of the William P. Lawrence crew to conduct the rescue. (U.S. Coast Guard video by Kevin Cooper)",
- "credit": "",
- "byline": "",
- "unit_name": "",
- "page_url": "https://www.dvidshub.net/video/935382/coast-guard-navy-rescue-woman-child-pets-sailboat-beset-weather-925-miles-off-honolulu",
- "via": "DVIDS",
- "license": "public domain",
- "id": "dvids-video-935382",
- "status": "passed_over",
- "harvested_at": "2026-11-20T01:29:29Z",
- "duration": 22.356,
- "source_file": {
-  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2408/DOD_110537255/DOD_110537255.mp4",
-  "width": 3840,
-  "height": 2160
- },
- "scene_cuts": [],
- "drama_score": 59,
- "sheet": "data/candidates/dvids-video-935382.jpg",
- "sheet_times": [
-  0.55,
-  1.64,
-  2.73,
-  3.82,
-  4.92,
-  6.01,
-  7.1,
-  8.2,
-  9.29,
-  10.38,
-  11.47,
-  12.57,
-  13.66,
-  14.75,
-  15.85,
-  16.94,
-  18.03,
-  19.12,
-  20.22,
-  21.31
- ],
- "copyright_flags": [],
- "pass_reason": "22 s ship returning to port, rescue not filmed"
+  "asset_id": "video:935382",
+  "source": "dvids",
+  "lane": "rescue",
+  "matched_query": "rescues woman",
+  "title": "Coast Guard, Navy rescue woman, child, pets from sailboat beset by weather 925 miles off Honolulu",
+  "description": "USS William P. Lawrence (DDG 110), an Arleigh Burke-class guided-missile destroyer, returns to Joint Base Pearl Harbor-Hickam after rescuing a woman, child, cat and tortoise from their sailing vessel 925 miles off Honolulu, Hawaii, Aug. 29, 2024. Joint Rescue Coordination Center Honolulu watchstanders received an emergency position indicating radio beacon alert from a French-flagged sailboat beset by weather and requested the assistance of the William P. Lawrence crew to conduct the rescue. (U.S. Coast Guard video by Kevin Cooper)",
+  "keywords": "missile destroyer, William P. Lawrence",
+  "date": "2024-08-28T00:00:00-04:00",
+  "date_published": "2024-08-29T19:05:20-04:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Oceania",
+  "credit": "Kevin Cooper",
+  "category": "B-Roll",
+  "virin": "240828-G-FH029-3001",
+  "location": {
+    "city": "Honolulu",
+    "state": "Hawaii",
+    "country": "United States",
+    "state_abbreviation": "HI",
+    "country_abbreviation": "US"
+  },
+  "page_url": "https://www.dvidshub.net/video/935382/coast-guard-navy-rescue-woman-child-pets-sailboat-beset-weather-925-miles-off-honolulu",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "aspect_ratio": "16:9",
+  "id": "dvids-video-935382",
+  "status": "new",
+  "harvested_at": "2026-12-12T16:48:54Z",
+  "duration": 22.36,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2408/DOD_110537255/DOD_110537255-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 21364212
+  },
+  "transcript_source": "whisper",
+  "transcript": [
+    {
+      "s": 2.1,
+      "e": 12.38,
+      "text": "I started to move it on."
+    },
+    {
+      "s": 12.38,
+      "e": 14.38,
+      "text": "I started to drive on a good track."
+    },
+    {
+      "s": 14.38,
+      "e": 15.38,
+      "text": "We get around quick."
+    },
+    {
+      "s": 15.38,
+      "e": 16.38,
+      "text": "We get around."
+    },
+    {
+      "s": 16.38,
+      "e": 17.38,
+      "text": "We get around."
+    }
+  ],
+  "scene_cuts": [],
+  "drama_score": 59,
+  "audio": {
+    "silence_starts": [],
+    "silence_ends": []
+  },
+  "sheet": "data/candidates/dvids-video-935382.jpg",
+  "sheet_times": [
+    0.68,
+    2.05,
+    3.41,
+    4.78,
+    6.15,
+    7.51,
+    8.88,
+    10.24,
+    11.61,
+    12.98,
+    14.34,
+    15.71,
+    17.07,
+    18.44,
+    19.81,
+    21.17
+  ]
 }
