@@ -1,17 +1,16 @@
 {
- "at": "2026-12-12T14:26:00Z",
+ "at": "2026-12-12T18:19:39Z",
  "healthy": true,
  "numbers": {
-  "dropped": 319,
+  "dropped": 321,
   "uploaded": 416,
-  "passed": 174,
-  "needs_qa": 0,
-  "needs_build": 0,
-  "scheduled_next_48h": 9,
+  "passed": 178,
+  "needs_build": 2,
+  "scheduled_next_48h": 7,
   "scheduled_by_day_mt": {
    "2026-12-12": 10,
    "2026-12-13": 1
   }
  },
- "notes": "Only gap is Dec 13 MT, caused by YouTube's daily upload cap (uploadLimitExceeded until 2026-12-13T03:38Z), not supply: 173 passed waiting, so no editor pass. Upload ran 12:10Z, harvest 13:14Z (250 new), stats landed today, no build errors, no auth or upload_error alerts."
+ "notes": "Only gap is Dec 13 MT (1 scheduled), caused by YouTube's daily upload cap (uploadLimitExceeded until 2026-12-13T03:38Z), not supply: 178 passed waiting, so no editor pass. Harvest landed 17:05Z, stats today, upload run 03:36Z then capped. Two build failures (10, 11) were dead air from a [short pause] with no source audio; 10 fixed and rebuilding, 11 dropped on merit."
 }
