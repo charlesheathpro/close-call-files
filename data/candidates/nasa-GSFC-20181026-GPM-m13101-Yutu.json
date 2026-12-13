@@ -1,0 +1,65 @@
+{
+  "asset_id": "nasa:GSFC_20181026_GPM_m13101_Yutu",
+  "source": "nasa",
+  "lane": "hazards",
+  "matched_query": "editor-manual",
+  "title": "NASA Catches Super Typhoon Yutu Making Landfall",
+  "description": "NASA's GPM Core Observatory satellite captured an image of Super Typhoon Yutu when it flew over the powerful storm just as the center was striking the central Northern Mariana Islands north of Guam.  Early Thursday, Oct. 25 local time, Super Typhoon Yutu crossed over the U.S. Commonwealth of the Northern Mariana Islands. It was the equivalent of a Category 5 hurricane. The National Weather Service in Guam said it was the strongest storm to hit any part of the U.S. this year.   The Global Precipitation Measurement mission or GPM core satellite, which is managed by both NASA and the Japan Aerospace Exploration Agency, JAXA analyzed Yutu on Oct. 24 at 11:07 a.m. EDT (1507 UTC)/ 1:07 a.m. Guam Time, Oct. 25. GPM estimated rain rates within Super Typhoon Yutu fusing data from two instruments aboard: the GPM Dual-frequency Precipitation Radar or DPR, which covered the inner part of the storm, and the GPM Microwave Imager or GMI that analyzed the outer swath, just as the center was passing over the Island of Tinian.",
+  "keywords": "Tropical Storm, Typhoon Yutu, Earth",
+  "date": "2018-10-26T00:00:00Z",
+  "branch": "NASA",
+  "unit_name": "NASA GSFC",
+  "credit": "NASA GSFC video",
+  "page_url": "https://images.nasa.gov/details/GSFC_20181026_GPM_m13101_Yutu",
+  "via": "the NASA Image and Video Library",
+  "license": "Public domain (NASA work, U.S. government)",
+  "location": {},
+  "time_start": 0.0,
+  "id": "nasa-GSFC-20181026-GPM-m13101-Yutu",
+  "status": "passed_over",
+  "harvested_at": "2026-12-13T00:55:00Z",
+  "duration": 76.5,
+  "source_file": {
+    "src": "https://images-assets.nasa.gov/video/GSFC_20181026_GPM_m13101_Yutu/GSFC_20181026_GPM_m13101_Yutu~orig.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 76.501333
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    14.13,
+    21.23,
+    25.67,
+    70.1
+  ],
+  "drama_score": 100,
+  "audio": {
+    "silence_starts": [
+      72.4
+    ],
+    "silence_ends": [
+      76.6
+    ]
+  },
+  "sheet": "data/candidates/nasa-GSFC-20181026-GPM-m13101-Yutu.jpg",
+  "sheet_times": [
+    2.38,
+    7.13,
+    11.88,
+    16.63,
+    21.38,
+    26.13,
+    30.88,
+    35.63,
+    40.38,
+    45.13,
+    49.88,
+    54.63,
+    59.38,
+    64.13,
+    68.88,
+    73.63
+  ],
+  "pass_reason": "data visualization, no real footage"
+}
