@@ -1,14 +1,14 @@
 {
- "at": "2026-12-13T14:20:00Z",
+ "at": "2026-12-13T18:25:00Z",
  "healthy": true,
  "numbers": {
   "dropped": 326,
   "uploaded": 426,
   "passed": 177,
-  "needs_qa": 0,
+  "needs_qa": 1,
   "needs_build": 0,
-  "scheduled_next_48h": 9,
+  "scheduled_next_48h": 7,
   "scheduled_by_day_mt": {"2026-12-13": 10, "2026-12-14": 1}
  },
- "notes": "No Shorts to QA, none build_failed. Dec 13 MT full (10). Dec 14 MT shows 1 because YouTube's upload cap holds until 2026-12-14T03:48Z; upload runs on schedule and resumes then, so no trigger pushed. 177 passed waiting, so no editor pass. Harvest 02:02Z, stats 06:04Z, upload 14:05Z. No new build errors, no auth or upload_error alerts."
+ "notes": "One Short to QA (ccf-20261213-01), fixed to rev 2 and rebuilding. Dec 13 MT full (10). Dec 14 MT shows 1 only because YouTube's upload cap holds until 2026-12-14T03:48Z; upload runs resume then with 177 passed waiting, so no editor pass and no trigger pushed. Harvest 02:02Z, stats 17:16Z, uploads landing (17:35Z). One upload run started 13:49Z still shows in_progress in GitHub; later upload runs completed, so it looks stuck rather than blocking. No build errors, no auth or upload_error alerts."
 }
