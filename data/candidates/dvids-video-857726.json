@@ -26,7 +26,7 @@
   "time_start": 0.0,
   "aspect_ratio": "16:9",
   "id": "dvids-video-857726",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-12T03:32:26Z",
   "duration": 47.4,
   "source_file": {
@@ -72,5 +72,6 @@
     39.57,
     42.5,
     45.43
-  ]
+  ],
+  "pass_reason": "Scheduled standard missile launch with no stakes; QA keeps dropping these"
 }
