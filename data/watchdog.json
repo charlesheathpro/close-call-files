@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T10:16:00Z",
+ "at": "2026-12-13T14:20:00Z",
  "healthy": true,
  "numbers": {
   "dropped": 326,
@@ -7,11 +7,8 @@
   "passed": 177,
   "needs_qa": 0,
   "needs_build": 0,
-  "scheduled_by_day_mt": {
-   "2026-12-12": 10,
-   "2026-12-13": 10,
-   "2026-12-14": 1
-  }
+  "scheduled_next_48h": 9,
+  "scheduled_by_day_mt": {"2026-12-13": 10, "2026-12-14": 1}
  },
- "notes": "No Shorts to QA, none build_failed. Dec 13 MT full (10). Dec 14 MT shows 1 because YouTube's upload cap holds until 2026-12-14T03:48Z; upload runs hourly and waits it out, so no trigger pushed. 177 passed waiting, so no editor pass. Harvest 01:56Z, stats 06:03Z. No build errors, no auth or upload_error alerts."
+ "notes": "No Shorts to QA, none build_failed. Dec 13 MT full (10). Dec 14 MT shows 1 because YouTube's upload cap holds until 2026-12-14T03:48Z; upload runs on schedule and resumes then, so no trigger pushed. 177 passed waiting, so no editor pass. Harvest 02:02Z, stats 06:04Z, upload 14:05Z. No new build errors, no auth or upload_error alerts."
 }
