@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T06:16:00Z",
+ "at": "2026-12-13T10:16:00Z",
  "healthy": true,
  "numbers": {
   "dropped": 326,
@@ -13,5 +13,5 @@
    "2026-12-14": 1
   }
  },
- "notes": "Dec 13 MT full (10). Dec 14 MT shows 1 because YouTube's daily upload cap is active until 2026-12-14T03:48Z; 177 passed are waiting, so supply is not the gap and no editor pass. Upload 04:02Z, harvest 02:02Z, stats 06:04Z. No build errors, no auth or upload_error alerts."
+ "notes": "No Shorts to QA, none build_failed. Dec 13 MT full (10). Dec 14 MT shows 1 because YouTube's upload cap holds until 2026-12-14T03:48Z; upload runs hourly and waits it out, so no trigger pushed. 177 passed waiting, so no editor pass. Harvest 01:56Z, stats 06:03Z. No build errors, no auth or upload_error alerts."
 }
