@@ -1,6 +1,6 @@
 {
  "short_id": "ccf-20261213-05",
- "revision": 3,
+ "revision": 4,
  "candidate_id": "dvids-video-742124",
  "lane": "hazards",
  "story_type": "bomb disposal range filmed in slow motion: blasts in the desert, then a big fireball and mushroom cloud, Djibouti",
@@ -10,7 +10,7 @@
  "narration": [
   "This fireball in the Djibouti desert was set off on purpose.",
   "February twenty fourth, twenty twenty. Bomb disposal techs set off charges on a desert range, filmed in slow motion.",
-  "A high speed camera stretches each second of a blast into several, so the dirt seems to hang in the air. Then came the last charge. [short pause]"
+  "A high speed camera stretches each second of a blast into several. Then came the last charge. [short pause]"
  ],
  "outcome": "It went up in a fireball, and the smoke rose into a mushroom cloud over the range.",
  "location_card": {
@@ -59,22 +59,28 @@
   ],
   [
    {
-    "start": 29.4,
-    "end": 32.1,
+    "start": 30.0,
+    "end": 32.4,
     "layout": "crop",
     "crop_x": 0.72
    },
    {
-    "start": 32.1,
+    "start": 32.4,
     "end": 34.8,
     "layout": "crop",
     "crop_x": 0.65
    },
    {
     "start": 34.8,
-    "end": 37.4,
+    "end": 37.0,
     "layout": "crop",
     "crop_x": 0.6
+   },
+   {
+    "start": 38.0,
+    "end": 40.6,
+    "layout": "crop",
+    "crop_x": 0.72
    }
   ],
   [
@@ -85,14 +91,8 @@
     "crop_x": 0.4
    },
    {
-    "start": 38.0,
-    "end": 40.8,
-    "layout": "crop",
-    "crop_x": 0.72
-   },
-   {
-    "start": 40.8,
-    "end": 43.0,
+    "start": 40.6,
+    "end": 43.4,
     "layout": "crop",
     "crop_x": 0.55
    }
@@ -111,10 +111,10 @@
     "crop_x": 0.45
    },
    {
-    "start": 43.0,
-    "end": 45.0,
+    "start": 56.0,
+    "end": 59.0,
     "layout": "crop",
-    "crop_x": 0.4
+    "crop_x": 0.45
    }
   ]
  ]
