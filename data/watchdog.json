@@ -1,14 +1,15 @@
 {
- "at": "2026-12-13T18:25:00Z",
+ "at": "2026-12-13T22:32:25Z",
  "healthy": true,
  "numbers": {
-  "dropped": 326,
+  "dropped": 328,
   "uploaded": 426,
-  "passed": 177,
-  "needs_qa": 1,
-  "needs_build": 0,
-  "scheduled_next_48h": 7,
-  "scheduled_by_day_mt": {"2026-12-13": 10, "2026-12-14": 1}
+  "passed": 180,
+  "scheduled_next_48h": 4,
+  "scheduled_future_by_day_mt": {
+   "2026-12-13": 3,
+   "2026-12-14": 1
+  }
  },
- "notes": "One Short to QA (ccf-20261213-01), fixed to rev 2 and rebuilding. Dec 13 MT full (10). Dec 14 MT shows 1 only because YouTube's upload cap holds until 2026-12-14T03:48Z; upload runs resume then with 177 passed waiting, so no editor pass and no trigger pushed. Harvest 02:02Z, stats 17:16Z, uploads landing (17:35Z). One upload run started 13:49Z still shows in_progress in GitHub; later upload runs completed, so it looks stuck rather than blocking. No build errors, no auth or upload_error alerts."
+ "notes": "Gap is YouTube's upload cap (uploadLimitExceeded until 2026-12-14T03:48Z), not supply: 180 passed waiting, so no editor pass. Harvest 02:02Z (DVIDS still 403, NASA and Commons only), stats and uploads landing today, no build error on 3+ Shorts (one line-length error on ccf-20261213-04, dropped), no auth or upload_error alerts. QA: passed 02 and 05 (05 fixed to rev 4), dropped 03 and 04."
 }
