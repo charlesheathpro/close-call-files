@@ -26,7 +26,7 @@
   "time_start": 0.0,
   "aspect_ratio": "4:3",
   "id": "dvids-video-6131",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-12T03:31:38Z",
   "duration": 193.96,
   "source_file": {
@@ -226,5 +226,6 @@
     163.23,
     175.32,
     187.41
-  ]
+  ],
+  "pass_reason": "720x480 2005 footage; target drone is a speck, the hit is a distant smoke puff"
 }

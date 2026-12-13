@@ -26,7 +26,7 @@
   "time_start": 0.0,
   "aspect_ratio": "16:9",
   "id": "dvids-video-683900",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-07T23:47:46Z",
   "duration": 52.22,
   "source_file": {
@@ -216,5 +216,6 @@
     43.64,
     46.87,
     50.11
-  ]
+  ],
+  "pass_reason": "same MICLIC event as 684099, line charge already covered"
 }
