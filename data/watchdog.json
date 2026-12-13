@@ -1,16 +1,17 @@
 {
- "at": "2026-12-13T02:30:00Z",
+ "at": "2026-12-13T06:16:00Z",
  "healthy": true,
  "numbers": {
   "dropped": 326,
-  "uploaded": 416,
-  "passed": 186,
+  "uploaded": 426,
+  "passed": 177,
   "needs_qa": 0,
-  "needs_build": 1,
+  "needs_build": 0,
   "scheduled_by_day_mt": {
    "2026-12-12": 10,
-   "2026-12-13": 1
+   "2026-12-13": 10,
+   "2026-12-14": 1
   }
  },
- "notes": "Dec 13 MT gap (1 scheduled) is YouTube's daily upload cap (uploadLimitExceeded until 2026-12-13T03:38Z), not supply: 186 passed waiting, so no editor pass. Upload run in progress since 00:29Z and waiting out the cap; harvest 01:56Z, stats 17:55Z, builds landing. No build errors, no auth alerts."
+ "notes": "Dec 13 MT full (10). Dec 14 MT shows 1 because YouTube's daily upload cap is active until 2026-12-14T03:48Z; 177 passed are waiting, so supply is not the gap and no editor pass. Upload 04:02Z, harvest 02:02Z, stats 06:04Z. No build errors, no auth or upload_error alerts."
 }
