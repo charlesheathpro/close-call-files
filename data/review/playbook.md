@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-14T10:58:58Z from 403 Shorts older than 48 hours)
+# Playbook (computed 2026-12-14T18:54:01Z from 407 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -9,35 +9,34 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: pararescue team parachutes from an hc-130j into the open north pacific to reach a sick sailor (+0.42, 1 Shorts)
 - story: three men on a capsized hull in open water, life ring and line to a rescue boat (+0.42, 1 Shorts)
 - story: entangled humpback whale dragging rope and a buoy, boat crew holds the line, inflatable alongside the whale, gear cut away (+0.41, 1 Shorts)
-- story: first flight of an experimental jet (+0.41, 1 Shorts)
 - story: nasa engineer rides the back seat of an f/a-18: afterburner takeoff, roll and loop, cockpit camera (+0.41, 1 Shorts)
+- story: experimental jet first supersonic flight (+0.4, 1 Shorts)
 
 ## Do less of
-- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.52, 1 Shorts)
+- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.51, 1 Shorts)
 - story: dog hoist from sinking boat (-0.51, 1 Shorts)
+- story: untethered jetpack astronaut fails to grab a tumbling satellite, shuttle crew film 1984 (-0.49, 1 Shorts)
 - story: fighter intercept damages a drone, onboard camera (-0.48, 1 Shorts)
-- story: historic rocket test stand implosion (-0.46, 1 Shorts)
+- story: historic rocket test stand implosion (-0.45, 1 Shorts)
+- story: space station damaged at launch, overheating, crew flies up with a homemade sunshade, 1973 (-0.44, 1 Shorts)
 - story: missing boaters clinging to a capsized hull (-0.44, 1 Shorts)
-- story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.43, 1 Shorts)
-- story: army corps blasts open its own mississippi river levee to relieve a record flood, aerial of water pouring through the breaches and flooded farms (-0.43, 1 Shorts)
-- story: flood hoist camera: basket and rescue swimmer lift two survivors out of a flooded texas street after tropical depression imelda (-0.42, 1 Shorts)
+- story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.42, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 174555 views, 102% watched
-- Go-fast boat chased with 20,000 lb of drugs: 112592 views, 85% watched
+- Raft in heavy seas, 40 miles out: 174580 views, 102% watched
+- Go-fast boat chased with 20,000 lb of drugs: 113708 views, 85% watched
 - Parachuting to a sick sailor at sea: 48930 views, 78% watched
 - Biggest blast on an Army base in 10 years: 24268 views, 89% watched
 - Flipped hull 11 miles out, 3 men on top: 47536 views, 81% watched
 
 ## Weakest Shorts
-- Clinging to a flipped boat 12 miles out: 33 views, 64% watched
 - Saturn V test tower comes down: 60 views, 49% watched
 - Russian jet dumps fuel on a US drone: 27 views, 60% watched
+- Bounced off a tumbling satellite: 357 views, 0% watched
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
 - Warship on fire at the pier: 28 views, 51% watched
 
 ## QA rejections this week (do not repeat these)
-- ccf-20261208-28: Milestone launch with no visible danger: frame at 3 s and 35 s is empty deck after the plane leaves, the middle is static fuselage, prop and saluting shots, and the payoff launch fades to empty deck.
 - ccf-20261208-30: Routine Hawkeye carrier qualifications; long distant approach shot, static fuselage close-up under the radar line, launch seen tiny at the bottom of frame. Shares the same Eisenhower shoot and Hawkeye 660 footage as ccf-20261208-35, which has the stronger human hook.
 - ccf-20261208-31: Strong opener under the Super Stallion, then hazy, flat footage, a 6 s hand-signal close-up, and an ending that only says the passes were flown. Routine helicopter quals with no turn.
 - ccf-20261208-32: Source is letterboxed for the key first-trap shots (subject tiny in a band), burned-in title cards ('First Arrested Landing', '4 Completed Launches') collide with captions, and 5 to 7 s is open sea with the carrier on the horizon.
@@ -52,3 +51,7 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261212-25: Clean aerial icebreaking but no danger, close call or human hook on screen, and several motion-blurred passes (about 10 to 12 s and 24 to 28 s). Below the viral bar; better shots would not add a turn.
 - ccf-20261212-28: Heavy-weather towing drill: the opening pitch is good but the rest is crews handling lines and a long through-the-window stretch, with no turn and a drill-after-drill ending. Interchangeable with the many Coast Guard boat Shorts already queued.
 - ccf-20261213-03: Calm wildlife release with no danger on screen: crews lowering turtles over the side in repeated near-identical 720p phone shots; cold-stun never shown. Fails the viral bar (qa.md 12) and the review rule of no new rescue without danger in frame one.
+- ccf-20261214-01: Clean, well lit B-2 footage, but the whole Short is the same slow head-on taxi from one camera position, with no landing, danger or turn, and the line 4 fit shot shows a small distant aircraft between blurred bands. The source has nothing else usable (landings are tiny specks in a 9:16 crop), so it 
+
+## Changed tonight
+- query weights for 140 searches
