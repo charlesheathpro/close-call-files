@@ -1,25 +1,25 @@
-# Editor notes (review of Dec 12, 2026)
+# Editor notes (review of Dec 13, 2026)
 
 ## Where we are
-764 subscribers (up 16), 426 uploaded, no rejections. Next 24 h: 10 of 10 booked. Passed buffer 177 (aviation and naval 99, rescue 54, hazards 24), about 17 days. 1,984 unused clips, but DVIDS has returned 403 since Dec 12 17:05Z, so new clips come only from NASA and Commons until the DVIDS key is fixed.
+795 subscribers (up 31), 436 uploaded, no rejections. Next 24 h: 10 of 10 booked. Passed buffer 173 (aviation and naval 99, rescue 47, hazards 27), about 17 days. 1,787 unused clips, but DVIDS still returns 403 (since Dec 12 17:05Z) and tonight's harvest added 0. Only NASA and Commons supply new clips for now.
 
 ## Today's job
-YouTube caps us at 10 a day. Write only a few specs, and only ones that can beat 70% watched. Rescue has 54 passed and waiting: no new rescue specs unless the danger is on screen in frame one. Never lower the bar to fill slots.
+Write only a few specs, and only ones that can beat 70% watched. Rescue has 47 passed and waiting: no new rescue specs unless the danger is on screen in frame one. Never lower the bar to fill slots.
 
-## Numbers (383 mature Shorts)
-- Last 14 days: aviation and naval 63 Shorts, median 1,344 views, 72% watched, 132 subs. Rescue 39, 1,128, 59%, 36 subs. Hazards 14, 1,054, 61%, 6 subs.
-- Last 10 median 58.9% watched (up from 57.3). Bottom: boat blown out of ice 41%, eclipse 42%, mayday 48%.
-- Top 14 days: go-fast boat with 20,000 lb of drugs 91,901 (86%, 37 subs), island of live bombs 45,295, whale off Maui 27,340 (93%).
-- Early: cratering charge 1,595; tank minefield blast 1,442.
+## Numbers (404 mature Shorts)
+- Last 14 days: aviation and naval 69 Shorts, median 1,344 views, 73% watched, 126 subs. Rescue 43, 1,047, 58%, 37 subs. Hazards 19, 1,061, 62%, 10 subs.
+- Last 10 median 67.6% watched (up from 58.9). Bottom: collapsed building rescue 35%, rescue school surf 52%.
+- Top 14 days: go-fast boat with 20,000 lb of drugs 108,368 (85%, 52 subs), whale off Maui 29,400 (90%), jet with no front window 11,898 (105%).
 
 ## Do more
-- Chases and interdictions with a hard number up front (drug boats: median 48,141 views, 87%).
-- Firsts and one-of-a-kind aircraft (jet with no front window 105%).
-- Blasts only with the fireball in frame one and unlike anything queued (73% watched over 3 weeks).
+- Chases and interdictions with a hard number up front (3 drug boats in 3 weeks: median 11,003 views, 85%).
+- Firsts and one-of-a-kind machines (F-35 under a helicopter 93%, B-1 missile drop 126%).
+- Blasts only with the fireball in frame one and unlike anything queued (73% over 3 weeks).
 
 ## Do less
 - Slow hoists and raft pickups with no visible threat (60% over 3 weeks).
-- Launches, eclipses and space history with no stakes in frame one.
+- Rubble rescues (35%).
+- Space history and launches with no stakes in frame one.
 
 ## Lane mix
-learn.py kept 0.09 rescue, 0.81 aviation and naval, 0.09 hazards. Kept: aviation leads on views, watch percent and subscribers.
+learn.py kept 0.09 rescue, 0.81 aviation and naval, 0.09 hazards. Kept: aviation leads every measure.
