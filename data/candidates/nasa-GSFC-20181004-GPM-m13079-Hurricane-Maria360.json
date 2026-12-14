@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-GSFC-20181004-GPM-m13079-Hurricane-Maria360",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-05T01:45:43Z",
   "duration": 308.31,
   "source_file": {
@@ -289,5 +289,6 @@
     259.71,
     278.95,
     298.19
-  ]
+  ],
+  "pass_reason": "Title-level triage: storm relief logistics, briefings or aftermath with no danger on screen."
 }
