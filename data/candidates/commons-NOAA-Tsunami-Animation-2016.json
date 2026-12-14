@@ -17,7 +17,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "commons-NOAA-Tsunami-Animation-2016",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-02T08:44:57Z",
   "duration": 87.37,
   "source_file": {
@@ -71,5 +71,6 @@
     73.3,
     78.73,
     84.15
-  ]
+  ],
+  "pass_reason": "animation, model or space imagery with no event"
 }
