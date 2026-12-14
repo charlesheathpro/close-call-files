@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-SSC-2024-01-23-RS-25-Engine-Test",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-02T09:26:07Z",
   "duration": 1275.07,
   "source_file": {
@@ -901,5 +901,6 @@
     1075.42,
     1155.08,
     1234.74
-  ]
+  ],
+  "pass_reason": "RS-25 engine tests saturated; QA drops repeats"
 }

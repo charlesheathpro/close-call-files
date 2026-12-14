@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-SSC-2019-04-04-RS-25-Engine-Test-Engineers-Footage",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-02T09:12:28Z",
   "duration": 530.87,
   "source_file": {
@@ -193,5 +193,6 @@
     447.5,
     480.64,
     513.79
-  ]
+  ],
+  "pass_reason": "RS-25 engine tests saturated; QA drops repeats"
 }

@@ -26,7 +26,7 @@
   "time_start": 0.0,
   "aspect_ratio": "16:9",
   "id": "dvids-video-736404",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-11T03:26:16Z",
   "duration": 541.91,
   "source_file": {
@@ -139,5 +139,6 @@
     456.81,
     490.65,
     524.49
-  ]
+  ],
+  "pass_reason": "Routine MLRS reload in fog, no firing"
 }

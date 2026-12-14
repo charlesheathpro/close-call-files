@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-MAF-20191021-V-RS-25-Engine-install-BROLL",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-12T00:31:36Z",
   "duration": 33.34,
   "source_file": {
@@ -72,5 +72,6 @@
     27.71,
     29.76,
     31.82
-  ]
+  ],
+  "pass_reason": "RS-25 engine tests saturated; QA drops repeats"
 }

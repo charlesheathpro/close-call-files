@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-SSC-2019-04-04-Video-File-RS-25-Engine-Test",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-02T09:12:09Z",
   "duration": 212.07,
   "source_file": {
@@ -109,5 +109,6 @@
     178.51,
     191.73,
     204.96
-  ]
+  ],
+  "pass_reason": "RS-25 engine tests saturated; QA drops repeats"
 }
