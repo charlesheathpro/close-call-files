@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-13T23:04:16Z from 400 Shorts older than 48 hours)
+# Playbook (computed 2026-12-14T10:58:58Z from 403 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -7,26 +7,26 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.52, 1 Shorts)
 - story: army engineers' demolition training ends in a record blast (+0.42, 1 Shorts)
 - story: pararescue team parachutes from an hc-130j into the open north pacific to reach a sick sailor (+0.42, 1 Shorts)
+- story: three men on a capsized hull in open water, life ring and line to a rescue boat (+0.42, 1 Shorts)
 - story: entangled humpback whale dragging rope and a buoy, boat crew holds the line, inflatable alongside the whale, gear cut away (+0.41, 1 Shorts)
 - story: first flight of an experimental jet (+0.41, 1 Shorts)
 - story: nasa engineer rides the back seat of an f/a-18: afterburner takeoff, roll and loop, cockpit camera (+0.41, 1 Shorts)
-- story: three men on a capsized hull in open water, life ring and line to a rescue boat (+0.41, 1 Shorts)
 
 ## Do less of
 - story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.52, 1 Shorts)
 - story: dog hoist from sinking boat (-0.51, 1 Shorts)
 - story: fighter intercept damages a drone, onboard camera (-0.48, 1 Shorts)
-- story: historic rocket test stand implosion (-0.45, 1 Shorts)
+- story: historic rocket test stand implosion (-0.46, 1 Shorts)
 - story: missing boaters clinging to a capsized hull (-0.44, 1 Shorts)
 - story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.43, 1 Shorts)
 - story: army corps blasts open its own mississippi river levee to relieve a record flood, aerial of water pouring through the breaches and flooded farms (-0.43, 1 Shorts)
 - story: flood hoist camera: basket and rescue swimmer lift two survivors out of a flooded texas street after tropical depression imelda (-0.42, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 174524 views, 102% watched
-- Go-fast boat chased with 20,000 lb of drugs: 108368 views, 85% watched
+- Raft in heavy seas, 40 miles out: 174555 views, 102% watched
+- Go-fast boat chased with 20,000 lb of drugs: 112592 views, 85% watched
 - Parachuting to a sick sailor at sea: 48930 views, 78% watched
-- Biggest blast on an Army base in 10 years: 24266 views, 89% watched
+- Biggest blast on an Army base in 10 years: 24268 views, 89% watched
 - Flipped hull 11 miles out, 3 men on top: 47536 views, 81% watched
 
 ## Weakest Shorts
@@ -34,7 +34,7 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - Saturn V test tower comes down: 60 views, 49% watched
 - Russian jet dumps fuel on a US drone: 27 views, 60% watched
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
-- Warship on fire at the pier: 27 views, 51% watched
+- Warship on fire at the pier: 28 views, 51% watched
 
 ## QA rejections this week (do not repeat these)
 - ccf-20261208-28: Milestone launch with no visible danger: frame at 3 s and 35 s is empty deck after the plane leaves, the middle is static fuselage, prop and saluting shots, and the payoff launch fades to empty deck.
