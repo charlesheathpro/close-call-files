@@ -1,15 +1,15 @@
 {
- "at": "2026-12-14T02:26:30Z",
+ "at": "2026-12-14T06:18:00Z",
  "healthy": true,
  "numbers": {
   "dropped": 328,
-  "uploaded": 426,
-  "passed": 183,
-  "scheduled_next_48h": 2,
-  "scheduled_future_by_day_mt": {
-   "2026-12-13": 1,
-   "2026-12-14": 1
-  }
+  "uploaded": 436,
+  "passed": 173,
+  "needs_qa": 0,
+  "needs_build": 0,
+  "build_failed": 0,
+  "scheduled_next_48h": 11,
+  "scheduled_by_day_mt": {"2026-12-13": 10, "2026-12-14": 10, "2026-12-15": 1}
  },
- "notes": "The gap is YouTube's daily upload cap (uploadLimitExceeded until 2026-12-14T03:48Z), not supply: 183 passed waiting, so no editor pass. GitHub ran the hourly upload schedule only twice on Dec 13 (00:29Z, 13:49Z), so this run pushes triggers/upload once the cap lifts. Harvest 01:41Z succeeded (0 new, DVIDS blocked), stats 23:03Z, no build errors, no auth or upload_error alerts. QA: passed 06 rev 2, 07, 08 rev 2."
+ "notes": "Dec 13 and Dec 14 (MT) both have 10 scheduled. Dec 15 has 1 only because YouTube's daily upload cap hit at 04:12Z (uploadLimitExceeded until 2026-12-15T03:59Z); 173 passed Shorts are waiting, so no editor pass. Upload ran 04:12Z, harvest 01:48Z (0 new, DVIDS still blocked), stats Dec 13, no build errors, no auth or upload_error alerts. Nothing in needs_qa."
 }
