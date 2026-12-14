@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T06:18:00Z",
+ "at": "2026-12-14T10:20:00Z",
  "healthy": true,
  "numbers": {
   "dropped": 328,
@@ -11,5 +11,5 @@
   "scheduled_next_48h": 11,
   "scheduled_by_day_mt": {"2026-12-13": 10, "2026-12-14": 10, "2026-12-15": 1}
  },
- "notes": "Dec 13 and Dec 14 (MT) both have 10 scheduled. Dec 15 has 1 only because YouTube's daily upload cap hit at 04:12Z (uploadLimitExceeded until 2026-12-15T03:59Z); 173 passed Shorts are waiting, so no editor pass. Upload ran 04:12Z, harvest 01:48Z (0 new, DVIDS still blocked), stats Dec 13, no build errors, no auth or upload_error alerts. Nothing in needs_qa."
+ "notes": "Dec 14 (MT) has 10 scheduled. Dec 15 has 1 only because YouTube's daily upload cap is active until 2026-12-15T03:59Z; 173 passed Shorts are waiting, so no editor pass. Upload run 49218274133 is on watch (started 05:17Z) and will upload when the cap lifts. Harvest 01:48Z (0 new, DVIDS still blocked), stats 23:03Z Dec 13, no build errors on live Shorts, no auth or upload_error alerts. Nothing in needs_qa."
 }
