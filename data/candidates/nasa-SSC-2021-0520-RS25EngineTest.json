@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-SSC-2021-0520-RS25EngineTest",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-02T08:51:50Z",
   "duration": 522.03,
   "source_file": {
@@ -77,5 +77,6 @@
     440.04,
     472.64,
     505.24
-  ]
+  ],
+  "pass_reason": "RS-25 test fire: eight RS-25 Shorts already written; space test with no stakes"
 }
