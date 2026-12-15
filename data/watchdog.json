@@ -1,18 +1,16 @@
 {
- "at": "2026-12-15T14:17:00Z",
+ "at": "2026-12-15T18:24:42Z",
  "healthy": true,
  "numbers": {
   "dropped": 329,
   "uploaded": 446,
-  "passed": 163,
-  "needs_qa": 0,
-  "needs_build": 0,
-  "build_failed": 0,
-  "scheduled_next_48h": 11,
+  "passed": 164,
+  "scheduled_next_48h": 7,
   "scheduled_by_day_mt": {
+   "2026-12-14": 6,
    "2026-12-15": 10,
    "2026-12-16": 1
   }
  },
- "notes": "Dec 15 (MT) has 10 scheduled. Dec 16 has 1 because YouTube's upload cap (uploadLimitExceeded) holds until 2026-12-16T04:09Z; 163 passed Shorts are waiting, so supply is not the gap and no editor pass. Last upload run 23:18Z Dec 14; no restart now since a 5.5 h watch started at 14:17Z would end before the cap lifts. The evening QA run should push triggers/upload around 22:30-23:00Z so a watch covers 04:09Z. Harvest 07:35Z (0 new, DVIDS blocked), stats 12:10Z, build 12:49Z success, no auth or upload_error alerts."
+ "notes": "Supply is fine (164 passed waiting); Dec 16 MT shortfall is YouTube's uploadLimitExceeded cap until 2026-12-16T04:09Z. Upload watch started 17:00Z (runs to about 22:30Z) and the hourly upload cron keeps queuing runs, so one will be on watch when the cap lifts; evening QA should still confirm a run is active around 03:30-04:30Z. Harvest 07:35Z (0 new, DVIDS blocked), stats 12:10Z, builds succeeding, no auth or upload_error alerts. QA recut and passed ccf-20261215-01 r2."
 }
