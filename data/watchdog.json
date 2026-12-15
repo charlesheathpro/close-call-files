@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T22:19:00Z",
+ "at": "2026-12-15T02:17:00Z",
  "healthy": true,
  "numbers": {
   "dropped": 329,
@@ -8,8 +8,8 @@
   "needs_qa": 0,
   "needs_build": 0,
   "build_failed": 0,
-  "scheduled_next_48h": 4,
+  "scheduled_next_48h": 2,
   "scheduled_by_day_mt": {"2026-12-14": 10, "2026-12-15": 1}
  },
- "notes": "Dec 14 (MT) has 10 scheduled. Dec 15 has 1 only because YouTube's daily upload cap is active until 2026-12-15T03:59Z; 173 passed Shorts are waiting, so no editor pass. The last upload watch run ended 14:29Z and GitHub has skipped the hourly upload cron since; a push to triggers/upload is set for about 22:50Z so the 5h15m watch loop is still running when the cap lifts at 03:59Z. Harvest 01:48Z (0 new, DVIDS still blocked), stats 18:52Z, builds healthy, no auth or upload_error alerts. Nothing in needs_qa."
+ "notes": "Dec 14 (MT) has 10 scheduled. Dec 15 has 1 because YouTube's daily upload cap holds until 2026-12-15T03:59Z; 173 passed Shorts are waiting, so no editor pass. The upload watch run started 22:50Z (by push) is in progress and keeps checking every 15 min until about 04:05Z, past the cap lift; a scheduled upload run is queued behind it. Harvest 01:48Z Dec 14 (0 new, DVIDS still blocked), stats 18:52Z, builds healthy, no auth or upload_error alerts. Nothing in needs_qa."
 }
