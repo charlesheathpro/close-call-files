@@ -1,16 +1,14 @@
 {
- "at": "2026-12-15T18:24:42Z",
+ "at": "2026-12-15T22:21:00Z",
  "healthy": true,
  "numbers": {
   "dropped": 329,
   "uploaded": 446,
   "passed": 164,
-  "scheduled_next_48h": 7,
-  "scheduled_by_day_mt": {
-   "2026-12-14": 6,
-   "2026-12-15": 10,
-   "2026-12-16": 1
-  }
+  "needs_qa": 0,
+  "build_failed": 0,
+  "scheduled_next_48h": 4,
+  "scheduled_by_day_mt": {"2026-12-14": 10, "2026-12-15": 10, "2026-12-16": 1}
  },
- "notes": "Supply is fine (164 passed waiting); Dec 16 MT shortfall is YouTube's uploadLimitExceeded cap until 2026-12-16T04:09Z. Upload watch started 17:00Z (runs to about 22:30Z) and the hourly upload cron keeps queuing runs, so one will be on watch when the cap lifts; evening QA should still confirm a run is active around 03:30-04:30Z. Harvest 07:35Z (0 new, DVIDS blocked), stats 12:10Z, builds succeeding, no auth or upload_error alerts. QA recut and passed ccf-20261215-01 r2."
+ "notes": "Supply is fine (164 passed waiting, more than 16 days of Shorts). The Dec 16 MT shortfall comes from YouTube's uploadLimitExceeded cap, which lifts at 2026-12-16T04:09Z, so an editor pass would not help. The upload watch started at 17:00Z ends about 22:20Z. This run pushed triggers/upload so a fresh watch runs until about 03:50Z. The 19:13 MT QA run (about 02:15Z) should push triggers/upload again so a run is on watch at 04:09Z. Last harvest 07:35Z (0 new, DVIDS blocked), stats 12:10Z, builds succeeding, no auth or upload_error alerts. No Shorts in needs_qa."
 }
