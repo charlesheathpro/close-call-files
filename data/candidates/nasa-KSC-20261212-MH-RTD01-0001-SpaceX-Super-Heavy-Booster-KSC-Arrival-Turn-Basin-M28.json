@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-KSC-20261212-MH-RTD01-0001-SpaceX-Super-Heavy-Booster-KSC-Arrival-Turn-Basin-M28",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-16T19:53:58Z",
   "duration": 233.63,
   "source_file": {
@@ -115,5 +115,6 @@
     196.71,
     211.28,
     225.85
-  ]
+  ],
+  "pass_reason": "booster stays inside a covered barge shed the whole clip; nothing big or moving on screen"
 }
