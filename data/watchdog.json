@@ -1,14 +1,14 @@
 {
- "at": "2026-12-16T02:20:00Z",
+ "at": "2026-12-16T06:25:00Z",
  "healthy": true,
  "numbers": {
   "dropped": 329,
-  "uploaded": 446,
-  "passed": 164,
+  "uploaded": 456,
+  "passed": 155,
   "needs_qa": 0,
   "build_failed": 0,
-  "scheduled_next_48h": 2,
-  "scheduled_by_day_mt": {"2026-12-15": 10, "2026-12-16": 1}
+  "scheduled_next_48h": 11,
+  "scheduled_by_day_mt": {"2026-12-15": 10, "2026-12-16": 10, "2026-12-17": 1}
  },
- "notes": "Supply is fine (164 passed waiting). The Dec 16 and Dec 17 MT shortfall comes from YouTube's uploadLimitExceeded cap, which lifts at 2026-12-16T04:09Z, so an editor pass would not help. The upload watch started at 22:17Z ends about 03:50Z, before the cap lifts, so this run pushed triggers/upload to queue a watch that covers 04:09Z. Last harvest 07:35Z (0 new, DVIDS blocked), stats 22:51Z, builds succeeding, no auth or upload_error alerts. No Shorts in needs_qa or build_failed."
+ "notes": "Supply is fine (155 passed waiting). Dec 17 MT shortfall is YouTube's uploadLimitExceeded cap (until 2026-12-17T04:22Z), so an editor pass would not help; Dec 16 MT is fully scheduled. Upload runs landing (last 04:35Z), harvest 04:48Z (DVIDS still blocked), stats and builds landing, no auth or upload_error alerts. QA passed ccf-20261215-02 (7)."
 }
