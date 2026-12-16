@@ -1,16 +1,15 @@
 {
- "at": "2026-12-16T10:24:11Z",
+ "at": "2026-12-16T14:43:39Z",
  "healthy": true,
  "numbers": {
-  "dropped": 329,
+  "dropped": 330,
   "uploaded": 456,
-  "passed": 157,
-  "scheduled_next_48h": 11,
-  "scheduled_by_day_mt": {
-   "2026-12-15": 10,
+  "passed": 162,
+  "scheduled_next_48h": 9,
+  "scheduled_by_day_et": {
    "2026-12-16": 10,
    "2026-12-17": 1
   }
  },
- "notes": "Supply is fine (157 passed waiting). Dec 17 MT shortfall is YouTube's uploadLimitExceeded cap (until 2026-12-17T04:22Z); an upload run is in progress waiting on it, so an editor pass would not help. Dec 16 MT fully scheduled. Harvest 04:48Z (DVIDS API still blocked), stats 07:26Z, builds landing, no auth or upload_error alerts. QA passed ccf-20261216-02 (8) and ccf-20261216-01 r2 (7, recut so the first door blast plays mid-line)."
+ "notes": "Supply is ample (passed Shorts waiting far exceed 20). Dec 17 shortfall is YouTube's uploadLimitExceeded cap until 2026-12-17T04:22Z, so an editor pass would not help. Upload run 14:07Z, harvest 04:48Z (DVIDS API still blocked), stats today, builds landing; no auth or upload_error alerts. QA: passed -03 r2, -04 r2, -05 r3, -06, -07 r4; dropped -08; fixed both build_failed specs (-05, -07)."
 }
