@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261217-14",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "dvids-video-939573",
   "lane": "rescue",
   "story_type": "small plane crashes into the bay beside an airport, people on the floating wreckage, boat races in",
@@ -11,6 +11,7 @@
     "Their small plane had just crashed into the water off St. Petersburg, Florida.",
     "Four people, and reportedly a dog, were in the water by the wreckage.",
     "A Coast Guard aircrew from Air Station Miami was overhead to help.",
+    "From the air, a crew can steer rescue boats straight to the spot.",
     "[short pause] Then a boat came racing in."
   ],
   "outcome": "A good Samaritan and firefighters pulled them out.",
@@ -41,24 +42,26 @@
         "crop_x": 0.45
       },
       {
-        "start": 9.0,
-        "end": 11.5,
+        "start": 8.4,
+        "end": 11.0,
         "layout": "crop",
-        "crop_x": 0.3
+        "crop_x": 0.45
       }
     ],
     [
       {
-        "start": 11.6,
-        "end": 14.1,
+        "start": 11.1,
+        "end": 13.6,
         "layout": "crop",
         "crop_x": 0.4
-      },
+      }
+    ],
+    [
       {
-        "start": 14.2,
+        "start": 13.7,
         "end": 16.4,
         "layout": "crop",
-        "crop_x": 0.35
+        "crop_x": 0.5
       }
     ],
     [
@@ -72,7 +75,7 @@
     [
       {
         "start": 18.8,
-        "end": 22.85,
+        "end": 22.8,
         "layout": "crop",
         "crop_x": 0.45
       }
@@ -103,5 +106,5 @@
       "source_quote": "A good Samaritan and St. Peterburg Fire Rescue pulled the people from the water."
     }
   ],
-  "preview_ok": "Hazy aerial footage of one flat colour of sea trips the EMPTY check; I looked at every shot and the wreckage, the people in the water or the rescue boat is in frame in each."
+  "preview_ok": "Hazy aerial footage of one flat colour of sea trips the EMPTY check; rev 2 preview checked by QA: the wreckage, the people in the water or the rescue boat is centered in every shot."
 }

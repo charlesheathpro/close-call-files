@@ -170,5 +170,7 @@
    "source_quote": "(The video speed was increased and a wing and unit patch was added.)"
   }
  ],
- "preview_ok": "Grey eyewall shots flag EMPTY because the cloud is flat grey; I looked at each one and the crop sits on the plane's propellers, which fill the left of every frame."
+ "preview_ok": "Grey eyewall shots flag EMPTY because the cloud is flat grey; I looked at each one and the crop sits on the plane's propellers, which fill the left of every frame.",
+ "status": "dropped",
+ "drop_reason": "QA Dec 17: single fixed window view of propeller and clouds for the whole source, opens on empty sky, no visible danger or human hook; recut cannot fix"
 }
