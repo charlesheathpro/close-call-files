@@ -1,7 +1,373 @@
 {
   "short_id": "ccf-20261216-10",
-  "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-17T04:47:45Z",
-  "error": "line 2: shots are 5.2s even after extending, but the line needs 6.4s; give that line longer or more shots"
+  "revision": 2,
+  "status": "ok",
+  "built_at": "2026-12-17T06:19:08Z",
+  "duration": 23.61,
+  "source_resolution": "1920x1080",
+  "voice": "elevenlabs",
+  "timeline": [
+    {
+      "text": "This rocket launcher fires from a truck, and it travels by cargo jet.",
+      "start": 0.05,
+      "end": 4.53,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.29
+        },
+        {
+          "w": "rocket",
+          "s": 0.37,
+          "e": 0.69
+        },
+        {
+          "w": "launcher",
+          "s": 0.77,
+          "e": 1.17
+        },
+        {
+          "w": "fires",
+          "s": 1.25,
+          "e": 1.57
+        },
+        {
+          "w": "from",
+          "s": 1.65,
+          "e": 1.73
+        },
+        {
+          "w": "a",
+          "s": 1.77,
+          "e": 1.85
+        },
+        {
+          "w": "truck,",
+          "s": 1.89,
+          "e": 2.45
+        },
+        {
+          "w": "and",
+          "s": 2.49,
+          "e": 2.57
+        },
+        {
+          "w": "it",
+          "s": 2.61,
+          "e": 2.69
+        },
+        {
+          "w": "travels",
+          "s": 2.77,
+          "e": 3.09
+        },
+        {
+          "w": "by",
+          "s": 3.17,
+          "e": 3.33
+        },
+        {
+          "w": "cargo",
+          "s": 3.41,
+          "e": 3.73
+        },
+        {
+          "w": "jet.",
+          "s": 3.81,
+          "e": 4.53
+        }
+      ]
+    },
+    {
+      "text": "They were rehearsing a rapid infiltration: fly in, roll out, fire.",
+      "start": 4.61,
+      "end": 9.97,
+      "words": [
+        {
+          "w": "They",
+          "s": 4.61,
+          "e": 4.69
+        },
+        {
+          "w": "were",
+          "s": 4.77,
+          "e": 4.85
+        },
+        {
+          "w": "rehearsing",
+          "s": 4.93,
+          "e": 5.41
+        },
+        {
+          "w": "a",
+          "s": 5.49,
+          "e": 5.65
+        },
+        {
+          "w": "rapid",
+          "s": 5.81,
+          "e": 5.97
+        },
+        {
+          "w": "infiltration:",
+          "s": 6.05,
+          "e": 7.17
+        },
+        {
+          "w": "fly",
+          "s": 7.25,
+          "e": 7.57
+        },
+        {
+          "w": "in,",
+          "s": 7.65,
+          "e": 8.13
+        },
+        {
+          "w": "roll",
+          "s": 8.25,
+          "e": 8.37
+        },
+        {
+          "w": "out,",
+          "s": 8.45,
+          "e": 8.93
+        },
+        {
+          "w": "fire.",
+          "s": 9.01,
+          "e": 9.97
+        }
+      ]
+    },
+    {
+      "text": "They chained it inside a C-17, bound for Wake Island.",
+      "start": 10.09,
+      "end": 13.35,
+      "words": [
+        {
+          "w": "They",
+          "s": 10.09,
+          "e": 10.21
+        },
+        {
+          "w": "chained",
+          "s": 10.25,
+          "e": 10.45
+        },
+        {
+          "w": "it",
+          "s": 10.49,
+          "e": 10.57
+        },
+        {
+          "w": "inside",
+          "s": 10.61,
+          "e": 10.93
+        },
+        {
+          "w": "a",
+          "s": 11.01,
+          "e": 11.09
+        },
+        {
+          "w": "C-17,",
+          "s": 11.17,
+          "e": 12.21
+        },
+        {
+          "w": "bound",
+          "s": 12.37,
+          "e": 12.53
+        },
+        {
+          "w": "for",
+          "s": 12.57,
+          "e": 12.65
+        },
+        {
+          "w": "Wake",
+          "s": 12.69,
+          "e": 12.93
+        },
+        {
+          "w": "Island.",
+          "s": 13.01,
+          "e": 13.35
+        }
+      ]
+    },
+    {
+      "text": "On the Pohakuloa range in Hawaii, they fired.",
+      "start": 14.41,
+      "end": 17.81,
+      "words": [
+        {
+          "w": "On",
+          "s": 14.41,
+          "e": 14.49
+        },
+        {
+          "w": "the",
+          "s": 14.53,
+          "e": 14.61
+        },
+        {
+          "w": "Pohakuloa",
+          "s": 14.69,
+          "e": 15.33
+        },
+        {
+          "w": "range",
+          "s": 15.41,
+          "e": 15.65
+        },
+        {
+          "w": "in",
+          "s": 15.73,
+          "e": 15.81
+        },
+        {
+          "w": "Hawaii,",
+          "s": 15.85,
+          "e": 16.61
+        },
+        {
+          "w": "they",
+          "s": 16.69,
+          "e": 16.85
+        },
+        {
+          "w": "fired.",
+          "s": 16.93,
+          "e": 17.81
+        }
+      ]
+    },
+    {
+      "text": "The twenty fifth Infantry Division crews sent their rockets streaking across the Pohakuloa range.",
+      "start": 17.89,
+      "end": 23.41,
+      "words": [
+        {
+          "w": "The",
+          "s": 17.89,
+          "e": 17.97
+        },
+        {
+          "w": "twenty",
+          "s": 18.05,
+          "e": 18.29
+        },
+        {
+          "w": "fifth",
+          "s": 18.37,
+          "e": 18.53
+        },
+        {
+          "w": "Infantry",
+          "s": 18.69,
+          "e": 19.09
+        },
+        {
+          "w": "Division",
+          "s": 19.17,
+          "e": 19.49
+        },
+        {
+          "w": "crews",
+          "s": 19.57,
+          "e": 19.97
+        },
+        {
+          "w": "sent",
+          "s": 20.13,
+          "e": 20.29
+        },
+        {
+          "w": "their",
+          "s": 20.41,
+          "e": 20.53
+        },
+        {
+          "w": "rockets",
+          "s": 20.65,
+          "e": 21.01
+        },
+        {
+          "w": "streaking",
+          "s": 21.09,
+          "e": 21.49
+        },
+        {
+          "w": "across",
+          "s": 21.57,
+          "e": 21.89
+        },
+        {
+          "w": "the",
+          "s": 21.97,
+          "e": 22.05
+        },
+        {
+          "w": "Pohakuloa",
+          "s": 22.103,
+          "e": 22.69
+        },
+        {
+          "w": "range.",
+          "s": 22.77,
+          "e": 23.41
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 23.63
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.023
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.4
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261216-10/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders-2/ccf-20261216-10-r2.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261216-10/ccf-20261216-10.mp4"
 }
