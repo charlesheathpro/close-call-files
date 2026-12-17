@@ -1,17 +1,17 @@
 {
- "at": "2026-12-17T02:17:00Z",
+ "at": "2026-12-17T06:20:00Z",
  "healthy": true,
  "numbers": {
   "dropped": 330,
-  "uploaded": 456,
-  "passed": 163,
+  "uploaded": 466,
+  "passed": 154,
   "needs_qa": 0,
   "needs_build": 0,
-  "scheduled_next_48h": 2,
+  "scheduled_next_48h": 11,
   "scheduled_by_day_mt": {
-   "2026-12-16": 10,
-   "2026-12-17": 1
+   "2026-12-17": 10,
+   "2026-12-18": 1
   }
  },
- "notes": "Evening QA: supply ample (163 passed waiting, nothing in needs_qa, needs_build or build_failed). Dec 17 shortfall is YouTube uploadLimitExceeded until 2026-12-17T04:22Z; an editor pass would not help, and the first upload run after the cap lifts fills Dec 17. Upload 01:02Z, harvest 19:57Z (DVIDS API still blocked), stats today, no build errors, no auth or upload_error alerts."
+ "notes": "Night QA: Dec 17 fully scheduled (10). Dec 18 shortfall is YouTube uploadLimitExceeded until 2026-12-18T04:34Z with 153 passed waiting; an editor pass would not help, and the first upload run after the cap lifts fills Dec 18. Fixed build_failed ccf-20261216-10 (line 2 too long for its shots) as r2; rebuilt and passed at 7. Upload 04:47Z, harvest 19:57Z (DVIDS API still blocked), stats today, no repeated build errors, no auth or upload_error alerts."
 }
