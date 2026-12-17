@@ -26,7 +26,7 @@
   "time_start": 4.03737,
   "aspect_ratio": "16:9",
   "id": "dvids-video-351634",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-07T14:08:33Z",
   "duration": 352.47,
   "source_file": {
@@ -591,5 +591,6 @@
     297.6,
     319.35,
     341.1
-  ]
+  ],
+  "pass_reason": "720p breaching class with garbled radio audio; breaching already covered"
 }
