@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-17T03:29:39Z from 433 Shorts older than 48 hours)
+# Playbook (computed 2026-12-17T09:30:53Z from 433 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -23,11 +23,11 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: astronauts behind the moon watch a total solar eclipse for 54 minutes, corona streamers and earthshine, crew photos (-0.42, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 174674 views, 102% watched
-- A-10 lands on a Michigan highway: 33751 views, 114% watched
-- Go-fast boat chased with 20,000 lb of drugs: 116671 views, 85% watched
+- Raft in heavy seas, 40 miles out: 174675 views, 102% watched
+- A-10 lands on a Michigan highway: 35634 views, 114% watched
+- Go-fast boat chased with 20,000 lb of drugs: 116706 views, 85% watched
 - Parachuting to a sick sailor at sea: 48932 views, 78% watched
-- Biggest blast on an Army base in 10 years: 24268 views, 89% watched
+- Biggest blast on an Army base in 10 years: 24269 views, 89% watched
 
 ## Weakest Shorts
 - Clinging to a flipped boat 12 miles out: 33 views, 64% watched
@@ -48,6 +48,3 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261213-03: Calm wildlife release with no danger on screen: crews lowering turtles over the side in repeated near-identical 720p phone shots; cold-stun never shown. Fails the viral bar (qa.md 12) and the review rule of no new rescue without danger in frame one.
 - ccf-20261214-01: Clean, well lit B-2 footage, but the whole Short is the same slow head-on taxi from one camera position, with no landing, danger or turn, and the line 4 fit shot shows a small distant aircraft between blurred bands. The source has nothing else usable (landings are tiny specks in a 9:16 crop), so it 
 - ccf-20261216-08: Thirty seconds of interchangeable smoke columns with no people, no setup and no turn; the clip has nothing else to cut to, so no recut can add a story. Dropped.
-
-## Changed tonight
-- query weights for 156 searches

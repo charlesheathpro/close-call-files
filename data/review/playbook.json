@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-17T03:29:39Z",
+  "at": "2026-12-17T09:30:53Z",
   "mature": 433,
   "features": [
     {
@@ -1015,7 +1015,7 @@
     {
       "feature": "story: hoist from water",
       "n": 1,
-      "effect": -0.0
+      "effect": 0.0
     },
     {
       "feature": "story: man alone abandons a boat as it sinks bow up, swimmer and basket hoist",
@@ -1248,6 +1248,11 @@
       "effect": -0.04
     },
     {
+      "feature": "story: ship scuttled on purpose, rolls onto its side and sinks with boats circling",
+      "n": 1,
+      "effect": -0.04
+    },
+    {
       "feature": "story: small plane out of fuel over the open pacific, whole-airplane parachute, ditching, life raft, cruise ship pickup",
       "n": 1,
       "effect": -0.04
@@ -1339,11 +1344,6 @@
     },
     {
       "feature": "story: rooftop hoist",
-      "n": 1,
-      "effect": -0.05
-    },
-    {
-      "feature": "story: ship scuttled on purpose, rolls onto its side and sinks with boats circling",
       "n": 1,
       "effect": -0.05
     },
@@ -2262,37 +2262,37 @@
     {
       "short_id": "ccf-20261119-10",
       "title": "Raft in heavy seas, 40 miles out",
-      "views": 174674.0,
+      "views": 174675.0,
       "ret": 102.10999999999999,
-      "score": 2.596
+      "score": 2.595
     },
     {
       "short_id": "ccf-20261212-04",
       "title": "A-10 lands on a Michigan highway",
-      "views": 33751.0,
+      "views": 35634.0,
       "ret": 114.34,
-      "score": 2.218
+      "score": 2.233
     },
     {
       "short_id": "ccf-20261202-04",
       "title": "Go-fast boat chased with 20,000 lb of drugs",
-      "views": 116671.0,
+      "views": 116706.0,
       "ret": 84.68,
-      "score": 2.153
+      "score": 2.152
     },
     {
       "short_id": "ccf-20261115-27",
       "title": "Parachuting to a sick sailor at sea",
       "views": 48932.0,
       "ret": 77.77,
-      "score": 1.707
+      "score": 1.706
     },
     {
       "short_id": "ccf-20261117-26",
       "title": "Biggest blast on an Army base in 10 years",
-      "views": 24268.0,
+      "views": 24269.0,
       "ret": 88.64,
-      "score": 1.698
+      "score": 1.697
     }
   ],
   "bottom": [
@@ -2322,7 +2322,7 @@
       "title": "Dog hoisted from a sinking catamaran",
       "views": 14.0,
       "ret": 67.2,
-      "score": -2.074
+      "score": -2.073
     },
     {
       "short_id": "ccf-20261203-33",
@@ -2405,7 +2405,7 @@
     "Alaska rescue": 0.94,
     "wildfire aerial": 0.91,
     "SR-71": 0.82,
-    "F-15 flight": 1.29,
+    "F-15 flight": 1.28,
     "spacewalk": 0.98,
     "F-35B vertical landing": 1.14,
     "heat shield": 0.98,
@@ -2481,7 +2481,7 @@
     "editor id scan": 0.93,
     "missile firing": 1.0,
     "mudslide": 1.07,
-    "first landing": 1.39,
+    "first landing": 1.4,
     "vessel capsized": 0.96,
     "vessel aground": 0.87,
     "rescues 2": 0.87,
@@ -2542,7 +2542,5 @@
     }
   ],
   "config_changed_at": "2026-12-17T03:29:39Z",
-  "changed": [
-    "query weights for 156 searches"
-  ]
+  "changed": []
 }
