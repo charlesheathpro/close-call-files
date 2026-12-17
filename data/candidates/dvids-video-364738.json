@@ -26,7 +26,7 @@
   "time_start": 0.0,
   "aspect_ratio": "16:9",
   "id": "dvids-video-364738",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-11T03:27:38Z",
   "duration": 35.05,
   "source_file": {
@@ -109,5 +109,6 @@
     29.15,
     31.31,
     33.47
-  ]
+  ],
+  "pass_reason": "EOD training with small far-off smoke puffs; QA rejects distant plumes"
 }
