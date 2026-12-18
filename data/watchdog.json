@@ -1,14 +1,15 @@
 {
- "at": "2026-12-17T22:20:00Z",
+ "at": "2026-12-18T02:32:08Z",
  "healthy": true,
  "numbers": {
   "dropped": 333,
   "uploaded": 466,
-  "passed": 165,
-  "needs_qa": 0,
-  "needs_build": 0,
-  "scheduled_next_48h": 4,
-  "scheduled_by_day_mt": {"2026-12-17": 10, "2026-12-18": 1}
+  "passed": 168,
+  "scheduled_next_48h": 1,
+  "scheduled_by_day_mt": {
+   "2026-12-17": 10,
+   "2026-12-18": 1
+  }
  },
- "notes": "Evening QA: Dec 17 is full (10). Dec 18 shortfall is the YouTube uploadLimitExceeded cap until 2026-12-18T04:34Z with 165 passed Shorts waiting, so an editor pass would not help; the first upload run after the cap lifts fills Dec 18. Upload runs landing (last 22:09Z), harvest 16:32Z (DVIDS API still blocked), stats today. Build errors are only on old dropped Shorts. No auth or upload_error alerts."
+ "notes": "Night QA: Dec 17 full (10). Dec 18 shortfall is the YouTube uploadLimitExceeded cap until 2026-12-18T04:34Z with 168 passed Shorts waiting, so an editor pass would not help; the next upload run after the cap lifts fills Dec 18. Upload ran 01:09Z, harvest 16:32Z (DVIDS API still blocked), stats today, no build failures. Fixed and passed ccf-20261217-15/16/17."
 }
