@@ -1,6 +1,6 @@
 {
  "short_id": "ccf-20261218-10",
- "revision": 2,
+ "revision": 3,
  "candidate_id": "dvids-video-1016064",
  "lane": "aviation_naval",
  "story_type": "bombers and a jet demonstration team fly over the National Mall on July 4, filmed from the crowd",
@@ -53,10 +53,15 @@
   [
    {
     "start": 7.6,
-    "end": 11.6,
+    "end": 10.0,
     "layout": "crop",
-    "crop_x": 0.5,
-    "speed": 0.85
+    "crop_x": 0.5
+   },
+   {
+    "start": 10.0,
+    "end": 12.4,
+    "layout": "crop",
+    "crop_x": 0.5
    }
   ],
   [
