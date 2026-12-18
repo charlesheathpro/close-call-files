@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T02:40:59Z",
+  "at": "2026-12-18T09:21:40Z",
   "mature": 443,
   "features": [
     {
@@ -2255,7 +2255,7 @@
     {
       "feature": "story: army corps blasts open its own mississippi river levee to relieve a record flood, aerial of water pouring through the breaches and flooded farms",
       "n": 1,
-      "effect": -0.4
+      "effect": -0.39
     },
     {
       "feature": "story: helicopter rotor wash clears pack ice to free a stuck boat",
@@ -2319,14 +2319,14 @@
     {
       "short_id": "ccf-20261212-04",
       "title": "A-10 lands on a Michigan highway",
-      "views": 38173.0,
+      "views": 38748.0,
       "ret": 112.01,
-      "score": 2.226
+      "score": 2.231
     },
     {
       "short_id": "ccf-20261202-04",
       "title": "Go-fast boat chased with 20,000 lb of drugs",
-      "views": 116853.0,
+      "views": 116871.0,
       "ret": 84.62,
       "score": 2.174
     },
@@ -2340,7 +2340,7 @@
     {
       "short_id": "ccf-20261117-26",
       "title": "Biggest blast on an Army base in 10 years",
-      "views": 24270.0,
+      "views": 24271.0,
       "ret": 88.64,
       "score": 1.713
     }
@@ -2599,10 +2599,16 @@
     {
       "short_id": "ccf-20261217-10",
       "notes": "Striking opening, but the whole 22 s source is one continuous shot of the boat, which is wider than the vertical crop so the bow is cut off throughout. The engine failure, bailing and rescue are not on screen, so most lines play over the same unrelated frame."
+    },
+    {
+      "short_id": "ccf-20261217-23",
+      "notes": "Almost all ground-level taxiing; takeoffs are tiny dots in the vertical crop and nothing shows danger. Fails the viral bar."
+    },
+    {
+      "short_id": "ccf-20261217-24",
+      "notes": "One fixed bow camera for the whole Short, source is 22.7 s and the Short is under 20 s; ice breaking is mild, no cuts possible."
     }
   ],
   "config_changed_at": "2026-12-18T02:40:59Z",
-  "changed": [
-    "query weights for 158 searches"
-  ]
+  "changed": []
 }

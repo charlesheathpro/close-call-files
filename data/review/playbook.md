@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-18T02:40:59Z from 443 Shorts older than 48 hours)
+# Playbook (computed 2026-12-18T09:21:40Z from 443 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -24,10 +24,10 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 
 ## Best Shorts
 - Raft in heavy seas, 40 miles out: 174680 views, 102% watched
-- A-10 lands on a Michigan highway: 38173 views, 112% watched
-- Go-fast boat chased with 20,000 lb of drugs: 116853 views, 85% watched
+- A-10 lands on a Michigan highway: 38748 views, 112% watched
+- Go-fast boat chased with 20,000 lb of drugs: 116871 views, 85% watched
 - Parachuting to a sick sailor at sea: 48932 views, 78% watched
-- Biggest blast on an Army base in 10 years: 24270 views, 89% watched
+- Biggest blast on an Army base in 10 years: 24271 views, 89% watched
 
 ## Weakest Shorts
 - Clinging to a flipped boat 12 miles out: 33 views, 64% watched
@@ -50,6 +50,5 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261217-02: Strong first 3 s, then about 8 s of empty mountain and water scenery. The 80 s source has only three launches (about 9 s of bright footage); the rest is distant scenery or a dim smoke trail, so a recut either pads or falls under 20 s. Also the third artillery or HIMARS Short in a row.
 - ccf-20261217-09: Opens on blue sky, and the whole 2-minute source is one fixed window view of a propeller and clouds, so 37 s repeats the same angle with no visible danger or human on screen. A recut cannot change the footage.
 - ccf-20261217-10: Striking opening, but the whole 22 s source is one continuous shot of the boat, which is wider than the vertical crop so the bow is cut off throughout. The engine failure, bailing and rescue are not on screen, so most lines play over the same unrelated frame.
-
-## Changed tonight
-- query weights for 158 searches
+- ccf-20261217-23: Almost all ground-level taxiing; takeoffs are tiny dots in the vertical crop and nothing shows danger. Fails the viral bar.
+- ccf-20261217-24: One fixed bow camera for the whole Short, source is 22.7 s and the Short is under 20 s; ice breaking is mild, no cuts possible.
