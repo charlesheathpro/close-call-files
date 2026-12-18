@@ -1,40 +1,40 @@
-# Playbook (computed 2026-12-17T19:56:12Z from 438 Shorts older than 48 hours)
+# Playbook (computed 2026-12-18T02:40:59Z from 443 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
 ## Do more of
-- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.65, 1 Shorts)
-- story: first ever military jet landing on a u.s. public highway, cockpit camera (+0.55, 1 Shorts)
+- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.66, 1 Shorts)
+- story: first ever military jet landing on a u.s. public highway, cockpit camera (+0.56, 1 Shorts)
 - story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.54, 1 Shorts)
+- story: army engineers' demolition training ends in a record blast (+0.43, 1 Shorts)
 - story: pararescue team parachutes from an hc-130j into the open north pacific to reach a sick sailor (+0.43, 1 Shorts)
-- story: army engineers' demolition training ends in a record blast (+0.42, 1 Shorts)
+- story: three men on a capsized hull in open water, life ring and line to a rescue boat (+0.43, 1 Shorts)
+- story: first flight of an experimental jet (+0.42, 1 Shorts)
 - story: nasa engineer rides the back seat of an f/a-18: afterburner takeoff, roll and loop, cockpit camera (+0.42, 1 Shorts)
-- story: three men on a capsized hull in open water, life ring and line to a rescue boat (+0.42, 1 Shorts)
-- story: army engineers drop an unsafe tower 50 feet from an occupied building, c4 in the legs, kicker charges, armored trucks on steering cables (+0.41, 1 Shorts)
 
 ## Do less of
+- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.53, 1 Shorts)
 - story: dog hoist from sinking boat (-0.52, 1 Shorts)
-- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.51, 1 Shorts)
-- story: fighter intercept damages a drone, onboard camera (-0.48, 1 Shorts)
-- story: boat engulfed in flames at sea, aerial view, fireboat knocks it down (-0.47, 1 Shorts)
-- story: historic rocket test stand implosion (-0.45, 1 Shorts)
-- story: missing boaters clinging to a capsized hull (-0.44, 1 Shorts)
-- story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.43, 1 Shorts)
-- story: flood hoist camera: basket and rescue swimmer lift two survivors out of a flooded texas street after tropical depression imelda (-0.41, 1 Shorts)
+- story: fighter intercept damages a drone, onboard camera (-0.49, 1 Shorts)
+- story: historic rocket test stand implosion (-0.46, 1 Shorts)
+- story: missing boaters clinging to a capsized hull (-0.45, 1 Shorts)
+- story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.44, 1 Shorts)
+- story: flood hoist camera: basket and rescue swimmer lift two survivors out of a flooded texas street after tropical depression imelda (-0.43, 1 Shorts)
+- story: astronauts behind the moon watch a total solar eclipse for 54 minutes, corona streamers and earthshine, crew photos (-0.42, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 174675 views, 102% watched
-- A-10 lands on a Michigan highway: 36996 views, 114% watched
-- Go-fast boat chased with 20,000 lb of drugs: 116826 views, 85% watched
+- Raft in heavy seas, 40 miles out: 174680 views, 102% watched
+- A-10 lands on a Michigan highway: 38173 views, 112% watched
+- Go-fast boat chased with 20,000 lb of drugs: 116853 views, 85% watched
 - Parachuting to a sick sailor at sea: 48932 views, 78% watched
 - Biggest blast on an Army base in 10 years: 24270 views, 89% watched
 
 ## Weakest Shorts
+- Clinging to a flipped boat 12 miles out: 33 views, 64% watched
 - Saturn V test tower comes down: 60 views, 49% watched
-- Boat burning bow to stern off LA: 435 views, 0% watched
 - Russian jet dumps fuel on a US drone: 27 views, 60% watched
-- Warship on fire at the pier: 29 views, 51% watched
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
+- Warship on fire at the pier: 29 views, 51% watched
 
 ## QA rejections this week (do not repeat these)
 - ccf-20261211-03: Blasts are far-off smoke plumes in a treeline with no flash and no visible trees falling, so the hook and outcome overpromise. First frame is a calm treeline. Dropped; reshooting the edit cannot add what the source lacks.
@@ -50,3 +50,6 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261217-02: Strong first 3 s, then about 8 s of empty mountain and water scenery. The 80 s source has only three launches (about 9 s of bright footage); the rest is distant scenery or a dim smoke trail, so a recut either pads or falls under 20 s. Also the third artillery or HIMARS Short in a row.
 - ccf-20261217-09: Opens on blue sky, and the whole 2-minute source is one fixed window view of a propeller and clouds, so 37 s repeats the same angle with no visible danger or human on screen. A recut cannot change the footage.
 - ccf-20261217-10: Striking opening, but the whole 22 s source is one continuous shot of the boat, which is wider than the vertical crop so the bow is cut off throughout. The engine failure, bailing and rescue are not on screen, so most lines play over the same unrelated frame.
+
+## Changed tonight
+- query weights for 158 searches
