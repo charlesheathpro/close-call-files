@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261218-34",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "dvids-video-994248",
   "lane": "aviation_naval",
   "story_type": "carrier Phalanx CIWS live fire, close firing views and rounds splashing downrange",
@@ -9,7 +9,7 @@
   "hook": "The last gun between an aircraft carrier and an incoming missile.",
   "narration": [
     "This is the last gun between an aircraft carrier and an incoming missile.",
-    "Sailors on the USS George H.W. Bush test fired it in the Atlantic in November 2025.",
+    "Sailors on the USS George H.W. Bush test fired it in the Atlantic.",
     "It aims itself by radar and fires a twenty millimeter Gatling gun, thousands of rounds a minute."
   ],
   "outcome": "Its bursts tore into the Atlantic far off the carrier's side.",
@@ -51,7 +51,7 @@
         "crop_x": 0.55
       },
       {
-        "start": 11.2,
+        "start": 11.3,
         "end": 13.6,
         "layout": "crop",
         "crop_x": 0.65
@@ -59,40 +59,34 @@
     ],
     [
       {
-        "start": 5.2,
+        "start": 17.0,
+        "end": 19.4,
+        "layout": "crop",
+        "crop_x": 0.5
+      },
+      {
+        "start": 5.4,
         "end": 7.6,
-        "layout": "crop",
-        "crop_x": 0.3
-      },
-      {
-        "start": 32.2,
-        "end": 34.6,
-        "layout": "crop",
-        "crop_x": 0.3
-      },
-      {
-        "start": 8.0,
-        "end": 10.4,
         "layout": "crop",
         "crop_x": 0.3
       }
     ],
     [
       {
-        "start": 29.4,
-        "end": 32.0,
+        "start": 29.6,
+        "end": 31.8,
         "layout": "crop",
         "crop_x": 0.3
       },
       {
-        "start": 16.6,
-        "end": 19.3,
+        "start": 8.0,
+        "end": 10.2,
         "layout": "crop",
-        "crop_x": 0.5
+        "crop_x": 0.3
       },
       {
         "start": 19.4,
-        "end": 22.0,
+        "end": 21.9,
         "layout": "crop",
         "crop_x": 0.5
       }
@@ -100,9 +94,9 @@
     [
       {
         "start": 14.0,
-        "end": 16.4,
+        "end": 16.3,
         "layout": "crop",
-        "crop_x": 0.4
+        "crop_x": 0.45
       },
       {
         "start": 22.6,
