@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-19T02:19:14Z from 452 Shorts older than 48 hours)
+# Playbook (computed 2026-12-19T02:34:11Z from 453 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -23,10 +23,10 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: astronauts behind the moon watch a total solar eclipse for 54 minutes, corona streamers and earthshine, crew photos (-0.42, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 174687 views, 102% watched
+- Raft in heavy seas, 40 miles out: 174685 views, 102% watched
 - A-10 lands on a Michigan highway: 38868 views, 109% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117182 views, 85% watched
-- Jumping off a C-130 ramp over Poland: 37327 views, 99% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117174 views, 85% watched
+- Jumping off a C-130 ramp over Poland: 37362 views, 99% watched
 - Parachuting to a sick sailor at sea: 48934 views, 78% watched
 
 ## Weakest Shorts
@@ -52,6 +52,3 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261218-22: Source aircraft video is heavily compressed and smeared; the boat and men are unreadable in most frames. Dropped.
 - ccf-20261218-26: 30 s source of distant bomb splashes; Short already uses nearly all of it, with a letterboxed tiny-ship shot and the same far-off splash repeated for 8 s. No recut can fix it.
 - ccf-20261218-27: Only one 4 s takeoff run exists in the 73 s source and the jet is never seen airborne; the rest is a parked F-35 and helicopters, so the payoff line plays over a stationary jet. Routine flight ops below the viral bar.
-
-## Changed tonight
-- query weights for 160 searches
