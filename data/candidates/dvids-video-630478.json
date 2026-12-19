@@ -1,0 +1,57 @@
+{
+ "asset_id": "video:630478",
+ "source": "dvids",
+ "lane": "rescue",
+ "matched_query": "web-search",
+ "title": "Coast Guard Cutter Stratton interdiction B-roll",
+ "description": "Coast Guard Cutter Stratton boarding teams conduct at-sea interdictions in the Eastern Pacific Ocean in summer of 2018. (U.S. Coast Guard video/released)",
+ "credit": "U.S. Coast Guard video/released",
+ "page_url": "https://www.dvidshub.net/video/630478/coast-guard-cutter-stratton-interdiction-b-roll",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "info": "VIDEO INFO Date Taken: 09.30.2018 Date Posted: 10.02.2018 17:39 Category: B-Roll ",
+ "time_start": 0.0,
+ "id": "dvids-video-630478",
+ "status": "passed_over",
+ "harvested_at": "2026-12-19T21:34:49Z",
+ "duration": 66.39,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/1810/DOD_106088905/DOD_106088905-1024x576-1769k.mp4",
+  "width": 1024,
+  "height": 576
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  23.59
+ ],
+ "drama_score": 81,
+ "audio": {
+  "silence_starts": [
+   0.0
+  ],
+  "silence_ends": [
+   66.4
+  ]
+ },
+ "sheet": "data/candidates/dvids-video-630478.jpg",
+ "sheet_times": [
+  2.06,
+  6.18,
+  10.3,
+  14.41,
+  18.53,
+  22.65,
+  26.77,
+  30.89,
+  35.0,
+  39.12,
+  43.24,
+  47.36,
+  51.48,
+  55.59,
+  59.71,
+  63.83
+ ],
+ "pass_reason": "66 s generic Stratton boarding b-roll, no event or outcome in release"
+}
