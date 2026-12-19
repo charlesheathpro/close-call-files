@@ -1,16 +1,16 @@
 {
- "at": "2026-12-19T14:20:00Z",
+ "at": "2026-12-19T18:19:34Z",
  "healthy": true,
  "numbers": {
   "dropped": 345,
   "uploaded": 486,
-  "passed": 201,
-  "needs_qa": 0,
-  "scheduled_next_48h": 9,
+  "passed": 204,
+  "needs_qa": 3,
+  "scheduled_next_48h": 11,
   "scheduled_by_day_mt": {
    "2026-12-19": 10,
    "2026-12-20": 1
   }
  },
- "notes": "Dec 19 (MT) has its 10. Dec 20 shortfall is only YouTube's uploadLimitExceeded cap until 2026-12-20T04:58Z, with 201 passed Shorts waiting, so no editor pass. Harvest 22 h ago (DVIDS blocked), stats and builds landing, upload run in progress, no build errors, no auth alerts."
+ "notes": "Dec 19 (MT) has its 10. Dec 20 shortfall is YouTube's uploadLimitExceeded cap until 2026-12-20T04:58Z with 204 passed waiting, so no editor pass. Upload run 17:31Z, harvest 15:32Z (DVIDS blocked, 3 new), stats landing, no build errors, no auth alerts. QA fixed wording on -12/-13/-14, rebuilding."
 }
