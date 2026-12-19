@@ -1,66 +1,67 @@
 {
-  "asset_id": "video:970619",
-  "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": "web-search",
-  "title": "2d Reconnaissance Battalion, 2d Marine Division Free-Fall",
-  "description": "U.S. Marines with 2d Reconnaissance Battalion, 2d Marine Division, conduct a day free-fall during Service Level Trailing Exercise 4-25, at the Marine Corps Air-Ground Combat Center, Twentynine Palms, California, July 17, 2025. SLTE 4-25 is designed to be a challenging, realistic training environment that produces combat-ready forces capable of operating as an integrated Marine Air Ground Task Force across all domains of military operations. (U.S. Marine Corps video by Cpl. Noelia Vazquez)",
-  "credit": "U.S. Marine Corps video by Cpl. Noelia Vazquez",
-  "page_url": "https://www.dvidshub.net/video/970619/2d-reconnaissance-battalion-2d-marine-division-free-fall",
-  "via": "DVIDS",
-  "license": "Public domain (U.S. government work)",
-  "info": "VIDEO INFO Date Taken: 07.17.2025 Date Posted: 07.19.2025 21:57 Category: B-Roll ",
-  "time_start": 0.0,
-  "id": "dvids-video-970619",
-  "status": "new",
-  "harvested_at": "2026-12-19T20:41:13Z",
-  "duration": 54.95,
-  "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2507/DOD_111156184/DOD_111156184.mp4",
-    "width": 1920,
-    "height": 1080
-  },
-  "transcript_source": "whisper",
-  "transcript": [],
-  "scene_cuts": [
-    9.51,
-    18.15,
-    43.24
+ "asset_id": "video:970619",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "web-search",
+ "title": "2d Reconnaissance Battalion, 2d Marine Division Free-Fall",
+ "description": "U.S. Marines with 2d Reconnaissance Battalion, 2d Marine Division, conduct a day free-fall during Service Level Trailing Exercise 4-25, at the Marine Corps Air-Ground Combat Center, Twentynine Palms, California, July 17, 2025. SLTE 4-25 is designed to be a challenging, realistic training environment that produces combat-ready forces capable of operating as an integrated Marine Air Ground Task Force across all domains of military operations. (U.S. Marine Corps video by Cpl. Noelia Vazquez)",
+ "credit": "U.S. Marine Corps video by Cpl. Noelia Vazquez",
+ "page_url": "https://www.dvidshub.net/video/970619/2d-reconnaissance-battalion-2d-marine-division-free-fall",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "info": "VIDEO INFO Date Taken: 07.17.2025 Date Posted: 07.19.2025 21:57 Category: B-Roll ",
+ "time_start": 0.0,
+ "id": "dvids-video-970619",
+ "status": "passed_over",
+ "harvested_at": "2026-12-19T20:41:13Z",
+ "duration": 54.95,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2507/DOD_111156184/DOD_111156184.mp4",
+  "width": 1920,
+  "height": 1080
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  9.51,
+  18.15,
+  43.24
+ ],
+ "drama_score": 74,
+ "audio": {
+  "silence_starts": [
+   6.4,
+   40.2,
+   41.7,
+   47.7,
+   54.3
   ],
-  "drama_score": 74,
-  "audio": {
-    "silence_starts": [
-      6.4,
-      40.2,
-      41.7,
-      47.7,
-      54.3
-    ],
-    "silence_ends": [
-      8.9,
-      41.0,
-      42.4,
-      50.0,
-      54.9
-    ]
-  },
-  "sheet": "data/candidates/dvids-video-970619.jpg",
-  "sheet_times": [
-    1.7,
-    5.11,
-    8.51,
-    11.91,
-    15.32,
-    18.72,
-    22.12,
-    25.53,
-    28.93,
-    32.33,
-    35.74,
-    39.14,
-    42.54,
-    45.95,
-    49.35,
-    52.75
+  "silence_ends": [
+   8.9,
+   41.0,
+   42.4,
+   50.0,
+   54.9
   ]
+ },
+ "sheet": "data/candidates/dvids-video-970619.jpg",
+ "sheet_times": [
+  1.7,
+  5.11,
+  8.51,
+  11.91,
+  15.32,
+  18.72,
+  22.12,
+  25.53,
+  28.93,
+  32.33,
+  35.74,
+  39.14,
+  42.54,
+  45.95,
+  49.35,
+  52.75
+ ],
+ "pass_reason": "canopy descents mostly distant specks; three jump Shorts already today (-13, -16, -17)"
 }

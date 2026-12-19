@@ -1,0 +1,63 @@
+{
+ "asset_id": "video:453205",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "web-search",
+ "title": "Bomb Drop Melrose Range",
+ "description": "B-roll of bomb Drop at Melrose Range near Cannon Air Force Base New Mexico.",
+ "credit": "",
+ "page_url": "https://www.dvidshub.net/video/453205/bomb-drop-melrose-range",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "info": "VIDEO INFO Date Taken: 03.07.2016 Date Posted: 03.07.2016 17:02 Category: B-Roll ",
+ "time_start": 0.0,
+ "id": "dvids-video-453205",
+ "status": "passed_over",
+ "harvested_at": "2026-12-19T21:05:03Z",
+ "duration": 25.81,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/1603/DOD_103103707/DOD_103103707-1024x576-1769k.mp4",
+  "width": 1024,
+  "height": 576
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [],
+ "drama_score": 35,
+ "audio": {
+  "silence_starts": [
+   0.0,
+   15.6,
+   18.0,
+   21.6,
+   23.5
+  ],
+  "silence_ends": [
+   14.4,
+   18.0,
+   21.6,
+   23.2,
+   25.8
+  ]
+ },
+ "sheet": "data/candidates/dvids-video-453205.jpg",
+ "sheet_times": [
+  0.79,
+  2.37,
+  3.96,
+  5.54,
+  7.12,
+  8.7,
+  10.28,
+  11.87,
+  13.45,
+  15.03,
+  16.61,
+  18.19,
+  19.78,
+  21.36,
+  22.94,
+  24.52
+ ],
+ "pass_reason": "25 s locked-off distant bomb puffs"
+}
