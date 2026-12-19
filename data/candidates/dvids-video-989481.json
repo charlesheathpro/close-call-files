@@ -1,0 +1,60 @@
+{
+  "asset_id": "video:989481",
+  "source": "dvids",
+  "lane": "aviation_naval",
+  "matched_query": "id-scan",
+  "title": "Coast Guard Cutter James conducts counter-drug patrol in Eastern Pacific Ocean",
+  "description": "Coast Guard Cutter James' (WMSL 754) crew interdicts a suspected drug smuggling vessel approximately 286 miles west of Manta, Ecuador, Nov. 23, 2025. The interdiction was one of nine conducted by James’ crew in international waters of the Eastern Pacific Ocean. (U.S. Coast Guard video by cutter James' crew)",
+  "date": "11.23.2025",
+  "date_published": "12.09.2025 14:34",
+  "credit": "",
+  "location": {
+    "text": "MANTA, EC"
+  },
+  "virin": "251123-G-G0107-1003",
+  "page_url": "https://www.dvidshub.net/video/989481",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "id": "dvids-video-989481",
+  "status": "passed_over",
+  "harvested_at": "2026-12-19T04:58:27Z",
+  "duration": 28.83,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2512/DOD_111426935/DOD_111426935.mp4",
+    "width": 1280,
+    "height": 720
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [],
+  "drama_score": 60,
+  "audio": {
+    "silence_starts": [
+      0.0
+    ],
+    "silence_ends": [
+      28.8
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-989481.jpg",
+  "sheet_times": [
+    0.89,
+    2.66,
+    4.43,
+    6.2,
+    7.97,
+    9.74,
+    11.51,
+    13.28,
+    15.05,
+    16.82,
+    18.59,
+    20.36,
+    22.13,
+    23.9,
+    25.67,
+    27.44
+  ],
+  "pass_reason": "two continuous distant shots in 29 s, 720p; QA rejects single-shot sources"
+}

@@ -1,0 +1,62 @@
+{
+  "asset_id": "video:1007900",
+  "source": "dvids",
+  "lane": "aviation_naval",
+  "matched_query": "id-scan",
+  "title": "CRS-34 Launches from Cape Canaveral Space Force Station",
+  "description": "A Falcon 9 rocket carrying the CRS-34 mission successfully launches from Space Launch Complex 40 at Cape Canaveral Space Force Station, Florida, on May 15, 2026. Following liftoff, the mission delivered nearly 6,500 pounds of science, supplies and equipment to the International Space Station in support of NASA’s 34th commercial resupply services mission. (U.S. Space Force video by Gwendolyn Kurzen)",
+  "date": "05.15.2026",
+  "date_published": "06.12.2026 10:02",
+  "credit": "Gwendolyn Kurzen, Space Launch Delta 45",
+  "location": {
+    "text": "FLORIDA, US"
+  },
+  "virin": "260515-X-KX339-3020",
+  "page_url": "https://www.dvidshub.net/video/1007900",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "id": "dvids-video-1007900",
+  "status": "passed_over",
+  "harvested_at": "2026-12-19T04:50:46Z",
+  "duration": 50.88,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2605/DOD_111722087/DOD_111722087.mp4",
+    "width": 1920,
+    "height": 1080
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [],
+  "drama_score": 24,
+  "audio": {
+    "silence_starts": [
+      0.0,
+      47.0
+    ],
+    "silence_ends": [
+      5.0,
+      50.9
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-1007900.jpg",
+  "sheet_times": [
+    1.57,
+    4.72,
+    7.87,
+    11.02,
+    14.17,
+    17.32,
+    20.47,
+    23.62,
+    26.77,
+    29.92,
+    33.06,
+    36.21,
+    39.36,
+    42.51,
+    45.66,
+    48.81
+  ],
+  "pass_reason": "same CRS-34 launch and landing as ccf-20261117-06"
+}
