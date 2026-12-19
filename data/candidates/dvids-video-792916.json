@@ -1,0 +1,51 @@
+{
+ "asset_id": "video:792916",
+ "source": "dvids",
+ "lane": "rescue",
+ "matched_query": "web-search",
+ "title": "P-3 crew observes go-fast vessel crew dump contraband in the ocean",
+ "description": "An AMO P-3 crew tracks a “go-fast” smuggling vessel. The video shows the vessel crew dumping contraband overboard.",
+ "credit": "",
+ "page_url": "https://www.dvidshub.net/video/792916/p-3-crew-observes-go-fast-vessel-crew-dump-contraband-ocean",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "info": "VIDEO INFO Date Taken: 04.29.2021 Date Posted: 04.30.2021 10:41 Category: B-Roll ",
+ "time_start": 0.0,
+ "id": "dvids-video-792916",
+ "status": "passed_over",
+ "harvested_at": "2026-12-19T21:40:02Z",
+ "duration": 74.64,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2104/DOD_108314057/DOD_108314057-640x480-922k.mp4",
+  "width": 640,
+  "height": 480
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [],
+ "drama_score": 100,
+ "audio": {
+  "silence_starts": [],
+  "silence_ends": []
+ },
+ "sheet": "data/candidates/dvids-video-792916.jpg",
+ "sheet_times": [
+  2.32,
+  6.95,
+  11.59,
+  16.22,
+  20.85,
+  25.49,
+  30.12,
+  34.76,
+  39.39,
+  44.02,
+  48.66,
+  53.29,
+  57.93,
+  62.56,
+  67.19,
+  71.83
+ ],
+ "pass_reason": "640x480 grayscale FLIR, boat small"
+}
