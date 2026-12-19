@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-19T09:01:13Z from 453 Shorts older than 48 hours)
+# Playbook (computed 2026-12-19T13:31:57Z from 454 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -13,20 +13,20 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: three men on a capsized hull in open water, life ring and line to a rescue boat (+0.42, 1 Shorts)
 
 ## Do less of
-- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.52, 1 Shorts)
 - story: dog hoist from sinking boat (-0.52, 1 Shorts)
+- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.51, 1 Shorts)
 - story: fighter intercept damages a drone, onboard camera (-0.49, 1 Shorts)
 - story: historic rocket test stand implosion (-0.46, 1 Shorts)
 - story: missing boaters clinging to a capsized hull (-0.45, 1 Shorts)
-- story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.44, 1 Shorts)
+- story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.43, 1 Shorts)
 - story: flood hoist camera: basket and rescue swimmer lift two survivors out of a flooded texas street after tropical depression imelda (-0.42, 1 Shorts)
 - story: astronauts behind the moon watch a total solar eclipse for 54 minutes, corona streamers and earthshine, crew photos (-0.42, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 174690 views, 102% watched
-- A-10 lands on a Michigan highway: 38976 views, 109% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117260 views, 85% watched
-- Jumping off a C-130 ramp over Poland: 39838 views, 99% watched
+- Raft in heavy seas, 40 miles out: 174696 views, 102% watched
+- A-10 lands on a Michigan highway: 39039 views, 109% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117274 views, 85% watched
+- Jumping off a C-130 ramp over Poland: 40430 views, 99% watched
 - Parachuting to a sick sailor at sea: 48934 views, 78% watched
 
 ## Weakest Shorts
