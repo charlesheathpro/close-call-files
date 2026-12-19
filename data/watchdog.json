@@ -1,16 +1,17 @@
 {
- "at": "2026-12-18T22:24:33Z",
+ "at": "2026-12-19T02:32:20Z",
  "healthy": true,
  "numbers": {
   "dropped": 340,
   "uploaded": 476,
-  "passed": 191,
-  "scheduled_next_48h": 4,
+  "passed": 195,
+  "needs_build": 2,
+  "scheduled_next_48h": 1,
   "scheduled_by_day_mt": {
-   "2026-12-17": 3,
+   "2026-12-17": 4,
    "2026-12-18": 10,
    "2026-12-19": 1
   }
  },
- "notes": "Dec 18 evening QA: Dec 18 full (10). Dec 19 shortfall is YouTube's uploadLimitExceeded cap until 2026-12-19T04:43Z with 191 passed Shorts waiting; the next upload run fills it, no editor pass needed. Harvest 16:14Z, builds, uploads and stats landing, no build errors."
+ "notes": "Dec 18 night QA: Dec 18 full. Dec 19 shortfall is YouTube's uploadLimitExceeded cap until 2026-12-19T04:43Z with passed Shorts waiting; the hourly upload watch fills it, so no editor pass. Stats run at 19:59Z failed on a transient git checkout error; restarted via triggers/stats and it landed (Stats and playbook 2026-12-19). Harvest 16:14Z (DVIDS blocked flag set), builds and uploads landing, no build errors."
 }
