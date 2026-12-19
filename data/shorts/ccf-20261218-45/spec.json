@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261218-45",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "dvids-video-965848",
   "lane": "aviation_naval",
   "story_type": "mass parachute drop of 500 paratroopers over normandy for the d-day anniversary, vintage transport planes",
@@ -61,14 +61,14 @@
     ],
     [
       {
-        "start": 128.6,
-        "end": 131.0,
+        "start": 122.0,
+        "end": 124.4,
         "layout": "crop",
-        "crop_x": 0.5
+        "crop_x": 0.4
       },
       {
-        "start": 132.0,
-        "end": 134.6,
+        "start": 199.0,
+        "end": 201.6,
         "layout": "crop",
         "crop_x": 0.5
       },
@@ -81,22 +81,22 @@
     ],
     [
       {
-        "start": 36.2,
-        "end": 38.8,
+        "start": 124.6,
+        "end": 127.2,
         "layout": "crop",
-        "crop_x": 0.78
+        "crop_x": 0.6
       },
       {
-        "start": 39.0,
-        "end": 41.5,
+        "start": 136.2,
+        "end": 138.8,
         "layout": "crop",
-        "crop_x": 0.75
+        "crop_x": 0.5
       },
       {
-        "start": 42.0,
-        "end": 44.5,
+        "start": 210.0,
+        "end": 212.6,
         "layout": "crop",
-        "crop_x": 0.88
+        "crop_x": 0.5
       }
     ],
     [
@@ -121,16 +121,22 @@
     ],
     [
       {
-        "start": 76.0,
-        "end": 78.6,
+        "start": 140.0,
+        "end": 142.6,
         "layout": "crop",
-        "crop_x": 0.4
+        "crop_x": 0.5
       },
       {
-        "start": 79.0,
-        "end": 81.6,
+        "start": 118.6,
+        "end": 121.2,
         "layout": "crop",
-        "crop_x": 0.45
+        "crop_x": 0.3
+      },
+      {
+        "start": 144.0,
+        "end": 146.6,
+        "layout": "crop",
+        "crop_x": 0.6
       }
     ],
     [
@@ -153,6 +159,5 @@
         "crop_x": 0.5
       }
     ]
-  ],
-  "preview_ok": "EMPTY flags are canopies and C-47s against plain sky; each frame was checked and the aircraft or parachutes are in frame."
+  ]
 }
