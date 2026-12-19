@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-19T02:34:11Z from 453 Shorts older than 48 hours)
+# Playbook (computed 2026-12-19T09:01:13Z from 453 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -6,7 +6,7 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.65, 1 Shorts)
 - story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.54, 1 Shorts)
 - story: first ever military jet landing on a u.s. public highway, cockpit camera (+0.54, 1 Shorts)
-- story: green berets and polish paratroopers jump from a c-130, side door static line and ramp free fall, helmet cameras (+0.47, 1 Shorts)
+- story: green berets and polish paratroopers jump from a c-130, side door static line and ramp free fall, helmet cameras (+0.48, 1 Shorts)
 - story: army engineers' demolition training ends in a record blast (+0.43, 1 Shorts)
 - story: pararescue team parachutes from an hc-130j into the open north pacific to reach a sick sailor (+0.43, 1 Shorts)
 - story: nasa engineer rides the back seat of an f/a-18: afterburner takeoff, roll and loop, cockpit camera (+0.42, 1 Shorts)
@@ -19,14 +19,14 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: historic rocket test stand implosion (-0.46, 1 Shorts)
 - story: missing boaters clinging to a capsized hull (-0.45, 1 Shorts)
 - story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.44, 1 Shorts)
-- story: flood hoist camera: basket and rescue swimmer lift two survivors out of a flooded texas street after tropical depression imelda (-0.43, 1 Shorts)
+- story: flood hoist camera: basket and rescue swimmer lift two survivors out of a flooded texas street after tropical depression imelda (-0.42, 1 Shorts)
 - story: astronauts behind the moon watch a total solar eclipse for 54 minutes, corona streamers and earthshine, crew photos (-0.42, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 174685 views, 102% watched
-- A-10 lands on a Michigan highway: 38868 views, 109% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117174 views, 85% watched
-- Jumping off a C-130 ramp over Poland: 37362 views, 99% watched
+- Raft in heavy seas, 40 miles out: 174690 views, 102% watched
+- A-10 lands on a Michigan highway: 38976 views, 109% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117260 views, 85% watched
+- Jumping off a C-130 ramp over Poland: 39838 views, 99% watched
 - Parachuting to a sick sailor at sea: 48934 views, 78% watched
 
 ## Weakest Shorts
@@ -37,10 +37,6 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
 
 ## QA rejections this week (do not repeat these)
-- ccf-20261212-25: Clean aerial icebreaking but no danger, close call or human hook on screen, and several motion-blurred passes (about 10 to 12 s and 24 to 28 s). Below the viral bar; better shots would not add a turn.
-- ccf-20261212-28: Heavy-weather towing drill: the opening pitch is good but the rest is crews handling lines and a long through-the-window stretch, with no turn and a drill-after-drill ending. Interchangeable with the many Coast Guard boat Shorts already queued.
-- ccf-20261213-03: Calm wildlife release with no danger on screen: crews lowering turtles over the side in repeated near-identical 720p phone shots; cold-stun never shown. Fails the viral bar (qa.md 12) and the review rule of no new rescue without danger in frame one.
-- ccf-20261214-01: Clean, well lit B-2 footage, but the whole Short is the same slow head-on taxi from one camera position, with no landing, danger or turn, and the line 4 fit shot shows a small distant aircraft between blurred bands. The source has nothing else usable (landings are tiny specks in a 9:16 crop), so it 
 - ccf-20261216-08: Thirty seconds of interchangeable smoke columns with no people, no setup and no turn; the clip has nothing else to cut to, so no recut can add a story. Dropped.
 - ccf-20261217-02: Strong first 3 s, then about 8 s of empty mountain and water scenery. The 80 s source has only three launches (about 9 s of bright footage); the rest is distant scenery or a dim smoke trail, so a recut either pads or falls under 20 s. Also the third artillery or HIMARS Short in a row.
 - ccf-20261217-09: Opens on blue sky, and the whole 2-minute source is one fixed window view of a propeller and clouds, so 37 s repeats the same angle with no visible danger or human on screen. A recut cannot change the footage.
@@ -52,3 +48,7 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261218-22: Source aircraft video is heavily compressed and smeared; the boat and men are unreadable in most frames. Dropped.
 - ccf-20261218-26: 30 s source of distant bomb splashes; Short already uses nearly all of it, with a letterboxed tiny-ship shot and the same far-off splash repeated for 8 s. No recut can fix it.
 - ccf-20261218-27: Only one 4 s takeoff run exists in the 73 s source and the jet is never seen airborne; the rest is a parked F-35 and helicopters, so the payoff line plays over a stationary jet. Routine flight ops below the viral bar.
+- ccf-20261218-37: Calm Arctic hoist and rappel training: clean footage, but no visible danger and the outcome is just 'they ran their drills'. Fails the viral bar for a routine hoist.
+- ccf-20261218-39: 17 s, under the 20 s minimum, and the fire is mostly smoke with flames barely visible; routine bucket drops with no turn in the story.
+- ccf-20261218-40: The missile is never visible in flight: every launch is a puff of dust around two Marines standing still, so 'streaking out over the water' is not shown. Nothing in the source fixes that.
+- ccf-20261218-47: Routine ice rescue drill that ends with the basket set back down and a fist bump; no danger on screen and the same hoist pattern as -46 in this batch. Fails the viral bar for a calm training hoist.
