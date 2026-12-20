@@ -1,76 +1,77 @@
 {
-  "asset_id": "video:300482",
-  "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": "editor direct pick",
-  "title": "USS Nimitz Launches Aircraft",
-  "description": "Sailors launch aircraft from the flight deck of the aircraft carrier USS Nimitz (CVN 68). Also available in high definition.",
-  "keywords": "",
-  "date": "2013-08-30T00:00:00",
-  "branch": "",
-  "unit_name": "Defense Imagery Management Operations Center",
-  "credit": "Petty Officer 3rd Class Samuel Souvannason",
-  "attribution": "Video by Petty Officer 3rd Class Samuel Souvannason, Defense Imagery Management Operations Center, via DVIDS",
-  "category": "B-Roll",
-  "virin": "130830-N-JS205-001",
-  "location": {
-    "city": "AT SEA"
-  },
-  "page_url": "https://www.dvidshub.net/video/300482/uss-nimitz-launches-aircraft",
-  "via": "DVIDS",
-  "license": "Public domain (U.S. government work)",
-  "time_start": 0.0,
-  "public_domain_on_page": true,
-  "id": "dvids-video-300482",
-  "status": "new",
-  "harvested_at": "2026-12-20T00:45:17Z",
-  "duration": 185.96,
-  "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1309/DOD_100903590/DOD_100903590.mp4",
-    "width": 1920,
-    "height": 1080
-  },
-  "transcript_source": "whisper",
-  "transcript": [],
-  "scene_cuts": [
-    4.0,
-    18.52,
-    55.56,
-    71.57,
-    90.59,
-    109.74,
-    122.82,
-    142.64,
-    150.65,
-    163.56,
-    181.28
+ "asset_id": "video:300482",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor direct pick",
+ "title": "USS Nimitz Launches Aircraft",
+ "description": "Sailors launch aircraft from the flight deck of the aircraft carrier USS Nimitz (CVN 68). Also available in high definition.",
+ "keywords": "",
+ "date": "2013-08-30T00:00:00",
+ "branch": "",
+ "unit_name": "Defense Imagery Management Operations Center",
+ "credit": "Petty Officer 3rd Class Samuel Souvannason",
+ "attribution": "Video by Petty Officer 3rd Class Samuel Souvannason, Defense Imagery Management Operations Center, via DVIDS",
+ "category": "B-Roll",
+ "virin": "130830-N-JS205-001",
+ "location": {
+  "city": "AT SEA"
+ },
+ "page_url": "https://www.dvidshub.net/video/300482/uss-nimitz-launches-aircraft",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "time_start": 0.0,
+ "public_domain_on_page": true,
+ "id": "dvids-video-300482",
+ "status": "passed_over",
+ "harvested_at": "2026-12-20T00:45:17Z",
+ "duration": 185.96,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/1309/DOD_100903590/DOD_100903590.mp4",
+  "width": 1920,
+  "height": 1080
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  4.0,
+  18.52,
+  55.56,
+  71.57,
+  90.59,
+  109.74,
+  122.82,
+  142.64,
+  150.65,
+  163.56,
+  181.28
+ ],
+ "drama_score": 80,
+ "audio": {
+  "silence_starts": [
+   0.0
   ],
-  "drama_score": 80,
-  "audio": {
-    "silence_starts": [
-      0.0
-    ],
-    "silence_ends": [
-      4.1
-    ]
-  },
-  "sheet": "data/candidates/dvids-video-300482.jpg",
-  "sheet_times": [
-    5.8,
-    17.39,
-    28.98,
-    40.57,
-    52.16,
-    63.75,
-    75.34,
-    86.94,
-    98.53,
-    110.12,
-    121.71,
-    133.3,
-    144.89,
-    156.48,
-    168.08,
-    179.67
+  "silence_ends": [
+   4.1
   ]
+ },
+ "sheet": "data/candidates/dvids-video-300482.jpg",
+ "sheet_times": [
+  5.8,
+  17.39,
+  28.98,
+  40.57,
+  52.16,
+  63.75,
+  75.34,
+  86.94,
+  98.53,
+  110.12,
+  121.71,
+  133.3,
+  144.89,
+  156.48,
+  168.08,
+  179.67
+ ],
+ "pass_reason": "routine carrier launches, no danger"
 }

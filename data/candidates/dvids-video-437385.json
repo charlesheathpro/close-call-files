@@ -1,82 +1,83 @@
 {
-  "asset_id": "video:437385",
-  "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": "editor direct pick",
-  "title": "Coast Guardsmen Board a Self-Propelled Semisubmersible",
-  "description": "Coast Guardsmen board a self-propelled semi-submersible in international waters off the coast of Central America Aug. 31, 2015. The Coast Guardsmen had limited time in the submersible because of the danger of it sinking with the servicemembers inside. Boarding team members retrieved over seven tons of contraband from the semi-submersible that tested positive for cocaine worth an estimated $227 million. After the suspected smugglers and contraband were removed from the semi-submersible, the craft was sunk as a hazard to navigation. Coast Guard video courtesy of Cutter Bertholf.",
-  "keywords": "",
-  "date": "2015-08-31T00:00:00",
-  "branch": "",
-  "unit_name": "U.S. Coast Guard Pacific Area",
-  "credit": "Cpl. Danielle Rodrigues",
-  "attribution": "Video by Cpl. Danielle Rodrigues, U.S. Coast Guard Pacific Area, via DVIDS",
-  "category": "B-Roll",
-  "virin": "150831-G-XX123-001",
-  "location": {
-    "city": "USSOUTHCOM, AT SEA"
-  },
-  "page_url": "https://www.dvidshub.net/video/437385/coast-guardsmen-board-self-propelled-semisubmersible",
-  "via": "DVIDS",
-  "license": "Public domain (U.S. government work)",
-  "time_start": 0.0,
-  "public_domain_on_page": true,
-  "id": "dvids-video-437385",
-  "status": "new",
-  "harvested_at": "2026-12-20T00:40:52Z",
-  "duration": 170.05,
-  "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1511/DOD_102899292/DOD_102899292.mp4",
-    "width": 720,
-    "height": 480
-  },
-  "transcript_source": "whisper",
-  "transcript": [],
-  "scene_cuts": [
-    2.3,
-    4.3,
-    20.75,
-    92.99,
-    117.58,
-    122.69,
-    165.0
+ "asset_id": "video:437385",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor direct pick",
+ "title": "Coast Guardsmen Board a Self-Propelled Semisubmersible",
+ "description": "Coast Guardsmen board a self-propelled semi-submersible in international waters off the coast of Central America Aug. 31, 2015. The Coast Guardsmen had limited time in the submersible because of the danger of it sinking with the servicemembers inside. Boarding team members retrieved over seven tons of contraband from the semi-submersible that tested positive for cocaine worth an estimated $227 million. After the suspected smugglers and contraband were removed from the semi-submersible, the craft was sunk as a hazard to navigation. Coast Guard video courtesy of Cutter Bertholf.",
+ "keywords": "",
+ "date": "2015-08-31T00:00:00",
+ "branch": "",
+ "unit_name": "U.S. Coast Guard Pacific Area",
+ "credit": "Cpl. Danielle Rodrigues",
+ "attribution": "Video by Cpl. Danielle Rodrigues, U.S. Coast Guard Pacific Area, via DVIDS",
+ "category": "B-Roll",
+ "virin": "150831-G-XX123-001",
+ "location": {
+  "city": "USSOUTHCOM, AT SEA"
+ },
+ "page_url": "https://www.dvidshub.net/video/437385/coast-guardsmen-board-self-propelled-semisubmersible",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "time_start": 0.0,
+ "public_domain_on_page": true,
+ "id": "dvids-video-437385",
+ "status": "used",
+ "harvested_at": "2026-12-20T00:40:52Z",
+ "duration": 170.05,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/1511/DOD_102899292/DOD_102899292.mp4",
+  "width": 720,
+  "height": 480
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  2.3,
+  4.3,
+  20.75,
+  92.99,
+  117.58,
+  122.69,
+  165.0
+ ],
+ "drama_score": 100,
+ "audio": {
+  "silence_starts": [
+   0.0,
+   4.9,
+   7.0,
+   8.5,
+   65.9,
+   117.6
   ],
-  "drama_score": 100,
-  "audio": {
-    "silence_starts": [
-      0.0,
-      4.9,
-      7.0,
-      8.5,
-      65.9,
-      117.6
-    ],
-    "silence_ends": [
-      4.4,
-      5.6,
-      7.7,
-      9.3,
-      93.1,
-      170.0
-    ]
-  },
-  "sheet": "data/candidates/dvids-video-437385.jpg",
-  "sheet_times": [
-    5.3,
-    15.9,
-    26.49,
-    37.09,
-    47.69,
-    58.28,
-    68.88,
-    79.48,
-    90.07,
-    100.67,
-    111.27,
-    121.86,
-    132.46,
-    143.06,
-    153.65,
-    164.25
+  "silence_ends": [
+   4.4,
+   5.6,
+   7.7,
+   9.3,
+   93.1,
+   170.0
   ]
+ },
+ "sheet": "data/candidates/dvids-video-437385.jpg",
+ "sheet_times": [
+  5.3,
+  15.9,
+  26.49,
+  37.09,
+  47.69,
+  58.28,
+  68.88,
+  79.48,
+  90.07,
+  100.67,
+  111.27,
+  121.86,
+  132.46,
+  143.06,
+  153.65,
+  164.25
+ ],
+ "used_by": "ccf-20261219-23"
 }

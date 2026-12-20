@@ -1,71 +1,72 @@
 {
-  "asset_id": "video:454465",
-  "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": "editor direct pick",
-  "title": "Coast Guard Cutter Polar Star supports Operation Deep Freeze 2016",
-  "description": "This time-lapse video shows the Coast Guard Cutter Polar star transiting through sea ice shortly after crossing the Antarctic Circle, and then breaking ice in Antarctica in support of Operation Deep Freeze 2016, the U.S. military’s logistical support of the National Science Foundation-managed U.S. Antarctic Program. Video by Petty Officer 2nd Class Grant DeVust.",
-  "keywords": "",
-  "date": "2016-02-01T00:00:00",
-  "branch": "",
-  "unit_name": "U.S. Coast Guard Pacific Area",
-  "credit": "Petty Officer 2nd Class Grant DeVuyst",
-  "attribution": "Video by Petty Officer 2nd Class Grant DeVuyst, U.S. Coast Guard Pacific Area, via DVIDS",
-  "category": "B-Roll",
-  "virin": "160315-G-YE680-001",
-  "location": {
-    "city": "AQ"
-  },
-  "page_url": "https://www.dvidshub.net/video/454465/coast-guard-cutter-polar-star-supports-operation-deep-freeze-2016",
-  "via": "DVIDS",
-  "license": "Public domain (U.S. government work)",
-  "time_start": 0.0,
-  "public_domain_on_page": true,
-  "id": "dvids-video-454465",
-  "status": "new",
-  "harvested_at": "2026-12-20T00:50:42Z",
-  "duration": 56.94,
-  "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1603/DOD_103129702/DOD_103129702.mp4",
-    "width": 1920,
-    "height": 1080
-  },
-  "transcript_source": "whisper",
-  "transcript": [],
-  "scene_cuts": [
-    0.03,
-    6.61,
-    17.22,
-    17.35,
-    28.36,
-    37.94
+ "asset_id": "video:454465",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor direct pick",
+ "title": "Coast Guard Cutter Polar Star supports Operation Deep Freeze 2016",
+ "description": "This time-lapse video shows the Coast Guard Cutter Polar star transiting through sea ice shortly after crossing the Antarctic Circle, and then breaking ice in Antarctica in support of Operation Deep Freeze 2016, the U.S. military’s logistical support of the National Science Foundation-managed U.S. Antarctic Program. Video by Petty Officer 2nd Class Grant DeVust.",
+ "keywords": "",
+ "date": "2016-02-01T00:00:00",
+ "branch": "",
+ "unit_name": "U.S. Coast Guard Pacific Area",
+ "credit": "Petty Officer 2nd Class Grant DeVuyst",
+ "attribution": "Video by Petty Officer 2nd Class Grant DeVuyst, U.S. Coast Guard Pacific Area, via DVIDS",
+ "category": "B-Roll",
+ "virin": "160315-G-YE680-001",
+ "location": {
+  "city": "AQ"
+ },
+ "page_url": "https://www.dvidshub.net/video/454465/coast-guard-cutter-polar-star-supports-operation-deep-freeze-2016",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "time_start": 0.0,
+ "public_domain_on_page": true,
+ "id": "dvids-video-454465",
+ "status": "passed_over",
+ "harvested_at": "2026-12-20T00:50:42Z",
+ "duration": 56.94,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/1603/DOD_103129702/DOD_103129702.mp4",
+  "width": 1920,
+  "height": 1080
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  0.03,
+  6.61,
+  17.22,
+  17.35,
+  28.36,
+  37.94
+ ],
+ "drama_score": 96,
+ "audio": {
+  "silence_starts": [
+   0.0
   ],
-  "drama_score": 96,
-  "audio": {
-    "silence_starts": [
-      0.0
-    ],
-    "silence_ends": [
-      56.9
-    ]
-  },
-  "sheet": "data/candidates/dvids-video-454465.jpg",
-  "sheet_times": [
-    1.76,
-    5.29,
-    8.82,
-    12.35,
-    15.87,
-    19.4,
-    22.93,
-    26.46,
-    29.98,
-    33.51,
-    37.04,
-    40.56,
-    44.09,
-    47.62,
-    51.15,
-    54.67
+  "silence_ends": [
+   56.9
   ]
+ },
+ "sheet": "data/candidates/dvids-video-454465.jpg",
+ "sheet_times": [
+  1.76,
+  5.29,
+  8.82,
+  12.35,
+  15.87,
+  19.4,
+  22.93,
+  26.46,
+  29.98,
+  33.51,
+  37.04,
+  40.56,
+  44.09,
+  47.62,
+  51.15,
+  54.67
+ ],
+ "pass_reason": "icebreaker b-roll, type saturated"
 }
