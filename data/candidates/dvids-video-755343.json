@@ -1,71 +1,72 @@
 {
-  "asset_id": "video:755343",
-  "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": "editor direct pick",
-  "title": "F-35 Demonstration Maneuvers Explained: High Speed Pass",
-  "description": "Captain Kristin \"BEO\" Wolfe, F-35 Demo Team pilot, explains the High Speed Pass maneuver.",
-  "keywords": "",
-  "date": "2020-06-08T00:00:00",
-  "branch": "",
-  "unit_name": "",
-  "credit": "",
-  "attribution": "Video by Staff Sgt. Anastasia Tompkins, F-35A Demo Team, via DVIDS",
-  "category": "Series",
-  "virin": "200608-F-XJ149-0001",
-  "location": {
-    "city": "US"
-  },
-  "page_url": "https://www.dvidshub.net/video/755343/f-35-demonstration-maneuvers-explained-high-speed-pass",
-  "via": "DVIDS",
-  "license": "Public domain (U.S. government work)",
-  "time_start": 0.0,
-  "public_domain_on_page": true,
-  "id": "dvids-video-755343",
-  "status": "new",
-  "harvested_at": "2026-12-20T01:11:35Z",
-  "duration": 31.74,
-  "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2006/DOD_107846409/DOD_107846409.mp4",
-    "width": 1440,
-    "height": 1080
-  },
-  "transcript_source": "whisper",
-  "transcript": [],
-  "scene_cuts": [
-    1.47,
-    8.07,
-    13.08,
-    26.13,
-    26.66,
-    26.73
+ "asset_id": "video:755343",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor direct pick",
+ "title": "F-35 Demonstration Maneuvers Explained: High Speed Pass",
+ "description": "Captain Kristin \"BEO\" Wolfe, F-35 Demo Team pilot, explains the High Speed Pass maneuver.",
+ "keywords": "",
+ "date": "2020-06-08T00:00:00",
+ "branch": "",
+ "unit_name": "",
+ "credit": "",
+ "attribution": "Video by Staff Sgt. Anastasia Tompkins, F-35A Demo Team, via DVIDS",
+ "category": "Series",
+ "virin": "200608-F-XJ149-0001",
+ "location": {
+  "city": "US"
+ },
+ "page_url": "https://www.dvidshub.net/video/755343/f-35-demonstration-maneuvers-explained-high-speed-pass",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "time_start": 0.0,
+ "public_domain_on_page": true,
+ "id": "dvids-video-755343",
+ "status": "passed_over",
+ "harvested_at": "2026-12-20T01:11:35Z",
+ "duration": 31.74,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2006/DOD_107846409/DOD_107846409.mp4",
+  "width": 1440,
+  "height": 1080
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  1.47,
+  8.07,
+  13.08,
+  26.13,
+  26.66,
+  26.73
+ ],
+ "drama_score": 100,
+ "audio": {
+  "silence_starts": [
+   31.1
   ],
-  "drama_score": 100,
-  "audio": {
-    "silence_starts": [
-      31.1
-    ],
-    "silence_ends": [
-      31.7
-    ]
-  },
-  "sheet": "data/candidates/dvids-video-755343.jpg",
-  "sheet_times": [
-    0.98,
-    2.93,
-    4.88,
-    6.83,
-    8.79,
-    10.74,
-    12.69,
-    14.65,
-    16.6,
-    18.55,
-    20.5,
-    22.46,
-    24.41,
-    26.36,
-    28.31,
-    30.27
+  "silence_ends": [
+   31.7
   ]
+ },
+ "sheet": "data/candidates/dvids-video-755343.jpg",
+ "sheet_times": [
+  0.98,
+  2.93,
+  4.88,
+  6.83,
+  8.79,
+  10.74,
+  12.69,
+  14.65,
+  16.6,
+  18.55,
+  20.5,
+  22.46,
+  24.41,
+  26.36,
+  28.31,
+  30.27
+ ],
+ "pass_reason": "pilot interview with burned-in captions, 31 s"
 }
