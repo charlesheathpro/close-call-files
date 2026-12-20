@@ -1,69 +1,70 @@
 {
-  "asset_id": "video:907712",
-  "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": "editor websearch",
-  "title": "F-22 Raptor Demo - Atlanta Air Show",
-  "description": "F-22 Raptor Aerial Demonstration Team performs during the Atlanta Air Show. The F-22 Raptor Demo Team mission is to recruit, retain, and inspire the future force by showcasing the unmatched air power of the modern United States Air Force.",
-  "keywords": "",
-  "date": "10.08.2023",
-  "branch": "",
-  "unit_name": "",
-  "credit": "Video by Staff Sgt. Michael Bowman, 1st Fighter Wing",
-  "page_url": "https://www.dvidshub.net/video/907712/f-22-raptor-demo-atlanta-air-show",
-  "via": "DVIDS",
-  "license": "Public domain (U.S. government work)",
-  "location": {
-    "text": "PEACH TREE CITY, GEORGIA, US"
-  },
-  "time_start": 0.0,
-  "id": "dvids-video-907712",
-  "status": "new",
-  "harvested_at": "2026-12-20T08:46:18Z",
-  "duration": 52.64,
-  "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2312/DOD_110046797/DOD_110046797.mp4",
-    "width": 2160,
-    "height": 3840
-  },
-  "transcript_source": "whisper",
-  "transcript": [],
-  "scene_cuts": [
-    5.42,
-    13.76,
-    13.93,
-    18.48,
-    25.69,
-    31.49,
-    39.79,
-    43.25
+ "asset_id": "video:907712",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor websearch",
+ "title": "F-22 Raptor Demo - Atlanta Air Show",
+ "description": "F-22 Raptor Aerial Demonstration Team performs during the Atlanta Air Show. The F-22 Raptor Demo Team mission is to recruit, retain, and inspire the future force by showcasing the unmatched air power of the modern United States Air Force.",
+ "keywords": "",
+ "date": "10.08.2023",
+ "branch": "",
+ "unit_name": "",
+ "credit": "Video by Staff Sgt. Michael Bowman, 1st Fighter Wing",
+ "page_url": "https://www.dvidshub.net/video/907712/f-22-raptor-demo-atlanta-air-show",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "location": {
+  "text": "PEACH TREE CITY, GEORGIA, US"
+ },
+ "time_start": 0.0,
+ "id": "dvids-video-907712",
+ "status": "used",
+ "harvested_at": "2026-12-20T08:46:18Z",
+ "duration": 52.64,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2312/DOD_110046797/DOD_110046797.mp4",
+  "width": 2160,
+  "height": 3840
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  5.42,
+  13.76,
+  13.93,
+  18.48,
+  25.69,
+  31.49,
+  39.79,
+  43.25
+ ],
+ "drama_score": 100,
+ "audio": {
+  "silence_starts": [
+   0.0
   ],
-  "drama_score": 100,
-  "audio": {
-    "silence_starts": [
-      0.0
-    ],
-    "silence_ends": [
-      52.6
-    ]
-  },
-  "sheet": "data/candidates/dvids-video-907712.jpg",
-  "sheet_times": [
-    1.63,
-    4.89,
-    8.15,
-    11.4,
-    14.66,
-    17.92,
-    21.18,
-    24.44,
-    27.7,
-    30.96,
-    34.21,
-    37.47,
-    40.73,
-    43.99,
-    47.25,
-    50.51
+  "silence_ends": [
+   52.6
   ]
+ },
+ "sheet": "data/candidates/dvids-video-907712.jpg",
+ "sheet_times": [
+  1.63,
+  4.89,
+  8.15,
+  11.4,
+  14.66,
+  17.92,
+  21.18,
+  24.44,
+  27.7,
+  30.96,
+  34.21,
+  37.47,
+  40.73,
+  43.99,
+  47.25,
+  50.51
+ ],
+ "used_by": "ccf-20261220-08"
 }
