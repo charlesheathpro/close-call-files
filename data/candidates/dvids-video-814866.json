@@ -1,58 +1,59 @@
 {
-  "asset_id": "video:814866",
-  "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": "editor websearch",
-  "title": "Thunderbirds Diamond Cockpit Footage",
-  "description": "Cockpit footage of the U.S. Air Force Thunderbirds in their signature diamond formation during a 2021 airshow.",
-  "keywords": "",
-  "date": "09.22.2021",
-  "branch": "",
-  "unit_name": "",
-  "credit": "Video by Tech. Sgt. Nicolas Myers, Air Force Thunderbirds",
-  "page_url": "https://www.dvidshub.net/video/814866/thunderbirds-diamond-cockpit-footage",
-  "via": "DVIDS",
-  "license": "Public domain (U.S. government work)",
-  "location": {
-    "text": "CLEVELAND, OHIO, US"
-  },
-  "time_start": 0.0,
-  "id": "dvids-video-814866",
-  "status": "new",
-  "harvested_at": "2026-12-20T08:43:09Z",
-  "duration": 37.1,
-  "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2109/DOD_108585252/DOD_108585252.mp4",
-    "width": 1920,
-    "height": 1080
-  },
-  "transcript_source": "whisper",
-  "transcript": [],
-  "scene_cuts": [
-    37.0
-  ],
-  "drama_score": 100,
-  "audio": {
-    "silence_starts": [],
-    "silence_ends": []
-  },
-  "sheet": "data/candidates/dvids-video-814866.jpg",
-  "sheet_times": [
-    1.14,
-    3.43,
-    5.72,
-    8.01,
-    10.29,
-    12.58,
-    14.87,
-    17.16,
-    19.45,
-    21.73,
-    24.02,
-    26.31,
-    28.6,
-    30.88,
-    33.17,
-    35.46
-  ]
+ "asset_id": "video:814866",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor websearch",
+ "title": "Thunderbirds Diamond Cockpit Footage",
+ "description": "Cockpit footage of the U.S. Air Force Thunderbirds in their signature diamond formation during a 2021 airshow.",
+ "keywords": "",
+ "date": "09.22.2021",
+ "branch": "",
+ "unit_name": "",
+ "credit": "Video by Tech. Sgt. Nicolas Myers, Air Force Thunderbirds",
+ "page_url": "https://www.dvidshub.net/video/814866/thunderbirds-diamond-cockpit-footage",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "location": {
+  "text": "CLEVELAND, OHIO, US"
+ },
+ "time_start": 0.0,
+ "id": "dvids-video-814866",
+ "status": "passed_over",
+ "harvested_at": "2026-12-20T08:43:09Z",
+ "duration": 37.1,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2109/DOD_108585252/DOD_108585252.mp4",
+  "width": 1920,
+  "height": 1080
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  37.0
+ ],
+ "drama_score": 100,
+ "audio": {
+  "silence_starts": [],
+  "silence_ends": []
+ },
+ "sheet": "data/candidates/dvids-video-814866.jpg",
+ "sheet_times": [
+  1.14,
+  3.43,
+  5.72,
+  8.01,
+  10.29,
+  12.58,
+  14.87,
+  17.16,
+  19.45,
+  21.73,
+  24.02,
+  26.31,
+  28.6,
+  30.88,
+  33.17,
+  35.46
+ ],
+ "pass_reason": "Thunderbirds cockpit cam interchangeable with ccf-20261220-01 (QA dropped -04 for that)"
 }
