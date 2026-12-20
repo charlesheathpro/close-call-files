@@ -1,0 +1,60 @@
+{
+ "asset_id": "video:770505",
+ "source": "dvids",
+ "lane": "rescue",
+ "matched_query": "editor websearch",
+ "title": "Coast Guard delivers dewatering pump to sinking fishing vessel",
+ "description": "A Coast Guard Air Station Sitka MH-60 Jayhawk helicopter aircrew delivers a dewatering pump to a vessel in distress six miles south of Icy Bay, Alaska, Oct. 22, 2020. The fishing vessel crew members reported taking on water and the Jayhawk aircrew delivered a dewatering pump to the vessel to assist with  flooding while crews awaited further Coast Guard assistance. U.S. Coast Guard video by Air Station Sitka.",
+ "date": "10.21.2020",
+ "unit_name": "",
+ "credit": "",
+ "page_url": "https://www.dvidshub.net/video/770505",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "time_start": 0.0,
+ "location": {},
+ "id": "dvids-video-770505",
+ "status": "passed_over",
+ "harvested_at": "2026-12-20T16:59:44Z",
+ "duration": 49.38,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2010/DOD_108032447/DOD_108032447-640x480-922k.mp4",
+  "width": 640,
+  "height": 480
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  6.27,
+  40.61
+ ],
+ "drama_score": 100,
+ "audio": {
+  "silence_starts": [
+   0.0
+  ],
+  "silence_ends": [
+   49.4
+  ]
+ },
+ "sheet": "data/candidates/dvids-video-770505.jpg",
+ "sheet_times": [
+  1.53,
+  4.58,
+  7.64,
+  10.69,
+  13.75,
+  16.8,
+  19.86,
+  22.91,
+  25.97,
+  29.02,
+  32.08,
+  35.13,
+  38.19,
+  41.24,
+  44.3,
+  47.36
+ ],
+ "pass_reason": "night grayscale 640x480 door-cam, half the clip is empty water, no stated outcome"
+}

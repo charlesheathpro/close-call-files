@@ -1,0 +1,59 @@
+{
+ "asset_id": "video:952620",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor websearch",
+ "title": "Cordell Hull Dam releases water after heavy rain event",
+ "description": "B-roll video showing the water release from Cordell Hull Dam in Carthage, Tennessee, on Feb. 16, 2025, after a heavy rain event that passed through the region. (USACE Video by Michael Davis",
+ "date": "02.16.2025",
+ "unit_name": "",
+ "credit": "Michael Davis",
+ "page_url": "https://www.dvidshub.net/video/952620",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "time_start": 0.0,
+ "location": {},
+ "id": "dvids-video-952620",
+ "status": "passed_over",
+ "harvested_at": "2026-12-20T17:05:15Z",
+ "duration": 93.6,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2502/DOD_110816576/DOD_110816576.mp4",
+  "width": 1920,
+  "height": 1080
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  14.43,
+  43.3,
+  52.13,
+  73.0,
+  84.2
+ ],
+ "drama_score": 81,
+ "audio": {
+  "silence_starts": [],
+  "silence_ends": []
+ },
+ "sheet": "data/candidates/dvids-video-952620.jpg",
+ "sheet_times": [
+  2.91,
+  8.73,
+  14.55,
+  20.37,
+  26.18,
+  32.0,
+  37.82,
+  43.64,
+  49.46,
+  55.28,
+  61.1,
+  66.92,
+  72.73,
+  78.55,
+  84.37,
+  90.19
+ ],
+ "pass_reason": "dam release b-roll; same story type as ccf-20261219-22"
+}
