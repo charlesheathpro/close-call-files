@@ -1,60 +1,61 @@
 {
-  "asset_id": "video:993231",
-  "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": "editor websearch",
-  "title": "Falcon 9 | Starlink 6-98",
-  "description": "A Falcon 9 rocket carrying the Starlink 6-98 mission successfully launches from Space Launch Complex 40 at Cape Canaveral Space Force Station, Florida, on Jan. 14, 2026. Starlink 6-98 will deploy 29 satellites to SpaceX’s Starlink Constellation, which operates in low Earth orbit to provide global communications coverage. (U.S. Space Force video by Gwendolyn Kurzen)",
-  "keywords": "",
-  "date": "01.14.2026",
-  "branch": "",
-  "unit_name": "",
-  "credit": "Video by Gwendolyn Kurzen, Space Launch Delta 45",
-  "page_url": "https://www.dvidshub.net/video/993231/falcon-9-starlink-6-98",
-  "via": "DVIDS",
-  "license": "Public domain (U.S. government work)",
-  "location": {
-    "text": "FLORIDA, US"
-  },
-  "time_start": 0.0,
-  "id": "dvids-video-993231",
-  "status": "new",
-  "harvested_at": "2026-12-20T08:43:46Z",
-  "duration": 30.91,
-  "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2601/DOD_111484310/DOD_111484310.mp4",
-    "width": 1920,
-    "height": 1080
-  },
-  "transcript_source": "whisper",
-  "transcript": [],
-  "scene_cuts": [],
-  "drama_score": 69,
-  "audio": {
-    "silence_starts": [
-      0.0
-    ],
-    "silence_ends": [
-      1.4
-    ]
-  },
-  "sheet": "data/candidates/dvids-video-993231.jpg",
-  "sheet_times": [
-    0.95,
-    2.85,
-    4.75,
-    6.65,
-    8.55,
-    10.45,
-    12.35,
-    14.25,
-    16.15,
-    18.05,
-    19.95,
-    21.85,
-    23.75,
-    25.65,
-    27.56,
-    29.46
+ "asset_id": "video:993231",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor websearch",
+ "title": "Falcon 9 | Starlink 6-98",
+ "description": "A Falcon 9 rocket carrying the Starlink 6-98 mission successfully launches from Space Launch Complex 40 at Cape Canaveral Space Force Station, Florida, on Jan. 14, 2026. Starlink 6-98 will deploy 29 satellites to SpaceX’s Starlink Constellation, which operates in low Earth orbit to provide global communications coverage. (U.S. Space Force video by Gwendolyn Kurzen)",
+ "keywords": "",
+ "date": "01.14.2026",
+ "branch": "",
+ "unit_name": "",
+ "credit": "Video by Gwendolyn Kurzen, Space Launch Delta 45",
+ "page_url": "https://www.dvidshub.net/video/993231/falcon-9-starlink-6-98",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "location": {
+  "text": "FLORIDA, US"
+ },
+ "time_start": 0.0,
+ "id": "dvids-video-993231",
+ "status": "passed_over",
+ "harvested_at": "2026-12-20T08:43:46Z",
+ "duration": 30.91,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2601/DOD_111484310/DOD_111484310.mp4",
+  "width": 1920,
+  "height": 1080
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [],
+ "drama_score": 69,
+ "audio": {
+  "silence_starts": [
+   0.0
+  ],
+  "silence_ends": [
+   1.4
   ]
+ },
+ "sheet": "data/candidates/dvids-video-993231.jpg",
+ "sheet_times": [
+  0.95,
+  2.85,
+  4.75,
+  6.65,
+  8.55,
+  10.45,
+  12.35,
+  14.25,
+  16.15,
+  18.05,
+  19.95,
+  21.85,
+  23.75,
+  25.65,
+  27.56,
+  29.46
+ ],
+ "pass_reason": "overcast distant Falcon 9 launch, tiny in frame"
 }
