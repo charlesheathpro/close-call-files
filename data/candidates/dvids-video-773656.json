@@ -1,0 +1,68 @@
+{
+ "asset_id": "video:773656",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor websearch",
+ "title": "B-52H Stratofortress take off from Minot Air Force Base",
+ "description": "Four B-52H Stratofortresses take off, piloted by 23rd Bomb Squadron Airmen, on Nov. 20, 2020 at Minot Air Force Base, North Dakota. U.S. Central Command is commmited to preserving and protecting the freedom of navigation and the free flow of commerce throughout the region. While the United continues to have robust defensive capabilities throughout the U.S. Central Command area of responsibility, any potential adversary should understand that no nation on earth is more ready and capable of rapidly deploying additional combat power in the face of any aggression. (U.S. Air Force Video by Senior Airman Josh W. Strickland)",
+ "keywords": "",
+ "date": "11.20.2020",
+ "branch": "",
+ "unit_name": "",
+ "credit": "",
+ "page_url": "https://www.dvidshub.net/video/773656/b-52h-stratofortress-take-off-minot-air-force-base",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "location": {
+  "text": "MINOT AIR FORCE BASE, NORTH DAKOTA, US"
+ },
+ "time_start": 0.0,
+ "id": "dvids-video-773656",
+ "status": "passed_over",
+ "harvested_at": "2026-12-20T04:53:22Z",
+ "duration": 71.57,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2011/DOD_108073533/DOD_108073533-1024x576-1769k.mp4",
+  "width": 1024,
+  "height": 576
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  2.77,
+  12.08,
+  21.19,
+  37.94
+ ],
+ "drama_score": 56,
+ "audio": {
+  "silence_starts": [
+   0.0,
+   1.4
+  ],
+  "silence_ends": [
+   0.8,
+   2.1
+  ]
+ },
+ "sheet": "data/candidates/dvids-video-773656.jpg",
+ "sheet_times": [
+  2.22,
+  6.66,
+  11.11,
+  15.55,
+  19.99,
+  24.43,
+  28.87,
+  33.32,
+  37.76,
+  42.2,
+  46.64,
+  51.08,
+  55.53,
+  59.97,
+  64.41,
+  68.85
+ ],
+ "pass_reason": "B-52 takeoffs are distant small shapes; QA rejects tiny takeoffs"
+}
