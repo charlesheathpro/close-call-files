@@ -1,0 +1,107 @@
+{
+ "asset_id": "video:1006270",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor websearch",
+ "title": "Behind the Fireline",
+ "description": "Washington Army National Guard Soldiers assigned to 1st Battalion, 168th Aviation Regiment (General Support Aviation Battalion), partnered with Central Pierce Fire & Rescue to conduct helicopter water bucket training near Puyallup, Wash., May 7, 2026. The joint training strengthened interoperability between military aviation crews and civilian first responders, enhancing wildfire response capabilities and improving coordination during emergency operations throughout Washington state. (U.S. Army National Guard video by Sgt. Joshua Linfoot) (\"Red Alarm\" song created using Suno Ai)",
+ "date": "05.07.2026",
+ "unit_name": "",
+ "credit": "Sgt. Joshua Linfoot",
+ "page_url": "https://www.dvidshub.net/video/1006270",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "time_start": 0.0,
+ "location": {},
+ "id": "dvids-video-1006270",
+ "status": "passed_over",
+ "harvested_at": "2026-12-20T16:54:55Z",
+ "duration": 54.99,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2605/DOD_111691567/DOD_111691567.mp4",
+  "width": 1920,
+  "height": 1080
+ },
+ "transcript_source": "whisper",
+ "transcript": [
+  {
+   "s": 0.0,
+   "e": 2.26,
+   "text": "If I don't hear line is clear, I'm not dropping."
+  },
+  {
+   "s": 2.26,
+   "e": 5.16,
+   "text": "Alright, I'm be looking for a bunch of little yellow shoots"
+  },
+  {
+   "s": 5.16,
+   "e": 7.54,
+   "text": "to like run away inside the sagebrush."
+  },
+  {
+   "s": 7.54,
+   "e": 11.28,
+   "text": "Alright, but until I see and I visually know that we are clear,"
+  },
+  {
+   "s": 11.28,
+   "e": 19.24,
+   "text": "I'm not gonna drop."
+  },
+  {
+   "s": 19.24,
+   "e": 22.2,
+   "text": "Turned by the 8th Division 93, but I'm still flying dropped."
+  },
+  {
+   "s": 22.2,
+   "e": 23.36,
+   "text": "100 meter."
+  },
+  {
+   "s": 24.46,
+   "e": 25.76,
+   "text": "Two three o'clock, running."
+  }
+ ],
+ "scene_cuts": [
+  12.7,
+  16.3,
+  18.17,
+  23.64,
+  29.1,
+  34.5,
+  39.09,
+  50.0
+ ],
+ "drama_score": 100,
+ "audio": {
+  "silence_starts": [
+   50.0
+  ],
+  "silence_ends": [
+   54.9
+  ]
+ },
+ "sheet": "data/candidates/dvids-video-1006270.jpg",
+ "sheet_times": [
+  1.7,
+  5.11,
+  8.51,
+  11.92,
+  15.32,
+  18.73,
+  22.14,
+  25.54,
+  28.95,
+  32.35,
+  35.76,
+  39.16,
+  42.57,
+  45.97,
+  49.38,
+  52.79
+ ],
+ "pass_reason": "water bucket training with logo bugs and AI-generated music"
+}

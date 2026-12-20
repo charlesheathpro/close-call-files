@@ -1,73 +1,74 @@
 {
-  "asset_id": "video:499701",
-  "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": "editor direct pick",
-  "title": "Abrams Main Battle Tank Firing",
-  "description": "Aerial drone footage of M1A2 Abrams Main Battle Tank crews from the 1st Armor Brigade Combat Team, 3rd Infantry Division, conducting Table VI Gunnery at Fort Stewart, Ga. December 8, 2016.",
-  "keywords": "",
-  "date": "2016-12-08T00:00:00",
-  "branch": "",
-  "unit_name": "3rd Infantry Division",
-  "credit": "Master Sgt. Erick Ritterby",
-  "attribution": "Video by Master Sgt. Erick Ritterby, 3rd Infantry Division, via DVIDS",
-  "category": "B-Roll",
-  "virin": "161208-A-CH610-002",
-  "location": {
-    "city": "FORT STEWART, GEORGIA, US"
-  },
-  "page_url": "https://www.dvidshub.net/video/499701/abrams-main-battle-tank-firing",
-  "via": "DVIDS",
-  "license": "Public domain (U.S. government work)",
-  "time_start": 0.0,
-  "public_domain_on_page": true,
-  "id": "dvids-video-499701",
-  "status": "new",
-  "harvested_at": "2026-12-20T01:20:23Z",
-  "duration": 298.35,
-  "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1612/DOD_103935189/DOD_103935189.mp4",
-    "width": 1920,
-    "height": 1080
-  },
-  "transcript_source": "whisper",
-  "transcript": [],
-  "scene_cuts": [
-    63.93,
-    95.93,
-    114.72,
-    120.15,
-    127.16,
-    143.61,
-    197.2,
-    205.1
+ "asset_id": "video:499701",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor direct pick",
+ "title": "Abrams Main Battle Tank Firing",
+ "description": "Aerial drone footage of M1A2 Abrams Main Battle Tank crews from the 1st Armor Brigade Combat Team, 3rd Infantry Division, conducting Table VI Gunnery at Fort Stewart, Ga. December 8, 2016.",
+ "keywords": "",
+ "date": "2016-12-08T00:00:00",
+ "branch": "",
+ "unit_name": "3rd Infantry Division",
+ "credit": "Master Sgt. Erick Ritterby",
+ "attribution": "Video by Master Sgt. Erick Ritterby, 3rd Infantry Division, via DVIDS",
+ "category": "B-Roll",
+ "virin": "161208-A-CH610-002",
+ "location": {
+  "city": "FORT STEWART, GEORGIA, US"
+ },
+ "page_url": "https://www.dvidshub.net/video/499701/abrams-main-battle-tank-firing",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "time_start": 0.0,
+ "public_domain_on_page": true,
+ "id": "dvids-video-499701",
+ "status": "passed_over",
+ "harvested_at": "2026-12-20T01:20:23Z",
+ "duration": 298.35,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/1612/DOD_103935189/DOD_103935189.mp4",
+  "width": 1920,
+  "height": 1080
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  63.93,
+  95.93,
+  114.72,
+  120.15,
+  127.16,
+  143.61,
+  197.2,
+  205.1
+ ],
+ "drama_score": 80,
+ "audio": {
+  "silence_starts": [
+   0.0
   ],
-  "drama_score": 80,
-  "audio": {
-    "silence_starts": [
-      0.0
-    ],
-    "silence_ends": [
-      298.3
-    ]
-  },
-  "sheet": "data/candidates/dvids-video-499701.jpg",
-  "sheet_times": [
-    9.31,
-    27.92,
-    46.54,
-    65.15,
-    83.77,
-    102.38,
-    121.0,
-    139.62,
-    158.23,
-    176.85,
-    195.46,
-    214.08,
-    232.69,
-    251.31,
-    269.92,
-    288.54
+  "silence_ends": [
+   298.3
   ]
+ },
+ "sheet": "data/candidates/dvids-video-499701.jpg",
+ "sheet_times": [
+  9.31,
+  27.92,
+  46.54,
+  65.15,
+  83.77,
+  102.38,
+  121.0,
+  139.62,
+  158.23,
+  176.85,
+  195.46,
+  214.08,
+  232.69,
+  251.31,
+  269.92,
+  288.54
+ ],
+ "pass_reason": "drone footage of tanks driving a gunnery course; no visible firing or stated outcome"
 }

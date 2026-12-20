@@ -1,59 +1,60 @@
 {
-  "asset_id": "video:700808",
-  "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": "editor websearch",
-  "title": "Coast Guard, CBP interdict three suspected smugglers, 220 pounds of cocaine 41 miles southwest of Cabo Rojo ",
-  "description": "A Coast Guard Cutter Joseph Tezanos smallboat crew chases a 20-foot go-fast vessel with three people and 220 pounds of cocaine aboard 41 miles southwest of Cabo Rojo, Puerto Rico, July 31, 2019. The Coast Guard and U.S. Customs and Border Protection Air and Marine Operations Branch (CBP AMIO) interdicted approximately 220 pounds of cocaine 41 miles southwest of Cabo Rojo. (Coast Guard Photo)",
-  "keywords": "",
-  "date": "07.31.2019",
-  "branch": "",
-  "unit_name": "",
-  "credit": "",
-  "page_url": "https://www.dvidshub.net/video/700808/coast-guard-cbp-interdict-three-suspected-smugglers-220-pounds-cocaine-41-miles-southwest-cabo-rojo",
-  "via": "DVIDS",
-  "license": "Public domain (U.S. government work)",
-  "location": {
-    "text": "PR"
-  },
-  "time_start": 0.0,
-  "id": "dvids-video-700808",
-  "status": "new",
-  "harvested_at": "2026-12-20T04:41:24Z",
-  "duration": 30.04,
-  "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1908/DOD_107082773/DOD_107082773-640x480-922k.mp4",
-    "width": 640,
-    "height": 480
-  },
-  "transcript_source": "whisper",
-  "transcript": [],
-  "scene_cuts": [
-    4.5,
-    28.23
-  ],
-  "drama_score": 100,
-  "audio": {
-    "silence_starts": [],
-    "silence_ends": []
-  },
-  "sheet": "data/candidates/dvids-video-700808.jpg",
-  "sheet_times": [
-    0.92,
-    2.77,
-    4.62,
-    6.46,
-    8.31,
-    10.15,
-    12.0,
-    13.85,
-    15.69,
-    17.54,
-    19.38,
-    21.23,
-    23.08,
-    24.92,
-    26.77,
-    28.61
-  ]
+ "asset_id": "video:700808",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor websearch",
+ "title": "Coast Guard, CBP interdict\u00a0three suspected smugglers, 220 pounds of cocaine 41 miles southwest of Cabo Rojo\u00a0",
+ "description": "A Coast Guard Cutter Joseph Tezanos smallboat crew chases a 20-foot go-fast vessel with three people and 220 pounds of cocaine aboard 41 miles southwest of Cabo Rojo, Puerto Rico, July 31, 2019. The Coast Guard and U.S. Customs and Border Protection Air and Marine Operations Branch (CBP AMIO) interdicted approximately 220 pounds of cocaine 41 miles southwest of Cabo Rojo. (Coast Guard Photo)",
+ "keywords": "",
+ "date": "07.31.2019",
+ "branch": "",
+ "unit_name": "",
+ "credit": "",
+ "page_url": "https://www.dvidshub.net/video/700808/coast-guard-cbp-interdict-three-suspected-smugglers-220-pounds-cocaine-41-miles-southwest-cabo-rojo",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "location": {
+  "text": "PR"
+ },
+ "time_start": 0.0,
+ "id": "dvids-video-700808",
+ "status": "passed_over",
+ "harvested_at": "2026-12-20T04:41:24Z",
+ "duration": 30.04,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/1908/DOD_107082773/DOD_107082773-640x480-922k.mp4",
+  "width": 640,
+  "height": 480
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  4.5,
+  28.23
+ ],
+ "drama_score": 100,
+ "audio": {
+  "silence_starts": [],
+  "silence_ends": []
+ },
+ "sheet": "data/candidates/dvids-video-700808.jpg",
+ "sheet_times": [
+  0.92,
+  2.77,
+  4.62,
+  6.46,
+  8.31,
+  10.15,
+  12.0,
+  13.85,
+  15.69,
+  17.54,
+  19.38,
+  21.23,
+  23.08,
+  24.92,
+  26.77,
+  28.61
+ ],
+ "pass_reason": "640x480 file is letterboxed 16:9, effectively 640x360; too soft for a vertical crop, and drug-boat chases are already plentiful"
 }
