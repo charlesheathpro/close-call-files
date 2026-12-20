@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-20T09:12:01Z",
-  "mature": 462,
+  "at": "2026-12-20T13:43:12Z",
+  "mature": 463,
   "features": [
     {
       "feature": "story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line",
@@ -103,22 +103,27 @@
       "effect": 0.35
     },
     {
-      "feature": "story: countdown hold seconds before a launch",
-      "n": 1,
-      "effect": 0.35
-    },
-    {
-      "feature": "story: sinking exercise filmed by cameras aboard the target ship",
-      "n": 1,
-      "effect": 0.35
-    },
-    {
       "feature": "story: tsunami surge tearing through a harbor, seen from a coast guard helicopter",
       "n": 1,
       "effect": 0.35
     },
     {
+      "feature": "story: countdown hold seconds before a launch",
+      "n": 1,
+      "effect": 0.34
+    },
+    {
       "feature": "story: runaway boat with no one aboard",
+      "n": 1,
+      "effect": 0.34
+    },
+    {
+      "feature": "story: sailboat aground against a rock wall in surf, boat crew tows it clear",
+      "n": 1,
+      "effect": 0.34
+    },
+    {
+      "feature": "story: sinking exercise filmed by cameras aboard the target ship",
       "n": 1,
       "effect": 0.34
     },
@@ -138,24 +143,9 @@
       "effect": 0.33
     },
     {
-      "feature": "story: retired warship sunk by live strikes in a sinking exercise",
-      "n": 1,
-      "effect": 0.33
-    },
-    {
-      "feature": "story: sailboat aground against a rock wall in surf, boat crew tows it clear",
-      "n": 1,
-      "effect": 0.33
-    },
-    {
       "feature": "story: soldiers jump from a helicopter ramp into the ocean",
       "n": 1,
       "effect": 0.33
-    },
-    {
-      "feature": "lane: aviation_naval",
-      "n": 190,
-      "effect": 0.32
     },
     {
       "feature": "story: abandon ship, boat crew pickup",
@@ -168,9 +158,19 @@
       "effect": 0.32
     },
     {
+      "feature": "story: retired warship sunk by live strikes in a sinking exercise",
+      "n": 1,
+      "effect": 0.32
+    },
+    {
       "feature": "story: splashdown recovery",
       "n": 1,
       "effect": 0.32
+    },
+    {
+      "feature": "lane: aviation_naval",
+      "n": 191,
+      "effect": 0.31
     },
     {
       "feature": "story: bunker-busting bomb test, fireball out of a tunnel, high-speed impact cameras",
@@ -193,17 +193,17 @@
       "effect": 0.31
     },
     {
-      "feature": "story: swimmer and basket lowered onto a moving tug far offshore",
-      "n": 1,
-      "effect": 0.31
-    },
-    {
       "feature": "story: heavy-lift helicopter sling-loads a stranded 11,800-pound buoy off a beach",
       "n": 1,
       "effect": 0.3
     },
     {
       "feature": "story: sinking exercise, onboard camera as an anti-ship missile hits",
+      "n": 1,
+      "effect": 0.3
+    },
+    {
+      "feature": "story: swimmer and basket lowered onto a moving tug far offshore",
       "n": 1,
       "effect": 0.3
     },
@@ -230,12 +230,7 @@
     {
       "feature": "story: submarine breaks up through arctic sea ice",
       "n": 1,
-      "effect": 0.29
-    },
-    {
-      "feature": "story: arresting cable parts during a carrier landing, plane rolls off the deck and flies away",
-      "n": 1,
-      "effect": 0.27
+      "effect": 0.28
     },
     {
       "feature": "story: giant cargo plane",
@@ -245,6 +240,11 @@
     {
       "feature": "music: naval",
       "n": 43,
+      "effect": 0.26
+    },
+    {
+      "feature": "story: arresting cable parts during a carrier landing, plane rolls off the deck and flies away",
+      "n": 1,
       "effect": 0.26
     },
     {
@@ -273,11 +273,6 @@
       "effect": 0.25
     },
     {
-      "feature": "music: aviation",
-      "n": 101,
-      "effect": 0.24
-    },
-    {
       "feature": "story: 220 ft fishing ship floods far offshore, 46 crew abandon ship into life rafts, passing cargo ships pick them up",
       "n": 1,
       "effect": 0.24
@@ -293,11 +288,6 @@
       "effect": 0.24
     },
     {
-      "feature": "story: spacecraft deliberately rams an asteroid, live onboard camera",
-      "n": 1,
-      "effect": 0.24
-    },
-    {
       "feature": "story: first-person parachute jump from a plane into a packed stadium",
       "n": 1,
       "effect": 0.23
@@ -306,6 +296,16 @@
       "feature": "story: sailboat trapped in arctic ice, polar icebreaker tows it out",
       "n": 1,
       "effect": 0.23
+    },
+    {
+      "feature": "story: spacecraft deliberately rams an asteroid, live onboard camera",
+      "n": 1,
+      "effect": 0.23
+    },
+    {
+      "feature": "music: aviation",
+      "n": 102,
+      "effect": 0.22
     },
     {
       "feature": "story: ballistic missile test launch from a submerged submarine, breaks the surface and climbs",
@@ -353,11 +353,6 @@
       "effect": 0.21
     },
     {
-      "feature": "story: tiltrotor hoists a cargo box down onto the deck of a moving submarine at sea, view from the open door",
-      "n": 1,
-      "effect": 0.21
-    },
-    {
       "feature": "story: giant cargo jet lands and takes off on a dirt runway",
       "n": 1,
       "effect": 0.2
@@ -369,6 +364,11 @@
     },
     {
       "feature": "story: retired warship hit by allied missiles, heels over and floats upside down",
+      "n": 1,
+      "effect": 0.2
+    },
+    {
+      "feature": "story: tiltrotor hoists a cargo box down onto the deck of a moving submarine at sea, view from the open door",
       "n": 1,
       "effect": 0.2
     },
@@ -398,6 +398,11 @@
       "effect": 0.19
     },
     {
+      "feature": "story: boat swamped in waves, swimmer and basket hoist",
+      "n": 1,
+      "effect": 0.18
+    },
+    {
       "feature": "story: capsized boat far offshore, four men in the water, basket hoists",
       "n": 1,
       "effect": 0.18
@@ -418,11 +423,6 @@
       "effect": 0.18
     },
     {
-      "feature": "story: boat swamped in waves, swimmer and basket hoist",
-      "n": 1,
-      "effect": 0.17
-    },
-    {
       "feature": "story: crewed launch, then the booster flies back and lands",
       "n": 1,
       "effect": 0.17
@@ -430,7 +430,7 @@
     {
       "feature": "story: rocket booster test fire",
       "n": 1,
-      "effect": 0.17
+      "effect": 0.16
     },
     {
       "feature": "story: six men on a capsized hull near a river bar, motor lifeboat alongside, helicopter swimmer",
@@ -553,6 +553,11 @@
       "effect": 0.13
     },
     {
+      "feature": "length under 30 s",
+      "n": 92,
+      "effect": 0.12
+    },
+    {
       "feature": "story: fighter refueling from a tanker boom, boom camera",
       "n": 1,
       "effect": 0.12
@@ -571,16 +576,6 @@
       "feature": "story: sea turtle cut free from crab pot rigging by a boat crew",
       "n": 1,
       "effect": 0.12
-    },
-    {
-      "feature": "hook has a number",
-      "n": 267,
-      "effect": 0.11
-    },
-    {
-      "feature": "length under 30 s",
-      "n": 92,
-      "effect": 0.11
     },
     {
       "feature": "story: 600-foot lava fountain seen from a helicopter",
@@ -606,6 +601,11 @@
       "feature": "story: warship fire at the pier, helicopter bucket drops and tugs fight it for four days",
       "n": 1,
       "effect": 0.11
+    },
+    {
+      "feature": "hook has a number",
+      "n": 268,
+      "effect": 0.1
     },
     {
       "feature": "story: boat fire rescue",
@@ -673,6 +673,11 @@
       "effect": 0.08
     },
     {
+      "feature": "story: single guided bomb destroys a full-size ship at sea, test, aerial view",
+      "n": 1,
+      "effect": 0.08
+    },
+    {
       "feature": "story: small boat takes a couple off a sailboat out of fuel in heavy seas, bow camera",
       "n": 1,
       "effect": 0.08
@@ -681,6 +686,11 @@
       "feature": "story: stranded on jetty",
       "n": 1,
       "effect": 0.08
+    },
+    {
+      "feature": "music: sea",
+      "n": 118,
+      "effect": 0.07
     },
     {
       "feature": "story: coast guard cutters break river ice beside the manhattan skyline after a snowstorm, deck camera",
@@ -728,11 +738,6 @@
       "effect": 0.07
     },
     {
-      "feature": "story: single guided bomb destroys a full-size ship at sea, test, aerial view",
-      "n": 1,
-      "effect": 0.07
-    },
-    {
       "feature": "story: space shuttle on a 747, last ferry flight",
       "n": 1,
       "effect": 0.07
@@ -751,11 +756,6 @@
       "feature": "story: wingless research plane dropped from a b-52, glides to a lakebed landing",
       "n": 1,
       "effect": 0.07
-    },
-    {
-      "feature": "music: sea",
-      "n": 118,
-      "effect": 0.06
     },
     {
       "feature": "story: dog flood hoist",
@@ -778,6 +778,11 @@
       "effect": 0.06
     },
     {
+      "feature": "story: pararescue helmet camera, family hoisted off a flooded balcony one by one",
+      "n": 1,
+      "effect": 0.06
+    },
+    {
       "feature": "story: ship scuttled on purpose, rolls onto its side and sinks with boats circling",
       "n": 1,
       "effect": 0.06
@@ -791,11 +796,6 @@
       "feature": "story: trapped dog",
       "n": 1,
       "effect": 0.06
-    },
-    {
-      "feature": "source: nasa",
-      "n": 66,
-      "effect": 0.05
     },
     {
       "feature": "story: boarding team jumps onto a moving narco semi-submersible, helmet cam",
@@ -823,14 +823,14 @@
       "effect": 0.05
     },
     {
-      "feature": "story: pararescue helmet camera, family hoisted off a flooded balcony one by one",
+      "feature": "story: surfer stranded on rocks in breaking surf, swimmer lowered onto the rock, hoisted together",
       "n": 1,
       "effect": 0.05
     },
     {
-      "feature": "story: surfer stranded on rocks in breaking surf, swimmer lowered onto the rock, hoisted together",
-      "n": 1,
-      "effect": 0.05
+      "feature": "length 30 to 45 s",
+      "n": 278,
+      "effect": 0.04
     },
     {
       "feature": "story: aircraft carrier high speed turns on sea trials",
@@ -873,17 +873,22 @@
       "effect": 0.04
     },
     {
-      "feature": "length 30 to 45 s",
-      "n": 278,
-      "effect": 0.03
-    },
-    {
       "feature": "story: crew leaps from a disabled tall ship onto a motor lifeboat in heavy seas",
       "n": 1,
       "effect": 0.03
     },
     {
+      "feature": "story: first shuttle launch after a disaster, onboard tank camera",
+      "n": 1,
+      "effect": 0.03
+    },
+    {
       "feature": "story: fishing boat slamming through bering sea waves, helicopter medevac seen from the air",
+      "n": 1,
+      "effect": 0.03
+    },
+    {
+      "feature": "story: hurricane sea rescue with dog",
       "n": 1,
       "effect": 0.03
     },
@@ -899,6 +904,11 @@
     },
     {
       "feature": "story: marine helicopters carry seawater buckets into a base wildfire",
+      "n": 1,
+      "effect": 0.03
+    },
+    {
+      "feature": "story: navy hovercraft charges out of the surf and across the beach",
       "n": 1,
       "effect": 0.03
     },
@@ -938,6 +948,16 @@
       "effect": 0.03
     },
     {
+      "feature": "source: dvids",
+      "n": 361,
+      "effect": 0.02
+    },
+    {
+      "feature": "source: nasa",
+      "n": 67,
+      "effect": 0.02
+    },
+    {
       "feature": "spacecraft or test story",
       "n": 63,
       "effect": 0.02
@@ -953,27 +973,17 @@
       "effect": 0.02
     },
     {
-      "feature": "story: first shuttle launch after a disaster, onboard tank camera",
-      "n": 1,
-      "effect": 0.02
-    },
-    {
-      "feature": "story: hurricane sea rescue with dog",
-      "n": 1,
-      "effect": 0.02
-    },
-    {
       "feature": "story: last heavy rocket of its kind from the west coast: cores arrive by ship, stacked, daytime launch over the coast",
       "n": 1,
       "effect": 0.02
     },
     {
-      "feature": "story: navy hovercraft charges out of the surf and across the beach",
+      "feature": "story: rocket falls back onto its pad and explodes seconds after liftoff, historic color film",
       "n": 1,
       "effect": 0.02
     },
     {
-      "feature": "story: rocket falls back onto its pad and explodes seconds after liftoff, historic color film",
+      "feature": "story: teens stranded on a navigation marker, swimmer tows them clear, basket hoist",
       "n": 1,
       "effect": 0.02
     },
@@ -1043,18 +1053,13 @@
       "effect": 0.01
     },
     {
-      "feature": "story: teens stranded on a navigation marker, swimmer tows them clear, basket hoist",
-      "n": 1,
-      "effect": 0.01
-    },
-    {
       "feature": "story: warship bow buried in heavy atlantic seas, small boat in the swells, helicopter lands on the flight deck",
       "n": 1,
       "effect": 0.01
     },
     {
-      "feature": "source: dvids",
-      "n": 361,
+      "feature": "story: boat on fire, survivors paddle away in a small inflatable raft, helicopter airlift from the water",
+      "n": 1,
       "effect": -0.0
     },
     {
@@ -1070,7 +1075,7 @@
     {
       "feature": "story: destroyer fires on an incoming drone in the red sea, deck camera launch then targeting camera shows the hit",
       "n": 1,
-      "effect": 0.0
+      "effect": -0.0
     },
     {
       "feature": "story: hoist from water",
@@ -1098,17 +1103,27 @@
       "effect": -0.0
     },
     {
+      "feature": "story: 16-story building brought down by controlled implosion, telephoto collapse and dust wave, national guard colonel triggers it",
+      "n": 1,
+      "effect": -0.01
+    },
+    {
+      "feature": "story: air force weapons evaluation greatest hits: bombs and missiles hitting bunkers, trucks and containers, many blasts",
+      "n": 1,
+      "effect": -0.01
+    },
+    {
       "feature": "story: attack helicopter fires a missile at a boat target at sea, gunsight view of the hit",
       "n": 1,
       "effect": -0.01
     },
     {
-      "feature": "story: boat fire rescue in winter",
+      "feature": "story: boat fire evacuation",
       "n": 1,
       "effect": -0.01
     },
     {
-      "feature": "story: boat on fire, survivors paddle away in a small inflatable raft, helicopter airlift from the water",
+      "feature": "story: boat fire rescue in winter",
       "n": 1,
       "effect": -0.01
     },
@@ -1134,6 +1149,11 @@
     },
     {
       "feature": "story: flood rooftop family",
+      "n": 1,
+      "effect": -0.01
+    },
+    {
+      "feature": "story: hurricane hunter turbulence inside the cabin",
       "n": 1,
       "effect": -0.01
     },
@@ -1168,17 +1188,7 @@
       "effect": -0.01
     },
     {
-      "feature": "story: 16-story building brought down by controlled implosion, telephoto collapse and dust wave, national guard colonel triggers it",
-      "n": 1,
-      "effect": -0.02
-    },
-    {
-      "feature": "story: air force weapons evaluation greatest hits: bombs and missiles hitting bunkers, trucks and containers, many blasts",
-      "n": 1,
-      "effect": -0.02
-    },
-    {
-      "feature": "story: boat fire evacuation",
+      "feature": "story: blast test: controlled detonation set off beneath an mrap armored truck with a crash test dummy inside",
       "n": 1,
       "effect": -0.02
     },
@@ -1194,11 +1204,6 @@
     },
     {
       "feature": "story: hoist from life raft",
-      "n": 1,
-      "effect": -0.02
-    },
-    {
-      "feature": "story: hurricane hunter turbulence inside the cabin",
       "n": 1,
       "effect": -0.02
     },
@@ -1228,7 +1233,7 @@
       "effect": -0.02
     },
     {
-      "feature": "story: blast test: controlled detonation set off beneath an mrap armored truck with a crash test dummy inside",
+      "feature": "story: boat to boat family transfer in a storm",
       "n": 1,
       "effect": -0.03
     },
@@ -1249,6 +1254,11 @@
     },
     {
       "feature": "story: heat shield blowtorch demonstration",
+      "n": 1,
+      "effect": -0.03
+    },
+    {
+      "feature": "story: helicopter lifts another helicopter on a sling, recovery test",
       "n": 1,
       "effect": -0.03
     },
@@ -1288,11 +1298,6 @@
       "effect": -0.04
     },
     {
-      "feature": "story: boat to boat family transfer in a storm",
-      "n": 1,
-      "effect": -0.04
-    },
-    {
       "feature": "story: cargo ship slamming into heavy seas far offshore, helicopter hoists two hurt crewmen",
       "n": 1,
       "effect": -0.04
@@ -1309,11 +1314,6 @@
     },
     {
       "feature": "story: fishing boat on fire, five abandon ship into a life raft, good samaritan boat picks them up",
-      "n": 1,
-      "effect": -0.04
-    },
-    {
-      "feature": "story: helicopter lifts another helicopter on a sling, recovery test",
       "n": 1,
       "effect": -0.04
     },
@@ -1358,6 +1358,11 @@
       "effect": -0.04
     },
     {
+      "feature": "story: tug and barge rolls over offshore, four in a life raft in whitecaps, boat crew pickup and helicopter hoist",
+      "n": 1,
+      "effect": -0.04
+    },
+    {
       "feature": "story: would-be rescuers swim after a paddle boarder and need rescue themselves, helicopter basket hoist",
       "n": 1,
       "effect": -0.04
@@ -1369,6 +1374,11 @@
     },
     {
       "feature": "story: aerial firefighting",
+      "n": 1,
+      "effect": -0.05
+    },
+    {
+      "feature": "story: booster separation seen by long-range tracking cameras",
       "n": 1,
       "effect": -0.05
     },
@@ -1403,6 +1413,11 @@
       "effect": -0.05
     },
     {
+      "feature": "story: movie crew returns from space, soyuz landing",
+      "n": 1,
+      "effect": -0.05
+    },
+    {
       "feature": "story: night medevac off a fishing boat plowing through swells, infrared and hoist camera",
       "n": 1,
       "effect": -0.05
@@ -1423,11 +1438,6 @@
       "effect": -0.05
     },
     {
-      "feature": "story: tug and barge rolls over offshore, four in a life raft in whitecaps, boat crew pickup and helicopter hoist",
-      "n": 1,
-      "effect": -0.05
-    },
-    {
       "feature": "story: wildfire devastation seen from a helicopter, whole neighborhoods burned",
       "n": 1,
       "effect": -0.05
@@ -1438,13 +1448,18 @@
       "effect": -0.06
     },
     {
+      "feature": "story: ballistic missile submarine back from overhaul fires an unarmed trident to prove it is ready",
+      "n": 1,
+      "effect": -0.06
+    },
+    {
       "feature": "story: bird strike on final approach, jet trainer hud video, crew ejects",
       "n": 1,
       "effect": -0.06
     },
     {
-      "feature": "story: booster separation seen by long-range tracking cameras",
-      "n": 1,
+      "feature": "story: cliff rescue",
+      "n": 2,
       "effect": -0.06
     },
     {
@@ -1473,12 +1488,17 @@
       "effect": -0.06
     },
     {
-      "feature": "story: movie crew returns from space, soyuz landing",
+      "feature": "story: mother and daughter in the water after capsizing, basket hoist",
       "n": 1,
       "effect": -0.06
     },
     {
       "feature": "story: rocket launch seen from a camera on the rocket",
+      "n": 1,
+      "effect": -0.06
+    },
+    {
+      "feature": "story: rocket stage full-duration test fire, second attempt",
       "n": 1,
       "effect": -0.06
     },
@@ -1498,18 +1518,8 @@
       "effect": -0.07
     },
     {
-      "feature": "story: ballistic missile submarine back from overhaul fires an unarmed trident to prove it is ready",
-      "n": 1,
-      "effect": -0.07
-    },
-    {
       "feature": "story: capsized boat, people in water",
       "n": 1,
-      "effect": -0.07
-    },
-    {
-      "feature": "story: cliff rescue",
-      "n": 2,
       "effect": -0.07
     },
     {
@@ -1538,11 +1548,6 @@
       "effect": -0.07
     },
     {
-      "feature": "story: mother and daughter in the water after capsizing, basket hoist",
-      "n": 1,
-      "effect": -0.07
-    },
-    {
       "feature": "story: pad abort test",
       "n": 1,
       "effect": -0.07
@@ -1553,7 +1558,7 @@
       "effect": -0.07
     },
     {
-      "feature": "story: rocket stage full-duration test fire, second attempt",
+      "feature": "story: rocket artillery live fire, himars launches",
       "n": 1,
       "effect": -0.07
     },
@@ -1613,14 +1618,14 @@
       "effect": -0.08
     },
     {
-      "feature": "story: rocket artillery live fire, himars launches",
+      "feature": "story: rocket tank test to failure",
       "n": 1,
       "effect": -0.08
     },
     {
-      "feature": "story: rocket tank test to failure",
+      "feature": "story: diver stranded more than forty hours on a remote island shore, basket hoist off a rocky beach, door camera",
       "n": 1,
-      "effect": -0.08
+      "effect": -0.09
     },
     {
       "feature": "story: dog rescue flood",
@@ -1663,6 +1668,11 @@
       "effect": -0.09
     },
     {
+      "feature": "story: cliff hoist (ground camera)",
+      "n": 1,
+      "effect": -0.1
+    },
+    {
       "feature": "story: crewed rocket launch that cleared the way home for two astronauts",
       "n": 1,
       "effect": -0.1
@@ -1673,7 +1683,7 @@
       "effect": -0.1
     },
     {
-      "feature": "story: diver stranded more than forty hours on a remote island shore, basket hoist off a rocky beach, door camera",
+      "feature": "story: floatplane crash on kodiak island, beacon alert, two helicopters rescue three",
       "n": 1,
       "effect": -0.1
     },
@@ -1694,6 +1704,11 @@
     },
     {
       "feature": "story: missing teen kayaker found clinging to his kayak offshore, plane guides good samaritans, off duty lifeguard rescue, infrared",
+      "n": 1,
+      "effect": -0.1
+    },
+    {
+      "feature": "story: moon lander's own cameras film its engine plume blasting lunar dust during touchdown",
       "n": 1,
       "effect": -0.1
     },
@@ -1723,7 +1738,7 @@
       "effect": -0.11
     },
     {
-      "feature": "story: cliff hoist (ground camera)",
+      "feature": "story: blast test against a 3d printed concrete bunker, fireball rolls over it, dummy inside",
       "n": 1,
       "effect": -0.11
     },
@@ -1733,12 +1748,12 @@
       "effect": -0.11
     },
     {
-      "feature": "story: earthquake collapse rescue, baby and mother pulled from a fallen building",
+      "feature": "story: drone drops a live bangalore torpedo to blast a lane through barbed wire",
       "n": 1,
       "effect": -0.11
     },
     {
-      "feature": "story: floatplane crash on kodiak island, beacon alert, two helicopters rescue three",
+      "feature": "story: earthquake collapse rescue, baby and mother pulled from a fallen building",
       "n": 1,
       "effect": -0.11
     },
@@ -1748,7 +1763,17 @@
       "effect": -0.11
     },
     {
-      "feature": "story: moon lander's own cameras film its engine plume blasting lunar dust during touchdown",
+      "feature": "story: howitzer flown in under a chinook, then fired",
+      "n": 1,
+      "effect": -0.11
+    },
+    {
+      "feature": "story: lone injured hiker high on a mountain, rescue specialists lowered, hoist into a black hawk",
+      "n": 1,
+      "effect": -0.11
+    },
+    {
+      "feature": "story: marines tape c4 to a rusted bailey bridge on an island coast, blow it apart, then cut the rest with torches",
       "n": 1,
       "effect": -0.11
     },
@@ -1773,17 +1798,7 @@
       "effect": -0.11
     },
     {
-      "feature": "story: blast test against a 3d printed concrete bunker, fireball rolls over it, dummy inside",
-      "n": 1,
-      "effect": -0.12
-    },
-    {
       "feature": "story: crewed moon rocket liftoff seen from a camera on the capsule",
-      "n": 1,
-      "effect": -0.12
-    },
-    {
-      "feature": "story: drone drops a live bangalore torpedo to blast a lane through barbed wire",
       "n": 1,
       "effect": -0.12
     },
@@ -1793,22 +1808,12 @@
       "effect": -0.12
     },
     {
-      "feature": "story: howitzer flown in under a chinook, then fired",
-      "n": 1,
-      "effect": -0.12
-    },
-    {
-      "feature": "story: lone injured hiker high on a mountain, rescue specialists lowered, hoist into a black hawk",
-      "n": 1,
-      "effect": -0.12
-    },
-    {
-      "feature": "story: marines tape c4 to a rusted bailey bridge on an island coast, blow it apart, then cut the rest with torches",
-      "n": 1,
-      "effect": -0.12
-    },
-    {
       "feature": "story: ocean rowing race crew hurt far offshore, swimmer climbs aboard the rowboat, both rowers hoisted",
+      "n": 1,
+      "effect": -0.12
+    },
+    {
+      "feature": "story: seven people off a sport fishing boat in ten-foot seas, life raft, helicopter hoists from the water",
       "n": 1,
       "effect": -0.12
     },
@@ -1848,6 +1853,11 @@
       "effect": -0.13
     },
     {
+      "feature": "story: guard trucks and boat crews drive into floodwater after levees fail",
+      "n": 1,
+      "effect": -0.13
+    },
+    {
       "feature": "story: hurricane flood, people hoisted off rooftops by air force rescue helicopter",
       "n": 1,
       "effect": -0.13
@@ -1858,12 +1868,12 @@
       "effect": -0.13
     },
     {
-      "feature": "story: rescuers capsize too: three federal agents and two boaters in night swells, thermal camera, helicopter hoists",
+      "feature": "story: mine-clearing line charges blast a road full of ieds",
       "n": 1,
       "effect": -0.13
     },
     {
-      "feature": "story: seven people off a sport fishing boat in ten-foot seas, life raft, helicopter hoists from the water",
+      "feature": "story: rescuers capsize too: three federal agents and two boaters in night swells, thermal camera, helicopter hoists",
       "n": 1,
       "effect": -0.13
     },
@@ -1883,9 +1893,19 @@
       "effect": -0.13
     },
     {
+      "feature": "story: three overdue boaters on top of a capsized hull, boat crew pickup",
+      "n": 1,
+      "effect": -0.13
+    },
+    {
       "feature": "story: untethered jetpack astronaut fails to grab a tumbling satellite, shuttle crew film 1984",
       "n": 1,
       "effect": -0.13
+    },
+    {
+      "feature": "music: mountain",
+      "n": 23,
+      "effect": -0.14
     },
     {
       "feature": "story: coast guard advanced helicopter rescue school, swimmers hoisted over big surf and against cliffs, training",
@@ -1898,17 +1918,7 @@
       "effect": -0.14
     },
     {
-      "feature": "story: guard trucks and boat crews drive into floodwater after levees fail",
-      "n": 1,
-      "effect": -0.14
-    },
-    {
       "feature": "story: man in fast hurricane floodwater, agent brings him back along a rope with a raft",
-      "n": 1,
-      "effect": -0.14
-    },
-    {
-      "feature": "story: mine-clearing line charges blast a road full of ieds",
       "n": 1,
       "effect": -0.14
     },
@@ -1923,17 +1933,17 @@
       "effect": -0.14
     },
     {
-      "feature": "story: three overdue boaters on top of a capsized hull, boat crew pickup",
+      "feature": "story: spacecraft pyrotechnic jettison test, high speed camera",
       "n": 1,
       "effect": -0.14
     },
     {
-      "feature": "music: mountain",
-      "n": 23,
+      "feature": "story: airliner down in a lagoon, boat pickup off the wing",
+      "n": 1,
       "effect": -0.15
     },
     {
-      "feature": "story: airliner down in a lagoon, boat pickup off the wing",
+      "feature": "story: empty boat washes ashore, boater found in the surf by the jetties, swimmer and basket hoist",
       "n": 1,
       "effect": -0.15
     },
@@ -1948,7 +1958,22 @@
       "effect": -0.15
     },
     {
+      "feature": "story: moon rocket launch, close-up slow motion",
+      "n": 1,
+      "effect": -0.15
+    },
+    {
+      "feature": "story: national guard black hawk hoists residents out of a town flood",
+      "n": 1,
+      "effect": -0.15
+    },
+    {
       "feature": "story: night firing operation on a big wildfire, crews burn out fuel on purpose and hose the fireline edge",
+      "n": 1,
+      "effect": -0.15
+    },
+    {
+      "feature": "story: record demolition blast by air force engineers",
       "n": 1,
       "effect": -0.15
     },
@@ -1958,7 +1983,12 @@
       "effect": -0.15
     },
     {
-      "feature": "story: spacecraft pyrotechnic jettison test, high speed camera",
+      "feature": "story: sea turtle freed from fishing gear offshore",
+      "n": 1,
+      "effect": -0.15
+    },
+    {
+      "feature": "story: swift-water rescue training in snowmelt rapids",
       "n": 1,
       "effect": -0.15
     },
@@ -1973,17 +2003,12 @@
       "effect": -0.15
     },
     {
-      "feature": "length 45 s or more",
-      "n": 92,
-      "effect": -0.16
-    },
-    {
       "feature": "story: c-130 air tanker lays a retardant line on a mountain wildfire",
       "n": 1,
       "effect": -0.16
     },
     {
-      "feature": "story: empty boat washes ashore, boater found in the surf by the jetties, swimmer and basket hoist",
+      "feature": "story: helicopter bucket drop on a wildfire spot fire, door and belly cameras",
       "n": 1,
       "effect": -0.16
     },
@@ -1993,37 +2018,12 @@
       "effect": -0.16
     },
     {
-      "feature": "story: moon rocket launch, close-up slow motion",
-      "n": 1,
-      "effect": -0.16
-    },
-    {
-      "feature": "story: national guard black hawk hoists residents out of a town flood",
-      "n": 1,
-      "effect": -0.16
-    },
-    {
       "feature": "story: navy eod team packs charges under a car and blows it up on a demolition range",
       "n": 1,
       "effect": -0.16
     },
     {
-      "feature": "story: record demolition blast by air force engineers",
-      "n": 1,
-      "effect": -0.16
-    },
-    {
-      "feature": "story: sea turtle freed from fishing gear offshore",
-      "n": 1,
-      "effect": -0.16
-    },
-    {
       "feature": "story: storm sailboat hoist",
-      "n": 1,
-      "effect": -0.16
-    },
-    {
-      "feature": "story: swift-water rescue training in snowmelt rapids",
       "n": 1,
       "effect": -0.16
     },
@@ -2038,6 +2038,11 @@
       "effect": -0.16
     },
     {
+      "feature": "length 45 s or more",
+      "n": 93,
+      "effect": -0.17
+    },
+    {
       "feature": "music: rescue",
       "n": 46,
       "effect": -0.17
@@ -2048,12 +2053,12 @@
       "effect": -0.17
     },
     {
-      "feature": "story: first ever flight of a moon rocket, uncrewed, onboard cameras film stage separation, capsule recovered at sea",
+      "feature": "story: elderly sailor, sailboat aground in breaking waves",
       "n": 1,
       "effect": -0.17
     },
     {
-      "feature": "story: helicopter bucket drop on a wildfire spot fire, door and belly cameras",
+      "feature": "story: first ever flight of a moon rocket, uncrewed, onboard cameras film stage separation, capsule recovered at sea",
       "n": 1,
       "effect": -0.17
     },
@@ -2083,12 +2088,12 @@
       "effect": -0.18
     },
     {
-      "feature": "story: elderly man swept from his car into a flooded river, guard rescuer rides the hoist into the current",
+      "feature": "story: cliff hoist",
       "n": 1,
       "effect": -0.18
     },
     {
-      "feature": "story: elderly sailor, sailboat aground in breaking waves",
+      "feature": "story: elderly man swept from his car into a flooded river, guard rescuer rides the hoist into the current",
       "n": 1,
       "effect": -0.18
     },
@@ -2098,7 +2103,7 @@
       "effect": -0.18
     },
     {
-      "feature": "story: cliff hoist",
+      "feature": "story: helicopter bucket drops on a wildfire at the edge of a city",
       "n": 1,
       "effect": -0.19
     },
@@ -2108,17 +2113,22 @@
       "effect": -0.19
     },
     {
+      "feature": "hook names an animal",
+      "n": 17,
+      "effect": -0.2
+    },
+    {
+      "feature": "lane: rescue",
+      "n": 233,
+      "effect": -0.2
+    },
+    {
       "feature": "story: air guard tanker refuels german tornado jets through a boom basket",
       "n": 1,
       "effect": -0.2
     },
     {
       "feature": "story: capsized yacht hoist",
-      "n": 1,
-      "effect": -0.2
-    },
-    {
-      "feature": "story: helicopter bucket drops on a wildfire at the edge of a city",
       "n": 1,
       "effect": -0.2
     },
@@ -2138,14 +2148,19 @@
       "effect": -0.2
     },
     {
-      "feature": "hook names an animal",
-      "n": 17,
-      "effect": -0.21
+      "feature": "story: two rafters stranded in a whitewater river canyon, swimmer lowered twice, helicopter hoists",
+      "n": 1,
+      "effect": -0.2
     },
     {
-      "feature": "lane: rescue",
-      "n": 233,
-      "effect": -0.21
+      "feature": "story: vietnam era ship sunk as a live target, stands on end and vanishes",
+      "n": 1,
+      "effect": -0.2
+    },
+    {
+      "feature": "story: wildfire rescue",
+      "n": 1,
+      "effect": -0.2
     },
     {
       "feature": "story: litter hoist onto a fishing boat that keeps moving, seen from the door and from a second aircraft",
@@ -2159,21 +2174,6 @@
     },
     {
       "feature": "story: sinking sailboat, boat crew",
-      "n": 1,
-      "effect": -0.21
-    },
-    {
-      "feature": "story: two rafters stranded in a whitewater river canyon, swimmer lowered twice, helicopter hoists",
-      "n": 1,
-      "effect": -0.21
-    },
-    {
-      "feature": "story: vietnam era ship sunk as a live target, stands on end and vanishes",
-      "n": 1,
-      "effect": -0.21
-    },
-    {
-      "feature": "story: wildfire rescue",
       "n": 1,
       "effect": -0.21
     },
@@ -2213,19 +2213,19 @@
       "effect": -0.23
     },
     {
-      "feature": "story: uncrewed moon mission, launch to splashdown",
+      "feature": "story: flooded boat nearly under with two adults and two children aboard, small boat crew pulls them across, filmed in infrared from a helicopter",
       "n": 1,
       "effect": -0.23
     },
     {
-      "feature": "story: flooded boat nearly under with two adults and two children aboard, small boat crew pulls them across, filmed in infrared from a helicopter",
-      "n": 1,
-      "effect": -0.24
-    },
-    {
       "feature": "story: lone sailor's boat aground on its side in breaking surf, swimmer and survivor hoisted together",
       "n": 1,
-      "effect": -0.24
+      "effect": -0.23
+    },
+    {
+      "feature": "story: uncrewed moon mission, launch to splashdown",
+      "n": 1,
+      "effect": -0.23
     },
     {
       "feature": "story: night moon rocket launch: engine ignition close up, liftoff, tracking, boosters falling away",
@@ -2233,17 +2233,17 @@
       "effect": -0.24
     },
     {
+      "feature": "story: kayaker stranded at the foot of a sea cliff, swimmer lowered, hoisted up to the overlook",
+      "n": 1,
+      "effect": -0.25
+    },
+    {
       "feature": "story: sailboat torn apart in a hurricane far offshore, cargo ship takes the crew off",
       "n": 1,
-      "effect": -0.24
+      "effect": -0.25
     },
     {
       "feature": "story: aircraft firefighting drill at sunset, marines advance on a burning aircraft mockup",
-      "n": 1,
-      "effect": -0.26
-    },
-    {
-      "feature": "story: kayaker stranded at the foot of a sea cliff, swimmer lowered, hoisted up to the overlook",
       "n": 1,
       "effect": -0.26
     },
@@ -2263,14 +2263,19 @@
       "effect": -0.28
     },
     {
+      "feature": "story: three sailors hoisted off a disabled sailboat 210 miles out, helicopter lands them on a navy destroyer's rolling deck",
+      "n": 1,
+      "effect": -0.28
+    },
+    {
       "feature": "story: jet skier overboard in breaking surf at a rock jetty, swimmer carried over the waves to the beach on the hoist",
       "n": 1,
       "effect": -0.29
     },
     {
-      "feature": "story: three sailors hoisted off a disabled sailboat 210 miles out, helicopter lands them on a navy destroyer's rolling deck",
-      "n": 1,
-      "effect": -0.29
+      "feature": "lane: hazards",
+      "n": 39,
+      "effect": -0.3
     },
     {
       "feature": "story: night mayday from a grounded sailboat with cut masts, phone dead, helicopter lands on the beach then basket hoists, infrared",
@@ -2278,8 +2283,8 @@
       "effect": -0.3
     },
     {
-      "feature": "lane: hazards",
-      "n": 39,
+      "feature": "story: tornado aftermath, downtown flattened, ground-level walk through a small city a week later",
+      "n": 1,
       "effect": -0.31
     },
     {
@@ -2289,11 +2294,6 @@
     },
     {
       "feature": "story: crewed launch automatically aborted on the pad, crew flies two days later",
-      "n": 1,
-      "effect": -0.32
-    },
-    {
-      "feature": "story: tornado aftermath, downtown flattened, ground-level walk through a small city a week later",
       "n": 1,
       "effect": -0.32
     },
@@ -2328,6 +2328,11 @@
       "effect": -0.36
     },
     {
+      "feature": "story: hurricane from orbit with before and after night lights of an island blackout",
+      "n": 1,
+      "effect": -0.37
+    },
+    {
       "feature": "story: katrina rooftop hoist, man and boy pulled out through a roof",
       "n": 1,
       "effect": -0.37
@@ -2338,24 +2343,19 @@
       "effect": -0.37
     },
     {
-      "feature": "story: army corps blasts open its own mississippi river levee to relieve a record flood, aerial of water pouring through the breaches and flooded farms",
-      "n": 1,
-      "effect": -0.38
-    },
-    {
-      "feature": "story: hurricane from orbit with before and after night lights of an island blackout",
-      "n": 1,
-      "effect": -0.38
-    },
-    {
       "feature": "story: three men in a life raft after their boat sank offshore, hypothermia, helicopter hoists",
+      "n": 1,
+      "effect": -0.37
+    },
+    {
+      "feature": "story: army corps blasts open its own mississippi river levee to relieve a record flood, aerial of water pouring through the breaches and flooded farms",
       "n": 1,
       "effect": -0.38
     },
     {
       "feature": "story: helicopter rotor wash clears pack ice to free a stuck boat",
       "n": 1,
-      "effect": -0.4
+      "effect": -0.39
     },
     {
       "feature": "story: hurricane flood day, kids, elders and dogs airlifted by helicopter crews",
@@ -2375,17 +2375,22 @@
     {
       "feature": "story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists",
       "n": 1,
-      "effect": -0.44
+      "effect": -0.43
     },
     {
       "feature": "story: missing boaters clinging to a capsized hull",
       "n": 1,
-      "effect": -0.45
+      "effect": -0.44
     },
     {
       "feature": "story: historic rocket test stand implosion",
       "n": 1,
-      "effect": -0.46
+      "effect": -0.45
+    },
+    {
+      "feature": "story: heavy rocket launch, onboard camera, spacecraft separation",
+      "n": 1,
+      "effect": -0.47
     },
     {
       "feature": "story: fighter intercept damages a drone, onboard camera",
@@ -2393,14 +2398,14 @@
       "effect": -0.48
     },
     {
-      "feature": "story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out",
+      "feature": "story: dog hoist from sinking boat",
       "n": 1,
       "effect": -0.51
     },
     {
-      "feature": "story: dog hoist from sinking boat",
+      "feature": "story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out",
       "n": 1,
-      "effect": -0.52
+      "effect": -0.51
     }
   ],
   "top": [
@@ -2409,77 +2414,77 @@
       "title": "Raft in heavy seas, 40 miles out",
       "views": 174696.0,
       "ret": 102.1,
-      "score": 2.599
+      "score": 2.594
     },
     {
       "short_id": "ccf-20261212-04",
       "title": "A-10 lands on a Michigan highway",
-      "views": 39274.0,
-      "ret": 108.23,
-      "score": 2.165
+      "views": 39363.0,
+      "ret": 108.15,
+      "score": 2.157
     },
     {
       "short_id": "ccf-20261202-04",
       "title": "Go-fast boat chased with 20,000 lb of drugs",
-      "views": 117619.0,
-      "ret": 84.5,
+      "views": 117642.0,
+      "ret": 84.49,
       "score": 2.155
     },
     {
       "short_id": "ccf-20261201-40",
       "title": "Jumping off a C-130 ramp over Poland",
-      "views": 41500.0,
+      "views": 41772.0,
       "ret": 92.55,
       "score": 1.848
     },
     {
       "short_id": "ccf-20261128-01",
       "title": "B-52s take off into Alaska cloud",
-      "views": 22501.0,
+      "views": 22960.0,
       "ret": 106.4,
       "score": 1.83
     }
   ],
   "bottom": [
     {
-      "short_id": "ccf-20261102-07",
-      "title": "Clinging to a flipped boat 12 miles out",
-      "views": 33.0,
-      "ret": 64.08,
-      "score": -1.779
-    },
-    {
       "short_id": "ccf-20261108-24",
       "title": "Saturn V test tower comes down",
       "views": 60.0,
       "ret": 49.3,
-      "score": -1.825
+      "score": -1.816
+    },
+    {
+      "short_id": "ccf-20261205-08",
+      "title": "Falcon Heavy sends a probe to Jupiter",
+      "views": 512.0,
+      "ret": 0.0,
+      "score": -1.88
     },
     {
       "short_id": "ccf-20261203-01",
       "title": "Russian jet dumps fuel on a US drone",
       "views": 27.0,
       "ret": 60.3,
-      "score": -1.934
+      "score": -1.928
     },
     {
       "short_id": "ccf-20261203-33",
       "title": "Warship on fire at the pier",
       "views": 31.0,
       "ret": 51.39,
-      "score": -2.054
+      "score": -2.045
     },
     {
       "short_id": "ccf-20261101-07",
       "title": "Dog hoisted from a sinking catamaran",
       "views": 14.0,
       "ret": 67.2,
-      "score": -2.06
+      "score": -2.055
     }
   ],
   "query_weights": {
-    "rescue infant": 0.99,
-    "Hurricane Florence rescue": 0.84,
+    "rescue infant": 1.0,
+    "Hurricane Florence rescue": 0.85,
     "rescues dog": 0.94,
     "rescue": 1.02,
     "rooftop rescue": 0.97,
@@ -2499,7 +2504,7 @@
     "FEMA urban search and rescue": 0.93,
     "vessel fire": 1.21,
     "sinking vessel": 0.95,
-    "lava USGS": 0.9,
+    "lava USGS": 0.91,
     "wildfire": 0.87,
     "capsized vessel rescue": 0.75,
     "beach rescue": 1.06,
@@ -2520,7 +2525,7 @@
     "ejection": 1.0,
     "flight test": 0.88,
     "engine test fire": 0.87,
-    "survivors": 0.87,
+    "survivors": 0.88,
     "launch": 0.84,
     "rocket landing": 0.92,
     "NOAA hurricane hunter": 0.99,
@@ -2546,13 +2551,13 @@
     "editor targeted search": 1.16,
     "editor search": 1.05,
     "editor": 1.18,
-    "lightning": 1.2,
+    "lightning": 1.19,
     "Alaska rescue": 0.94,
     "wildfire aerial": 0.91,
     "SR-71": 0.82,
     "F-15 flight": 1.29,
     "spacewalk": 0.98,
-    "F-35B vertical landing": 1.15,
+    "F-35B vertical landing": 1.14,
     "heat shield": 0.98,
     "hurricane from space": 1.01,
     "X-15 flight": 0.96,
@@ -2569,7 +2574,7 @@
     "Mars parachute test": 0.87,
     "editor manual": 1.37,
     "manual editor search": 1.15,
-    "Air Station Savannah rescue": 0.92,
+    "Air Station Savannah rescue": 0.93,
     "Air Station Miami rescue": 0.99,
     "SINKEX": 1.16,
     "Polar Star": 1.11,
@@ -2590,10 +2595,10 @@
     "editor hand-added (DVIDS page)": 1.02,
     "launch abort test": 0.98,
     "supersonic decelerator test": 0.97,
-    "M2-F2": 1.04,
+    "M2-F2": 1.05,
     "Operation Tumbler-Snapper": 0.96,
     "X-15": 0.97,
-    "Skylab": 0.87,
+    "Skylab": 0.88,
     "Blue Ghost": 0.94,
     "Videos of films from NASA": 0.81,
     "manual editor ingest": 0.96,
@@ -2604,39 +2609,40 @@
     "Orion recovery": 0.87,
     "detonation": 0.99,
     "missile launch": 0.95,
-    "M777": 0.93,
+    "M777": 0.94,
     "Minuteman III test launch": 0.99,
     "AGM-114": 0.99,
     "rocket launch Army": 0.94,
-    "Soyuz launch": 0.82,
+    "Soyuz launch": 0.83,
     "rss-tag": 1.1,
     "Air Station New Orleans rescue": 0.76,
     "static line jump": 1.32,
     "editor rss": 0.97,
     "tag-rss": 0.91,
     "tag scan": 1.23,
-    "ship-fire": 0.73,
+    "ship-fire": 0.74,
     "Space-Launch-Delta-30": 1.01,
     "rss": 1.09,
     "clinging to": 0.94,
     "Air Station Houston rescue": 0.95,
+    "editor hand-harvest": 0.75,
     "rss tag (editor)": 0.98,
     "controlled detonation": 0.98,
     "lava": 0.95,
-    "demolition range": 1.14,
+    "demolition range": 1.15,
     "editor hand search: Artemis II": 0.78,
     "person in the water": 0.9,
     "levee": 0.79,
-    "editor manual (USCG ID template false positive checked by hand)": 1.08,
+    "editor manual (USCG ID template false positive checked by hand)": 1.09,
     "search and rescue": 0.94,
     "editor id scan": 0.94,
     "missile firing": 1.0,
     "first landing": 1.38,
-    "vessel capsized": 0.96,
+    "vessel capsized": 0.97,
     "vessel aground": 0.87,
     "rescues 2": 0.87,
     "gear up landing": 1.01,
-    "stranded": 0.94,
+    "stranded": 0.95,
     "sinking": 1.04,
     "boat fire": 0.88,
     "taking on water": 0.92,
@@ -2644,18 +2650,10 @@
   },
   "lane_scores": {
     "rescue": -0.1,
-    "hazards": -0.28,
-    "aviation_naval": 0.19
+    "hazards": -0.27,
+    "aviation_naval": 0.18
   },
   "qa_rejections_7d": [
-    {
-      "short_id": "ccf-20261218-14",
-      "notes": "Routine MH-60S launch from the signalman's GoPro: no danger or turn, soft SD footage, helicopter cut off in the opening frame. Dropped."
-    },
-    {
-      "short_id": "ccf-20261218-22",
-      "notes": "Source aircraft video is heavily compressed and smeared; the boat and men are unreadable in most frames. Dropped."
-    },
     {
       "short_id": "ccf-20261218-26",
       "notes": "30 s source of distant bomb splashes; Short already uses nearly all of it, with a letterboxed tiny-ship shot and the same far-off splash repeated for 8 s. No recut can fix it."
@@ -2707,6 +2705,14 @@
     {
       "short_id": "ccf-20261219-32",
       "notes": "Mostly taxiing in fog; the outcome line says it lifted off over taxi shots, and the only liftoff footage fades to blank gray. Dropped."
+    },
+    {
+      "short_id": "ccf-20261220-04",
+      "notes": "Clean cockpit footage, but it is the same Thunderbirds cockpit formation story as ccf-20261220-01 and several cockpit airshow Shorts already waiting (-19-05, -19-08, -18-08), with no turn or stakes. Dropped for variety."
+    },
+    {
+      "short_id": "ccf-20261220-08",
+      "notes": "Pretty F-22 vapor shots but no stakes, a flag and crowd caps shot in the middle, and it repeats the F-22 airshow Shorts already waiting (-19-33, -19-42, -20-20). Dropped for variety."
     }
   ],
   "config_changed_at": "2026-12-20T02:17:43Z",

@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-20T09:12:01Z from 462 Shorts older than 48 hours)
+# Playbook (computed 2026-12-20T13:43:12Z from 463 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -13,32 +13,30 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: helicopter follows a suspected drug boat carving circles at sea (+0.42, 1 Shorts)
 
 ## Do less of
-- story: dog hoist from sinking boat (-0.52, 1 Shorts)
 - story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.51, 1 Shorts)
+- story: dog hoist from sinking boat (-0.51, 1 Shorts)
 - story: fighter intercept damages a drone, onboard camera (-0.48, 1 Shorts)
-- story: historic rocket test stand implosion (-0.46, 1 Shorts)
-- story: missing boaters clinging to a capsized hull (-0.45, 1 Shorts)
-- story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.44, 1 Shorts)
+- story: heavy rocket launch, onboard camera, spacecraft separation (-0.47, 1 Shorts)
+- story: historic rocket test stand implosion (-0.45, 1 Shorts)
+- story: missing boaters clinging to a capsized hull (-0.44, 1 Shorts)
+- story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.43, 1 Shorts)
 - story: flood hoist camera: basket and rescue swimmer lift two survivors out of a flooded texas street after tropical depression imelda (-0.42, 1 Shorts)
-- story: astronauts behind the moon watch a total solar eclipse for 54 minutes, corona streamers and earthshine, crew photos (-0.42, 1 Shorts)
 
 ## Best Shorts
 - Raft in heavy seas, 40 miles out: 174696 views, 102% watched
-- A-10 lands on a Michigan highway: 39274 views, 108% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117619 views, 84% watched
-- Jumping off a C-130 ramp over Poland: 41500 views, 93% watched
-- B-52s take off into Alaska cloud: 22501 views, 106% watched
+- A-10 lands on a Michigan highway: 39363 views, 108% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117642 views, 84% watched
+- Jumping off a C-130 ramp over Poland: 41772 views, 93% watched
+- B-52s take off into Alaska cloud: 22960 views, 106% watched
 
 ## Weakest Shorts
-- Clinging to a flipped boat 12 miles out: 33 views, 64% watched
 - Saturn V test tower comes down: 60 views, 49% watched
+- Falcon Heavy sends a probe to Jupiter: 512 views, 0% watched
 - Russian jet dumps fuel on a US drone: 27 views, 60% watched
 - Warship on fire at the pier: 31 views, 51% watched
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
 
 ## QA rejections this week (do not repeat these)
-- ccf-20261218-14: Routine MH-60S launch from the signalman's GoPro: no danger or turn, soft SD footage, helicopter cut off in the opening frame. Dropped.
-- ccf-20261218-22: Source aircraft video is heavily compressed and smeared; the boat and men are unreadable in most frames. Dropped.
 - ccf-20261218-26: 30 s source of distant bomb splashes; Short already uses nearly all of it, with a letterboxed tiny-ship shot and the same far-off splash repeated for 8 s. No recut can fix it.
 - ccf-20261218-27: Only one 4 s takeoff run exists in the 73 s source and the jet is never seen airborne; the rest is a parked F-35 and helicopters, so the payoff line plays over a stationary jet. Routine flight ops below the viral bar.
 - ccf-20261218-37: Calm Arctic hoist and rappel training: clean footage, but no visible danger and the outcome is just 'they ran their drills'. Fails the viral bar for a routine hoist.
@@ -52,3 +50,5 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261219-26: Split-screen cockpit cams with burned-in source labels across the top; half the frame is a masked, visored face that goes dark at the end. A friendly seat swap with no danger and no real resolution.
 - ccf-20261219-28: Wide shots only, so the returning booster is a tiny speck for most of the Short and the landing is barely visible. Same story type as -21, which tells it far better with a tight long-lens track.
 - ccf-20261219-32: Mostly taxiing in fog; the outcome line says it lifted off over taxi shots, and the only liftoff footage fades to blank gray. Dropped.
+- ccf-20261220-04: Clean cockpit footage, but it is the same Thunderbirds cockpit formation story as ccf-20261220-01 and several cockpit airshow Shorts already waiting (-19-05, -19-08, -18-08), with no turn or stakes. Dropped for variety.
+- ccf-20261220-08: Pretty F-22 vapor shots but no stakes, a flag and crowd caps shot in the middle, and it repeats the F-22 airshow Shorts already waiting (-19-33, -19-42, -20-20). Dropped for variety.
