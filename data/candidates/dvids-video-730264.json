@@ -1,60 +1,61 @@
 {
-  "asset_id": "video:730264",
-  "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": "editor websearch",
-  "title": "VIDEO: Coast Guard Cutter Bertholf crews interdict suspected low-profile go-fast drug-smuggling vessel in the Eastern Pacific Ocean",
-  "description": "Coast Guard Cutter Bertholf (WMSL 750) boarding teams interdict a low-profile go-fast vessel while patrolling international waters of the Eastern Pacific Ocean, seizing more than 3,100 pounds of suspected cocaine, Nov. 4, 2019. Purpose-built vessels like this are designed to smuggle large amounts of contraband while evading detection by law enforcement personnel due to their camouflaged appearance and low profile. U.S. Coast Guard video.",
-  "keywords": "",
-  "date": "11.04.2019",
-  "branch": "",
-  "unit_name": "",
-  "credit": "",
-  "page_url": "https://www.dvidshub.net/video/730264/video-coast-guard-cutter-bertholf-crews-interdict-suspected-low-profile-go-fast-drug-smuggling-vessel-eastern-pacific-ocean",
-  "via": "DVIDS",
-  "license": "Public domain (U.S. government work)",
-  "location": {
-    "text": "PACIFIC OCEAN"
-  },
-  "time_start": 0.0,
-  "id": "dvids-video-730264",
-  "status": "new",
-  "harvested_at": "2026-12-20T04:41:42Z",
-  "duration": 187.8,
-  "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1912/DOD_107537401/DOD_107537401-1024x576-1769k.mp4",
-    "width": 1024,
-    "height": 576
-  },
-  "transcript_source": "whisper",
-  "transcript": [],
-  "scene_cuts": [
-    31.06,
-    42.76,
-    76.19
-  ],
-  "drama_score": 100,
-  "audio": {
-    "silence_starts": [],
-    "silence_ends": []
-  },
-  "sheet": "data/candidates/dvids-video-730264.jpg",
-  "sheet_times": [
-    5.85,
-    17.56,
-    29.27,
-    40.97,
-    52.68,
-    64.38,
-    76.09,
-    87.8,
-    99.5,
-    111.21,
-    122.91,
-    134.62,
-    146.33,
-    158.03,
-    169.74,
-    181.44
-  ]
+ "asset_id": "video:730264",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor websearch",
+ "title": "VIDEO: Coast Guard Cutter Bertholf crews interdict suspected low-profile go-fast drug-smuggling vessel in the Eastern Pacific Ocean",
+ "description": "Coast Guard Cutter Bertholf (WMSL 750) boarding teams interdict a low-profile go-fast vessel while patrolling international waters of the Eastern Pacific Ocean, seizing more than 3,100 pounds of suspected cocaine, Nov. 4, 2019. Purpose-built vessels like this are designed to smuggle large amounts of contraband while evading detection by law enforcement personnel due to their camouflaged appearance and low profile. U.S. Coast Guard video.",
+ "keywords": "",
+ "date": "11.04.2019",
+ "branch": "",
+ "unit_name": "",
+ "credit": "",
+ "page_url": "https://www.dvidshub.net/video/730264/video-coast-guard-cutter-bertholf-crews-interdict-suspected-low-profile-go-fast-drug-smuggling-vessel-eastern-pacific-ocean",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "location": {
+  "text": "PACIFIC OCEAN"
+ },
+ "time_start": 0.0,
+ "id": "dvids-video-730264",
+ "status": "passed_over",
+ "harvested_at": "2026-12-20T04:41:42Z",
+ "duration": 187.8,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/1912/DOD_107537401/DOD_107537401-1024x576-1769k.mp4",
+  "width": 1024,
+  "height": 576
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  31.06,
+  42.76,
+  76.19
+ ],
+ "drama_score": 100,
+ "audio": {
+  "silence_starts": [],
+  "silence_ends": []
+ },
+ "sheet": "data/candidates/dvids-video-730264.jpg",
+ "sheet_times": [
+  5.85,
+  17.56,
+  29.27,
+  40.97,
+  52.68,
+  64.38,
+  76.09,
+  87.8,
+  99.5,
+  111.21,
+  122.91,
+  134.62,
+  146.33,
+  158.03,
+  169.74,
+  181.44
+ ],
+ "pass_reason": "helmet-cam low-profile chase already told in ccf-20261217-16; 720p max"
 }

@@ -1,0 +1,63 @@
+{
+ "asset_id": "video:1013619",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor websearch",
+ "title": "Starlink 10-50 Launches from Cape Canaveral Space Force Station",
+ "description": "A Falcon 9 rocket carrying the Starlink 10-50 mission successfully launches from Space Launch Complex 40 at Cape Canaveral Space Force Station, Florida, on July 5, 2026. Following liftoff, the Falcon 9 deployed 29 Starlink satellites into low Earth orbit, with the first stage booster landing on the A Shortfall of Gravitas droneship in the Atlantic Ocean. (U.S. Space Force video by Gwendolyn Kurzen)",
+ "keywords": "",
+ "date": "07.05.2026",
+ "branch": "",
+ "unit_name": "",
+ "credit": "Video by Gwendolyn Kurzen, Space Launch Delta 45",
+ "page_url": "https://www.dvidshub.net/video/1013619/starlink-10-50-launches-cape-canaveral-space-force-station",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "location": {
+  "text": "FLORIDA, US"
+ },
+ "time_start": 0.0,
+ "id": "dvids-video-1013619",
+ "status": "passed_over",
+ "harvested_at": "2026-12-20T08:42:55Z",
+ "duration": 27.32,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2607/DOD_111821897/DOD_111821897.mp4",
+  "width": 1920,
+  "height": 1080
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [],
+ "drama_score": 37,
+ "audio": {
+  "silence_starts": [
+   0.0,
+   25.3
+  ],
+  "silence_ends": [
+   5.4,
+   27.3
+  ]
+ },
+ "sheet": "data/candidates/dvids-video-1013619.jpg",
+ "sheet_times": [
+  0.84,
+  2.51,
+  4.19,
+  5.87,
+  7.54,
+  9.22,
+  10.9,
+  12.57,
+  14.25,
+  15.92,
+  17.6,
+  19.28,
+  20.95,
+  22.63,
+  24.3,
+  25.98
+ ],
+ "pass_reason": "only about 15 s of distant launch between title cards; Falcon 9 launches plentiful"
+}
