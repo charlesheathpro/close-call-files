@@ -1,14 +1,14 @@
 {
- "at": "2026-12-20T14:30:00Z",
+ "at": "2026-12-20T18:25:00Z",
  "healthy": true,
  "numbers": {
-  "passed": 217,
-  "needs_qa": 5,
-  "scheduled_next_48h": 9,
+  "passed": 220,
+  "needs_qa": 0,
+  "scheduled_next_48h": 7,
   "scheduled_by_day_mt": {
    "2026-12-20": 10,
    "2026-12-21": 1
   }
  },
- "notes": "Dec 21 (MT) shortfall is YouTube's uploadLimitExceeded cap until 2026-12-21T05:07Z; upload watch run still in progress and will fill it. 217 passed waiting, so no editor pass. Builds clean, stats 13:41Z, harvest 2026-12-19T15:32Z (DVIDS blocked), no auth alerts."
+ "notes": "Dec 21 (MT) shortfall is YouTube's daily uploadLimitExceeded cap until 2026-12-21T05:07Z; the first upload run after that fills it from 220 passed waiting, so no editor pass. Builds clean, harvest 15:55Z (150 new), upload run landed 17:41Z, no auth or upload_error alerts."
 }
