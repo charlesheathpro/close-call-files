@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-20T02:17:43Z from 462 Shorts older than 48 hours)
+# Playbook (computed 2026-12-20T09:12:01Z from 462 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -6,16 +6,16 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.65, 1 Shorts)
 - story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.54, 1 Shorts)
 - story: first ever military jet landing on a u.s. public highway, cockpit camera (+0.54, 1 Shorts)
+- story: bomber takeoff and landing in bad weather (+0.46, 1 Shorts)
 - story: green berets and polish paratroopers jump from a c-130, side door static line and ramp free fall, helmet cameras (+0.46, 1 Shorts)
-- story: bomber takeoff and landing in bad weather (+0.45, 1 Shorts)
 - story: army engineers' demolition training ends in a record blast (+0.43, 1 Shorts)
 - story: pararescue team parachutes from an hc-130j into the open north pacific to reach a sick sailor (+0.43, 1 Shorts)
-- story: nasa engineer rides the back seat of an f/a-18: afterburner takeoff, roll and loop, cockpit camera (+0.42, 1 Shorts)
+- story: helicopter follows a suspected drug boat carving circles at sea (+0.42, 1 Shorts)
 
 ## Do less of
-- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.52, 1 Shorts)
 - story: dog hoist from sinking boat (-0.52, 1 Shorts)
-- story: fighter intercept damages a drone, onboard camera (-0.49, 1 Shorts)
+- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.51, 1 Shorts)
+- story: fighter intercept damages a drone, onboard camera (-0.48, 1 Shorts)
 - story: historic rocket test stand implosion (-0.46, 1 Shorts)
 - story: missing boaters clinging to a capsized hull (-0.45, 1 Shorts)
 - story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.44, 1 Shorts)
@@ -24,10 +24,10 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 
 ## Best Shorts
 - Raft in heavy seas, 40 miles out: 174696 views, 102% watched
-- A-10 lands on a Michigan highway: 39235 views, 108% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117583 views, 84% watched
-- Jumping off a C-130 ramp over Poland: 41032 views, 93% watched
-- B-52s take off into Alaska cloud: 20326 views, 106% watched
+- A-10 lands on a Michigan highway: 39274 views, 108% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117619 views, 84% watched
+- Jumping off a C-130 ramp over Poland: 41500 views, 93% watched
+- B-52s take off into Alaska cloud: 22501 views, 106% watched
 
 ## Weakest Shorts
 - Clinging to a flipped boat 12 miles out: 33 views, 64% watched
@@ -37,10 +37,6 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
 
 ## QA rejections this week (do not repeat these)
-- ccf-20261217-10: Striking opening, but the whole 22 s source is one continuous shot of the boat, which is wider than the vertical crop so the bow is cut off throughout. The engine failure, bailing and rescue are not on screen, so most lines play over the same unrelated frame.
-- ccf-20261217-23: Almost all ground-level taxiing; takeoffs are tiny dots in the vertical crop and nothing shows danger. Fails the viral bar.
-- ccf-20261217-24: One fixed bow camera for the whole Short, source is 22.7 s and the Short is under 20 s; ice breaking is mild, no cuts possible.
-- ccf-20261218-06: Story is strong but the sinking footage is a dark, distant sliver; the opening and final 10 s are mostly black frame with the ship cut off at the top. Dropped.
 - ccf-20261218-14: Routine MH-60S launch from the signalman's GoPro: no danger or turn, soft SD footage, helicopter cut off in the opening frame. Dropped.
 - ccf-20261218-22: Source aircraft video is heavily compressed and smeared; the boat and men are unreadable in most frames. Dropped.
 - ccf-20261218-26: 30 s source of distant bomb splashes; Short already uses nearly all of it, with a letterboxed tiny-ship shot and the same far-off splash repeated for 8 s. No recut can fix it.
@@ -52,6 +48,7 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261219-07: Helmet-cam boarding is mostly shaky close-ups of white deck and hull with no clear peak, the opener is a distant boat from our bow, and the cabin-roof climb is not readable on screen. Dropped: the clip itself cannot carry a Short.
 - ccf-20261219-16: One static cabin helmet-cam angle of jumpers at the door for most of the Short (about 5 to 28 s barely changes), 'Then the door was empty' plays over jumpers still in the door, and it repeats the stronger C-130J HALO story in -17.
 - ccf-20261219-19: Calm bale recovery: opens on two crew sitting on a boat, no chase or danger on screen, and the same Eastern Pacific drug-bust story is told better by the chase footage in -20.
-
-## Changed tonight
-- query weights for 164 searches
+- ccf-20261219-24: Source has only about 7 seconds of actual launch; the rest is an idle pad from across the water, so lines 2 to 4 sit on a still pad or a smoke column with no rocket. No danger or turn.
+- ccf-20261219-26: Split-screen cockpit cams with burned-in source labels across the top; half the frame is a masked, visored face that goes dark at the end. A friendly seat swap with no danger and no real resolution.
+- ccf-20261219-28: Wide shots only, so the returning booster is a tiny speck for most of the Short and the landing is barely visible. Same story type as -21, which tells it far better with a tight long-lens track.
+- ccf-20261219-32: Mostly taxiing in fog; the outcome line says it lifted off over taxi shots, and the only liftoff footage fades to blank gray. Dropped.
