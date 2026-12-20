@@ -1,63 +1,64 @@
 {
-  "asset_id": "video:543259",
-  "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": "editor websearch",
-  "title": "B-52 Stratofortress takeoff 1",
-  "description": "B-roll footage of a B-52 Stratofortress during takeoff. This aircraft is assigned to the 5th Bomb Wing, Minot Air Force Base, North Dakota.\n\n(U.S. Air Force Video by 5th Bomb Wing Public Affairs.)",
-  "keywords": "",
-  "date": "08.10.2017",
-  "branch": "",
-  "unit_name": "",
-  "credit": "",
-  "page_url": "https://www.dvidshub.net/video/543259/b-52-stratofortress-takeoff-1",
-  "via": "DVIDS",
-  "license": "Public domain (U.S. government work)",
-  "location": {
-    "text": "US"
-  },
-  "time_start": 0.0,
-  "id": "dvids-video-543259",
-  "status": "new",
-  "harvested_at": "2026-12-20T04:54:27Z",
-  "duration": 64.26,
-  "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1708/DOD_104707318/DOD_104707318-1024x576-1769k.mp4",
-    "width": 1024,
-    "height": 576
-  },
-  "transcript_source": "whisper",
-  "transcript": [],
-  "scene_cuts": [
-    40.51,
-    52.45
+ "asset_id": "video:543259",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor websearch",
+ "title": "B-52 Stratofortress takeoff 1",
+ "description": "B-roll footage of a B-52 Stratofortress during takeoff. This aircraft is assigned to the 5th Bomb Wing, Minot Air Force Base, North Dakota.\n\n(U.S. Air Force Video by 5th Bomb Wing Public Affairs.)",
+ "keywords": "",
+ "date": "08.10.2017",
+ "branch": "",
+ "unit_name": "",
+ "credit": "",
+ "page_url": "https://www.dvidshub.net/video/543259/b-52-stratofortress-takeoff-1",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "location": {
+  "text": "US"
+ },
+ "time_start": 0.0,
+ "id": "dvids-video-543259",
+ "status": "passed_over",
+ "harvested_at": "2026-12-20T04:54:27Z",
+ "duration": 64.26,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/1708/DOD_104707318/DOD_104707318-1024x576-1769k.mp4",
+  "width": 1024,
+  "height": 576
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  40.51,
+  52.45
+ ],
+ "drama_score": 78,
+ "audio": {
+  "silence_starts": [
+   0.0
   ],
-  "drama_score": 78,
-  "audio": {
-    "silence_starts": [
-      0.0
-    ],
-    "silence_ends": [
-      40.5
-    ]
-  },
-  "sheet": "data/candidates/dvids-video-543259.jpg",
-  "sheet_times": [
-    1.99,
-    5.98,
-    9.96,
-    13.95,
-    17.93,
-    21.92,
-    25.9,
-    29.89,
-    33.87,
-    37.86,
-    41.84,
-    45.82,
-    49.81,
-    53.79,
-    57.78,
-    61.76
+  "silence_ends": [
+   40.5
   ]
+ },
+ "sheet": "data/candidates/dvids-video-543259.jpg",
+ "sheet_times": [
+  1.99,
+  5.98,
+  9.96,
+  13.95,
+  17.93,
+  21.92,
+  25.9,
+  29.89,
+  33.87,
+  37.86,
+  41.84,
+  45.82,
+  49.81,
+  53.79,
+  57.78,
+  61.76
+ ],
+ "pass_reason": "routine single B-52 takeoff b-roll, distant"
 }

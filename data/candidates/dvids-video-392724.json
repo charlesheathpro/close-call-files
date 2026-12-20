@@ -1,0 +1,66 @@
+{
+ "asset_id": "video:392724",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor websearch",
+ "title": "B-1 Night Take-Off at Al Udeid Air Base",
+ "description": "A B-1B Lancer with the 34th Expeditionary Bomb Squadron deployed to Al Udeid Air Base in support of operations Inherent Resolve and Freedom's sentinel takes off at night.",
+ "keywords": "",
+ "date": "02.25.2015",
+ "branch": "",
+ "unit_name": "",
+ "credit": "",
+ "page_url": "https://www.dvidshub.net/video/392724/b-1-night-take-off-al-udeid-air-base",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "location": {
+  "text": "QA"
+ },
+ "time_start": 0.0,
+ "id": "dvids-video-392724",
+ "status": "passed_over",
+ "harvested_at": "2026-12-20T05:17:47Z",
+ "duration": 105.97,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/1502/DOD_102261705/DOD_102261705-1024x576-1769k.mp4",
+  "width": 1024,
+  "height": 576
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  68.1,
+  103.97
+ ],
+ "drama_score": 34,
+ "audio": {
+  "silence_starts": [
+   0.0,
+   104.0
+  ],
+  "silence_ends": [
+   4.1,
+   106.0
+  ]
+ },
+ "sheet": "data/candidates/dvids-video-392724.jpg",
+ "sheet_times": [
+  3.3,
+  9.89,
+  16.48,
+  23.07,
+  29.66,
+  36.26,
+  42.85,
+  49.44,
+  56.03,
+  62.62,
+  69.22,
+  75.81,
+  82.4,
+  88.99,
+  95.58,
+  102.18
+ ],
+ "pass_reason": "night takeoff, mostly dark 576p"
+}
