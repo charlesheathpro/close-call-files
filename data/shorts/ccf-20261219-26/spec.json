@@ -131,5 +131,7 @@
   }
  ],
  "revision": 1,
- "preview_ok": "Source is a side-by-side split screen; the REUSED overlap is the other half of the frame (the other pilot, crop_x 0.75 vs 0.25), so no footage repeats"
+ "preview_ok": "Source is a side-by-side split screen; the REUSED overlap is the other half of the frame (the other pilot, crop_x 0.75 vs 0.25), so no footage repeats",
+ "status": "dropped",
+ "drop_reason": "QA: misses the viral bar whatever the cut; burned-in labels cannot be cropped out."
 }
