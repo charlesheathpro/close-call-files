@@ -1,75 +1,76 @@
 {
-  "asset_id": "video:768299",
-  "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": "editor direct pick",
-  "title": "Coast Guard offloads $48 million in cocaine, disembarks 6 suspected smugglers in Puerto Rico, following 2 interdictions in the Caribbean Sea",
-  "description": "The crew of the Coast Guard Cutter Heriberto Hernandez (WPC-1114) offloads 62 bales of cocaine weighing 1,981 kilograms and one 28-kilogram bale of amphetamines at Sector San Juan Oct. 2, 2020, following two seperate interdictions of smuggling go-fast vessels in the Caribbean Sea. The HNLMS Groningen carried out the most recent interdiction Sept. 28, 2020, while the cutter Heriberto Hernandez carried out the second interdiction Sept. 26, 2020.  Federal law enforcement agents received custody of the $48 million drug shipment and six male-suspected smugglers apprehended in both cases.  (U.S. Coast Guard photo by Ricardo Castrodad).",
-  "keywords": "",
-  "date": "2020-10-02T00:00:00",
-  "branch": "",
-  "unit_name": "U.S. Coast Guard PADET San Juan",
-  "credit": "Ricardo Castrodad",
-  "attribution": "Video by Ricardo Castrodad, U.S. Coast Guard PADET San Juan, via DVIDS",
-  "category": "B-Roll",
-  "virin": "201002-G-KA744-1009",
-  "location": {
-    "city": "SAN JUAN, PR"
-  },
-  "page_url": "https://www.dvidshub.net/video/768299/coast-guard-offloads-48-million-cocaine-disembarks-6-suspected-smugglers-puerto-rico-following-2-interdictions-caribbean",
-  "via": "DVIDS",
-  "license": "Public domain (U.S. government work)",
-  "time_start": 0.0,
-  "public_domain_on_page": true,
-  "id": "dvids-video-768299",
-  "status": "new",
-  "harvested_at": "2026-12-20T01:25:16Z",
-  "duration": 100.52,
-  "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2010/DOD_108008296/DOD_108008296.mp4",
-    "width": 1920,
-    "height": 1080
-  },
-  "transcript_source": "whisper",
-  "transcript": [],
-  "scene_cuts": [
-    2.32,
-    6.77,
-    15.27,
-    23.02,
-    27.18,
-    39.04,
-    49.37,
-    59.79,
-    80.46,
-    92.38
+ "asset_id": "video:768299",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor direct pick",
+ "title": "Coast Guard offloads $48 million in cocaine, disembarks 6 suspected smugglers in Puerto Rico, following 2 interdictions in the Caribbean Sea",
+ "description": "The crew of the Coast Guard Cutter Heriberto Hernandez (WPC-1114) offloads 62 bales of cocaine weighing 1,981 kilograms and one 28-kilogram bale of amphetamines at Sector San Juan Oct. 2, 2020, following two seperate interdictions of smuggling go-fast vessels in the Caribbean Sea. The HNLMS Groningen carried out the most recent interdiction Sept. 28, 2020, while the cutter Heriberto Hernandez carried out the second interdiction Sept. 26, 2020.  Federal law enforcement agents received custody of the $48 million drug shipment and six male-suspected smugglers apprehended in both cases.  (U.S. Coast Guard photo by Ricardo Castrodad).",
+ "keywords": "",
+ "date": "2020-10-02T00:00:00",
+ "branch": "",
+ "unit_name": "U.S. Coast Guard PADET San Juan",
+ "credit": "Ricardo Castrodad",
+ "attribution": "Video by Ricardo Castrodad, U.S. Coast Guard PADET San Juan, via DVIDS",
+ "category": "B-Roll",
+ "virin": "201002-G-KA744-1009",
+ "location": {
+  "city": "SAN JUAN, PR"
+ },
+ "page_url": "https://www.dvidshub.net/video/768299/coast-guard-offloads-48-million-cocaine-disembarks-6-suspected-smugglers-puerto-rico-following-2-interdictions-caribbean",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "time_start": 0.0,
+ "public_domain_on_page": true,
+ "id": "dvids-video-768299",
+ "status": "passed_over",
+ "harvested_at": "2026-12-20T01:25:16Z",
+ "duration": 100.52,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2010/DOD_108008296/DOD_108008296.mp4",
+  "width": 1920,
+  "height": 1080
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  2.32,
+  6.77,
+  15.27,
+  23.02,
+  27.18,
+  39.04,
+  49.37,
+  59.79,
+  80.46,
+  92.38
+ ],
+ "drama_score": 100,
+ "audio": {
+  "silence_starts": [
+   92.4
   ],
-  "drama_score": 100,
-  "audio": {
-    "silence_starts": [
-      92.4
-    ],
-    "silence_ends": [
-      100.5
-    ]
-  },
-  "sheet": "data/candidates/dvids-video-768299.jpg",
-  "sheet_times": [
-    3.13,
-    9.38,
-    15.63,
-    21.88,
-    28.13,
-    34.38,
-    40.63,
-    46.89,
-    53.14,
-    59.39,
-    65.64,
-    71.89,
-    78.14,
-    84.39,
-    90.64,
-    96.9
+  "silence_ends": [
+   100.5
   ]
+ },
+ "sheet": "data/candidates/dvids-video-768299.jpg",
+ "sheet_times": [
+  3.13,
+  9.38,
+  15.63,
+  21.88,
+  28.13,
+  34.38,
+  40.63,
+  46.89,
+  53.14,
+  59.39,
+  65.64,
+  71.89,
+  78.14,
+  84.39,
+  90.64,
+  96.9
+ ],
+ "pass_reason": "calm cocaine offload at a pier"
 }

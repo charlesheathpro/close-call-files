@@ -1,79 +1,80 @@
 {
-  "asset_id": "video:735067",
-  "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": "editor direct pick",
-  "title": "SPIE rigging with 12th Marine Regiment, 3rd Marine Division",
-  "description": "U.S. Marines with 12th Marine Regiment, 3rd Marine Division conduct a special patrol insertion /extraction (SPIE) exercise from a CH-53E Super Stallion helicopter on Camp Hansen, Okinawa, Japan, Jan. 14, 2020. SPIE rigging techniques are used to rapidly insert and extract Marines when a landing zone is unavailable. (U.S. Marine Corps video by Cpl. Kallahan Morris)",
-  "keywords": "",
-  "date": "2020-01-14T00:00:00",
-  "branch": "",
-  "unit_name": "3d Marine Division",
-  "credit": "Cpl. Kallahan Morris",
-  "attribution": "Video by Cpl. Kallahan Morris, 3d Marine Division, via DVIDS",
-  "category": "Video Productions",
-  "virin": "200118-M-KM064-001",
-  "location": {
-    "city": "OKINAWA, JP"
-  },
-  "page_url": "https://www.dvidshub.net/video/735067/spie-rigging-with-12th-marine-regiment-3rd-marine-division",
-  "via": "DVIDS",
-  "license": "Public domain (U.S. government work)",
-  "time_start": 0.0,
-  "public_domain_on_page": true,
-  "id": "dvids-video-735067",
-  "status": "new",
-  "harvested_at": "2026-12-20T01:25:31Z",
-  "duration": 56.73,
-  "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2001/DOD_107594620/DOD_107594620.mp4",
-    "width": 1920,
-    "height": 1080
-  },
-  "transcript_source": "whisper",
-  "transcript": [],
-  "scene_cuts": [
-    3.8,
-    7.22,
-    9.26,
-    11.89,
-    13.6,
-    16.73,
-    19.23,
-    22.77,
-    24.94,
-    27.9,
-    46.5,
-    54.1
+ "asset_id": "video:735067",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor direct pick",
+ "title": "SPIE rigging with 12th Marine Regiment, 3rd Marine Division",
+ "description": "U.S. Marines with 12th Marine Regiment, 3rd Marine Division conduct a special patrol insertion /extraction (SPIE) exercise from a CH-53E Super Stallion helicopter on Camp Hansen, Okinawa, Japan, Jan. 14, 2020. SPIE rigging techniques are used to rapidly insert and extract Marines when a landing zone is unavailable. (U.S. Marine Corps video by Cpl. Kallahan Morris)",
+ "keywords": "",
+ "date": "2020-01-14T00:00:00",
+ "branch": "",
+ "unit_name": "3d Marine Division",
+ "credit": "Cpl. Kallahan Morris",
+ "attribution": "Video by Cpl. Kallahan Morris, 3d Marine Division, via DVIDS",
+ "category": "Video Productions",
+ "virin": "200118-M-KM064-001",
+ "location": {
+  "city": "OKINAWA, JP"
+ },
+ "page_url": "https://www.dvidshub.net/video/735067/spie-rigging-with-12th-marine-regiment-3rd-marine-division",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "time_start": 0.0,
+ "public_domain_on_page": true,
+ "id": "dvids-video-735067",
+ "status": "passed_over",
+ "harvested_at": "2026-12-20T01:25:31Z",
+ "duration": 56.73,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2001/DOD_107594620/DOD_107594620.mp4",
+  "width": 1920,
+  "height": 1080
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  3.8,
+  7.22,
+  9.26,
+  11.89,
+  13.6,
+  16.73,
+  19.23,
+  22.77,
+  24.94,
+  27.9,
+  46.5,
+  54.1
+ ],
+ "drama_score": 100,
+ "audio": {
+  "silence_starts": [
+   0.0,
+   53.4
   ],
-  "drama_score": 100,
-  "audio": {
-    "silence_starts": [
-      0.0,
-      53.4
-    ],
-    "silence_ends": [
-      0.7,
-      56.7
-    ]
-  },
-  "sheet": "data/candidates/dvids-video-735067.jpg",
-  "sheet_times": [
-    1.76,
-    5.27,
-    8.79,
-    12.3,
-    15.81,
-    19.33,
-    22.84,
-    26.36,
-    29.87,
-    33.38,
-    36.9,
-    40.41,
-    43.93,
-    47.44,
-    50.95,
-    54.47
+  "silence_ends": [
+   0.7,
+   56.7
   ]
+ },
+ "sheet": "data/candidates/dvids-video-735067.jpg",
+ "sheet_times": [
+  1.76,
+  5.27,
+  8.79,
+  12.3,
+  15.81,
+  19.33,
+  22.84,
+  26.36,
+  29.87,
+  33.38,
+  36.9,
+  40.41,
+  43.93,
+  47.44,
+  50.95,
+  54.47
+ ],
+ "pass_reason": "SPIE ran Dec 18"
 }
