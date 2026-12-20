@@ -1,63 +1,64 @@
 {
-  "asset_id": "video:1033016",
-  "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": "editor-manual",
-  "title": "Anchor Drop Test",
-  "description": "U.S. Navy video showcasing an anchor drop test aboard Nimitz-class aircraft carrier USS Dwight D. Eisenhower (CVN 69), Jul. 27, 2026. Eisenhower is underway in the Atlantic Ocean conducting ammunition onload. (U.S. Navy video by Mass Communication Specialist 3rd Class Theodore Morrison)",
-  "keywords": "",
-  "date": "07.27.2026",
-  "branch": "",
-  "unit_name": "",
-  "credit": "Video by Petty Officer 3rd Class Theodore Morrison, USS Dwight D. Eisenhower (CVN 69)",
-  "location": {
-    "text": "AT SEA"
-  },
-  "page_url": "https://www.dvidshub.net/video/1033016",
-  "via": "DVIDS",
-  "license": "Public domain (U.S. government work)",
-  "time_start": 0.0,
-  "id": "dvids-video-1033016",
-  "status": "new",
-  "harvested_at": "2026-12-20T13:10:42Z",
-  "duration": 24.73,
-  "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112213058/DOD_112213058.mp4",
-    "width": 1080,
-    "height": 1920
-  },
-  "transcript_source": "whisper",
-  "transcript": [],
-  "scene_cuts": [
-    0.2,
-    0.23,
-    0.73,
-    1.28,
-    1.78,
-    7.17
-  ],
-  "drama_score": 100,
-  "audio": {
-    "silence_starts": [],
-    "silence_ends": []
-  },
-  "sheet": "data/candidates/dvids-video-1033016.jpg",
-  "sheet_times": [
-    0.76,
-    2.27,
-    3.79,
-    5.3,
-    6.82,
-    8.33,
-    9.84,
-    11.36,
-    12.87,
-    14.39,
-    15.9,
-    17.42,
-    18.93,
-    20.45,
-    21.96,
-    23.48
-  ]
+ "asset_id": "video:1033016",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor-manual",
+ "title": "Anchor Drop Test",
+ "description": "U.S. Navy video showcasing an anchor drop test aboard Nimitz-class aircraft carrier USS Dwight D. Eisenhower (CVN 69), Jul. 27, 2026. Eisenhower is underway in the Atlantic Ocean conducting ammunition onload. (U.S. Navy video by Mass Communication Specialist 3rd Class Theodore Morrison)",
+ "keywords": "",
+ "date": "07.27.2026",
+ "branch": "",
+ "unit_name": "",
+ "credit": "Video by Petty Officer 3rd Class Theodore Morrison, USS Dwight D. Eisenhower (CVN 69)",
+ "location": {
+  "text": "AT SEA"
+ },
+ "page_url": "https://www.dvidshub.net/video/1033016",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "time_start": 0.0,
+ "id": "dvids-video-1033016",
+ "status": "passed_over",
+ "harvested_at": "2026-12-20T13:10:42Z",
+ "duration": 24.73,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112213058/DOD_112213058.mp4",
+  "width": 1080,
+  "height": 1920
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  0.2,
+  0.23,
+  0.73,
+  1.28,
+  1.78,
+  7.17
+ ],
+ "drama_score": 100,
+ "audio": {
+  "silence_starts": [],
+  "silence_ends": []
+ },
+ "sheet": "data/candidates/dvids-video-1033016.jpg",
+ "sheet_times": [
+  0.76,
+  2.27,
+  3.79,
+  5.3,
+  6.82,
+  8.33,
+  9.84,
+  11.36,
+  12.87,
+  14.39,
+  15.9,
+  17.42,
+  18.93,
+  20.45,
+  21.96,
+  23.48
+ ],
+ "pass_reason": "24 s vertical with a Navy logo overlay from 11 s on; too little clean footage"
 }
