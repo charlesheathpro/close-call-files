@@ -1,63 +1,64 @@
 {
-  "asset_id": "video:562442",
-  "source": "dvids",
-  "lane": "aviation_naval",
-  "matched_query": "editor websearch",
-  "title": "Marines Launch in Amphibious Assault Vehicles from USS Ashland",
-  "description": "Marines assigned to 1st Battalion, 3rd Marines and Combat Assault Battalion, Amphibious Assault Vehicle (AAV) Company, splash off the well deck of the amphibious dock landing ship USS Ashland (LSD 48) in AAVs during Blue Chromite. Blue Chromite is an annual exercise held between the U.S. Navy and U.S. Marine Corps to strengthen interoperability and increase naval integration and proficiencies in amphibious warfare. (U.S. Navy video by Mass Communication Specialist 3rd Class Jonathan Clay/Released)",
-  "keywords": "",
-  "date": "11.02.2017",
-  "branch": "",
-  "unit_name": "",
-  "credit": "",
-  "page_url": "https://www.dvidshub.net/video/562442/marines-launch-amphibious-assault-vehicles-uss-ashland",
-  "via": "DVIDS",
-  "license": "Public domain (U.S. government work)",
-  "location": {
-    "text": "US"
-  },
-  "time_start": 0.0,
-  "id": "dvids-video-562442",
-  "status": "new",
-  "harvested_at": "2026-12-20T05:33:49Z",
-  "duration": 451.33,
-  "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1711/DOD_105038753/DOD_105038753-1024x576-1769k.mp4",
-    "width": 1024,
-    "height": 576
-  },
-  "transcript_source": "whisper",
-  "transcript": [],
-  "scene_cuts": [
-    7.71,
-    34.97,
-    272.07,
-    409.91,
-    415.42,
-    430.73
-  ],
-  "drama_score": 100,
-  "audio": {
-    "silence_starts": [],
-    "silence_ends": []
-  },
-  "sheet": "data/candidates/dvids-video-562442.jpg",
-  "sheet_times": [
-    14.09,
-    42.27,
-    70.44,
-    98.62,
-    126.8,
-    154.97,
-    183.15,
-    211.33,
-    239.5,
-    267.68,
-    295.86,
-    324.03,
-    352.21,
-    380.39,
-    408.56,
-    436.74
-  ]
+ "asset_id": "video:562442",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor websearch",
+ "title": "Marines Launch in Amphibious Assault Vehicles from USS Ashland",
+ "description": "Marines assigned to 1st Battalion, 3rd Marines and Combat Assault Battalion, Amphibious Assault Vehicle (AAV) Company, splash off the well deck of the amphibious dock landing ship USS Ashland (LSD 48) in AAVs during Blue Chromite. Blue Chromite is an annual exercise held between the U.S. Navy and U.S. Marine Corps to strengthen interoperability and increase naval integration and proficiencies in amphibious warfare. (U.S. Navy video by Mass Communication Specialist 3rd Class Jonathan Clay/Released)",
+ "keywords": "",
+ "date": "11.02.2017",
+ "branch": "",
+ "unit_name": "",
+ "credit": "",
+ "page_url": "https://www.dvidshub.net/video/562442/marines-launch-amphibious-assault-vehicles-uss-ashland",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "location": {
+  "text": "US"
+ },
+ "time_start": 0.0,
+ "id": "dvids-video-562442",
+ "status": "passed_over",
+ "harvested_at": "2026-12-20T05:33:49Z",
+ "duration": 451.33,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/1711/DOD_105038753/DOD_105038753-1024x576-1769k.mp4",
+  "width": 1024,
+  "height": 576
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  7.71,
+  34.97,
+  272.07,
+  409.91,
+  415.42,
+  430.73
+ ],
+ "drama_score": 100,
+ "audio": {
+  "silence_starts": [],
+  "silence_ends": []
+ },
+ "sheet": "data/candidates/dvids-video-562442.jpg",
+ "sheet_times": [
+  14.09,
+  42.27,
+  70.44,
+  98.62,
+  126.8,
+  154.97,
+  183.15,
+  211.33,
+  239.5,
+  267.68,
+  295.86,
+  324.03,
+  352.21,
+  380.39,
+  408.56,
+  436.74
+ ],
+ "pass_reason": "576p view from the well deck where the AAVs are specks; second well deck launch today"
 }
