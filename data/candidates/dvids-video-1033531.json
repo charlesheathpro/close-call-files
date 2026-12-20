@@ -1,29 +1,111 @@
 {
   "asset_id": "video:1033531",
   "source": "dvids",
-  "lane": "aviation_naval",
+  "lane": "rescue",
+  "matched_query": "rescue",
   "title": "U.S. Coast Guard rescues missing hiker",
   "description": "U.S. Coast Guard Air Station Traverse City flight crew hoisted a missing hiker to safety on Isle Royale, Michigan, Sep. 12, 2026. The man, 70, was hiking when he was reported as missing for a week before being located and rescued. (U.S. Coast Guard video by Petty Officer 3rd Class Michael Lauofo)",
-  "credit": "U.S. Coast Guard video by Petty Officer 3rd Class Michael Lauofo",
+  "keywords": "Great Lakes, Traverse City, COAST GUARD AVIATION",
+  "date": "2026-09-12T00:00:00-04:00",
+  "date_published": "2026-12-16T15:41:45-05:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Great Lakes",
+  "credit": "Petty Officer 3rd Class Michael Lauofo",
+  "category": "Video Productions",
+  "virin": "260912-G-NB558-1000",
+  "location": {
+    "city": "",
+    "state": "Michigan",
+    "country": "United States",
+    "state_abbreviation": "MI",
+    "country_abbreviation": "US"
+  },
   "page_url": "https://www.dvidshub.net/video/1033531/us-coast-guard-rescues-missing-hiker",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
-  "location_text": "MICHIGAN, US",
-  "info": "VIDEO INFO Date Taken: 09.12.2026 Date Posted: 12.16.2026 15:41 Category: Video Productions Video ID: 1033531 VIRIN: 260912-G-NB558-1000 Filename: DOD_112222005 Length: 00:01:17 Location: MICHIGAN, US Video Analytics Downloads: 2 High-Res. Downloads: 2 PUBLIC DOMAIN   <img src=\"/images/public_domain_logo.png\"",
   "time_start": 0.0,
+  "aspect_ratio": "9:16",
   "id": "dvids-video-1033531",
-  "status": "passed_over",
-  "harvested_at": "2026-12-18T20:46:34Z",
+  "status": "new",
+  "harvested_at": "2026-12-20T15:40:09Z",
   "duration": 77.41,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112222005/DOD_112222005.mp4",
     "width": 1080,
-    "height": 1920
+    "height": 1920,
+    "bitrate": 0,
+    "size": 70152307
   },
-  "transcript_source": "whisper",
-  "transcript": [],
+  "transcript_source": "captions",
+  "transcript": [
+    {
+      "s": 0.16,
+      "e": 2.33,
+      "text": "And waiting on Victor survivors in the"
+    },
+    {
+      "s": 2.33,
+      "e": 3.33,
+      "text": "basket ."
+    },
+    {
+      "s": 7.39,
+      "e": 9.45,
+      "text": "Watch out , you're going up a little"
+    },
+    {
+      "s": 9.45,
+      "e": 9.03,
+      "text": "bit ."
+    },
+    {
+      "s": 31.02,
+      "e": 32.3,
+      "text": "Better take the load ."
+    },
+    {
+      "s": 38.78,
+      "e": 42.39,
+      "text": "Patient halfway up Patient approach the"
+    },
+    {
+      "s": 42.39,
+      "e": 46.38,
+      "text": "cabin door . Patients at the catheter ."
+    },
+    {
+      "s": 52.4,
+      "e": 54.34,
+      "text": "Bring a patient inside the cabin ."
+    },
+    {
+      "s": 65.76,
+      "e": 67.7,
+      "text": "And so the cabin always complete ,"
+    },
+    {
+      "s": 68.07,
+      "e": 70.29,
+      "text": "complete , and I'm gonna get him seated"
+    },
+    {
+      "s": 70.29,
+      "e": 72.29,
+      "text": "real quick . Yes , let me know when"
+    },
+    {
+      "s": 72.29,
+      "e": 74.4,
+      "text": "you're ready for 2 . All right , just"
+    },
+    {
+      "s": 74.4,
+      "e": 74.1,
+      "text": "stand by"
+    }
+  ],
   "scene_cuts": [],
-  "drama_score": 86,
+  "drama_score": 43,
   "audio": {
     "silence_starts": [],
     "silence_ends": []
@@ -46,6 +128,5 @@
     64.89,
     69.7,
     74.51
-  ],
-  "pass_reason": "Pre-edited vertical with burned-in caption cards and blurred bands over most frames; rescues already heavy today"
+  ]
 }
