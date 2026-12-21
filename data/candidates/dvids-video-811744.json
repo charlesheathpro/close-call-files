@@ -1,61 +1,70 @@
 {
- "asset_id": "video:811744",
- "source": "dvids",
- "lane": "hazards",
- "matched_query": "editor websearch",
- "title": "Hurricane Ida",
- "description": "An Air Force Reserve WC-130J Super Hercules aircraft assigned to the 53rd Weather Reconnaissance Squadron at Keesler Air Force Base, Miss., flies through the eye of Hurricane Ida as it makes landfall as a category four storm in Louisiana Aug. 29, 2021. (U.S. Air Force video by Staff Sgt. Kristen Pittman)",
- "keywords": "",
- "date": "08.29.2021",
- "branch": "",
- "unit_name": "",
- "credit": "",
- "page_url": "https://www.dvidshub.net/video/811744/hurricane-ida",
- "via": "DVIDS",
- "license": "Public domain (U.S. government work)",
- "location": {
-  "text": "TEXAS, US"
- },
- "time_start": 0.0,
- "id": "dvids-video-811744",
- "status": "passed_over",
- "harvested_at": "2026-12-20T05:13:24Z",
- "duration": 176.38,
- "source_file": {
-  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2108/DOD_108539673/DOD_108539673-1024x576-1769k.mp4",
-  "width": 1024,
-  "height": 576
- },
- "transcript_source": "whisper",
- "transcript": [],
- "scene_cuts": [],
- "drama_score": 85,
- "audio": {
-  "silence_starts": [
-   0.0
-  ],
-  "silence_ends": [
-   176.4
+  "asset_id": "video:811744",
+  "source": "dvids",
+  "lane": "rescue",
+  "matched_query": "Hurricane Ida",
+  "title": "Hurricane Ida",
+  "description": "An Air Force Reserve WC-130J Super Hercules aircraft assigned to the 53rd Weather Reconnaissance Squadron at Keesler Air Force Base, Miss., flies through the eye of Hurricane Ida as it makes landfall as a category four storm in Louisiana Aug. 29, 2021. (U.S. Air Force video by Staff Sgt. Kristen Pittman)",
+  "keywords": "Hurricane Ida, AFRC, Hurricane season, 403rd Wing, keesler, Hurricane Hunters",
+  "date": "2021-08-29T00:00:00-04:00",
+  "date_published": "2021-08-30T07:53:43-04:00",
+  "branch": "Air Force",
+  "unit_name": "403rd Wing",
+  "credit": "Staff Sgt. Kristen Pittman",
+  "category": "B-Roll",
+  "virin": "210829-F-KV687-1001",
+  "location": {
+    "city": "",
+    "state": "Texas",
+    "country": "United States",
+    "state_abbreviation": "TX",
+    "country_abbreviation": "US"
+  },
+  "page_url": "https://www.dvidshub.net/video/811744/hurricane-ida",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "aspect_ratio": "16:9",
+  "id": "dvids-video-811744",
+  "status": "new",
+  "harvested_at": "2026-12-21T19:56:20Z",
+  "duration": 176.38,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2108/DOD_108539673/DOD_108539673.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 9086,
+    "size": 200569717
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [],
+  "drama_score": 85,
+  "audio": {
+    "silence_starts": [
+      0.0
+    ],
+    "silence_ends": [
+      176.4
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-811744.jpg",
+  "sheet_times": [
+    5.5,
+    16.49,
+    27.48,
+    38.47,
+    49.47,
+    60.46,
+    71.45,
+    82.44,
+    93.44,
+    104.43,
+    115.42,
+    126.41,
+    137.41,
+    148.4,
+    159.39,
+    170.38
   ]
- },
- "sheet": "data/candidates/dvids-video-811744.jpg",
- "sheet_times": [
-  5.5,
-  16.49,
-  27.48,
-  38.47,
-  49.47,
-  60.46,
-  71.45,
-  82.45,
-  93.44,
-  104.43,
-  115.42,
-  126.42,
-  137.41,
-  148.4,
-  159.39,
-  170.39
- ],
- "pass_reason": "576p grey cloud views; hurricane eye Shorts were dropped three times this month"
 }
