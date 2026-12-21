@@ -1,17 +1,17 @@
 {
- "at": "2026-12-21T14:22:20Z",
+ "at": "2026-12-21T18:18:57Z",
  "healthy": true,
  "numbers": {
   "dropped": 358,
   "uploaded": 507,
   "passed": 219,
-  "needs_qa": 0,
+  "needs_qa": 1,
   "needs_build": 0,
-  "scheduled_next_48h": 9,
+  "scheduled_next_48h": 7,
   "scheduled_by_day_mt": {
    "2026-12-21": 10,
    "2026-12-22": 1
   }
  },
- "notes": "Dec 21 (MT) fully scheduled. Dec 22 has 1 because YouTube's uploadLimitExceeded cap is active until 2026-12-22T05:18Z; 219 passed Shorts waiting, so an editor pass would not add slots. Harvest 05:21Z, uploads, builds and stats landing; no auth or upload_error alerts."
+ "notes": "Dec 21 (MT) fully scheduled. Dec 22 has 1 because YouTube's uploadLimitExceeded cap is active until 2026-12-22T05:18Z; 219 passed Shorts waiting, so an editor pass would not add slots. Harvest 05:21Z, uploads (17:38Z), builds and stats landing; no auth or upload_error alerts; no build errors."
 }
