@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-21T10:19:51Z from 472 Shorts older than 48 hours)
+# Playbook (computed 2026-12-21T17:09:49Z from 475 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -19,15 +19,15 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: historic rocket test stand implosion (-0.45, 1 Shorts)
 - story: missing boaters clinging to a capsized hull (-0.44, 1 Shorts)
 - story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.43, 1 Shorts)
-- story: flood hoist camera: basket and rescue swimmer lift two survivors out of a flooded texas street after tropical depression imelda (-0.42, 1 Shorts)
 - story: astronauts behind the moon watch a total solar eclipse for 54 minutes, corona streamers and earthshine, crew photos (-0.42, 1 Shorts)
+- story: flood hoist camera: basket and rescue swimmer lift two survivors out of a flooded texas street after tropical depression imelda (-0.41, 1 Shorts)
 
 ## Best Shorts
 - Raft in heavy seas, 40 miles out: 174699 views, 102% watched
-- A-10 lands on a Michigan highway: 39457 views, 108% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117724 views, 84% watched
-- Drug boat circled under a helicopter: 48310 views, 95% watched
-- Jumping off a C-130 ramp over Poland: 43389 views, 92% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117722 views, 84% watched
+- A-10 lands on a Michigan highway: 39467 views, 108% watched
+- Drug boat circled under a helicopter: 48499 views, 95% watched
+- Jumping off a C-130 ramp over Poland: 43687 views, 92% watched
 
 ## Weakest Shorts
 - Clinging to a flipped boat 12 miles out: 33 views, 64% watched
