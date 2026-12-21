@@ -1,15 +1,14 @@
 {
- "at": "2026-12-20T22:34:03Z",
+ "at": "2026-12-21T02:32:31Z",
  "healthy": true,
  "numbers": {
-  "passed": 227,
-  "needs_qa": 0,
-  "needs_build": 0,
-  "scheduled_next_48h": 4,
+  "dropped": 358,
+  "uploaded": 497,
+  "passed": 228,
+  "scheduled_next_48h": 1,
   "scheduled_by_day_mt": {
-   "2026-12-20": 10,
    "2026-12-21": 1
   }
  },
- "notes": "Dec 21 (MT) shortfall is YouTube's daily uploadLimitExceeded cap until 2026-12-21T05:07Z, not supply: passed Shorts waiting far exceed need, so no editor pass. Builds clean (3 rebuilds ok), harvest 15:55Z (150 new), upload runs landing every ~90 min, stats landed today, no auth or upload_error alerts."
+ "notes": "Dec 21 (MT) shortfall comes from YouTube's daily uploadLimitExceeded cap, which runs until 2026-12-21T05:07Z. Supply is fine: 228 passed Shorts waiting, so no editor pass. The next upload run after the reset should fill the open slots. Builds clean (24 rev 2 rebuilt ok), harvest 15:55Z, upload runs landing about every 90 min, stats landed today, no auth or upload_error alerts."
 }
