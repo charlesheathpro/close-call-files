@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261221-06",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "dvids-video-558522",
   "lane": "hazards",
   "story_type": "EOD test: explosive charges in 3D printed containers blast steel targets, camera in the blast",
@@ -61,6 +61,12 @@
         "end": 3.8,
         "layout": "crop",
         "crop_x": 0.55
+      },
+      {
+        "start": 13.4,
+        "end": 15.6,
+        "layout": "crop",
+        "crop_x": 0.4
       }
     ],
     [
@@ -85,10 +91,10 @@
         "crop_x": 0.5
       },
       {
-        "start": 13.4,
-        "end": 15.6,
+        "start": 43.3,
+        "end": 45.9,
         "layout": "crop",
-        "crop_x": 0.4
+        "crop_x": 0.62
       }
     ],
     [
@@ -113,13 +119,13 @@
         "crop_x": 0.5
       },
       {
-        "start": 23.0,
+        "start": 22.9,
         "end": 24.9,
         "layout": "crop",
         "crop_x": 0.5
       },
       {
-        "start": 28.0,
+        "start": 27.7,
         "end": 29.8,
         "layout": "crop",
         "crop_x": 0.45
@@ -127,15 +133,15 @@
     ],
     [
       {
-        "start": 32.0,
+        "start": 31.5,
         "end": 34.45,
         "layout": "crop",
         "crop_x": 0.5
       },
       {
-        "start": 30.0,
-        "end": 31.4,
-        "layout": "crop",
+        "start": 34.6,
+        "end": 36.8,
+        "layout": "fit",
         "crop_x": 0.5
       }
     ],
@@ -147,8 +153,8 @@
         "crop_x": 0.5
       },
       {
-        "start": 38.3,
-        "end": 40.4,
+        "start": 38.4,
+        "end": 40.45,
         "layout": "fit",
         "crop_x": 0.5
       }
