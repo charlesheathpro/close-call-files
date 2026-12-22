@@ -1,33 +1,33 @@
-# Playbook (computed 2026-12-22T15:17:42Z from 484 Shorts older than 48 hours)
+# Playbook (computed 2026-12-22T21:01:40Z from 488 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
 ## Do more of
-- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.64, 1 Shorts)
+- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.65, 1 Shorts)
+- story: first ever military jet landing on a u.s. public highway, cockpit camera (+0.54, 1 Shorts)
+- story: recon marines free fall from an open cargo ramp over the ocean with their rubber boats, canopies, then race off in the boats (+0.54, 1 Shorts)
 - story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.53, 1 Shorts)
-- story: first ever military jet landing on a u.s. public highway, cockpit camera (+0.53, 1 Shorts)
 - story: helmet cam chase of a low-profile smuggling boat, boarder steps across, cocaine bales in the hold (+0.49, 1 Shorts)
 - story: helicopter follows a suspected drug boat carving circles at sea (+0.48, 1 Shorts)
-- story: recon marines free fall from an open cargo ramp over the ocean with their rubber boats, canopies, then race off in the boats (+0.47, 1 Shorts)
-- story: bomber takeoff and landing in bad weather (+0.46, 1 Shorts)
 - story: green berets and polish paratroopers jump from a c-130, side door static line and ramp free fall, helmet cameras (+0.46, 1 Shorts)
+- story: bomber takeoff and landing in bad weather (+0.45, 1 Shorts)
 
 ## Do less of
-- story: dog hoist from sinking boat (-0.51, 1 Shorts)
-- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.48, 1 Shorts)
-- story: fighter intercept damages a drone, onboard camera (-0.48, 1 Shorts)
-- story: historic rocket test stand implosion (-0.45, 1 Shorts)
-- story: missing boaters clinging to a capsized hull (-0.44, 1 Shorts)
-- story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.43, 1 Shorts)
-- story: flood hoist camera: basket and rescue swimmer lift two survivors out of a flooded texas street after tropical depression imelda (-0.42, 1 Shorts)
-- story: astronauts behind the moon watch a total solar eclipse for 54 minutes, corona streamers and earthshine, crew photos (-0.42, 1 Shorts)
+- story: dog hoist from sinking boat (-0.52, 1 Shorts)
+- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.49, 1 Shorts)
+- story: fighter intercept damages a drone, onboard camera (-0.49, 1 Shorts)
+- story: historic rocket test stand implosion (-0.46, 1 Shorts)
+- story: missing boaters clinging to a capsized hull (-0.45, 1 Shorts)
+- story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.44, 1 Shorts)
+- story: flood hoist camera: basket and rescue swimmer lift two survivors out of a flooded texas street after tropical depression imelda (-0.43, 1 Shorts)
+- story: astronauts behind the moon watch a total solar eclipse for 54 minutes, corona streamers and earthshine, crew photos (-0.43, 1 Shorts)
 
 ## Best Shorts
 - Raft in heavy seas, 40 miles out: 174703 views, 102% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117829 views, 84% watched
-- A-10 lands on a Michigan highway: 39557 views, 108% watched
-- Helmet cam chase of a low profile boat: 77001 views, 88% watched
-- Drug boat circled under a helicopter: 48815 views, 92% watched
+- Recon Marines free fall into the sea: 82988 views, 94% watched
+- A-10 lands on a Michigan highway: 39608 views, 108% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117831 views, 84% watched
+- Helmet cam chase of a low profile boat: 77070 views, 87% watched
 
 ## Weakest Shorts
 - Clinging to a flipped boat 12 miles out: 33 views, 64% watched
@@ -37,7 +37,6 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
 
 ## QA rejections this week (do not repeat these)
-- ccf-20261218-47: Routine ice rescue drill that ends with the basket set back down and a fist bump; no danger on screen and the same hoist pattern as -46 in this batch. Fails the viral bar for a calm training hoist.
 - ccf-20261219-07: Helmet-cam boarding is mostly shaky close-ups of white deck and hull with no clear peak, the opener is a distant boat from our bow, and the cabin-roof climb is not readable on screen. Dropped: the clip itself cannot carry a Short.
 - ccf-20261219-16: One static cabin helmet-cam angle of jumpers at the door for most of the Short (about 5 to 28 s barely changes), 'Then the door was empty' plays over jumpers still in the door, and it repeats the stronger C-130J HALO story in -17.
 - ccf-20261219-19: Calm bale recovery: opens on two crew sitting on a boat, no chase or danger on screen, and the same Eastern Pacific drug-bust story is told better by the chase footage in -20.
@@ -52,3 +51,4 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261220-14: Missing-a-week hook is good, but the footage is a calm basket hoist from a single door camera, held for about 9 seconds (27-36s), with burned-in agency caption boxes over most search shots and blurred letterbox bands top and bottom. The 24.7s shot shows the Jayhawk landed on the beach right before t
 - ccf-20261220-15: Routine takeoffs, letterboxed distant aircraft, repetitive; dropped.
 - ccf-20261220-23: Clean F-35B hover landings on JS Izumo, but it is interchangeable with ccf-20261219-02 (F-35 onto JS Kaga), already passed and waiting: same hook, same story, same deck shots. Dropped.
+- ccf-20261222-03: Night thermal medevac with nothing dangerous on screen: the helicopter sits on the pad for most of the clip, and the same top-down take opens the Short and returns under line 5. Dropped; the footage cannot carry it.
