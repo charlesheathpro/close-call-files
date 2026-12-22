@@ -1,13 +1,16 @@
 {
-  "at": "2026-12-22T14:16:00Z",
+  "at": "2026-12-22T18:48:00Z",
   "healthy": true,
   "numbers": {
-    "passed_waiting": 215,
-    "needs_qa_before": 0,
-    "build_failed": 0,
-    "scheduled_next_48h": 9,
-    "scheduled_dec22_mt": 10,
-    "scheduled_dec23_mt": 1
+    "dropped": 359,
+    "uploaded": 517,
+    "passed": 217,
+    "scheduled_48h": 7,
+    "scheduled_by_mt_day": {
+      "2026-12-22": 10,
+      "2026-12-23": 1,
+      "2026-12-24": 0
+    }
   },
-  "note": "Dec 23 shortfall is the YouTube daily upload cap (uploadLimitExceeded until 2026-12-23T05:34Z), not supply; 215 passed waiting, so no editor pass. Upload ran 14:03Z, harvest 2026-12-21T20:06Z, stats and builds landed. No current build failures."
+  "notes": "Dec 23/24 slots are short only because YouTube uploadLimitExceeded holds until 2026-12-23T05:34Z; 217 passed waiting, harvest 17:45Z, stats and upload runs landing, no build errors. No editor pass needed; supply is not the constraint."
 }
