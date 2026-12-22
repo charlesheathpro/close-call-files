@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-22T04:08:08Z from 482 Shorts older than 48 hours)
+# Playbook (computed 2026-12-22T09:59:50Z from 482 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -17,17 +17,17 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.49, 1 Shorts)
 - story: fighter intercept damages a drone, onboard camera (-0.48, 1 Shorts)
 - story: historic rocket test stand implosion (-0.46, 1 Shorts)
-- story: missing boaters clinging to a capsized hull (-0.45, 1 Shorts)
+- story: missing boaters clinging to a capsized hull (-0.44, 1 Shorts)
 - story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.44, 1 Shorts)
 - story: flood hoist camera: basket and rescue swimmer lift two survivors out of a flooded texas street after tropical depression imelda (-0.43, 1 Shorts)
 - story: astronauts behind the moon watch a total solar eclipse for 54 minutes, corona streamers and earthshine, crew photos (-0.43, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 174700 views, 102% watched
-- A-10 lands on a Michigan highway: 39520 views, 108% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117771 views, 84% watched
-- Helmet cam chase of a low profile boat: 76768 views, 88% watched
-- Drug boat circled under a helicopter: 48671 views, 92% watched
+- Raft in heavy seas, 40 miles out: 174701 views, 102% watched
+- A-10 lands on a Michigan highway: 39524 views, 108% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117784 views, 84% watched
+- Helmet cam chase of a low profile boat: 76873 views, 88% watched
+- Drug boat circled under a helicopter: 48779 views, 92% watched
 
 ## Weakest Shorts
 - Clinging to a flipped boat 12 miles out: 33 views, 64% watched
@@ -52,6 +52,3 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261220-14: Missing-a-week hook is good, but the footage is a calm basket hoist from a single door camera, held for about 9 seconds (27-36s), with burned-in agency caption boxes over most search shots and blurred letterbox bands top and bottom. The 24.7s shot shows the Jayhawk landed on the beach right before t
 - ccf-20261220-15: Routine takeoffs, letterboxed distant aircraft, repetitive; dropped.
 - ccf-20261220-23: Clean F-35B hover landings on JS Izumo, but it is interchangeable with ccf-20261219-02 (F-35 onto JS Kaga), already passed and waiting: same hook, same story, same deck shots. Dropped.
-
-## Changed tonight
-- query weights for 168 searches

@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T04:08:08Z",
+  "at": "2026-12-22T09:59:50Z",
   "mature": 482,
   "features": [
     {
@@ -2208,17 +2208,7 @@
       "effect": -0.19
     },
     {
-      "feature": "story: air guard tanker refuels german tornado jets through a boom basket",
-      "n": 1,
-      "effect": -0.2
-    },
-    {
       "feature": "story: helicopter bucket drops on a wildfire at the edge of a city",
-      "n": 1,
-      "effect": -0.2
-    },
-    {
-      "feature": "story: hurricane swimmer rescue with dog",
       "n": 1,
       "effect": -0.2
     },
@@ -2228,7 +2218,17 @@
       "effect": -0.2
     },
     {
+      "feature": "story: air guard tanker refuels german tornado jets through a boom basket",
+      "n": 1,
+      "effect": -0.21
+    },
+    {
       "feature": "story: capsized yacht hoist",
+      "n": 1,
+      "effect": -0.21
+    },
+    {
+      "feature": "story: hurricane swimmer rescue with dog",
       "n": 1,
       "effect": -0.21
     },
@@ -2480,7 +2480,7 @@
     {
       "feature": "story: missing boaters clinging to a capsized hull",
       "n": 1,
-      "effect": -0.45
+      "effect": -0.44
     },
     {
       "feature": "story: historic rocket test stand implosion",
@@ -2507,35 +2507,35 @@
     {
       "short_id": "ccf-20261119-10",
       "title": "Raft in heavy seas, 40 miles out",
-      "views": 174700.0,
+      "views": 174701.0,
       "ret": 102.12,
       "score": 2.581
     },
     {
       "short_id": "ccf-20261212-04",
       "title": "A-10 lands on a Michigan highway",
-      "views": 39520.0,
+      "views": 39524.0,
       "ret": 107.67999999999999,
       "score": 2.141
     },
     {
       "short_id": "ccf-20261202-04",
       "title": "Go-fast boat chased with 20,000 lb of drugs",
-      "views": 117771.0,
+      "views": 117784.0,
       "ret": 84.42,
-      "score": 2.132
+      "score": 2.131
     },
     {
       "short_id": "ccf-20261217-16",
       "title": "Helmet cam chase of a low profile boat",
-      "views": 76768.0,
+      "views": 76873.0,
       "ret": 87.7,
       "score": 1.978
     },
     {
       "short_id": "ccf-20261205-01",
       "title": "Drug boat circled under a helicopter",
-      "views": 48671.0,
+      "views": 48779.0,
       "ret": 92.37,
       "score": 1.913
     }
@@ -2546,7 +2546,7 @@
       "title": "Clinging to a flipped boat 12 miles out",
       "views": 33.0,
       "ret": 64.08,
-      "score": -1.777
+      "score": -1.776
     },
     {
       "short_id": "ccf-20261108-24",
@@ -2581,7 +2581,7 @@
     "rescue infant": 0.99,
     "Hurricane Florence rescue": 0.84,
     "rescues dog": 0.94,
-    "rescue": 1.02,
+    "rescue": 1.01,
     "rooftop rescue": 0.97,
     "Hurricane Helene rescue": 0.99,
     "Hurricane Milton rescue": 0.97,
@@ -2674,7 +2674,7 @@
     "SINKEX": 1.15,
     "Polar Star": 1.11,
     "manual": 1.25,
-    "editor web search": 1.23,
+    "editor web search": 1.24,
     "editor nasa search (long video, added by hand)": 1.09,
     "manual web search": 1.4,
     "hand": 1.23,
@@ -2697,7 +2697,7 @@
     "Blue Ghost": 0.94,
     "Videos of films from NASA": 0.81,
     "manual editor ingest": 0.93,
-    "C-17 combat landing": 1.31,
+    "C-17 combat landing": 1.32,
     "tornado": 0.81,
     "mudslide": 0.87,
     "storm surge": 0.87,
@@ -2725,7 +2725,7 @@
     "controlled detonation": 0.98,
     "lava": 0.95,
     "demolition range": 1.14,
-    "editor hand search: Artemis II": 0.77,
+    "editor hand search: Artemis II": 0.78,
     "person in the water": 0.89,
     "levee": 0.8,
     "editor manual (USCG ID template false positive checked by hand)": 1.08,
@@ -2743,7 +2743,7 @@
     "taking on water": 0.92,
     "shark": 0.99,
     "life raft": 1.04,
-    "rss/page (editor)": 1.38,
+    "rss/page (editor)": 1.39,
     "cocaine": 0.88,
     "heavy weather": 0.92
   },
@@ -2815,7 +2815,5 @@
     }
   ],
   "config_changed_at": "2026-12-22T04:08:08Z",
-  "changed": [
-    "query weights for 168 searches"
-  ]
+  "changed": []
 }
