@@ -1,73 +1,74 @@
 {
- "asset_id": "video:565903",
- "source": "dvids",
- "lane": "aviation_naval",
- "matched_query": "editor web search",
- "title": "Double Eagle GoPro Jump B-Roll",
- "description": "DATE: November 16th, 2017\n\nLOCATION: Kovin Drop Zone (north of Kovin, Serbia) \n\nWHO: U.S. Army Paratroopers assigned to Able Company, 2nd Battalion, \n503rd Infantry Regiment (Airborne), 173rd Airborne Brigde and Serbian \nArmed Forces Paratroopers assigned to the 63rd Parachute Brigade. \n\nWHAT: GoPro Footage from a Serbian Paratroopers helmet before and \nduring an airborne insertion. \n\nATTRIBUTION: Staff Sgt. Alexander C. Henninger\t\n\nOTHER: GoPro Hero 3+, 1080p, 25 fps",
- "keywords": "",
- "date": "11.16.2017",
- "date_published": "11.16.2017 10:26",
- "branch": null,
- "unit_name": null,
- "credit": "Video by Staff Sgt. Alexander Henninger, 173rd Airborne Brigade",
- "category": "B-Roll",
- "virin": "171116-A-LJ797-652",
- "location": {
-  "text": "RS"
- },
- "page_url": "https://www.dvidshub.net/video/565903",
- "via": "DVIDS",
- "license": "Public domain (U.S. government work)",
- "time_start": 0.0,
- "aspect_ratio": null,
- "id": "dvids-video-565903",
- "status": "passed_over",
- "harvested_at": "2026-12-20T20:53:53Z",
- "duration": 214.12,
- "source_file": {
-  "src": "https://d34w7g4gy10iej.cloudfront.net/video/1711/DOD_105082999/DOD_105082999-1024x576-1769k.mp4",
-  "width": 1024,
-  "height": 576
- },
- "transcript_source": "whisper",
- "transcript": [],
- "scene_cuts": [
-  4.0,
-  98.4,
-  138.37,
-  208.34,
-  208.41,
-  208.44,
-  208.51
- ],
- "drama_score": 100,
- "audio": {
-  "silence_starts": [
-   0.0
+  "asset_id": "video:565903",
+  "source": "dvids",
+  "lane": "aviation_naval",
+  "matched_query": "editor web search",
+  "title": "Double Eagle GoPro Jump B-Roll",
+  "description": "DATE: November 16th, 2017\n\nLOCATION: Kovin Drop Zone (north of Kovin, Serbia) \n\nWHO: U.S. Army Paratroopers assigned to Able Company, 2nd Battalion, \n503rd Infantry Regiment (Airborne), 173rd Airborne Brigde and Serbian \nArmed Forces Paratroopers assigned to the 63rd Parachute Brigade. \n\nWHAT: GoPro Footage from a Serbian Paratroopers helmet before and \nduring an airborne insertion. \n\nATTRIBUTION: Staff Sgt. Alexander C. Henninger\t\n\nOTHER: GoPro Hero 3+, 1080p, 25 fps",
+  "keywords": "",
+  "date": "11.16.2017",
+  "date_published": "11.16.2017 10:26",
+  "branch": null,
+  "unit_name": null,
+  "credit": "Video by Staff Sgt. Alexander Henninger, 173rd Airborne Brigade",
+  "category": "B-Roll",
+  "virin": "171116-A-LJ797-652",
+  "location": {
+    "text": "RS"
+  },
+  "page_url": "https://www.dvidshub.net/video/565903",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "aspect_ratio": null,
+  "id": "dvids-video-565903",
+  "status": "used",
+  "harvested_at": "2026-12-20T20:53:53Z",
+  "duration": 214.12,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1711/DOD_105082999/DOD_105082999-1024x576-1769k.mp4",
+    "width": 1024,
+    "height": 576
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    4.0,
+    98.4,
+    138.37,
+    208.34,
+    208.41,
+    208.44,
+    208.51
   ],
-  "silence_ends": [
-   4.0
-  ]
- },
- "sheet": "data/candidates/dvids-video-565903.jpg",
- "sheet_times": [
-  6.68,
-  20.03,
-  33.38,
-  46.73,
-  60.08,
-  73.43,
-  86.78,
-  100.14,
-  113.49,
-  126.84,
-  140.19,
-  153.54,
-  166.89,
-  180.24,
-  193.59,
-  206.95
- ],
- "pass_reason": "good helmet-cam static line jump (exit 151s, landing 208s) but jump POV type already saturated (-1218-03, -1219-13, -1217-06); retry later"
+  "drama_score": 100,
+  "audio": {
+    "silence_starts": [
+      0.0
+    ],
+    "silence_ends": [
+      4.0
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-565903.jpg",
+  "sheet_times": [
+    6.68,
+    20.03,
+    33.38,
+    46.73,
+    60.08,
+    73.43,
+    86.78,
+    100.14,
+    113.49,
+    126.84,
+    140.19,
+    153.54,
+    166.89,
+    180.24,
+    193.59,
+    206.95
+  ],
+  "pass_reason": "good helmet-cam static line jump (exit 151s, landing 208s) but jump POV type already saturated (-1218-03, -1219-13, -1217-06); retry later",
+  "used_by": "ccf-20261222-02"
 }
