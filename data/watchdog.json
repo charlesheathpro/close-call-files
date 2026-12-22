@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-21T22:17:40Z",
+  "at": "2026-12-22T02:15:35Z",
   "healthy": true,
   "numbers": {
-    "passed_waiting": 220,
-    "needs_qa_before": 2,
-    "scheduled_next_48h": 4,
+    "passed_waiting": 223,
+    "needs_qa_before": 1,
+    "scheduled_next_48h": 2,
     "scheduled_dec21_mt": 10,
     "scheduled_dec22_mt": 1
   },
-  "note": "Tomorrow's gap is the YouTube daily upload cap (uploadLimitExceeded until 2026-12-22T05:18Z), not supply; 222 passed waiting. No editor pass needed."
+  "note": "Dec 22 gap is the YouTube daily upload cap (uploadLimitExceeded until 2026-12-22T05:18Z), not supply; 223 passed waiting. Upload, build, harvest and stats runs all landed within limits. No editor pass needed."
 }
