@@ -1,14 +1,13 @@
 {
-  "at": "2026-12-22T06:25:00Z",
+  "at": "2026-12-22T10:23:00Z",
   "healthy": true,
   "numbers": {
     "passed_waiting": 213,
-    "needs_qa_before": 0,
-    "build_failed": 1,
+    "needs_qa_before": 2,
+    "build_failed": 0,
     "scheduled_next_48h": 11,
-    "scheduled_dec21_mt": 10,
     "scheduled_dec22_mt": 10,
     "scheduled_dec23_mt": 1
   },
-  "note": "Dec 23 shortfall is the YouTube daily upload cap (uploadLimitExceeded until 2026-12-23T05:34Z), not supply; 213 passed waiting and the next upload window fills it. Upload, build, harvest and stats runs all landed within limits. Fixed the one build_failed Short (ccf-20261221-06, hook line too short) in QA. No editor pass needed."
+  "note": "Dec 23 shortfall is the YouTube daily upload cap (uploadLimitExceeded until 2026-12-23T05:34Z), not supply; 213 passed waiting, so an editor pass would not help. Hourly upload cron last ran 04:08Z (GitHub skipped some scheduled runs), harmless while the cap is active since upload.py waits it out. Harvest, build and stats landed within limits. No editor pass needed."
 }
