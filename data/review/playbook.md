@@ -1,33 +1,33 @@
-# Playbook (computed 2026-12-21T17:09:49Z from 475 Shorts older than 48 hours)
+# Playbook (computed 2026-12-22T04:08:08Z from 482 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
 ## Do more of
-- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.64, 1 Shorts)
+- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.65, 1 Shorts)
+- story: first ever military jet landing on a u.s. public highway, cockpit camera (+0.54, 1 Shorts)
 - story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.53, 1 Shorts)
-- story: first ever military jet landing on a u.s. public highway, cockpit camera (+0.53, 1 Shorts)
+- story: helmet cam chase of a low-profile smuggling boat, boarder steps across, cocaine bales in the hold (+0.5, 1 Shorts)
 - story: helicopter follows a suspected drug boat carving circles at sea (+0.48, 1 Shorts)
+- story: recon marines free fall from an open cargo ramp over the ocean with their rubber boats, canopies, then race off in the boats (+0.47, 1 Shorts)
+- story: bomber takeoff and landing in bad weather (+0.46, 1 Shorts)
 - story: green berets and polish paratroopers jump from a c-130, side door static line and ramp free fall, helmet cameras (+0.46, 1 Shorts)
-- story: bomber takeoff and landing in bad weather (+0.44, 1 Shorts)
-- story: army engineers' demolition training ends in a record blast (+0.42, 1 Shorts)
-- story: pararescue team parachutes from an hc-130j into the open north pacific to reach a sick sailor (+0.42, 1 Shorts)
 
 ## Do less of
 - story: dog hoist from sinking boat (-0.51, 1 Shorts)
-- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.48, 1 Shorts)
+- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.49, 1 Shorts)
 - story: fighter intercept damages a drone, onboard camera (-0.48, 1 Shorts)
-- story: historic rocket test stand implosion (-0.45, 1 Shorts)
-- story: missing boaters clinging to a capsized hull (-0.44, 1 Shorts)
-- story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.43, 1 Shorts)
-- story: astronauts behind the moon watch a total solar eclipse for 54 minutes, corona streamers and earthshine, crew photos (-0.42, 1 Shorts)
-- story: flood hoist camera: basket and rescue swimmer lift two survivors out of a flooded texas street after tropical depression imelda (-0.41, 1 Shorts)
+- story: historic rocket test stand implosion (-0.46, 1 Shorts)
+- story: missing boaters clinging to a capsized hull (-0.45, 1 Shorts)
+- story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.44, 1 Shorts)
+- story: flood hoist camera: basket and rescue swimmer lift two survivors out of a flooded texas street after tropical depression imelda (-0.43, 1 Shorts)
+- story: astronauts behind the moon watch a total solar eclipse for 54 minutes, corona streamers and earthshine, crew photos (-0.43, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 174699 views, 102% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117722 views, 84% watched
-- A-10 lands on a Michigan highway: 39467 views, 108% watched
-- Drug boat circled under a helicopter: 48499 views, 95% watched
-- Jumping off a C-130 ramp over Poland: 43687 views, 92% watched
+- Raft in heavy seas, 40 miles out: 174700 views, 102% watched
+- A-10 lands on a Michigan highway: 39520 views, 108% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117771 views, 84% watched
+- Helmet cam chase of a low profile boat: 76768 views, 88% watched
+- Drug boat circled under a helicopter: 48671 views, 92% watched
 
 ## Weakest Shorts
 - Clinging to a flipped boat 12 miles out: 33 views, 64% watched
@@ -52,3 +52,6 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261220-14: Missing-a-week hook is good, but the footage is a calm basket hoist from a single door camera, held for about 9 seconds (27-36s), with burned-in agency caption boxes over most search shots and blurred letterbox bands top and bottom. The 24.7s shot shows the Jayhawk landed on the beach right before t
 - ccf-20261220-15: Routine takeoffs, letterboxed distant aircraft, repetitive; dropped.
 - ccf-20261220-23: Clean F-35B hover landings on JS Izumo, but it is interchangeable with ccf-20261219-02 (F-35 onto JS Kaga), already passed and waiting: same hook, same story, same deck shots. Dropped.
+
+## Changed tonight
+- query weights for 168 searches
