@@ -1,24 +1,40 @@
 {
   "asset_id": "video:984928",
   "source": "dvids",
-  "lane": "aviation_naval",
+  "lane": "rescue",
+  "matched_query": "Alaska rescue",
   "title": "AKOM supports ongoing search and rescue mission in western Alaska",
   "description": "An Alaska Air National Guard C-17 Globemaster III, assigned to the 176th Wing, transported members of the Alaska Organized Militia as well as emergency supplies from Joint Base Elmendorf-Richardson to Bethel and Kotzebue, Alaska, during storm response operations, Oct. 13, 2025. The AKANG C-17 aircrew delivered 21 members of the AKOM from across the Alaska Army National Guard and the Alaska State Defense Force, as well as over 21,000 pounds of gear and supplies to Bethel in response to the devastating impacts of Typhoon Halong. (Alaska National Guard video by Capt. Balinda O’Neal)",
-  "credit": "",
+  "keywords": "operationhalongresponse",
+  "date": "2025-10-13T04:00:00-04:00",
+  "date_published": "2025-10-15T11:07:06-04:00",
+  "branch": "Joint",
+  "unit_name": "Alaska National Guard",
+  "credit": "Capt. Balinda ONeal",
+  "category": "B-Roll",
+  "virin": "251013-Z-CA180-4000",
+  "location": {
+    "city": "Joint Base Elmendorf-Richardson",
+    "state": "Alaska",
+    "country": "United States",
+    "state_abbreviation": "AK",
+    "country_abbreviation": "US"
+  },
   "page_url": "https://www.dvidshub.net/video/984928/akom-supports-ongoing-search-and-rescue-mission-western-alaska",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
-  "location_text": "JOINT BASE ELMENDORF-RICHARDSON, ALASKA, US",
-  "info": "VIDEO INFO Date Taken: 10.13.2025 Date Posted: 10.15.2025 11:07 Category: B-Roll Video ID: 984928 VIRIN: 251013-Z-CA180-4000 Filename: DOD_111350953 Length: 00:02:22 Location: JOINT BASE ELMENDORF-RICHARDSON, ALASKA, US Video Analytics Downloads: 119 High-Res. Downloads: 119 PUBLIC DOMAIN   <img src=\"/images/",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-984928",
-  "status": "passed_over",
-  "harvested_at": "2026-12-18T21:03:23Z",
+  "status": "new",
+  "harvested_at": "2026-12-23T17:17:53Z",
   "duration": 142.64,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2510/DOD_111350953/DOD_111350953.mp4",
-    "width": 5312,
-    "height": 2988
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2510/DOD_111350953/DOD_111350953-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 130435444
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -38,7 +54,7 @@
     114.45,
     129.0
   ],
-  "drama_score": 98,
+  "drama_score": 90,
   "audio": {
     "silence_starts": [
       56.9,
@@ -67,6 +83,5 @@
     119.93,
     128.82,
     137.7
-  ],
-  "pass_reason": "Calm C-17 logistics: troops and pallets offloading, dim cockpit; the typhoon is never on screen"
+  ]
 }
