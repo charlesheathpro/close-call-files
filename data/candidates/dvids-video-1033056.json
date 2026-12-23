@@ -1,66 +1,72 @@
 {
- "asset_id": "video:1033056",
- "source": "dvids",
- "lane": "rescue",
- "matched_query": "editor direct pick",
- "title": "Coast Guard Air Station Clearwater aircrew conducts medical evacuation of crew member aboard fishing vessel approximately 70 miles west of Sand Key, Florida",
- "description": "A Coast Guard Air Station Clearwater MH-60 Jayhawk helicopter aircrew conducts a medical evacuation of an unconscious crew member from a commercial fishing trawler approximately 70 miles west of Sand Key, Florida, Dec. 12, 2026. The man was transferred to a local hospital in Tampa for a higher level of care. (U.S. Coast Guard video)",
- "keywords": "",
- "date": "12.12.2026",
- "branch": "",
- "unit_name": "U.S. Coast Guard Southeast",
- "credit": "U.S. Coast Guard Southeast",
- "category": "",
- "virin": "",
- "location": {
-  "text": "AT SEA"
- },
- "page_url": "https://www.dvidshub.net/video/1033056/coast-guard-air-station-clearwater-aircrew-conducts-medical-evacuation-crew-member-aboard-fishing-vessel-approximately-70-miles-west",
- "via": "DVIDS",
- "license": "Public domain (U.S. government work)",
- "time_start": 0.0,
- "public_domain_on_page": true,
- "id": "dvids-video-1033056",
- "status": "passed_over",
- "harvested_at": "2026-12-21T12:49:31Z",
- "duration": 52.13,
- "source_file": {
-  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112214232/DOD_112214232.mp4",
-  "width": 720,
-  "height": 480
- },
- "transcript_source": "whisper",
- "transcript": [],
- "scene_cuts": [
-  51.15
- ],
- "drama_score": 96,
- "audio": {
-  "silence_starts": [
-   0.0
+  "asset_id": "video:1033056",
+  "source": "dvids",
+  "lane": "rescue",
+  "matched_query": "medevac",
+  "title": "Coast Guard Air Station Clearwater aircrew conducts medical evacuation of crew member aboard fishing vessel approximately 70 miles west of Sand Key, Florida",
+  "description": "A Coast Guard Air Station Clearwater MH-60 Jayhawk helicopter aircrew conducts a medical evacuation of an unconscious crew member from a commercial fishing trawler approximately 70 miles west of Sand Key, Florida, Dec. 12, 2026. The man was transferred to a local hospital in Tampa for a higher level of care. (U.S. Coast Guard video)",
+  "keywords": "USCG, Coast Guard Air Station Clearwater, MH-60 Jayhawk, SAR, medevac",
+  "date": "2026-12-12T00:00:00-05:00",
+  "date_published": "2026-12-13T20:53:04-05:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Southeast",
+  "credit": "Courtesy",
+  "category": "B-Roll",
+  "virin": "261212-G-G0107-1001",
+  "location": {
+    "city": "",
+    "state": "",
+    "country": "At Sea",
+    "state_abbreviation": null,
+    "country_abbreviation": "XS"
+  },
+  "page_url": "https://www.dvidshub.net/video/1033056/coast-guard-air-station-clearwater-aircrew-conducts-medical-evacuation-crew-member-aboard-fishing-vessel-approximately-70-miles-west",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "aspect_ratio": "4:3",
+  "id": "dvids-video-1033056",
+  "status": "new",
+  "harvested_at": "2026-12-23T17:20:28Z",
+  "duration": 52.13,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112214232/DOD_112214232-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 58230020
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    51.15
   ],
-  "silence_ends": [
-   52.1
+  "drama_score": 96,
+  "audio": {
+    "silence_starts": [
+      0.0
+    ],
+    "silence_ends": [
+      52.1
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-1033056.jpg",
+  "sheet_times": [
+    1.61,
+    4.84,
+    8.07,
+    11.29,
+    14.52,
+    17.75,
+    20.97,
+    24.2,
+    27.43,
+    30.65,
+    33.88,
+    37.11,
+    40.33,
+    43.56,
+    46.79,
+    50.01
   ]
- },
- "sheet": "data/candidates/dvids-video-1033056.jpg",
- "sheet_times": [
-  1.61,
-  4.84,
-  8.07,
-  11.29,
-  14.52,
-  17.75,
-  20.97,
-  24.2,
-  27.43,
-  30.65,
-  33.88,
-  37.11,
-  40.33,
-  43.56,
-  46.79,
-  50.01
- ],
- "pass_reason": "single door camera, 480p with color noise, calm litter hoist of an unconscious patient (medical)"
 }
