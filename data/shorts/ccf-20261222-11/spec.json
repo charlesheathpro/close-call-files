@@ -92,5 +92,7 @@
     ]
   ],
   "revision": 1,
-  "keep_source_audio": true
+  "keep_source_audio": true,
+  "status": "dropped",
+  "drop_reason": "QA 2026-12-23: Source clip is 19 s; the Short cannot reach the 20 second minimum without reusing shots."
 }
