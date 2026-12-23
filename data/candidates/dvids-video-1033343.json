@@ -1,42 +1,44 @@
 {
   "asset_id": "video:1033343",
   "source": "dvids",
-  "lane": "aviation_naval",
+  "lane": "hazards",
+  "matched_query": "wildfire",
   "title": "Multiagency prescribed burn operations at Kirtland Air Force Base",
   "description": "Wildland fire management personnel from the Air Force Civil Engineer Center, U.S. Forest Service and U.S. Wildland Fire Service, including crews affiliated with the Bureau of Indian Affairs, Bureau of Land Management and U.S. Fish and Wildlife Service, conduct a prescribed burn at Kirtland Air Force Base, N.M., Dec. 12, 2026. The multiagency operation reduces excess vegetation and combustible materials to mitigate the risk and potential severity of future wildfires, protecting installation resources and surrounding communities. (U.S. Air Force video by Airman 1st Class Maurice Casilla)",
-  "credit": "U.S. Air Force video by Airman 1st Class Maurice Casilla",
+  "keywords": "U.S. Fish and Wildlife Service, Kirtland Air Force Base, Bureau of Land Management, U.S. Forest Service, Prescribed Burn, AIR FORCE CIVIL ENGINEER CENTER, bureau of indian affairs, U.S. Wildland Fire Service",
+  "date": "2026-12-11T00:00:00-05:00",
+  "date_published": "2026-12-15T17:35:22-05:00",
+  "branch": "Air Force",
+  "unit_name": "377th Air Base Wing",
+  "credit": "Airman Maurice Casilla",
+  "category": "Package",
+  "virin": "261211-F-GK218-1000",
+  "location": {
+    "city": "Albuquerque, NM, US",
+    "state": "New Mexico",
+    "country": "United States",
+    "state_abbreviation": "NM",
+    "country_abbreviation": "US"
+  },
   "page_url": "https://www.dvidshub.net/video/1033343/multiagency-prescribed-burn-operations-kirtland-air-force-base",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
-  "location_text": "ALBUQUERQUE, NM, US, NEW MEXICO, US",
-  "info": "VIDEO INFO Date Taken: 12.11.2026 Date Posted: 12.15.2026 17:35 Category: Package Video ID: 1033343 VIRIN: 261211-F-GK218-1000 Filename: DOD_112219391 Length: 00:00:52 Location: ALBUQUERQUE, NM, US, NEW MEXICO, US Video Analytics Downloads: 0 High-Res. Downloads: 0 PUBLIC DOMAIN   <img src=\"/images/public_dom",
   "time_start": 0.0,
+  "aspect_ratio": "9:16",
   "id": "dvids-video-1033343",
-  "status": "passed_over",
-  "harvested_at": "2026-12-18T21:18:36Z",
+  "status": "new",
+  "harvested_at": "2026-12-23T17:24:20Z",
   "duration": 52.1,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112219391/DOD_112219391.mp4",
     "width": 1080,
-    "height": 1920
+    "height": 1920,
+    "bitrate": 0,
+    "size": 60792390
   },
   "transcript_source": "whisper",
   "transcript": [],
-  "scene_cuts": [
-    0.07,
-    0.57,
-    1.1,
-    1.63,
-    2.2,
-    2.73,
-    3.77,
-    12.73,
-    14.77,
-    18.1,
-    27.3,
-    36.17,
-    40.3
-  ],
+  "scene_cuts": [],
   "drama_score": 100,
   "audio": {
     "silence_starts": [],
@@ -60,6 +62,5 @@
     43.54,
     46.76,
     49.99
-  ],
-  "pass_reason": "Pre-edited vertical with logo and title cards; calm prescribed burn, only a few seconds of flame"
+  ]
 }
