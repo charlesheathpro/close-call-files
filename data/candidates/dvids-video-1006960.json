@@ -1,62 +1,174 @@
 {
- "asset_id": "video:1006960",
- "source": "dvids",
- "lane": "rescue",
- "matched_query": "hand-harvest",
- "title": "Hawaii National Guard Soldier describes aviation rescue mission during the 2026 Kona Low storms",
- "description": "U.S. Army Staff Sgt. Albert Iokepa, a UH-60 Black Hawk helicopter repairer and crew chief assigned to 1st Battalion, 189th Aviation Regiment, Hawaii Army National Guard, describes an air rescue mission conducted March 20th in Waianae during the Kona Low storms, March 31, 2026, Mililani, Hawaii. During this mission the Hawaii National Guard rescued 32 children, 15 adults and 2 canines who were trapped and isolated due to flood-damaged roads. (U.S. Army National Guard video by Sgt. Donald Bond)",
- "credit": "",
- "byline": "",
- "unit_name": "",
- "page_url": "https://www.dvidshub.net/video/1006960/hawaii-national-guard-soldier-describes-aviation-rescue-mission-during-2026-kona-low-storms",
- "via": "DVIDS",
- "license": "public domain",
- "id": "dvids-video-1006960",
- "status": "passed_over",
- "harvested_at": "2026-11-20T01:47:28Z",
- "duration": 45.512,
- "source_file": {
-  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2605/DOD_111705033/DOD_111705033.mp4",
-  "width": 4096,
-  "height": 2160
- },
- "scene_cuts": [
-  0.03,
-  3.0,
-  9.14,
-  13.58,
-  17.55,
-  20.79,
-  22.49,
-  27.69,
-  32.93,
-  36.1,
-  39.74
- ],
- "drama_score": 100,
- "sheet": "data/candidates/dvids-video-1006960.jpg",
- "sheet_times": [
-  1.13,
-  3.38,
-  5.63,
-  7.88,
-  10.13,
-  12.38,
-  14.63,
-  16.88,
-  19.13,
-  21.38,
-  23.63,
-  25.88,
-  28.13,
-  30.38,
-  32.63,
-  34.88,
-  37.14,
-  39.39,
-  41.64,
-  43.89
- ],
- "copyright_flags": [],
- "pass_reason": "interview, rescue not filmed"
+  "asset_id": "video:1006960",
+  "source": "dvids",
+  "lane": "rescue",
+  "matched_query": "Hawaii flood",
+  "title": "Hawaii National Guard Soldier describes aviation rescue mission during the 2026 Kona Low storms",
+  "description": "U.S. Army Staff Sgt. Albert Iokepa, a UH-60 Black Hawk helicopter repairer and crew chief assigned to 1st Battalion, 189th Aviation Regiment, Hawaii Army National Guard, describes an air rescue mission conducted March 20th in Waianae during the Kona Low storms, March 31, 2026, Mililani, Hawaii. During this mission the Hawaii National Guard rescued 32 children, 15 adults and 2 canines who were trapped and isolated due to flood-damaged roads. (U.S. Army National Guard video by Sgt. Donald Bond)",
+  "keywords": "Hawaii National Guard, USARPAC, disaster relief, 189th Aviation Regiment, National Guard Bureau, Kona Low",
+  "date": "2026-03-31T00:00:00-04:00",
+  "date_published": "2026-05-15T14:59:25-04:00",
+  "branch": "Joint",
+  "unit_name": "117th Mobile Public Affairs Detachment (Hawaii)",
+  "credit": "Spc. Daniel Barcenas, Spc. Donald Bond",
+  "category": "Package",
+  "virin": "260514-Z-XQ428-1002",
+  "location": {
+    "city": "Mililani",
+    "state": "Hawaii",
+    "country": "United States",
+    "state_abbreviation": "HI",
+    "country_abbreviation": "US"
+  },
+  "page_url": "https://www.dvidshub.net/video/1006960/hawaii-national-guard-soldier-describes-aviation-rescue-mission-during-2026-kona-low-storms",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "aspect_ratio": "16:9",
+  "id": "dvids-video-1006960",
+  "status": "new",
+  "harvested_at": "2026-12-23T17:13:59Z",
+  "duration": 45.51,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2605/DOD_111705033/DOD_111705033-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 43692908
+  },
+  "transcript_source": "captions",
+  "transcript": [
+    {
+      "s": 0.09,
+      "e": 1.98,
+      "text": "Hello , my name is Staff Sergeant"
+    },
+    {
+      "s": 1.98,
+      "e": 4.09,
+      "text": "Albert Yo Kepa , and I'm a crew chief"
+    },
+    {
+      "s": 4.09,
+      "e": 6.39,
+      "text": "with the 189 medevac , and I was"
+    },
+    {
+      "s": 6.49,
+      "e": 8.77,
+      "text": "assigned to help out with that mission ,"
+    },
+    {
+      "s": 8.97,
+      "e": 11.11,
+      "text": "uh , to help evacuate personnel from"
+    },
+    {
+      "s": 11.26,
+      "e": 13.93,
+      "text": "Our Lady of Kaa near Makaha . As soon"
+    },
+    {
+      "s": 13.93,
+      "e": 16.17,
+      "text": "as we got the call to launch , uh , we"
+    },
+    {
+      "s": 16.17,
+      "e": 19.1,
+      "text": "went out there . To help assist HFD ,"
+    },
+    {
+      "s": 19.89,
+      "e": 23.4,
+      "text": "we helped evacuate 32 kiki , 15 adults ,"
+    },
+    {
+      "s": 23.45,
+      "e": 25.76,
+      "text": "and 2 dogs . It was an amazing"
+    },
+    {
+      "s": 25.76,
+      "e": 27.98,
+      "text": "opportunity for us . I mean , for a lot"
+    },
+    {
+      "s": 27.98,
+      "e": 30.32,
+      "text": "of us , we , it's what we signed up for ."
+    },
+    {
+      "s": 30.32,
+      "e": 32.43,
+      "text": "We signed up to serve and protect our"
+    },
+    {
+      "s": 32.43,
+      "e": 34.43,
+      "text": "community and being able to put our"
+    },
+    {
+      "s": 34.43,
+      "e": 36.43,
+      "text": "training into action . And actually"
+    },
+    {
+      "s": 36.43,
+      "e": 39.19,
+      "text": "help out our community , it , it felt"
+    },
+    {
+      "s": 39.19,
+      "e": 41.41,
+      "text": "great . It was , it was one of the best"
+    },
+    {
+      "s": 41.41,
+      "e": 43.63,
+      "text": "things that we do , it's what we signed"
+    },
+    {
+      "s": 43.63,
+      "e": 43.06,
+      "text": "up for ."
+    }
+  ],
+  "scene_cuts": [
+    0.03,
+    3.0,
+    9.14,
+    13.58,
+    17.55,
+    20.79,
+    22.49,
+    27.69,
+    32.93,
+    36.1,
+    39.74
+  ],
+  "drama_score": 100,
+  "audio": {
+    "silence_starts": [],
+    "silence_ends": []
+  },
+  "sheet": "data/candidates/dvids-video-1006960.jpg",
+  "sheet_times": [
+    1.41,
+    4.22,
+    7.03,
+    9.85,
+    12.66,
+    15.47,
+    18.29,
+    21.1,
+    23.91,
+    26.73,
+    29.54,
+    32.35,
+    35.17,
+    37.98,
+    40.79,
+    43.61
+  ]
 }

@@ -2,38 +2,46 @@
   "asset_id": "video:973996",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": "id-scan",
+  "matched_query": "lightning strike aircraft",
   "title": "A Florida Air National Guard’s 159th Fighter Squadron F-35A engages the barrier arresting system-14 cable",
   "description": "How to catch lightning!\nAn F-35A Lightning II, part of the Florida Air National Guard’s 159th Fighter Squadron, engages the barrier arresting system-14 cable during a certification test at Jacksonville International Airport, Florida.\n\nThe F-35 Joint Program Office is the Department of Defense's focal point for the 5th generation strike aircraft for the Navy, Air Force, Marines, and our allies. The F-35 is the premier multi-mission, 5th generation weapon system. Its ability to collect, analyze and share data is a force multiplier that enhances all assets in the battle-space: with stealth technology, advanced sensors, weapons capacity, and range. The F-35, which has been operational since July of 2015, is the most lethal, survivable, and interoperable fighter aircraft ever built.",
-  "date": "05.28.2025 Date Posted: 08.22.2025 20:40",
-  "date_published": "08.22.2025 20:40 Category: Video Productions",
-  "credit": "Travis Minyon, F-35 Joint Program Office",
+  "keywords": "F-35, F35Unites",
+  "date": "2025-05-28T00:00:00-04:00",
+  "date_published": "2025-08-22T20:40:26-04:00",
+  "branch": "Joint",
+  "unit_name": "F-35 Joint Program Office",
+  "credit": "Travis Minyon",
+  "category": "Video Productions",
+  "virin": "250528-O-DP787-3635",
   "location": {
-    "text": "US <h4 class=\"public-domain\" style=\"text-align:"
+    "city": "",
+    "state": "",
+    "country": "United States",
+    "state_abbreviation": null,
+    "country_abbreviation": "US"
   },
-  "virin": "250528-O-DP787-3635 Filename:",
-  "page_url": "https://www.dvidshub.net/video/973996",
+  "page_url": "https://www.dvidshub.net/video/973996/florida-air-national-guards-159th-fighter-squadron-f-35a-engages-barrier-arresting-system-14-cable",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "4:3",
   "id": "dvids-video-973996",
-  "status": "passed_over",
-  "harvested_at": "2026-12-19T01:25:25Z",
+  "status": "new",
+  "harvested_at": "2026-12-23T17:12:26Z",
   "duration": 18.05,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2508/DOD_111238232/DOD_111238232.mp4",
     "width": 1080,
-    "height": 1920
+    "height": 1920,
+    "bitrate": 0,
+    "size": 21357210
   },
   "transcript_source": "whisper",
   "transcript": [],
   "scene_cuts": [
-    6.51,
-    13.65,
-    14.38,
-    14.41
+    13.65
   ],
-  "drama_score": 89,
+  "drama_score": 54,
   "audio": {
     "silence_starts": [],
     "silence_ends": []
@@ -56,6 +64,5 @@
     14.81,
     15.91,
     17.0
-  ],
-  "pass_reason": "pre-edited 13 s vertical with burned-in captions and a logo sting"
+  ]
 }
