@@ -1,12 +1,15 @@
 {
- "at": "2026-12-23T10:21:06Z",
+ "at": "2026-12-23T14:16:33Z",
  "healthy": false,
  "numbers": {
-  "passed": 221,
-  "needs_build": 1,
+  "passed_before_qa": 222,
+  "needs_qa": 8,
+  "needs_build": 0,
+  "build_failed": 0,
+  "scheduled_next_48h": 9,
   "scheduled_dec23_mt": 10,
   "scheduled_dec24_mt": 1
  },
- "found": "Dec 24 has 1 scheduled because YouTube uploadLimitExceeded is active until 2026-12-24T05:43Z; 221 passed waiting. Harvest, build, upload and stats runs all landed in the last 30 hours. One build_failed (ccf-20261223-04, shot length).",
- "fixed": "Fixed ccf-20261223-04 shots (rev 2). No editor pass: supply is not the constraint; the upload run will fill Dec 24 and 25 once the cap lifts."
+ "found": "Dec 24 has 1 scheduled because YouTube uploadLimitExceeded is active until 2026-12-24T05:43Z; 222 passed waiting. Build and stats landed in the last 6 hours, harvest at 2026-12-22T17:27Z, last upload run 06:28Z (idle under the cap). No build errors, no auth or upload_error alerts.",
+ "fixed": "Nothing to fix in code or workflows. No editor pass: supply is not the constraint; the upload run fills Dec 24 and 25 once the cap lifts."
 }
