@@ -11,8 +11,8 @@
     "An M6A1 anti-tank rocket, from 1943.",
     "It turned up at an Arkansas training center that housed soldiers in both world wars.",
     "Old explosives can turn unstable with age, so bomb techs destroy them right where they lie.",
-    "The team set one and a quarter pounds of C4 on it, then pulled back behind the trucks.",
-    "[short pause] Then they set it off by remote.",
+    "The team set one and a quarter pounds of C4 on it, then pulled far back down the road.",
+    "[short pause] Then they set it off from a safe distance.",
     "All that was left was a scorched hole in the dirt."
   ],
   "outcome": "Nobody was hurt, and the scene was cleared at about ten that morning.",
@@ -31,8 +31,8 @@
       {
         "start": 40.2,
         "end": 42.6,
-        "layout": "fit",
-        "crop_x": 0.5
+        "layout": "crop",
+        "crop_x": 0.55
       }
     ],
     [
@@ -67,8 +67,8 @@
       {
         "start": 17.4,
         "end": 19.8,
-        "layout": "fit",
-        "crop_x": 0.5
+        "layout": "crop",
+        "crop_x": 0.55
       },
       {
         "start": 20.0,
@@ -107,8 +107,8 @@
       {
         "start": 44.0,
         "end": 46.4,
-        "layout": "fit",
-        "crop_x": 0.5
+        "layout": "crop",
+        "crop_x": 0.55
       }
     ],
     [
@@ -174,5 +174,5 @@
       "source_quote": "Nobody was injured during the discovery or disposal of the ordnance and the scene was cleared at approximately 10:00 A.M. CST."
     }
   ],
-  "revision": 1
+  "revision": 2
 }
