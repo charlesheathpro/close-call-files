@@ -2,24 +2,39 @@
   "asset_id": "video:942454",
   "source": "dvids",
   "lane": "rescue",
-  "matched_query": "id-scan",
+  "matched_query": "medevac at sea",
   "title": "Coast Guard medevacs 66-year-old woman 92 miles southeast of Southwest Pass, Louisiana",
   "description": "The Coast Guard medevaced a 66-year-old woman Sunday from cruise ship Brilliance of the Seas approximately 92 miles from Southwest Pass, Louisiana.",
-  "credit": "Petty Officer 3rd Class Jaiden Hartley, U.S. Coast Guard Heartland",
+  "keywords": null,
+  "date": "2024-11-03T00:00:00-04:00",
+  "date_published": "2024-11-03T15:18:06-05:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Heartland",
+  "credit": "Petty Officer 3rd Class Jaiden Hartley",
+  "category": "B-Roll",
+  "virin": "241103-G-UX292-8513",
+  "location": {
+    "city": "",
+    "state": "Louisiana",
+    "country": "United States",
+    "state_abbreviation": "LA",
+    "country_abbreviation": "US"
+  },
   "page_url": "https://www.dvidshub.net/video/942454/coast-guard-medevacs-66-year-old-woman-92-miles-southeast-southwest-pass-louisiana",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
-  "location_text": "LOUISIANA, US",
-  "info": "VIDEO INFO Date Taken: 11.03.2024 Date Posted: 11.03.2024 15:18 Category: B-Roll Video ID: 942454 VIRIN: 241103-G-UX292-8513 Filename: DOD_110662347 Length: 00:00:36 Location: LOUISIANA, US Video Analytics Downloads: 10 High-Res. Downloads: 10 PUBLIC DOMAIN <img src=\"/images/public_domain_logo.png\" alt=\"cop",
   "time_start": 0.0,
+  "aspect_ratio": "4:3",
   "id": "dvids-video-942454",
-  "status": "passed_over",
-  "harvested_at": "2026-12-19T09:11:27Z",
+  "status": "new",
+  "harvested_at": "2026-12-23T17:14:46Z",
   "duration": 36.34,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2411/DOD_110662347/DOD_110662347.mp4",
-    "width": 640,
-    "height": 480
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2411/DOD_110662347/DOD_110662347-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 38996892
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -28,7 +43,7 @@
     15.28,
     20.29
   ],
-  "drama_score": 100,
+  "drama_score": 99,
   "audio": {
     "silence_starts": [
       0.0
@@ -55,6 +70,5 @@
     30.24,
     32.48,
     34.72
-  ],
-  "pass_reason": "640x480 medevac, medical"
+  ]
 }
