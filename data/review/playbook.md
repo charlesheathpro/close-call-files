@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-22T21:01:40Z from 488 Shorts older than 48 hours)
+# Playbook (computed 2026-12-23T03:36:46Z from 492 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -24,10 +24,10 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 
 ## Best Shorts
 - Raft in heavy seas, 40 miles out: 174703 views, 102% watched
-- Recon Marines free fall into the sea: 82988 views, 94% watched
-- A-10 lands on a Michigan highway: 39608 views, 108% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117831 views, 84% watched
-- Helmet cam chase of a low profile boat: 77070 views, 87% watched
+- Recon Marines free fall into the sea: 83354 views, 94% watched
+- A-10 lands on a Michigan highway: 39610 views, 108% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117834 views, 84% watched
+- Helmet cam chase of a low profile boat: 77155 views, 87% watched
 
 ## Weakest Shorts
 - Clinging to a flipped boat 12 miles out: 33 views, 64% watched
@@ -52,3 +52,6 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261220-15: Routine takeoffs, letterboxed distant aircraft, repetitive; dropped.
 - ccf-20261220-23: Clean F-35B hover landings on JS Izumo, but it is interchangeable with ccf-20261219-02 (F-35 onto JS Kaga), already passed and waiting: same hook, same story, same deck shots. Dropped.
 - ccf-20261222-03: Night thermal medevac with nothing dangerous on screen: the helicopter sits on the pad for most of the clip, and the same top-down take opens the Short and returns under line 5. Dropped; the footage cannot carry it.
+
+## Changed tonight
+- query weights for 171 searches
