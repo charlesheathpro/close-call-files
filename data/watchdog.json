@@ -1,17 +1,16 @@
 {
-  "at": "2026-12-23T02:25:00Z",
+  "at": "2026-12-23T06:23:21Z",
   "healthy": false,
   "numbers": {
-    "dropped": 359,
-    "uploaded": 517,
-    "passed": 221,
-    "needs_qa": 2,
+    "dropped": 364,
+    "uploaded": 527,
+    "passed": 216,
     "scheduled_mt": {
       "2026-12-22": 10,
-      "2026-12-23": 1,
-      "2026-12-24": 0
+      "2026-12-23": 10,
+      "2026-12-24": 1
     }
   },
-  "found": "Dec 23 still has 1 scheduled; cause is the YouTube uploadLimitExceeded cap (until 2026-12-23T05:34Z), with 221 passed waiting. Upload ran at 01:11Z, harvest 17:45Z, stats and builds landed; no build errors.",
-  "fixed": "Nothing to fix in the repo: the gap is the upload cap, and the first upload run after 05:34Z fills Dec 23 and 24 from the passed buffer. No editor pass needed (supply is not the limit)."
+  "found": "Dec 22 and Dec 23 (MT) have 10 scheduled each; Dec 24 has 1. Cause is the YouTube uploadLimitExceeded cap (until 2026-12-24T05:43Z), with 216 passed waiting. Uploads ran at 05:41Z and 05:56Z, harvest 17:45Z, stats and builds landed; no build errors, no auth alerts.",
+  "fixed": "Nothing to fix in the repo: the gap is the daily upload cap, and the first upload run after it lifts fills Dec 24 from the passed buffer. No editor pass needed (supply is not the limit)."
 }
