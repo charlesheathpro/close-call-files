@@ -2,34 +2,44 @@
   "asset_id": "video:1033416",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": "rss/page (editor)",
+  "matched_query": "aerial refueling",
   "title": "KC-135 refuels F-35s in CENTCOM AOR",
   "description": "A U.S. Air Force KC-135 Stratotanker aircraft conducts aerial refueling with U.S. Air Force F-35 Lightning II aircraft in the U.S. Central Command area of responsibility Dec. 12, 2026. (U.S. Air Force photo by Tech. Sgt. Kaleb Mayfield)",
-  "keywords": null,
-  "date": "12.11.2026",
-  "branch": "",
-  "unit_name": "",
-  "credit": "Video by Tech. Sgt. Kaleb Mayfield, United States Air Forces Central",
+  "keywords": "aerial refueling, F-35, KC-135, CENTCOM",
+  "date": "2026-12-11T17:00:00-05:00",
+  "date_published": "2026-12-16T22:13:07-05:00",
+  "branch": "Air Force",
+  "unit_name": "United States Air Forces Central",
+  "credit": "Tech. Sgt. Kaleb Mayfield",
+  "category": "B-Roll",
+  "virin": "261212-F-DO014-7002",
   "location": {
-    "text": "(UNDISCLOSED LOCATION)"
+    "city": "",
+    "state": "",
+    "country": "Undisclosed Location",
+    "state_abbreviation": null,
+    "country_abbreviation": "UL"
   },
   "page_url": "https://www.dvidshub.net/video/1033416/kc-135-refuels-f-35s-centcom-aor",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-1033416",
-  "status": "passed_over",
-  "harvested_at": "2026-12-18T04:52:32Z",
+  "status": "new",
+  "harvested_at": "2026-12-23T17:19:52Z",
   "duration": 35.77,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112220562/DOD_112220562.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "bitrate": 0,
+    "size": 10034551
   },
   "transcript_source": "whisper",
   "transcript": [],
   "scene_cuts": [],
-  "drama_score": 43,
+  "drama_score": 45,
   "audio": {
     "silence_starts": [
       0.0
@@ -56,6 +66,5 @@
     29.76,
     31.96,
     34.17
-  ],
-  "pass_reason": "routine boom refueling of F-35s; refueling already covered several times, no stakes"
+  ]
 }

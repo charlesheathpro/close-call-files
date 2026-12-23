@@ -2,33 +2,39 @@
   "asset_id": "video:1033822",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": "editor hand-harvest",
+  "matched_query": "flight deck",
   "title": "3D MAW Marines conduct flight operations aboard the SS Curtiss during Steel Knight 26",
   "description": "U.S. Marines with 3d Marine Aircraft Wing conduct flight operations aboard the SS Curtiss (T-AVB 4), off the coast of California, Dec. 9, 2026. Flight operations at sea during Exercise Steel Knight 26 are a critical training component in which Marine pilots can train takeoff and landings on a small flight deck and the Marines aboard the ship train coordinating landings along with gear and equipment transfers. Steel Knight is an annual 1st Marine Division exercise that strengthens the Navy-Marine Corps team's ability to integrate across all domains, operate as a distributed force, and sustain Marine Air-Ground Task Force readiness in support of crisis response and operations. (U.S. Marine Corps video by Lance Cpl. Melanie Soni Flores)",
-  "keywords": "",
-  "date": "2026-12-09T00:00:00",
-  "branch": "",
-  "unit_name": "",
-  "credit": "Lance Cpl. Melanie Soni Flores, 3rd Marine Aircraft Wing,",
+  "keywords": "3d MAW, ss curtis, Marines, USMC, Steel Knight 26",
+  "date": "2026-12-09T03:00:00-05:00",
+  "date_published": "2026-12-18T12:21:08-05:00",
+  "branch": "Marines",
+  "unit_name": "3rd Marine Aircraft Wing",
+  "credit": "Lance Cpl. Melanie Soni Flores",
   "category": "B-Roll",
   "virin": "261209-M-MU546-1001",
   "location": {
-    "text": "PACIFIC OCEAN"
+    "city": "",
+    "state": "",
+    "country": "Pacific Ocean",
+    "state_abbreviation": null,
+    "country_abbreviation": "L8"
   },
   "page_url": "https://www.dvidshub.net/video/1033822/3d-maw-marines-conduct-flight-operations-aboard-ss-curtiss-during-steel-knight-26",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
-  "aspect_ratio": "",
-  "attribution": "Video by Lance Cpl. Melanie Soni Flores, 3rd Marine Aircraft Wing, via DVIDS (https://www.dvidshub.site/video/1033822/3d-maw-marines-conduct-flight-operations-aboard-ss-curtiss-during-steel-knight-26).",
+  "aspect_ratio": "16:9",
   "id": "dvids-video-1033822",
-  "status": "passed_over",
-  "harvested_at": "2026-12-22T20:47:15Z",
+  "status": "new",
+  "harvested_at": "2026-12-23T17:18:34Z",
   "duration": 131.26,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112228009/DOD_112228009.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "bitrate": 0,
+    "size": 147723982
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -71,6 +77,5 @@
     110.33,
     118.51,
     126.68
-  ],
-  "pass_reason": "routine helicopter deck landings on SS Curtiss, no stakes"
+  ]
 }
