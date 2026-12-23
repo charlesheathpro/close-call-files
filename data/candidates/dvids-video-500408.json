@@ -1,57 +1,72 @@
 {
- "asset_id": "video:500408",
- "source": "dvids",
- "lane": "rescue",
- "matched_query": "web-search",
- "title": "Coast Guard small boat crew boards a go-fast vessel",
- "description": "A Coast Guard Cutter Hamilton small boat crew boards a panga style go-fast vessel Saturday, Nov. 19, 2016, that was suspected of transporting drugs in the Caribbean. The cutter Hamilton crew was part of a 26.5 ton drug offload in Fort Lauderdale Dec. 15. U.S. Coast Guard video",
- "credit": "",
- "page_url": "https://www.dvidshub.net/video/500408/coast-guard-small-boat-crew-boards-go-fast-vessel",
- "via": "DVIDS",
- "license": "Public domain (U.S. government work)",
- "info": "VIDEO INFO Date Taken: 11.19.2016 Date Posted: 12.15.2016 03:27 Category: B-Roll ",
- "time_start": 0.0,
- "id": "dvids-video-500408",
- "status": "passed_over",
- "harvested_at": "2026-12-19T21:31:14Z",
- "duration": 28.33,
- "source_file": {
-  "src": "https://d34w7g4gy10iej.cloudfront.net/video/1612/DOD_103946090/DOD_103946090-1024x576-1769k.mp4",
-  "width": 1024,
-  "height": 576
- },
- "transcript_source": "whisper",
- "transcript": [],
- "scene_cuts": [
-  4.27
- ],
- "drama_score": 96,
- "audio": {
-  "silence_starts": [
-   0.0
+  "asset_id": "video:500408",
+  "source": "dvids",
+  "lane": "aviation_naval",
+  "matched_query": "go-fast",
+  "title": "Coast Guard small boat crew boards a go-fast vessel",
+  "description": "A Coast Guard Cutter Hamilton small boat crew boards a panga style go-fast vessel Saturday, Nov. 19, 2016, that was suspected of transporting drugs in the Caribbean. The cutter Hamilton crew was part of a 26.5 ton drug offload in Fort Lauderdale Dec. 15. U.S. Coast Guard video",
+  "keywords": "CGC, OPCARIB, USCG",
+  "date": "2016-11-19T00:00:00-05:00",
+  "date_published": "2016-12-15T03:27:25-05:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Southeast",
+  "credit": "Petty Officer 2nd Class Cory Mendenhall",
+  "category": "B-Roll",
+  "virin": "161119-G-MR731-1001",
+  "location": {
+    "city": "",
+    "state": "",
+    "country": "United States",
+    "state_abbreviation": null,
+    "country_abbreviation": "US"
+  },
+  "page_url": "https://www.dvidshub.net/video/500408/coast-guard-small-boat-crew-boards-go-fast-vessel",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 4.29227,
+  "aspect_ratio": "16:9",
+  "id": "dvids-video-500408",
+  "status": "new",
+  "harvested_at": "2026-12-23T17:22:43Z",
+  "duration": 28.33,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1612/DOD_103946090/DOD_103946090.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 7309,
+    "size": 25894551
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    4.27
   ],
-  "silence_ends": [
-   28.3
+  "drama_score": 96,
+  "audio": {
+    "silence_starts": [
+      0.0
+    ],
+    "silence_ends": [
+      28.3
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-500408.jpg",
+  "sheet_times": [
+    5.03,
+    6.5,
+    7.97,
+    9.44,
+    10.91,
+    12.38,
+    13.85,
+    15.32,
+    16.8,
+    18.27,
+    19.74,
+    21.21,
+    22.68,
+    24.15,
+    25.62,
+    27.09
   ]
- },
- "sheet": "data/candidates/dvids-video-500408.jpg",
- "sheet_times": [
-  0.87,
-  2.61,
-  4.35,
-  6.09,
-  7.83,
-  9.57,
-  11.31,
-  13.05,
-  14.78,
-  16.52,
-  18.26,
-  20.0,
-  21.74,
-  23.48,
-  25.22,
-  26.96
- ],
- "pass_reason": "28 s, single boarding scene, 576p"
 }
