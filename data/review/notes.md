@@ -8,8 +8,7 @@ Last 10 mature: median 69% watched (70% last night). Weakest are open-sea rescue
 
 ## Numbers (494 mature Shorts)
 - Last 16 days: aviation and naval 71, median 1,337 views, 72% watched, 247 subs. Rescue 49, 1,078, 59%, 20 subs. Hazards 21, 1,067, 71%, 30 subs.
-- Top this week: Recon Marines free fall into the sea 83,354 (94%, 45 subs), helmet cam chase of a low profile boat 77,155 (87%), drug boat circled under a helicopter 48,859 (92%), C-130 ramp jump over Poland 44,341 (90%), B-52s into Alaska cloud 30,129 (91%).
-- Early: carrier fires its last line of defense 6,973 in under 48 h.
+- Top this week: Recon Marines free fall into the sea 83,354 (94%, 45 subs), helmet cam chase of a low profile boat 77,155 (87%), drug boat circled under a helicopter 48,859 (92%).
 
 ## Do more
 - Drug boat chases, helmet or aircraft camera, hard number up front.
@@ -20,7 +19,7 @@ Last 10 mature: median 69% watched (70% last night). Weakest are open-sea rescue
 ## Do less
 - Rescues where the threat is only described or the boat is a speck. Danger on screen in the first 2 seconds.
 - Long free fall over land with nothing changing.
-- Flare and fly-by beauty shots, storm aftermath, drills with no one at risk.
+- Beauty fly-bys, storm aftermath, drills with no one at risk.
 
 ## Lane mix
-learn.py kept 0.09 rescue, 0.81 aviation and naval, 0.09 hazards. Kept: aviation leads on views, watch time and subscribers. Spend hazards clips carefully; only strong ones.
+learn.py kept 0.09 rescue, 0.81 aviation and naval, 0.09 hazards. Kept: aviation leads on views, watch time and subscribers.
