@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-23T03:36:46Z",
+  "at": "2026-12-23T09:46:14Z",
   "mature": 492,
   "features": [
     {
@@ -1133,6 +1133,11 @@
       "effect": 0.0
     },
     {
+      "feature": "story: coast guard boat crew chases down a drug boat at sea, boards it, then a smuggling boat burns at dusk",
+      "n": 1,
+      "effect": -0.0
+    },
+    {
       "feature": "story: coast guard helicopter refuels on a navy destroyer in heavy seas mid-rescue, then hoists an injured crewman off a container ship 275 miles out",
       "n": 1,
       "effect": -0.0
@@ -1189,11 +1194,6 @@
     },
     {
       "feature": "story: coast guard boat chases a fleeing fishing launcha at full speed, filmed from a jet, pushed back across the border",
-      "n": 1,
-      "effect": -0.01
-    },
-    {
-      "feature": "story: coast guard boat crew chases down a drug boat at sea, boards it, then a smuggling boat burns at dusk",
       "n": 1,
       "effect": -0.01
     },
@@ -1478,6 +1478,11 @@
       "effect": -0.05
     },
     {
+      "feature": "story: military free fall off a c-130j ramp over the indian coast, ramp exits and helmet camera",
+      "n": 1,
+      "effect": -0.05
+    },
+    {
       "feature": "story: mine clearing line charge detonation",
       "n": 1,
       "effect": -0.05
@@ -1554,11 +1559,6 @@
     },
     {
       "feature": "story: hypersonic record flight",
-      "n": 1,
-      "effect": -0.06
-    },
-    {
-      "feature": "story: military free fall off a c-130j ramp over the indian coast, ramp exits and helmet camera",
       "n": 1,
       "effect": -0.06
     },
@@ -2258,17 +2258,17 @@
       "effect": -0.19
     },
     {
-      "feature": "story: yacht sinking stern first, 13 people taken off by cutter",
-      "n": 1,
-      "effect": -0.19
-    },
-    {
       "feature": "story: helicopter bucket drops on a wildfire at the edge of a city",
       "n": 1,
       "effect": -0.2
     },
     {
       "feature": "story: lava pouring into the ocean, steam wall beside homes",
+      "n": 1,
+      "effect": -0.2
+    },
+    {
+      "feature": "story: yacht sinking stern first, 13 people taken off by cutter",
       "n": 1,
       "effect": -0.2
     },
@@ -2557,14 +2557,14 @@
     {
       "short_id": "ccf-20261119-10",
       "title": "Raft in heavy seas, 40 miles out",
-      "views": 174703.0,
+      "views": 174704.0,
       "ret": 102.12,
       "score": 2.586
     },
     {
       "short_id": "ccf-20261217-17",
       "title": "Recon Marines free fall into the sea",
-      "views": 83354.0,
+      "views": 83512.0,
       "ret": 94.06,
       "score": 2.166
     },
@@ -2573,21 +2573,21 @@
       "title": "A-10 lands on a Michigan highway",
       "views": 39610.0,
       "ret": 107.66,
-      "score": 2.151
+      "score": 2.15
     },
     {
       "short_id": "ccf-20261202-04",
       "title": "Go-fast boat chased with 20,000 lb of drugs",
       "views": 117834.0,
       "ret": 84.41,
-      "score": 2.135
+      "score": 2.134
     },
     {
       "short_id": "ccf-20261217-16",
       "title": "Helmet cam chase of a low profile boat",
-      "views": 77155.0,
+      "views": 77311.0,
       "ret": 86.86,
-      "score": 1.97
+      "score": 1.971
     }
   ],
   "bottom": [
@@ -2723,7 +2723,7 @@
     "Air Station Miami rescue": 0.98,
     "SINKEX": 1.15,
     "Polar Star": 1.11,
-    "manual": 1.25,
+    "manual": 1.24,
     "editor web search": 1.24,
     "editor nasa search (long video, added by hand)": 1.09,
     "manual web search": 1.4,
@@ -2807,26 +2807,6 @@
   },
   "qa_rejections_7d": [
     {
-      "short_id": "ccf-20261219-07",
-      "notes": "Helmet-cam boarding is mostly shaky close-ups of white deck and hull with no clear peak, the opener is a distant boat from our bow, and the cabin-roof climb is not readable on screen. Dropped: the clip itself cannot carry a Short."
-    },
-    {
-      "short_id": "ccf-20261219-16",
-      "notes": "One static cabin helmet-cam angle of jumpers at the door for most of the Short (about 5 to 28 s barely changes), 'Then the door was empty' plays over jumpers still in the door, and it repeats the stronger C-130J HALO story in -17."
-    },
-    {
-      "short_id": "ccf-20261219-19",
-      "notes": "Calm bale recovery: opens on two crew sitting on a boat, no chase or danger on screen, and the same Eastern Pacific drug-bust story is told better by the chase footage in -20."
-    },
-    {
-      "short_id": "ccf-20261219-24",
-      "notes": "Source has only about 7 seconds of actual launch; the rest is an idle pad from across the water, so lines 2 to 4 sit on a still pad or a smoke column with no rocket. No danger or turn."
-    },
-    {
-      "short_id": "ccf-20261219-26",
-      "notes": "Split-screen cockpit cams with burned-in source labels across the top; half the frame is a masked, visored face that goes dark at the end. A friendly seat swap with no danger and no real resolution."
-    },
-    {
       "short_id": "ccf-20261219-28",
       "notes": "Wide shots only, so the returning booster is a tiny speck for most of the Short and the landing is barely visible. Same story type as -21, which tells it far better with a tight long-lens track."
     },
@@ -2865,10 +2845,28 @@
     {
       "short_id": "ccf-20261222-03",
       "notes": "Night thermal medevac with nothing dangerous on screen: the helicopter sits on the pad for most of the clip, and the same top-down take opens the Short and returns under line 5. Dropped; the footage cannot carry it."
+    },
+    {
+      "short_id": "ccf-20261222-11",
+      "notes": "Strong opening on the packed boat, but the source clip is only 19 seconds and the build runs 16.3 s, under the 20 second minimum, with a blur-filled landscape shot at 13 s. No more footage exists to lengthen it."
+    },
+    {
+      "short_id": "ccf-20261222-12",
+      "notes": "One distant patrol plane shot of the raft fills the first 20 seconds; no visible danger up close and little visual change before the boat arrives. Too little usable footage to recut."
+    },
+    {
+      "short_id": "ccf-20261222-13",
+      "notes": "Story is strong but nearly all footage is grainy, noisy thermal at long range: opening frame is a pixelated blob, the swim to the woman is not visible, and line 4 (warm bodies glow) plays over a sensor operator."
+    },
+    {
+      "short_id": "ccf-20261222-17",
+      "notes": "A routine B-52 drag chute landing with no danger; the last 4 seconds are one static distant shot, and the outcome line (a successful landing) has no turn."
+    },
+    {
+      "short_id": "ccf-20261222-18",
+      "notes": "A routine catapult launch with no danger on screen, the island shot is reused at 15 s and 18 s, and the 3 s frame is mostly empty deck and sky."
     }
   ],
   "config_changed_at": "2026-12-23T03:36:46Z",
-  "changed": [
-    "query weights for 171 searches"
-  ]
+  "changed": []
 }

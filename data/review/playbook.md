@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-23T03:36:46Z from 492 Shorts older than 48 hours)
+# Playbook (computed 2026-12-23T09:46:14Z from 492 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -23,11 +23,11 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: astronauts behind the moon watch a total solar eclipse for 54 minutes, corona streamers and earthshine, crew photos (-0.43, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 174703 views, 102% watched
-- Recon Marines free fall into the sea: 83354 views, 94% watched
+- Raft in heavy seas, 40 miles out: 174704 views, 102% watched
+- Recon Marines free fall into the sea: 83512 views, 94% watched
 - A-10 lands on a Michigan highway: 39610 views, 108% watched
 - Go-fast boat chased with 20,000 lb of drugs: 117834 views, 84% watched
-- Helmet cam chase of a low profile boat: 77155 views, 87% watched
+- Helmet cam chase of a low profile boat: 77311 views, 87% watched
 
 ## Weakest Shorts
 - Clinging to a flipped boat 12 miles out: 33 views, 64% watched
@@ -37,11 +37,6 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
 
 ## QA rejections this week (do not repeat these)
-- ccf-20261219-07: Helmet-cam boarding is mostly shaky close-ups of white deck and hull with no clear peak, the opener is a distant boat from our bow, and the cabin-roof climb is not readable on screen. Dropped: the clip itself cannot carry a Short.
-- ccf-20261219-16: One static cabin helmet-cam angle of jumpers at the door for most of the Short (about 5 to 28 s barely changes), 'Then the door was empty' plays over jumpers still in the door, and it repeats the stronger C-130J HALO story in -17.
-- ccf-20261219-19: Calm bale recovery: opens on two crew sitting on a boat, no chase or danger on screen, and the same Eastern Pacific drug-bust story is told better by the chase footage in -20.
-- ccf-20261219-24: Source has only about 7 seconds of actual launch; the rest is an idle pad from across the water, so lines 2 to 4 sit on a still pad or a smoke column with no rocket. No danger or turn.
-- ccf-20261219-26: Split-screen cockpit cams with burned-in source labels across the top; half the frame is a masked, visored face that goes dark at the end. A friendly seat swap with no danger and no real resolution.
 - ccf-20261219-28: Wide shots only, so the returning booster is a tiny speck for most of the Short and the landing is barely visible. Same story type as -21, which tells it far better with a tight long-lens track.
 - ccf-20261219-32: Mostly taxiing in fog; the outcome line says it lifted off over taxi shots, and the only liftoff footage fades to blank gray. Dropped.
 - ccf-20261220-04: Clean cockpit footage, but it is the same Thunderbirds cockpit formation story as ccf-20261220-01 and several cockpit airshow Shorts already waiting (-19-05, -19-08, -18-08), with no turn or stakes. Dropped for variety.
@@ -52,6 +47,8 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261220-15: Routine takeoffs, letterboxed distant aircraft, repetitive; dropped.
 - ccf-20261220-23: Clean F-35B hover landings on JS Izumo, but it is interchangeable with ccf-20261219-02 (F-35 onto JS Kaga), already passed and waiting: same hook, same story, same deck shots. Dropped.
 - ccf-20261222-03: Night thermal medevac with nothing dangerous on screen: the helicopter sits on the pad for most of the clip, and the same top-down take opens the Short and returns under line 5. Dropped; the footage cannot carry it.
-
-## Changed tonight
-- query weights for 171 searches
+- ccf-20261222-11: Strong opening on the packed boat, but the source clip is only 19 seconds and the build runs 16.3 s, under the 20 second minimum, with a blur-filled landscape shot at 13 s. No more footage exists to lengthen it.
+- ccf-20261222-12: One distant patrol plane shot of the raft fills the first 20 seconds; no visible danger up close and little visual change before the boat arrives. Too little usable footage to recut.
+- ccf-20261222-13: Story is strong but nearly all footage is grainy, noisy thermal at long range: opening frame is a pixelated blob, the swim to the woman is not visible, and line 4 (warm bodies glow) plays over a sensor operator.
+- ccf-20261222-17: A routine B-52 drag chute landing with no danger; the last 4 seconds are one static distant shot, and the outcome line (a successful landing) has no turn.
+- ccf-20261222-18: A routine catapult launch with no danger on screen, the island shot is reused at 15 s and 18 s, and the 3 s frame is mostly empty deck and sky.
