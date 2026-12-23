@@ -1,0 +1,68 @@
+{
+  "asset_id": "video:871101",
+  "source": "dvids",
+  "lane": "hazards",
+  "matched_query": "hand-harvest",
+  "title": "U.S. Coast Guard Station Islamorada interdicts illegal migration voyage at sea",
+  "description": "U.S. Coast Guard Station Islamorada personnel and assets interdict a suspected illegal migration voyage, Islamorada, Florida, Jan. 12, 2023. The people were repatriated to Cuba by the Coast Guard Cutter Pablo Valent (WPC 1148), Jan. 18. (U.S. Coast Guard courtesy photo)",
+  "keywords": "",
+  "date": "01.12.2023",
+  "credit": "Video by Petty Officer 3rd Class Ryan Graves, U.S. Coast Guard Southeast",
+  "location": {
+    "text": "ISLAMORADA, FLORIDA, US"
+  },
+  "page_url": "https://www.dvidshub.net/video/871101/us-coast-guard-station-islamorada-interdicts-illegal-migration-voyage-sea",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "id": "dvids-video-871101",
+  "status": "passed_over",
+  "harvested_at": "2026-12-23T01:34:47Z",
+  "duration": 76.5,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2301/DOD_109414408/DOD_109414408.mp4",
+    "width": 1920,
+    "height": 1080,
+    "size": 42747876
+  },
+  "transcript_source": "whisper",
+  "transcript": [
+    {
+      "s": 2.13,
+      "e": 7.85,
+      "text": "What's in my bag?"
+    }
+  ],
+  "scene_cuts": [],
+  "drama_score": 99,
+  "audio": {
+    "silence_starts": [
+      0.0,
+      35.4
+    ],
+    "silence_ends": [
+      1.4,
+      76.5
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-871101.jpg",
+  "sheet_times": [
+    2.38,
+    7.12,
+    11.88,
+    16.62,
+    21.38,
+    26.12,
+    30.88,
+    35.62,
+    40.38,
+    45.12,
+    49.88,
+    54.62,
+    59.38,
+    64.12,
+    68.88,
+    73.62
+  ],
+  "pass_reason": "Calm transfer, half the clip is black"
+}
