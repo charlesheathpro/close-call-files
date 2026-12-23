@@ -1,0 +1,61 @@
+{
+  "asset_id": "video:938459",
+  "source": "dvids",
+  "lane": "rescue",
+  "matched_query": "hand-harvest",
+  "title": "National Guard Helicopters Fly missions Over Flooded North Carolina",
+  "description": "CH-47 Chinook Helicopters from the Connecticut Fly supplies to flooded areas in Western North Carolina.",
+  "keywords": "",
+  "date": "09.29.2024",
+  "credit": "Video by Sgt. 1st Class Leticia Samuels, North Carolina National Guard",
+  "location": {
+    "text": "NORTH CAROLINA, US"
+  },
+  "page_url": "https://www.dvidshub.net/video/938459/national-guard-helicopters-fly-missions-over-flooded-north-carolina",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "id": "dvids-video-938459",
+  "status": "passed_over",
+  "harvested_at": "2026-12-23T00:54:15Z",
+  "duration": 29.77,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2409/DOD_110592637/DOD_110592637.mp4",
+    "width": 1080,
+    "height": 1920,
+    "size": 34585824
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    0.37,
+    10.2,
+    20.27,
+    29.6
+  ],
+  "drama_score": 100,
+  "audio": {
+    "silence_starts": [],
+    "silence_ends": []
+  },
+  "sheet": "data/candidates/dvids-video-938459.jpg",
+  "sheet_times": [
+    0.91,
+    2.74,
+    4.57,
+    6.4,
+    8.23,
+    10.06,
+    11.89,
+    13.72,
+    15.55,
+    17.38,
+    19.21,
+    21.04,
+    22.86,
+    24.69,
+    26.52,
+    28.35
+  ],
+  "pass_reason": "Only 9 s of flood aerials"
+}
