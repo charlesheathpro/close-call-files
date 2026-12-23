@@ -1,25 +1,26 @@
-# Editor notes (review of Dec 21, 2026)
+# Editor notes (review of Dec 22, 2026)
 
 ## Where we are
-1,060 subscribers (up 20). 507 uploaded, no rejections, nothing stuck private. Passed buffer 223 (aviation and naval 129, rescue 60, hazards 34), about 22 days. 1 booked for the next 24 h until the daily cap lifts at 05:18Z; the next upload run should book 10. Harvest added 150 clips Dec 21, 1,534 unused (hazards only 96).
+1,080 subscribers (up 20). 517 uploaded, no rejections, nothing stuck private. Passed buffer 223 (aviation and naval 130, rescue 59, hazards 34), about 22 days. 1 booked for the next 24 h until the daily cap lifts at 05:34Z; the next upload run should book 10. Harvest added 150 clips Dec 22, 1,585 unused. Hazards is thin: 64 unused (96 last night).
 
 ## Today's job
-Last 10 mature: median 70% watched (62% last night). The three weakest are all rescue: sea turtle trapped in cocaine bales 39%, adrift in the Bering Sea with 8 aboard 54%, powerboat on fire in the Keys 60%. Keep the bar, never lower it to fill slots.
+Last 10 mature: median 69% watched (70% last night). Weakest are open-sea rescues and long free fall: rescue swimmer's jump into the open sea 62%, drug boat chased then burned 63%, Golden Knights over a river gorge 63%, two C-130J free falls 65%. Keep the bar, never lower it to fill slots.
 
-## Numbers (482 mature Shorts)
-- Last 16 days: aviation and naval 73, median 1,404 views, 74% watched, 279 subs. Rescue 46, 1,019, 57%, 20 subs. Hazards 21, 1,067, 70%, 29 subs.
-- Top this week: Recon Marines free fall into the sea 77,653 (85%), helmet cam chase of a low profile boat 76,768 (88%), tower dropped 50 feet 53,343 (76%).
+## Numbers (494 mature Shorts)
+- Last 16 days: aviation and naval 71, median 1,337 views, 72% watched, 247 subs. Rescue 49, 1,078, 59%, 20 subs. Hazards 21, 1,067, 71%, 30 subs.
+- Top this week: Recon Marines free fall into the sea 83,354 (94%, 45 subs), helmet cam chase of a low profile boat 77,155 (87%), drug boat circled under a helicopter 48,859 (92%), C-130 ramp jump over Poland 44,341 (90%), B-52s into Alaska cloud 30,129 (91%).
+- Early: carrier fires its last line of defense 6,973 in under 48 h.
 
 ## Do more
 - Drug boat chases, helmet or aircraft camera, hard number up front.
-- Jumps from open ramps and free fall, a person on screen in frame one.
-- Controlled demolitions and avalanches set off on purpose.
-- Crowded boats and interdictions with a count in the hook.
+- Ramp jumps with the sea or a boat in frame; one jump per Short, keep free fall short.
+- Crowded boats and interdictions with a count in the hook (390 on one sailboat held 99%).
+- Close-in weapons and carrier defense fire.
 
 ## Do less
 - Rescues where the threat is only described or the boat is a speck. Danger on screen in the first 2 seconds.
-- Flare and fly-by beauty shots with no stakes.
-- Firefighting drills, gunnery shoots and storm aftermath with no one at risk on screen.
+- Long free fall over land with nothing changing.
+- Flare and fly-by beauty shots, storm aftermath, drills with no one at risk.
 
 ## Lane mix
-learn.py kept 0.09 rescue, 0.81 aviation and naval, 0.09 hazards. Kept: aviation leads on views, watch time and subscribers.
+learn.py kept 0.09 rescue, 0.81 aviation and naval, 0.09 hazards. Kept: aviation leads on views, watch time and subscribers. Spend hazards clips carefully; only strong ones.
