@@ -1,15 +1,15 @@
 {
- "at": "2026-12-23T18:30:56Z",
+ "at": "2026-12-23T22:17:58Z",
  "healthy": false,
  "numbers": {
-  "passed_after_qa": 230,
-  "needs_qa": 0,
+  "passed": 230,
+  "needs_qa": 2,
   "needs_build": 0,
   "build_failed": 0,
-  "scheduled_next_48h": 7,
+  "scheduled_next_48h": 4,
   "scheduled_dec23_mt": 10,
   "scheduled_dec24_mt": 1
  },
- "found": "Dec 24 has 1 scheduled because YouTube uploadLimitExceeded is active until 2026-12-24T05:43Z (the daily cap, hit every night since Dec 15). 230 passed waiting. Harvest 17:25Z, upload run 17:33Z, stats 15:07Z, builds landing. No build errors, no auth or upload_error alerts.",
- "fixed": "Nothing to fix in code or workflows, and no editor pass: supply is not the constraint, the YouTube cap is. The first upload run after 05:43Z will fill Dec 24. Spec pushes did not start a build this run; triggered one through triggers/build."
+ "found": "Dec 24 has 1 scheduled because YouTube uploadLimitExceeded is active until 2026-12-24T05:43Z (daily cap, hit every night since Dec 15). 230 passed waiting. Harvest 17:25Z, upload 22:11Z, stats 20:52Z, builds landing. No build errors, no auth or upload_error alerts.",
+ "fixed": "Nothing to fix in code or workflows. No editor pass: more specs cannot get past the YouTube cap, and 230 passed are already waiting. The next upload run after 05:43Z should fill Dec 24 and 25."
 }
