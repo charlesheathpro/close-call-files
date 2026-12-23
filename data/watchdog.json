@@ -1,16 +1,12 @@
 {
-  "at": "2026-12-23T06:23:21Z",
-  "healthy": false,
-  "numbers": {
-    "dropped": 364,
-    "uploaded": 527,
-    "passed": 216,
-    "scheduled_mt": {
-      "2026-12-22": 10,
-      "2026-12-23": 10,
-      "2026-12-24": 1
-    }
-  },
-  "found": "Dec 22 and Dec 23 (MT) have 10 scheduled each; Dec 24 has 1. Cause is the YouTube uploadLimitExceeded cap (until 2026-12-24T05:43Z), with 216 passed waiting. Uploads ran at 05:41Z and 05:56Z, harvest 17:45Z, stats and builds landed; no build errors, no auth alerts.",
-  "fixed": "Nothing to fix in the repo: the gap is the daily upload cap, and the first upload run after it lifts fills Dec 24 from the passed buffer. No editor pass needed (supply is not the limit)."
+ "at": "2026-12-23T10:21:06Z",
+ "healthy": false,
+ "numbers": {
+  "passed": 221,
+  "needs_build": 1,
+  "scheduled_dec23_mt": 10,
+  "scheduled_dec24_mt": 1
+ },
+ "found": "Dec 24 has 1 scheduled because YouTube uploadLimitExceeded is active until 2026-12-24T05:43Z; 221 passed waiting. Harvest, build, upload and stats runs all landed in the last 30 hours. One build_failed (ccf-20261223-04, shot length).",
+ "fixed": "Fixed ccf-20261223-04 shots (rev 2). No editor pass: supply is not the constraint; the upload run will fill Dec 24 and 25 once the cap lifts."
 }
