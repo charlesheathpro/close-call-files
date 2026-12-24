@@ -17,7 +17,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "commons-Space-Shuttle-Era-Crawler-Transporter-Ui-ehJlGM1Q",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-17T16:32:04Z",
   "duration": 257.41,
   "source_file": {
@@ -347,5 +347,6 @@
     216.77,
     232.83,
     248.88
-  ]
+  ],
+  "pass_reason": "slow crawler-transporter feature"
 }
