@@ -1,7 +1,7 @@
 {
   "short_id": "ccf-20261224-03",
   "candidate_id": "dvids-video-1033656",
-  "revision": 2,
+  "revision": 3,
   "lane": "aviation_naval",
   "story_type": "giant cargo jet refuels under a tanker boom, boom pod view",
   "music_mood": "aviation",
@@ -45,6 +45,12 @@
       {
         "start": 198.2,
         "end": 201.6,
+        "layout": "crop",
+        "crop_x": 0.5
+      },
+      {
+        "start": 203.0,
+        "end": 207.6,
         "layout": "crop",
         "crop_x": 0.5
       }
