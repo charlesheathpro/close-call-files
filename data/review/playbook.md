@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-23T20:53:57Z from 498 Shorts older than 48 hours)
+# Playbook (computed 2026-12-24T03:41:08Z from 502 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -15,7 +15,7 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 ## Do less of
 - story: dog hoist from sinking boat (-0.52, 1 Shorts)
 - story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.49, 1 Shorts)
-- story: fighter intercept damages a drone, onboard camera (-0.49, 1 Shorts)
+- story: fighter intercept damages a drone, onboard camera (-0.48, 1 Shorts)
 - story: historic rocket test stand implosion (-0.46, 1 Shorts)
 - story: missing boaters clinging to a capsized hull (-0.45, 1 Shorts)
 - story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.44, 1 Shorts)
@@ -23,22 +23,20 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: astronauts behind the moon watch a total solar eclipse for 54 minutes, corona streamers and earthshine, crew photos (-0.43, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 174705 views, 102% watched
-- Recon Marines free fall into the sea: 83788 views, 99% watched
-- A-10 lands on a Michigan highway: 39613 views, 108% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117834 views, 84% watched
-- Helmet cam chase of a low profile boat: 77794 views, 86% watched
+- Raft in heavy seas, 40 miles out: 174708 views, 102% watched
+- Recon Marines free fall into the sea: 83849 views, 99% watched
+- A-10 lands on a Michigan highway: 39614 views, 108% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117836 views, 84% watched
+- Helmet cam chase of a low profile boat: 77818 views, 86% watched
 
 ## Weakest Shorts
 - Clinging to a flipped boat 12 miles out: 33 views, 64% watched
 - Saturn V test tower comes down: 60 views, 49% watched
-- Russian jet dumps fuel on a US drone: 27 views, 60% watched
-- Warship on fire at the pier: 31 views, 57% watched
+- Russian jet dumps fuel on a US drone: 28 views, 60% watched
+- Warship on fire at the pier: 32 views, 57% watched
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
 
 ## QA rejections this week (do not repeat these)
-- ccf-20261220-12: Routine long-lens taxi and takeoff with no danger or human hook; the opener is a motion-blurred pan and the nose-to-tail line-up is only visible from far away. Fifth B-52 Short on the channel.
-- ccf-20261220-14: Missing-a-week hook is good, but the footage is a calm basket hoist from a single door camera, held for about 9 seconds (27-36s), with burned-in agency caption boxes over most search shots and blurred letterbox bands top and bottom. The 24.7s shot shows the Jayhawk landed on the beach right before t
 - ccf-20261220-15: Routine takeoffs, letterboxed distant aircraft, repetitive; dropped.
 - ccf-20261220-23: Clean F-35B hover landings on JS Izumo, but it is interchangeable with ccf-20261219-02 (F-35 onto JS Kaga), already passed and waiting: same hook, same story, same deck shots. Dropped.
 - ccf-20261222-03: Night thermal medevac with nothing dangerous on screen: the helicopter sits on the pad for most of the clip, and the same top-down take opens the Short and returns under line 5. Dropped; the footage cannot carry it.
@@ -52,3 +50,8 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261223-15: Routine retardant drops with no people and no danger; seconds 21 to 23 are near-empty sky and it repeats today's MAFFS Short. Below the viral bar.
 - ccf-20261223-16: Calm canyon hoist in washed-out footage: the same swimmer helmet shot repeats, two stretches of blurry brush, the people waiting are barely visible. Below the viral bar.
 - ccf-20261223-19: Pursuit training with no stakes: fast, clean boat footage, but nothing goes wrong and the only ending the release supports is that the drill finished. Fails the resolve and viral bars, and no rewording can add a turn the source does not have.
+- ccf-20261223-21: Crowd stripping a beached go-fast is a decent hook, but the 654x480 sensor footage is smeared and pixelated at 9:16 and nothing on screen is dangerous. 'Smuggling' and the Caribbean location card go beyond a release that only says 'suspicious go-fast'. Dropped.
+- ccf-20261223-23: F-35C carrier test statistics with no danger, close call or turn on screen. Empty sky and deck at 13-15s and 34-35s, night shots are only glare, and a launch-steam shot plays under the arrested-landing line. Dropped.
+
+## Changed tonight
+- query weights for 172 searches
