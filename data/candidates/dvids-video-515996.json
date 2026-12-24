@@ -1,59 +1,72 @@
 {
- "asset_id": "video:515996",
- "source": "dvids",
- "lane": "aviation_naval",
- "matched_query": "hand",
- "title": "Coast Guard Cutter James and Helicopter Interdiction Tactical Squadron Interdict Suspected Drug Smuggling Vessel",
- "description": "The crew of the Coast Guard Cutter James along with embarked crew members from Helicopter Interdiction Tactical Squadron interdict a suspected drug smuggling vessel in the Eastern Pacific Ocean March 11, 2017, marking HITRON's 500th drug interdiction.  HITRON helicopters operate in known smuggling vectors and rely on expertly trained aircrews and precision marksmen to disable go-fast drug smuggling vessels in the event suspects refuse to comply with verbal and visual warnings for law enforcement boardings in accordance with international maritime law. (U.S. Coast Guard video)",
- "keywords": "",
- "date": null,
- "credit": "U.S. Coast Guard video",
- "page_url": "https://www.dvidshub.net/video/515996",
- "via": "DVIDS",
- "license": "Public domain (U.S. government work)",
- "location": {},
- "time_start": 0.0,
- "id": "dvids-video-515996",
- "status": "passed_over",
- "harvested_at": "2026-11-20T17:03:39Z",
- "duration": 78.59,
- "source_file": {
-  "src": "https://d34w7g4gy10iej.cloudfront.net/video/1703/DOD_104211431/DOD_104211431-1024x576-1769k.mp4",
-  "width": 1024,
-  "height": 576
- },
- "transcript_source": "whisper",
- "transcript": [],
- "scene_cuts": [
-  4.0
- ],
- "drama_score": 63,
- "audio": {
-  "silence_starts": [
-   0.0
+  "asset_id": "video:515996",
+  "source": "dvids",
+  "lane": "aviation_naval",
+  "matched_query": "go-fast vessel",
+  "title": "Coast Guard Cutter James and Helicopter Interdiction Tactical Squadron Interdict Suspected Drug Smuggling Vessel",
+  "description": "The crew of the Coast Guard Cutter James along with embarked crew members from Helicopter Interdiction Tactical Squadron interdict a suspected drug smuggling vessel in the Eastern Pacific Ocean March 11, 2017, marking HITRON's 500th drug interdiction.  HITRON helicopters operate in known smuggling vectors and rely on expertly trained aircrews and precision marksmen to disable go-fast drug smuggling vessels in the event suspects refuse to comply with verbal and visual warnings for law enforcement boardings in accordance with international maritime law. (U.S. Coast Guard video)",
+  "keywords": "interdiction, NSC, smugglers, James, HITRON, Eastern Pacific, Coast Guard, drugs",
+  "date": "2017-03-11T00:00:00-05:00",
+  "date_published": "2017-03-27T16:58:30-04:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Atlantic Area",
+  "credit": "Petty Officer 1st Class Melissa Leake",
+  "category": "B-Roll",
+  "virin": "170327-G-BX086-001",
+  "location": {
+    "city": "",
+    "state": "",
+    "country": "Undisclosed Location",
+    "state_abbreviation": null,
+    "country_abbreviation": "UL"
+  },
+  "page_url": "https://www.dvidshub.net/video/515996/coast-guard-cutter-james-and-helicopter-interdiction-tactical-squadron-interdict-suspected-drug-smuggling-vessel",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 4.02533,
+  "aspect_ratio": "16:9",
+  "id": "dvids-video-515996",
+  "status": "new",
+  "harvested_at": "2026-12-24T17:29:56Z",
+  "duration": 78.58,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1703/DOD_104211431/DOD_104211431.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 9721,
+    "size": 96790272
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    4.0
   ],
-  "silence_ends": [
-   78.6
+  "drama_score": 63,
+  "audio": {
+    "silence_starts": [
+      0.0
+    ],
+    "silence_ends": [
+      78.6
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-515996.jpg",
+  "sheet_times": [
+    6.34,
+    10.97,
+    15.6,
+    20.22,
+    24.85,
+    29.48,
+    34.11,
+    38.74,
+    43.36,
+    47.99,
+    52.62,
+    57.25,
+    61.88,
+    66.51,
+    71.13,
+    75.76
   ]
- },
- "sheet": "data/candidates/dvids-video-515996.jpg",
- "sheet_times": [
-  2.44,
-  7.32,
-  12.2,
-  17.08,
-  21.96,
-  26.84,
-  31.72,
-  36.61,
-  41.49,
-  46.37,
-  51.25,
-  56.13,
-  61.01,
-  65.89,
-  70.77,
-  75.65
- ],
- "pass_reason": "grayscale FLIR with HUD overlay and blurred boxes, letterboxed 4:3; murky on a phone"
 }
