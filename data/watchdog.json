@@ -1,16 +1,17 @@
 {
-  "at": "2026-12-24T06:23:56Z",
+  "at": "2026-12-24T10:37:42Z",
   "healthy": false,
   "numbers": {
-    "passed": 224,
-    "needs_qa": 0,
-    "needs_build": 0,
+    "dropped": 371,
+    "uploaded": 537,
+    "passed": 226,
     "scheduled_next_48h": 11,
     "scheduled_by_day_mt": {
       "2026-12-24": 10,
-      "2026-12-25": 1
+      "2026-12-25": 1,
+      "2026-12-26": 0
     }
   },
-  "found": "Dec 25 has 1 scheduled because YouTube's uploadLimitExceeded cap is active until 2026-12-25T06:00Z. 224 passed Shorts are waiting, so supply is not the cause. Harvest landed Dec 23 17:25Z, uploads and stats are landing, and there are no auth or build errors.",
-  "fixed": "No editor pass, because supply is not short. The upload workflow will fill Dec 25 slots once the cap lifts."
+  "found": "Dec 25 MT has 1 scheduled. Cause is YouTube uploadLimitExceeded (daily cap, active until 2026-12-25T06:00Z), not supply: passed waiting far exceeds need. Harvest, build, stats landing; no build errors; no auth or upload_error alerts.",
+  "fixed": "No editor pass (226 passed waiting; more specs cannot raise the YouTube cap). QA passed ccf-20261224-01 and -02 (after three shot fixes to -02). Uploads resume on their own when the cap lifts."
 }
