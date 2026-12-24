@@ -1,0 +1,73 @@
+{
+  "asset_id": "nasa:GSFC_20140530_IRIS_m11556_FirstCME",
+  "source": "nasa",
+  "lane": "hazards",
+  "matched_query": "solar eruption",
+  "title": "A First for NASA's IRIS: Observing a Gigantic Eruption of Solar Material",
+  "description": "A coronal mass ejection, or CME, surged off the side of the sun on May 9, 2014, and NASA's newest solar observatory caught it in extraordinary detail. This was the first CME observed by the Interface Region Imaging Spectrograph, or IRIS, which launched in June 2013 to peer into the lowest levels of the sun's atmosphere with better resolution than ever before. Watch the movie to see how a curtain of solar material erupts outward at speeds of 1.5 million miles per hour. IRIS must commit to pointing at certain areas of the sun at least a day in advance, so catching a CME in the act involves some educated guesses and a little bit of luck.  \"We focus in on active regions to try to see a flare or a CME,\" said Bart De Pontieu, the IRIS science lead at Lockheed Martin Solar & Astrophysics Laboratory in Palo Alto, California. \"And then we wait and hope that we'll catch something. This is the first clear CME for IRIS so the team is very excited.\"  The IRIS imagery focuses in on material of 30,000 Kelvin at the base, or foot points, of the CME. The line moving across the middle of the movie is the entrance slit for IRIS's spectrograph, an instrument that can split light into its many wavelengths – a technique that ultimately allows scientists to measure temperature, velocity and density of the solar material behind the slit.  The field of view for this imagery is about five Earth's wide and about seven and a half Earth's tall.  The IRIS Observatory was designed by and the mission is managed by Lockheed Martin Solar & Astrophysics Laboratory. NASA's Ames Research Center in Mountain View, California, provides mission operations and ground data systems. NASA's Goddard Space Flight Center in Greenbelt, Maryland, manages the Explorers Program for NASA's Science Mission Directorate in Washington, D.C.",
+  "keywords": "Solar Wind, Sun, Solar Ultraviolet, Space Weather, Heliophysics, IRIS Mission, Coronal Mass Ejections",
+  "date": "2014-05-30T00:00:00Z",
+  "branch": "NASA",
+  "unit_name": "NASA GSFC",
+  "credit": "NASA GSFC video",
+  "page_url": "https://images.nasa.gov/details/GSFC_20140530_IRIS_m11556_FirstCME",
+  "via": "the NASA Image and Video Library",
+  "license": "Public domain (NASA work, U.S. government)",
+  "location": {},
+  "time_start": 0.0,
+  "id": "nasa-GSFC-20140530-IRIS-m11556-FirstCME",
+  "status": "passed_over",
+  "harvested_at": "2026-12-24T20:54:26Z",
+  "duration": 41.79,
+  "source_file": {
+    "src": "https://images-assets.nasa.gov/video/GSFC_20140530_IRIS_m11556_FirstCME/GSFC_20140530_IRIS_m11556_FirstCME~orig.mp4",
+    "width": 1280,
+    "height": 720,
+    "duration": 41.775067
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    14.97,
+    21.5
+  ],
+  "drama_score": 100,
+  "audio": {
+    "silence_starts": [
+      0.0,
+      32.8,
+      35.2,
+      36.1,
+      37.1,
+      38.0
+    ],
+    "silence_ends": [
+      0.6,
+      34.1,
+      35.8,
+      36.8,
+      38.0,
+      41.8
+    ]
+  },
+  "sheet": "data/candidates/nasa-GSFC-20140530-IRIS-m11556-FirstCME.jpg",
+  "sheet_times": [
+    1.29,
+    3.87,
+    6.45,
+    9.03,
+    11.61,
+    14.19,
+    16.77,
+    19.36,
+    21.94,
+    24.52,
+    27.1,
+    29.68,
+    32.26,
+    34.84,
+    37.42,
+    40.0
+  ],
+  "pass_reason": "about 25 s of one looping IRIS view at 720p; reused shots and three solar Shorts already exist"
+}
