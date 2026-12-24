@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-24T15:05:31Z from 504 Shorts older than 48 hours)
+# Playbook (computed 2026-12-24T20:51:05Z from 508 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -14,20 +14,20 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 
 ## Do less of
 - story: dog hoist from sinking boat (-0.52, 1 Shorts)
-- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.48, 1 Shorts)
+- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.49, 1 Shorts)
 - story: fighter intercept damages a drone, onboard camera (-0.48, 1 Shorts)
 - story: historic rocket test stand implosion (-0.46, 1 Shorts)
 - story: missing boaters clinging to a capsized hull (-0.45, 1 Shorts)
-- story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.43, 1 Shorts)
+- story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.44, 1 Shorts)
+- story: flood hoist camera: basket and rescue swimmer lift two survivors out of a flooded texas street after tropical depression imelda (-0.43, 1 Shorts)
 - story: astronauts behind the moon watch a total solar eclipse for 54 minutes, corona streamers and earthshine, crew photos (-0.43, 1 Shorts)
-- story: flood hoist camera: basket and rescue swimmer lift two survivors out of a flooded texas street after tropical depression imelda (-0.42, 1 Shorts)
 
 ## Best Shorts
 - Raft in heavy seas, 40 miles out: 174712 views, 102% watched
-- Recon Marines free fall into the sea: 84086 views, 99% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117839 views, 84% watched
-- A-10 lands on a Michigan highway: 39618 views, 108% watched
-- Helmet cam chase of a low profile boat: 77901 views, 86% watched
+- Recon Marines free fall into the sea: 84117 views, 99% watched
+- A-10 lands on a Michigan highway: 39619 views, 107% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117842 views, 84% watched
+- Helmet cam chase of a low profile boat: 78035 views, 86% watched
 
 ## Weakest Shorts
 - Clinging to a flipped boat 12 miles out: 33 views, 64% watched
