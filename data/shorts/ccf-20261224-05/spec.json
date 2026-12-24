@@ -1,7 +1,7 @@
 {
   "short_id": "ccf-20261224-05",
   "candidate_id": "nasa-MSFC-BLDG-4200-Implosion",
-  "revision": 1,
+  "revision": 2,
   "lane": "hazards",
   "story_type": "controlled implosion of a ten story office tower, five camera angles including a top-down drone",
   "music_mood": "hazards",
@@ -10,9 +10,9 @@
   "narration": [
     "This tower ran NASA's rocket center in Alabama, and it came down in seconds.",
     "Building 4200 was the Marshall Space Flight Center's headquarters from 1963 until 2020.",
-    "By October twenty ninth, twenty twenty two, it stood stripped to a bare frame, with water spraying all around it.",
+    "By October twenty ninth, twenty twenty two, it stood stripped to a bare frame, ready to come down.",
     "In an implosion, charges cut the key columns in a timed order, so the building folds in on its own footprint.",
-    "From the front, the whole tower tipped and dropped in about three seconds.",
+    "From the front, the whole tower tipped and dropped in seconds.",
     "[short pause] Then the dust rolled over everything."
   ],
   "outcome": "Building 4200 was gone, cleared to make way for new facilities for NASA's next century in space.",
@@ -66,7 +66,7 @@
         "start": 28.5,
         "end": 31.5,
         "layout": "crop",
-        "crop_x": 0.72
+        "crop_x": 0.56
       }
     ],
     [
@@ -91,36 +91,24 @@
     ],
     [
       {
-        "start": 201.4,
-        "end": 204.4,
+        "start": 201.2,
+        "end": 205.4,
         "layout": "crop",
         "crop_x": 0.55
-      },
-      {
-        "start": 170.8,
-        "end": 173.8,
-        "layout": "crop",
-        "crop_x": 0.45
       }
     ],
     [
       {
-        "start": 114.8,
-        "end": 117.8,
+        "start": 205.4,
+        "end": 207.6,
         "layout": "crop",
-        "crop_x": 0.45
+        "crop_x": 0.5
       },
       {
         "start": 176.0,
         "end": 179.0,
         "layout": "crop",
         "crop_x": 0.5
-      },
-      {
-        "start": 253.2,
-        "end": 256.2,
-        "layout": "crop",
-        "crop_x": 0.45
       }
     ],
     [
@@ -157,11 +145,11 @@
   "facts": [
     {
       "claim": "Building 4200 was Marshall's administrative headquarters from 1963 until 2020",
-      "source_quote": "Building 4200, NASA\u2019s Marshall Space Flight Center\u2019s administrative headquarters from 1963 until 2020"
+      "source_quote": "Building 4200, NASA’s Marshall Space Flight Center’s administrative headquarters from 1963 until 2020"
     },
     {
       "claim": "It was demolished on Oct. 29, 2022, to make way for new facilities",
-      "source_quote": "was demolished Oct. 29, 2022, to make way for a series of new, state-of-the-art facilities tailored to help NASA map out the next century\u2019s worth of discoveries in space."
+      "source_quote": "was demolished Oct. 29, 2022, to make way for a series of new, state-of-the-art facilities tailored to help NASA map out the next century’s worth of discoveries in space."
     },
     {
       "claim": "It was brought down by implosion",
