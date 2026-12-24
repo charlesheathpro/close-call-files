@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-24T14:36:23Z",
+  "at": "2026-12-24T18:30:00Z",
   "healthy": false,
   "numbers": {
     "dropped": 371,
     "uploaded": 537,
-    "passed": 228,
+    "passed": 229,
     "needs_qa": 0,
     "build_failed": 0,
-    "scheduled_next_48h": 9,
+    "scheduled_next_48h": 7,
     "scheduled_by_day_mt": {
       "2026-12-24": 10,
       "2026-12-25": 1
     }
   },
-  "found": "Dec 25 MT has 1 scheduled. Cause is the YouTube uploadLimitExceeded daily cap (active until 2026-12-25T06:00Z), the same as every night since Dec 16; supply is ample (228 passed). Upload ran 12:06Z, harvest 17:25Z Dec 23, stats and builds landing; no build error on 3+ Shorts; no auth or upload_error alerts.",
-  "fixed": "No editor pass (more specs cannot raise the cap). Fixed and passed ccf-20261224-03 (build was short on lines 2 and 7) and -04 (hook overstated open ocean under the rope)."
+  "found": "Dec 25 MT has 1 scheduled. Cause is the YouTube uploadLimitExceeded daily cap (active until 2026-12-25T06:00Z), as every night since Dec 16; supply is ample (229 passed). Upload ran 17:40Z, harvest 17:30Z (150 new, 0 errors), stats and builds landing; no build error on 3+ Shorts; no auth or upload_error alerts.",
+  "fixed": "No editor pass (more specs cannot raise the cap). Fixed and passed ccf-20261224-05 rev 2 (front-view collapse under line 5, unshown water spray claim removed)."
 }
