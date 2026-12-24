@@ -1,7 +1,582 @@
 {
   "short_id": "ccf-20261224-03",
-  "revision": 2,
-  "status": "error",
-  "built_at": "2026-12-24T14:28:52Z",
-  "error": "line 2: shots are 2.9, 4.3s even after extending, but the line needs 8.0s; give that line longer or more shots"
+  "revision": 3,
+  "status": "ok",
+  "built_at": "2026-12-24T14:35:37Z",
+  "duration": 37.29,
+  "source_resolution": "1920x1080",
+  "voice": "elevenlabs",
+  "timeline": [
+    {
+      "text": "This giant cargo jet is plugged into a flying fuel pipe.",
+      "start": 0.05,
+      "end": 3.65,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.05,
+          "e": 0.29
+        },
+        {
+          "w": "giant",
+          "s": 0.37,
+          "e": 0.69
+        },
+        {
+          "w": "cargo",
+          "s": 0.77,
+          "e": 1.17
+        },
+        {
+          "w": "jet",
+          "s": 1.25,
+          "e": 1.41
+        },
+        {
+          "w": "is",
+          "s": 1.49,
+          "e": 1.73
+        },
+        {
+          "w": "plugged",
+          "s": 1.77,
+          "e": 1.97
+        },
+        {
+          "w": "into",
+          "s": 2.05,
+          "e": 2.21
+        },
+        {
+          "w": "a",
+          "s": 2.29,
+          "e": 2.37
+        },
+        {
+          "w": "flying",
+          "s": 2.45,
+          "e": 2.77
+        },
+        {
+          "w": "fuel",
+          "s": 2.85,
+          "e": 3.01
+        },
+        {
+          "w": "pipe.",
+          "s": 3.09,
+          "e": 3.65
+        }
+      ]
+    },
+    {
+      "text": "The tanker was a KC-135 Stratotanker from the 121st Air Refueling Wing, flying over Illinois.",
+      "start": 3.89,
+      "end": 11.49,
+      "words": [
+        {
+          "w": "The",
+          "s": 3.89,
+          "e": 4.05
+        },
+        {
+          "w": "tanker",
+          "s": 4.17,
+          "e": 4.45
+        },
+        {
+          "w": "was",
+          "s": 4.53,
+          "e": 4.61
+        },
+        {
+          "w": "a",
+          "s": 4.69,
+          "e": 4.77
+        },
+        {
+          "w": "KC-135",
+          "s": 4.89,
+          "e": 6.05
+        },
+        {
+          "w": "Stratotanker",
+          "s": 6.21,
+          "e": 7.01
+        },
+        {
+          "w": "from",
+          "s": 7.33,
+          "e": 7.41
+        },
+        {
+          "w": "the",
+          "s": 7.49,
+          "e": 7.57
+        },
+        {
+          "w": "121st",
+          "s": 7.65,
+          "e": 8.69
+        },
+        {
+          "w": "Air",
+          "s": 8.77,
+          "e": 8.93
+        },
+        {
+          "w": "Refueling",
+          "s": 9.01,
+          "e": 9.49
+        },
+        {
+          "w": "Wing,",
+          "s": 9.57,
+          "e": 10.05
+        },
+        {
+          "w": "flying",
+          "s": 10.13,
+          "e": 10.37
+        },
+        {
+          "w": "over",
+          "s": 10.45,
+          "e": 10.61
+        },
+        {
+          "w": "Illinois.",
+          "s": 10.69,
+          "e": 11.49
+        }
+      ]
+    },
+    {
+      "text": "The C-17 Globemaster Three came up from behind and below.",
+      "start": 11.81,
+      "end": 15.77,
+      "words": [
+        {
+          "w": "The",
+          "s": 11.81,
+          "e": 11.89
+        },
+        {
+          "w": "C-17",
+          "s": 12.05,
+          "e": 12.69
+        },
+        {
+          "w": "Globemaster",
+          "s": 12.85,
+          "e": 13.49
+        },
+        {
+          "w": "Three",
+          "s": 13.57,
+          "e": 13.89
+        },
+        {
+          "w": "came",
+          "s": 13.97,
+          "e": 14.13
+        },
+        {
+          "w": "up",
+          "s": 14.21,
+          "e": 14.29
+        },
+        {
+          "w": "from",
+          "s": 14.37,
+          "e": 14.45
+        },
+        {
+          "w": "behind",
+          "s": 14.53,
+          "e": 14.93
+        },
+        {
+          "w": "and",
+          "s": 14.97,
+          "e": 15.05
+        },
+        {
+          "w": "below.",
+          "s": 15.09,
+          "e": 15.77
+        }
+      ]
+    },
+    {
+      "text": "In the tanker's tail, the boom operator lies face down at a window and steers the boom with a stick.",
+      "start": 16.05,
+      "end": 22.05,
+      "words": [
+        {
+          "w": "In",
+          "s": 16.05,
+          "e": 16.21
+        },
+        {
+          "w": "the",
+          "s": 16.25,
+          "e": 16.33
+        },
+        {
+          "w": "tanker's",
+          "s": 16.37,
+          "e": 16.77
+        },
+        {
+          "w": "tail,",
+          "s": 16.85,
+          "e": 17.41
+        },
+        {
+          "w": "the",
+          "s": 17.49,
+          "e": 17.57
+        },
+        {
+          "w": "boom",
+          "s": 17.57,
+          "e": 17.81
+        },
+        {
+          "w": "operator",
+          "s": 17.89,
+          "e": 18.29
+        },
+        {
+          "w": "lies",
+          "s": 18.37,
+          "e": 18.69
+        },
+        {
+          "w": "face",
+          "s": 18.77,
+          "e": 19.01
+        },
+        {
+          "w": "down",
+          "s": 19.09,
+          "e": 19.25
+        },
+        {
+          "w": "at",
+          "s": 19.29,
+          "e": 19.37
+        },
+        {
+          "w": "a",
+          "s": 19.41,
+          "e": 19.49
+        },
+        {
+          "w": "window",
+          "s": 19.69,
+          "e": 19.89
+        },
+        {
+          "w": "and",
+          "s": 20.21,
+          "e": 20.29
+        },
+        {
+          "w": "steers",
+          "s": 20.37,
+          "e": 20.69
+        },
+        {
+          "w": "the",
+          "s": 20.77,
+          "e": 20.85
+        },
+        {
+          "w": "boom",
+          "s": 20.97,
+          "e": 21.09
+        },
+        {
+          "w": "with",
+          "s": 21.13,
+          "e": 21.21
+        },
+        {
+          "w": "a",
+          "s": 21.25,
+          "e": 21.33
+        },
+        {
+          "w": "stick.",
+          "s": 21.41,
+          "e": 22.05
+        }
+      ]
+    },
+    {
+      "text": "The C-17 pilots hold their spot by watching a row of lights on the tanker's belly.",
+      "start": 22.37,
+      "end": 26.93,
+      "words": [
+        {
+          "w": "The",
+          "s": 22.37,
+          "e": 22.45
+        },
+        {
+          "w": "C-17",
+          "s": 22.53,
+          "e": 23.17
+        },
+        {
+          "w": "pilots",
+          "s": 23.33,
+          "e": 23.73
+        },
+        {
+          "w": "hold",
+          "s": 23.81,
+          "e": 23.97
+        },
+        {
+          "w": "their",
+          "s": 24.05,
+          "e": 24.13
+        },
+        {
+          "w": "spot",
+          "s": 24.21,
+          "e": 24.53
+        },
+        {
+          "w": "by",
+          "s": 24.61,
+          "e": 24.77
+        },
+        {
+          "w": "watching",
+          "s": 24.85,
+          "e": 25.09
+        },
+        {
+          "w": "a",
+          "s": 25.17,
+          "e": 25.25
+        },
+        {
+          "w": "row",
+          "s": 25.33,
+          "e": 25.49
+        },
+        {
+          "w": "of",
+          "s": 25.53,
+          "e": 25.61
+        },
+        {
+          "w": "lights",
+          "s": 25.65,
+          "e": 25.97
+        },
+        {
+          "w": "on",
+          "s": 26.01,
+          "e": 26.09
+        },
+        {
+          "w": "the",
+          "s": 26.09,
+          "e": 26.17
+        },
+        {
+          "w": "tanker's",
+          "s": 26.21,
+          "e": 26.53
+        },
+        {
+          "w": "belly.",
+          "s": 26.61,
+          "e": 26.93
+        }
+      ]
+    },
+    {
+      "text": "Then the boom locked into the receiver, and the fuel started to flow.",
+      "start": 28.027,
+      "end": 31.89,
+      "words": [
+        {
+          "w": "Then",
+          "s": 28.027,
+          "e": 28.107
+        },
+        {
+          "w": "the",
+          "s": 28.13,
+          "e": 28.21
+        },
+        {
+          "w": "boom",
+          "s": 28.21,
+          "e": 28.45
+        },
+        {
+          "w": "locked",
+          "s": 28.53,
+          "e": 28.77
+        },
+        {
+          "w": "into",
+          "s": 28.85,
+          "e": 29.01
+        },
+        {
+          "w": "the",
+          "s": 29.09,
+          "e": 29.17
+        },
+        {
+          "w": "receiver,",
+          "s": 29.17,
+          "e": 29.89
+        },
+        {
+          "w": "and",
+          "s": 29.97,
+          "e": 30.05
+        },
+        {
+          "w": "the",
+          "s": 30.09,
+          "e": 30.17
+        },
+        {
+          "w": "fuel",
+          "s": 30.21,
+          "e": 30.45
+        },
+        {
+          "w": "started",
+          "s": 30.53,
+          "e": 30.85
+        },
+        {
+          "w": "to",
+          "s": 30.89,
+          "e": 30.97
+        },
+        {
+          "w": "flow.",
+          "s": 31.01,
+          "e": 31.89
+        }
+      ]
+    },
+    {
+      "text": "The KC-135 crew refueled the C-17 in midair over Illinois.",
+      "start": 31.93,
+      "end": 37.09,
+      "words": [
+        {
+          "w": "The",
+          "s": 31.93,
+          "e": 32.01
+        },
+        {
+          "w": "KC-135",
+          "s": 32.05,
+          "e": 33.17
+        },
+        {
+          "w": "crew",
+          "s": 33.33,
+          "e": 33.65
+        },
+        {
+          "w": "refueled",
+          "s": 33.81,
+          "e": 34.13
+        },
+        {
+          "w": "the",
+          "s": 34.21,
+          "e": 34.29
+        },
+        {
+          "w": "C-17",
+          "s": 34.37,
+          "e": 35.17
+        },
+        {
+          "w": "in",
+          "s": 35.33,
+          "e": 35.41
+        },
+        {
+          "w": "midair",
+          "s": 35.57,
+          "e": 36.05
+        },
+        {
+          "w": "over",
+          "s": 36.17,
+          "e": 36.29
+        },
+        {
+          "w": "Illinois.",
+          "s": 36.37,
+          "e": 37.09
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 37.3
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.01
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.5
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261224-03/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders-2/ccf-20261224-03-r3.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261224-03/ccf-20261224-03.mp4"
 }
