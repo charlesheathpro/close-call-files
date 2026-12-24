@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-24T03:41:08Z",
+  "at": "2026-12-24T10:01:25Z",
   "mature": 502,
   "features": [
     {
@@ -1063,6 +1063,11 @@
       "effect": 0.01
     },
     {
+      "feature": "story: black hawk water drops on a wildfire, spinning smoke column beside the helicopter",
+      "n": 1,
+      "effect": 0.01
+    },
+    {
       "feature": "story: boat sank, lone boater clinging to a bait box in rough open water, swimmer and helicopter hoist",
       "n": 1,
       "effect": 0.01
@@ -1094,11 +1099,6 @@
     },
     {
       "feature": "story: offshore sailboat hoist with a destroyer refueling stop",
-      "n": 1,
-      "effect": 0.01
-    },
-    {
-      "feature": "story: paratroopers exit a cargo jet, helmet camera through the door, then chinook free fall",
       "n": 1,
       "effect": 0.01
     },
@@ -1143,11 +1143,6 @@
       "effect": 0.0
     },
     {
-      "feature": "story: black hawk water drops on a wildfire, spinning smoke column beside the helicopter",
-      "n": 1,
-      "effect": -0.0
-    },
-    {
       "feature": "story: boat swamping far offshore, c-130 raft drop, good samaritan pickup",
       "n": 1,
       "effect": -0.0
@@ -1184,6 +1179,11 @@
     },
     {
       "feature": "story: oiled pelican netted from a boat during an oil spill",
+      "n": 1,
+      "effect": 0.0
+    },
+    {
+      "feature": "story: paratroopers exit a cargo jet, helmet camera through the door, then chinook free fall",
       "n": 1,
       "effect": 0.0
     },
@@ -1853,11 +1853,6 @@
       "effect": -0.1
     },
     {
-      "feature": "story: us soldiers run into a burning apartment building in ukraine and drag people out of the third floor before firefighters arrive, phone video",
-      "n": 1,
-      "effect": -0.1
-    },
-    {
       "feature": "story: vessel on the rocks, hoist with dog",
       "n": 1,
       "effect": -0.1
@@ -1919,6 +1914,11 @@
     },
     {
       "feature": "story: teen sailors in a swamped dinghy in high wind, coast guard surface swimmer jumps in and brings them to the lifeboat",
+      "n": 1,
+      "effect": -0.11
+    },
+    {
+      "feature": "story: us soldiers run into a burning apartment building in ukraine and drag people out of the third floor before firefighters arrive, phone video",
       "n": 1,
       "effect": -0.11
     },
@@ -2614,29 +2614,29 @@
     {
       "short_id": "ccf-20261217-17",
       "title": "Recon Marines free fall into the sea",
-      "views": 83849.0,
-      "ret": 98.84,
-      "score": 2.311
+      "views": 84051.0,
+      "ret": 98.85,
+      "score": 2.312
     },
     {
       "short_id": "ccf-20261212-04",
       "title": "A-10 lands on a Michigan highway",
-      "views": 39614.0,
+      "views": 39615.0,
       "ret": 107.61,
-      "score": 2.152
+      "score": 2.151
     },
     {
       "short_id": "ccf-20261202-04",
       "title": "Go-fast boat chased with 20,000 lb of drugs",
-      "views": 117836.0,
+      "views": 117837.0,
       "ret": 84.4,
       "score": 2.144
     },
     {
       "short_id": "ccf-20261217-16",
       "title": "Helmet cam chase of a low profile boat",
-      "views": 77818.0,
-      "ret": 86.46,
+      "views": 77871.0,
+      "ret": 86.43,
       "score": 1.975
     }
   ],
@@ -2674,7 +2674,7 @@
       "title": "Dog hoisted from a sinking catamaran",
       "views": 14.0,
       "ret": 67.2,
-      "score": -2.072
+      "score": -2.073
     }
   ],
   "query_weights": {
@@ -2743,7 +2743,8 @@
     "emergency landing": 1.08,
     "tsunami": 1.23,
     "iceberg": 1.05,
-    "editor targeted search": 1.16,
+    "editor targeted search": 1.22,
+    "editor local": 0.97,
     "editor search": 1.05,
     "editor": 1.17,
     "lightning": 1.19,
@@ -2754,7 +2755,7 @@
     "spacewalk": 0.98,
     "F-35B vertical landing": 1.14,
     "heat shield": 0.98,
-    "hurricane from space": 1.01,
+    "hurricane from space": 1.0,
     "X-15 flight": 0.95,
     "ISS docking": 0.98,
     "Hurricane Harvey rescue": 1.03,
@@ -2919,7 +2920,5 @@
     }
   ],
   "config_changed_at": "2026-12-24T03:41:08Z",
-  "changed": [
-    "query weights for 172 searches"
-  ]
+  "changed": []
 }

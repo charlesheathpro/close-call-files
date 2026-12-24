@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-24T03:41:08Z from 502 Shorts older than 48 hours)
+# Playbook (computed 2026-12-24T10:01:25Z from 502 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -24,10 +24,10 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 
 ## Best Shorts
 - Raft in heavy seas, 40 miles out: 174708 views, 102% watched
-- Recon Marines free fall into the sea: 83849 views, 99% watched
-- A-10 lands on a Michigan highway: 39614 views, 108% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117836 views, 84% watched
-- Helmet cam chase of a low profile boat: 77818 views, 86% watched
+- Recon Marines free fall into the sea: 84051 views, 99% watched
+- A-10 lands on a Michigan highway: 39615 views, 108% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117837 views, 84% watched
+- Helmet cam chase of a low profile boat: 77871 views, 86% watched
 
 ## Weakest Shorts
 - Clinging to a flipped boat 12 miles out: 33 views, 64% watched
@@ -52,6 +52,3 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261223-19: Pursuit training with no stakes: fast, clean boat footage, but nothing goes wrong and the only ending the release supports is that the drill finished. Fails the resolve and viral bars, and no rewording can add a turn the source does not have.
 - ccf-20261223-21: Crowd stripping a beached go-fast is a decent hook, but the 654x480 sensor footage is smeared and pixelated at 9:16 and nothing on screen is dangerous. 'Smuggling' and the Caribbean location card go beyond a release that only says 'suspicious go-fast'. Dropped.
 - ccf-20261223-23: F-35C carrier test statistics with no danger, close call or turn on screen. Empty sky and deck at 13-15s and 34-35s, night shots are only glare, and a launch-steam shot plays under the arrested-landing line. Dropped.
-
-## Changed tonight
-- query weights for 172 searches
