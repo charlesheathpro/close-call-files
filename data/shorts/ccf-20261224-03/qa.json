@@ -1,0 +1,12 @@
+{
+  "short_id": "ccf-20261224-03",
+  "revision": 3,
+  "verdict": "pass",
+  "at": "2026-12-24T14:36:15Z",
+  "score": 7,
+  "notes": "Opens tight on the C-17 under the boom, with clear cuts between the boom pod, the operator and the formation, and it loops back to the boom view. Rev 2 and 3 only lengthened lines 2 and 7 so the build fits; the L3 EMPTY warning is a false positive (the C-17 approach is plainly in frame against white sky).",
+  "fixes": [
+    "rev 2: outcome line adds 239.8-243.4 before 258.9-262.5",
+    "rev 3: line 2 adds KC-135 cockpit 203.0-207.6"
+  ]
+}

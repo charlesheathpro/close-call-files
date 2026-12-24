@@ -1,17 +1,18 @@
 {
-  "at": "2026-12-24T10:37:42Z",
+  "at": "2026-12-24T14:36:23Z",
   "healthy": false,
   "numbers": {
     "dropped": 371,
     "uploaded": 537,
-    "passed": 226,
-    "scheduled_next_48h": 11,
+    "passed": 228,
+    "needs_qa": 0,
+    "build_failed": 0,
+    "scheduled_next_48h": 9,
     "scheduled_by_day_mt": {
       "2026-12-24": 10,
-      "2026-12-25": 1,
-      "2026-12-26": 0
+      "2026-12-25": 1
     }
   },
-  "found": "Dec 25 MT has 1 scheduled. Cause is YouTube uploadLimitExceeded (daily cap, active until 2026-12-25T06:00Z), not supply: passed waiting far exceeds need. Harvest, build, stats landing; no build errors; no auth or upload_error alerts.",
-  "fixed": "No editor pass (226 passed waiting; more specs cannot raise the YouTube cap). QA passed ccf-20261224-01 and -02 (after three shot fixes to -02). Uploads resume on their own when the cap lifts."
+  "found": "Dec 25 MT has 1 scheduled. Cause is the YouTube uploadLimitExceeded daily cap (active until 2026-12-25T06:00Z), the same as every night since Dec 16; supply is ample (228 passed). Upload ran 12:06Z, harvest 17:25Z Dec 23, stats and builds landing; no build error on 3+ Shorts; no auth or upload_error alerts.",
+  "fixed": "No editor pass (more specs cannot raise the cap). Fixed and passed ccf-20261224-03 (build was short on lines 2 and 7) and -04 (hook overstated open ocean under the rope)."
 }
