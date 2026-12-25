@@ -1,7 +1,668 @@
 {
   "short_id": "ccf-20261224-10",
-  "revision": 1,
-  "status": "error",
-  "built_at": "2026-12-25T05:01:19Z",
-  "error": "line 4: shots are 4.0s even after extending, but the line needs 4.8s; give that line longer or more shots"
+  "revision": 2,
+  "status": "ok",
+  "built_at": "2026-12-25T06:27:30Z",
+  "duration": 44.25,
+  "source_resolution": "1920x1080",
+  "voice": "elevenlabs",
+  "timeline": [
+    {
+      "text": "Painted on a roof. Baby. No food. No water. Please help.",
+      "start": 0.05,
+      "end": 6.25,
+      "words": [
+        {
+          "w": "Painted",
+          "s": 0.05,
+          "e": 0.41
+        },
+        {
+          "w": "on",
+          "s": 0.45,
+          "e": 0.57
+        },
+        {
+          "w": "a",
+          "s": 0.61,
+          "e": 0.69
+        },
+        {
+          "w": "roof.",
+          "s": 0.73,
+          "e": 1.17
+        },
+        {
+          "w": "Baby.",
+          "s": 1.25,
+          "e": 2.29
+        },
+        {
+          "w": "No",
+          "s": 2.85,
+          "e": 3.01
+        },
+        {
+          "w": "food.",
+          "s": 3.17,
+          "e": 3.57
+        },
+        {
+          "w": "No",
+          "s": 4.05,
+          "e": 4.21
+        },
+        {
+          "w": "water.",
+          "s": 4.29,
+          "e": 4.93
+        },
+        {
+          "w": "Please",
+          "s": 5.17,
+          "e": 5.49
+        },
+        {
+          "w": "help.",
+          "s": 5.57,
+          "e": 6.25
+        }
+      ]
+    },
+    {
+      "text": "A levee broke after Hurricane Katrina, and much of New Orleans went underwater.",
+      "start": 6.61,
+      "end": 11.49,
+      "words": [
+        {
+          "w": "A",
+          "s": 6.61,
+          "e": 6.85
+        },
+        {
+          "w": "levee",
+          "s": 6.93,
+          "e": 7.17
+        },
+        {
+          "w": "broke",
+          "s": 7.29,
+          "e": 7.49
+        },
+        {
+          "w": "after",
+          "s": 7.65,
+          "e": 7.73
+        },
+        {
+          "w": "Hurricane",
+          "s": 7.81,
+          "e": 8.25
+        },
+        {
+          "w": "Katrina,",
+          "s": 8.37,
+          "e": 9.05
+        },
+        {
+          "w": "and",
+          "s": 9.17,
+          "e": 9.25
+        },
+        {
+          "w": "much",
+          "s": 9.33,
+          "e": 9.41
+        },
+        {
+          "w": "of",
+          "s": 9.49,
+          "e": 9.57
+        },
+        {
+          "w": "New",
+          "s": 9.65,
+          "e": 9.73
+        },
+        {
+          "w": "Orleans",
+          "s": 9.81,
+          "e": 10.13
+        },
+        {
+          "w": "went",
+          "s": 10.21,
+          "e": 10.33
+        },
+        {
+          "w": "underwater.",
+          "s": 10.45,
+          "e": 11.49
+        }
+      ]
+    },
+    {
+      "text": "People climbed onto roofs and waited.",
+      "start": 11.65,
+      "end": 13.97,
+      "words": [
+        {
+          "w": "People",
+          "s": 11.65,
+          "e": 11.73
+        },
+        {
+          "w": "climbed",
+          "s": 11.81,
+          "e": 12.17
+        },
+        {
+          "w": "onto",
+          "s": 12.29,
+          "e": 12.37
+        },
+        {
+          "w": "roofs",
+          "s": 12.45,
+          "e": 12.85
+        },
+        {
+          "w": "and",
+          "s": 13.01,
+          "e": 13.13
+        },
+        {
+          "w": "waited.",
+          "s": 13.25,
+          "e": 13.97
+        }
+      ]
+    },
+    {
+      "text": "Another said, please help us. One dog. One cat.",
+      "start": 14.29,
+      "end": 18.85,
+      "words": [
+        {
+          "w": "Another",
+          "s": 14.29,
+          "e": 14.37
+        },
+        {
+          "w": "said,",
+          "s": 14.61,
+          "e": 15.01
+        },
+        {
+          "w": "please",
+          "s": 15.33,
+          "e": 15.45
+        },
+        {
+          "w": "help",
+          "s": 15.57,
+          "e": 15.65
+        },
+        {
+          "w": "us.",
+          "s": 15.89,
+          "e": 16.53
+        },
+        {
+          "w": "One",
+          "s": 16.77,
+          "e": 16.85
+        },
+        {
+          "w": "dog.",
+          "s": 17.25,
+          "e": 17.65
+        },
+        {
+          "w": "One",
+          "s": 17.81,
+          "e": 17.89
+        },
+        {
+          "w": "cat.",
+          "s": 18.21,
+          "e": 18.85
+        }
+      ]
+    },
+    {
+      "text": "The Coast Guard had no grid searches. Crews were told, just go find people.",
+      "start": 18.93,
+      "end": 23.97,
+      "words": [
+        {
+          "w": "The",
+          "s": 18.93,
+          "e": 19.01
+        },
+        {
+          "w": "Coast",
+          "s": 19.09,
+          "e": 19.25
+        },
+        {
+          "w": "Guard",
+          "s": 19.49,
+          "e": 19.61
+        },
+        {
+          "w": "had",
+          "s": 19.73,
+          "e": 19.81
+        },
+        {
+          "w": "no",
+          "s": 19.97,
+          "e": 20.09
+        },
+        {
+          "w": "grid",
+          "s": 20.21,
+          "e": 20.29
+        },
+        {
+          "w": "searches.",
+          "s": 20.53,
+          "e": 21.17
+        },
+        {
+          "w": "Crews",
+          "s": 21.25,
+          "e": 21.57
+        },
+        {
+          "w": "were",
+          "s": 21.65,
+          "e": 21.73
+        },
+        {
+          "w": "told,",
+          "s": 21.73,
+          "e": 22.37
+        },
+        {
+          "w": "just",
+          "s": 22.45,
+          "e": 22.53
+        },
+        {
+          "w": "go",
+          "s": 22.61,
+          "e": 22.69
+        },
+        {
+          "w": "find",
+          "s": 22.93,
+          "e": 23.01
+        },
+        {
+          "w": "people.",
+          "s": 23.25,
+          "e": 23.97
+        }
+      ]
+    },
+    {
+      "text": "Swimmers train for boats and open water. Here they pulled people off roofs and out of windows.",
+      "start": 24.13,
+      "end": 29.97,
+      "words": [
+        {
+          "w": "Swimmers",
+          "s": 24.13,
+          "e": 24.53
+        },
+        {
+          "w": "train",
+          "s": 24.77,
+          "e": 24.85
+        },
+        {
+          "w": "for",
+          "s": 24.93,
+          "e": 25.01
+        },
+        {
+          "w": "boats",
+          "s": 25.33,
+          "e": 25.41
+        },
+        {
+          "w": "and",
+          "s": 25.41,
+          "e": 25.49
+        },
+        {
+          "w": "open",
+          "s": 25.65,
+          "e": 25.73
+        },
+        {
+          "w": "water.",
+          "s": 26.05,
+          "e": 26.61
+        },
+        {
+          "w": "Here",
+          "s": 26.93,
+          "e": 27.01
+        },
+        {
+          "w": "they",
+          "s": 27.17,
+          "e": 27.25
+        },
+        {
+          "w": "pulled",
+          "s": 27.25,
+          "e": 27.57
+        },
+        {
+          "w": "people",
+          "s": 27.73,
+          "e": 27.85
+        },
+        {
+          "w": "off",
+          "s": 27.97,
+          "e": 28.05
+        },
+        {
+          "w": "roofs",
+          "s": 28.13,
+          "e": 28.45
+        },
+        {
+          "w": "and",
+          "s": 28.61,
+          "e": 28.69
+        },
+        {
+          "w": "out",
+          "s": 28.69,
+          "e": 28.77
+        },
+        {
+          "w": "of",
+          "s": 28.85,
+          "e": 29.09
+        },
+        {
+          "w": "windows.",
+          "s": 29.33,
+          "e": 29.97
+        }
+      ]
+    },
+    {
+      "text": "Helicopter cabins filled with whole families.",
+      "start": 30.13,
+      "end": 33.01,
+      "words": [
+        {
+          "w": "Helicopter",
+          "s": 30.13,
+          "e": 30.61
+        },
+        {
+          "w": "cabins",
+          "s": 30.77,
+          "e": 31.17
+        },
+        {
+          "w": "filled",
+          "s": 31.41,
+          "e": 31.49
+        },
+        {
+          "w": "with",
+          "s": 31.57,
+          "e": 31.69
+        },
+        {
+          "w": "whole",
+          "s": 31.81,
+          "e": 31.89
+        },
+        {
+          "w": "families.",
+          "s": 31.97,
+          "e": 33.01
+        }
+      ]
+    },
+    {
+      "text": "Boat crews searched flooded streets, house by house.",
+      "start": 33.17,
+      "end": 36.53,
+      "words": [
+        {
+          "w": "Boat",
+          "s": 33.17,
+          "e": 33.33
+        },
+        {
+          "w": "crews",
+          "s": 33.49,
+          "e": 33.77
+        },
+        {
+          "w": "searched",
+          "s": 33.89,
+          "e": 34.01
+        },
+        {
+          "w": "flooded",
+          "s": 34.05,
+          "e": 34.37
+        },
+        {
+          "w": "streets,",
+          "s": 34.61,
+          "e": 35.21
+        },
+        {
+          "w": "house",
+          "s": 35.33,
+          "e": 35.41
+        },
+        {
+          "w": "by",
+          "s": 35.57,
+          "e": 35.77
+        },
+        {
+          "w": "house.",
+          "s": 35.97,
+          "e": 36.53
+        }
+      ]
+    },
+    {
+      "text": "Hundreds of them had lost their own homes in the same storm.",
+      "start": 36.93,
+      "end": 40.05,
+      "words": [
+        {
+          "w": "Hundreds",
+          "s": 36.93,
+          "e": 37.01
+        },
+        {
+          "w": "of",
+          "s": 37.01,
+          "e": 37.09
+        },
+        {
+          "w": "them",
+          "s": 37.25,
+          "e": 37.33
+        },
+        {
+          "w": "had",
+          "s": 37.41,
+          "e": 37.49
+        },
+        {
+          "w": "lost",
+          "s": 37.65,
+          "e": 37.77
+        },
+        {
+          "w": "their",
+          "s": 37.89,
+          "e": 37.97
+        },
+        {
+          "w": "own",
+          "s": 38.13,
+          "e": 38.21
+        },
+        {
+          "w": "homes",
+          "s": 38.45,
+          "e": 38.53
+        },
+        {
+          "w": "in",
+          "s": 38.53,
+          "e": 38.61
+        },
+        {
+          "w": "the",
+          "s": 38.69,
+          "e": 38.77
+        },
+        {
+          "w": "same",
+          "s": 38.93,
+          "e": 39.01
+        },
+        {
+          "w": "storm.",
+          "s": 39.41,
+          "e": 40.05
+        }
+      ]
+    },
+    {
+      "text": "In all, the Coast Guard saved more than thirty three thousand lives.",
+      "start": 40.21,
+      "end": 44.05,
+      "words": [
+        {
+          "w": "In",
+          "s": 40.21,
+          "e": 40.29
+        },
+        {
+          "w": "all,",
+          "s": 40.53,
+          "e": 40.73
+        },
+        {
+          "w": "the",
+          "s": 40.77,
+          "e": 40.85
+        },
+        {
+          "w": "Coast",
+          "s": 40.93,
+          "e": 41.21
+        },
+        {
+          "w": "Guard",
+          "s": 41.33,
+          "e": 41.41
+        },
+        {
+          "w": "saved",
+          "s": 41.65,
+          "e": 41.73
+        },
+        {
+          "w": "more",
+          "s": 41.81,
+          "e": 41.89
+        },
+        {
+          "w": "than",
+          "s": 41.97,
+          "e": 42.13
+        },
+        {
+          "w": "thirty",
+          "s": 42.25,
+          "e": 42.45
+        },
+        {
+          "w": "three",
+          "s": 42.61,
+          "e": 42.85
+        },
+        {
+          "w": "thousand",
+          "s": 42.93,
+          "e": 43.25
+        },
+        {
+          "w": "lives.",
+          "s": 43.33,
+          "e": 44.05
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 44.27
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.017
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.22
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -2.5
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.05
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261224-10/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders-2/ccf-20261224-10-r2.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261224-10/ccf-20261224-10.mp4"
 }
