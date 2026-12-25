@@ -26,7 +26,7 @@
   "time_start": 4.004,
   "aspect_ratio": "16:9",
   "id": "dvids-video-695348",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-25T17:28:34Z",
   "duration": 181.46,
   "source_file": {
@@ -431,5 +431,6 @@
     153.31,
     164.37,
     175.43
-  ]
+  ],
+  "pass_reason": "no action event: training, maintenance, ceremony, offload or explainer b-roll per title and description"
 }
