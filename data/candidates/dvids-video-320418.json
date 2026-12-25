@@ -1,55 +1,70 @@
 {
- "asset_id": "video:320418",
- "source": "dvids",
- "lane": "rescue",
- "matched_query": "web-search",
- "title": "Drug Interdiction",
- "description": "A U.S. Coast Guard HC-144 Ocean Sentry aircraft detects a 25-foot go-fast boat with four individuals and suspicious packages aboard moving at a high rate of speed south of the Dominican Republic Jan. 22 2014. U.S. Coast Guard video by Petty Officer 2nd Class Sabrina Laberdesque.",
- "credit": "",
- "page_url": "https://www.dvidshub.net/video/320418/drug-interdiction",
- "via": "DVIDS",
- "license": "Public domain (U.S. government work)",
- "info": "VIDEO INFO Date Taken: 01.22.2014 Date Posted: 01.28.2014 09:52 Category: B-Roll ",
- "time_start": 0.0,
- "id": "dvids-video-320418",
- "status": "passed_over",
- "harvested_at": "2026-12-19T21:40:27Z",
- "duration": 40.51,
- "source_file": {
-  "src": "https://d34w7g4gy10iej.cloudfront.net/video/1401/DOD_101097983/DOD_101097983-640x480-800k.mp4",
-  "width": 640,
-  "height": 480
- },
- "transcript_source": "whisper",
- "transcript": [],
- "scene_cuts": [],
- "drama_score": 50,
- "audio": {
-  "silence_starts": [
-   0.0
-  ],
-  "silence_ends": [
-   40.5
+  "asset_id": "video:320418",
+  "source": "dvids",
+  "lane": "aviation_naval",
+  "matched_query": "drug interdiction",
+  "title": "Drug Interdiction",
+  "description": "A U.S. Coast Guard HC-144 Ocean Sentry aircraft detects a 25-foot go-fast boat with four individuals and suspicious packages aboard moving at a high rate of speed south of the Dominican Republic Jan. 22 2014. U.S. Coast Guard video by Petty Officer 2nd Class Sabrina Laberdesque.",
+  "keywords": "cocaine, Dominican Republic, LEDET, Coast Guard, drugs",
+  "date": "2014-01-22T00:00:00-05:00",
+  "date_published": "2014-01-28T09:52:13-05:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Southeast",
+  "credit": "Petty Officer 2nd Class Sabrina Clarke",
+  "category": "B-Roll",
+  "virin": "140122-G-KU792-095",
+  "location": {
+    "city": "Miami",
+    "state": "Florida",
+    "country": "United States",
+    "state_abbreviation": "FL",
+    "country_abbreviation": "US"
+  },
+  "page_url": "https://www.dvidshub.net/video/320418/drug-interdiction",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "aspect_ratio": "4:3",
+  "id": "dvids-video-320418",
+  "status": "new",
+  "harvested_at": "2026-12-25T17:31:22Z",
+  "duration": 40.51,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1401/DOD_101097983/DOD_101097983-640x480-2398k.mp4",
+    "width": 640,
+    "height": 480,
+    "bitrate": 2398,
+    "size": 13849051
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [],
+  "drama_score": 50,
+  "audio": {
+    "silence_starts": [
+      0.0
+    ],
+    "silence_ends": [
+      40.5
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-320418.jpg",
+  "sheet_times": [
+    1.25,
+    3.75,
+    6.25,
+    8.75,
+    11.25,
+    13.75,
+    16.25,
+    18.76,
+    21.26,
+    23.76,
+    26.26,
+    28.76,
+    31.26,
+    33.76,
+    36.26,
+    38.76
   ]
- },
- "sheet": "data/candidates/dvids-video-320418.jpg",
- "sheet_times": [
-  1.25,
-  3.75,
-  6.25,
-  8.75,
-  11.25,
-  13.75,
-  16.25,
-  18.76,
-  21.26,
-  23.76,
-  26.26,
-  28.76,
-  31.26,
-  33.76,
-  36.26,
-  38.76
- ],
- "pass_reason": "640x480 black and white FLIR with HUD"
 }

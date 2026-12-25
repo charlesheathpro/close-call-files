@@ -1,30 +1,49 @@
 {
   "asset_id": "video:956967",
   "source": "dvids",
-  "lane": "rescue",
-  "matched_query": "id-scan",
+  "lane": "aviation_naval",
+  "matched_query": "drug interdiction",
   "title": "U.S. Coast Guard Cutter Kimball drug interdiction in the Eastern Pacific",
   "description": "U.S. Coast Guard Cutter Kimball (WMSL 756) crew members perform a multi-phase drug operation including surveillance flights, vessel interdiction, and drug seizure while patrolling the Eastern Pacific Ocean, March 4, 2025. The U.S. Coast Guard provides enduring value in service to the American people. As the world’s premier maritime law enforcement agency, the Coast Guard is the United States’ lead federal agency for drug interdiction on the high seas. (U.S. Coast Guard video by Petty Officer 3rd Class Austin Wiley)",
-  "credit": "U.S. Coast Guard video by Petty Officer 3rd Class Austin Wiley",
-  "attribution": "Video by Petty Officer 3rd Class Austin Wiley, U.S. Coast Guard Pacific Area, via DVIDS (https://www.dvidshub.site/video/956967/us-coast-guard-cutter-kimball-drug-interdiction-eastern-pacific).",
+  "keywords": "JIATF-South, USCGC Kimball, USCG Counterdrug, drug interdicition",
+  "date": "2025-03-04T00:00:00-05:00",
+  "date_published": "2025-03-28T16:12:44-04:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Pacific Area",
+  "credit": "Petty Officer 3rd Class Austin Wiley",
+  "category": "B-Roll",
+  "virin": "250304-G-BB085-1002",
+  "location": {
+    "city": "",
+    "state": "",
+    "country": "Undisclosed Location",
+    "state_abbreviation": null,
+    "country_abbreviation": "UL"
+  },
   "page_url": "https://www.dvidshub.net/video/956967/us-coast-guard-cutter-kimball-drug-interdiction-eastern-pacific",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
-  "location_text": "(UNDISCLOSED LOCATION)",
-  "date": "03.04.2025",
-  "info": "VIDEO INFO Date Taken: 03.04.2025 Date Posted: 03.28.2025 16:12 Category: B-Roll Video ID: 956967 VIRIN: 250304-G-BB085-1002 Filename: DOD_110891359 Length: 00:02:22 Location: (UNDISCLOSED LOCATION) Video Analytics Downloads: 141 High-Res. Downloads: 141 PUBLIC DOMAIN &nbsp; <img src=\"/images/public_domain_logo.pn",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-956967",
-  "status": "used",
-  "harvested_at": "2026-12-19T13:05:11Z",
+  "status": "new",
+  "harvested_at": "2026-12-25T17:32:41Z",
   "duration": 142.62,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2503/DOD_110891359/DOD_110891359.mp4",
-    "width": 1280,
-    "height": 720
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2503/DOD_110891359/DOD_110891359-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 144269007
   },
   "transcript_source": "whisper",
-  "transcript": [],
+  "transcript": [
+    {
+      "s": 51.25,
+      "e": 53.25,
+      "text": "I'm gonna put you on pork water."
+    }
+  ],
   "scene_cuts": [
     54.08,
     70.96,
@@ -57,6 +76,5 @@
     119.92,
     128.8,
     137.68
-  ],
-  "used_by": "ccf-20261219-06"
+  ]
 }
