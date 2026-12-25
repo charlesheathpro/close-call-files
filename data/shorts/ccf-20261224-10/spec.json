@@ -1,7 +1,7 @@
 {
   "short_id": "ccf-20261224-10",
   "candidate_id": "dvids-video-975546",
-  "revision": 2,
+  "revision": 3,
   "lane": "rescue",
   "story_type": "hurricane mass rescue, rooftops and helicopter cabins",
   "music_mood": "rescue",
@@ -71,16 +71,16 @@
   "line_shots": [
     [
       {
-        "start": 339.65,
-        "end": 342.0,
-        "layout": "fit",
-        "crop_x": 0.5
-      },
-      {
         "start": 342.0,
         "end": 344.3,
         "layout": "crop",
         "crop_x": 0.62
+      },
+      {
+        "start": 339.65,
+        "end": 342.0,
+        "layout": "fit",
+        "crop_x": 0.5
       }
     ],
     [
@@ -167,16 +167,16 @@
     ],
     [
       {
-        "start": 541.4,
-        "end": 544.4,
-        "layout": "crop",
-        "crop_x": 0.5
-      },
-      {
         "start": 523.8,
         "end": 526.2,
         "layout": "crop",
         "crop_x": 0.45
+      },
+      {
+        "start": 526.3,
+        "end": 528.6,
+        "layout": "crop",
+        "crop_x": 0.5
       }
     ],
     [
@@ -209,20 +209,14 @@
     ],
     [
       {
-        "start": 406.55,
-        "end": 409.8,
+        "start": 406.6,
+        "end": 409.6,
         "layout": "crop",
         "crop_x": 0.5
       },
       {
-        "start": 682.35,
-        "end": 685.6,
-        "layout": "crop",
-        "crop_x": 0.5
-      },
-      {
-        "start": 157.45,
-        "end": 159.5,
+        "start": 682.6,
+        "end": 685.5,
         "layout": "crop",
         "crop_x": 0.5
       }
