@@ -1,15 +1,11 @@
 {
-  "at": "2026-12-25T18:20:00Z",
-  "healthy": true,
-  "numbers": {
-    "dropped": 373,
-    "uploaded": 547,
-    "passed": 224,
-    "needs_qa": 0,
-    "needs_build": 0,
-    "scheduled_next_48h": 7,
-    "scheduled_by_day_mt_remaining": {"2026-12-25": 6, "2026-12-26": 1, "2026-12-27": 0}
-  },
-  "found": "Dec 25 MT full. Dec 26 has 1 scheduled because YouTube uploadLimitExceeded holds until 2026-12-26T06:04Z; the first upload run after that fills Dec 26 from 224 passed Shorts, so this is the rolling 24h upload cap, not a supply gap. Upload ran 17:36Z, harvest 17:34Z (150 new candidates), stats today. No build errors in 24h, no auth or upload_error alerts.",
-  "fixed": "Nothing needed. No Shorts in needs_qa or build_failed."
+ "at": "2026-12-25T22:22:25Z",
+ "healthy": true,
+ "numbers": {
+  "dropped": 373,
+  "uploaded": 547,
+  "passed": 229
+ },
+ "found": "Dec 26 MT has 1 scheduled because YouTube uploadLimitExceeded holds until 2026-12-26T06:04Z; 229 passed Shorts are waiting, so the first upload after the cap lifts fills it. Not a supply gap; no editor pass needed. Harvest 17:34Z, uploads and stats landing, no build errors or auth alerts.",
+ "fixed": "QA: passed 5 new Shorts (03 fixed to rev 2)."
 }
