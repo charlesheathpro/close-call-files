@@ -1,0 +1,81 @@
+{
+  "asset_id": "nasa:GSFC_20130513_SDO_m11285_X_Flares",
+  "source": "nasa",
+  "lane": "hazards",
+  "matched_query": "solar flare",
+  "title": "First X-Class Solar Flares of 2013",
+  "description": "On May 13, 2013, the sun emitted an X2.8-class flare, peaking at 12:05 p.m. EDT. This is the the strongest X-class flare of 2013 so far, surpassing in strength the X1.7-class flare that occurred 14 hours earlier. It is the 16th X-class flare of the current solar cycle and the third-largest flare of that cycle. The second-strongest was an X5.4 event on March 7, 2012. The strongest was an X6.9 on Aug. 9, 2011. On May 12, 2013, the sun emitted a significant solar flare, peaking at 10 p.m. EDT. This flare is classified as an X1.7, making it the first X-class flare of 2013. The flare was also associated with another solar phenomenon, called a coronal mass ejection (CME) that can send solar material out into space. This CME was not Earth-directed.  The May 12 flare was also associated with a coronal mass ejection, another solar phenomenon that can send billions of tons of solar particles into space, which can affect electronic systems in satellites and on the ground. Experimental NASA research models show that the CME left the sun at 745 miles per second and is not Earth-directed, however its flank may pass by the STEREO-B and Spitzer spacecraft, and their mission operators have been notified. If warranted, operators can put spacecraft into safe mode to protect the instruments from solar material. There is some particle radiation associated with this event, which is what can concern operators of interplanetary spacecraft since the particles can trip computer electronics on board.",
+  "keywords": "Solar Wind, Sun, Sun-Earth Interactions, Solar Flares, Solar Ultraviolet, Space Weather, SDO, Solar Dynamics Observatory, Heliophysics, Corona, Coronal Mass Ejections",
+  "date": "2013-05-13T00:00:00Z",
+  "branch": "NASA",
+  "unit_name": "NASA GSFC",
+  "credit": "NASA GSFC video",
+  "page_url": "https://images.nasa.gov/details/GSFC_20130513_SDO_m11285_X_Flares",
+  "via": "the NASA Image and Video Library",
+  "license": "Public domain (NASA work, U.S. government)",
+  "location": {},
+  "time_start": 0.0,
+  "id": "nasa-GSFC-20130513-SDO-m11285-X-Flares",
+  "status": "used",
+  "harvested_at": "2026-12-25T08:42:59Z",
+  "duration": 211.16,
+  "source_file": {
+    "src": "https://images-assets.nasa.gov/video/GSFC_20130513_SDO_m11285_X_Flares/GSFC_20130513_SDO_m11285_X_Flares~orig.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 211.144271
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    49.23,
+    72.07,
+    107.0,
+    117.93,
+    126.0,
+    160.17,
+    170.97,
+    171.17,
+    171.37,
+    198.3
+  ],
+  "drama_score": 40,
+  "audio": {
+    "silence_starts": [
+      6.3,
+      197.0,
+      199.3,
+      200.2,
+      201.2,
+      202.1
+    ],
+    "silence_ends": [
+      7.9,
+      198.2,
+      199.9,
+      200.9,
+      202.1,
+      211.2
+    ]
+  },
+  "sheet": "data/candidates/nasa-GSFC-20130513-SDO-m11285-X-Flares.jpg",
+  "sheet_times": [
+    6.58,
+    19.75,
+    32.92,
+    46.08,
+    59.25,
+    72.41,
+    85.58,
+    98.75,
+    111.91,
+    125.08,
+    138.24,
+    151.41,
+    164.58,
+    177.74,
+    190.91,
+    204.07
+  ],
+  "used_by": "ccf-20261225-01"
+}
