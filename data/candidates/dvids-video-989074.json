@@ -2,31 +2,39 @@
   "asset_id": "video:989074",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": "editor web search",
+  "matched_query": "drug interdiction",
   "title": "Coast Guard Cutter Munro interdicts suspected drug vessel in Eastern Pacific",
   "description": "Coast Guard Cutter Munro crews arrive on scene to interdict a suspected drug-smuggling vessel in the Eastern Pacific on Dec. 2, 2025. This interdiction removed more than 20,000 pounds of narcotics, the largest Coast Guard single at-sea seizure in over 18 years. (U.S. Coast Guard video)",
-  "keywords": "",
-  "date": "2025-12-02",
-  "branch": "",
-  "unit_name": "",
-  "credit": "U.S. Coast Guard video",
+  "keywords": "Eastern Pacific, CGC Munro, Counter drug operations, Operation Pacific Viper",
+  "date": "2025-12-02T00:00:00-05:00",
+  "date_published": "2025-12-05T17:58:58-05:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Headquarters",
+  "credit": "Courtesy",
   "category": "B-Roll",
   "virin": "251205-G-CG101-2001",
   "location": {
-    "text": "US"
+    "city": "",
+    "state": "",
+    "country": "United States",
+    "state_abbreviation": null,
+    "country_abbreviation": "US"
   },
   "page_url": "https://www.dvidshub.net/video/989074/coast-guard-cutter-munro-interdicts-suspected-drug-vessel-eastern-pacific",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "4:3",
   "id": "dvids-video-989074",
-  "status": "passed_over",
-  "harvested_at": "2026-12-21T05:06:07Z",
+  "status": "new",
+  "harvested_at": "2026-12-25T17:34:01Z",
   "duration": 80.47,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2512/DOD_111419140/DOD_111419140.mp4",
-    "width": 720,
-    "height": 480
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2512/DOD_111419140/DOD_111419140-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 83101291
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -58,6 +66,5 @@
     67.47,
     72.47,
     77.47
-  ],
-  "pass_reason": "same Dec 2 2025 Munro 20,000 lb seizure as ccf-20261202-04 (editor Dec 20 run 6)"
+  ]
 }

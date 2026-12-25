@@ -1,55 +1,70 @@
 {
- "asset_id": "video:658056",
- "source": "dvids",
- "lane": "rescue",
- "matched_query": "web-search",
- "title": "Coast Guard Cutter Forward conducts drug interdictions in Eastern Pacific Ocean",
- "description": "The crews of the Coast Guard Cutters Forward (WMEC-911) and Hamilton (WMSL-753) conducted multiple at-sea drug interdictions in the Eastern Pacific Ocean. U.S. Coast Guard videos courtesy of Coast Guard Cutters Forward and Hamilton",
- "credit": "",
- "page_url": "https://www.dvidshub.net/video/658056/coast-guard-cutter-forward-conducts-drug-interdictions-eastern-pacific-ocean",
- "via": "DVIDS",
- "license": "Public domain (U.S. government work)",
- "info": "VIDEO INFO Date Taken: 02.03.2019 Date Posted: 02.04.2019 22:19 Category: B-Roll ",
- "time_start": 0.0,
- "id": "dvids-video-658056",
- "status": "passed_over",
- "harvested_at": "2026-12-19T21:34:43Z",
- "duration": 30.03,
- "source_file": {
-  "src": "https://d34w7g4gy10iej.cloudfront.net/video/1902/DOD_106423890/DOD_106423890-1024x576-1769k.mp4",
-  "width": 1024,
-  "height": 576
- },
- "transcript_source": "whisper",
- "transcript": [],
- "scene_cuts": [],
- "drama_score": 100,
- "audio": {
-  "silence_starts": [
-   0.0
-  ],
-  "silence_ends": [
-   30.0
+  "asset_id": "video:658056",
+  "source": "dvids",
+  "lane": "aviation_naval",
+  "matched_query": "drug interdiction",
+  "title": "Coast Guard Cutter Forward conducts drug interdictions in Eastern Pacific Ocean",
+  "description": "The crews of the Coast Guard Cutters Forward (WMEC-911) and Hamilton (WMSL-753) conducted multiple at-sea drug interdictions in the Eastern Pacific Ocean. U.S. Coast Guard videos courtesy of Coast Guard Cutters Forward and Hamilton",
+  "keywords": "CGC Forward, CGC Hamilton, INTERDICTIONS, Coast Guard 7th District, WMSL-753, WMEC-911, USCG, drugs",
+  "date": "2019-02-03T00:00:00-05:00",
+  "date_published": "2019-02-04T22:19:05-05:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Southeast",
+  "credit": "Courtesy",
+  "category": "B-Roll",
+  "virin": "190204-G-G0107-1001",
+  "location": {
+    "city": "",
+    "state": "",
+    "country": "United States",
+    "state_abbreviation": null,
+    "country_abbreviation": "US"
+  },
+  "page_url": "https://www.dvidshub.net/video/658056/coast-guard-cutter-forward-conducts-drug-interdictions-eastern-pacific-ocean",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "aspect_ratio": "16:9",
+  "id": "dvids-video-658056",
+  "status": "new",
+  "harvested_at": "2026-12-25T17:34:13Z",
+  "duration": 30.03,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1902/DOD_106423890/DOD_106423890.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 10078,
+    "size": 37875753
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [],
+  "drama_score": 100,
+  "audio": {
+    "silence_starts": [
+      0.0
+    ],
+    "silence_ends": [
+      30.0
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-658056.jpg",
+  "sheet_times": [
+    0.92,
+    2.77,
+    4.61,
+    6.46,
+    8.31,
+    10.15,
+    12.0,
+    13.84,
+    15.69,
+    17.54,
+    19.38,
+    21.23,
+    23.07,
+    24.92,
+    26.76,
+    28.61
   ]
- },
- "sheet": "data/candidates/dvids-video-658056.jpg",
- "sheet_times": [
-  0.92,
-  2.77,
-  4.61,
-  6.46,
-  8.31,
-  10.15,
-  12.0,
-  13.84,
-  15.69,
-  17.54,
-  19.38,
-  21.23,
-  23.07,
-  24.92,
-  26.76,
-  28.61
- ],
- "pass_reason": "30 s, courtesy credit, no outcome"
 }
