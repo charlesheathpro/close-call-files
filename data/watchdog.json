@@ -1,17 +1,15 @@
 {
-  "at": "2026-12-25T02:25:00Z",
-  "healthy": false,
+  "at": "2026-12-25T06:40:00Z",
+  "healthy": true,
   "numbers": {
-    "passed": 230,
-    "needs_qa": 2,
-    "uploaded": 537,
+    "passed": 222,
+    "needs_qa": 1,
+    "build_failed": 1,
+    "uploaded": 547,
     "dropped": 372,
-    "scheduled_next_48h": 2,
-    "scheduled_by_day_mt": {
-      "2026-12-24": 10,
-      "2026-12-25": 1
-    }
+    "scheduled_next_48h": 11,
+    "scheduled_by_day_mt": {"2026-12-25": 10, "2026-12-26": 1}
   },
-  "found": "Dec 25 MT has 1 scheduled. Cause is still the YouTube uploadLimitExceeded daily cap (active until 2026-12-25T06:00Z), as every night since Dec 16; supply is ample (230 passed). Upload landed 01:14Z, harvest 17:30Z (150 new, 0 errors), stats today, builds succeeding; no build error on 3+ Shorts; no auth or upload_error alerts.",
-  "fixed": "No editor pass (more specs cannot raise the cap). QA fixed wording on ccf-20261224-08 and -09 (rev 2)."
+  "found": "YouTube cap lifted at 06:00Z and the 06:02Z upload run scheduled 10, filling Dec 25 MT. Dec 26 has 1 so far; the next daily cap window fills it, and supply is ample (222 passed). Harvest 17:30Z Dec 24 (150 new, 0 errors), stats 03:21Z, uploads landing every 3 h. One build_failed (ccf-20261224-10, line 4 too short), not systemic. No auth or upload_error alerts.",
+  "fixed": "ccf-20261224-10 spec rev 2 pushed for rebuild."
 }
