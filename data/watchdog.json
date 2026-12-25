@@ -1,16 +1,15 @@
 {
-  "at": "2026-12-25T10:24:19Z",
+  "at": "2026-12-25T14:20:00Z",
   "healthy": true,
   "numbers": {
     "dropped": 373,
     "uploaded": 547,
     "passed": 224,
-    "scheduled_next_48h": 11,
-    "scheduled_by_day_mt": {
-      "2026-12-26": 1,
-      "2026-12-25": 10
-    }
+    "needs_qa": 0,
+    "needs_build": 0,
+    "scheduled_next_48h": 9,
+    "scheduled_by_day_mt": {"2026-12-25": 10, "2026-12-26": 1, "2026-12-27": 0}
   },
-  "found": "Dec 25 MT full (10 scheduled). Dec 26 has 1; the YouTube daily upload cap (uploadLimitExceeded) holds until 2026-12-26T06:04Z, then the next upload run fills it from the passed queue, so this is a cap gap, not a supply gap. Harvest 17:30Z Dec 24, stats 10:05Z, builds succeeding, upload run in progress. No build errors, no auth or upload_error alerts.",
-  "fixed": "ccf-20261225-01 rev 2 (wording), rebuilt and passed."
+  "found": "Dec 25 MT full (10). Dec 26 has 1 because YouTube uploadLimitExceeded holds until 2026-12-26T06:04Z; the next upload run after that fills Dec 26 and Dec 27 from 224 passed Shorts, so this is a cap gap, not a supply gap. Upload ran 14:14Z, stats 10:05Z, harvest 17:30Z Dec 24. No build errors in 24h, no auth or upload_error alerts.",
+  "fixed": "Nothing needed. No Shorts in needs_qa."
 }
