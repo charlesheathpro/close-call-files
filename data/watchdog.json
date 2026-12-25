@@ -1,18 +1,17 @@
 {
-  "at": "2026-12-24T22:20:00Z",
+  "at": "2026-12-25T02:25:00Z",
   "healthy": false,
   "numbers": {
-    "dropped": 371,
-    "uploaded": 537,
-    "passed": 229,
+    "passed": 230,
     "needs_qa": 2,
-    "build_failed": 0,
-    "scheduled_next_48h": 4,
+    "uploaded": 537,
+    "dropped": 372,
+    "scheduled_next_48h": 2,
     "scheduled_by_day_mt": {
       "2026-12-24": 10,
       "2026-12-25": 1
     }
   },
-  "found": "Dec 25 MT has 1 scheduled. Cause is the YouTube uploadLimitExceeded daily cap (active until 2026-12-25T06:00Z), as every night since Dec 16; supply is ample (229 passed). Upload landed 22:14Z, harvest 17:30Z (150 new, 0 errors), stats 20:48Z, builds succeeding; no build error on 3+ Shorts; no auth or upload_error alerts.",
-  "fixed": "No editor pass (more specs cannot raise the cap). Fixed ccf-20261224-06 rev 2 (crop and one shot) and dropped ccf-20261224-07 (footage below the viral bar)."
+  "found": "Dec 25 MT has 1 scheduled. Cause is still the YouTube uploadLimitExceeded daily cap (active until 2026-12-25T06:00Z), as every night since Dec 16; supply is ample (230 passed). Upload landed 01:14Z, harvest 17:30Z (150 new, 0 errors), stats today, builds succeeding; no build error on 3+ Shorts; no auth or upload_error alerts.",
+  "fixed": "No editor pass (more specs cannot raise the cap). QA fixed wording on ccf-20261224-08 and -09 (rev 2)."
 }
