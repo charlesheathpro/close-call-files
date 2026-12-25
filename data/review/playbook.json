@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-25T03:21:49Z",
+  "at": "2026-12-25T10:06:44Z",
   "mature": 512,
   "features": [
     {
@@ -2023,6 +2023,11 @@
       "effect": -0.12
     },
     {
+      "feature": "hook names an animal",
+      "n": 18,
+      "effect": -0.13
+    },
+    {
       "feature": "story: aircraft firefighting drill on a burning mock mv-22 osprey",
       "n": 1,
       "effect": -0.13
@@ -2083,11 +2088,6 @@
       "effect": -0.13
     },
     {
-      "feature": "hook names an animal",
-      "n": 18,
-      "effect": -0.14
-    },
-    {
       "feature": "story: 82-year-old wooden tug sinking far offshore, swimmer lowered to a moving deck, four basket hoists with a trail line, hoist camera",
       "n": 1,
       "effect": -0.14
@@ -2119,6 +2119,11 @@
     },
     {
       "feature": "story: hurricane flood, people hoisted off rooftops by air force rescue helicopter",
+      "n": 1,
+      "effect": -0.14
+    },
+    {
+      "feature": "story: marine bomb disposal techs prime and fire demolition charges on a sand range, big black blast",
       "n": 1,
       "effect": -0.14
     },
@@ -2164,11 +2169,6 @@
     },
     {
       "feature": "story: man in fast hurricane floodwater, agent brings him back along a rope with a raft",
-      "n": 1,
-      "effect": -0.15
-    },
-    {
-      "feature": "story: marine bomb disposal techs prime and fire demolition charges on a sand range, big black blast",
       "n": 1,
       "effect": -0.15
     },
@@ -2657,35 +2657,35 @@
     {
       "short_id": "ccf-20261119-10",
       "title": "Raft in heavy seas, 40 miles out",
-      "views": 174712.0,
+      "views": 174713.0,
       "ret": 102.12,
       "score": 2.583
     },
     {
       "short_id": "ccf-20261217-17",
       "title": "Recon Marines free fall into the sea",
-      "views": 84164.0,
+      "views": 84201.0,
       "ret": 99.39,
       "score": 2.319
     },
     {
       "short_id": "ccf-20261212-04",
       "title": "A-10 lands on a Michigan highway",
-      "views": 39619.0,
+      "views": 39621.0,
       "ret": 107.49,
       "score": 2.141
     },
     {
       "short_id": "ccf-20261202-04",
       "title": "Go-fast boat chased with 20,000 lb of drugs",
-      "views": 117843.0,
+      "views": 117846.0,
       "ret": 84.39,
       "score": 2.135
     },
     {
       "short_id": "ccf-20261217-16",
       "title": "Helmet cam chase of a low profile boat",
-      "views": 78099.0,
+      "views": 78120.0,
       "ret": 86.36,
       "score": 1.966
     }
@@ -2724,7 +2724,7 @@
       "title": "Dog hoisted from a sinking catamaran",
       "views": 14.0,
       "ret": 67.2,
-      "score": -2.075
+      "score": -2.076
     }
   ],
   "query_weights": {
@@ -2739,7 +2739,7 @@
     "Coast Guard rescue": 1.07,
     "surf rescue": 1.01,
     "Hurricane Ian rescue": 1.0,
-    "flood rescue": 0.97,
+    "flood rescue": 0.98,
     "flight deck fire": 1.03,
     "crash landing": 0.89,
     "lava flow": 0.9,
@@ -2973,7 +2973,5 @@
     }
   ],
   "config_changed_at": "2026-12-25T03:21:49Z",
-  "changed": [
-    "query weights for 176 searches"
-  ]
+  "changed": []
 }
