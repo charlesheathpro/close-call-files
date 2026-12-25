@@ -1,16 +1,16 @@
-# Playbook (computed 2026-12-24T20:51:05Z from 508 Shorts older than 48 hours)
+# Playbook (computed 2026-12-25T03:21:49Z from 512 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
 ## Do more of
 - story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.65, 1 Shorts)
 - story: recon marines free fall from an open cargo ramp over the ocean with their rubber boats, canopies, then race off in the boats (+0.58, 1 Shorts)
-- story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.54, 1 Shorts)
 - story: first ever military jet landing on a u.s. public highway, cockpit camera (+0.54, 1 Shorts)
+- story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.53, 1 Shorts)
 - story: helmet cam chase of a low-profile smuggling boat, boarder steps across, cocaine bales in the hold (+0.49, 1 Shorts)
 - story: helicopter follows a suspected drug boat carving circles at sea (+0.48, 1 Shorts)
 - story: green berets and polish paratroopers jump from a c-130, side door static line and ramp free fall, helmet cameras (+0.46, 1 Shorts)
-- story: bomber takeoff and landing in bad weather (+0.44, 1 Shorts)
+- story: bomber takeoff and landing in bad weather (+0.43, 1 Shorts)
 
 ## Do less of
 - story: dog hoist from sinking boat (-0.52, 1 Shorts)
@@ -24,10 +24,10 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 
 ## Best Shorts
 - Raft in heavy seas, 40 miles out: 174712 views, 102% watched
-- Recon Marines free fall into the sea: 84117 views, 99% watched
+- Recon Marines free fall into the sea: 84164 views, 99% watched
 - A-10 lands on a Michigan highway: 39619 views, 107% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117842 views, 84% watched
-- Helmet cam chase of a low profile boat: 78035 views, 86% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117843 views, 84% watched
+- Helmet cam chase of a low profile boat: 78099 views, 86% watched
 
 ## Weakest Shorts
 - Clinging to a flipped boat 12 miles out: 33 views, 64% watched
@@ -37,7 +37,6 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
 
 ## QA rejections this week (do not repeat these)
-- ccf-20261220-15: Routine takeoffs, letterboxed distant aircraft, repetitive; dropped.
 - ccf-20261220-23: Clean F-35B hover landings on JS Izumo, but it is interchangeable with ccf-20261219-02 (F-35 onto JS Kaga), already passed and waiting: same hook, same story, same deck shots. Dropped.
 - ccf-20261222-03: Night thermal medevac with nothing dangerous on screen: the helicopter sits on the pad for most of the clip, and the same top-down take opens the Short and returns under line 5. Dropped; the footage cannot carry it.
 - ccf-20261222-11: Strong opening on the packed boat, but the source clip is only 19 seconds and the build runs 16.3 s, under the 20 second minimum, with a blur-filled landscape shot at 13 s. No more footage exists to lengthen it.
@@ -52,3 +51,7 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261223-19: Pursuit training with no stakes: fast, clean boat footage, but nothing goes wrong and the only ending the release supports is that the drill finished. Fails the resolve and viral bars, and no rewording can add a turn the source does not have.
 - ccf-20261223-21: Crowd stripping a beached go-fast is a decent hook, but the 654x480 sensor footage is smeared and pixelated at 9:16 and nothing on screen is dangerous. 'Smuggling' and the Caribbean location card go beyond a release that only says 'suspicious go-fast'. Dropped.
 - ccf-20261223-23: F-35C carrier test statistics with no danger, close call or turn on screen. Empty sky and deck at 13-15s and 34-35s, night shots are only glare, and a launch-steam shot plays under the arrested-landing line. Dropped.
+- ccf-20261224-07: Every shot is the same black-hot view of one boat on a flat grey sea, with the source's redaction blurs covering the top right for most of the Short. Nothing dangerous happens on screen, and the hook claims the boat ran from the helicopter, which the release never says.
+
+## Changed tonight
+- query weights for 176 searches
