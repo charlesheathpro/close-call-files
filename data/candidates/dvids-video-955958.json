@@ -2,31 +2,39 @@
   "asset_id": "video:955958",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": "editor web search",
+  "matched_query": "drug interdiction",
   "title": "Coast Guard Cutter Stone's crew interdicts 4 suspected drug smuggling vessels off Ecuador",
   "description": "Aerial footage from Coast Guard Cutter Stone's embarked unmanned aircraft system detecting four suspected drug smuggling vessels approximately 110 miles south of the Galápagos Islands, Ecuador, Feb. 19, 2025. The seized contraband was the part of 14 interdictions in international waters of the Eastern Pacific Ocean, and 35 suspected smugglers were transferred ashore to face federal prosecution in U.S. courts. (U.S. Coast Guard video)",
-  "keywords": "",
-  "date": "2025-02-19",
-  "branch": "",
-  "unit_name": "",
-  "credit": "U.S. Coast Guard video",
+  "keywords": "Stone, Eastern Pacific, Counter Narcotics, District 7, District 11",
+  "date": "2025-02-19T00:00:00-05:00",
+  "date_published": "2025-03-20T15:12:06-04:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Southeast",
+  "credit": "Courtesy",
   "category": "B-Roll",
   "virin": "250219-G-G0107-1000",
   "location": {
-    "text": "EC"
+    "city": "",
+    "state": "",
+    "country": "Ecuador",
+    "state_abbreviation": null,
+    "country_abbreviation": "EC"
   },
   "page_url": "https://www.dvidshub.net/video/955958/coast-guard-cutter-stones-crew-interdicts-4-suspected-drug-smuggling-vessels-off-ecuador",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "4:3",
   "id": "dvids-video-955958",
-  "status": "passed_over",
-  "harvested_at": "2026-12-21T05:05:33Z",
+  "status": "new",
+  "harvested_at": "2026-12-26T16:16:10Z",
   "duration": 52.05,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2503/DOD_110875148/DOD_110875148.mp4",
-    "width": 720,
-    "height": 480
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2503/DOD_110875148/DOD_110875148-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 52844935
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -58,6 +66,5 @@
     43.5,
     46.72,
     49.94
-  ],
-  "pass_reason": "720x480 FLIR with HUD, four go-fasts are specks on the horizon (editor Dec 20 run 6)"
+  ]
 }

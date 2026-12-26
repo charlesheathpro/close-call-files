@@ -2,28 +2,39 @@
   "asset_id": "video:960768",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": "id-scan",
+  "matched_query": "drug interdiction",
   "title": "U.S. Coast Guard Cutter Kimball interdicts drug smuggling vessel in Eastern Pacific Ocean",
   "description": "U.S. Coast Guard Cutter Kimball (WMSL 756) interdicts a suspected drug smuggling vessel while patrolling the Eastern Pacific Ocean, April 17, 2025. The operation marks Kimball's fifth interdiction of their patrol and incorporated a number Coast Guard assets from aerial surveillance to tactical law enforcement, concluding with a sinking of the vessel as a hazard to navigation. (U.S. Coast Guard Video by Petty Officer 3rd Class Austin Wiley)",
-  "date": "04.17.2025",
-  "date_published": "05.01.2025 19:12",
-  "credit": "Petty Officer 3rd Class Austin Wiley, U.S. Coast Guard Southwest",
-  "location": {
-    "text": "PACIFIC OCEAN"
-  },
+  "keywords": null,
+  "date": "2025-04-17T13:33:00-04:00",
+  "date_published": "2025-05-01T19:12:06-04:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Southwest",
+  "credit": "Petty Officer 3rd Class Austin Wiley",
+  "category": "B-Roll",
   "virin": "250417-G-BB085-1071",
-  "page_url": "https://www.dvidshub.net/video/960768",
+  "location": {
+    "city": "",
+    "state": "",
+    "country": "Pacific Ocean",
+    "state_abbreviation": null,
+    "country_abbreviation": "L8"
+  },
+  "page_url": "https://www.dvidshub.net/video/960768/us-coast-guard-cutter-kimball-interdicts-drug-smuggling-vessel-eastern-pacific-ocean",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-960768",
-  "status": "used",
-  "harvested_at": "2026-12-19T05:30:43Z",
+  "status": "new",
+  "harvested_at": "2026-12-26T16:15:28Z",
   "duration": 314.36,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2505/DOD_110964388/DOD_110964388.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "bitrate": 0,
+    "size": 379407962
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -42,8 +53,8 @@
     132.3,
     144.59,
     151.57,
-    158.18,
-    174.93,
+    158.17,
+    174.92,
     185.05,
     194.78,
     204.79,
@@ -90,6 +101,5 @@
     264.82,
     284.44,
     304.06
-  ],
-  "used_by": "ccf-20261218-44"
+  ]
 }
