@@ -1,11 +1,14 @@
 {
- "at": "2026-12-26T06:24:40Z",
+ "at": "2026-12-26T10:35:00Z",
  "healthy": true,
  "numbers": {
-  "dropped": 373,
   "uploaded": 557,
-  "passed": 230
+  "passed": 238,
+  "dropped": 374,
+  "needs_qa": 0,
+  "needs_build": 0,
+  "scheduled_next_48h": 11
  },
- "found": "Dec 26 MT has 1 scheduled because YouTube uploadLimitExceeded held until 06:04Z; the upload run in progress since 02:36Z loops past the cap and will fill slots, with 240 passed waiting. Not a supply gap, no editor pass needed. Harvest 17:34Z, builds, uploads and stats landing; no build errors or auth alerts.",
- "fixed": "QA: passed 12, 13, 14, 15, 17; fixed 16 (rev 2, short shot) and passed it."
+ "found": "Dec 27 MT has 1 scheduled because YouTube uploadLimitExceeded holds until 2026-12-27T06:20Z; the upload run in progress since 08:59Z will fill slots once the cap lifts, with 238 passed waiting. Not a supply gap, so no editor pass. Harvest 17:34Z Dec 25, builds and stats landing; no build errors or auth alerts.",
+ "fixed": "QA: passed 25-18, 26-01, 03, 04, 07; fixed and passed 02, 06, 08 (rev 2); dropped 05."
 }
