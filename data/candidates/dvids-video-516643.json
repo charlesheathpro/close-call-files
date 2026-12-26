@@ -1,25 +1,40 @@
 {
   "asset_id": "video:516643",
   "source": "dvids",
-  "lane": "rescue",
-  "matched_query": "editor slug scan",
+  "lane": "aviation_naval",
+  "matched_query": "drug interdiction",
   "title": "Coast Guard Cutter Stratton crew pursues  suspected smugglers in Eastern Pacific Ocean",
   "description": "Suspected smugglers maneuver their vessel prior to being interdicted by the U.S. Coast Guard in international waters in the drug transit zone of the Eastern Pacific Ocean, Feb. 13, 2017. The Stratton seized a total of 3,700 pounds of cocaine during their counter-smuggling patrol. (U.S. Coast Guard video)",
-  "keywords": "",
-  "date": "02.13.2017",
-  "credit": "Video by Petty Officer 2nd Class Cory Mendenhall, U.S. Coast Guard Southwest",
+  "keywords": "cocaine, drug, Stratton, Coast Guard, Pacific",
+  "date": "2017-02-13T00:00:00-05:00",
+  "date_published": "2017-03-30T18:54:21-04:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Southwest",
+  "credit": "Petty Officer 2nd Class Cory Mendenhall",
+  "category": "B-Roll",
+  "virin": "170213-G-MR731-1002",
+  "location": {
+    "city": "",
+    "state": "",
+    "country": "United States",
+    "state_abbreviation": null,
+    "country_abbreviation": "US"
+  },
   "page_url": "https://www.dvidshub.net/video/516643/coast-guard-cutter-stratton-crew-pursues-suspected-smugglers-eastern-pacific-ocean",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
-  "time_start": 0.0,
+  "time_start": 4.02533,
+  "aspect_ratio": "4:3",
   "id": "dvids-video-516643",
-  "status": "passed_over",
-  "harvested_at": "2026-12-26T06:19:15Z",
+  "status": "new",
+  "harvested_at": "2026-12-26T16:23:47Z",
   "duration": 108.86,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/1703/DOD_104226331/DOD_104226331.mp4",
     "width": 720,
-    "height": 480
+    "height": 480,
+    "bitrate": 7438,
+    "size": 101337233
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -54,7 +69,7 @@
     94.39,
     105.07
   ],
-  "drama_score": 74,
+  "drama_score": 73,
   "audio": {
     "silence_starts": [
       0.0
@@ -65,22 +80,21 @@
   },
   "sheet": "data/candidates/dvids-video-516643.jpg",
   "sheet_times": [
-    3.39,
-    10.16,
-    16.93,
-    23.7,
-    30.48,
-    37.25,
-    44.02,
-    50.8,
-    57.57,
-    64.34,
-    71.11,
-    77.89,
-    84.66,
-    91.43,
-    98.2,
-    104.98
-  ],
-  "pass_reason": "posterized 480p sensor footage"
+    7.29,
+    13.81,
+    20.33,
+    26.85,
+    33.37,
+    39.89,
+    46.41,
+    52.93,
+    59.46,
+    65.98,
+    72.5,
+    79.02,
+    85.54,
+    92.06,
+    98.58,
+    105.1
+  ]
 }

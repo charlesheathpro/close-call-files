@@ -2,34 +2,44 @@
   "asset_id": "video:1006861",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": "rss/page (editor)",
+  "matched_query": "drug interdiction",
   "title": "Coast Guard Cutter Tahoma busts cocaine 'triple threat,' interdicting nearly $45.8 million worth of illicit narcotics off Columbia",
   "description": "A law enforcement aviation crew from Coast Guard Helicopter Interdiction tactical Squadron (HITRON) interdicts a suspected drug smuggling vessel approximately 80 miles west of Cartagena, Columbia, May 8, 2026. The contraband seized resulted in more than 6,000 pounds of illicit narcotics worth nearly $45.8 million offloaded at Port Everglades, Florida, May 14,2026. (U.S. Coast Guard video courtesy of Coast Guard Helicopter Interdiction Tactical Squadron crew)",
-  "keywords": null,
-  "date": "05.08.2026",
-  "branch": "",
-  "unit_name": "",
-  "credit": "Courtesy Video, U.S. Coast Guard Southeast",
+  "keywords": "USCGC Tahoma (WMEC 908), Illegal Narcotics, Drug offload, Southeast District, drug interdiction, USCG, DTH26",
+  "date": "2026-05-08T00:00:00-04:00",
+  "date_published": "2026-05-14T11:55:18-04:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Southeast",
+  "credit": "Courtesy",
+  "category": "B-Roll",
+  "virin": "260508-G-G0107-1013",
   "location": {
-    "text": "US"
+    "city": "",
+    "state": "",
+    "country": "United States",
+    "state_abbreviation": null,
+    "country_abbreviation": "US"
   },
   "page_url": "https://www.dvidshub.net/video/1006861/coast-guard-cutter-tahoma-busts-cocaine-triple-threat-interdicting-nearly-458-million-worth-illicit-narcotics-off-columbia",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-1006861",
-  "status": "used",
-  "harvested_at": "2026-12-18T04:57:49Z",
+  "status": "new",
+  "harvested_at": "2026-12-26T16:22:13Z",
   "duration": 44.08,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2605/DOD_111703139/DOD_111703139.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "bitrate": 0,
+    "size": 54375311
   },
   "transcript_source": "whisper",
   "transcript": [],
   "scene_cuts": [],
-  "drama_score": 91,
+  "drama_score": 92,
   "audio": {
     "silence_starts": [],
     "silence_ends": []
@@ -52,6 +62,5 @@
     36.77,
     39.49,
     42.22
-  ],
-  "used_by": "ccf-20261217-19"
+  ]
 }

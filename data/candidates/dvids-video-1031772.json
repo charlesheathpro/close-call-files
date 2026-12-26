@@ -2,37 +2,43 @@
   "asset_id": "video:1031772",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": "manual",
+  "matched_query": "drug interdiction",
   "title": "U.S. Coast Guard seizes over 19,000 pounds of cocaine worth over $144 million in 72 hours during Operation Pacific Viper",
   "description": "The U.S. Coast Guard announced Friday that the crew of Coast Guard Cutter Mohawk (WMEC 913) interdicted over 19,000 pounds of cocaine valued at more than $144.5 million over a 72-hour period during two Operation Pacific Viper cases in the Eastern Pacific Ocean, continuing the service’s aggressive counter-drug operations against narco-terrorism and transnational criminal organizations. Across both cases, the crew of Coast Guard Cutter Mohawk interdicted two suspected drug-smuggling vessels, detained six Colombian nationals and seized approximately 8,707 kilograms, or 19,195 pounds, of cocaine with a combined estimated street value of $144,512,716 representing over 7 million lethal does. (U.S. Coast Guard video)",
-  "keywords": "",
-  "date": "",
-  "branch": "",
-  "unit_name": "",
-  "credit": "U.S. Coast Guard video",
-  "category": "",
-  "page_url": "https://www.dvidshub.net/video/1031772",
+  "keywords": "counter drug, MOHAWK, OPV",
+  "date": "2026-11-27T00:00:00-05:00",
+  "date_published": "2026-12-04T09:15:25-05:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Headquarters",
+  "credit": "Courtesy",
+  "category": "B-Roll",
+  "virin": "261127-G-G0000-1001",
+  "location": {
+    "city": "",
+    "state": "",
+    "country": "Pacific Ocean",
+    "state_abbreviation": null,
+    "country_abbreviation": "L8"
+  },
+  "page_url": "https://www.dvidshub.net/video/1031772/us-coast-guard-seizes-over-19000-pounds-cocaine-worth-over-144-million-72-hours-during-operation-pacific-viper",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "4:3",
   "id": "dvids-video-1031772",
-  "status": "used",
-  "harvested_at": "2026-12-05T08:58:19Z",
+  "status": "new",
+  "harvested_at": "2026-12-26T16:23:24Z",
   "duration": 97.26,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112190498/DOD_112190498.mp4",
-    "width": 4000,
-    "height": 3000,
-    "duration": 97.263833
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112190498/DOD_112190498-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 110259928
   },
   "transcript_source": "whisper",
   "transcript": [],
-  "scene_cuts": [
-    11.09,
-    34.33,
-    88.76,
-    93.59
-  ],
+  "scene_cuts": [],
   "drama_score": 100,
   "audio": {
     "silence_starts": [],
@@ -56,6 +62,5 @@
     81.64,
     87.69,
     93.74
-  ],
-  "used_by": "ccf-20261205-01"
+  ]
 }
