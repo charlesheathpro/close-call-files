@@ -1,0 +1,72 @@
+{
+  "asset_id": "video:809288",
+  "source": "dvids",
+  "lane": "rescue",
+  "matched_query": "editor id scan",
+  "title": "Border Patrol Agent Rescues Driver From Burning Vehicle",
+  "description": "Off-duty Border Patrol Agent John Leslie was driving home when he spotted a vehicle fire off the side of the road. In his own words, hear what happened next.",
+  "date": "2021-08-02",
+  "branch": "",
+  "unit_name": "",
+  "credit": "Video by Kris Grogan, U.S. Customs and Border Protection Office of Public Affairs - Visual Communications Division",
+  "page_url": "https://www.dvidshub.net/video/809288",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "location": {
+    "text": "MICHIGAN, US"
+  },
+  "time_start": 0.0,
+  "id": "dvids-video-809288",
+  "status": "passed_over",
+  "harvested_at": "2026-12-26T01:12:46Z",
+  "duration": 105.66,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2108/DOD_108498509/DOD_108498509-1024x576-1769k.mp4",
+    "width": 1024,
+    "height": 576
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    3.85,
+    7.26,
+    9.04,
+    15.32,
+    24.09,
+    34.78,
+    42.84,
+    48.16,
+    57.32,
+    61.86,
+    84.62
+  ],
+  "drama_score": 90,
+  "audio": {
+    "silence_starts": [
+      102.2
+    ],
+    "silence_ends": [
+      105.7
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-809288.jpg",
+  "sheet_times": [
+    3.29,
+    9.86,
+    16.43,
+    23.0,
+    29.58,
+    36.15,
+    42.72,
+    49.3,
+    55.87,
+    62.44,
+    69.01,
+    75.59,
+    82.16,
+    88.73,
+    95.3,
+    101.88
+  ],
+  "pass_reason": "interview, plus an injured man on screen at the end"
+}
