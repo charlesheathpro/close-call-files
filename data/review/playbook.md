@@ -1,13 +1,13 @@
-# Playbook (computed 2026-12-25T20:50:09Z from 518 Shorts older than 48 hours)
+# Playbook (computed 2026-12-26T03:19:27Z from 522 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
 ## Do more of
 - story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.65, 1 Shorts)
 - story: recon marines free fall from an open cargo ramp over the ocean with their rubber boats, canopies, then race off in the boats (+0.58, 1 Shorts)
+- story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.54, 1 Shorts)
 - story: first ever military jet landing on a u.s. public highway, cockpit camera (+0.54, 1 Shorts)
-- story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.53, 1 Shorts)
-- story: helmet cam chase of a low-profile smuggling boat, boarder steps across, cocaine bales in the hold (+0.49, 1 Shorts)
+- story: helmet cam chase of a low-profile smuggling boat, boarder steps across, cocaine bales in the hold (+0.5, 1 Shorts)
 - story: helicopter follows a suspected drug boat carving circles at sea (+0.48, 1 Shorts)
 - story: green berets and polish paratroopers jump from a c-130, side door static line and ramp free fall, helmet cameras (+0.46, 1 Shorts)
 - story: bomber takeoff and landing in bad weather (+0.44, 1 Shorts)
@@ -19,15 +19,15 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: historic rocket test stand implosion (-0.46, 1 Shorts)
 - story: missing boaters clinging to a capsized hull (-0.45, 1 Shorts)
 - story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.44, 1 Shorts)
+- story: astronauts behind the moon watch a total solar eclipse for 54 minutes, corona streamers and earthshine, crew photos (-0.44, 1 Shorts)
 - story: flood hoist camera: basket and rescue swimmer lift two survivors out of a flooded texas street after tropical depression imelda (-0.43, 1 Shorts)
-- story: astronauts behind the moon watch a total solar eclipse for 54 minutes, corona streamers and earthshine, crew photos (-0.43, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 174713 views, 102% watched
-- Recon Marines free fall into the sea: 84302 views, 99% watched
+- Raft in heavy seas, 40 miles out: 174715 views, 102% watched
+- Recon Marines free fall into the sea: 84330 views, 99% watched
 - A-10 lands on a Michigan highway: 39622 views, 107% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117851 views, 84% watched
-- Helmet cam chase of a low profile boat: 78135 views, 87% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117856 views, 84% watched
+- Helmet cam chase of a low profile boat: 78151 views, 87% watched
 
 ## Weakest Shorts
 - Clinging to a flipped boat 12 miles out: 33 views, 64% watched
@@ -52,3 +52,6 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261223-21: Crowd stripping a beached go-fast is a decent hook, but the 654x480 sensor footage is smeared and pixelated at 9:16 and nothing on screen is dangerous. 'Smuggling' and the Caribbean location card go beyond a release that only says 'suspicious go-fast'. Dropped.
 - ccf-20261223-23: F-35C carrier test statistics with no danger, close call or turn on screen. Empty sky and deck at 13-15s and 34-35s, night shots are only glare, and a launch-steam shot plays under the arrested-landing line. Dropped.
 - ccf-20261224-07: Every shot is the same black-hot view of one boat on a flat grey sea, with the source's redaction blurs covering the top right for most of the Short. Nothing dangerous happens on screen, and the hook claims the boat ran from the helicopter, which the release never says.
+
+## Changed tonight
+- query weights for 177 searches
