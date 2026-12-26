@@ -2,37 +2,45 @@
   "asset_id": "video:1029779",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": "editor id scan",
+  "matched_query": "drug interdiction",
   "title": "Coast Guard Cutter charles Sexton stops 2 suspected drug vessels at sea",
-  "description": "Coast Guard Cutter Charles Sexton's crew interdicts two suspected drug smuggling vessels approximately 175 miles off, Cartagena, Colombia, Oct. 28, 2026. The suspected smugglers were detained and repatriated to Colombia for further investigation and potential prosecution. (U.S. Coast Guard photo)",
-  "keywords": "",
-  "date": "10.28.2026",
-  "branch": "",
+  "description": "Coast Guard Cutter Charles Sexton's crew interdicts two suspected drug smuggling vessels approximately 175 miles off,  Cartagena, Colombia, Oct. 28, 2026. The suspected smugglers were detained and repatriated to Colombia for further investigation and potential prosecution. (U.S. Coast Guard photo)",
+  "keywords": "uscg, counter narcotics, Caribbean Sea, Charles sexton, drug interdiction",
+  "date": "2026-10-28T00:00:00-04:00",
+  "date_published": "2026-11-13T15:20:18-05:00",
+  "branch": "Coast Guard",
   "unit_name": "U.S. Coast Guard Southeast",
-  "credit": "Courtesy Video, U.S. Coast Guard Southeast",
-  "category": "",
+  "credit": "Courtesy",
+  "category": "B-Roll",
   "virin": "261028-G-G0107-2209",
   "location": {
-    "city": "FLORIDA, US"
+    "city": "",
+    "state": "Florida",
+    "country": "United States",
+    "state_abbreviation": "FL",
+    "country_abbreviation": "US"
   },
   "page_url": "https://www.dvidshub.net/video/1029779/coast-guard-cutter-charles-sexton-stops-2-suspected-drug-vessels-sea",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-1029779",
-  "status": "passed_over",
-  "harvested_at": "2026-12-10T08:57:11Z",
+  "status": "new",
+  "harvested_at": "2026-12-26T16:18:17Z",
   "duration": 123.79,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2611/DOD_112147228/DOD_112147228.mp4",
-    "width": 3840,
-    "height": 2160,
-    "duration": 123.790333
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2611/DOD_112147228/DOD_112147228-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 140900759
   },
   "transcript_source": "whisper",
   "transcript": [],
   "scene_cuts": [
-    3.37
+    3.37,
+    73.87
   ],
   "drama_score": 100,
   "audio": {
@@ -61,6 +69,5 @@
     104.03,
     111.73,
     119.44
-  ],
-  "pass_reason": "two drug boats sitting still, drone view, no chase and no seizure amount; same as dropped ccf-20261209-08"
+  ]
 }
