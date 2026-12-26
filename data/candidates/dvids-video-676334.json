@@ -1,0 +1,112 @@
+{
+  "asset_id": "video:676334",
+  "source": "dvids",
+  "lane": "aviation_naval",
+  "matched_query": "editor slug scan",
+  "title": "Minuteman III GT230M",
+  "description": "An unarmed Minuteman III intercontinental ballistic missile launches during an operational test at 2:42 A.M. Pacific Time May 1, 2019, at Vandenberg Air Force Base, Calif.",
+  "keywords": "",
+  "date": "",
+  "credit": "Video by Airman 1st Class Daniel Myles, Space Launch Delta 30",
+  "page_url": "https://www.dvidshub.net/video/676334/minuteman-iii-gt230m",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "id": "dvids-video-676334",
+  "status": "passed_over",
+  "harvested_at": "2026-12-26T05:02:11Z",
+  "duration": 68.2,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1905/DOD_106694915/DOD_106694915.mp4",
+    "width": 1920,
+    "height": 1080
+  },
+  "transcript_source": "whisper",
+  "transcript": [
+    {
+      "s": 7.86,
+      "e": 15.26,
+      "text": "Airmen from FE1 and Vandenberg Air Force Base conducted an operational test launch May 1st"
+    },
+    {
+      "s": 15.26,
+      "e": 18.1,
+      "text": "of an unarmed Minuteman III missile."
+    },
+    {
+      "s": 18.1,
+      "e": 23.94,
+      "text": "Today's test launch used an intercontinental ballistic missile pulled randomly from a silo"
+    },
+    {
+      "s": 23.94,
+      "e": 30.26,
+      "text": "on Minut Air Force Base, which was then transported and reassembled at Vandenberg."
+    },
+    {
+      "s": 30.26,
+      "e": 37.34,
+      "text": "The ICBM was equipped with a test reentry vehicle and traveled approximately 4,200 miles"
+    },
+    {
+      "s": 37.34,
+      "e": 42.22,
+      "text": "to a test range near the Kwajalen Atoll in the Marshall Islands."
+    },
+    {
+      "s": 42.22,
+      "e": 48.26,
+      "text": "These ICBM test launches verify the accuracy and reliability of the weapon system, providing"
+    },
+    {
+      "s": 48.26,
+      "e": 53.78,
+      "text": "valuable data to ensure a safe, secure and effective nuclear deterrent."
+    },
+    {
+      "s": 53.78,
+      "e": 57.7,
+      "text": "Reporting from Vandenberg Air Force Base, I'm Airmen Daniel Miles."
+    }
+  ],
+  "scene_cuts": [
+    8.01,
+    18.28,
+    68.17
+  ],
+  "drama_score": 38,
+  "audio": {
+    "silence_starts": [
+      0.0,
+      17.5,
+      53.1,
+      57.6
+    ],
+    "silence_ends": [
+      8.3,
+      18.2,
+      53.8,
+      68.2
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-676334.jpg",
+  "sheet_times": [
+    2.12,
+    6.35,
+    10.58,
+    14.81,
+    19.04,
+    23.27,
+    27.5,
+    31.74,
+    35.97,
+    40.2,
+    44.43,
+    48.66,
+    52.89,
+    57.12,
+    61.35,
+    65.59
+  ],
+  "pass_reason": "Minuteman night launch type saturated"
+}

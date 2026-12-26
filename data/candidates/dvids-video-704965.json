@@ -1,0 +1,92 @@
+{
+  "asset_id": "video:704965",
+  "source": "dvids",
+  "lane": "aviation_naval",
+  "matched_query": "editor slug scan",
+  "title": "AEHF-5 Launch into orbit",
+  "description": "B-Roll footage of the AEHF-5 Satellite launch into orbit to join the Advanced Extremely High Frequency (AEHF) constellation orbiting the Earth. AEHF constellation provides highly secure, jam-proof communications between US National Leadership and deployed military forces.",
+  "keywords": "",
+  "date": "",
+  "credit": "Video by Walter Talens, Space Systems Command",
+  "page_url": "https://www.dvidshub.net/video/704965/aehf-5-launch-into-orbit",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "id": "dvids-video-704965",
+  "status": "passed_over",
+  "harvested_at": "2026-12-26T04:57:31Z",
+  "duration": 367.17,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1908/DOD_107162341/DOD_107162341.mp4",
+    "width": 1920,
+    "height": 1080
+  },
+  "transcript_source": "whisper",
+  "transcript": [
+    {
+      "s": 2.0,
+      "e": 22.42,
+      "text": "10, 9, 8, 7, 6, 5, 4, 3, face and missile systems."
+    }
+  ],
+  "scene_cuts": [
+    193.26,
+    197.76,
+    201.97,
+    210.44,
+    214.75,
+    218.88,
+    227.43,
+    230.76,
+    233.97
+  ],
+  "drama_score": 22,
+  "audio": {
+    "silence_starts": [
+      198.7,
+      234.0,
+      254.0,
+      257.7,
+      259.7,
+      260.9,
+      262.6,
+      263.7,
+      265.2,
+      266.1,
+      268.4
+    ],
+    "silence_ends": [
+      199.6,
+      245.7,
+      254.6,
+      258.3,
+      260.7,
+      261.8,
+      263.7,
+      264.7,
+      266.0,
+      266.8,
+      269.1
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-704965.jpg",
+  "sheet_times": [
+    11.46,
+    34.38,
+    57.29,
+    80.21,
+    103.13,
+    126.04,
+    148.96,
+    171.88,
+    194.79,
+    217.71,
+    240.63,
+    263.54,
+    286.46,
+    309.38,
+    332.29,
+    355.21
+  ],
+  "pass_reason": "distant routine launch trail, QA rejected similar Atlas V Shorts"
+}
