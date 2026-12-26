@@ -1,67 +1,72 @@
 {
- "asset_id": "video:906544",
- "source": "dvids",
- "lane": "aviation_naval",
- "matched_query": "editor direct pick",
- "title": "U.S. Coast Guard Cutter Waesche conducts counternarcotics patrol",
- "description": "Members of the Coast Guard Cutter Waesche (WMSL-751) law enforcement boarding team inspect a self-propelled semi-submersible (SPSS) in international waters of the Eastern Pacific Ocean in November 2023. The interdiction of the SPSS yielded more than 5,500 pounds of cocaine. In November 2023, Waesche crewmembers seized approximately 18,219 pounds of cocaine, with an estimated street value of over $239 million, during four separate suspected drug smuggling vessel interdictions or events off the coasts of Mexico and Central and South America. (U.S. Coast Guard video)",
- "keywords": "",
- "date": "2023-12-05T00:00:00",
- "branch": "",
- "unit_name": "",
- "credit": "",
- "attribution": "Courtesy Video, U.S. Coast Guard Southwest, via DVIDS",
- "category": "B-Roll",
- "virin": "231205-G-G0200-1001",
- "location": {
-  "city": "US"
- },
- "page_url": "https://www.dvidshub.net/video/906544/us-coast-guard-cutter-waesche-conducts-counternarcotics-patrol",
- "via": "DVIDS",
- "license": "Public domain (U.S. government work)",
- "time_start": 0.0,
- "public_domain_on_page": true,
- "id": "dvids-video-906544",
- "status": "passed_over",
- "harvested_at": "2026-12-20T01:23:12Z",
- "duration": 71.81,
- "source_file": {
-  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2312/DOD_110029729/DOD_110029729.mp4",
-  "width": 1920,
-  "height": 1080
- },
- "transcript_source": "whisper",
- "transcript": [],
- "scene_cuts": [
-  71.77
- ],
- "drama_score": 100,
- "audio": {
-  "silence_starts": [
-   0.0
+  "asset_id": "video:906544",
+  "source": "dvids",
+  "lane": "aviation_naval",
+  "matched_query": "drug interdiction",
+  "title": "U.S. Coast Guard Cutter Waesche conducts counternarcotics patrol",
+  "description": "Members of the Coast Guard Cutter Waesche (WMSL-751) law enforcement boarding team inspect a self-propelled semi-submersible (SPSS) in international waters of the Eastern Pacific Ocean in November 2023. The interdiction of the SPSS yielded more than 5,500 pounds of cocaine. In November 2023, Waesche crewmembers seized approximately 18,219 pounds of cocaine, with an estimated street value of over $239 million, during four separate suspected drug smuggling vessel interdictions or events off the coasts of Mexico and Central and South America. (U.S. Coast Guard video)",
+  "keywords": "interdiction, counter-narcotics, Coast Guard, law enforcement, USCG",
+  "date": "2023-12-05T00:00:00-05:00",
+  "date_published": "2023-12-05T17:47:07-05:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Southwest",
+  "credit": "Courtesy",
+  "category": "B-Roll",
+  "virin": "231205-G-G0200-1001",
+  "location": {
+    "city": "",
+    "state": "",
+    "country": "United States",
+    "state_abbreviation": null,
+    "country_abbreviation": "US"
+  },
+  "page_url": "https://www.dvidshub.net/video/906544/us-coast-guard-cutter-waesche-conducts-counternarcotics-patrol",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "aspect_ratio": "16:9",
+  "id": "dvids-video-906544",
+  "status": "new",
+  "harvested_at": "2026-12-26T16:24:44Z",
+  "duration": 71.81,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2312/DOD_110029729/DOD_110029729.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 90147626
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    71.77
   ],
-  "silence_ends": [
-   71.8
+  "drama_score": 100,
+  "audio": {
+    "silence_starts": [
+      0.0
+    ],
+    "silence_ends": [
+      71.8
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-906544.jpg",
+  "sheet_times": [
+    2.23,
+    6.68,
+    11.14,
+    15.6,
+    20.05,
+    24.51,
+    28.97,
+    33.42,
+    37.88,
+    42.34,
+    46.79,
+    51.25,
+    55.71,
+    60.16,
+    64.62,
+    69.08
   ]
- },
- "sheet": "data/candidates/dvids-video-906544.jpg",
- "sheet_times": [
-  2.23,
-  6.68,
-  11.14,
-  15.6,
-  20.05,
-  24.51,
-  28.97,
-  33.42,
-  37.88,
-  42.34,
-  46.79,
-  51.25,
-  55.71,
-  60.16,
-  64.62,
-  69.08
- ],
- "pass_reason": "same Waesche 5,500 lb semi-submersible event as ccf-20261218-09"
 }

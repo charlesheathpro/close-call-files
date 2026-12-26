@@ -2,29 +2,39 @@
   "asset_id": "video:791561",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": "rss/page (editor)",
+  "matched_query": "drug interdiction",
   "title": "Coast Guard Cutter Tampa crew interdicts LPV near Punta Gallinas, Colombia",
   "description": "A Coast Guard Cutter Tampa boarding team interdicts a low profile vessel off the coast of Punta Gallinas, Colombia, April 9, 2021. A maritime patrol flight spotted the vessel and a law enforcement team from the cutter detained three suspects and discovered 87 bales of cocaine, resulting in approximately 5,500 pounds of cocaine worth an estimated $94.6 million. (U.S. Coast Guard video).",
-  "keywords": null,
-  "date": "04.09.2021",
-  "branch": "",
-  "unit_name": "",
-  "credit": "Courtesy Video, U.S. Coast Guard Southeast",
+  "keywords": "Miami, cocaine, interdiction, D7, Operation Martillo, BESTOFSOUTHCOM, CounterDrugOPS, drugs",
+  "date": "2021-04-09T00:00:00-04:00",
+  "date_published": "2021-04-20T18:22:06-04:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Southeast",
+  "credit": "Courtesy",
+  "category": "B-Roll",
+  "virin": "210409-G-G0101-0001",
   "location": {
-    "text": "CO"
+    "city": "",
+    "state": "",
+    "country": "Colombia",
+    "state_abbreviation": null,
+    "country_abbreviation": "CO"
   },
   "page_url": "https://www.dvidshub.net/video/791561/coast-guard-cutter-tampa-crew-interdicts-lpv-near-punta-gallinas-colombia",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "4:3",
   "id": "dvids-video-791561",
-  "status": "passed_over",
-  "harvested_at": "2026-12-18T05:00:14Z",
+  "status": "new",
+  "harvested_at": "2026-12-26T16:25:34Z",
   "duration": 27.9,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2104/DOD_108294620/DOD_108294620-640x480-922k.mp4",
-    "width": 640,
-    "height": 480
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2104/DOD_108294620/DOD_108294620.mp4",
+    "width": 720,
+    "height": 480,
+    "bitrate": 10069,
+    "size": 35585174
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -56,6 +66,5 @@
     23.12,
     24.83,
     26.55
-  ],
-  "pass_reason": "640x480 low-profile vessel boarding; two LPV boardings already published, one today"
+  ]
 }
