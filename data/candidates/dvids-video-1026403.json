@@ -2,35 +2,63 @@
   "asset_id": "video:1026403",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": "editor id scan",
+  "matched_query": "drug interdiction",
   "title": "Coast Guard offloads over $226 million in illicit drugs interdicted in the Eastern Pacific",
   "description": "U.S. Coast Guard Cutter Tampa’s crew offloads approximately 29,600 pounds of cocaine and 3,355 pounds of marijuana worth an estimated $226.7 million at Port Everglades, Florida, Oct. 14, 2026. CGC Tampa continues the Coast Guard’s mission to interdict, seize and disrupt the transshipment of cocaine and other bulk illicit drugs at sea. (U.S. Coast Guard video by Petty Officer 3rd Class Reese Hindmarsh)",
-  "keywords": "",
-  "date": "10.14.2026",
-  "branch": "",
-  "unit_name": "Petty Officer 3rd Class Reese Hindmarsh, U.S. Coast Guard Southeast",
-  "credit": "Video by Petty Officer 3rd Class Reese Hindmarsh, U.S. Coast Guard Southeast",
-  "category": "",
+  "keywords": "Illegal Narcotics, Drug offload, Southeast District, USCGC TAMPA (WMEC 902), Florida, United States Coast Guard",
+  "date": "2026-10-14T00:00:00-04:00",
+  "date_published": "2026-10-14T17:36:04-04:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Southeast",
+  "credit": "Petty Officer 3rd Class Reese Hindmarsh",
+  "category": "B-Roll",
   "virin": "261014-G-KB987-2001",
   "location": {
-    "city": "MIAMI, FLORIDA, US"
+    "city": "Miami",
+    "state": "Florida",
+    "country": "United States",
+    "state_abbreviation": "FL",
+    "country_abbreviation": "US"
   },
   "page_url": "https://www.dvidshub.net/video/1026403/coast-guard-offloads-over-226-million-illicit-drugs-interdicted-eastern-pacific",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-1026403",
-  "status": "passed_over",
-  "harvested_at": "2026-12-10T09:13:11Z",
+  "status": "new",
+  "harvested_at": "2026-12-26T16:14:02Z",
   "duration": 31.4,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2610/DOD_112057872/DOD_112057872.mp4",
     "width": 1920,
     "height": 1080,
-    "duration": 31.398033
+    "bitrate": 0,
+    "size": 37349289
   },
   "transcript_source": "whisper",
-  "transcript": [],
+  "transcript": [
+    {
+      "s": 9.26,
+      "e": 13.26,
+      "text": "about with the drop, the come down, and launch the press conference there."
+    },
+    {
+      "s": 13.26,
+      "e": 16.5,
+      "text": "Alright?"
+    },
+    {
+      "s": 16.5,
+      "e": 18.5,
+      "text": "But even I thought you'd have the right camera so you can see that."
+    },
+    {
+      "s": 18.5,
+      "e": 20.5,
+      "text": "So they behave a lot differently."
+    }
+  ],
   "scene_cuts": [
     2.4,
     4.77,
@@ -64,6 +92,5 @@
     26.07,
     28.0,
     29.93
-  ],
-  "pass_reason": "press conference and drug pallet offload ceremony"
+  ]
 }

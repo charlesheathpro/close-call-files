@@ -2,23 +2,39 @@
   "asset_id": "video:978313",
   "source": "dvids",
   "lane": "aviation_naval",
+  "matched_query": "drug interdiction",
   "title": "U.S. Coast Guard Cutter Seneca interdicts suspected drug smuggling vessel in the Pacific Ocean",
   "description": "Crew members aboard U.S. Coast Guard Cutter Seneca's (WMEC 906) 26-foot over-the-horizon small boat conduct an at-sea interdiction of a suspected drug smuggling vessel in the Pacific Ocean as part of Operation Pacific Viper, Sept. 10, 2025. Operation Pacific Viper is the Coast Guard's accelerated counter-drug operations in the Eastern Pacific Ocean. (U.S. Coast Guard courtesy video)",
-  "credit": "U.S. Coast Guard courtesy video",
+  "keywords": "USCGC Seneca (WMEC-906), USCG Counterdrug, USCG, Pacific Ocean, OpPacificViper",
+  "date": "2025-09-10T00:00:00-04:00",
+  "date_published": "2025-09-25T15:31:55-04:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Pacific Area",
+  "credit": "Courtesy",
+  "category": "B-Roll",
+  "virin": "250910-G-G0200-1001",
+  "location": {
+    "city": "",
+    "state": "",
+    "country": "Pacific Ocean",
+    "state_abbreviation": null,
+    "country_abbreviation": "L8"
+  },
   "page_url": "https://www.dvidshub.net/video/978313/us-coast-guard-cutter-seneca-interdicts-suspected-drug-smuggling-vessel-pacific-ocean",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
-  "location_text": "PACIFIC OCEAN",
-  "info": "VIDEO INFO Date Taken: 09.10.2025 Date Posted: 09.25.2025 15:31 Category: B-Roll Video ID: 978313 VIRIN: 250910-G-G0200-1001 Filename: DOD_111321305 Length: 00:00:42 Location: PACIFIC OCEAN Video Analytics Downloads: 169 High-Res. Downloads: 169 PUBLIC DOMAIN   <img src=\"/images/public_domain_logo.png\" alt=\"c",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-978313",
-  "status": "passed_over",
-  "harvested_at": "2026-12-18T21:49:55Z",
+  "status": "new",
+  "harvested_at": "2026-12-26T16:14:35Z",
   "duration": 42.21,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2509/DOD_111321305/DOD_111321305.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "bitrate": 0,
+    "size": 52620398
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -53,6 +69,5 @@
     35.19,
     37.8,
     40.41
-  ],
-  "pass_reason": "Semi-sub boarding repeats ccf-20261218-09 today; detainees face down on deck"
+  ]
 }
