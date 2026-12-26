@@ -1,25 +1,40 @@
 {
   "asset_id": "video:560047",
   "source": "dvids",
-  "lane": "rescue",
-  "matched_query": "editor slug scan",
+  "lane": "aviation_naval",
+  "matched_query": "drug interdiction",
   "title": "Coast Guard interdicts smugglers in Eastern Pacific",
   "description": "U.S. Coast Guard crew members from the Helicopter Interceptor Squadron pursue a suspected smuggling vessel in international waters of the Eastern Pacific Ocean February 23, 2017. HITRON crews use commands, warning shots and when necessary engine-disabling gunfire to help stop suspicious vessels which are then boarded by Coast Guard boarding officers operating on cutters and partner agency ships on patrol in the region. (U.S. Coast Guard video by Helicopter Interceptor Squadron/released).",
-  "keywords": "",
-  "date": "02.23.2017",
-  "credit": "Courtesy Video, U.S. Coast Guard Atlantic Area",
+  "keywords": "HITRON, Eastern Pacific, helicopter, Coast Guard, drug interdiction, boarding",
+  "date": "2017-02-23T00:00:00-05:00",
+  "date_published": "2017-10-23T17:27:44-04:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Atlantic Area",
+  "credit": "Courtesy",
+  "category": "B-Roll",
+  "virin": "170223-G-G0107-1001",
+  "location": {
+    "city": "",
+    "state": "",
+    "country": "Pacific Ocean",
+    "state_abbreviation": null,
+    "country_abbreviation": "L8"
+  },
   "page_url": "https://www.dvidshub.net/video/560047/coast-guard-interdicts-smugglers-eastern-pacific",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "4:3",
   "id": "dvids-video-560047",
-  "status": "passed_over",
-  "harvested_at": "2026-12-26T05:45:05Z",
+  "status": "new",
+  "harvested_at": "2026-12-26T16:21:34Z",
   "duration": 190.7,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/1710/DOD_104995030/DOD_104995030.mp4",
     "width": 720,
-    "height": 480
+    "height": 480,
+    "bitrate": 8996,
+    "size": 214685677
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -51,6 +66,5 @@
     160.48,
     172.37,
     184.25
-  ],
-  "pass_reason": "false color sensor, murky"
+  ]
 }
