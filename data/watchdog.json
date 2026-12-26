@@ -1,14 +1,14 @@
 {
- "at": "2026-12-26T18:40:00Z",
+ "at": "2026-12-26T22:23:37Z",
  "healthy": true,
  "numbers": {
   "uploaded": 557,
-  "passed": 242,
-  "dropped": 378,
+  "passed": 243,
+  "dropped": 379,
   "needs_qa": 0,
-  "needs_build": 0,
-  "scheduled_next_48h": 7
+  "needs_build": 1,
+  "scheduled_next_48h": 4
  },
- "found": "Dec 26 MT fully scheduled (10). Dec 27 MT has 1 because YouTube uploadLimitExceeded holds until 2026-12-27T06:20Z. 242 passed are waiting, so the gap comes from the upload cap, not supply, and an editor pass would not close it. Upload landed 17:38Z, harvest 16:26Z, stats within 30h, no build errors, no auth or upload_error alerts.",
- "fixed": "Nothing needed. QA'd 8 Shorts: 4 passed, 4 dropped."
+ "found": "Dec 26 MT fully scheduled (10). Dec 27 MT has 1 and Dec 28 none yet because YouTube uploadLimitExceeded holds until 2026-12-27T06:20Z; 243 passed are waiting, so the gap is the daily upload cap, not supply, and an editor pass would not close it. Upload landed 22:11Z, harvest 16:26Z, stats today, no build errors, no auth or upload_error alerts.",
+ "fixed": "Nothing needed. QA'd 3: passed 17, dropped 19, fixed 18 to rev 2."
 }
