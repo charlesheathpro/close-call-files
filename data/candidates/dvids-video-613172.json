@@ -1,0 +1,71 @@
+{
+  "asset_id": "video:613172",
+  "source": "dvids",
+  "lane": "hazards",
+  "matched_query": "editor slug scan",
+  "title": "SLC-17 Demolition at CCAFS",
+  "description": "Brig. Gen. Wayne Monteith, commander of the 45th Space Wing, activates the detonator for the demolition of the Delta II towers at Space Launch Complex-17 July 12, 2018 on Cape Canaveral Air Force Station. The towers were demolished to make room for the new inhabitant of the pad, Moon Express.",
+  "keywords": "",
+  "date": "07.12.2018",
+  "credit": "Video by Airman 1st Class Zoe Thacker, Space Launch Delta 45",
+  "page_url": "https://www.dvidshub.net/video/613172/slc-17-demolition-ccafs",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "id": "dvids-video-613172",
+  "status": "passed_over",
+  "harvested_at": "2026-12-26T05:34:05Z",
+  "duration": 24.19,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1807/DOD_105818993/DOD_105818993.mp4",
+    "width": 1280,
+    "height": 720
+  },
+  "transcript_source": "whisper",
+  "transcript": [
+    {
+      "s": 1.46,
+      "e": 8.46,
+      "text": "Stephen Jobs once said, innovation is not an opportunity change as an opportunity, not as a threat."
+    },
+    {
+      "s": 8.46,
+      "e": 11.46,
+      "text": "This is opportunity."
+    }
+  ],
+  "scene_cuts": [
+    4.0
+  ],
+  "drama_score": 47,
+  "audio": {
+    "silence_starts": [
+      0.0,
+      23.3
+    ],
+    "silence_ends": [
+      1.6,
+      24.2
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-613172.jpg",
+  "sheet_times": [
+    0.74,
+    2.22,
+    3.7,
+    5.18,
+    6.66,
+    8.14,
+    9.62,
+    11.11,
+    12.59,
+    14.07,
+    15.55,
+    17.03,
+    18.51,
+    19.99,
+    21.47,
+    22.95
+  ],
+  "pass_reason": "only 16 s of usable tower footage, build would run under 20 s"
+}
