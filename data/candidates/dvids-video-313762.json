@@ -1,0 +1,58 @@
+{
+  "asset_id": "video:313762",
+  "source": "dvids",
+  "lane": "rescue",
+  "matched_query": "editor slug scan",
+  "title": "Dabob_Bay_Rescue",
+  "description": "In this video released by the Coast Guard, an MH-65 Dolphin helicopter crew from Air Station Port Angeles, Wash., rescues three men from Dabob Bay near Quilcene, Wash., Nov. 28, 2008. (U.S. Coast Guard/Air Station Port Angeles)",
+  "keywords": "",
+  "date": "11.28.2008",
+  "location": "Video Analytics",
+  "credit": "Video by , U.S. Coast Guard Headquarters",
+  "page_url": "https://www.dvidshub.net/video/313762",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "id": "dvids-video-313762",
+  "status": "passed_over",
+  "harvested_at": "2026-12-26T08:55:38Z",
+  "duration": 109.31,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1312/DOD_101054381/DOD_101054381.mp4",
+    "width": 640,
+    "height": 480
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    6.5,
+    77.57
+  ],
+  "drama_score": 100,
+  "audio": {
+    "silence_starts": [],
+    "silence_ends": [
+      6.6
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-313762.jpg",
+  "sheet_times": [
+    3.4,
+    10.2,
+    17.0,
+    23.8,
+    30.6,
+    37.4,
+    44.21,
+    51.01,
+    57.81,
+    64.61,
+    71.41,
+    78.21,
+    85.01,
+    91.81,
+    98.61,
+    105.41
+  ],
+  "pass_reason": "release only says three men were rescued, no cause or setting; single overhead hoist-cam angle"
+}

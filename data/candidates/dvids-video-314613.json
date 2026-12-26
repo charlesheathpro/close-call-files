@@ -1,0 +1,61 @@
+{
+  "asset_id": "video:314613",
+  "source": "dvids",
+  "lane": "rescue",
+  "matched_query": "editor slug scan",
+  "title": "Puerto Rico Oil Tank Explosion",
+  "description": "SAN JUAN, Puerto Rico -- The Coast Guard conducts an overflight of a fire near San Juan, Friday, Oct. 23, 2009. The fire is from an explosion that occurred at the Caribbean Petroleum Corporation tank farm in Bayamï¿½n, Puerto Rico. Coast Guard video.",
+  "keywords": "",
+  "date": "10.23.2009",
+  "location": "SAN JUAN, PR",
+  "credit": "Video by , U.S. Coast Guard Atlantic Area",
+  "page_url": "https://www.dvidshub.net/video/314613",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "id": "dvids-video-314613",
+  "status": "used",
+  "harvested_at": "2026-12-26T08:55:04Z",
+  "duration": 68.1,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1312/DOD_101055531/DOD_101055531.mp4",
+    "width": 720,
+    "height": 480
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    4.0,
+    64.03
+  ],
+  "drama_score": 100,
+  "audio": {
+    "silence_starts": [
+      64.1
+    ],
+    "silence_ends": [
+      4.1,
+      68.1
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-314613.jpg",
+  "sheet_times": [
+    2.11,
+    6.34,
+    10.56,
+    14.79,
+    19.01,
+    23.24,
+    27.46,
+    31.69,
+    35.91,
+    40.14,
+    44.36,
+    48.59,
+    52.81,
+    57.04,
+    61.26,
+    65.49
+  ],
+  "used_by": "ccf-20261226-01"
+}

@@ -1,0 +1,61 @@
+{
+  "asset_id": "video:316552",
+  "source": "dvids",
+  "lane": "rescue",
+  "matched_query": "editor slug scan",
+  "title": "101207-G-0000-001.wmv - S/V Raw Faith rescue of 2",
+  "description": "BOSTON - Coast Guard crews rescued the crew of the sailing vessel Raw Faith Dec. 7, 2010, 100 miles southeast of Nantucket, Mass.  The vessel later sank.",
+  "keywords": "",
+  "date": "12.13.2010",
+  "location": "BOSTON, MASSACHUSETTS, US",
+  "credit": "Video by , U.S. Coast Guard Northeast",
+  "page_url": "https://www.dvidshub.net/video/316552",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "id": "dvids-video-316552",
+  "status": "used",
+  "harvested_at": "2026-12-26T08:55:47Z",
+  "duration": 100.89,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1312/DOD_101060332/DOD_101060332.mp4",
+    "width": 720,
+    "height": 480
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    5.0,
+    95.56
+  ],
+  "drama_score": 100,
+  "audio": {
+    "silence_starts": [
+      95.6
+    ],
+    "silence_ends": [
+      5.1,
+      100.9
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-316552.jpg",
+  "sheet_times": [
+    3.14,
+    9.41,
+    15.69,
+    21.96,
+    28.23,
+    34.51,
+    40.78,
+    47.06,
+    53.33,
+    59.61,
+    65.88,
+    72.16,
+    78.43,
+    84.7,
+    90.98,
+    97.25
+  ],
+  "used_by": "ccf-20261226-02"
+}
