@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-26T03:19:27Z",
+  "at": "2026-12-26T09:39:25Z",
   "mature": 522,
   "features": [
     {
@@ -1303,6 +1303,11 @@
       "effect": -0.01
     },
     {
+      "feature": "story: stealth jump jet test team lands and launches off a rebuilt japanese warship for the first time, sea trials",
+      "n": 1,
+      "effect": -0.01
+    },
+    {
       "feature": "story: surf rescue under cliff",
       "n": 1,
       "effect": -0.01
@@ -1359,11 +1364,6 @@
     },
     {
       "feature": "story: rocket engine full-duration test fire",
-      "n": 1,
-      "effect": -0.02
-    },
-    {
-      "feature": "story: stealth jump jet test team lands and launches off a rebuilt japanese warship for the first time, sea trials",
       "n": 1,
       "effect": -0.02
     },
@@ -2143,11 +2143,6 @@
       "effect": -0.14
     },
     {
-      "feature": "story: destroyer fires tomahawk cruise missiles at dusk, deck and gun mount cameras, opening of a real operation",
-      "n": 1,
-      "effect": -0.14
-    },
-    {
       "feature": "story: guard trucks and boat crews drive into floodwater after levees fail",
       "n": 1,
       "effect": -0.14
@@ -2189,6 +2184,11 @@
     },
     {
       "feature": "story: 82-year-old wooden tug sinking far offshore, swimmer lowered to a moving deck, four basket hoists with a trail line, hoist camera",
+      "n": 1,
+      "effect": -0.15
+    },
+    {
+      "feature": "story: destroyer fires tomahawk cruise missiles at dusk, deck and gun mount cameras, opening of a real operation",
       "n": 1,
       "effect": -0.15
     },
@@ -2709,33 +2709,33 @@
       "title": "Raft in heavy seas, 40 miles out",
       "views": 174715.0,
       "ret": 102.10999999999999,
-      "score": 2.59
+      "score": 2.589
     },
     {
       "short_id": "ccf-20261217-17",
       "title": "Recon Marines free fall into the sea",
-      "views": 84330.0,
+      "views": 84341.0,
       "ret": 99.47,
       "score": 2.328
     },
     {
       "short_id": "ccf-20261212-04",
       "title": "A-10 lands on a Michigan highway",
-      "views": 39622.0,
+      "views": 39624.0,
       "ret": 107.48,
       "score": 2.146
     },
     {
       "short_id": "ccf-20261202-04",
       "title": "Go-fast boat chased with 20,000 lb of drugs",
-      "views": 117856.0,
+      "views": 117859.0,
       "ret": 84.38,
       "score": 2.141
     },
     {
       "short_id": "ccf-20261217-16",
       "title": "Helmet cam chase of a low profile boat",
-      "views": 78151.0,
+      "views": 78177.0,
       "ret": 86.63,
       "score": 1.977
     }
@@ -3024,7 +3024,5 @@
     }
   ],
   "config_changed_at": "2026-12-26T03:19:27Z",
-  "changed": [
-    "query weights for 177 searches"
-  ]
+  "changed": []
 }
