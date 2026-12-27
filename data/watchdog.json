@@ -1,12 +1,12 @@
 {
- "at": "2026-12-27T02:23:45Z",
+ "at": "2026-12-27T06:22:42Z",
  "healthy": true,
  "numbers": {
   "dropped": 379,
   "uploaded": 557,
-  "passed": 246,
-  "scheduled_next_48h": 2
+  "passed": 247,
+  "scheduled_dec26_mt": 10,
+  "scheduled_dec27_mt": 1
  },
- "found": "Dec 26 MT fully scheduled (10). Dec 27 MT has 1 because YouTube uploadLimitExceeded holds until 2026-12-27T06:20Z; passed Shorts waiting far exceed need, so the gap is the daily upload cap, not supply, and an editor pass would not close it. Upload landed 01:11Z, harvest 16:26Z, stats today, no build errors, no auth or upload_error alerts.",
- "fixed": "Nothing needed. QA'd 2: passed 20, fixed 21 to rev 2 (removed slowed footage) and passed it."
+ "notes": "Dec 27 gap is the YouTube upload cap (uploadLimitExceeded window until 06:20Z), not supply: 246 passed waiting. Pushed triggers/upload at 06:18Z; hourly upload runs continue. No editor pass needed."
 }
