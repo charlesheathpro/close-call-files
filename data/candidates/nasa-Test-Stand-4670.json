@@ -2,7 +2,7 @@
   "asset_id": "nasa:Test_Stand_4670",
   "source": "nasa",
   "lane": "aviation_naval",
-  "matched_query": "test",
+  "matched_query": "editor hand harvest",
   "title": "Test Stand 4670 b-roll",
   "description": "Constructed in 1965, Test Stand 4670 served as the backbone for Saturn V propulsion testing for the Apollo program, which celebrates its 50th anniversary in 2019. Later, it was modified to support testing of the space shuttle external tank and main engine systems. The facility has been inactive since 1998, but will soon be used by private space company Blue Origin to test their BE-3U and BE-4 rocket engines.",
   "keywords": "rockets, engines, test, stands, NASA, Marshall, Space shuttle, Saturn V, Apollo",
@@ -16,8 +16,8 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-Test-Stand-4670",
-  "status": "passed_over",
-  "harvested_at": "2026-11-11T18:23:32Z",
+  "status": "used",
+  "harvested_at": "2026-12-27T16:46:46Z",
   "duration": 598.1,
   "source_file": {
     "src": "https://images-assets.nasa.gov/video/Test_Stand_4670/Test_Stand_4670~orig.mp4",
@@ -47,7 +47,7 @@
     594.43,
     596.27
   ],
-  "drama_score": 57,
+  "drama_score": 58,
   "audio": {
     "silence_starts": [
       0.0,
@@ -143,5 +143,5 @@
     541.58,
     578.93
   ],
-  "pass_reason": "static b-roll of an inactive test stand"
+  "used_by": "ccf-20261227-07"
 }
