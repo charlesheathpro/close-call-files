@@ -1,28 +1,40 @@
 {
   "asset_id": "video:843401",
   "source": "dvids",
-  "lane": "rescue",
-  "matched_query": "hand-harvest",
+  "lane": "aviation_naval",
+  "matched_query": "migrant vessel",
   "title": "Interdiction of 132 Haitian Migrants-April 16, 2022",
   "description": "On April 16,2022, an Air and Marine Operations DHC-8 Aircraft crew located a Haitian Sailing Freighter 30 miles South of Andros Island, Bahamas. The crew directed the U.S. Coast Guard (USCG) Cutter Resolute to the vessel. The USCG apprehended 132 Haitian migrants.",
-  "date": "04.16.2022",
-  "credit": "Courtesy Video, U.S. Customs and Border Protection Office of Public Affairs - Visual Communications Division",
+  "keywords": "Bahamas, Haitian migrants, CBP Miami Air Branch and Marine Branch, cbpseramo, rescue",
+  "date": "2022-04-16T00:00:00-04:00",
+  "date_published": "2022-08-31T13:01:12-04:00",
+  "branch": "Civilian",
+  "unit_name": "U.S. Customs and Border Protection Office of Public Affairs - Visual Communications Division",
+  "credit": "Courtesy",
+  "category": "B-Roll",
+  "virin": "220416-H-D0456-001",
+  "location": {
+    "city": "",
+    "state": "",
+    "country": "United States",
+    "state_abbreviation": null,
+    "country_abbreviation": "US"
+  },
   "page_url": "https://www.dvidshub.net/video/843401/interdiction-132-haitian-migrants-april-16-2022",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
-  "location": {
-    "text": "US"
-  },
   "time_start": 0.0,
-  "copyright_text": "PUBLIC DOMAIN",
+  "aspect_ratio": "4:3",
   "id": "dvids-video-843401",
-  "status": "passed_over",
-  "harvested_at": "2026-12-23T04:47:39Z",
+  "status": "new",
+  "harvested_at": "2026-12-27T17:17:17Z",
   "duration": 525.46,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2205/DOD_108978999/DOD_108978999.mp4",
-    "width": 702,
-    "height": 480
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2205/DOD_108978999/DOD_108978999-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 553994550
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -34,7 +46,7 @@
     300.9,
     325.69
   ],
-  "drama_score": 82,
+  "drama_score": 83,
   "audio": {
     "silence_starts": [],
     "silence_ends": []
@@ -57,6 +69,5 @@
     442.93,
     475.74,
     508.55
-  ],
-  "pass_reason": "702x480 sensor feed with garbled overlay, and repeats the Andros sail freighter story (-1219-09)"
+  ]
 }
