@@ -1,12 +1,14 @@
 {
- "at": "2026-12-27T06:22:42Z",
+ "at": "2026-12-27T10:16:36Z",
  "healthy": true,
  "numbers": {
-  "dropped": 379,
-  "uploaded": 557,
-  "passed": 247,
-  "scheduled_dec26_mt": 10,
-  "scheduled_dec27_mt": 1
+  "dropped": 382,
+  "uploaded": 576,
+  "passed": 230,
+  "needs_qa": 0,
+  "scheduled_next_48h": 20,
+  "scheduled_dec27_et": 10,
+  "scheduled_dec28_et": 10
  },
- "notes": "Dec 27 gap is the YouTube upload cap (uploadLimitExceeded window until 06:20Z), not supply: 246 passed waiting. Pushed triggers/upload at 06:18Z; hourly upload runs continue. No editor pass needed."
+ "notes": "Dec 27 and Dec 28 each have 10 scheduled; Dec 29 slots fall outside the 48h window and fill on the next upload runs. 230 passed waiting, harvest/upload/stats landing. No editor pass needed."
 }
