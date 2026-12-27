@@ -2,7 +2,7 @@
   "asset_id": "nasa:0158 35sec Green Run Clip 03182021",
   "source": "nasa",
   "lane": "aviation_naval",
-  "matched_query": "engine test fire",
+  "matched_query": "hand: Green Run hot fire",
   "title": "35sec Green Run Clip 03182021 - with Test Conductor Audio",
   "description": "The core stage for the first flight of NASA’s Space Launch System rocket is seen in the B-2 Test Stand during a second hot fire test, Thursday, March 18, 2021, at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. The four RS-25 engines fired for the full-duration of 8 minutes during the test and generated 1.6 million pounds of thrust. The hot fire test is the final stage of the Green Run test series, a comprehensive assessment of the Space Launch System’s core stage prior to launching the Artemis I mission to the Moon.",
   "keywords": "Green Run, Green_Run_Firing, SLS, Core Stage, Artemis I, Clip, SSC, B-2, Hot Fire",
@@ -16,13 +16,14 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-0158-35sec-Green-Run-Clip-03182021",
-  "status": "expired",
-  "harvested_at": "2026-11-02T08:52:17Z",
+  "status": "used",
+  "harvested_at": "2026-12-27T20:41:36Z",
   "duration": 35.35,
   "source_file": {
     "src": "https://images-assets.nasa.gov/video/0158%2035sec%20Green%20Run%20Clip%2003182021/0158%2035sec%20Green%20Run%20Clip%2003182021~orig.mp4",
     "width": 1280,
-    "height": 720
+    "height": 720,
+    "duration": 35.333333
   },
   "transcript_source": "captions",
   "transcript": [
@@ -69,5 +70,5 @@
     31.58,
     33.76
   ],
-  "pass_reason": "second Green Run test, same event family as ccf-20261103-30 queued this week"
+  "used_by": "ccf-20261227-10"
 }
