@@ -2,43 +2,52 @@
   "asset_id": "video:740757",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": "rss-tag",
+  "matched_query": "smuggling vessel",
   "title": "Coast Guard HITRON aircrew engages a suspected smuggling vessel in the Eastern Pacific Ocean",
   "description": "An aircrew from the Coast Guard's Helicopter Interdiction Tactical Squadron forward deployed aboard the Coast Guard Cutter Munro (WMSL 755) engages a suspected smuggling vessel while the cutter patrols international waters of the Eastern Pacific Ocean, Dec. 31, 2019. Munro's crew seized a total of 6,680 pounds of cocaine from three suspected smugglers during their nearly two-month deployment to the region patrolling known drug-transit zones of the Eastern Pacific Ocean. U.S. Coast Guard video.",
-  "keywords": "",
-  "date": "12.31.2019",
-  "date_published": "12.31.2019",
-  "branch": "",
-  "unit_name": "",
-  "credit": "Courtesy Video, U.S. Coast Guard Pacific Area",
-  "category": "",
+  "keywords": "cocaine, HITRON, National Security Cutter, Eastern Pacific, WMSL, Munro, Aerial Use of Force, AUF, Helicopter Interdiction Tactical Squadron, warning shots, USCG",
+  "date": "2019-12-31T00:00:00-05:00",
+  "date_published": "2020-02-25T17:28:57-05:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Pacific Area",
+  "credit": "Courtesy",
+  "category": "B-Roll",
   "virin": "191231-G-G0200-1002",
   "location": {
-    "text": "US"
+    "city": "",
+    "state": "",
+    "country": "Pacific Ocean",
+    "state_abbreviation": null,
+    "country_abbreviation": "L8"
   },
   "page_url": "https://www.dvidshub.net/video/740757/coast-guard-hitron-aircrew-engages-suspected-smuggling-vessel-eastern-pacific-ocean",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
-  "aspect_ratio": "",
+  "aspect_ratio": "4:3",
   "id": "dvids-video-740757",
-  "status": "used",
-  "harvested_at": "2026-12-02T09:08:54Z",
+  "status": "new",
+  "harvested_at": "2026-12-27T16:58:43Z",
   "duration": 513.22,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2002/DOD_107698570/DOD_107698570.mp4",
     "width": 720,
-    "height": 480
+    "height": 480,
+    "bitrate": 8380,
+    "size": 538010424
   },
   "transcript_source": "whisper",
   "transcript": [],
   "scene_cuts": [
+    366.93,
+    372.33,
+    372.53,
+    372.93,
     373.07,
-    375.07,
     375.73,
     376.13
   ],
-  "drama_score": 69,
+  "drama_score": 70,
   "audio": {
     "silence_starts": [
       0.0
@@ -65,6 +74,5 @@
     432.6,
     464.65,
     496.69
-  ],
-  "used_by": "ccf-20261202-07"
+  ]
 }
