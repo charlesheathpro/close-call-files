@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-27T02:49:09Z from 532 Shorts older than 48 hours)
+# Playbook (computed 2026-12-27T10:00:49Z from 532 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -24,10 +24,10 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 
 ## Best Shorts
 - Raft in heavy seas, 40 miles out: 174718 views, 102% watched
-- Recon Marines free fall into the sea: 84408 views, 99% watched
-- A-10 lands on a Michigan highway: 39627 views, 107% watched
+- Recon Marines free fall into the sea: 84419 views, 99% watched
+- A-10 lands on a Michigan highway: 39628 views, 107% watched
 - Go-fast boat chased with 20,000 lb of drugs: 117866 views, 84% watched
-- Helmet cam chase of a low profile boat: 78285 views, 87% watched
+- Helmet cam chase of a low profile boat: 78292 views, 87% watched
 
 ## Weakest Shorts
 - Saturn V test tower comes down: 60 views, 49% watched
@@ -52,6 +52,3 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261226-14: No story on screen. After the opening run it is ship sides, an empty boat interior and a repeated shot, and the outcome is a deployment-wide seizure total that this footage does not show.
 - ccf-20261226-16: The source has three launch moments. Everything between them is grey smoke or a static empty deck, and a re-cut preview still flagged long EMPTY stretches. Too little usable footage for a 27 s Short.
 - ccf-20261226-19: Clean FLIR boarding, but it is the fourth low profile drug boat boarding waiting in the queue (25-04, 26-09, 26-15) with the same hook pattern. Interchangeable with recent Shorts (check 13).
-
-## Changed tonight
-- query weights for 179 searches

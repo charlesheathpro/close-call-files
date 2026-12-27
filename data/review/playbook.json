@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-27T02:49:09Z",
+  "at": "2026-12-27T10:00:49Z",
   "mature": 532,
   "features": [
     {
@@ -128,12 +128,12 @@
       "effect": 0.36
     },
     {
-      "feature": "story: bomber releases a cruise missile from an external pylon, chase plane view",
+      "feature": "story: hundreds of people packed on an overloaded wooden sail freighter in open sea, coast guard cutter stops it",
       "n": 1,
-      "effect": 0.35
+      "effect": 0.36
     },
     {
-      "feature": "story: hundreds of people packed on an overloaded wooden sail freighter in open sea, coast guard cutter stops it",
+      "feature": "story: bomber releases a cruise missile from an external pylon, chase plane view",
       "n": 1,
       "effect": 0.35
     },
@@ -1210,7 +1210,7 @@
     {
       "feature": "story: boat swamping far offshore, c-130 raft drop, good samaritan pickup",
       "n": 1,
-      "effect": -0.0
+      "effect": 0.0
     },
     {
       "feature": "story: capsule reentry seen from its own hatch camera",
@@ -1773,6 +1773,11 @@
       "effect": -0.07
     },
     {
+      "feature": "story: rockslide pours down a burned coastal slope onto a highway while a wildland firefighter drags a hose below it",
+      "n": 1,
+      "effect": -0.07
+    },
+    {
       "feature": "story: solid rocket booster static test fire",
       "n": 1,
       "effect": -0.07
@@ -1854,11 +1859,6 @@
     },
     {
       "feature": "story: rocket artillery live fire, himars launches",
-      "n": 1,
-      "effect": -0.08
-    },
-    {
-      "feature": "story: rockslide pours down a burned coastal slope onto a highway while a wildland firefighter drags a hose below it",
       "n": 1,
       "effect": -0.08
     },
@@ -2759,19 +2759,19 @@
       "title": "Raft in heavy seas, 40 miles out",
       "views": 174718.0,
       "ret": 102.10999999999999,
-      "score": 2.59
+      "score": 2.589
     },
     {
       "short_id": "ccf-20261217-17",
       "title": "Recon Marines free fall into the sea",
-      "views": 84408.0,
-      "ret": 99.45,
+      "views": 84419.0,
+      "ret": 99.46,
       "score": 2.327
     },
     {
       "short_id": "ccf-20261212-04",
       "title": "A-10 lands on a Michigan highway",
-      "views": 39627.0,
+      "views": 39628.0,
       "ret": 107.46,
       "score": 2.144
     },
@@ -2785,7 +2785,7 @@
     {
       "short_id": "ccf-20261217-16",
       "title": "Helmet cam chase of a low profile boat",
-      "views": 78285.0,
+      "views": 78292.0,
       "ret": 86.61,
       "score": 1.978
     }
@@ -3076,7 +3076,5 @@
     }
   ],
   "config_changed_at": "2026-12-27T02:49:09Z",
-  "changed": [
-    "query weights for 179 searches"
-  ]
+  "changed": []
 }
