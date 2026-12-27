@@ -1,1 +1,12 @@
-{"at": "2026-12-27T18:20:00Z", "healthy": true, "numbers": {"passed": 226, "uploaded": 580, "dropped": 383, "needs_qa": 1, "scheduled_next_48h": 24, "scheduled_by_day_mt": {"2026-12-27": 10, "2026-12-28": 10, "2026-12-29": 4}}, "notes": "Harvest, build, upload and stats all landing; no auth or upload errors; upload limit lapsed 06:20Z. Dec 29 fills as uploads run 24 to 48 h ahead; 226 passed waiting, so no editor pass needed."}
+{
+  "at": "2026-12-27T22:21:43Z",
+  "healthy": true,
+  "numbers": {
+    "dropped": 385,
+    "uploaded": 583,
+    "passed": 225,
+    "needs_build": 2,
+    "scheduled_48h": 20
+  },
+  "notes": "Dec 27 and Dec 28 have 10 scheduled each; Dec 29 at 6 and filling from 226 passed waiting. Last upload 22:14Z, harvest 17:18Z, stats today. No build errors or auth alerts."
+}
