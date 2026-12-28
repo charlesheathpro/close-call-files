@@ -1158,8 +1158,13 @@ def main():
             from upload import ready_shorts
         except Exception:  # noqa: BLE001
             ready_shorts = lambda: []  # noqa: E731
-        revoice = [d for d in ready_shorts() if (load_json(d / "build.json") or {}).get("voice", "kokoro") != "elevenlabs"
-                   and (load_json(d / "build.json") or {}).get("built_at", "") >= "2026-12-04"][: int(cfg.get("revoice_per_run", 12))]
+        def stale(d):
+            b = load_json(d / "build.json") or {}
+            old_voice = b.get("voice", "kokoro") != "elevenlabs" and b.get("built_at", "") >= "2026-12-04"
+            # Dec 28: owner approved the pop v2 style; passed Shorts rendered before it are re-rendered in it
+            old_style = (cfg.get("style") or {}).get("enabled") and not b.get("style")
+            return old_voice or old_style
+        revoice = [d for d in ready_shorts() if stale(d)][: int(cfg.get("revoice_per_run", 12))]
     print(f"{len(dirs)} to build, {len(revoice)} to re-voice")
     failures = 0
     for d in dirs:

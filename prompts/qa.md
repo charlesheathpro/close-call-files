@@ -37,6 +37,8 @@ Pass only if every item holds:
 12. Viral bar (editor.md 3a): the footage shows visible danger, a human hook, or an extreme setting. Reject a calm routine hoist however clean the edit.
 13. It does not look interchangeable with the last few Shorts (same story type, same hook pattern). Variety matters for monetization.
 
+**Pop v2 style checks (owner approved Dec 28; `build.json` has a `style` block):** the hook card is on screen from the first frame and reads in under a second; the cold open shows the most dramatic moment, not a fade or a static frame; every freeze circle sits on the subject named in its label (check the freeze still on the render sheet); captions never cover the subject's face or the key action; no delivery tag word is spoken or shown; the ending flows back into the opening. A misplaced circle or a weak cold open is a near miss: fix `impacts` or `cold_open` in the spec yourself and rebuild.
+
 ## 3. Verdict
 
 Write `data/shorts/<id>/qa.json`:
