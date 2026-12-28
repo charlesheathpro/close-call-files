@@ -1,15 +1,18 @@
 {
- "at": "2026-12-28T18:40:00Z",
+ "at": "2026-12-28T22:25:00Z",
  "healthy": true,
  "numbers": {
-  "passed": 213,
+  "passed": 209,
+  "uploaded": 606,
   "needs_qa": 0,
-  "needs_build": 0,
-  "build_failed": 0,
-  "scheduled_next_48h": 32,
-  "scheduled_dec28_mt": 14,
-  "scheduled_dec29_mt": 15,
-  "scheduled_dec30_mt": 7
+  "dropped": 396,
+  "scheduled_next_48h": 31,
+  "scheduled_by_ny_day": {
+   "2026-12-28": "14 (5 still to publish)",
+   "2026-12-29": 15,
+   "2026-12-30": 11
+  },
+  "daily_target": 15
  },
- "notes": "Upload ran 18:09Z, harvest 2026-12-27 17:18Z, stats 2026-12-28. No build errors or auth alerts. Dec 30 fills from 213 passed as slots open (daily_target 15). QA: passed -02, -04, -08; dropped -03, -05, -06, -07, -09 (routine or repetitive Falcon launch Shorts)."
+ "notes": "Upload ran 22:10Z, harvest 2026-12-28 21:01Z (150 new), stats 2026-12-28. No build errors, no auth or upload_error alerts in 24 h. Dec 30 at 11 of 15 because uploads book 48 h ahead; 209 passed waiting fill it as slots open, so no editor pass needed. QA: passed ccf-20261219-29 r2; dropped ccf-20261228-10 (calm drill, static wide stretch)."
 }
