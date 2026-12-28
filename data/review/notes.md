@@ -1,24 +1,24 @@
-# Editor notes (review of Dec 26, 2026)
+# Editor notes (review of Dec 27, 2026)
 
 ## Where we are
-1,140 subscribers (up 10). 557 uploaded, no rejections. Passed buffer 246 (aviation and naval 132, rescue 70, hazards 44), about 24 days. 1 booked for the next 24 h until the daily cap lifts at 06:20Z; the next upload run should book 10. Harvest added 150 clips Dec 26, 1,733 unused (hazards only 64).
+1,140 subscribers (flat for three days). 586 uploaded, no rejections, none stuck private. 10 scheduled for the next 24 h and 20 booked through Dec 29. Passed buffer 226 (aviation and naval 129, rescue 57, hazards 40), about 22 days. No upload limit alert today.
 
 ## Today's job
-Last 10 mature: median 52% watched, below the 55 floor (63% last night). Rescue is the cause: 7 of those 10 are rescues, and they hold the bottom 6. Worst: Alaska river truck 34%, flooded Alaska village hoist 34%, plane down off Turks and Caicos 47%. Deep buffer: no rescue spec today unless it fits the model below. Do not lower the bar to fill slots.
+Last 10 mature: median 75% watched (52% last night). The rescue drag rolled out of the window. Hazards clip supply is at 0 unused, so treat every good hazards candidate as scarce and do not waste one on a routine cut.
 
-## Numbers (534 mature Shorts)
-- Last 16 days: aviation and naval 79, median 1,468 views, 75% watched, 314 subs. Rescue 51, 1,057, 57%, 41 subs. Hazards 21, 1,056, 67%, 32 subs.
-- Top this week: Recon Marines free fall 84,408 (99%, 66 subs), helmet cam boat chase 78,285 (87%), going back for the dog 23,182 (98%).
+## Numbers (542 mature Shorts)
+- Last 16 days: aviation and naval 72, median 1,453 views, 75% watched, 307 subs. Rescue 50, 1,073, 59%, 46 subs. Hazards 18, 1,067, 64%, 28 subs.
+- Top this week: going back for the dog 23,252 (98%, 11 subs), 390 people on one sailboat 13,382 (95%), armored vehicle off a Navy ship 11,879 (104%, 21 subs), carrier fires its last line of defense 8,148 (100%, 10 subs).
+- Bottom this week: all rescue, flood hoist and far offshore stories with the people small on screen.
 
 ## Do more
-- Live chases, helmet or aircraft camera, hard number up front.
-- Ramp jumps with the sea or a boat in frame; one jump per Short.
-- Rescues only when the person at risk is close on screen and the turn is visible (dog Short, packed sailboat).
+- Machines doing something violent and close: vehicles off a stern gate, close-in weapons, jet and missile tests with a hard number.
+- Rescues only when the person or animal at risk is close on screen and the turn is visible.
 
 ## Do less
-- Flood, river and mountain hoists where the people are small or the danger is past.
-- Aftermath: boats already burning or sinking with no one at risk on screen.
-- Air show, demo, planned blasts and mass jump ceremonies.
+- Space launches and dockings with no danger (QA dropped five on Dec 27).
+- Go-fast and low profile boat boardings: QA keeps dropping them as interchangeable.
+- Flood and offshore hoists where the danger is described, not shown.
 
 ## Lane mix
 0.09 rescue, 0.81 aviation and naval, 0.09 hazards (learn.py, kept).
