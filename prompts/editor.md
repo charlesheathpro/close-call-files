@@ -119,6 +119,13 @@ Folder and `short_id`: `data/shorts/ccf-YYYYMMDD-NN/spec.json` (today's date in 
 - `story_type`: short label used by the review, e.g. "hoist from water", "hiker rescue", "carrier landing", "aircraft emergency", "storm footage".
 - Optional `priority` (1 = upload first, default 5).
 
+### 4b. Pop style fields (optional, used when config `style.enabled` is true)
+
+Old specs without these fields still render; the build fills in what it can.
+- `hook_card` (6 words or fewer): the text on screen from frame 0 for about 2 seconds. Without it the build uses `hook` if it is 6 words or fewer, else the hook's first sentence or clause. Write one whenever the hook is longer. No dashes.
+- `cold_open`: `{"start": s, "end": e}` in source seconds, 1.0 to 1.5 seconds of the most violent or dramatic motion in the clip (the launch flame, the wave hitting, the jet catching the wire). It plays first, under the hook card, with a hard cut into line 1. Leave it out and the build picks the most active 1.2 s of your shots; set `"cold_open": false` to have none. Never use a moment that shows an injury.
+- `impacts`: up to 4 `{"source": s}` (source seconds inside one of your shots) or `{"t": s}` (seconds into the Short) for the hardest hits: touchdown, wire catch, wave strike, ignition. Each gets a quick punch-in, a short shake and an impact sound. On at most one of them add `"label": "2 to 4 words"` with `"x"` and `"y"` (0 to 1, the subject's position in the vertical 9:16 frame as `shot_preview.jpg` shows it): the picture freezes for 1 second with a circle drawn around that spot and the label beside it. The `source` time must fall inside a shot the build actually plays (shot 1 of the line is always played).
+
 ## 5. Check and ship
 
 - `python3 pipeline/validate_spec.py data/shorts/<id>/spec.json` for every spec you wrote or changed. Fix every ERROR.

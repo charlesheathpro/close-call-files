@@ -39,17 +39,31 @@
       "stability": 0.4,
       "similarity_boost": 0.7
     },
-    "note": "Expressive documentary read (owner, Dec 11 and Dec 28: the flat read sounded AI): stability 0.4 and similarity 0.7 per the ElevenLabs v4 docs (lower stability gives more varied delivery). Only [short pause] tags are sent; all other tags are stripped by the build. Falls back to Kokoro am_michael automatically if ElevenLabs refuses (out of credits); passed fallback Shorts are re-voiced with Brian, 12 per build run, once credits are back.",
+    "note": "Expressive documentary read (owner, Dec 11 and Dec 28: the flat read sounded AI): stability 0.4 and similarity 0.7 per the ElevenLabs v4 docs (lower stability gives more varied delivery). Only the tags in allowed_tags are sent to ElevenLabs; every other tag is stripped by the build, and the Kokoro fallback strips all tags. No speed setting is sent to v3/v4 models. Falls back to Kokoro am_michael automatically if ElevenLabs refuses (out of credits); passed fallback Shorts are re-voiced with Brian, 12 per build run, once credits are back.",
     "allowed_tags": [
-      "short pause"
+      "short pause",
+      "pause",
+      "long pause",
+      "brief pause",
+      "whispers",
+      "sighs",
+      "exhales",
+      "curious",
+      "excited",
+      "serious",
+      "tense",
+      "urgent",
+      "relieved",
+      "quietly",
+      "building tension",
+      "measured pace",
+      "awed"
     ],
     "fallback": {
       "engine": "kokoro",
       "voice": "am_michael",
       "speed": 1.0,
-      "allowed_tags": [
-        "short pause"
-      ]
+      "allowed_tags": []
     }
   },
   "lane_mix": {
@@ -2660,5 +2674,41 @@
     "note": "Cross-posts each Short to TikTok once it is public on YouTube. Needs secrets TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, TIKTOK_REFRESH_TOKEN; until then it skips. start_at is reset to the day the secrets go in so it starts with new Shorts."
   },
   "revoice_per_run": 12,
-  "pace_note": "Owner, Dec 28: the channel has YouTube advanced features (higher daily upload limit), so 15 a day. YouTube does not publish the limit; if it refuses, the uploader waits for room and keeps 15 as the target."
+  "pace_note": "Owner, Dec 28: the channel has YouTube advanced features (higher daily upload limit), so 15 a day. YouTube does not publish the limit; if it refuses, the uploader waits for room and keeps 15 as the target.",
+  "style": {
+    "enabled": true,
+    "note": "Pop v2 render style (Dec 28). enabled false renders exactly the old look. Each flag below switches one feature; see pipeline/pop.py DEFAULTS for every key.",
+    "dry_voice": true,
+    "captions": "pop",
+    "caption_font": "Anton",
+    "caption_accent": "#FFD400",
+    "caption_cap_height": 0.065,
+    "caption_outline": 7,
+    "caption_center_y": 0.62,
+    "hook_card": true,
+    "hook_secs": 2.2,
+    "cold_open": true,
+    "auto_cold_open": true,
+    "cold_open_secs": 1.2,
+    "push_in": true,
+    "push_in_min_shot": 3.5,
+    "push_in_to": 1.07,
+    "impacts": true,
+    "sfx": true,
+    "sfx_dir": "assets/sfx",
+    "sfx_db": {
+      "whoosh": -18,
+      "impact": -6,
+      "riser": -12
+    },
+    "music_gap_lufs": -21,
+    "music_hard_end": true,
+    "loudnorm": {
+      "I": -14,
+      "TP": -1,
+      "LRA": 9
+    },
+    "loop_end": true,
+    "loop_hold": 0.5
+  }
 }

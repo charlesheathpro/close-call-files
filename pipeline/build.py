@@ -29,6 +29,7 @@ from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (CANDIDATES, FONTS, ROOT, SHORTS, WORK, config, ffprobe, iso, load_json, media_duration,  # noqa: E402
                     run, save_json, short_dirs, short_state)
+import pop as popmod  # noqa: E402
 
 W, H, FPS = 1080, 1920, 30
 SR = 48000
@@ -46,9 +47,26 @@ ELEVEN_OUT = {"out": ""}   # set once ElevenLabs refuses in this run, so later S
 
 class Voice:
     def __init__(self, cfg):
-        self.cfg = cfg
         self.engine = os.environ.get("CCF_TTS", cfg.get("engine", "kokoro"))
+        if self.engine == "kokoro" and "voice" not in cfg and cfg.get("fallback"):
+            cfg = cfg["fallback"]   # CCF_TTS=kokoro with the main config: use the fallback narrator's settings
+        self.cfg = cfg
         self.k = None
+
+    def settings(self):
+        """voice_settings for the request. v3/v4 models get no speed setting (it changes the read)."""
+        s = dict(self.cfg.get("voice_settings") or {"stability": 0.45, "similarity_boost": 0.8, "style": 0.15,
+                                                    "use_speaker_boost": True,
+                                                    "speed": float(self.cfg.get("speed", 1.0))})
+        if re.search(r"v[34]", self.cfg.get("model_id", "")):
+            s.pop("speed", None)
+        return s
+
+    def keep_tags(self, t):
+        """Keep only the audio tags listed in voice.allowed_tags; drop the rest."""
+        allowed = {x.lower() for x in self.cfg.get("allowed_tags", [])}
+        t = TAG_RE.sub(lambda m: m.group(0) if m.group(0)[1:-1].strip().lower() in allowed else " ", t)
+        return re.sub(r"\s+", " ", t).strip()
 
     def _kokoro(self):
         if self.k is None:
@@ -60,16 +78,14 @@ class Voice:
     def _eleven(self, text, dest, prev_text=None, next_text=None):
         vid = self.cfg["voice_id"]
         body = {
-            "text": text,
+            "text": self.keep_tags(text),
             "model_id": self.cfg.get("model_id", "eleven_multilingual_v2"),
-            "voice_settings": self.cfg.get("voice_settings") or {
-                "stability": 0.45, "similarity_boost": 0.8, "style": 0.15, "use_speaker_boost": True,
-                "speed": float(self.cfg.get("speed", 1.0))},
+            "voice_settings": self.settings(),
         }
         if prev_text:
-            body["previous_text"] = prev_text
+            body["previous_text"] = strip_tags(prev_text)
         if next_text:
-            body["next_text"] = next_text
+            body["next_text"] = strip_tags(next_text)
         for attempt in range(4):
             r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{vid}",
                               params={"output_format": "mp3_44100_128"},
@@ -97,13 +113,9 @@ class Voice:
 
         Returns (wav_path, per-line list of word timings in seconds)."""
         import base64
-        allowed = {t.lower() for t in self.cfg.get("allowed_tags", [])}
-        def keep_tags(t):
-            t = TAG_RE.sub(lambda m: m.group(0) if m.group(0)[1:-1].strip().lower() in allowed else " ", t)
-            return re.sub(r"\s+", " ", t).strip()
-        spoken = [keep_tags(speakable(l)) for l in lines]
+        spoken = [self.keep_tags(speakable(l)) for l in lines]
         full = " ".join(spoken)
-        settings = self.cfg.get("voice_settings") or {"stability": 0.45, "similarity_boost": 0.8}
+        settings = self.settings() if self.cfg.get("voice_settings") else {"stability": 0.45, "similarity_boost": 0.8}
         body = {"text": full, "model_id": self.cfg.get("model_id", "eleven_v4"), "voice_settings": settings}
         key = hashlib.md5(json.dumps([self.cfg["voice_id"], body], sort_keys=True).encode()).hexdigest()
         cache = WORK / "tts_cache" / f"{key}.json"
@@ -422,16 +434,43 @@ def chunk_words(line, max_words=3, max_chars=18):
     return chunks
 
 
-def build_ass(spec, timeline, total, credit_line=None):
-    """Minimal text: captions, a brief location tag, and a compact outcome panel."""
+ASS_CAP_RATIO = 0.49     # libass: Anton cap height is 0.49 x the ASS font size (measured)
+ASS_WIDTH_RATIO = 0.577  # libass width / PIL width at the same nominal size (measured)
+_FONT_CACHE = {}
+
+
+def text_width(text, size, font="Anton-Regular.ttf"):
+    """Rendered width in frame pixels of `text` at ASS font size `size`."""
+    if font not in _FONT_CACHE:
+        _FONT_CACHE[font] = ImageFont.truetype(str(FONTS / font), 100)
+    return _FONT_CACHE[font].getlength(text) * size / 100 * ASS_WIDTH_RATIO
+
+
+def build_ass(spec, timeline, total, credit_line=None, st=None, hook=None, hook_end=None):
+    """Minimal text: captions, a brief location tag, and a compact outcome panel.
+
+    With the pop style (st): 1 to 3 word captions in a heavy font, spoken word in the accent colour,
+    centred between 55% and 70% of the frame height and clear of the right-side Shorts buttons, and a
+    hook card on screen from frame 0."""
+    st = st or {}
+    pop = st.get("captions") == "pop"
     orange = ass_color("#FF5A1F")
     white = ass_color("#FFFFFF")
     black = ass_color("#000000")
     ink = ass_color("#0B0E12", 0x55)
+    hi = ass_color(st.get("caption_accent", "#FFD400")) if pop else orange
+    cap_size = int(round(H * float(st.get("caption_cap_height", 0.065)) / ASS_CAP_RATIO)) if pop else 116
+    cap_x0, cap_x1 = 60, int(W * 0.85) - 10          # caption box, clear of the right 15%
+    cap_cx = (cap_x0 + cap_x1) // 2
+    cap_cy = int(H * float(st.get("caption_center_y", 0.62)))
+    max_w = cap_x1 - cap_x0
     styles = [
         # name, font, size, primary, outline colour, back, bold, borderstyle, outline, shadow, align, mL, mR, mV
-        ("Cap", "Anton", 116, white, black, ass_color("#000000", 0x90), 0, 1, 5, 2, 2, 90, 90, 560),
+        ("Cap", st.get("caption_font", "Anton") if pop else "Anton", cap_size, white, black,
+         ass_color("#000000", 0x60 if pop else 0x90), 0, 1, int(st.get("caption_outline", 7)) if pop else 5,
+         3 if pop else 2, 5 if pop else 2, 90, 90, 560),
         ("Loc", "Inter", 34, white, ink, black, 1, 3, 10, 0, 8, 120, 120, 210),
+        ("Hook", "Anton", 150, white, black, ass_color("#000000", 0x50), 0, 1, 8, 4, 5, 60, 60, 0),
         ("OutLabel", "Anton", 50, orange, black, black, 0, 1, 0, 0, 7, 0, 0, 0),
         ("OutText", "Inter", 54, white, black, black, 1, 1, 0, 0, 7, 0, 0, 0),
         ("Box", "Inter", 20, black, black, black, 0, 1, 0, 0, 7, 0, 0, 0),
@@ -456,13 +495,36 @@ def build_ass(spec, timeline, total, credit_line=None):
 
     outcome_start = timeline[-1]["start"]
     lc = spec["location_card"]
-    ev(3, 0.2, min(2.8, outcome_start - 0.3), "Loc", r"{\fad(150,250)}" + esc(f"{lc['place']}  |  {lc['date']}".upper()))
+    loc_text = esc(f"{lc['place']}  |  {lc['date']}".upper())
+    if pop and hook:
+        # hook card: on screen from frame 0, no fade in, hard cut out; location tag follows it
+        hook_end = min(hook_end or float(st.get("hook_secs", 2.2)), outcome_start - 0.3)
+        words = esc(hook.upper()).split()
+        # one or two lines, whichever lets the text be biggest (cap height up to 8% of the frame)
+        cands = [[" ".join(words)]] + [[" ".join(words[:k]), " ".join(words[k:])] for k in range(1, len(words))]
+        best = None
+        for ls in cands:
+            widest = max(text_width(l, 100) for l in ls)
+            size = min(int(100 * (W - 140) / widest), int(H * 0.08 / ASS_CAP_RATIO))
+            if best is None or size > best[0] * 1.15:
+                best = (size, ls)
+        size, lines_ = best
+        hl = hi
+        last = lines_[-1].split()
+        lines_[-1] = " ".join(last[:-1] + [r"{\1c" + hl + "&}" + last[-1]]) if len(last) > 1 or len(lines_) > 1 else lines_[-1]
+        hy = int(H * float(st.get("hook_center_y", 0.25)))
+        ev(4, 0.0, hook_end, "Hook", r"{\an5\pos(540," + str(hy) + r")\fs" + str(size) + "}" + r"\N".join(lines_))
+        ev(3, hook_end, min(hook_end + 2.4, outcome_start - 0.3), "Loc", r"{\fad(0,250)}" + loc_text)
+    else:
+        ev(3, 0.2, min(2.8, outcome_start - 0.3), "Loc", r"{\fad(150,250)}" + loc_text)
+    max_words = int(st.get("caption_max_words", 3)) if pop else 3
+    max_chars = int(st.get("caption_max_chars", 14)) if pop else 15
     for item in (timeline if not spec.get("outcome_card") else timeline[:-1]):
         words = item["words"]
         groups, cur = [], []
         for wd in words:
             trial = " ".join(x["w"] for x in cur + [wd])
-            if cur and (len(cur) >= 3 or len(trial) > 15):
+            if cur and (len(cur) >= max_words or len(trial) > max_chars):
                 groups.append(cur)
                 cur = []
             cur.append(wd)
@@ -475,15 +537,26 @@ def build_ass(spec, timeline, total, credit_line=None):
             g_end = g[-1]["e"]
             nxt = groups[gi + 1][0]["s"] if gi + 1 < len(groups) else item["end"] + 0.25
             g_end = max(g_end, min(nxt, g_end + 0.35))
+            if pop:
+                gtext = " ".join(esc(clean_dashes(o["w"]).upper()) for o in g)
+                wpx = text_width(gtext, cap_size)
+                fit = min(1.0, max_w / wpx) if wpx else 1.0
+                fs = int(100 * fit)
+                place = r"{\an5\pos(" + f"{cap_cx},{cap_cy}" + r")" + (f"\\fscx{fs}\\fscy{fs}" if fs < 100 else "") + "}"
             for wi, wd in enumerate(g):
                 a = wd["s"] if wi else g[0]["s"]
                 b = g[wi + 1]["s"] if wi + 1 < len(g) else g_end
                 parts = []
                 for wj, other in enumerate(g):
-                    t = esc(other["w"].upper())
-                    parts.append(r"{\1c" + orange + "&}" + t + r"{\1c" + white + "&}" if wj == wi else t)
-                pop = r"{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}" if wi == 0 else ""
-                ev(1, a, b, "Cap", pop + " ".join(parts))
+                    t = esc((clean_dashes(other["w"]) if pop else other["w"]).upper())
+                    parts.append(r"{\1c" + hi + "&}" + t + r"{\1c" + white + "&}" if wj == wi else t)
+                if pop:
+                    bounce = (r"{\fscx" + str(int(fs * 0.86)) + r"\fscy" + str(int(fs * 0.86)) + r"\t(0,80,\fscx" + str(fs)
+                              + r"\fscy" + str(fs) + r")}") if wi == 0 else ""
+                    ev(1, a, b, "Cap", place + bounce + " ".join(parts))
+                    continue
+                pop_ = r"{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}" if wi == 0 else ""
+                ev(1, a, b, "Cap", pop_ + " ".join(parts))
     caps.sort(key=lambda c: c[0])
     for i, (a, b, text) in enumerate(caps):
         if i + 1 < len(caps):
@@ -504,6 +577,10 @@ def build_ass(spec, timeline, total, credit_line=None):
         ev(5, a, b, "OutLabel", r"{\an7\pos(100," + str(top + 22) + r")\fad(200,0)}HOW IT ENDED")
         ev(5, a, b, "OutText", r"{\an7\pos(100," + str(top + 92) + r")\q2\fad(250,0)}" + lines)
     return "\n".join(out) + "\n"
+
+
+def clean_dashes(t):
+    return re.sub(r"\u2014|\u2013|--", " ", t).strip() or t
 
 
 def wrap(text, width):
@@ -737,26 +814,34 @@ def music_bed(track, resolve_time, work, xfade=1.5):
     return dest, k * (R - xfade) + R
 
 
-def mix_audio(spec, cfg, footage, src_audio, voice_wav, timeline, total, work):
+def mix_audio(spec, cfg, footage, src_audio, voice_wav, timeline, total, work, st=None, sfx_wav=None):
     """Broadcast-style mix: voice on top, music and location sound ducked under it.
 
     Voice: high-pass, a little presence, gentle compression.
     Music: carved out of the voice band, ducked by the voice, its lift lined up with the outcome line.
     Location sound (rotor, wind, water): low and ducked, so the footage still feels real.
     Two-pass loudness to -14 LUFS with a true-peak limiter."""
+    st = st or {}
     mixcfg = cfg.get("mix", {})
     music_lufs = float(mixcfg.get("music_lufs", -25))
+    if st:
+        music_lufs = float(st.get("music_gap_lufs", music_lufs))
     src_lufs = float(mixcfg.get("location_lufs", -30))
     keep_src = spec.get("keep_source_audio", True) and src_audio
     track = pick_track(spec, music_library())
     outcome_start = timeline[-1]["start"]
 
     inputs = ["-i", voice_wav, "-i", footage]
-    fc = [f"[0:a]atrim=0:{total},asetpts=PTS-STARTPTS,highpass=f=85,"
-          "equalizer=f=250:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1.0:g=2.5,"
-          "acompressor=threshold=-20dB:ratio=3:attack=6:release=90:makeup=2,"
-          + (f"aecho=1.0:1.0:{mixcfg.get('room_delays', '28|47|71|103|149')}:{mixcfg.get('room_decays', '0.16|0.12|0.09|0.06|0.04')},"
-             if mixcfg.get("voice_room", True) else "") +
+    if st.get("dry_voice"):
+        # dry, close narrator: no room echo; high-pass 80 Hz, +2.5 dB presence at 3.5 kHz, light compression
+        chain = ("highpass=f=80,equalizer=f=3500:t=q:w=1.0:g=2.5,"
+                 "acompressor=threshold=-18dB:ratio=2.5:attack=8:release=120:makeup=1.5,")
+    else:
+        chain = ("highpass=f=85,equalizer=f=250:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1.0:g=2.5,"
+                 "acompressor=threshold=-20dB:ratio=3:attack=6:release=90:makeup=2,"
+                 + (f"aecho=1.0:1.0:{mixcfg.get('room_delays', '28|47|71|103|149')}:{mixcfg.get('room_decays', '0.16|0.12|0.09|0.06|0.04')},"
+                    if mixcfg.get("voice_room", True) else ""))
+    fc = [f"[0:a]atrim=0:{total},asetpts=PTS-STARTPTS,{chain}"
           "loudnorm=I=-16:TP=-2:LRA=6,aformat=channel_layouts=stereo,asplit=3[vo][k1][k2]"]
     beds = []
     if keep_src:
@@ -772,21 +857,40 @@ def mix_audio(spec, cfg, footage, src_audio, voice_wav, timeline, total, work):
         offset = resolve_at - outcome_start + lead
         inputs += ["-stream_loop", "-1", "-i", bed]
         head = f"atrim=start={offset:.3f}," if offset > 0 else f"adelay={int(-offset * 1000)}:all=1,"
+        # pop style: music starts at full level and cuts hard at the end (a 20 ms fade only, against clicks),
+        # so the replay starts clean
+        fades = ("afade=t=in:st=0:d=0.05,afade=t=out:st={:.3f}:d=0.02".format(max(total - 0.02, 0))
+                 if st.get("music_hard_end") else
+                 f"afade=t=in:st=0:d=0.25,afade=t=out:st={max(total - 0.3, 0):.2f}:d=0.3")
         fc.append(f"[2:a]{head}asetpts=PTS-STARTPTS,atrim=0:{total},aformat=channel_layouts=stereo,"
                   "highpass=f=45,equalizer=f=2800:t=q:w=1.3:g=-5,"
-                  f"loudnorm=I={music_lufs}:TP=-6:LRA=9,"
-                  f"afade=t=in:st=0:d=0.25,afade=t=out:st={max(total - 0.3, 0):.2f}:d=0.3[mus0]")
-        fc.append("[mus0][k2]sidechaincompress=threshold=0.03:ratio=4:attack=35:release=500:makeup=1[mus]")
+                  f"loudnorm=I={music_lufs}:TP=-6:LRA=9,{fades}[mus0]")
+        if st:
+            dk = st.get("music_duck") or {}
+            fc.append(f"[mus0][k2]sidechaincompress=threshold={dk.get('threshold', 0.05)}:ratio={dk.get('ratio', 4)}:"
+                      f"attack={dk.get('attack', 15)}:release={dk.get('release', 350)}:makeup=1[mus]")
+        else:
+            fc.append("[mus0][k2]sidechaincompress=threshold=0.03:ratio=4:attack=35:release=500:makeup=1[mus]")
         beds.append("[mus]")
     else:
         fc.append("[k2]anullsink")
+    if sfx_wav:
+        idx = inputs.count("-i")
+        inputs += ["-i", sfx_wav]
+        fc.append(f"[{idx}:a]atrim=0:{total},asetpts=PTS-STARTPTS,aformat=channel_layouts=stereo[sfx]")
+        beds.append("[sfx]")
     fc.append(f"[vo]{''.join(beds)}amix=inputs={1 + len(beds)}:normalize=0:duration=first[mix]")
     raw = work / "mix_raw.wav"
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", *inputs, "-filter_complex", ";".join(fc),
          "-map", "[mix]", "-ar", SR, raw])
+    final = work / "mix.wav"
+    if st.get("loudnorm"):
+        meas = popmod.two_pass_loudnorm(raw, final, st["loudnorm"])
+        with open(work / "mix.json", "w") as f:
+            json.dump({"track": track and track["id"], "loudnorm_pass1": meas, "sfx": bool(sfx_wav)}, f)
+        return final
     lufs, _ = measure(raw)
     gain = -14.0 - (lufs if lufs is not None else -14.0)
-    final = work / "mix.wav"
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", raw, "-af",
          f"volume={gain:.2f}dB,alimiter=limit=0.75:attack=3:release=60:level=disabled", "-ar", SR, final])
     with open(work / "mix.json", "w") as f:
@@ -815,14 +919,14 @@ def extend_shots(shots, cand, extra):
     return out
 
 
-def plan_shots(spec, timeline, total, cand=None):
+def plan_shots(spec, timeline, total, cand=None, lead_in=0.0):
     """Give every narration line its own shots, cut to that line's time window.
 
     Window i runs from line i's first word to line i+1's first word (line 0 from 0,
     the last line to the end). A line uses as many of its listed shots as fit at
     MIN_SHOT seconds each, in order, with equal shares. Shots are never slowed
     below MIN_SPEED; if a shot is too short the line uses fewer, longer shots."""
-    starts = [0.0] + [t["start"] for t in timeline[1:]]
+    starts = [float(lead_in)] + [t["start"] for t in timeline[1:]]   # lead_in: seconds taken by a cold open
     ends = starts[1:] + [total]
     out = []
     for i, shots0 in enumerate(spec["line_shots"]):
@@ -879,7 +983,15 @@ def build_one(d, voice_cfg, cfg, upload=True):
     if voice.engine == "elevenlabs" and ELEVEN_OUT["out"] and voice_cfg.get("fallback"):
         voice = Voice(voice_cfg["fallback"])
 
+    import time as _time
+    t0 = _time.time()
+    marks = []
+
+    def mark(name):
+        marks.append(f"{name} {_time.time() - t0:.0f}s")
+
     src = fetch_source(cand)
+    mark("source")
     try:
         voice_wav, timeline, total = narration_track(spec, voice, work)
     except RuntimeError as e:
@@ -892,25 +1004,72 @@ def build_one(d, voice_cfg, cfg, upload=True):
         ELEVEN_OUT["out"] = str(e)[:200]
         voice = Voice(voice_cfg["fallback"])
         voice_wav, timeline, total = narration_track(spec, voice, work)
-    shots = plan_shots(spec, timeline, total, cand) if spec.get("line_shots") else spec["segments"]
-    footage, (sw, sh), src_audio = cut_segments(src, shots, work)
+    st = popmod.style(cfg)   # {} when the pop style is off: everything below renders as before
+    cold, co_dur, shots = None, 0.0, None
+    if spec.get("line_shots"):
+        if st:
+            cold = popmod.resolve_cold_open(spec, cand, src, st)
+        if cold:
+            co_dur = round(float(cold["end"]) - float(cold["start"]), 3)
+            first_win = (timeline[1]["start"] if len(timeline) > 1 else total) - co_dur
+            if first_win < 1.8:
+                print(f"{sid}: cold open dropped, line 1 is too short to follow it ({first_win:.1f}s)")
+                cold, co_dur = None, 0.0
+            else:
+                try:
+                    shots = plan_shots(spec, timeline, total, cand, lead_in=co_dur)
+                except RuntimeError as e:
+                    print(f"{sid}: cold open dropped ({e})")
+                    cold, co_dur = None, 0.0
+        if shots is None:
+            shots = plan_shots(spec, timeline, total, cand)
+    else:
+        shots = spec["segments"]
+    mark("voice+plan")
+    segs = ([{**cold, "_dur": co_dur, "speed": 1.0, "_cold": True}] if cold else []) + list(shots)
+    footage, (sw, sh), src_audio = cut_segments(src, segs, work)
+    mark("cut")
     fdur = media_duration(footage)
     if fdur < total - 0.05:
         raise RuntimeError(f"footage is {fdur:.1f}s but the narration needs {total:.1f}s; add or lengthen segments")
 
-    ass = work / "overlay.ass"
-    ass.write_text(build_ass(spec, timeline, total, spec.get("credit_overlay") or credit_line_for(cand)))
+    ranges, impacts, sfx_wav, pic = [], [], None, None
+    if st:
+        ranges = popmod.shot_ranges(segs, popmod.frame_counts([work / f"seg{i:02d}.mp4" for i in range(len(segs))]))
+        impacts = popmod.resolve_impacts(spec, ranges, total, st, co_dur)
+        if st.get("sfx"):
+            sfx_wav = popmod.sfx_track(popmod.sfx_events(ranges, impacts, co_dur), total, st, sid, work)
+        pic = popmod.Picture(ranges, impacts, total, st)
 
-    audio = mix_audio(spec, cfg, footage, src_audio, voice_wav, timeline, total, work)
+    ass = work / "overlay.ass"
+    hook = popmod.hook_text(spec, st) if st.get("hook_card") else None
+    ass.write_text(build_ass(spec, timeline, total, spec.get("credit_overlay") or credit_line_for(cand), st=st,
+                             hook=hook, hook_end=max(float(st.get("hook_secs", 2.2)), co_dur) if st else None))
+
+    audio = mix_audio(spec, cfg, footage, src_audio, voice_wav, timeline, total, work, st=st, sfx_wav=sfx_wav)
+    mark("mix")
     fontsdir = str(FONTS).replace(":", r"\:")
     out = work / f"{sid}.mp4"
-    run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", footage, "-i", audio, "-filter_complex",
-         f"[0:v]trim=0:{total},setpts=PTS-STARTPTS,subtitles='{ass}':fontsdir='{fontsdir}'[v]",
-         "-map", "[v]", "-map", "1:a", "-t", total, "-r", FPS,
-         "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-profile:v", "high", "-pix_fmt", "yuv420p",
-         "-c:a", "aac", "-b:a", "192k", "-ar", SR, "-movflags", "+faststart", out])
+    try:
+        import cv2  # noqa: F401
+        have_cv2 = True
+    except ImportError:
+        have_cv2 = False
+        if pic and pic.needed():
+            print("opencv missing: push-ins, impacts and the loop hold are skipped")
+    if pic and pic.needed() and have_cv2:
+        popmod.render_video(footage, ass, fontsdir, audio, out, total, pic, st.get("caption_accent", "#FFD400"))
+    else:
+        run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", footage, "-i", audio, "-filter_complex",
+             f"[0:v]trim=0:{total},setpts=PTS-STARTPTS,subtitles='{ass}':fontsdir='{fontsdir}'[v]",
+             "-map", "[v]", "-map", "1:a", "-t", total, "-r", FPS,
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-profile:v", "high", "-pix_fmt", "yuv420p",
+             "-c:a", "aac", "-b:a", "192k", "-ar", SR, "-movflags", "+faststart", out])
 
+    mark("render")
     checks = run_checks(out, total, timeline)
+    mark("checks")
+    print(f"{sid} timing: " + ", ".join(marks))
     sheet = d / "render_sheet.jpg"
     render_sheet(out, sheet, total, timeline)
     ok = all(c["ok"] for c in checks.values())
@@ -925,6 +1084,11 @@ def build_one(d, voice_cfg, cfg, upload=True):
         "duration": total,
         "source_resolution": f"{sw}x{sh}",
         "voice": voice.engine,
+        **({"style": {"name": "pop-v2", "hook_card": hook,
+                      "cold_open": cold and {k: v for k, v in cold.items() if k in ("start", "end", "_auto")},
+                      "push_ins": len(pic.push) if pic else 0, "impacts": impacts,
+                      "sfx": load_json(work / "sfx.json", []) if sfx_wav else [],
+                      "loop_hold": bool(pic and pic.loop_from < pic.n)}} if st else {}),
         "timeline": [{k: v for k, v in t.items() if k != "wav"} for t in timeline],
         "checks": checks,
         "failed_checks": [k for k, c in checks.items() if not c["ok"]],
