@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-28T03:12:51Z from 542 Shorts older than 48 hours)
+# Playbook (computed 2026-12-28T11:04:05Z from 542 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -24,10 +24,10 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 
 ## Best Shorts
 - Raft in heavy seas, 40 miles out: 174728 views, 102% watched
-- Recon Marines free fall into the sea: 84454 views, 99% watched
+- Recon Marines free fall into the sea: 84484 views, 99% watched
 - Go-fast boat chased with 20,000 lb of drugs: 117872 views, 84% watched
-- A-10 lands on a Michigan highway: 39629 views, 107% watched
-- Helmet cam chase of a low profile boat: 78332 views, 87% watched
+- A-10 lands on a Michigan highway: 39631 views, 107% watched
+- Helmet cam chase of a low profile boat: 78364 views, 87% watched
 
 ## Weakest Shorts
 - Saturn V test tower comes down: 60 views, 49% watched
@@ -37,7 +37,6 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
 
 ## QA rejections this week (do not repeat these)
-- ccf-20261226-10: Footage is mostly crew backs, a radar screen shown three times and a flag close-up. There is too little visible action to carry the story.
 - ccf-20261226-11: Near duplicate of ccf-20261226-13 (night infrared, bales overboard), which is the stronger cut. A large burned-in 'U.S. Coast Guard Video' box covers the top third of most shots.
 - ccf-20261226-14: No story on screen. After the opening run it is ship sides, an empty boat interior and a repeated shot, and the outcome is a deployment-wide seizure total that this footage does not show.
 - ccf-20261226-16: The source has three launch moments. Everything between them is grey smoke or a static empty deck, and a re-cut preview still flagged long EMPTY stretches. Too little usable footage for a 27 s Short.
@@ -52,6 +51,4 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261227-15: Second Crew Dragon night launch in the same batch as the DM-2 Short; the heater fault is minor and never visible, and 13 to 27 s is one long close-up of exhaust glow.
 - ccf-20261227-17: Cargo ship arrival a day late after a software safeguard; no visible danger, and the same glowing Cygnus shot repeats for about 15 seconds in the middle.
 - ccf-20261227-18: Calm uncrewed Soyuz docking with no danger on screen; same docking-cam cross footage as the Nauka Short in this batch. Description also carried an unformatted {c['page_url']} placeholder instead of the source link.
-
-## Changed tonight
-- query weights for 185 searches
+- ccf-20261228-01: Routine fast-rope drill that duplicates two passed Shorts waiting to publish (Dec 11-04, Dec 24-04). Weak open (cropped belly at 0.3s), empty sea at 10.1s, ending on landing gear at 40s. Dropped.

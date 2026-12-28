@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-28T03:12:51Z",
+  "at": "2026-12-28T11:04:05Z",
   "mature": 542,
   "features": [
     {
@@ -1503,6 +1503,11 @@
       "effect": -0.04
     },
     {
+      "feature": "story: bomb techs blow up an unexploded wwii anti-tank rocket in place",
+      "n": 1,
+      "effect": -0.04
+    },
+    {
       "feature": "story: controlled demolition of collapsed bridge wreckage lying on a cargo ship's bow",
       "n": 1,
       "effect": -0.04
@@ -1579,11 +1584,6 @@
     },
     {
       "feature": "story: aerial firefighting",
-      "n": 1,
-      "effect": -0.05
-    },
-    {
-      "feature": "story: bomb techs blow up an unexploded wwii anti-tank rocket in place",
       "n": 1,
       "effect": -0.05
     },
@@ -2563,6 +2563,11 @@
       "effect": -0.23
     },
     {
+      "feature": "story: small plane crashes at sea, two survivors in life vests in open water, swimmer and hoist, infrared",
+      "n": 1,
+      "effect": -0.23
+    },
+    {
       "feature": "story: space station damaged at launch, overheating, crew flies up with a homemade sunshade, 1973",
       "n": 1,
       "effect": -0.23
@@ -2594,11 +2599,6 @@
     },
     {
       "feature": "story: night moon rocket launch: engine ignition close up, liftoff, tracking, boosters falling away",
-      "n": 1,
-      "effect": -0.24
-    },
-    {
-      "feature": "story: small plane crashes at sea, two survivors in life vests in open water, swimmer and hoist, infrared",
       "n": 1,
       "effect": -0.24
     },
@@ -2809,12 +2809,12 @@
       "title": "Raft in heavy seas, 40 miles out",
       "views": 174728.0,
       "ret": 102.10999999999999,
-      "score": 2.591
+      "score": 2.59
     },
     {
       "short_id": "ccf-20261217-17",
       "title": "Recon Marines free fall into the sea",
-      "views": 84454.0,
+      "views": 84484.0,
       "ret": 99.43,
       "score": 2.326
     },
@@ -2828,14 +2828,14 @@
     {
       "short_id": "ccf-20261212-04",
       "title": "A-10 lands on a Michigan highway",
-      "views": 39629.0,
+      "views": 39631.0,
       "ret": 107.46,
       "score": 2.14
     },
     {
       "short_id": "ccf-20261217-16",
       "title": "Helmet cam chase of a low profile boat",
-      "views": 78332.0,
+      "views": 78364.0,
       "ret": 86.61,
       "score": 1.98
     }
@@ -2894,7 +2894,7 @@
     "crash landing": 0.89,
     "lava flow": 1.02,
     "rescues family": 1.24,
-    "launch abort": 1.13,
+    "launch abort": 1.12,
     "splashdown": 1.09,
     "FEMA urban search and rescue": 0.92,
     "vessel fire": 1.13,
@@ -3071,10 +3071,6 @@
   },
   "qa_rejections_7d": [
     {
-      "short_id": "ccf-20261226-10",
-      "notes": "Footage is mostly crew backs, a radar screen shown three times and a flag close-up. There is too little visible action to carry the story."
-    },
-    {
       "short_id": "ccf-20261226-11",
       "notes": "Near duplicate of ccf-20261226-13 (night infrared, bales overboard), which is the stronger cut. A large burned-in 'U.S. Coast Guard Video' box covers the top third of most shots."
     },
@@ -3129,10 +3125,12 @@
     {
       "short_id": "ccf-20261227-18",
       "notes": "Calm uncrewed Soyuz docking with no danger on screen; same docking-cam cross footage as the Nauka Short in this batch. Description also carried an unformatted {c['page_url']} placeholder instead of the source link."
+    },
+    {
+      "short_id": "ccf-20261228-01",
+      "notes": "Routine fast-rope drill that duplicates two passed Shorts waiting to publish (Dec 11-04, Dec 24-04). Weak open (cropped belly at 0.3s), empty sea at 10.1s, ending on landing gear at 40s. Dropped."
     }
   ],
   "config_changed_at": "2026-12-28T03:12:51Z",
-  "changed": [
-    "query weights for 185 searches"
-  ]
+  "changed": []
 }
