@@ -1,0 +1,66 @@
+{
+ "asset_id": "video:1003412",
+ "source": "dvids",
+ "lane": "aviation_naval",
+ "matched_query": "editor websearch",
+ "title": "17th Field Artillery Brigade conducts HIMARS live fire during Operation Courage Lethality",
+ "description": "U.S. Army Soldiers with the 17th Field Artillery Brigade conduct a High Mobility Artillery Rocket System (HIMARS) live-fire exercise during Operation Courage Lethality 26 at Yakima Training Center, Washington, April 20, 2026. During this training exercise, Soldiers are assessed in their ability to rapidly deploy and engage targets, as well as their ability to deliver precise long-range fires in support of combat operations. (U.S. Army Photo By Spc. Joshua Terry)",
+ "keywords": "",
+ "date": "",
+ "branch": "",
+ "unit_name": "",
+ "credit": "",
+ "page_url": "https://www.dvidshub.net/video/1003412/17th-field-artillery-brigade-conducts-himars-live-fire-during-operation-courage-lethality",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "location": {},
+ "time_start": 0.0,
+ "id": "dvids-video-1003412",
+ "status": "passed_over",
+ "harvested_at": "2026-12-28T20:59:00Z",
+ "duration": 19.6,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2604/DOD_111645611/DOD_111645611.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 19.6
+ },
+ "transcript_source": "whisper",
+ "transcript": [
+  {
+   "s": 0.05,
+   "e": 7.05,
+   "text": "Thanks for watching!"
+  }
+ ],
+ "scene_cuts": [
+  4.33,
+  7.03,
+  15.93
+ ],
+ "drama_score": 100,
+ "audio": {
+  "silence_starts": [],
+  "silence_ends": []
+ },
+ "sheet": "data/candidates/dvids-video-1003412.jpg",
+ "sheet_times": [
+  0.6,
+  1.79,
+  2.98,
+  4.18,
+  5.37,
+  6.57,
+  7.76,
+  8.95,
+  10.15,
+  11.34,
+  12.53,
+  13.73,
+  14.92,
+  16.12,
+  17.31,
+  18.5
+ ],
+ "pass_reason": "20 s vertical HIMARS clip; HIMARS story type saturated"
+}
