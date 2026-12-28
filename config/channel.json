@@ -36,10 +36,10 @@
     "model_id": "eleven_v4",
     "single_take": true,
     "voice_settings": {
-      "stability": 0.7,
-      "similarity_boost": 0.8
+      "stability": 0.4,
+      "similarity_boost": 0.7
     },
-    "note": "Calm storyteller read: even, restrained, no acted emotion, about 160 words a minute. Only [short pause] tags are sent; all other tags are stripped by the build. Falls back to Kokoro am_michael automatically if ElevenLabs refuses (out of credits); passed fallback Shorts are re-voiced with Brian, 12 per build run, once credits are back.",
+    "note": "Expressive documentary read (owner, Dec 11 and Dec 28: the flat read sounded AI): stability 0.4 and similarity 0.7 per the ElevenLabs v4 docs (lower stability gives more varied delivery). Only [short pause] tags are sent; all other tags are stripped by the build. Falls back to Kokoro am_michael automatically if ElevenLabs refuses (out of credits); passed fallback Shorts are re-voiced with Brian, 12 per build run, once credits are back.",
     "allowed_tags": [
       "short pause"
     ],
