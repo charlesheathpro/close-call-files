@@ -83,9 +83,17 @@ def validate(spec_path):
              "location": lc.get("place", "")}
     for i, l in enumerate(spec["narration"]):
         texts[f"narration[{i + 1}]"] = plain(l)
+    if spec.get("hook_card"):
+        texts["hook_card"] = spec["hook_card"]
+    for i, imp in enumerate(spec.get("impacts") or []):
+        if isinstance(imp, dict) and imp.get("label"):
+            texts[f"impacts[{i + 1}].label"] = imp["label"]
     for name, t in texts.items():
         for p in writing_problems(t):
             errors.append(f"{name}: {p}")
+
+    # Pop style fields (optional): warnings only
+    pop_warnings(spec, warnings)
 
     # The outcome must be spoken last and must actually resolve
     if norm(plain(spec["narration"][-1])) == norm(plain(spec["outcome"])):
@@ -163,6 +171,49 @@ def validate(spec_path):
     if not spec.get("line_shots") and total < est + 1:
         errors.append(f"footage {total:.1f}s is shorter than estimated narration {est:.1f}s; add segments")
     return errors, warnings
+
+
+def pop_warnings(spec, warnings):
+    """Checks for the optional pop-style fields: hook_card, cold_open, impacts."""
+    hc = spec.get("hook_card")
+    if hc is not None and len(str(hc).split()) > 6:
+        warnings.append("hook_card over 6 words; the build keeps only the first 6")
+    if hc is None and len(plain(spec.get("hook", "")).split()) > 6:
+        from pop import hook_text
+        if not hook_text(spec, {"hook_max_words": 6}):
+            warnings.append("hook is over 6 words and has no short first sentence or clause, so the pop style shows "
+                            'no hook card; add "hook_card" (6 words or fewer)')
+    co = spec.get("cold_open")
+    if co not in (None, False):
+        if not isinstance(co, dict) or "start" not in co or "end" not in co:
+            warnings.append('cold_open must be {"start": s, "end": e} in source seconds (or false)')
+        else:
+            d = float(co["end"]) - float(co["start"])
+            if not 0.8 <= d <= 2.0:
+                warnings.append(f"cold_open is {d:.2f}s; keep it 1.0 to 1.5s (allowed 0.8 to 2.0)")
+    imps = spec.get("impacts")
+    if imps is None:
+        return
+    if not isinstance(imps, list):
+        warnings.append("impacts must be a list")
+        return
+    if len(imps) > 4:
+        warnings.append(f"{len(imps)} impacts; the build uses only the first 4")
+    labels = 0
+    for i, imp in enumerate(imps):
+        if not isinstance(imp, dict) or (imp.get("t") is None and imp.get("source") is None):
+            warnings.append(f'impacts[{i + 1}] needs "t" (output seconds) or "source" (source seconds)')
+            continue
+        if imp.get("label"):
+            labels += 1
+            n = len(str(imp["label"]).split())
+            if n > 4:
+                warnings.append(f"impacts[{i + 1}].label is {n} words; keep it to 2 to 4")
+        for k in ("x", "y"):
+            if k in imp and not 0 <= float(imp[k]) <= 1:
+                warnings.append(f"impacts[{i + 1}].{k} must be 0 to 1 (fraction of the 9:16 frame)")
+    if labels > 1:
+        warnings.append(f"{labels} impacts have labels and each one freezes the picture for 1 second; one per Short reads best")
 
 
 def _extend(shots, cand, extra):
