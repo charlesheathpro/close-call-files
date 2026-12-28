@@ -1,12 +1,15 @@
 {
- "at": "2026-12-28T10:15:14Z",
+ "at": "2026-12-28T14:15:00Z",
  "healthy": true,
  "numbers": {
-  "passed": 226,
-  "needs_qa": 1,
+  "passed": 224,
+  "needs_qa": 0,
+  "needs_build": 0,
+  "build_failed": 0,
   "scheduled_next_48h": 20,
   "scheduled_dec28_mt": 10,
-  "scheduled_dec29_mt": 10
+  "scheduled_dec29_mt": 10,
+  "scheduled_dec30_mt": 2
  },
- "notes": "Upload run from 03:14Z still on its 5.5 h watch; no open slots."
+ "notes": "Nothing to QA. Upload ran 14:07Z, harvest 2026-12-27 17:18Z, stats 2026-12-28. Dec 30 fills from 224 passed as slots open."
 }
