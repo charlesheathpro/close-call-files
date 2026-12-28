@@ -168,5 +168,7 @@
     "crop_x": 0.55
    }
   ]
- ]
+ ],
+ "status": "dropped",
+ "drop_reason": "QA 2026-12-28: third fast-rope-onto-a-ship training Short in the queue (ccf-20261211-04 and ccf-20261224-04 already passed, same 'No landing' hook pattern); routine drill with no jeopardy, and the cut opens on a cropped helicopter belly, has empty sea at 10s and ends on landing gear. A re-cut cannot fix the repetition."
 }

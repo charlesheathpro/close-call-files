@@ -1,16 +1,12 @@
 {
-  "at": "2026-12-28T06:16:00Z",
-  "healthy": true,
-  "numbers": {
-    "passed": 226,
-    "needs_qa": 0,
-    "needs_build": 0,
-    "build_failed": 0,
-    "scheduled_next_48h": 20,
-    "scheduled_dec28_mt": 10,
-    "scheduled_dec29_mt": 10,
-    "last_upload": "2026-12-28T05:48Z",
-    "last_harvest": "2026-12-27T17:18Z"
-  },
-  "notes": "Healthy. Both next MT days fully scheduled; 226 passed waiting. No build errors or auth alerts in 24h; upload limit window expired Dec 27."
+ "at": "2026-12-28T10:15:14Z",
+ "healthy": true,
+ "numbers": {
+  "passed": 226,
+  "needs_qa": 1,
+  "scheduled_next_48h": 20,
+  "scheduled_dec28_mt": 10,
+  "scheduled_dec29_mt": 10
+ },
+ "notes": "Upload run from 03:14Z still on its 5.5 h watch; no open slots."
 }
