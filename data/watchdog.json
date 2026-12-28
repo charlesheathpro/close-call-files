@@ -1,12 +1,15 @@
 {
-  "at": "2026-12-27T22:21:43Z",
+  "at": "2026-12-28T02:30:00Z",
   "healthy": true,
   "numbers": {
-    "dropped": 385,
-    "uploaded": 583,
-    "passed": 225,
-    "needs_build": 2,
-    "scheduled_48h": 20
+    "passed": 227,
+    "needs_qa": 0,
+    "needs_build": 0,
+    "scheduled_next_48h": 20,
+    "scheduled_dec27_mt": 10,
+    "scheduled_dec28_mt": 10,
+    "last_upload": "2026-12-28T01:02Z",
+    "last_harvest": "2026-12-27T17:18Z"
   },
-  "notes": "Dec 27 and Dec 28 have 10 scheduled each; Dec 29 at 6 and filling from 226 passed waiting. Last upload 22:14Z, harvest 17:18Z, stats today. No build errors or auth alerts."
+  "notes": "Healthy. QA dropped 4 of 6 space Shorts as routine or repetitive; 227 passed waiting covers 22 days."
 }
