@@ -1,15 +1,15 @@
 {
- "at": "2026-12-28T14:15:00Z",
+ "at": "2026-12-28T18:40:00Z",
  "healthy": true,
  "numbers": {
-  "passed": 224,
+  "passed": 213,
   "needs_qa": 0,
   "needs_build": 0,
   "build_failed": 0,
-  "scheduled_next_48h": 20,
-  "scheduled_dec28_mt": 10,
-  "scheduled_dec29_mt": 10,
-  "scheduled_dec30_mt": 2
+  "scheduled_next_48h": 32,
+  "scheduled_dec28_mt": 14,
+  "scheduled_dec29_mt": 15,
+  "scheduled_dec30_mt": 7
  },
- "notes": "Nothing to QA. Upload ran 14:07Z, harvest 2026-12-27 17:18Z, stats 2026-12-28. Dec 30 fills from 224 passed as slots open."
+ "notes": "Upload ran 18:09Z, harvest 2026-12-27 17:18Z, stats 2026-12-28. No build errors or auth alerts. Dec 30 fills from 213 passed as slots open (daily_target 15). QA: passed -02, -04, -08; dropped -03, -05, -06, -07, -09 (routine or repetitive Falcon launch Shorts)."
 }
