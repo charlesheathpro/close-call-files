@@ -365,7 +365,15 @@ def render_video(footage, ass, fontsdir, audio, out, total, pic, accent="#FFD400
                                "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", str(SR),
                                "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
     acc = hex_rgb(accent)
-    labels = {id(imp): _label_image(imp["label"], acc) for imp in pic.impacts if imp.get("label")}
+    labels = {}
+    for imp in pic.impacts:
+        if imp.get("label"):
+            size = 124
+            lab = _label_image(imp["label"], acc, size)
+            while lab.shape[1] > W * 0.85 - 60 and size > 60:
+                size -= 8
+                lab = _label_image(imp["label"], acc, size)
+            labels[id(imp)] = lab
     first, last, held, held_for = None, None, None, None
     try:
         for f in range(n):
@@ -381,7 +389,7 @@ def render_video(footage, ass, fontsdir, audio, out, total, pic, accent="#FFD400
                 continue
             frz = pic.freeze_at(t)
             if frz is not None:
-                if held_for is not id(frz):
+                if held_for != id(frz):   # ints: compare by value (an `is` test re-grabbed every frame)
                     held_for, held = id(frz), _apply(cv2, np.frombuffer(raw, np.uint8).reshape(H, W, 3),
                                                      pic.transform(t, f))
                 img = held.copy()
@@ -395,7 +403,7 @@ def render_video(footage, ass, fontsdir, audio, out, total, pic, accent="#FFD400
                 lab = labels.get(id(frz))
                 if lab is not None and prog > 0.5:
                     lh, lw = lab.shape[:2]
-                    lx = min(max(c[0] - lw / 2, 40), W * 0.85 - lw)
+                    lx = max(min(c[0] - lw / 2, W * 0.85 - lw), 40)
                     ly = c[1] - r - lh - 16
                     if ly < 220:
                         ly = c[1] + r + 16

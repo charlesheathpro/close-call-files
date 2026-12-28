@@ -1,0 +1,64 @@
+name: pop-sample
+# Renders the pop v2 sample Shorts in samples/ with the real narrator, for the owner to approve.
+# Start it with: date > triggers/pop-sample (and push to pop-v2), or run it by hand.
+# It only builds and uploads a workflow artifact: no commit, no YouTube upload, no release.
+on:
+  push:
+    branches: [pop-v2]
+    paths: ["triggers/pop-sample"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: { group: pop-sample, cancel-in-progress: false }
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - name: Install ffmpeg
+        timeout-minutes: 15
+        run: EXTRA_PKGS=libsndfile1 bash scripts/install_ffmpeg.sh
+      - uses: actions/cache@v4
+        id: kokoro
+        with: { path: ~/.cache/kokoro, key: kokoro-v1.0 }
+      - name: Download Kokoro voice
+        if: steps.kokoro.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ~/.cache/kokoro && cd ~/.cache/kokoro
+          curl -sSL -o kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          curl -sSL -o voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+      - run: pip install requests pillow numpy soundfile kokoro-onnx opencv-python-headless
+      - name: Copy samples into data/shorts
+        run: |
+          for d in samples/*/; do
+            id=$(basename "$d")
+            mkdir -p "data/shorts/$id"
+            cp "$d/spec.json" "data/shorts/$id/spec.json"
+          done
+          ls data/shorts | grep zz-sample
+      - name: Build samples
+        run: python pipeline/build.py zz-sample-1 zz-sample-2 zz-sample-3 --local
+        env:
+          CCF_WORK: ${{ runner.temp }}/ccf
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      - name: Gather outputs
+        if: always()
+        run: |
+          mkdir -p out
+          for id in zz-sample-1 zz-sample-2 zz-sample-3; do
+            mkdir -p "out/$id"
+            cp "data/shorts/$id/build.json" "out/$id/" 2>/dev/null || true
+            cp "data/shorts/$id/render_sheet.jpg" "out/$id/" 2>/dev/null || true
+            cp "${{ runner.temp }}/ccf/$id/$id.mp4" "out/$id/" 2>/dev/null || true
+            cp "${{ runner.temp }}/ccf/$id/sfx.json" "out/$id/" 2>/dev/null || true
+          done
+          ls -laR out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pop-samples
+          path: out/
+          retention-days: 14
