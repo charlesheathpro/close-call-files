@@ -28,8 +28,8 @@ Also read `data/upload_last.json`, `data/upload_limit.json`, `data/harvest_last.
 
 Healthy means all of these hold:
 - scheduled in the next 48 hours + passed >= 20 (uploads fill slots 24 to 48 hours ahead, so the whole next day is scheduled by the evening before; from Nov 10 on, fewer than 10 scheduled for tomorrow by 6 PM Mountain is unhealthy)
-- needs_build + needs_qa + passed + scheduled >= 30
-- every day in the next 48 hours that has fewer than 10 scheduled is a gap: close it now with an editor pass (owner, Nov 13: 10 every day, no excuses)
+- needs_build + needs_qa + passed + scheduled >= 3 x daily_target
+- every day in the next 48 hours that has fewer than daily_target scheduled is a gap: close it now with an editor pass (owner, Nov 13: the full target every day, no excuses; Dec 28: 15 a day)
 - an upload run landed in the last 3 hours, a harvest in the last 30 hours, stats in the last 30 hours
 - no build error repeated on 3 or more Shorts in the last 24 hours
 - no `auth` or `upload_error` alert in the last 24 hours

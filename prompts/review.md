@@ -20,11 +20,9 @@ Rewrite `data/review/notes.md` (keep it under 300 words): what is working, what 
 
 ## 4. Pace (only when `uploads_enabled` is true)
 
-Owner set `daily_target` to 10 on Oct 27. Owner, Nov 1: the schedule must never run empty. If fewer than 10 Shorts are scheduled for the next 24 hours or the passed buffer is under 10, say so in the first line of your summary with the cause (QA rejections, build failures, supply) and what the next editor run must do about it, and write that into the notes. Virality outranks volume: never lower the editor's or QA's bar to fill slots. Pace rules:
-- If the median `avg_view_pct` of the last 10 mature Shorts falls below 55, tell Charles in the first line and say which story types are dragging it down; do not change the target yourself.
-- Leave `daily_target` at 10 even when the buffer runs short; the uploader simply posts what passed.
-- After an `upload_limit` alert, set `daily_target` to the number that actually uploaded that day and note it.
-From week 3, if 10 a day has held for 5 days without a limit alert, try `max_daily` 12 for a day and record the result.
+Owner, Dec 28: the channel now has YouTube advanced features (a higher daily upload limit), so `daily_target` and `max_daily` are 15. Owner, Nov 13: the target is met every day, no excuses. If fewer than `daily_target` Shorts are scheduled for the next 24 hours or the passed buffer is under 2 x daily_target, say so in the first line of your summary with the cause and what the next editor run must do, and write that into the notes. Pace rules:
+- Never lower `daily_target` or `max_daily` on your own. After an `upload_limit` alert, record in the notes how many uploads YouTube accepted in the 24 hours before it (that is the channel's real cap); the uploader waits for room by itself.
+- If YouTube has accepted 15 in 24 hours on 5 days running without a limit alert, raise both to 18 and note it.
 
 ## 5. Control Room and record
 

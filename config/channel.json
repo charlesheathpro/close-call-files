@@ -4,20 +4,25 @@
   "handle": "@officialclosecall",
   "uploads_enabled": true,
   "timezone": "America/New_York",
-  "daily_target": 10,
+  "daily_target": 15,
   "ramp_note": "Owner set 10 a day on Oct 27. The review may lower it only when the passed buffer runs dry; quality always outranks the count.",
-  "max_daily": 10,
+  "max_daily": 15,
   "upload_lead_hours": 48,
-  "max_uploads_per_run": 10,
+  "max_uploads_per_run": 15,
   "publish_slots_local": [
     "07:00",
+    "08:00",
     "09:00",
+    "10:00",
     "11:00",
-    "12:30",
+    "12:00",
+    "13:00",
     "14:00",
-    "15:30",
+    "15:00",
+    "16:00",
     "17:00",
-    "18:30",
+    "18:00",
+    "19:00",
     "20:00",
     "21:30"
   ],
@@ -2654,5 +2659,6 @@
     ],
     "note": "Cross-posts each Short to TikTok once it is public on YouTube. Needs secrets TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, TIKTOK_REFRESH_TOKEN; until then it skips. start_at is reset to the day the secrets go in so it starts with new Shorts."
   },
-  "revoice_per_run": 12
+  "revoice_per_run": 12,
+  "pace_note": "Owner, Dec 28: the channel has YouTube advanced features (higher daily upload limit), so 15 a day. YouTube does not publish the limit; if it refuses, the uploader waits for room and keeps 15 as the target."
 }

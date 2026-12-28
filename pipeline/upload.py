@@ -273,7 +273,11 @@ def main():
         except UploadError as e:
             if e.reason in ("uploadLimitExceeded", "quotaExceeded", "rateLimitExceeded"):
                 # the channel limit is a rolling 24 hours; the workflow's watch loop retries as soon as it reopens
-                until = now_utc() + timedelta(hours=24 if e.reason == "quotaExceeded" else 1)
+                until = now_utc() + timedelta(hours=1)
+                if e.reason == "quotaExceeded":
+                    # the API project's daily quota resets at midnight Pacific time
+                    pt = now_utc().astimezone(ZoneInfo("America/Los_Angeles"))
+                    until = (pt.replace(hour=0, minute=5, second=0, microsecond=0) + timedelta(days=1)).astimezone(ZoneInfo("UTC"))
                 if e.reason == "uploadLimitExceeded":
                     # the cap counts uploads in the last 24 h: room opens when the oldest of them turns 24 h old
                     recent = sorted(t for t in upload_times() if t > now_utc() - timedelta(hours=24))
