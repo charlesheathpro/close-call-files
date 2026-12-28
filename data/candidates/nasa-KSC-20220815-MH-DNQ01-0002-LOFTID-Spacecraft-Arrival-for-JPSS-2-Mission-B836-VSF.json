@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-KSC-20220815-MH-DNQ01-0002-LOFTID-Spacecraft-Arrival-for-JPSS-2-Mission-B836-VSF",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-16T13:16:10Z",
   "duration": 400.77,
   "source_file": {
@@ -136,5 +136,6 @@
     337.73,
     362.74,
     387.76
-  ]
+  ],
+  "pass_reason": "processing, ceremony or explainer footage with nothing moving, big or dangerous"
 }

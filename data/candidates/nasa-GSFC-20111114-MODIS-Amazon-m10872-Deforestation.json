@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-GSFC-20111114-MODIS-Amazon-m10872-Deforestation",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-13T08:41:16Z",
   "duration": 25.03,
   "source_file": {
@@ -51,5 +51,6 @@
     20.7,
     22.23,
     23.77
-  ]
+  ],
+  "pass_reason": "processing, ceremony or explainer footage with nothing moving, big or dangerous"
 }

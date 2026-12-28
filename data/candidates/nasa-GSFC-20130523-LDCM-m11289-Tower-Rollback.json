@@ -16,7 +16,7 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-GSFC-20130523-LDCM-m11289-Tower-Rollback",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-11-16T13:11:41Z",
   "duration": 145.26,
   "source_file": {
@@ -81,5 +81,6 @@
     122.14,
     131.19,
     140.23
-  ]
+  ],
+  "pass_reason": "processing, ceremony or explainer footage with nothing moving, big or dangerous"
 }
