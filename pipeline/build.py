@@ -153,7 +153,15 @@ class Voice:
         en = al.get("character_end_times_seconds") or []
         # map each character of our text to an alignment index by walking both strings
         amap, k = [None] * len(full), 0
+        # If the alignment leaves the audio tags out, skip their characters so the letters of
+        # "[tense]" cannot match letters of the next words and pull their caption times early.
+        skip = set()
+        if "[" not in chars:
+            for m in TAG_RE.finditer(full):
+                skip.update(range(m.start(), m.end()))
         for i, ch in enumerate(full):
+            if i in skip:
+                continue
             look = k
             while look < len(chars) and look < k + 40 and chars[look] != ch:
                 look += 1
