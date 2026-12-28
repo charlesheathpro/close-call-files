@@ -2,9 +2,7 @@
   "asset_id": "nasa:KSC-20251117-MH-AJN01-0001-SpaceX_Sentinel_6B_ISO_Broll-String-M17150",
   "source": "nasa",
   "lane": "aviation_naval",
-  "matched_query": {
-    "q": "isolated launch"
-  },
+  "matched_query": "editor manual",
   "title": "Sentinel-6B Isolated Launch and Landing Views",
   "description": "A SpaceX Falcon 9 rocket carrying the international Sentinel-6B spacecraft lifts off from Space Launch Complex 4 East at Vandenberg Space Force Base in California at 9:21 p.m. PST Sunday, Nov. 16, 2025. A collaboration between NASA, ESA (European Space Agency), EUMETSAT (European Organisation for the Exploitation of Meteorological Satellites), and the National Oceanic and Atmospheric Administration (NOAA), Sentinel-6B is designed to measure sea levels down to roughly an inch for about 90% of the world’s oceans.",
   "keywords": "California, ESA, EUMETSAT, Earth, European Space Agency, Sentinel-6B, unboxing, VSFB, Vandenberg Space Force Base, ocean, oceanography, satellite, science, sea, sea level, NASA, LSP, JPL, KSC, NOAA, launch, SLC-4E",
@@ -19,7 +17,7 @@
   "time_start": 0.0,
   "id": "nasa-KSC-20251117-MH-AJN01-0001-SpaceX-Sentinel-6B-ISO-Broll-String-M17150",
   "status": "passed_over",
-  "harvested_at": "2026-12-04T05:04:52Z",
+  "harvested_at": "2026-12-28T12:44:39Z",
   "duration": 409.23,
   "source_file": {
     "src": "https://images-assets.nasa.gov/video/KSC-20251117-MH-AJN01-0001-SpaceX_Sentinel_6B_ISO_Broll-String-M17150/KSC-20251117-MH-AJN01-0001-SpaceX_Sentinel_6B_ISO_Broll-String-M17150~large.mp4",
@@ -229,5 +227,5 @@
     370.41,
     395.96
   ],
-  "pass_reason": "night launch, onboard views unclear; Sentinel-6 booster landing already used"
+  "pass_reason": "Third Vandenberg Falcon 9 rocket-cam Short: same story as uploaded ccf-20261116-15 (Sentinel-6 twin, 2020) and ccf-20261225-08; no booster landing on screen, interchangeable"
 }
