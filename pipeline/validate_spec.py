@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import CANDIDATES, load_json, writing_problems  # noqa: E402
+from common import CANDIDATES, config, load_json, writing_problems  # noqa: E402
 
 TAG_RE = re.compile(r"\[[^\]\n]{1,60}\]")
 
@@ -58,6 +58,18 @@ def validate(spec_path):
             errors.append(f"line {i + 1}: at most 3 audio tags per line")
         if re.search(r"\[[^\]]*$|^[^\[]*\]", line):
             errors.append(f"line {i + 1}: unbalanced [ ] in audio tags")
+    try:
+        allowed = {x.lower() for x in (config().get("voice") or {}).get("allowed_tags", [])}
+    except Exception:  # noqa: BLE001
+        allowed = set()
+    if allowed:
+        for i, line in enumerate(spec["narration"] + [spec["outcome"]]):
+            for tag in TAG_RE.findall(line):
+                if tag[1:-1].strip().lower() not in allowed:
+                    warnings.append(f"line {i + 1}: tag {tag} is not in voice.allowed_tags; the build drops it")
+    for k in ("hook", "hook_card", "title"):
+        if TAG_RE.search(str(spec.get(k) or "")):
+            errors.append(f"{k} must not contain audio tags")
     for i, line in enumerate(spec["narration"]):
         if len(plain(line)) > 170:
             errors.append(f"narration line {i + 1} over 170 characters")

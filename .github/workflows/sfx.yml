@@ -20,7 +20,7 @@ jobs:
       - name: Install ffmpeg
         timeout-minutes: 15
         run: bash scripts/install_ffmpeg.sh
-      - run: pip install requests
+      - run: pip install requests numpy
       - name: Make sound effects
         run: python pipeline/make_sfx.py ${{ inputs.force == 'true' && '--force' || '' }}
         env:
