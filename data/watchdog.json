@@ -1,18 +1,20 @@
 {
- "at": "2026-12-29T10:33:56Z",
- "healthy": false,
+ "at": "2026-12-29T14:30:00Z",
+ "healthy": true,
  "numbers": {
   "scheduled_next_48h": 30,
   "scheduled_dec29_mt": 15,
   "scheduled_dec30_mt": 15,
   "passed": 210,
-  "needs_qa": 4,
+  "needs_qa": 0,
   "needs_build": 0,
-  "last_upload_run": "2026-12-29T04:54Z",
+  "build_failed": 0,
+  "last_upload_run": "2026-12-29T14:02Z",
   "last_harvest": "2026-12-28T21:01Z",
   "stats": "2026-12-29",
-  "repeated_build_errors_24h": 0
+  "repeated_build_errors_24h": 0,
+  "upload_limit_active": false
  },
- "found": "No upload run for 5h20m (GitHub skipped scheduled runs). Everything else healthy.",
- "fixed": "Pushed triggers/upload at 10:16Z; upload run started."
+ "found": "Healthy. Uploads running again after the 10:16Z trigger.",
+ "fixed": "Nothing needed."
 }
