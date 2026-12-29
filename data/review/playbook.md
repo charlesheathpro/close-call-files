@@ -1,48 +1,42 @@
-# Playbook (computed 2026-12-28T18:06:48Z from 546 Shorts older than 48 hours)
+# Playbook (computed 2026-12-29T04:52:25Z from 552 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
 ## Do more of
-- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.64, 1 Shorts)
+- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.65, 1 Shorts)
 - story: recon marines free fall from an open cargo ramp over the ocean with their rubber boats, canopies, then race off in the boats (+0.58, 1 Shorts)
 - story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.54, 1 Shorts)
 - story: first ever military jet landing on a u.s. public highway, cockpit camera (+0.53, 1 Shorts)
-- story: helmet cam chase of a low-profile smuggling boat, boarder steps across, cocaine bales in the hold (+0.5, 1 Shorts)
+- story: helmet cam chase of a low-profile smuggling boat, boarder steps across, cocaine bales in the hold (+0.49, 1 Shorts)
 - story: helicopter follows a suspected drug boat carving circles at sea (+0.48, 1 Shorts)
 - story: green berets and polish paratroopers jump from a c-130, side door static line and ramp free fall, helmet cameras (+0.46, 1 Shorts)
 - story: armored amphibious vehicles drive off a ship's stern gate into the sea and swim back aboard (+0.44, 1 Shorts)
 
 ## Do less of
-- story: national guard lakota hoists two corps of engineers dam operators off a flooded lock and dam roof (-0.53, 1 Shorts)
 - story: dog hoist from sinking boat (-0.52, 1 Shorts)
+- story: typhoon flood: hoist camera over a flooded alaska village, basket hoists, cabin fills with survivors (-0.49, 1 Shorts)
 - story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.48, 1 Shorts)
 - story: fighter intercept damages a drone, onboard camera (-0.48, 1 Shorts)
-- story: typhoon flood: hoist camera over a flooded alaska village, basket hoists, cabin fills with survivors (-0.47, 1 Shorts)
+- story: broken moon rover fender fixed with a map and tape, apollo 17 mission film (-0.47, 1 Shorts)
+- story: historic rocket test stand implosion (-0.46, 1 Shorts)
 - story: missing boaters clinging to a capsized hull (-0.45, 1 Shorts)
-- story: historic rocket test stand implosion (-0.45, 1 Shorts)
 - story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.43, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 174729 views, 102% watched
-- Recon Marines free fall into the sea: 84503 views, 99% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117872 views, 84% watched
-- A-10 lands on a Michigan highway: 39631 views, 107% watched
-- Helmet cam chase of a low profile boat: 78403 views, 87% watched
+- Raft in heavy seas, 40 miles out: 174731 views, 102% watched
+- Recon Marines free fall into the sea: 84513 views, 99% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117883 views, 84% watched
+- A-10 lands on a Michigan highway: 39633 views, 107% watched
+- Helmet cam chase of a low profile boat: 78455 views, 87% watched
 
 ## Weakest Shorts
-- Hoisted out of a flooded Alaska village: 100 views, 35% watched
+- Moon rover fixed with a map and tape: 51 views, 50% watched
 - Russian jet dumps fuel on a US drone: 28 views, 60% watched
 - Warship on fire at the pier: 32 views, 57% watched
+- Hoisted out of a flooded Alaska village: 100 views, 32% watched
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
-- Dam workers trapped by a flooding river: 255 views, 0% watched
 
 ## QA rejections this week (do not repeat these)
-- ccf-20261226-11: Near duplicate of ccf-20261226-13 (night infrared, bales overboard), which is the stronger cut. A large burned-in 'U.S. Coast Guard Video' box covers the top third of most shots.
-- ccf-20261226-14: No story on screen. After the opening run it is ship sides, an empty boat interior and a repeated shot, and the outcome is a deployment-wide seizure total that this footage does not show.
-- ccf-20261226-16: The source has three launch moments. Everything between them is grey smoke or a static empty deck, and a re-cut preview still flagged long EMPTY stretches. Too little usable footage for a 27 s Short.
-- ccf-20261226-19: Clean FLIR boarding, but it is the fourth low profile drug boat boarding waiting in the queue (25-04, 26-09, 26-15) with the same hook pattern. Interchangeable with recent Shorts (check 13).
-- ccf-20261227-02: The source's UNCLASSIFIED banner is clipped across the top of every frame, the hook's 'at full speed' is not in the release, and at 19s the story is thin. Dropped.
-- ccf-20261227-04: Blurry, shaky crosshair opening, then low resolution gray IR of two boats side by side; the sixth go-fast interdiction in a row and interchangeable with recent Shorts. Dropped.
 - ccf-20261227-05: No visible danger and a weak ending (the boat only pulls alongside; no outcome in the release), with several seconds of empty water and the helicopter cut off at the top edge. Dropped.
 - ccf-20261227-06: Calm wildlife release with no danger on screen; low-res source, empty water at 24.9s and a dock piling under the final 'turn' and outcome lines (31.5 to 33.9s). Fails viral bar item 12; dropped rather than bounced.
 - ccf-20261227-09: Airborne sensor footage with colored glitch bars across the top and bottom of every frame, the cutter never appears, and it is the third packed-sailboat-from-a-patrol-plane story in nine days (ccf-20261219-09, ccf-20261222-14).
@@ -52,3 +46,12 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261227-17: Cargo ship arrival a day late after a software safeguard; no visible danger, and the same glowing Cygnus shot repeats for about 15 seconds in the middle.
 - ccf-20261227-18: Calm uncrewed Soyuz docking with no danger on screen; same docking-cam cross footage as the Nauka Short in this batch. Description also carried an unformatted {c['page_url']} placeholder instead of the source link.
 - ccf-20261228-01: Routine fast-rope drill that duplicates two passed Shorts waiting to publish (Dec 11-04, Dec 24-04). Weak open (cropped belly at 0.3s), empty sea at 10.1s, ending on landing gear at 40s. Dropped.
+- ccf-20261228-03: Routine science launch with no danger or turn: a static fairing shot at 21.1s and a booster-cam flame shot held over 45.7 to 47.1s. Clean, but it would not stop a scroll and adds a fifth Falcon launch to the queue.
+- ccf-20261228-05: Striking deep-space separation open, but 15.1 to 27.5s is one static shot of the stage shrinking (12 seconds, no cuts) and the source clip has no other footage to fill it. Calm, no turn.
+- ccf-20261228-06: Clean booster-cam landing on the droneship, but it is the same story and hook pattern as ccf-20261228-02 in this batch and the Falcon booster landings already passed (Dec 4-27, Dec 25-08). Too interchangeable to publish.
+- ccf-20261228-07: Routine CRS-22 cargo launch from the booster cam; the 10.9 to 23.9s stretch is soft, blurry pad and tracking footage and the 36.9/38.3s frames repeat one shot. Same booster-cam pattern as -02 and -06.
+- ccf-20261228-09: Opens on a washed-out glare blob rather than action, reuses the same booster-cam flame shot at 27.0 and 28.4s, and is another routine CRS cargo separation like -07.
+- ccf-20261228-10: Strong cold open on the floe, but 12 s in the middle is one static wide shot of a dot in the water, and the story is a calm training hoist with no danger on screen. Source is too short to recut; dropped.
+
+## Changed tonight
+- query weights for 188 searches
