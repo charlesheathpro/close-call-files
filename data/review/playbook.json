@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-29T04:52:25Z",
+  "at": "2026-12-29T10:41:42Z",
   "mature": 552,
   "features": [
     {
@@ -568,11 +568,6 @@
       "effect": 0.14
     },
     {
-      "feature": "story: space shuttle launch from engine start to solid rocket booster separation, tracking and tank cameras",
-      "n": 1,
-      "effect": 0.14
-    },
-    {
       "feature": "story: coast guard boat crew chases down a drug boat at sea, boards it, then a smuggling boat burns at dusk",
       "n": 1,
       "effect": 0.13
@@ -614,6 +609,11 @@
     },
     {
       "feature": "story: sinking vessel",
+      "n": 1,
+      "effect": 0.13
+    },
+    {
+      "feature": "story: space shuttle launch from engine start to solid rocket booster separation, tracking and tank cameras",
       "n": 1,
       "effect": 0.13
     },
@@ -1588,11 +1588,6 @@
       "effect": -0.04
     },
     {
-      "feature": "story: marine combat engineers demolition range: obstacles, charges, close-up blasts",
-      "n": 1,
-      "effect": -0.04
-    },
-    {
       "feature": "story: navy rescue swimmer jumps from a hovering sea hawk into open ocean, helmet camera, hoisted back up (drill)",
       "n": 1,
       "effect": -0.04
@@ -1659,6 +1654,11 @@
     },
     {
       "feature": "story: life raft rescue",
+      "n": 1,
+      "effect": -0.05
+    },
+    {
+      "feature": "story: marine combat engineers demolition range: obstacles, charges, close-up blasts",
       "n": 1,
       "effect": -0.05
     },
@@ -1913,6 +1913,11 @@
       "effect": -0.08
     },
     {
+      "feature": "story: kayaker in cold water with waders filling, swimmer and basket hoist",
+      "n": 1,
+      "effect": -0.08
+    },
+    {
       "feature": "story: launch and booster landing seen from one camera position",
       "n": 1,
       "effect": -0.08
@@ -1964,11 +1969,6 @@
     },
     {
       "feature": "story: howitzer flown in under a chinook, then fired",
-      "n": 1,
-      "effect": -0.09
-    },
-    {
-      "feature": "story: kayaker in cold water with waders filling, swimmer and basket hoist",
       "n": 1,
       "effect": -0.09
     },
@@ -2123,11 +2123,6 @@
       "effect": -0.11
     },
     {
-      "feature": "story: volcano eruption",
-      "n": 2,
-      "effect": -0.11
-    },
-    {
       "feature": "story: wildfire runs up to a mountaintop observatory and broadcast towers, crews hold it with work done months before",
       "n": 1,
       "effect": -0.11
@@ -2185,6 +2180,11 @@
     {
       "feature": "story: spacecraft abort, drop and parachute tests",
       "n": 1,
+      "effect": -0.12
+    },
+    {
+      "feature": "story: volcano eruption",
+      "n": 2,
       "effect": -0.12
     },
     {
@@ -2273,11 +2273,6 @@
       "effect": -0.14
     },
     {
-      "feature": "story: 82-year-old wooden tug sinking far offshore, swimmer lowered to a moving deck, four basket hoists with a trail line, hoist camera",
-      "n": 1,
-      "effect": -0.14
-    },
-    {
       "feature": "story: coast guard advanced helicopter rescue school, swimmers hoisted over big surf and against cliffs, training",
       "n": 1,
       "effect": -0.14
@@ -2326,6 +2321,11 @@
       "feature": "story: untethered jetpack astronaut fails to grab a tumbling satellite, shuttle crew film 1984",
       "n": 1,
       "effect": -0.14
+    },
+    {
+      "feature": "story: 82-year-old wooden tug sinking far offshore, swimmer lowered to a moving deck, four basket hoists with a trail line, hoist camera",
+      "n": 1,
+      "effect": -0.15
     },
     {
       "feature": "story: airliner down in a lagoon, boat pickup off the wing",
@@ -2864,7 +2864,7 @@
     {
       "short_id": "ccf-20261217-17",
       "title": "Recon Marines free fall into the sea",
-      "views": 84513.0,
+      "views": 84524.0,
       "ret": 99.4,
       "score": 2.318
     },
@@ -2878,14 +2878,14 @@
     {
       "short_id": "ccf-20261212-04",
       "title": "A-10 lands on a Michigan highway",
-      "views": 39633.0,
+      "views": 39634.0,
       "ret": 107.46,
-      "score": 2.133
+      "score": 2.132
     },
     {
       "short_id": "ccf-20261217-16",
       "title": "Helmet cam chase of a low profile boat",
-      "views": 78455.0,
+      "views": 78469.0,
       "ret": 86.57,
       "score": 1.976
     }
@@ -3124,18 +3124,6 @@
   },
   "qa_rejections_7d": [
     {
-      "short_id": "ccf-20261227-05",
-      "notes": "No visible danger and a weak ending (the boat only pulls alongside; no outcome in the release), with several seconds of empty water and the helicopter cut off at the top edge. Dropped."
-    },
-    {
-      "short_id": "ccf-20261227-06",
-      "notes": "Calm wildlife release with no danger on screen; low-res source, empty water at 24.9s and a dock piling under the final 'turn' and outcome lines (31.5 to 33.9s). Fails viral bar item 12; dropped rather than bounced."
-    },
-    {
-      "short_id": "ccf-20261227-09",
-      "notes": "Airborne sensor footage with colored glitch bars across the top and bottom of every frame, the cutter never appears, and it is the third packed-sailboat-from-a-patrol-plane story in nine days (ccf-20261219-09, ccf-20261222-14)."
-    },
-    {
       "short_id": "ccf-20261227-10",
       "notes": "Same event as uploaded ccf-20261114-89 (SLS Green Run second hot fire, Stennis, March 18, 2021) and the dropped ccf-20261027-77 with the same title; editor.md forbids redoing a story."
     },
@@ -3182,10 +3170,20 @@
     {
       "short_id": "ccf-20261228-10",
       "notes": "Strong cold open on the floe, but 12 s in the middle is one static wide shot of a dot in the water, and the story is a calm training hoist with no danger on screen. Source is too short to recut; dropped."
+    },
+    {
+      "short_id": "ccf-20261228-15",
+      "notes": "Routine flight ops with no close launch anywhere in the source: 'thrown into a gray sky' and 'raced off the end of the deck' play over a jet parked in steam, plus blurry wing close-ups at 20-26s. Carrier deck explainer, no danger on screen."
+    },
+    {
+      "short_id": "ccf-20261228-16",
+      "notes": "Routine B-52 takeoff. The only close shot is the hook flyby; about 12s (24-37s) is a tiny aircraft over empty grass and the source has no closer takeoff footage. Fails retention and viral bar."
+    },
+    {
+      "short_id": "ccf-20261228-20",
+      "notes": "Routine A-10 landings and takeoffs with no danger on screen; much of the Short is a small jet in empty sky or far down the strip (15-17s, 22-25s, 37-38s). Fails retention and viral bar, and the source has nothing closer."
     }
   ],
   "config_changed_at": "2026-12-29T04:52:25Z",
-  "changed": [
-    "query weights for 188 searches"
-  ]
+  "changed": []
 }

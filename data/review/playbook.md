@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-29T04:52:25Z from 552 Shorts older than 48 hours)
+# Playbook (computed 2026-12-29T10:41:42Z from 552 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -24,10 +24,10 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 
 ## Best Shorts
 - Raft in heavy seas, 40 miles out: 174731 views, 102% watched
-- Recon Marines free fall into the sea: 84513 views, 99% watched
+- Recon Marines free fall into the sea: 84524 views, 99% watched
 - Go-fast boat chased with 20,000 lb of drugs: 117883 views, 84% watched
-- A-10 lands on a Michigan highway: 39633 views, 107% watched
-- Helmet cam chase of a low profile boat: 78455 views, 87% watched
+- A-10 lands on a Michigan highway: 39634 views, 107% watched
+- Helmet cam chase of a low profile boat: 78469 views, 87% watched
 
 ## Weakest Shorts
 - Moon rover fixed with a map and tape: 51 views, 50% watched
@@ -37,9 +37,6 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
 
 ## QA rejections this week (do not repeat these)
-- ccf-20261227-05: No visible danger and a weak ending (the boat only pulls alongside; no outcome in the release), with several seconds of empty water and the helicopter cut off at the top edge. Dropped.
-- ccf-20261227-06: Calm wildlife release with no danger on screen; low-res source, empty water at 24.9s and a dock piling under the final 'turn' and outcome lines (31.5 to 33.9s). Fails viral bar item 12; dropped rather than bounced.
-- ccf-20261227-09: Airborne sensor footage with colored glitch bars across the top and bottom of every frame, the cutter never appears, and it is the third packed-sailboat-from-a-patrol-plane story in nine days (ccf-20261219-09, ccf-20261222-14).
 - ccf-20261227-10: Same event as uploaded ccf-20261114-89 (SLS Green Run second hot fire, Stennis, March 18, 2021) and the dropped ccf-20261027-77 with the same title; editor.md forbids redoing a story.
 - ccf-20261227-13: Routine crewed Soyuz launch and docking with no turn or danger; about 8 seconds of blown-out exhaust flare (12 to 20 s) and a letterboxed docking view. A Soyuz launch Short is already scheduled for Dec 28.
 - ccf-20261227-15: Second Crew Dragon night launch in the same batch as the DM-2 Short; the heater fault is minor and never visible, and 13 to 27 s is one long close-up of exhaust glow.
@@ -52,6 +49,6 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261228-07: Routine CRS-22 cargo launch from the booster cam; the 10.9 to 23.9s stretch is soft, blurry pad and tracking footage and the 36.9/38.3s frames repeat one shot. Same booster-cam pattern as -02 and -06.
 - ccf-20261228-09: Opens on a washed-out glare blob rather than action, reuses the same booster-cam flame shot at 27.0 and 28.4s, and is another routine CRS cargo separation like -07.
 - ccf-20261228-10: Strong cold open on the floe, but 12 s in the middle is one static wide shot of a dot in the water, and the story is a calm training hoist with no danger on screen. Source is too short to recut; dropped.
-
-## Changed tonight
-- query weights for 188 searches
+- ccf-20261228-15: Routine flight ops with no close launch anywhere in the source: 'thrown into a gray sky' and 'raced off the end of the deck' play over a jet parked in steam, plus blurry wing close-ups at 20-26s. Carrier deck explainer, no danger on screen.
+- ccf-20261228-16: Routine B-52 takeoff. The only close shot is the hook flyby; about 12s (24-37s) is a tiny aircraft over empty grass and the source has no closer takeoff footage. Fails retention and viral bar.
+- ccf-20261228-20: Routine A-10 landings and takeoffs with no danger on screen; much of the Short is a small jet in empty sky or far down the strip (15-17s, 22-25s, 37-38s). Fails retention and viral bar, and the source has nothing closer.
