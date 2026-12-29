@@ -1,0 +1,101 @@
+{
+  "asset_id": "video:898346",
+  "source": "dvids",
+  "lane": "hazards",
+  "matched_query": "editor websearch",
+  "title": "332d Firefighters conduct live-fire training",
+  "description": "U.S. Air Force firefighters assigned to the 332d Expeditionary Civil Engineer Squadron conduct live-fire training. The trainings - flash-over and roll-over as well as response and extinguishment - increase a firefighter's proficiency in battling fires. Live-fire structural training prepares firefighters to recognize, anticipate avoid the dangers of fires that ignite instantaneously and roll over their heads. (U.S. Air Force video by Staff Sgt. Christopher Sommers)",
+  "keywords": "",
+  "date": "",
+  "branch": "",
+  "unit_name": "",
+  "credit": "U.S. Air Force video by Staff Sgt. Christopher Sommers",
+  "page_url": "https://www.dvidshub.net/video/898346/332d-firefighters-conduct-live-fire-training",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "location": {},
+  "time_start": 0.0,
+  "id": "dvids-video-898346",
+  "status": "passed_over",
+  "harvested_at": "2026-12-29T17:05:29Z",
+  "duration": 81.08,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2309/DOD_109905722/DOD_109905722.mp4",
+    "width": 3840,
+    "height": 2160,
+    "duration": 81.081
+  },
+  "transcript_source": "whisper",
+  "transcript": [
+    {
+      "s": 6.9,
+      "e": 11.78,
+      "text": "see it climb up the side of the wall, hit the ceiling, it's gonna start radiating over the ceiling."
+    },
+    {
+      "s": 11.78,
+      "e": 16.66,
+      "text": "That fire is already spread all the way up, we're already starting to get that extension right here."
+    },
+    {
+      "s": 18.42,
+      "e": 20.42,
+      "text": "Okay, okay, we'll go above you."
+    },
+    {
+      "s": 20.42,
+      "e": 73.82,
+      "text": "All right, we'll go on a drive storm."
+    },
+    {
+      "s": 73.82,
+      "e": 75.9,
+      "text": "And I'm gonna go ahead and save the hell we got."
+    }
+  ],
+  "scene_cuts": [
+    6.41,
+    21.72,
+    25.96,
+    29.76,
+    33.73,
+    38.71,
+    48.82,
+    51.52,
+    55.22,
+    61.49,
+    68.5,
+    73.87
+  ],
+  "drama_score": 100,
+  "audio": {
+    "silence_starts": [
+      0.0,
+      78.2
+    ],
+    "silence_ends": [
+      2.9,
+      81.0
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-898346.jpg",
+  "sheet_times": [
+    2.52,
+    7.55,
+    12.59,
+    17.63,
+    22.66,
+    27.7,
+    32.74,
+    37.77,
+    42.81,
+    47.84,
+    52.88,
+    57.92,
+    62.95,
+    67.99,
+    73.03,
+    78.06
+  ],
+  "pass_reason": "burned-in captions over most shots; only about 8 s of flashover fire"
+}
