@@ -1,18 +1,18 @@
 {
- "at": "2026-12-28T22:25:00Z",
+ "at": "2026-12-29T02:40:00Z",
  "healthy": true,
  "numbers": {
-  "passed": 209,
-  "uploaded": 606,
-  "needs_qa": 0,
+  "passed": 208,
+  "uploaded": 609,
+  "needs_qa": 1,
   "dropped": 396,
-  "scheduled_next_48h": 31,
-  "scheduled_by_ny_day": {
-   "2026-12-28": "14 (5 still to publish)",
+  "scheduled_next_48h": 30,
+  "scheduled_by_mt_day": {
+   "2026-12-28": 14,
    "2026-12-29": 15,
-   "2026-12-30": 11
+   "2026-12-30": "14 (still filling)"
   },
   "daily_target": 15
  },
- "notes": "Upload ran 22:10Z, harvest 2026-12-28 21:01Z (150 new), stats 2026-12-28. No build errors, no auth or upload_error alerts in 24 h. Dec 30 at 11 of 15 because uploads book 48 h ahead; 209 passed waiting fill it as slots open, so no editor pass needed. QA: passed ccf-20261219-29 r2; dropped ccf-20261228-10 (calm drill, static wide stretch)."
+ "notes": "Uploads landing hourly (last 01:12Z), harvest 2026-12-28 21:01Z (150 new), stats 2026-12-28 18:06Z. No recent build errors, no auth or upload_error alerts (last upload_limit 2026-12-26). 208 passed waiting, so no editor pass needed."
 }
