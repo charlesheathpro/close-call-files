@@ -26,7 +26,7 @@
   "time_start": 0.0,
   "aspect_ratio": "16:9",
   "id": "dvids-video-949356",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-29T18:00:45Z",
   "duration": 96.5,
   "source_file": {
@@ -66,5 +66,6 @@
     81.0,
     87.0,
     93.0
-  ]
+  ],
+  "pass_reason": "already a Short (ccf-20261120-10, dropped); re-harvested"
 }
