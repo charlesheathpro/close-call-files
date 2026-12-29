@@ -1,9 +1,9 @@
-# Playbook (computed 2026-12-29T10:41:42Z from 552 Shorts older than 48 hours)
+# Playbook (computed 2026-12-29T15:56:23Z from 554 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
 ## Do more of
-- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.65, 1 Shorts)
+- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.64, 1 Shorts)
 - story: recon marines free fall from an open cargo ramp over the ocean with their rubber boats, canopies, then race off in the boats (+0.58, 1 Shorts)
 - story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.54, 1 Shorts)
 - story: first ever military jet landing on a u.s. public highway, cockpit camera (+0.53, 1 Shorts)
@@ -13,32 +13,30 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: armored amphibious vehicles drive off a ship's stern gate into the sea and swim back aboard (+0.44, 1 Shorts)
 
 ## Do less of
-- story: dog hoist from sinking boat (-0.52, 1 Shorts)
-- story: typhoon flood: hoist camera over a flooded alaska village, basket hoists, cabin fills with survivors (-0.49, 1 Shorts)
+- story: lone fisherman in a survival suit in the open ocean after his boat sank, emergency beacon, swimmer and basket hoist, hoist camera (-0.54, 1 Shorts)
+- story: dog hoist from sinking boat (-0.51, 1 Shorts)
 - story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.48, 1 Shorts)
+- story: typhoon flood: hoist camera over a flooded alaska village, basket hoists, cabin fills with survivors (-0.48, 1 Shorts)
 - story: fighter intercept damages a drone, onboard camera (-0.48, 1 Shorts)
-- story: broken moon rover fender fixed with a map and tape, apollo 17 mission film (-0.47, 1 Shorts)
-- story: historic rocket test stand implosion (-0.46, 1 Shorts)
-- story: missing boaters clinging to a capsized hull (-0.45, 1 Shorts)
-- story: crab boat sinks at night, two men in a life raft, infrared, helicopter hoists (-0.43, 1 Shorts)
+- story: broken moon rover fender fixed with a map and tape, apollo 17 mission film (-0.46, 1 Shorts)
+- story: historic rocket test stand implosion (-0.45, 1 Shorts)
+- story: missing boaters clinging to a capsized hull (-0.44, 1 Shorts)
 
 ## Best Shorts
 - Raft in heavy seas, 40 miles out: 174731 views, 102% watched
-- Recon Marines free fall into the sea: 84524 views, 99% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117883 views, 84% watched
+- Recon Marines free fall into the sea: 84530 views, 99% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117884 views, 84% watched
 - A-10 lands on a Michigan highway: 39634 views, 107% watched
-- Helmet cam chase of a low profile boat: 78469 views, 87% watched
+- Helmet cam chase of a low profile boat: 78486 views, 87% watched
 
 ## Weakest Shorts
-- Moon rover fixed with a map and tape: 51 views, 50% watched
 - Russian jet dumps fuel on a US drone: 28 views, 60% watched
 - Warship on fire at the pier: 32 views, 57% watched
 - Hoisted out of a flooded Alaska village: 100 views, 32% watched
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
+- Alone in the sea after his boat sank: 244 views, 0% watched
 
 ## QA rejections this week (do not repeat these)
-- ccf-20261227-10: Same event as uploaded ccf-20261114-89 (SLS Green Run second hot fire, Stennis, March 18, 2021) and the dropped ccf-20261027-77 with the same title; editor.md forbids redoing a story.
-- ccf-20261227-13: Routine crewed Soyuz launch and docking with no turn or danger; about 8 seconds of blown-out exhaust flare (12 to 20 s) and a letterboxed docking view. A Soyuz launch Short is already scheduled for Dec 28.
 - ccf-20261227-15: Second Crew Dragon night launch in the same batch as the DM-2 Short; the heater fault is minor and never visible, and 13 to 27 s is one long close-up of exhaust glow.
 - ccf-20261227-17: Cargo ship arrival a day late after a software safeguard; no visible danger, and the same glowing Cygnus shot repeats for about 15 seconds in the middle.
 - ccf-20261227-18: Calm uncrewed Soyuz docking with no danger on screen; same docking-cam cross footage as the Nauka Short in this batch. Description also carried an unformatted {c['page_url']} placeholder instead of the source link.
@@ -52,3 +50,5 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261228-15: Routine flight ops with no close launch anywhere in the source: 'thrown into a gray sky' and 'raced off the end of the deck' play over a jet parked in steam, plus blurry wing close-ups at 20-26s. Carrier deck explainer, no danger on screen.
 - ccf-20261228-16: Routine B-52 takeoff. The only close shot is the hook flyby; about 12s (24-37s) is a tiny aircraft over empty grass and the source has no closer takeoff footage. Fails retention and viral bar.
 - ccf-20261228-20: Routine A-10 landings and takeoffs with no danger on screen; much of the Short is a small jet in empty sky or far down the strip (15-17s, 22-25s, 37-38s). Fails retention and viral bar, and the source has nothing closer.
+- ccf-20261228-21: Burn pit is a static mockup and most of the footage is calm: the 'drove straight at it' hook plays over a parked truck, 14 to 18 s is a firefighter standing by a truck, and 'fire out' ends on a burning frame. Trimming the dull shots leaves under 20 s, so dropped.
+- ccf-20261229-02: Only three short firing shots; 28 to 38 s is close-ups of a static ammo belt and the source has nothing more dramatic to swap in. No visible danger, below the viral bar, dropped.
