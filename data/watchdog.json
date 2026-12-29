@@ -1,18 +1,16 @@
 {
- "at": "2026-12-29T02:40:00Z",
+ "at": "2026-12-29T06:16:00Z",
  "healthy": true,
  "numbers": {
-  "passed": 208,
-  "uploaded": 609,
-  "needs_qa": 1,
-  "dropped": 396,
   "scheduled_next_48h": 30,
-  "scheduled_by_mt_day": {
-   "2026-12-28": 14,
-   "2026-12-29": 15,
-   "2026-12-30": "14 (still filling)"
-  },
-  "daily_target": 15
- },
- "notes": "Uploads landing hourly (last 01:12Z), harvest 2026-12-28 21:01Z (150 new), stats 2026-12-28 18:06Z. No recent build errors, no auth or upload_error alerts (last upload_limit 2026-12-26). 208 passed waiting, so no editor pass needed."
+  "scheduled_dec29_mt": 15,
+  "scheduled_dec30_mt": 15,
+  "passed": 209,
+  "needs_qa": 4,
+  "needs_build": 4,
+  "last_upload_run": "2026-12-29T04:55Z",
+  "last_harvest": "2026-12-28T21:01Z",
+  "stats": "2026-12-29",
+  "repeated_build_errors_24h": 0
+ }
 }
