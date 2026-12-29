@@ -2,15 +2,73 @@
   "short_id": "ccf-20261226-13",
   "revision": 1,
   "status": "ok",
-  "built_at": "2026-12-26T17:16:21Z",
-  "duration": 30.17,
+  "built_at": "2026-12-29T09:24:17Z",
+  "duration": 30.25,
   "source_resolution": "720x480",
   "voice": "elevenlabs",
+  "style": {
+    "name": "pop-v2",
+    "hook_card": null,
+    "cold_open": {
+      "start": 19.75,
+      "end": 20.95,
+      "_auto": true
+    },
+    "push_ins": 0,
+    "impacts": [],
+    "sfx": [
+      [
+        "riser",
+        1.2
+      ],
+      [
+        "whoosh",
+        3.93
+      ],
+      [
+        "whoosh",
+        6.67
+      ],
+      [
+        "whoosh",
+        9.33
+      ],
+      [
+        "whoosh",
+        12.0
+      ],
+      [
+        "whoosh",
+        14.67
+      ],
+      [
+        "whoosh",
+        17.9
+      ],
+      [
+        "whoosh",
+        21.13
+      ],
+      [
+        "whoosh",
+        23.93
+      ],
+      [
+        "whoosh",
+        26.73
+      ],
+      [
+        "whoosh",
+        28.87
+      ]
+    ],
+    "loop_hold": true
+  },
   "timeline": [
     {
       "text": "In the dark, with a helicopter overhead, these men started throwing their cargo into the sea.",
       "start": 0.05,
-      "end": 5.57,
+      "end": 6.01,
       "words": [
         {
           "w": "In",
@@ -90,14 +148,14 @@
         {
           "w": "sea.",
           "s": 5.25,
-          "e": 5.57
+          "e": 6.01
         }
       ]
     },
     {
       "text": "Eastern Pacific, May 2015, off Central America. The Coast Guard Cutter Midgett was in a night-time drug pursuit.",
       "start": 6.53,
-      "end": 14.37,
+      "end": 14.29,
       "words": [
         {
           "w": "Eastern",
@@ -107,7 +165,7 @@
         {
           "w": "Pacific,",
           "s": 7.17,
-          "e": 7.57
+          "e": 7.61
         },
         {
           "w": "May",
@@ -117,12 +175,12 @@
         {
           "w": "2015,",
           "s": 8.05,
-          "e": 9.09
+          "e": 9.01
         },
         {
           "w": "off",
-          "s": 9.17,
-          "e": 9.25
+          "s": 9.09,
+          "e": 9.17
         },
         {
           "w": "Central",
@@ -132,79 +190,79 @@
         {
           "w": "America.",
           "s": 10.05,
-          "e": 10.69
+          "e": 10.61
         },
         {
           "w": "The",
-          "s": 10.77,
-          "e": 10.85
+          "s": 10.69,
+          "e": 10.77
         },
         {
           "w": "Coast",
-          "s": 10.93,
-          "e": 11.09
+          "s": 10.85,
+          "e": 11.01
         },
         {
           "w": "Guard",
-          "s": 11.33,
-          "e": 11.41
+          "s": 11.25,
+          "e": 11.33
         },
         {
           "w": "Cutter",
-          "s": 11.53,
-          "e": 11.81
+          "s": 11.45,
+          "e": 11.73
         },
         {
           "w": "Midgett",
-          "s": 11.97,
-          "e": 12.29
+          "s": 11.89,
+          "e": 12.21
         },
         {
           "w": "was",
+          "s": 12.29,
+          "e": 12.37
+        },
+        {
+          "w": "in",
           "s": 12.37,
           "e": 12.45
         },
         {
-          "w": "in",
+          "w": "a",
           "s": 12.45,
           "e": 12.53
         },
         {
-          "w": "a",
-          "s": 12.53,
-          "e": 12.61
-        },
-        {
           "w": "night-time",
-          "s": 12.77,
-          "e": 13.09
+          "s": 12.69,
+          "e": 13.01
         },
         {
           "w": "drug",
-          "s": 13.33,
-          "e": 13.41
+          "s": 13.25,
+          "e": 13.33
         },
         {
           "w": "pursuit.",
-          "s": 13.41,
-          "e": 14.37
+          "s": 13.33,
+          "e": 14.29
         }
       ]
     },
     {
       "text": "This is infrared video. It sees heat, so a boat running without lights still glows on the screen.",
-      "start": 14.45,
-      "end": 20.69,
+      "start": 14.37,
+      "end": 20.61,
       "words": [
         {
           "w": "This",
-          "s": 14.45,
-          "e": 14.53
+          "s": 14.37,
+          "e": 14.45
         },
         {
           "w": "is",
-          "s": 14.69,
-          "e": 14.77
+          "s": 14.61,
+          "e": 14.69
         },
         {
           "w": "infrared",
@@ -213,7 +271,7 @@
         },
         {
           "w": "video.",
-          "s": 15.65,
+          "s": 15.57,
           "e": 16.05
         },
         {
@@ -238,8 +296,8 @@
         },
         {
           "w": "a",
-          "s": 17.49,
-          "e": 17.61
+          "s": 17.41,
+          "e": 17.49
         },
         {
           "w": "boat",
@@ -259,79 +317,79 @@
         {
           "w": "lights",
           "s": 18.69,
-          "e": 18.85
+          "e": 18.77
         },
         {
           "w": "still",
-          "s": 19.09,
-          "e": 19.17
+          "s": 18.93,
+          "e": 19.01
         },
         {
           "w": "glows",
-          "s": 19.25,
-          "e": 19.45
+          "s": 19.09,
+          "e": 19.37
         },
         {
           "w": "on",
+          "s": 19.41,
+          "e": 19.49
+        },
+        {
+          "w": "the",
           "s": 19.49,
           "e": 19.57
         },
         {
-          "w": "the",
-          "s": 19.57,
-          "e": 19.77
-        },
-        {
           "w": "screen.",
           "s": 19.97,
-          "e": 20.69
+          "e": 20.61
         }
       ]
     },
     {
       "text": "Bale after bale went over the side, about sixteen hundred pounds of cocaine.",
-      "start": 20.77,
-      "end": 25.97,
+      "start": 20.69,
+      "end": 26.05,
       "words": [
         {
           "w": "Bale",
-          "s": 20.77,
-          "e": 21.25
+          "s": 20.69,
+          "e": 21.01
         },
         {
           "w": "after",
-          "s": 21.41,
-          "e": 21.57
+          "s": 21.25,
+          "e": 21.41
         },
         {
           "w": "bale",
-          "s": 21.69,
-          "e": 21.89
+          "s": 21.53,
+          "e": 21.73
         },
         {
           "w": "went",
-          "s": 21.97,
-          "e": 22.05
+          "s": 21.81,
+          "e": 21.89
         },
         {
           "w": "over",
-          "s": 22.21,
-          "e": 22.29
+          "s": 22.05,
+          "e": 22.13
         },
         {
           "w": "the",
-          "s": 22.29,
-          "e": 22.37
+          "s": 22.13,
+          "e": 22.21
         },
         {
           "w": "side,",
-          "s": 22.69,
-          "e": 23.09
+          "s": 22.61,
+          "e": 23.01
         },
         {
           "w": "about",
-          "s": 23.41,
-          "e": 23.49
+          "s": 23.33,
+          "e": 23.41
         },
         {
           "w": "sixteen",
@@ -341,79 +399,79 @@
         {
           "w": "hundred",
           "s": 24.17,
-          "e": 24.37
+          "e": 24.45
         },
         {
           "w": "pounds",
-          "s": 24.45,
-          "e": 24.69
+          "s": 24.57,
+          "e": 24.77
         },
         {
           "w": "of",
-          "s": 24.73,
-          "e": 24.81
+          "s": 24.85,
+          "e": 24.93
         },
         {
           "w": "cocaine.",
-          "s": 25.01,
-          "e": 25.97
+          "s": 25.09,
+          "e": 26.05
         }
       ]
     },
     {
       "text": "Coast Guardsmen from the Midgett apprehended the suspected smugglers anyway.",
-      "start": 26.05,
-      "end": 29.97,
+      "start": 26.13,
+      "end": 30.05,
       "words": [
         {
           "w": "Coast",
-          "s": 26.05,
-          "e": 26.29
+          "s": 26.13,
+          "e": 26.37
         },
         {
           "w": "Guardsmen",
-          "s": 26.37,
-          "e": 26.77
+          "s": 26.45,
+          "e": 26.89
         },
         {
           "w": "from",
-          "s": 26.85,
-          "e": 26.93
-        },
-        {
-          "w": "the",
           "s": 26.93,
           "e": 27.01
         },
         {
-          "w": "Midgett",
+          "w": "the",
           "s": 27.09,
-          "e": 27.49
+          "e": 27.17
+        },
+        {
+          "w": "Midgett",
+          "s": 27.29,
+          "e": 27.69
         },
         {
           "w": "apprehended",
-          "s": 27.65,
-          "e": 28.09
-        },
-        {
-          "w": "the",
-          "s": 28.13,
+          "s": 27.81,
           "e": 28.21
         },
         {
+          "w": "the",
+          "s": 28.29,
+          "e": 28.41
+        },
+        {
           "w": "suspected",
-          "s": 28.37,
-          "e": 28.77
+          "s": 28.53,
+          "e": 28.93
         },
         {
           "w": "smugglers",
-          "s": 28.93,
-          "e": 29.37
+          "s": 29.01,
+          "e": 29.41
         },
         {
           "w": "anyway.",
-          "s": 29.49,
-          "e": 29.97
+          "s": 29.57,
+          "e": 30.05
         }
       ]
     }
@@ -425,15 +483,15 @@
     },
     "duration": {
       "ok": true,
-      "value": 30.2
+      "value": 30.27
     },
     "av_sync": {
       "ok": true,
-      "value": 0.03
+      "value": 0.017
     },
     "fits_narration": {
       "ok": true,
-      "value": 0.23
+      "value": 0.22
     },
     "loudness": {
       "ok": true,
@@ -441,7 +499,7 @@
     },
     "true_peak": {
       "ok": true,
-      "value": -2.5
+      "value": -1.4
     },
     "dead_air": {
       "ok": true,
