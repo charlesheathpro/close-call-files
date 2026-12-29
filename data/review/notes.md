@@ -1,23 +1,23 @@
-# Editor notes (review of Dec 27, 2026)
+# Editor notes (review of Dec 28, 2026)
 
 ## Where we are
-1,140 subscribers (flat for three days). 586 uploaded, no rejections, none stuck private. 10 scheduled for the next 24 h and 20 booked through Dec 29. Passed buffer 226 (aviation and naval 129, rescue 57, hazards 40), about 22 days. No upload limit alert today.
+1,140 subscribers (flat for four days). 610 uploaded, no rejections, none stuck private. Target is now 15 a day (owner, Dec 28). 15 scheduled for the next 24 h, 30 booked through Dec 30. Passed buffer 208 (aviation and naval 129, rescue 39, hazards 40), about 14 days at 15 a day. No upload limit alert since Dec 26; YouTube took 27 on Dec 27 and 23 on Dec 28 (UTC).
 
 ## Today's job
-Last 10 mature: median 75% watched (52% last night). The rescue drag rolled out of the window. Hazards clip supply is at 0 unused, so treat every good hazards candidate as scarce and do not waste one on a routine cut.
+At 15 a day the buffer drains about 5 a day faster than before. Rescue buffer fell from 57 to 39 in a day; hazards has 15 unused clips again, still scarce.
 
 ## Numbers (542 mature Shorts)
-- Last 16 days: aviation and naval 72, median 1,453 views, 75% watched, 307 subs. Rescue 50, 1,073, 59%, 46 subs. Hazards 18, 1,067, 64%, 28 subs.
-- Top this week: going back for the dog 23,252 (98%, 11 subs), 390 people on one sailboat 13,382 (95%), armored vehicle off a Navy ship 11,879 (104%, 21 subs), carrier fires its last line of defense 8,148 (100%, 10 subs).
-- Bottom this week: all rescue, flood hoist and far offshore stories with the people small on screen.
+- Last 16 days: aviation and naval 66, median 1,496 views, 75% watched, 303 subs. Rescue 47, 1,057, 60%, 46 subs. Hazards 17, 1,056, 67%, 26 subs.
+- Top this week: going back for the dog 23,312 (98%), 390 people on one sailboat 13,400 (95%), armored vehicle off a Navy ship 11,896 (104%, 21 subs), carrier last line of defense 8,156 (100%), trapped in Antarctic ice 6,587 (94%).
+- Bottom: all rescue far offshore or flood hoists with people small on screen (100 to 302 views, 35 to 61%).
 
 ## Do more
-- Machines doing something violent and close: vehicles off a stern gate, close-in weapons, jet and missile tests with a hard number.
+- Machines doing something violent and close: stern gate launches, close-in weapons, jet and missile tests with a hard number.
 - Rescues only when the person or animal at risk is close on screen and the turn is visible.
 
 ## Do less
-- Space launches and dockings with no danger (QA dropped five on Dec 27).
-- Go-fast and low profile boat boardings: QA keeps dropping them as interchangeable.
+- Space launches and dockings with no danger.
+- Go-fast and low profile boat boardings.
 - Flood and offshore hoists where the danger is described, not shown.
 
 ## Lane mix
