@@ -1,20 +1,21 @@
 {
- "at": "2026-12-29T14:30:00Z",
+ "at": "2026-12-29T18:20:00Z",
  "healthy": true,
  "numbers": {
-  "scheduled_next_48h": 30,
+  "scheduled_next_48h": 29,
   "scheduled_dec29_mt": 15,
   "scheduled_dec30_mt": 15,
-  "passed": 210,
-  "needs_qa": 0,
+  "scheduled_dec31_mt_so_far": 7,
+  "passed": 207,
+  "needs_qa": 2,
   "needs_build": 0,
   "build_failed": 0,
-  "last_upload_run": "2026-12-29T14:02Z",
-  "last_harvest": "2026-12-28T21:01Z",
+  "last_upload_run": "2026-12-29T18:04Z",
+  "last_harvest": "2026-12-29T18:09Z",
   "stats": "2026-12-29",
   "repeated_build_errors_24h": 0,
   "upload_limit_active": false
  },
- "found": "Healthy. Uploads running again after the 10:16Z trigger.",
+ "found": "Healthy. Today and tomorrow each have the full 15 scheduled; 200+ passed Shorts waiting for slots.",
  "fixed": "Nothing needed."
 }
