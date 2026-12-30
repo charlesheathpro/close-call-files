@@ -1,40 +1,40 @@
-# Playbook (computed 2026-12-29T15:56:23Z from 554 Shorts older than 48 hours)
+# Playbook (computed 2026-12-30T03:42:32Z from 562 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
 ## Do more of
-- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.64, 1 Shorts)
-- story: recon marines free fall from an open cargo ramp over the ocean with their rubber boats, canopies, then race off in the boats (+0.58, 1 Shorts)
-- story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.54, 1 Shorts)
-- story: first ever military jet landing on a u.s. public highway, cockpit camera (+0.53, 1 Shorts)
-- story: helmet cam chase of a low-profile smuggling boat, boarder steps across, cocaine bales in the hold (+0.49, 1 Shorts)
-- story: helicopter follows a suspected drug boat carving circles at sea (+0.48, 1 Shorts)
-- story: green berets and polish paratroopers jump from a c-130, side door static line and ramp free fall, helmet cameras (+0.46, 1 Shorts)
-- story: armored amphibious vehicles drive off a ship's stern gate into the sea and swim back aboard (+0.44, 1 Shorts)
+- story: national guard black hawk door camera over a giant forest wildfire, smoke columns, bambi bucket water drop (+0.94, 1 Shorts)
+- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.62, 1 Shorts)
+- story: recon marines free fall from an open cargo ramp over the ocean with their rubber boats, canopies, then race off in the boats (+0.55, 1 Shorts)
+- story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.52, 1 Shorts)
+- story: first ever military jet landing on a u.s. public highway, cockpit camera (+0.5, 1 Shorts)
+- story: helmet cam chase of a low-profile smuggling boat, boarder steps across, cocaine bales in the hold (+0.48, 1 Shorts)
+- story: helicopter follows a suspected drug boat carving circles at sea (+0.46, 1 Shorts)
+- story: green berets and polish paratroopers jump from a c-130, side door static line and ramp free fall, helmet cameras (+0.44, 1 Shorts)
 
 ## Do less of
-- story: lone fisherman in a survival suit in the open ocean after his boat sank, emergency beacon, swimmer and basket hoist, hoist camera (-0.54, 1 Shorts)
 - story: dog hoist from sinking boat (-0.51, 1 Shorts)
-- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.48, 1 Shorts)
-- story: typhoon flood: hoist camera over a flooded alaska village, basket hoists, cabin fills with survivors (-0.48, 1 Shorts)
-- story: fighter intercept damages a drone, onboard camera (-0.48, 1 Shorts)
+- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.47, 1 Shorts)
+- story: fuel tank farm explosion and fire beside a city, filmed from a coast guard aircraft (-0.47, 1 Shorts)
+- story: fighter intercept damages a drone, onboard camera (-0.47, 1 Shorts)
 - story: broken moon rover fender fixed with a map and tape, apollo 17 mission film (-0.46, 1 Shorts)
-- story: historic rocket test stand implosion (-0.45, 1 Shorts)
+- story: typhoon flood: hoist camera over a flooded alaska village, basket hoists, cabin fills with survivors (-0.45, 1 Shorts)
 - story: missing boaters clinging to a capsized hull (-0.44, 1 Shorts)
+- story: historic rocket test stand implosion (-0.44, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 174731 views, 102% watched
-- Recon Marines free fall into the sea: 84530 views, 99% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117884 views, 84% watched
-- A-10 lands on a Michigan highway: 39634 views, 107% watched
-- Helmet cam chase of a low profile boat: 78486 views, 87% watched
+- Black Hawk inside the Rim Fire smoke: 181 views, 366% watched
+- Raft in heavy seas, 40 miles out: 174734 views, 102% watched
+- Recon Marines free fall into the sea: 84551 views, 99% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117888 views, 84% watched
+- A-10 lands on a Michigan highway: 39639 views, 107% watched
 
 ## Weakest Shorts
-- Russian jet dumps fuel on a US drone: 28 views, 60% watched
+- Moon rover fixed with a map and tape: 51 views, 48% watched
 - Warship on fire at the pier: 32 views, 57% watched
-- Hoisted out of a flooded Alaska village: 100 views, 32% watched
+- Russian jet dumps fuel on a US drone: 28 views, 60% watched
+- Fuel tank farm explodes near San Juan: 81 views, 33% watched
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
-- Alone in the sea after his boat sank: 244 views, 0% watched
 
 ## QA rejections this week (do not repeat these)
 - ccf-20261227-15: Second Crew Dragon night launch in the same batch as the DM-2 Short; the heater fault is minor and never visible, and 13 to 27 s is one long close-up of exhaust glow.
@@ -52,3 +52,6 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261228-20: Routine A-10 landings and takeoffs with no danger on screen; much of the Short is a small jet in empty sky or far down the strip (15-17s, 22-25s, 37-38s). Fails retention and viral bar, and the source has nothing closer.
 - ccf-20261228-21: Burn pit is a static mockup and most of the footage is calm: the 'drove straight at it' hook plays over a parked truck, 14 to 18 s is a firefighter standing by a truck, and 'fire out' ends on a burning frame. Trimming the dull shots leaves under 20 s, so dropped.
 - ccf-20261229-02: Only three short firing shots; 28 to 38 s is close-ups of a static ammo belt and the source has nothing more dramatic to swap in. No visible danger, below the viral bar, dropped.
+
+## Changed tonight
+- query weights for 188 searches
