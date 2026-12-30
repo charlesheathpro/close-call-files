@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-30T03:42:32Z",
+  "at": "2026-12-30T10:29:19Z",
   "mature": 562,
   "features": [
     {
@@ -1230,7 +1230,7 @@
     {
       "feature": "story: boat on fire, survivors paddle away in a small inflatable raft, helicopter airlift from the water",
       "n": 1,
-      "effect": 0.0
+      "effect": -0.0
     },
     {
       "feature": "story: boat sank, lone boater clinging to a bait box in rough open water, swimmer and helicopter hoist",
@@ -1353,6 +1353,11 @@
       "effect": -0.01
     },
     {
+      "feature": "story: explosive door breaching with water charges, marine training school",
+      "n": 1,
+      "effect": -0.01
+    },
+    {
       "feature": "story: flood rooftop family",
       "n": 1,
       "effect": -0.01
@@ -1434,11 +1439,6 @@
     },
     {
       "feature": "story: dog rescue hurricane",
-      "n": 1,
-      "effect": -0.02
-    },
-    {
-      "feature": "story: explosive door breaching with water charges, marine training school",
       "n": 1,
       "effect": -0.02
     },
@@ -2473,11 +2473,6 @@
       "effect": -0.15
     },
     {
-      "feature": "story: sea turtle tangled in floating cocaine bales, boat crew cuts it free",
-      "n": 1,
-      "effect": -0.15
-    },
-    {
       "feature": "story: castaways on a remote cay for weeks, supply drop then basket hoist",
       "n": 1,
       "effect": -0.16
@@ -2514,6 +2509,11 @@
     },
     {
       "feature": "story: ocean rescue drill seen from a camera on the survivors: smoke, dye marker, helicopter swimmer, hoist into the cabin",
+      "n": 1,
+      "effect": -0.16
+    },
+    {
+      "feature": "story: sea turtle tangled in floating cocaine bales, boat crew cuts it free",
       "n": 1,
       "effect": -0.16
     },
@@ -2907,35 +2907,35 @@
     {
       "short_id": "ccf-20261226-07",
       "title": "Black Hawk inside the Rim Fire smoke",
-      "views": 181.0,
+      "views": 184.0,
       "ret": 366.21,
-      "score": 3.743
+      "score": 3.75
     },
     {
       "short_id": "ccf-20261119-10",
       "title": "Raft in heavy seas, 40 miles out",
       "views": 174734.0,
       "ret": 102.10999999999999,
-      "score": 2.462
+      "score": 2.463
     },
     {
       "short_id": "ccf-20261217-17",
       "title": "Recon Marines free fall into the sea",
-      "views": 84551.0,
+      "views": 84566.0,
       "ret": 99.37,
       "score": 2.209
     },
     {
       "short_id": "ccf-20261202-04",
       "title": "Go-fast boat chased with 20,000 lb of drugs",
-      "views": 117888.0,
+      "views": 117890.0,
       "ret": 84.39,
       "score": 2.081
     },
     {
       "short_id": "ccf-20261212-04",
       "title": "A-10 lands on a Michigan highway",
-      "views": 39639.0,
+      "views": 39640.0,
       "ret": 107.46,
       "score": 1.999
     }
@@ -2947,6 +2947,13 @@
       "views": 51.0,
       "ret": 47.77,
       "score": -1.831
+    },
+    {
+      "short_id": "ccf-20261226-01",
+      "title": "Fuel tank farm explodes near San Juan",
+      "views": 82.0,
+      "ret": 32.97,
+      "score": -1.872
     },
     {
       "short_id": "ccf-20261203-33",
@@ -2961,13 +2968,6 @@
       "views": 28.0,
       "ret": 60.3,
       "score": -1.875
-    },
-    {
-      "short_id": "ccf-20261226-01",
-      "title": "Fuel tank farm explodes near San Juan",
-      "views": 81.0,
-      "ret": 32.97,
-      "score": -1.876
     },
     {
       "short_id": "ccf-20261101-07",
@@ -3100,7 +3100,7 @@
     "Videos of films from NASA": 0.68,
     "Videos of avalanches": 0.94,
     "manual editor ingest": 0.94,
-    "C-17 combat landing": 1.28,
+    "C-17 combat landing": 1.29,
     "tornado": 0.83,
     "mudslide": 0.86,
     "storm surge": 0.87,
@@ -3235,7 +3235,5 @@
     }
   ],
   "config_changed_at": "2026-12-30T03:42:32Z",
-  "changed": [
-    "query weights for 188 searches"
-  ]
+  "changed": []
 }

@@ -1,4 +1,4 @@
-# Playbook (computed 2026-12-30T03:42:32Z from 562 Shorts older than 48 hours)
+# Playbook (computed 2026-12-30T10:29:19Z from 562 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -23,17 +23,17 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: historic rocket test stand implosion (-0.44, 1 Shorts)
 
 ## Best Shorts
-- Black Hawk inside the Rim Fire smoke: 181 views, 366% watched
+- Black Hawk inside the Rim Fire smoke: 184 views, 366% watched
 - Raft in heavy seas, 40 miles out: 174734 views, 102% watched
-- Recon Marines free fall into the sea: 84551 views, 99% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117888 views, 84% watched
-- A-10 lands on a Michigan highway: 39639 views, 107% watched
+- Recon Marines free fall into the sea: 84566 views, 99% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117890 views, 84% watched
+- A-10 lands on a Michigan highway: 39640 views, 107% watched
 
 ## Weakest Shorts
 - Moon rover fixed with a map and tape: 51 views, 48% watched
+- Fuel tank farm explodes near San Juan: 82 views, 33% watched
 - Warship on fire at the pier: 32 views, 57% watched
 - Russian jet dumps fuel on a US drone: 28 views, 60% watched
-- Fuel tank farm explodes near San Juan: 81 views, 33% watched
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
 
 ## QA rejections this week (do not repeat these)
@@ -52,6 +52,3 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261228-20: Routine A-10 landings and takeoffs with no danger on screen; much of the Short is a small jet in empty sky or far down the strip (15-17s, 22-25s, 37-38s). Fails retention and viral bar, and the source has nothing closer.
 - ccf-20261228-21: Burn pit is a static mockup and most of the footage is calm: the 'drove straight at it' hook plays over a parked truck, 14 to 18 s is a firefighter standing by a truck, and 'fire out' ends on a burning frame. Trimming the dull shots leaves under 20 s, so dropped.
 - ccf-20261229-02: Only three short firing shots; 28 to 38 s is close-ups of a static ammo belt and the source has nothing more dramatic to swap in. No visible danger, below the viral bar, dropped.
-
-## Changed tonight
-- query weights for 188 searches
