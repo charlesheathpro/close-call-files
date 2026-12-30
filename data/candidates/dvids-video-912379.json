@@ -2,29 +2,39 @@
   "asset_id": "video:912379",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": "rss/page (editor)",
+  "matched_query": "ice breaking",
   "title": "Coast Guard Cutter Polar Star (WAGB 10) breaks channel to McMurdo Station, Antarctica",
   "description": "U.S. Coast Guard Cutter Polar Star (WAGB 10) breaks through the pack ice on its way to the McMurdo Sound in the Ross Sea, Dec. 27, 2024. Polar Star is en route to Antarctica in support of Operation Deep Freeze, a joint service, interagency support operation for the National Science Foundation, which manages the United States Antarctic Program. (U.S. Coast Guard video by Seaman Chase Schlueter)",
-  "keywords": null,
-  "date": "12.27.2023",
-  "branch": "",
-  "unit_name": "",
-  "credit": "Courtesy Video, U.S. Coast Guard Pacific Area",
+  "keywords": "Icebreaking, Polar Star, Operation Deep Freeze, USCG PolarOps, ODF24",
+  "date": "2023-12-27T00:00:00-05:00",
+  "date_published": "2024-02-21T18:47:58-05:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Pacific Area",
+  "credit": "Courtesy",
+  "category": "B-Roll",
+  "virin": "231227-G-G0113-1001",
   "location": {
-    "text": "AQ"
+    "city": "",
+    "state": "",
+    "country": "Antarctica",
+    "state_abbreviation": null,
+    "country_abbreviation": "AQ"
   },
   "page_url": "https://www.dvidshub.net/video/912379/coast-guard-cutter-polar-star-wagb-10-breaks-channel-mcmurdo-station-antarctica",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-912379",
-  "status": "used",
-  "harvested_at": "2026-12-18T05:01:38Z",
+  "status": "new",
+  "harvested_at": "2026-12-30T17:47:42Z",
   "duration": 22.73,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2402/DOD_110116508/DOD_110116508.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "bitrate": 0,
+    "size": 23827819
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -56,6 +66,5 @@
     18.76,
     20.15,
     21.54
-  ],
-  "used_by": "ccf-20261217-24"
+  ]
 }
