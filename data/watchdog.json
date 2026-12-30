@@ -1,21 +1,15 @@
 {
- "at": "2026-12-30T02:20:00Z",
+ "at": "2026-12-30T06:49:11Z",
  "healthy": true,
  "numbers": {
-  "scheduled_next_48h": 30,
-  "scheduled_dec29_mt": 15,
-  "scheduled_dec30_mt": 15,
-  "scheduled_dec31_mt_so_far": 14,
   "passed": 201,
   "needs_qa": 0,
-  "needs_build": 0,
-  "build_failed": 0,
-  "last_upload_run": "2026-12-30T01:01Z",
-  "last_harvest": "2026-12-29T18:09Z",
-  "stats": "2026-12-29T15:56Z",
-  "repeated_build_errors_24h": 0,
-  "upload_limit_active": false
+  "scheduled_next_48h": 30,
+  "scheduled_by_day_ny": {
+   "2026-12-30": 15,
+   "2026-12-31": 15
+  },
+  "daily_target": 15
  },
- "found": "Healthy. Today and tomorrow each have the full 15 scheduled; 201 passed Shorts waiting for slots; nothing waiting for QA.",
- "fixed": "Nothing needed."
+ "notes": "upload watcher run in progress (stays on watch by design), all slots filled; harvest, build, stats landed in last 30 h"
 }
