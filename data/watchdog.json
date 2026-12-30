@@ -1,17 +1,16 @@
 {
- "at": "2026-12-30T10:16:00Z",
+ "at": "2026-12-30T14:28:43Z",
  "healthy": true,
  "numbers": {
-  "passed": 201,
+  "passed": 200,
+  "scheduled_next_48h": 30,
   "needs_qa": 0,
   "needs_build": 0,
   "build_failed": 0,
-  "scheduled_next_48h": 30,
-  "scheduled_by_day_mt": {
-   "2026-12-30": 15,
-   "2026-12-31": 15
-  },
-  "daily_target": 15
+  "scheduled_today_mt": 15,
+  "scheduled_tomorrow_mt": 15,
+  "last_upload": "2026-12-30T14:06Z",
+  "last_harvest": "2026-12-29T18:09Z"
  },
- "notes": "all slots for today and tomorrow filled; upload ran 09:50Z, harvest 2026-12-29T18:09Z, stats 2026-12-30; no build errors or auth alerts in 24 h"
+ "fixed": []
 }
