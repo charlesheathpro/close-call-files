@@ -1,0 +1,75 @@
+{
+  "asset_id": "video:960205",
+  "source": "dvids",
+  "lane": "aviation_naval",
+  "matched_query": "hand harvest (editor)",
+  "title": "Marine firing a Javelin at Fort McCoy",
+  "description": "2nd Battalion, 24th Marine firing a Javelin on Range 19A  at Fort McCoy WI.",
+  "keywords": "",
+  "date": "04.25.2025",
+  "branch": "",
+  "unit_name": "",
+  "credit": "U.S. government video",
+  "category": "B-Roll",
+  "virin": "",
+  "location": {
+    "text": "FORT MCCOY, WISCONSIN, US Video Analytics"
+  },
+  "page_url": "https://www.dvidshub.net/video/960205",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "id": "dvids-video-960205",
+  "status": "passed_over",
+  "harvested_at": "2026-12-30T08:51:43Z",
+  "duration": 67.57,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2504/DOD_110953889/DOD_110953889.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 67.5675
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    5.0,
+    12.18,
+    23.19,
+    30.2,
+    42.54,
+    47.55
+  ],
+  "drama_score": 66,
+  "audio": {
+    "silence_starts": [
+      7.0,
+      41.2,
+      43.1
+    ],
+    "silence_ends": [
+      7.9,
+      42.6,
+      43.9
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-960205.jpg",
+  "sheet_times": [
+    2.1,
+    6.29,
+    10.48,
+    14.67,
+    18.86,
+    23.05,
+    27.25,
+    31.44,
+    35.63,
+    39.82,
+    44.01,
+    48.2,
+    52.4,
+    56.59,
+    60.78,
+    64.97
+  ],
+  "pass_reason": "Javelin range: faces blurred, one soft launch frame, no impact or outcome"
+}
