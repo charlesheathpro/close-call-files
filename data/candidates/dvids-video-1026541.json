@@ -2,33 +2,39 @@
   "asset_id": "video:1026541",
   "source": "dvids",
   "lane": "hazards",
-  "matched_query": "rss-tag",
+  "matched_query": "Camp Fire",
   "title": "Camp Pendleton Fire Department Combats the “Henderson Fire”",
   "description": "Members of the Camp Pendleton Fire Department and partnering agencies respond to the “Henderson Fire,” at Marine Corps Base Camp Pendleton, California, Oct. 15, 2026. The Camp Pendleton Fire Department, supported by air and ground units from CAL FIRE and other agencies, responded to the scene and conducted firefighting operations throughout the evening. (U.S. Marine Corps video by Lance Cpl. Ana Kalajzic)",
-  "keywords": "",
-  "date": "10.15.2026",
-  "date_published": "10.16.2026 00:17",
-  "branch": "",
+  "keywords": "Marine Corps Base Camp Pendleton, Wildfire, CalFire, Fire, firefighter, Henderson Fire",
+  "date": "2026-10-15T00:00:00-04:00",
+  "date_published": "2026-10-16T00:17:23-04:00",
+  "branch": "Marines",
   "unit_name": "Marine Corps Base Camp Pendleton",
-  "credit": "Video by Lance Cpl. Ana Kalajzic, Marine Corps Base Camp Pendleton",
-  "category": "",
+  "credit": "Lance Cpl. Ana Kalajzic",
+  "category": "B-Roll",
   "virin": "261015-M-QW608-1001",
   "location": {
-    "text": "CAMP PENDLETON, CALIFORNIA, US"
+    "city": "Camp Pendleton",
+    "state": "California",
+    "country": "United States",
+    "state_abbreviation": "CA",
+    "country_abbreviation": "US"
   },
   "page_url": "https://www.dvidshub.net/video/1026541/camp-pendleton-fire-department-combats-henderson-fire",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
-  "aspect_ratio": "",
+  "aspect_ratio": "16:9",
   "id": "dvids-video-1026541",
-  "status": "passed_over",
-  "harvested_at": "2026-12-01T17:41:16Z",
+  "status": "new",
+  "harvested_at": "2026-12-30T17:50:24Z",
   "duration": 178.09,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2610/DOD_112070131/DOD_112070131.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "bitrate": 0,
+    "size": 209628797
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -90,6 +96,5 @@
     149.85,
     160.95,
     172.04
-  ],
-  "pass_reason": "same Henderson Fire event as ccf-20261201-21"
+  ]
 }
