@@ -92,5 +92,7 @@
    "source_quote": "The exercise was part of training to test ARFF's readiness for an aircraft accident."
   }
  ],
- "preview_ok": "DARK flags are night fire footage: each flagged frame shows a firefighter or hose team lit by the flames, subject centered"
+ "preview_ok": "DARK flags are night fire footage: each flagged frame shows a firefighter or hose team lit by the flames, subject centered",
+ "status": "dropped",
+ "drop_reason": "QA Dec 30: 15.9 s, under the 20 s minimum, and the release has only two facts so a longer cut would be padding; same story type and hook as ccf-20261220-03 'Firefighters walk into a fuel fire' published Dec 24"
 }
