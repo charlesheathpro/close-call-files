@@ -2,38 +2,44 @@
   "asset_id": "video:1001396",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": "rss-tag",
+  "matched_query": "ice breaking",
   "title": "Coast Guard Cutter Bristol Bay supports Operation Coal Shovel",
-  "description": "Coast Guard Cutter Bristol Bay (WTGB 102) conducts a breakout of the beset vessel Algoma Niagara in the Detroit River in Detroit, Michigan on Jan. 23, 2026. The Bristol Bay is a 140-foot bay class cutter designed to break ice up to three feet thick. As a part of Operation Coal Shovel, Bristol Bay regularly conducts direct assists and ice escorts for vessels in Lake Erie, Lake Huron, and the connecting rivers and waterways. (U.S. Coast Guard video by Lt. Cmdr. Stephen Nolan)",
-  "keywords": "",
-  "date": "01.23.2026",
-  "date_published": "01.23.2026",
-  "branch": "",
+  "description": "Coast Guard Cutter Bristol Bay (WTGB 102) conducts a breakout of the beset vessel Algoma Niagara in the Detroit River in Detroit, Michigan on Jan. 23, 2026. The Bristol Bay is a 140-foot bay class cutter designed to break ice up to three feet thick. As a part of Operation Coal Shovel, Bristol Bay regularly conducts direct assists and ice escorts for vessels in Lake Erie, Lake Huron, and the connecting rivers and waterways. \r\n\r\n(U.S. Coast Guard video by Lt. Cmdr. Stephen Nolan)",
+  "keywords": "icebreaker, Coal Shovel, Operation Coal Shovel, Detroit Area, Icebreaker tug, Detroit - Mich.",
+  "date": "2026-01-23T00:00:00-05:00",
+  "date_published": "2026-04-01T08:38:05-04:00",
+  "branch": "Coast Guard",
   "unit_name": "USCGC BRISTOL BAY",
-  "credit": "Video by Lt.Cmdr. Stephen Nolan, USCGC BRISTOL BAY",
-  "category": "",
+  "credit": "Lt.Cmdr. Stephen Nolan",
+  "category": "Video Productions",
   "virin": "260123-G-UQ779-5265",
   "location": {
-    "text": "DETROIT, MICHIGAN, US"
+    "city": "Detroit",
+    "state": "Michigan",
+    "country": "United States",
+    "state_abbreviation": "MI",
+    "country_abbreviation": "US"
   },
   "page_url": "https://www.dvidshub.net/video/1001396/coast-guard-cutter-bristol-bay-supports-operation-coal-shovel",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
-  "aspect_ratio": "",
+  "aspect_ratio": "4:3",
   "id": "dvids-video-1001396",
-  "status": "passed_over",
-  "harvested_at": "2026-12-02T00:44:47Z",
+  "status": "new",
+  "harvested_at": "2026-12-30T17:48:57Z",
   "duration": 37.27,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2604/DOD_111605773/DOD_111605773.mp4",
-    "width": 2160,
-    "height": 3840
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2604/DOD_111605773/DOD_111605773-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 29927896
   },
   "transcript_source": "whisper",
   "transcript": [],
   "scene_cuts": [],
-  "drama_score": 100,
+  "drama_score": 79,
   "audio": {
     "silence_starts": [],
     "silence_ends": []
@@ -56,6 +62,5 @@
     31.02,
     33.32,
     35.62
-  ],
-  "pass_reason": "vertical social edit with burned-in captions over most shots; only about 11 s clean"
+  ]
 }
