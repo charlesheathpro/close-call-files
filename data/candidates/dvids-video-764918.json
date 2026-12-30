@@ -1,51 +1,64 @@
 {
   "asset_id": "video:764918",
   "source": "dvids",
-  "lane": "rescue",
-  "matched_query": "rss",
+  "lane": "aviation_naval",
+  "matched_query": "shark",
   "title": "Coast Guard cutter crews encounter shark during swim call while patrolling Oceania",
-  "description": "Petty Officer 1st Class Samuel Cintron, a maritime enforcement specialist aboard the Coast Guard Cutter Kimball (WMSL 756), fires on a 6-8' shark that surfaced and swam toward Kimball crewmembers in the water while the cutter was deployed to Oceania, August 21, 2020. \n\nCintron was standing shark watch during the cutter's swim call when the shark surfaced and got close to the nearly 40 crewmembers swimming, fortunately everyone safely cleared the water, and the shark appeared uninjured as it swam away.\n\nU.S. Coast Guard video by Chief Petty Officer A.J. LaBarr",
-  "keywords": "",
-  "date": "2020-08-20",
+  "description": "Petty Officer 1st Class Samuel Cintron, a maritime enforcement specialist aboard the Coast Guard Cutter Kimball (WMSL 756), fires on a 6-8' shark that surfaced and swam toward Kimball crewmembers in the water while the cutter was deployed to Oceania, August 21, 2020. \r\n\r\nCintron was standing shark watch during the cutter's swim call when the shark surfaced and got close to the nearly 40 crewmembers swimming, fortunately everyone safely cleared the water, and the shark appeared uninjured as it swam away.\r\n\r\nU.S. Coast Guard video by Chief Petty Officer A.J. LaBarr",
+  "keywords": "Underway, Swim Call, Oceania, Kimball, IUU, shark watch, Coast Guard Cutter Kimball, SharkTest, Coast Guard, USCG, shark",
+  "date": "2020-08-20T00:00:00-04:00",
+  "date_published": "2020-08-26T22:27:45-04:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Pacific Area",
+  "credit": "Courtesy",
+  "category": "B-Roll",
   "virin": "200820-G-G0200-1002",
-  "credit": "Courtesy Video, U.S. Coast Guard Pacific Area",
   "location": {
-    "city": "PACIFIC OCEAN"
+    "city": "",
+    "state": "",
+    "country": "Pacific Ocean",
+    "state_abbreviation": null,
+    "country_abbreviation": "L8"
   },
-  "page_url": "https://www.dvidshub.net/video/764918",
+  "page_url": "https://www.dvidshub.net/video/764918/coast-guard-cutter-crews-encounter-shark-during-swim-call-while-patrolling-oceania",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-764918",
-  "status": "used",
-  "harvested_at": "2026-12-04T13:30:21Z",
+  "status": "new",
+  "harvested_at": "2026-12-30T17:41:46Z",
   "duration": 175.44,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2008/DOD_107962016/DOD_107962016.mp4",
     "width": 1920,
     "height": 1080,
-    "size": 221665648
+    "bitrate": 9970,
+    "size": 221660630
   },
   "transcript_source": "whisper",
-  "transcript": [],
+  "transcript": [
+    {
+      "s": 0.3,
+      "e": 14.65,
+      "text": "Turn him back."
+    },
+    {
+      "s": 14.65,
+      "e": 22.7,
+      "text": "Turn him back."
+    }
+  ],
   "scene_cuts": [],
   "drama_score": 100,
   "audio": {
     "silence_starts": [
       3.2,
-      19.7,
-      25.3,
-      26.2,
-      27.1,
-      49.1
+      27.1
     ],
     "silence_ends": [
       4.3,
-      20.6,
-      26.0,
-      27.0,
-      28.0,
-      49.8
+      28.0
     ]
   },
   "sheet": "data/candidates/dvids-video-764918.jpg",
@@ -66,6 +79,5 @@
     147.61,
     158.54,
     169.48
-  ],
-  "used_by": "ccf-20261204-14"
+  ]
 }
