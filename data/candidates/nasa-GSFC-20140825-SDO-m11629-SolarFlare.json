@@ -1,0 +1,73 @@
+{
+  "asset_id": "nasa:GSFC_20140825_SDO_m11629_SolarFlare",
+  "source": "nasa",
+  "lane": "hazards",
+  "matched_query": "X-class flare",
+  "title": "Late Summer M5 Solar Flare - August, 24, 2014",
+  "description": "On Aug. 24, 2014, the sun emitted a mid-level solar flare, peaking at 8:16 a.m. EDT. NASA's Solar Dynamics Observatory captured images of the flare, which erupted on the left side of the sun. Solar flares are powerful bursts of radiation. Harmful radiation from a flare cannot pass through Earth's atmosphere to physically affect humans on the ground, however — when intense enough — they can disturb the atmosphere in the layer where GPS and communications signals travel.  To see how this event may affect Earth, please visit NOAA's Space Weather Prediction Center at http://spaceweather.gov, the U.S. government's official source for space weather forecasts, alerts, watches and warnings.  This flare is classified as an M5 flare. M-class flares are ten times less powerful than the most intense flares, called X-class flares.",
+  "keywords": "Sun",
+  "date": "2014-08-25T00:00:00Z",
+  "branch": "NASA",
+  "unit_name": "NASA GSFC",
+  "credit": "NASA GSFC video",
+  "page_url": "https://images.nasa.gov/details/GSFC_20140825_SDO_m11629_SolarFlare",
+  "via": "the NASA Image and Video Library",
+  "license": "Public domain (NASA work, U.S. government)",
+  "location": {},
+  "time_start": 0.0,
+  "id": "nasa-GSFC-20140825-SDO-m11629-SolarFlare",
+  "status": "new",
+  "harvested_at": "2026-12-30T20:47:44Z",
+  "duration": 91.31,
+  "source_file": {
+    "src": "https://images-assets.nasa.gov/video/GSFC_20140825_SDO_m11629_SolarFlare/GSFC_20140825_SDO_m11629_SolarFlare~orig.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 91.291208
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    20.3,
+    52.37,
+    64.43
+  ],
+  "drama_score": 58,
+  "audio": {
+    "silence_starts": [
+      6.4,
+      81.5,
+      85.6,
+      86.5,
+      87.5,
+      88.4
+    ],
+    "silence_ends": [
+      7.3,
+      84.5,
+      86.2,
+      87.2,
+      88.4,
+      91.4
+    ]
+  },
+  "sheet": "data/candidates/nasa-GSFC-20140825-SDO-m11629-SolarFlare.jpg",
+  "sheet_times": [
+    2.84,
+    8.51,
+    14.19,
+    19.86,
+    25.54,
+    31.21,
+    36.89,
+    42.57,
+    48.24,
+    53.92,
+    59.59,
+    65.27,
+    70.94,
+    76.62,
+    82.29,
+    87.97
+  ]
+}

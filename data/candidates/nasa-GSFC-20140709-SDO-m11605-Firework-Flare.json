@@ -1,0 +1,72 @@
+{
+  "asset_id": "nasa:GSFC_20140709_SDO_m11605_Firework_Flare",
+  "source": "nasa",
+  "lane": "hazards",
+  "matched_query": "SDO flare",
+  "title": "Firework Flare",
+  "description": "This movie from NASA’s SDO shows a solar flare — the bright light on the left side of the sun — on July 8, 2014. An eruption of solar material can also be seen arcing up and away. After it left the sun, this became a coronal mass ejection, a giant cloud of solar material, headed toward Mars.",
+  "keywords": "Solar Wind, Sun, Solar Flares, Solar Ultraviolet, Space Weather, SDO, Solar Dynamics Observatory, Heliophysics, Corona, Coronal Mass Ejections",
+  "date": "2014-07-09T00:00:00Z",
+  "branch": "NASA",
+  "unit_name": "NASA GSFC",
+  "credit": "NASA GSFC video",
+  "page_url": "https://images.nasa.gov/details/GSFC_20140709_SDO_m11605_Firework_Flare",
+  "via": "the NASA Image and Video Library",
+  "license": "Public domain (NASA work, U.S. government)",
+  "location": {},
+  "time_start": 0.0,
+  "id": "nasa-GSFC-20140709-SDO-m11605-Firework-Flare",
+  "status": "used",
+  "harvested_at": "2026-12-30T20:47:38Z",
+  "duration": 49.3,
+  "source_file": {
+    "src": "https://images-assets.nasa.gov/video/GSFC_20140709_SDO_m11605_Firework_Flare/GSFC_20140709_SDO_m11605_Firework_Flare~orig.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 49.282567
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [
+    13.27,
+    19.6,
+    36.83
+  ],
+  "drama_score": 73,
+  "audio": {
+    "silence_starts": [
+      40.6,
+      43.0,
+      43.9,
+      44.9,
+      45.8
+    ],
+    "silence_ends": [
+      41.9,
+      43.6,
+      44.6,
+      45.8,
+      49.4
+    ]
+  },
+  "sheet": "data/candidates/nasa-GSFC-20140709-SDO-m11605-Firework-Flare.jpg",
+  "sheet_times": [
+    1.53,
+    4.58,
+    7.63,
+    10.68,
+    13.73,
+    16.78,
+    19.83,
+    22.88,
+    25.93,
+    28.98,
+    32.03,
+    35.08,
+    38.13,
+    41.18,
+    44.23,
+    47.28
+  ],
+  "used_by": "ccf-20261230-08"
+}
