@@ -2,29 +2,44 @@
   "asset_id": "video:583476",
   "source": "dvids",
   "lane": "rescue",
-  "matched_query": "editor slug scan",
+  "matched_query": "towing disabled vessel",
   "title": "Coast Guard aids crab fishermen aboard disabled vessel near Humboldt Bay",
   "description": "A 47-foot Motor Lifeboat crew from Coast Guard Station Humboldt Bay tows the 32-foot commercial fishing vessel Comet after it became disabled approximately two miles southwest of the Humboldt Bay south spit, Feb. 6, 2018. The Coast Guard crew placed the Comet in stern tow and helped moor the vessel at Woodley Island Marina. (U.S. Coast Guard video/Released)",
-  "keywords": "",
-  "date": "02.06.2018",
-  "credit": "Video by Petty Officer 2nd Class Cory Mendenhall, U.S. Coast Guard Southwest",
-  "page_url": "https://www.dvidshub.net/video/583476",
+  "keywords": "tow, Humboldt Bay, Coast Guard, search and rescue, California",
+  "date": "2018-02-06T00:00:00-05:00",
+  "date_published": "2018-02-06T19:36:41-05:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Southwest",
+  "credit": "Petty Officer 2nd Class Cory Mendenhall",
+  "category": "B-Roll",
+  "virin": "180206-G-MR731-1001",
+  "location": {
+    "city": "Humboldt Bay",
+    "state": "California",
+    "country": "United States",
+    "state_abbreviation": "CA",
+    "country_abbreviation": "US"
+  },
+  "page_url": "https://www.dvidshub.net/video/583476/coast-guard-aids-crab-fishermen-aboard-disabled-vessel-near-humboldt-bay",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-583476",
-  "status": "passed_over",
-  "harvested_at": "2026-12-26T05:44:42Z",
+  "status": "new",
+  "harvested_at": "2026-12-30T17:39:22Z",
   "duration": 34.13,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/1802/DOD_105298581/DOD_105298581.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "bitrate": 10040,
+    "size": 43165022
   },
   "transcript_source": "whisper",
   "transcript": [],
   "scene_cuts": [],
-  "drama_score": 84,
+  "drama_score": 85,
   "audio": {
     "silence_starts": [],
     "silence_ends": []
@@ -47,6 +62,5 @@
     28.38,
     30.48,
     32.58
-  ],
-  "pass_reason": "distant calm tow"
+  ]
 }
