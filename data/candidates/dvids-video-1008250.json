@@ -1,0 +1,79 @@
+{
+ "asset_id": "video:1008250",
+ "source": "dvids",
+ "lane": "rescue",
+ "matched_query": "hand",
+ "title": "SAREX 2026",
+ "description": "Members of the Texas National Guard and local first responders take part in search and rescue exercises in San Antonio, Texas, May 20, 2026. The purpose of the training was to strengthen partnership between agencies and readiness through coordinated emergency response exercises. (Air National Guard video by Airman Shayla Pham)",
+ "keywords": "",
+ "date": "05.20.2026",
+ "credit": "",
+ "location": {
+  "text": "US Video Analytics"
+ },
+ "page_url": "https://www.dvidshub.net/video/1008250/sarex-2026",
+ "via": "DVIDS",
+ "license": "Public domain (U.S. government work)",
+ "time_start": 0.0,
+ "id": "dvids-video-1008250",
+ "status": "passed_over",
+ "harvested_at": "2026-12-30T04:48:27Z",
+ "duration": 37.24,
+ "source_file": {
+  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2605/DOD_111728726/DOD_111728726.mp4",
+  "width": 1080,
+  "height": 1920
+ },
+ "transcript_source": "whisper",
+ "transcript": [],
+ "scene_cuts": [
+  1.2,
+  3.54,
+  5.81,
+  8.07,
+  9.11,
+  10.38,
+  12.65,
+  14.91,
+  17.22,
+  18.22,
+  19.55,
+  21.86,
+  24.06,
+  26.23,
+  27.36,
+  28.16,
+  33.5
+ ],
+ "drama_score": 100,
+ "audio": {
+  "silence_starts": [
+   0.0,
+   33.6
+  ],
+  "silence_ends": [
+   1.0,
+   37.2
+  ]
+ },
+ "sheet": "data/candidates/dvids-video-1008250.jpg",
+ "sheet_times": [
+  1.15,
+  3.44,
+  5.74,
+  8.04,
+  10.33,
+  12.63,
+  14.92,
+  17.22,
+  19.52,
+  21.81,
+  24.11,
+  26.4,
+  28.7,
+  31.0,
+  33.29,
+  35.59
+ ],
+ "pass_reason": "SAREX montage: text overlays, interviews, logo end card"
+}
