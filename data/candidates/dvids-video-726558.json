@@ -2,45 +2,80 @@
   "asset_id": "video:726558",
   "source": "dvids",
   "lane": "rescue",
-  "matched_query": {
-    "q": "editor rss"
-  },
+  "matched_query": "vessel capsized",
   "title": "Mayday call, Saginaw Bay, MI",
   "description": "A Coast Guard Saginaw Bay response boat crew rescued three people and one dog from the water in Saginaw Bay, Michigan, Nov. 23, 2019. The vessel operator transmitted a Mayday call before the vessel capsized and sank. U.S. Coast Guard video by Petty Officer 2nd Class Lauren Steenson.",
-  "keywords": "",
-  "date": "11.23.2019",
-  "credit": "Video by Petty Officer 2nd Class Lauren Steenson, U.S. Coast Guard Great Lakes, via DVIDS (https://www.dvidshub.site/video/726558/mayday-call-saginaw-bay-mi).",
+  "keywords": "Saginaw, mayday, SAR",
+  "date": "2019-11-23T00:00:00-05:00",
+  "date_published": "2019-12-05T14:54:28-05:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Great Lakes",
+  "credit": "Petty Officer 2nd Class Lauren Steenson",
+  "category": "Package",
+  "virin": "191123-G-MV622-1002",
+  "location": {
+    "city": "detroit",
+    "state": "Michigan",
+    "country": "United States",
+    "state_abbreviation": "MI",
+    "country_abbreviation": "US"
+  },
   "page_url": "https://www.dvidshub.net/video/726558/mayday-call-saginaw-bay-mi",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
-  "location": {
-    "text": null
-  },
-  "virin": "191123-G-MV622-1002",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-726558",
-  "status": "passed_over",
-  "harvested_at": "2026-12-04T08:42:35Z",
+  "status": "new",
+  "harvested_at": "2026-12-31T09:56:55Z",
   "duration": 33.77,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1912/DOD_107498541/DOD_107498541.mp4",
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1912/DOD_107498541/DOD_107498541-1280x720-2765k.mp4",
     "width": 1280,
-    "height": 720
+    "height": 720,
+    "bitrate": 3044,
+    "size": 13105823
   },
-  "transcript_source": "whisper",
-  "transcript": [],
+  "transcript_source": "captions",
+  "transcript": [
+    {
+      "s": 6.5,
+      "e": 9.65,
+      "text": "- [Man] Vessel taking on water"
+    },
+    {
+      "s": 9.65,
+      "e": 13.29,
+      "text": "approximately one mile east of the Spark Plug."
+    },
+    {
+      "s": 13.29,
+      "e": 16.81,
+      "text": "Under power, heading into the Saginaw River."
+    },
+    {
+      "s": 16.81,
+      "e": 19.14,
+      "text": "This is speaker pilot, over."
+    },
+    {
+      "s": 24.62,
+      "e": 28.54,
+      "text": "We are going down, I repeat, we are going down!"
+    }
+  ],
   "scene_cuts": [],
-  "drama_score": 41,
+  "drama_score": 47,
   "audio": {
     "silence_starts": [
       0.0,
       18.3,
-      27.6
+      27.7
     ],
     "silence_ends": [
       6.3,
       24.4,
-      33.7
+      33.8
     ]
   },
   "sheet": "data/candidates/dvids-video-726558.jpg",
@@ -61,6 +96,5 @@
     28.07,
     30.15,
     32.23
-  ],
-  "pass_reason": "text cards over calm water, no rescue on screen"
+  ]
 }
