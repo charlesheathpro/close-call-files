@@ -2,32 +2,39 @@
   "asset_id": "video:996482",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": "manual",
+  "matched_query": "heavy weather",
   "title": "USCGC Polar Star (WAGB 10) continues operations in Antarctica in support of Operation Deep Freeze 2026",
   "description": "USCGC Polar Star (WAGB 10) sails through heavy weather in Antarctica’s Ross Sea amid Operation Deep Freeze 2026, Feb. 13, 2026. Pacific Air Forces operates on a 24-hour basis to provide the U.S. National Science Foundation complete joint operational and logistic support for Operation Deep Freeze. (U.S. Coast Guard video by Petty Officer 2nd Class Christopher Bokum)",
-  "keywords": "",
-  "date": "02.13.2026",
-  "branch": "",
-  "unit_name": "",
-  "credit": "DVIDS video",
+  "keywords": "Coast Guard Cutter Polar Star, OperationDeepFreeze, USCG PolarOps, CGatSea, USCG, ODF26",
+  "date": "2026-02-13T03:00:00-05:00",
+  "date_published": "2026-02-18T11:44:23-05:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Pacific Area",
+  "credit": "Petty Officer 2nd Class Christopher Bokum",
   "category": "Video Productions",
+  "virin": "260214-G-FN033-5820",
   "location": {
-    "text": "AQ"
+    "city": "",
+    "state": "",
+    "country": "Antarctica",
+    "state_abbreviation": null,
+    "country_abbreviation": "AQ"
   },
-  "page_url": "https://www.dvidshub.net/video/996482",
+  "page_url": "https://www.dvidshub.net/video/996482/uscgc-polar-star-wagb-10-continues-operations-antarctica-support-operation-deep-freeze-2026",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-996482",
-  "status": "passed_over",
-  "harvested_at": "2026-12-05T13:30:59Z",
+  "status": "new",
+  "harvested_at": "2026-12-31T12:52:16Z",
   "duration": 44.88,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2602/DOD_111530600/DOD_111530600.mp4",
-    "width": 3840,
-    "height": 2160,
-    "duration": 44.878167,
-    "size": 56092113
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2602/DOD_111530600/DOD_111530600-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 46861475
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -59,6 +66,5 @@
     37.44,
     40.22,
     42.99
-  ],
-  "pass_reason": "one static bow camera for 45 s; every cut would be the same view"
+  ]
 }
