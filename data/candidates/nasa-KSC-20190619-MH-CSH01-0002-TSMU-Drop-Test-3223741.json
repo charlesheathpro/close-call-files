@@ -2,7 +2,7 @@
   "asset_id": "nasa:KSC-20190619-MH-CSH01_0002-TSMU_Drop_Test-3223741",
   "source": "nasa",
   "lane": "aviation_naval",
-  "matched_query": "drop test",
+  "matched_query": "hand",
   "title": "Tail Service Mast Umbilical Drop Test",
   "description": "Tail Service Mast Umbilical Drop Test",
   "keywords": "TSMU, Tail Service Mast Umbilical, ML, mobile launcher, VAB, Artemis",
@@ -16,13 +16,14 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-KSC-20190619-MH-CSH01-0002-TSMU-Drop-Test-3223741",
-  "status": "expired",
-  "harvested_at": "2026-10-28T01:19:09Z",
+  "status": "passed_over",
+  "harvested_at": "2026-12-31T04:43:03Z",
   "duration": 52.5,
   "source_file": {
     "src": "https://images-assets.nasa.gov/video/KSC-20190619-MH-CSH01_0002-TSMU_Drop_Test-3223741/KSC-20190619-MH-CSH01_0002-TSMU_Drop_Test-3223741~large.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "duration": 52.5
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -61,5 +62,5 @@
     47.12,
     50.38
   ],
-  "pass_reason": "Ground equipment test with no release text and no danger."
+  "pass_reason": "slow umbilical mast drop inside a hangar, nothing at risk"
 }

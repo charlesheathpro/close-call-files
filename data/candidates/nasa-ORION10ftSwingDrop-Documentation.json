@@ -2,7 +2,7 @@
   "asset_id": "nasa:ORION10ftSwingDrop_Documentation",
   "source": "nasa",
   "lane": "aviation_naval",
-  "matched_query": "drop test",
+  "matched_query": "hand",
   "title": "ORION10ftSwingDrop_Documentation",
   "description": "Engineers dropped an 14,000-pound test version of the Orion spacecraft into the Hydro Impact Basin at NASA's Langley Research Center's Landing and Impact Research Facility in Hampton, Virginia.",
   "keywords": "Orion, Space, NASA, NASA Langley Research Center, Test",
@@ -16,13 +16,14 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-ORION10ftSwingDrop-Documentation",
-  "status": "expired",
-  "harvested_at": "2026-10-28T01:19:30Z",
+  "status": "new",
+  "harvested_at": "2026-12-31T04:42:55Z",
   "duration": 141.92,
   "source_file": {
     "src": "https://images-assets.nasa.gov/video/ORION10ftSwingDrop_Documentation/ORION10ftSwingDrop_Documentation~orig.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "duration": 141.875209
   },
   "transcript_source": "captions",
   "transcript": [
@@ -83,6 +84,5 @@
     119.32,
     128.16,
     137.0
-  ],
-  "pass_reason": "Water impact test with no failure; splashdown type ran Oct 30"
+  ]
 }

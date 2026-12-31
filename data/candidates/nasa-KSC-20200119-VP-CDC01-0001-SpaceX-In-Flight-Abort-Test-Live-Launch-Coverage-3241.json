@@ -2,7 +2,7 @@
   "asset_id": "nasa:KSC-20200119-VP-CDC01-0001-SpaceX_In-Flight_Abort_Test_Live_Launch_Coverage-3241307",
   "source": "nasa",
   "lane": "aviation_naval",
-  "matched_query": "launch abort",
+  "matched_query": "hand",
   "title": "SpaceX In-Flight Abort Test Live Launch Coverage",
   "description": "NASA and SpaceX teamed up to bring comprehensive coverage on test day events, preparation and the test expectations for SpaceX’s In-Flight Abort Test as part of NASA’s Commercial Crew Program. Coverage occurred from NASA’s Kennedy Space Center on the east coast of Florida and SpaceX’s headquarters in Hawthorne, CA. The test occurred at 10:30a.m. EST on Sunday, January 19 from historic Launch Complex 39A at the Kennedy Space Center. It was conducted to demonstrate Crew Dragon’s ability to safely escape the Falcon 9 rocket in the event of a failure during launch. This was one of SpaceX’s final major tests before astronauts fly aboard the Crew Dragon spacecraft launched by a Falcon 9 rocket to the International Space Station.",
   "keywords": "NASA, NASA Commercial Crew Program, Commercial Crew Program, CCP, SpaceX, In-Flight Abort Test, Crew Dragon, Falcon 9, International Space Station, Astronauts, Human Spaceflight, Launch Complex 39A, Kennedy Space Center, Broadcast, News Briefing, Launch, Launch Coverage, Test Coverage, Hawthorne, SpaceX Headquarters",
@@ -16,13 +16,14 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-KSC-20200119-VP-CDC01-0001-SpaceX-In-Flight-Abort-Test-Live-Launch-Coverage-3241",
-  "status": "expired",
-  "harvested_at": "2026-10-27T23:12:56Z",
+  "status": "used",
+  "harvested_at": "2026-12-31T04:54:59Z",
   "duration": 1843.24,
   "source_file": {
     "src": "https://images-assets.nasa.gov/video/KSC-20200119-VP-CDC01-0001-SpaceX_In-Flight_Abort_Test_Live_Launch_Coverage-3241307/KSC-20200119-VP-CDC01-0001-SpaceX_In-Flight_Abort_Test_Live_Launch_Coverage-3241307~orig.mp4",
     "width": 1280,
-    "height": 720
+    "height": 720,
+    "duration": 1843.224717
   },
   "transcript_source": "captions",
   "transcript": [
@@ -3451,5 +3452,5 @@
     1669.98,
     1785.16
   ],
-  "pass_reason": "webcast HUD burned into every shot and the breakup is a small dot in a 720p frame"
+  "used_by": "ccf-20261230-17"
 }

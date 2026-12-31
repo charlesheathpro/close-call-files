@@ -2,7 +2,7 @@
   "asset_id": "nasa:KSC-20200919-MH-BOE01-0001-Boeing_CST_100_Starliner_Parachute_Test_White_Sands-3264866",
   "source": "nasa",
   "lane": "aviation_naval",
-  "matched_query": "drop test",
+  "matched_query": "hand",
   "title": "Boeing CST-100 Starliner Parachute Test",
   "description": "A Boeing CST-100 Starliner test article completes it's final parachute reliability drop test at White Sands, New Mexico, on Sept. 19, 2020. The test is part of a reliability campaign that will help strengthen the spacecraft’s landing system ahead of crewed flights to and from the International Space Station as part of NASA’s Commercial Crew Program.",
   "keywords": "Boeing, CST-100, Starliner, Test Article, Parachute Test, White Sands, CCP, Commercial Crew Program",
@@ -16,27 +16,17 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-KSC-20200919-MH-BOE01-0001-Boeing-CST-100-Starliner-Parachute-Test-White-Sands-3",
-  "status": "expired",
-  "harvested_at": "2026-10-28T01:22:43Z",
+  "status": "passed_over",
+  "harvested_at": "2026-12-31T04:42:00Z",
   "duration": 37.31,
   "source_file": {
     "src": "https://images-assets.nasa.gov/video/KSC-20200919-MH-BOE01-0001-Boeing_CST_100_Starliner_Parachute_Test_White_Sands-3264866/KSC-20200919-MH-BOE01-0001-Boeing_CST_100_Starliner_Parachute_Test_White_Sands-3264866~orig.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "duration": 37.303938
   },
   "transcript_source": "whisper",
-  "transcript": [
-    {
-      "s": 10.8,
-      "e": 17.8,
-      "text": "9, 8, 7, 6, 5, 4, 3, 2, 1."
-    },
-    {
-      "s": 17.8,
-      "e": 21.8,
-      "text": "We lead, we lead, we lead."
-    }
-  ],
+  "transcript": [],
   "scene_cuts": [
     6.93
   ],
@@ -68,5 +58,5 @@
     33.36,
     35.66
   ],
-  "pass_reason": "calm slow parachute descent, capsule leaves frame; nothing looks dangerous"
+  "pass_reason": "one static shot of a parachute test article drifting down, no turn"
 }

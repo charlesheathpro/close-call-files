@@ -2,7 +2,7 @@
   "asset_id": "nasa:Rotor Test High Speed Video of Ice Shed",
   "source": "nasa",
   "lane": "aviation_naval",
-  "matched_query": "test",
+  "matched_query": "hand",
   "title": "Rotor Test High Speed Video of Ice Shed",
   "description": "Ice formed on the blades of a rotating rotor.  In time the ice accumulation builds up and is then shed or spun off the blades.  High-speed video captures this event in slow motion for analysis.",
   "keywords": "High-speed, spinning rotor blades, Icing Research Tunnel, Ice shedding, wind tunnel test",
@@ -16,18 +16,19 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-Rotor-Test-High-Speed-Video-of-Ice-Shed",
-  "status": "expired",
-  "harvested_at": "2026-11-04T05:13:30Z",
+  "status": "passed_over",
+  "harvested_at": "2026-12-31T04:42:49Z",
   "duration": 36.87,
   "source_file": {
     "src": "https://images-assets.nasa.gov/video/Rotor%20Test%20High%20Speed%20Video%20of%20Ice%20Shed/Rotor%20Test%20High%20Speed%20Video%20of%20Ice%20Shed~orig.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "duration": 36.866667
   },
   "transcript_source": "whisper",
   "transcript": [],
   "scene_cuts": [],
-  "drama_score": 21,
+  "drama_score": 22,
   "audio": {
     "silence_starts": [],
     "silence_ends": []
@@ -51,5 +52,5 @@
     32.96,
     35.23
   ],
-  "pass_reason": "Dark lab high-speed clip, no stakes."
+  "pass_reason": "murky black and white tunnel footage, mostly title cards"
 }

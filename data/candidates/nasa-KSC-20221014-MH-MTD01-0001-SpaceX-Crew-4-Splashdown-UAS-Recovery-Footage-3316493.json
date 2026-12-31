@@ -2,7 +2,7 @@
   "asset_id": "nasa:KSC-20221014-MH-MTD01-0001-SpaceX_Crew_4_Splashdown_UAS_Recovery_Footage-3316493",
   "source": "nasa",
   "lane": "aviation_naval",
-  "matched_query": "splashdown",
+  "matched_query": "hand",
   "title": "SpaceX Crew-4 Splashdown",
   "description": "SpaceX Crew-4 Splashdown",
   "keywords": "SpaceX, Crew-4, CCP, Commercial Crew Program, Splashdown, Crew Dragon, UAS",
@@ -16,13 +16,14 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-KSC-20221014-MH-MTD01-0001-SpaceX-Crew-4-Splashdown-UAS-Recovery-Footage-3316493",
-  "status": "expired",
-  "harvested_at": "2026-10-27T23:34:17Z",
+  "status": "new",
+  "harvested_at": "2026-12-31T04:43:08Z",
   "duration": 37.03,
   "source_file": {
     "src": "https://images-assets.nasa.gov/video/KSC-20221014-MH-MTD01-0001-SpaceX_Crew_4_Splashdown_UAS_Recovery_Footage-3316493/KSC-20221014-MH-MTD01-0001-SpaceX_Crew_4_Splashdown_UAS_Recovery_Footage-3316493~large.mp4",
     "width": 1920,
-    "height": 1012
+    "height": 1012,
+    "duration": 37.033333
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -56,6 +57,5 @@
     30.82,
     33.11,
     35.39
-  ],
-  "pass_reason": "calm parachute descent only, splashdowns done recently"
+  ]
 }

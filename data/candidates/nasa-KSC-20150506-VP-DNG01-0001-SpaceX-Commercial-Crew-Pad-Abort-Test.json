@@ -2,7 +2,7 @@
   "asset_id": "nasa:KSC-20150506-VP_DNG01_0001-SpaceX_Commercial_Crew_Pad_Abort_Test",
   "source": "nasa",
   "lane": "aviation_naval",
-  "matched_query": "launch abort",
+  "matched_query": "hand",
   "title": "SpaceX Demonstrates Astronaut Escape Capability for Crew Dragon Spacecraft",
   "description": "SpaceX’s Crew Dragon fired its eight SuperDraco engines in unison at 9 a.m. EDT and leapt off a specially built platform at Cape Canaveral Air Force Station’s Space Launch Complex 40 on May 6, 2015. The engines fired for about six seconds, instantly producing about 15,000 pounds of thrust each and lifting the spacecraft out over the Atlantic Ocean before jettisoning its trunk as planned and parachuting safely into the water.     SpaceX controllers will pore over the telemetry and other data recorded during the flight test to evaluate the launch abort system and SuperDraco engines. NASA's Commercial Crew Program experts also will help evaluate the results as the development of one of the new generation of American spacecraft continues on pace.",
   "keywords": "NASA, Commercial Crew Program, CCP, SpaceX, Space Exploration Technologies, Pad Abort, Abort Test, SLC-40, CCAFS, Space Launch Complex 40, Cape Canaveral Air Force Station, Human Spaceflight Abort Test, Astronauts, Crew, PAT, Humans in Space, Abort Capability, KSC Abort Test, Crew Dragon, Dragon Abort, Safety, Safety Test",
@@ -16,13 +16,14 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-KSC-20150506-VP-DNG01-0001-SpaceX-Commercial-Crew-Pad-Abort-Test",
-  "status": "expired",
-  "harvested_at": "2026-10-28T01:52:18Z",
+  "status": "used",
+  "harvested_at": "2026-12-31T04:53:42Z",
   "duration": 1770.87,
   "source_file": {
     "src": "https://images-assets.nasa.gov/video/KSC-20150506-VP_DNG01_0001-SpaceX_Commercial_Crew_Pad_Abort_Test/KSC-20150506-VP_DNG01_0001-SpaceX_Commercial_Crew_Pad_Abort_Test~orig.mp4",
     "width": 1280,
-    "height": 720
+    "height": 720,
+    "duration": 1770.835733
   },
   "transcript_source": "captions",
   "transcript": [
@@ -1305,5 +1306,5 @@
     1604.39,
     1715.04
   ],
-  "pass_reason": "30 min broadcast; the abort is a few seconds of distant hazy pad camera"
+  "used_by": "ccf-20261230-18"
 }

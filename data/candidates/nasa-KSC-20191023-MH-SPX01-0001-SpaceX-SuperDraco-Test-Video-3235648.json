@@ -2,7 +2,7 @@
   "asset_id": "nasa:KSC-20191023-MH_SPX01_0001_SpaceX_SuperDraco_Test_Video-3235648",
   "source": "nasa",
   "lane": "aviation_naval",
-  "matched_query": "launch abort",
+  "matched_query": "hand",
   "title": "SpaceX SuperDraco Test Video",
   "description": "Test of Crew Dragon's upgraded launch escape system ahead of static fire and in-flight abort tests. Altogether, we are conducting hundreds of tests to verify the system's advanced capabilities to carry astronauts to safety in the unlikely event of an emergency.",
   "keywords": "SpaceX, SuperDraco, Kennedy Space Center, KSC, Test, Launch Escape System, Commercial Crew Program, CCP",
@@ -16,20 +16,21 @@
   "location": {},
   "time_start": 0.0,
   "id": "nasa-KSC-20191023-MH-SPX01-0001-SpaceX-SuperDraco-Test-Video-3235648",
-  "status": "expired",
-  "harvested_at": "2026-10-31T00:01:08Z",
+  "status": "passed_over",
+  "harvested_at": "2026-12-31T04:43:22Z",
   "duration": 24.97,
   "source_file": {
     "src": "https://images-assets.nasa.gov/video/KSC-20191023-MH_SPX01_0001_SpaceX_SuperDraco_Test_Video-3235648/KSC-20191023-MH_SPX01_0001_SpaceX_SuperDraco_Test_Video-3235648~orig.mp4",
     "width": 1280,
-    "height": 720
+    "height": 720,
+    "duration": 24.958271
   },
   "transcript_source": "whisper",
   "transcript": [],
   "scene_cuts": [
     12.0
   ],
-  "drama_score": 52,
+  "drama_score": 54,
   "audio": {
     "silence_starts": [
       0.0
@@ -57,5 +58,5 @@
     22.17,
     23.7
   ],
-  "pass_reason": "One tight 12 s shot of a nozzle, no outcome"
+  "pass_reason": "only 12 s of one engine firing after a title card"
 }
