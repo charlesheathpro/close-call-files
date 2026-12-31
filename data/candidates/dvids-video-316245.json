@@ -26,7 +26,7 @@
   "time_start": 0.0,
   "aspect_ratio": "4:3",
   "id": "dvids-video-316245",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-31T09:02:29Z",
   "duration": 30.25,
   "source_file": {
@@ -72,5 +72,6 @@
     25.1,
     26.96,
     28.82
-  ]
+  ],
+  "pass_reason": "corrupted, unwatchable source"
 }
