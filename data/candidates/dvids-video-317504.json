@@ -26,7 +26,7 @@
   "time_start": 0.0,
   "aspect_ratio": "4:3",
   "id": "dvids-video-317504",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-31T09:58:33Z",
   "duration": 152.35,
   "source_file": {
@@ -112,5 +112,6 @@
     128.13,
     137.62,
     147.11
-  ]
+  ],
+  "pass_reason": "source filmed sideways (rotated 90 degrees)"
 }
