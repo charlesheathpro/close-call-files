@@ -1,18 +1,13 @@
 {
- "at": "2026-12-31T06:30:00Z",
+ "at": "2026-12-31T10:29:04Z",
  "healthy": true,
  "numbers": {
+  "passed": 205,
   "scheduled_next_48h": 30,
-  "scheduled_by_day_ET": {
-   "2026-12-31": 15,
-   "2027-01-01": 15
-  },
-  "passed": 199,
   "needs_qa": 0,
   "needs_build": 0,
-  "build_failed": 0,
-  "last_upload": "2026-12-31T02:44:48Z",
-  "last_harvest": "2026-12-30T17:50:41Z",
-  "stats": "2026-12-31"
- }
+  "scheduled_dec31_mt": 15,
+  "scheduled_jan1_mt": 15
+ },
+ "note": "Upload, harvest, stats and builds all landed in the last 30 hours; no build errors; no auth or upload_error alerts."
 }
