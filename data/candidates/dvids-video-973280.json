@@ -1,59 +1,70 @@
 {
- "asset_id": "video:973280",
- "source": "dvids",
- "lane": "rescue",
- "matched_query": "hand-harvest",
- "title": "U.S. Coast Guard, Ocean Safety respond to an aground vessel near Honolulu",
- "description": "The 75-foot passenger vessel Discovery runs aground near Kewalo Basin Harbor in Honolulu, Hawaii, Aug. 9, 2025. Crews from Coast Guard Station Honolulu and Honolulu Ocean Safety Department responded and ensured the two people aboard the Discovery were uninjured. (U.S. Coast Guard video)",
- "credit": "",
- "page_url": "https://www.dvidshub.net/video/973280/us-coast-guard-ocean-safety-respond-aground-vessel-near-honolulu",
- "via": "DVIDS",
- "license": "public domain",
- "date": "08.09.2025",
- "location_text": "HONOLULU, HAWAII, US",
- "id": "dvids-video-973280",
- "status": "passed_over",
- "harvested_at": "2026-11-20T05:37:48Z",
- "duration": 30.067,
- "source_file": {
-  "src": "https://d34w7g4gy10iej.cloudfront.net/video/2508/DOD_111221515/DOD_111221515.mp4",
-  "width": 640,
-  "height": 360
- },
- "scene_cuts": [],
- "drama_score": 46,
- "audio": {
-  "silence_starts": [
-   0.0
-  ],
-  "silence_ends": [
-   30.0
+  "asset_id": "video:973280",
+  "source": "dvids",
+  "lane": "rescue",
+  "matched_query": "vessel aground",
+  "title": "U.S. Coast Guard, Ocean Safety respond to an aground vessel near Honolulu",
+  "description": "The 75-foot passenger vessel Discovery runs aground near Kewalo Basin Harbor in Honolulu, Hawaii, Aug. 9, 2025. Crews from Coast Guard Station Honolulu and Honolulu Ocean Safety Department responded and ensured the two people aboard the Discovery were uninjured. (U.S. Coast Guard video)",
+  "keywords": "Coast Guard Station Honolulu, Hawaii, USCG, Ocean Safety & Lifeguard Services",
+  "date": "2025-08-09T00:00:00-04:00",
+  "date_published": "2025-08-09T17:59:06-04:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Oceania",
+  "credit": "Courtesy",
+  "category": "B-Roll",
+  "virin": "250809-G-G0214-1001",
+  "location": {
+    "city": "Honolulu",
+    "state": "Hawaii",
+    "country": "United States",
+    "state_abbreviation": "HI",
+    "country_abbreviation": "US"
+  },
+  "page_url": "https://www.dvidshub.net/video/973280/us-coast-guard-ocean-safety-respond-aground-vessel-near-honolulu",
+  "via": "DVIDS",
+  "license": "Public domain (U.S. government work)",
+  "time_start": 0.0,
+  "aspect_ratio": "16:9",
+  "id": "dvids-video-973280",
+  "status": "new",
+  "harvested_at": "2026-12-31T09:06:27Z",
+  "duration": 30.07,
+  "source_file": {
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2508/DOD_111221515/DOD_111221515-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 29515864
+  },
+  "transcript_source": "whisper",
+  "transcript": [],
+  "scene_cuts": [],
+  "drama_score": 46,
+  "audio": {
+    "silence_starts": [
+      0.0
+    ],
+    "silence_ends": [
+      30.0
+    ]
+  },
+  "sheet": "data/candidates/dvids-video-973280.jpg",
+  "sheet_times": [
+    0.92,
+    2.77,
+    4.62,
+    6.47,
+    8.32,
+    10.16,
+    12.01,
+    13.86,
+    15.71,
+    17.56,
+    19.4,
+    21.25,
+    23.1,
+    24.95,
+    26.79,
+    28.64
   ]
- },
- "sheet": "data/candidates/dvids-video-973280.jpg",
- "sheet_times": [
-  0.74,
-  2.22,
-  3.7,
-  5.17,
-  6.65,
-  8.13,
-  9.61,
-  11.09,
-  12.57,
-  14.04,
-  15.52,
-  17.0,
-  18.48,
-  19.96,
-  21.44,
-  22.91,
-  24.39,
-  25.87,
-  27.35,
-  28.83
- ],
- "copyright_flags": [],
- "transcript": [],
- "pass_reason": "360p, 30 s, no danger on screen"
 }
