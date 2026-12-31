@@ -2,23 +2,39 @@
   "asset_id": "video:975591",
   "source": "dvids",
   "lane": "aviation_naval",
+  "matched_query": "Patriot live fire",
   "title": "Patriot Live Fire Exercise, 32d AAMDC",
   "description": "1st Battalion, 43rd Air Defense Artillery Regiment, conduct a Patriot live fire exercise on Fort Bliss, TX, August 23rd, 2025.  Patriot live fires are a vital part of our training, ensuring that the system's advanced capabilities from tracking to interception, are expertly managed by our Soldiers. These kind of exercises demonstrate the system's effectiveness in air and missile defense and the training highlights the critical role our Soldiers play in maintaining readiness and security.",
-  "credit": "",
+  "keywords": "32d Army Air And Missile Defense Command",
+  "date": "2025-08-23T00:00:00-04:00",
+  "date_published": "2025-09-02T18:04:06-04:00",
+  "branch": "Army",
+  "unit_name": "32nd Army Air and Missile Defense Command",
+  "credit": "Sgt. Christian Morton",
+  "category": "B-Roll",
+  "virin": "250823-A-TA715-5762",
+  "location": {
+    "city": "El Paso",
+    "state": "Texas",
+    "country": "United States",
+    "state_abbreviation": "TX",
+    "country_abbreviation": "US"
+  },
   "page_url": "https://www.dvidshub.net/video/975591/patriot-live-fire-exercise-32d-aamdc",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
-  "location_text": "EL PASO, TEXAS, US",
-  "info": "VIDEO INFO Date Taken: 08.23.2025 Date Posted: 09.02.2025 18:04 Category: B-Roll Video ID: 975591 VIRIN: 250823-A-TA715-5762 Filename: DOD_111266655 Length: 00:00:53 Location: EL PASO, TEXAS, US Video Analytics Downloads: 209 High-Res. Downloads: 209 PUBLIC DOMAIN   <img src=\"/images/public_domain_logo.png\" a",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-975591",
-  "status": "used",
-  "harvested_at": "2026-12-18T21:57:38Z",
+  "status": "new",
+  "harvested_at": "2026-12-31T17:19:28Z",
   "duration": 53.99,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2509/DOD_111266655/DOD_111266655.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "bitrate": 0,
+    "size": 61121686
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -27,7 +43,7 @@
     39.67,
     42.68
   ],
-  "drama_score": 68,
+  "drama_score": 67,
   "audio": {
     "silence_starts": [
       18.8,
@@ -58,6 +74,5 @@
     45.13,
     48.47,
     51.82
-  ],
-  "used_by": "ccf-20261218-31"
+  ]
 }

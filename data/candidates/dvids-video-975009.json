@@ -2,23 +2,39 @@
   "asset_id": "video:975009",
   "source": "dvids",
   "lane": "aviation_naval",
+  "matched_query": "Patriot live fire",
   "title": "B-Roll: Tenacious Archer 25 Patriot Live Fire Exercise Day One",
   "description": "KOROR, Palau — A Patriot Advanced Capability 2 Interceptor missile is fired from an M903 Patriot Launching Station assigned to Battery D, 1st Battalion, 1st Air Defense Artillery Regiment during the patriot live fire portion of Exercise Tenacious Archer 25 on Aug. 19, 2025. Exercise Tenacious Archer 25 is a training event designed to build interoperability, capacity, and relationships that deter aggression and promote peace through strength. The exercise sharpens the brigade’s ability to operate across multiple domains, reinforcing U.S. Army Pacific’s commitment to regional security and stability. (U.S. Army video by Capt. Frank Spatt)",
-  "credit": "U.S. Army video by Capt. Frank Spatt",
+  "keywords": "USARPAC, Asia-Pacific, USArmy, IAMD, AirDefense, TenaciousArcher25",
+  "date": "2025-08-19T00:00:00-04:00",
+  "date_published": "2025-08-26T23:32:05-04:00",
+  "branch": "Army",
+  "unit_name": "38th Air Defense Artillery Brigade",
+  "credit": "Capt. Frank Spatt",
+  "category": "B-Roll",
+  "virin": "250819-A-TR140-2360",
+  "location": {
+    "city": "Koror",
+    "state": "",
+    "country": "Palau",
+    "state_abbreviation": null,
+    "country_abbreviation": "PW"
+  },
   "page_url": "https://www.dvidshub.net/video/975009/b-roll-tenacious-archer-25-patriot-live-fire-exercise-day-one",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
-  "location_text": "KOROR, PW",
-  "info": "VIDEO INFO Date Taken: 08.19.2025 Date Posted: 08.26.2025 23:32 Category: B-Roll Video ID: 975009 VIRIN: 250819-A-TR140-2360 Filename: DOD_111255961 Length: 00:01:51 Location: KOROR, PW Video Analytics Downloads: 544 High-Res. Downloads: 544 PUBLIC DOMAIN   <img src=\"/images/public_domain_logo.png\" alt=\"copyr",
   "time_start": 0.0,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-975009",
-  "status": "passed_over",
-  "harvested_at": "2026-12-18T21:58:26Z",
+  "status": "new",
+  "harvested_at": "2026-12-31T17:19:49Z",
   "duration": 111.53,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/2508/DOD_111255961/DOD_111255961.mp4",
     "width": 1920,
-    "height": 1080
+    "height": 1080,
+    "bitrate": 0,
+    "size": 88187265
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -26,7 +42,7 @@
     21.5,
     54.43
   ],
-  "drama_score": 39,
+  "drama_score": 38,
   "audio": {
     "silence_starts": [
       0.0,
@@ -59,6 +75,5 @@
     93.68,
     100.62,
     107.56
-  ],
-  "pass_reason": "Distant Patriot launches mostly hidden in smoke; ccf-20261218-31 covers a Patriot live fire today"
+  ]
 }

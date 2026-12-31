@@ -1,26 +1,40 @@
 {
   "asset_id": "video:314613",
   "source": "dvids",
-  "lane": "rescue",
-  "matched_query": "editor slug scan",
+  "lane": "hazards",
+  "matched_query": "explosives",
   "title": "Puerto Rico Oil Tank Explosion",
   "description": "SAN JUAN, Puerto Rico -- The Coast Guard conducts an overflight of a fire near San Juan, Friday, Oct. 23, 2009. The fire is from an explosion that occurred at the Caribbean Petroleum Corporation tank farm in Bayamï¿½n, Puerto Rico. Coast Guard video.",
-  "keywords": "",
-  "date": "10.23.2009",
-  "location": "SAN JUAN, PR",
-  "credit": "Video by , U.S. Coast Guard Atlantic Area",
-  "page_url": "https://www.dvidshub.net/video/314613",
+  "keywords": "CGVI",
+  "date": "2009-10-23T12:16:23-04:00",
+  "date_published": "2013-12-17T12:51:51-05:00",
+  "branch": "Coast Guard",
+  "unit_name": "U.S. Coast Guard Atlantic Area",
+  "credit": "Courtesy",
+  "category": "B-Roll",
+  "virin": null,
+  "location": {
+    "city": "San Juan",
+    "state": "",
+    "country": "Puerto Rico",
+    "state_abbreviation": null,
+    "country_abbreviation": "PR"
+  },
+  "page_url": "https://www.dvidshub.net/video/314613/puerto-rico-oil-tank-explosion",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
   "time_start": 0.0,
+  "aspect_ratio": "4:3",
   "id": "dvids-video-314613",
-  "status": "used",
-  "harvested_at": "2026-12-26T08:55:04Z",
-  "duration": 68.1,
+  "status": "new",
+  "harvested_at": "2026-12-31T17:19:19Z",
+  "duration": 68.17,
   "source_file": {
     "src": "https://d34w7g4gy10iej.cloudfront.net/video/1312/DOD_101055531/DOD_101055531.mp4",
     "width": 720,
-    "height": 480
+    "height": 480,
+    "bitrate": 3355,
+    "size": 29482375
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -31,31 +45,31 @@
   "drama_score": 100,
   "audio": {
     "silence_starts": [
-      64.1
+      0.0,
+      64.2
     ],
     "silence_ends": [
       4.1,
-      68.1
+      68.2
     ]
   },
   "sheet": "data/candidates/dvids-video-314613.jpg",
   "sheet_times": [
     2.11,
     6.34,
-    10.56,
-    14.79,
-    19.01,
-    23.24,
-    27.46,
-    31.69,
-    35.91,
-    40.14,
-    44.36,
-    48.59,
-    52.81,
-    57.04,
-    61.26,
-    65.49
-  ],
-  "used_by": "ccf-20261226-01"
+    10.57,
+    14.8,
+    19.03,
+    23.26,
+    27.49,
+    31.72,
+    35.95,
+    40.18,
+    44.41,
+    48.64,
+    52.87,
+    57.1,
+    61.33,
+    65.56
+  ]
 }
