@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261231-21",
-  "revision": 2,
+  "revision": 3,
   "candidate_id": "dvids-video-286482",
   "lane": "rescue",
   "story_type": "coast guard surfmen drive a motor lifeboat into heavy breaking surf, bow camera buried by a wave",
@@ -12,7 +12,7 @@
     "[tense] The wave stood up... and broke right over the bow.",
     "Off Barnegat Light, New Jersey, this Coast Guard lifeboat was driving INTO the surf.",
     "[measured pace] Its crew were surfmen, a small community of specialized heavy weather boat handlers.",
-    "A surfman reads each wave and keeps the bow pointed into it, because a breaker on the side can roll a boat over.",
+    "A surfman keeps the bow pointed into each wave, because a breaker on the side can roll a boat over.",
     "[building tension] Then the white water came over the top."
   ],
   "outcome": "[relieved] The bow climbed out, the water poured off, and the lifeboat kept going.",
@@ -38,43 +38,49 @@
     [
       {
         "start": 14.0,
-        "end": 16.7,
+        "end": 16.3,
         "layout": "crop",
         "crop_x": 0.75
       },
       {
         "start": 56.1,
-        "end": 58.8,
+        "end": 58.6,
         "layout": "crop",
         "crop_x": 0.45
       }
     ],
     [
       {
-        "start": 58.8,
-        "end": 61.6,
+        "start": 58.6,
+        "end": 61.1,
         "layout": "crop",
         "crop_x": 0.55
       },
       {
-        "start": 61.6,
-        "end": 64.0,
+        "start": 61.1,
+        "end": 63.4,
         "layout": "crop",
         "crop_x": 0.35
       }
     ],
     [
       {
-        "start": 145.0,
-        "end": 147.6,
+        "start": 144.4,
+        "end": 148.2,
         "layout": "crop",
-        "crop_x": 0.8
+        "crop_x": 0.6
       },
       {
-        "start": 147.6,
-        "end": 149.5,
+        "start": 63.4,
+        "end": 65.2,
         "layout": "crop",
-        "crop_x": 0.72
+        "crop_x": 0.35
+      },
+      {
+        "start": 16.3,
+        "end": 18.7,
+        "layout": "crop",
+        "crop_x": 0.75
       }
     ],
     [
