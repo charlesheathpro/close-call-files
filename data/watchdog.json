@@ -1,13 +1,14 @@
 {
- "at": "2026-12-31T10:29:04Z",
+ "at": "2026-12-31T14:50:00Z",
  "healthy": true,
  "numbers": {
-  "passed": 205,
-  "scheduled_next_48h": 30,
+  "passed": 210,
+  "scheduled_next_48h": 28,
   "needs_qa": 0,
   "needs_build": 0,
-  "scheduled_dec31_mt": 15,
-  "scheduled_jan1_mt": 15
+  "scheduled_dec31_et": 15,
+  "scheduled_jan1_et": 15,
+  "scheduled_jan2_et": 1
  },
- "note": "Upload, harvest, stats and builds all landed in the last 30 hours; no build errors; no auth or upload_error alerts."
+ "note": "Upload (12:01Z), harvest (13:15Z), builds and stats all landing; no build errors; no auth or upload_error alerts. Jan 2 slots fill from the 210 passed as the 48 h upload window opens."
 }
