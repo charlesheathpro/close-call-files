@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261231-17",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "dvids-video-896385",
   "lane": "aviation_naval",
   "story_type": "navy EOD team pushes a rubber raiding boat out of a C-130 ramp, then free falls after it over the sea, helmet cameras, splashdown",
@@ -12,7 +12,7 @@
     "[tense] Free fall over the coast of Spain... chasing their own boat.",
     "Their rubber raiding craft went out the back of the C-130 FIRST.",
     "[measured pace] The jumpers were from EODMU-8, a Navy bomb disposal unit.",
-    "A dropped boat rides down under its own parachutes.",
+    "[measured pace] Inside, the jumpers lined up toward the open ramp.",
     "[building tension] Then the team stepped off the ramp.",
     "Canopies opened high over the water."
   ],
@@ -30,7 +30,7 @@
         "crop_x": 0.5
       },
       {
-        "start": 41.5,
+        "start": 41.0,
         "end": 43.2,
         "layout": "crop",
         "crop_x": 0.45
@@ -38,14 +38,14 @@
     ],
     [
       {
-        "start": 17.5,
-        "end": 19.6,
+        "start": 17.45,
+        "end": 19.45,
         "layout": "crop",
         "crop_x": 0.5
       },
       {
-        "start": 21.0,
-        "end": 23.3,
+        "start": 14.0,
+        "end": 16.8,
         "layout": "crop",
         "crop_x": 0.5
       }
@@ -66,14 +66,14 @@
     ],
     [
       {
-        "start": 33.0,
+        "start": 33.2,
         "end": 35.6,
         "layout": "crop",
         "crop_x": 0.5
       },
       {
-        "start": 14.0,
-        "end": 16.8,
+        "start": 35.8,
+        "end": 38.2,
         "layout": "crop",
         "crop_x": 0.5
       }
@@ -81,7 +81,7 @@
     [
       {
         "start": 39.0,
-        "end": 41.5,
+        "end": 41.0,
         "layout": "crop",
         "crop_x": 0.5
       }
@@ -97,6 +97,12 @@
     [
       {
         "start": 53.0,
+        "end": 55.0,
+        "layout": "crop",
+        "crop_x": 0.5
+      },
+      {
+        "start": 55.0,
         "end": 57.3,
         "layout": "crop",
         "crop_x": 0.45
@@ -131,6 +137,18 @@
     {
       "claim": "Rubber raiding craft launched, then the team jumped",
       "source_quote": "EODMU-8 CRRC Launch and Jump Operations"
+    },
+    {
+      "claim": "Static line and free fall jumps after the CRRC deployed from a C-130",
+      "source_quote": "Mobile unit eight conducted static line and freefall jump operations following the deployment of a combat rubber rating craft or Crick from ac 130 over Roda Spain August 30"
+    },
+    {
+      "claim": "Launched out the back, team reached the boat, everyone safe",
+      "source_quote": "It worked out as planned , launched out the back . We were able to get to the boat , recover the boat ."
+    },
+    {
+      "claim": "Jumpers splash into the water (visible at source 55 to 57 s)",
+      "source_quote": "everybody was safe , everybody's jump went well"
     }
   ]
 }
