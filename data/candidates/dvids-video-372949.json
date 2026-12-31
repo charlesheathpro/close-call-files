@@ -2,30 +2,39 @@
   "asset_id": "video:372949",
   "source": "dvids",
   "lane": "aviation_naval",
-  "matched_query": {
-    "q": "editor rss"
-  },
+  "matched_query": "lightning strike aircraft",
   "title": "F-35C Joint Strike Fighter' USS Nimitz Flight Deck Ops",
   "description": "Sailors from USS Nimitz fuel and taxi the F-35C Lightning II carrier variant Joint Strike Fighter aboard the USS Nimitz (CVN 68) aircraft carrier off the coast of San Diego, November 4, 2014. The arrested landing is part of initial at-sea developmental testing expected to last two weeks. (U.S. Navy video by Mass Communication Specialist 1st Class Brett Cote / RELEASED)",
-  "keywords": "",
-  "date": "11.04.2014",
-  "credit": "Video by Petty Officer 1st Class Brett Cote, Fleet Combat Camera Pacific, via DVIDS (https://www.dvidshub.site/video/372949/f-35c-joint-strike-fighter-uss-nimitz-flight-deck-ops).",
+  "keywords": "Joint Strike Fighter, carrier landing, Fleet Combat Camera Pacific, F-35C Lightning II, MC1 Brett Cote, Naval Aviation History, First Carrier Landing, USS Nimitz (CVN 68)",
+  "date": "2014-11-04T00:00:00-05:00",
+  "date_published": "2014-11-07T17:16:46-05:00",
+  "branch": "Joint",
+  "unit_name": "Fleet Combat Camera Pacific",
+  "credit": "Petty Officer 1st Class Brett Cote",
+  "category": "B-Roll",
+  "virin": "141104-N-IP743-002",
+  "location": {
+    "city": "",
+    "state": "California",
+    "country": "United States",
+    "state_abbreviation": "CA",
+    "country_abbreviation": "US"
+  },
   "page_url": "https://www.dvidshub.net/video/372949/f-35c-joint-strike-fighter-uss-nimitz-flight-deck-ops",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
-  "location": {
-    "text": null
-  },
-  "virin": "141104-N-IP743-002",
-  "time_start": 0.0,
+  "time_start": 4.0587,
+  "aspect_ratio": "16:9",
   "id": "dvids-video-372949",
-  "status": "passed_over",
-  "harvested_at": "2026-12-04T09:11:05Z",
+  "status": "new",
+  "harvested_at": "2026-12-31T09:02:15Z",
   "duration": 305.45,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1411/DOD_102075391/DOD_102075391-1024x576-1769k.mp4",
-    "width": 1024,
-    "height": 576
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/1411/DOD_102075391/DOD_102075391.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 9080,
+    "size": 351134860
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -58,12 +67,12 @@
     225.12,
     234.23,
     250.95,
-    251.59,
+    251.58,
     268.77,
     284.35,
     291.46,
     298.46,
-    305.4
+    305.41
   ],
   "drama_score": 100,
   "audio": {
@@ -75,7 +84,7 @@
       219.9,
       224.1,
       251.0,
-      284.8
+      284.6
     ],
     "silence_ends": [
       4.1,
@@ -90,22 +99,21 @@
   },
   "sheet": "data/candidates/dvids-video-372949.jpg",
   "sheet_times": [
-    9.53,
-    28.59,
-    47.65,
-    66.71,
-    85.77,
-    104.83,
-    123.89,
-    142.95,
-    162.0,
-    181.06,
-    200.12,
-    219.18,
-    238.24,
-    257.3,
-    276.36,
-    295.42
-  ],
-  "pass_reason": "deck crew close-ups, no trap on screen"
+    13.46,
+    32.27,
+    51.07,
+    69.88,
+    88.68,
+    107.49,
+    126.3,
+    145.1,
+    163.91,
+    182.71,
+    201.52,
+    220.33,
+    239.13,
+    257.94,
+    276.74,
+    295.55
+  ]
 }
