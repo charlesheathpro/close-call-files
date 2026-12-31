@@ -1,24 +1,40 @@
 {
   "asset_id": "video:1033644",
   "source": "dvids",
-  "lane": "aviation_naval",
+  "lane": "rescue",
+  "matched_query": "hoist",
   "title": "Hoist Operations",
   "description": "The Maine National Guard conducts hoist operations in Montenegro.",
-  "credit": "",
+  "keywords": "Maine National Guard",
+  "date": "2026-09-18T00:00:00-04:00",
+  "date_published": "2026-12-17T10:29:53-05:00",
+  "branch": "Joint",
+  "unit_name": "Joint Force Headquarters - Maine National Guard",
+  "credit": "Lt. Col. Margaret St. Pierre",
+  "category": "B-Roll",
+  "virin": "260918-Z-DG846-1002",
+  "location": {
+    "city": "",
+    "state": "",
+    "country": "Montenegro",
+    "state_abbreviation": null,
+    "country_abbreviation": "ME"
+  },
   "page_url": "https://www.dvidshub.net/video/1033644/hoist-operations",
   "via": "DVIDS",
   "license": "Public domain (U.S. government work)",
-  "location_text": "ME",
-  "info": "VIDEO INFO Date Taken: 09.18.2026 Date Posted: 12.17.2026 10:29 Category: B-Roll Video ID: 1033644 VIRIN: 260918-Z-DG846-1002 Filename: DOD_112224236 Length: 00:02:12 Location: ME Video Analytics Downloads: 1 High-Res. Downloads: 1 PUBLIC DOMAIN   <img src=\"/images/public_domain_logo.png\" alt=\"copyright logo\"",
   "time_start": 0.0,
+  "aspect_ratio": "4:3",
   "id": "dvids-video-1033644",
-  "status": "passed_over",
-  "harvested_at": "2026-12-18T20:47:29Z",
+  "status": "new",
+  "harvested_at": "2026-12-31T16:52:18Z",
   "duration": 132.83,
   "source_file": {
-    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112224236/DOD_112224236.mp4",
-    "width": 640,
-    "height": 480
+    "src": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112224236/DOD_112224236-1920x1080-9000k.mp4",
+    "width": 1920,
+    "height": 1080,
+    "bitrate": 0,
+    "size": 81630134
   },
   "transcript_source": "whisper",
   "transcript": [],
@@ -49,6 +65,5 @@
     111.66,
     119.93,
     128.2
-  ],
-  "pass_reason": "640x480 distant hoist drill specks against sky, no danger"
+  ]
 }
