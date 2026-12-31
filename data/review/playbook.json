@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-31T03:50:31Z",
+  "at": "2026-12-31T10:29:10Z",
   "mature": 576,
   "features": [
     {
@@ -25,7 +25,7 @@
     {
       "feature": "story: helmet cam chase of a low-profile smuggling boat, boarder steps across, cocaine bales in the hold",
       "n": 1,
-      "effect": 0.47
+      "effect": 0.48
     },
     {
       "feature": "story: helicopter follows a suspected drug boat carving circles at sea",
@@ -528,6 +528,11 @@
       "effect": 0.15
     },
     {
+      "feature": "story: helicopters drop water on a river ice jam to stop a city flood",
+      "n": 1,
+      "effect": 0.15
+    },
+    {
       "feature": "story: man in floodwater among submerged cars, rescuer lowered on the cable, hoist into the helicopter",
       "n": 1,
       "effect": 0.15
@@ -579,11 +584,6 @@
     },
     {
       "feature": "story: helicopter hoist from a cargo ship in twenty-foot swells and gale winds",
-      "n": 1,
-      "effect": 0.14
-    },
-    {
-      "feature": "story: helicopters drop water on a river ice jam to stop a city flood",
       "n": 1,
       "effect": 0.14
     },
@@ -743,11 +743,6 @@
       "effect": 0.1
     },
     {
-      "feature": "story: hiker stuck overnight on a frozen mountain, black hawk hoist through ice-covered trees",
-      "n": 1,
-      "effect": 0.1
-    },
-    {
       "feature": "story: hurricane hoist",
       "n": 1,
       "effect": 0.1
@@ -774,6 +769,11 @@
     },
     {
       "feature": "story: giant rift across an antarctic ice shelf, iceberg breaks off",
+      "n": 1,
+      "effect": 0.09
+    },
+    {
+      "feature": "story: hiker stuck overnight on a frozen mountain, black hawk hoist through ice-covered trees",
       "n": 1,
       "effect": 0.09
     },
@@ -858,11 +858,6 @@
       "effect": 0.08
     },
     {
-      "feature": "story: warship missile shoots down a falling satellite",
-      "n": 1,
-      "effect": 0.08
-    },
-    {
       "feature": "story: wingless research plane dropped from a b-52, glides to a lakebed landing",
       "n": 1,
       "effect": 0.08
@@ -919,6 +914,11 @@
     },
     {
       "feature": "story: trapped dog",
+      "n": 1,
+      "effect": 0.07
+    },
+    {
+      "feature": "story: warship missile shoots down a falling satellite",
       "n": 1,
       "effect": 0.07
     },
@@ -1253,11 +1253,6 @@
       "effect": 0.01
     },
     {
-      "feature": "spacecraft or test story",
-      "n": 72,
-      "effect": 0.01
-    },
-    {
       "feature": "story: black hawks sling one-ton sandbags into a washing-out dam",
       "n": 1,
       "effect": 0.01
@@ -1320,6 +1315,11 @@
     {
       "feature": "music: hazards",
       "n": 66,
+      "effect": 0.0
+    },
+    {
+      "feature": "spacecraft or test story",
+      "n": 72,
       "effect": 0.0
     },
     {
@@ -1953,11 +1953,6 @@
       "effect": -0.07
     },
     {
-      "feature": "story: frozen football smashed to show spacecraft launch and cold tests",
-      "n": 1,
-      "effect": -0.07
-    },
-    {
       "feature": "story: helicopter hoist beside a cruise ship in heavy seas, infrared",
       "n": 1,
       "effect": -0.07
@@ -2019,6 +2014,11 @@
     },
     {
       "feature": "story: diver stranded more than forty hours on a remote island shore, basket hoist off a rocky beach, door camera",
+      "n": 1,
+      "effect": -0.08
+    },
+    {
+      "feature": "story: frozen football smashed to show spacecraft launch and cold tests",
       "n": 1,
       "effect": -0.08
     },
@@ -2608,11 +2608,6 @@
       "effect": -0.19
     },
     {
-      "feature": "lane: hazards",
-      "n": 51,
-      "effect": -0.2
-    },
-    {
       "feature": "length 45 s or more",
       "n": 108,
       "effect": -0.2
@@ -2658,6 +2653,11 @@
       "effect": -0.2
     },
     {
+      "feature": "lane: hazards",
+      "n": 51,
+      "effect": -0.21
+    },
+    {
       "feature": "story: air force and airport firefighters attack a burning aircraft mockup in a pool of fuel fire, annual certification",
       "n": 1,
       "effect": -0.21
@@ -2676,6 +2676,11 @@
       "feature": "story: uncrewed moon mission, launch to splashdown",
       "n": 1,
       "effect": -0.21
+    },
+    {
+      "feature": "lane: rescue",
+      "n": 282,
+      "effect": -0.22
     },
     {
       "feature": "story: boat fully on fire at night, coast guard and fire crews hose it from the water, it sinks",
@@ -2701,11 +2706,6 @@
       "feature": "story: sailboat torn apart in a hurricane far offshore, cargo ship takes the crew off",
       "n": 1,
       "effect": -0.22
-    },
-    {
-      "feature": "lane: rescue",
-      "n": 282,
-      "effect": -0.23
     },
     {
       "feature": "story: father and two sons in the water after their boat capsized off hawaii, helicopter hoist camera and outside view",
@@ -2768,12 +2768,12 @@
       "effect": -0.27
     },
     {
-      "feature": "story: drug sub crew floods their own semi-submersible in heavy seas, it sinks under them, cutter boat crew pulls four from the water",
+      "feature": "story: long-range bering sea hoist from a 147-foot fishing vessel underway, filmed from a second aircraft",
       "n": 1,
-      "effect": -0.28
+      "effect": -0.27
     },
     {
-      "feature": "story: long-range bering sea hoist from a 147-foot fishing vessel underway, filmed from a second aircraft",
+      "feature": "story: drug sub crew floods their own semi-submersible in heavy seas, it sinks under them, cutter boat crew pulls four from the water",
       "n": 1,
       "effect": -0.28
     },
@@ -2953,14 +2953,14 @@
       "effect": -0.45
     },
     {
-      "feature": "story: typhoon flood: hoist camera over a flooded alaska village, basket hoists, cabin fills with survivors",
+      "feature": "story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out",
       "n": 1,
       "effect": -0.45
     },
     {
-      "feature": "story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out",
+      "feature": "story: typhoon flood: hoist camera over a flooded alaska village, basket hoists, cabin fills with survivors",
       "n": 1,
-      "effect": -0.45
+      "effect": -0.46
     },
     {
       "feature": "story: dog hoist from sinking boat",
@@ -2977,37 +2977,37 @@
     {
       "short_id": "ccf-20261119-10",
       "title": "Raft in heavy seas, 40 miles out",
-      "views": 174738.0,
+      "views": 174740.0,
       "ret": 102.10999999999999,
-      "score": 2.473
+      "score": 2.474
     },
     {
       "short_id": "ccf-20261217-17",
       "title": "Recon Marines free fall into the sea",
       "views": 84579.0,
       "ret": 99.35,
-      "score": 2.229
+      "score": 2.231
     },
     {
       "short_id": "ccf-20261212-04",
       "title": "A-10 lands on a Michigan highway",
-      "views": 39641.0,
+      "views": 39646.0,
       "ret": 107.46,
-      "score": 2.06
+      "score": 2.061
     },
     {
       "short_id": "ccf-20261202-04",
       "title": "Go-fast boat chased with 20,000 lb of drugs",
-      "views": 117893.0,
+      "views": 117900.0,
       "ret": 84.39,
-      "score": 2.051
+      "score": 2.052
     },
     {
       "short_id": "ccf-20261217-16",
       "title": "Helmet cam chase of a low profile boat",
       "views": 78515.0,
       "ret": 86.51,
-      "score": 1.896
+      "score": 1.897
     }
   ],
   "bottom": [
@@ -3016,35 +3016,35 @@
       "title": "Moon rover fixed with a map and tape",
       "views": 51.0,
       "ret": 47.77,
-      "score": -1.782
+      "score": -1.783
     },
     {
       "short_id": "ccf-20261203-33",
       "title": "Warship on fire at the pier",
       "views": 32.0,
       "ret": 56.96,
-      "score": -1.789
+      "score": -1.79
     },
     {
       "short_id": "ccf-20261220-16",
       "title": "Hoisted out of a flooded Alaska village",
       "views": 100.0,
       "ret": 32.05,
-      "score": -1.816
+      "score": -1.817
     },
     {
       "short_id": "ccf-20261101-07",
       "title": "Dog hoisted from a sinking catamaran",
       "views": 14.0,
       "ret": 67.2,
-      "score": -1.906
+      "score": -1.908
     },
     {
       "short_id": "ccf-20261123-03",
       "title": "Fishing boat ablaze 85 miles out",
       "views": 4.0,
       "ret": 17.27,
-      "score": -3.27
+      "score": -3.272
     }
   ],
   "query_weights": {
@@ -3089,7 +3089,7 @@
     "motor lifeboat surf": 0.98,
     "ejection": 1.0,
     "flight test": 0.89,
-    "engine test fire": 0.89,
+    "engine test fire": 0.88,
     "survivors": 0.89,
     "launch": 0.86,
     "rocket landing": 0.93,
@@ -3131,7 +3131,7 @@
     "Hurricane Harvey rescue": 1.03,
     "ice rescue": 1.18,
     "aerial refueling": 1.07,
-    "Palisades fire": 0.98,
+    "Palisades fire": 0.97,
     "launch B-roll": 0.92,
     "demolition charge": 1.28,
     "mine clearing line charge": 0.93,
@@ -3147,14 +3147,14 @@
     "manual": 1.01,
     "editor web search": 1.25,
     "editor nasa search (long video, added by hand)": 1.09,
-    "manual web search": 1.39,
+    "manual web search": 1.4,
     "hand": 1.16,
     "hand-harvest": 1.07,
     "Air Station Elizabeth City rescue": 0.86,
     "Air Station Corpus Christi rescue": 0.89,
     "Air Station Sitka rescue": 1.07,
     "ice breaking": 1.0,
-    "drug interdiction": 1.07,
+    "drug interdiction": 1.06,
     "Air Station Astoria rescue": 0.99,
     "Navy flight deck": 1.11,
     "Saturn V launch": 0.87,
@@ -3248,26 +3248,6 @@
   },
   "qa_rejections_7d": [
     {
-      "short_id": "ccf-20261228-03",
-      "notes": "Routine science launch with no danger or turn: a static fairing shot at 21.1s and a booster-cam flame shot held over 45.7 to 47.1s. Clean, but it would not stop a scroll and adds a fifth Falcon launch to the queue."
-    },
-    {
-      "short_id": "ccf-20261228-05",
-      "notes": "Striking deep-space separation open, but 15.1 to 27.5s is one static shot of the stage shrinking (12 seconds, no cuts) and the source clip has no other footage to fill it. Calm, no turn."
-    },
-    {
-      "short_id": "ccf-20261228-06",
-      "notes": "Clean booster-cam landing on the droneship, but it is the same story and hook pattern as ccf-20261228-02 in this batch and the Falcon booster landings already passed (Dec 4-27, Dec 25-08). Too interchangeable to publish."
-    },
-    {
-      "short_id": "ccf-20261228-07",
-      "notes": "Routine CRS-22 cargo launch from the booster cam; the 10.9 to 23.9s stretch is soft, blurry pad and tracking footage and the 36.9/38.3s frames repeat one shot. Same booster-cam pattern as -02 and -06."
-    },
-    {
-      "short_id": "ccf-20261228-09",
-      "notes": "Opens on a washed-out glare blob rather than action, reuses the same booster-cam flame shot at 27.0 and 28.4s, and is another routine CRS cargo separation like -07."
-    },
-    {
       "short_id": "ccf-20261228-10",
       "notes": "Strong cold open on the floe, but 12 s in the middle is one static wide shot of a dot in the water, and the story is a calm training hoist with no danger on screen. Source is too short to recut; dropped."
     },
@@ -3306,10 +3286,28 @@
     {
       "short_id": "ccf-20261230-16",
       "notes": "Training drill on the Wando River with mock runaway and instructor boats filmed small from high above; no visible danger and the boats are specks in most frames. Fails the viral bar."
+    },
+    {
+      "short_id": "ccf-20261230-17",
+      "notes": "Same SpaceX In-Flight Abort story already on the channel as ccf-20261121-15 ('Rocket broke apart, capsule escaped'), with the same fireball hook. A repeat cannot be fixed by a re-cut."
+    },
+    {
+      "short_id": "ccf-20261230-18",
+      "notes": "The pad abort leap never shows: the opener and most shots are a pale, distant capsule against haze, the 'engines fired in unison' line plays over a single-engine ground test, and this same event was dropped on Nov 22 (ccf-20261122-01) for the same weak footage."
+    },
+    {
+      "short_id": "ccf-20261230-19",
+      "notes": "Story is real but the source is soft, interlaced SD aerial video throughout, the 19 to 23 s shots carry a letterbox artifact, and the danger reads only as thin pump streams. Too blurry to stop a scroll; no swap fixes the source."
+    },
+    {
+      "short_id": "ccf-20261231-04",
+      "notes": "Routine hoist off a grounded boat: overhead door-camera footage with little visible danger, the hook card covers the operator, and 44 seconds is not earned."
+    },
+    {
+      "short_id": "ccf-20261231-08",
+      "notes": "Grainy 2018 hoist-camera footage of a calm hoist; the figure standing in the river is likely the rescue swimmer, so the 'found standing in a river' hook is not plainly supported by the release."
     }
   ],
   "config_changed_at": "2026-12-31T03:50:31Z",
-  "changed": [
-    "query weights for 192 searches"
-  ]
+  "changed": []
 }
