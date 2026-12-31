@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261231-06",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "dvids-video-426892",
   "lane": "aviation_naval",
   "story_type": "stealth fighter arrested landings on a rain-soaked carrier deck during sea trials, close blur past the camera",
@@ -22,14 +22,14 @@
   "line_shots": [
     [
       {
-        "start": 25.4,
-        "end": 27.4,
+        "start": 24.6,
+        "end": 26.7,
         "layout": "crop",
-        "crop_x": 0.5
+        "crop_x": 0.4
       },
       {
-        "start": 27.4,
-        "end": 29.6,
+        "start": 26.7,
+        "end": 29.0,
         "layout": "crop",
         "crop_x": 0.45
       }
@@ -88,10 +88,10 @@
         "crop_x": 0.5
       },
       {
-        "start": 43.0,
-        "end": 45.4,
+        "start": 21.5,
+        "end": 23.9,
         "layout": "crop",
-        "crop_x": 0.3
+        "crop_x": 0.35
       }
     ],
     [
@@ -106,23 +106,17 @@
         "end": 20.7,
         "layout": "crop",
         "crop_x": 0.6
-      },
-      {
-        "start": 45.4,
-        "end": 47.8,
-        "layout": "crop",
-        "crop_x": 0.3
       }
     ]
   ],
   "keep_source_audio": true,
   "cold_open": {
-    "start": 25.6,
-    "end": 26.9
+    "start": 26.9,
+    "end": 28.2
   },
   "impacts": [
     {
-      "source": 26.3
+      "source": 27.1
     }
   ],
   "title": "F-35C traps on a rain-soaked carrier",
