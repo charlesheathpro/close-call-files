@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261231-13",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "dvids-video-399264",
   "lane": "aviation_naval",
   "story_type": "giant heavy lift ship carrying a whole offshore oil rig on its deck, escorted to anchor by a ring of patrol boats, aerial",
@@ -72,8 +72,8 @@
       {
         "start": 25.0,
         "end": 27.6,
-        "layout": "fit",
-        "crop_x": 0.5
+        "layout": "crop",
+        "crop_x": 0.45
       },
       {
         "start": 28.0,

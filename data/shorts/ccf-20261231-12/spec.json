@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261231-12",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "dvids-video-740126",
   "lane": "rescue",
   "story_type": "search plane hunting for other boaters spots two people in a life raft offshore, good samaritan boat picks them up, aircraft camera",
@@ -12,7 +12,7 @@
     "[tense] Two boaters in a life raft... five miles off Florida's Gulf Coast.",
     "[measured pace] The Coast Guard plane overhead wasn't even looking for them. Its crew was searching for two OTHER overdue boaters.",
     "Search planes fly a set pattern of long parallel legs, so every strip of water gets a look.",
-    "[building tension] The crew marked the raft, and a good Samaritan boat came alongside."
+    "[building tension] Then a good Samaritan boat came alongside the raft."
   ],
   "outcome": "[relieved] The good Samaritan took both of them aboard and back to the Port of Hudson Marina.",
   "location_card": {
@@ -22,8 +22,8 @@
   "line_shots": [
     [
       {
-        "start": 1.0,
-        "end": 2.3,
+        "start": 0.8,
+        "end": 2.9,
         "layout": "crop",
         "crop_x": 0.52
       },
@@ -104,7 +104,10 @@
     ]
   ],
   "keep_source_audio": false,
-  "cold_open": false,
+  "cold_open": {
+    "start": 22.0,
+    "end": 23.4
+  },
   "title": "Life raft spotted 5 miles off Florida",
   "description": "A Coast Guard Air Station Clearwater C-130J crew searching for two other overdue boaters spotted two people in a life raft five miles off Caladesi Island, Florida, on Feb. 19, 2020. A good Samaritan picked them up.\n\nFootage: U.S. Coast Guard video by Air Station Clearwater, via DVIDS: https://www.dvidshub.net/video/740126/coast-guard-locates-two-boaters-life-raft-off-florida-gulf-coast\nPublic domain U.S. government footage. Close Call Files is independent and is not affiliated with or endorsed by the U.S. government, the Department of Defense or any military branch.\n\n#shorts #coastguard #liferaft #florida",
   "tags": [
