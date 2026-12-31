@@ -1,14 +1,1 @@
-{
- "at": "2026-12-31T14:50:00Z",
- "healthy": true,
- "numbers": {
-  "passed": 210,
-  "scheduled_next_48h": 28,
-  "needs_qa": 0,
-  "needs_build": 0,
-  "scheduled_dec31_et": 15,
-  "scheduled_jan1_et": 15,
-  "scheduled_jan2_et": 1
- },
- "note": "Upload (12:01Z), harvest (13:15Z), builds and stats all landing; no build errors; no auth or upload_error alerts. Jan 2 slots fill from the 210 passed as the 48 h upload window opens."
-}
+{"at": "2026-12-31T18:33:11Z", "healthy": true, "numbers": {"dropped": 412, "uploaded": 647, "passed": 206, "scheduled_next_48h": 30, "scheduled_by_mt_day": {"2026-12-31": 15, "2027-01-01": 15, "2027-01-02": 7}}, "notes": "QA run: upload, harvest, build, stats all landed in the last 30 h; no build errors; 0 alerts in 24 h; 206 passed waiting."}
