@@ -1,17 +1,19 @@
 {
- "at": "2026-12-30T22:20:39Z",
+ "at": "2026-12-31T02:32:11Z",
  "healthy": true,
  "numbers": {
-  "passed": 195,
+  "passed": 197,
   "scheduled_next_48h": 30,
-  "needs_qa": 0,
+  "needs_qa": 7,
   "needs_build": 0,
-  "build_failed": 0,
-  "scheduled_today_et": 15,
-  "scheduled_tomorrow_et": 15,
-  "scheduled_day_after_et": 11,
-  "last_upload": "2026-12-30T22:14Z",
-  "last_harvest": "2026-12-30T17:50Z"
+  "build_failed": 1,
+  "scheduled_dec31_mt": 15,
+  "scheduled_jan1_mt": 14,
+  "last_upload": "2026-12-31T01:14Z",
+  "last_harvest": "2026-12-30T17:50Z",
+  "last_stats": "2026-12-30T21:38Z"
  },
- "fixed": []
+ "fixed": [
+  "ccf-20261230-11 failed starts_talking (0.37 s); reworded opening line and rebuilt, voice now starts at 0.13 s"
+ ]
 }
