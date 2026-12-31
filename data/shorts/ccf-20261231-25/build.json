@@ -1,16 +1,16 @@
 {
   "short_id": "ccf-20261231-25",
-  "revision": 2,
+  "revision": 3,
   "status": "ok",
-  "built_at": "2026-12-31T22:35:43Z",
-  "duration": 30.09,
+  "built_at": "2026-12-31T22:39:22Z",
+  "duration": 30.81,
   "source_resolution": "1280x720",
   "voice": "elevenlabs",
   "style": {
     "name": "pop-v2",
     "hook_card": "A line of charges",
     "cold_open": null,
-    "push_ins": 1,
+    "push_ins": 0,
     "impacts": [
       {
         "t": 0.55,
@@ -20,7 +20,7 @@
         "label": null
       },
       {
-        "t": 25.05,
+        "t": 25.55,
         "x": 0.5,
         "y": 0.45,
         "r": 0.14,
@@ -30,7 +30,7 @@
     "sfx": [
       [
         "whoosh",
-        2.83
+        2.77
       ],
       [
         "whoosh",
@@ -38,31 +38,35 @@
       ],
       [
         "whoosh",
-        9.27
+        9.3
       ],
       [
         "whoosh",
-        12.27
+        12.43
       ],
       [
         "whoosh",
-        15.27
+        15.57
       ],
       [
         "whoosh",
-        17.77
+        18.0
       ],
       [
         "whoosh",
-        20.27
+        20.43
       ],
       [
         "whoosh",
-        22.53
+        22.87
       ],
       [
         "whoosh",
-        26.8
+        27.17
+      ],
+      [
+        "whoosh",
+        29.37
       ],
       [
         "impact",
@@ -70,7 +74,7 @@
       ],
       [
         "impact",
-        25.05
+        25.55
       ]
     ],
     "loop_hold": true
@@ -78,8 +82,8 @@
   "timeline": [
     {
       "text": "A line of charges went off at once.",
-      "start": 0.183,
-      "end": 2.45,
+      "start": 0.13,
+      "end": 2.41,
       "words": [
         {
           "w": "A",
@@ -118,82 +122,82 @@
         },
         {
           "w": "once.",
-          "s": 1.73,
-          "e": 2.45
+          "s": 1.81,
+          "e": 2.41
         }
       ]
     },
     {
       "text": "Fort Carson, Colorado, November 2011. Combat engineers from the 4th Infantry Division.",
-      "start": 2.77,
-      "end": 8.81,
+      "start": 2.69,
+      "end": 8.73,
       "words": [
         {
           "w": "Fort",
-          "s": 2.77,
-          "e": 3.01
+          "s": 2.69,
+          "e": 2.93
         },
         {
           "w": "Carson,",
-          "s": 3.13,
-          "e": 3.49
+          "s": 3.01,
+          "e": 3.41
         },
         {
           "w": "Colorado,",
-          "s": 3.81,
-          "e": 4.37
+          "s": 3.69,
+          "e": 4.21
         },
         {
           "w": "November",
-          "s": 4.45,
-          "e": 4.77
+          "s": 4.29,
+          "e": 4.61
         },
         {
           "w": "2011.",
-          "s": 4.85,
-          "e": 5.77
+          "s": 4.69,
+          "e": 5.89
         },
         {
           "w": "Combat",
-          "s": 6.05,
-          "e": 6.45
+          "s": 6.09,
+          "e": 6.29
         },
         {
           "w": "engineers",
-          "s": 6.53,
-          "e": 7.09
+          "s": 6.37,
+          "e": 6.93
         },
         {
           "w": "from",
+          "s": 7.01,
+          "e": 7.09
+        },
+        {
+          "w": "the",
           "s": 7.17,
           "e": 7.25
         },
         {
-          "w": "the",
-          "s": 7.29,
-          "e": 7.37
-        },
-        {
           "w": "4th",
-          "s": 7.41,
-          "e": 7.57
+          "s": 7.33,
+          "e": 7.49
         },
         {
           "w": "Infantry",
-          "s": 7.73,
-          "e": 8.13
+          "s": 7.57,
+          "e": 7.97
         },
         {
           "w": "Division.",
-          "s": 8.37,
-          "e": 8.81
+          "s": 8.05,
+          "e": 8.73
         }
       ]
     },
     {
       "text": "Back from Afghanistan, they had two days of classroom instruction before this day of hands on practice.",
       "start": 9.09,
-      "end": 14.85,
+      "end": 15.17,
       "words": [
         {
           "w": "Back",
@@ -228,315 +232,315 @@
         {
           "w": "days",
           "s": 11.17,
-          "e": 11.33
+          "e": 11.41
         },
         {
           "w": "of",
-          "s": 11.41,
-          "e": 11.49
+          "s": 11.49,
+          "e": 11.57
         },
         {
           "w": "classroom",
-          "s": 11.57,
+          "s": 11.73,
           "e": 11.97
         },
         {
           "w": "instruction",
-          "s": 12.29,
+          "s": 12.05,
           "e": 12.61
         },
         {
           "w": "before",
           "s": 12.69,
-          "e": 12.93
+          "e": 13.01
         },
         {
           "w": "this",
-          "s": 13.01,
-          "e": 13.09
-        },
-        {
-          "w": "day",
-          "s": 13.17,
+          "s": 13.09,
           "e": 13.25
         },
         {
-          "w": "of",
+          "w": "day",
           "s": 13.33,
           "e": 13.41
         },
         {
-          "w": "hands",
+          "w": "of",
           "s": 13.49,
-          "e": 13.65
+          "e": 13.57
+        },
+        {
+          "w": "hands",
+          "s": 13.65,
+          "e": 13.89
         },
         {
           "w": "on",
-          "s": 13.73,
-          "e": 13.89
+          "s": 13.97,
+          "e": 14.05
         },
         {
           "w": "practice.",
           "s": 14.13,
-          "e": 14.85
+          "e": 15.17
         }
       ]
     },
     {
       "text": "They worked on demolition knots, explosive assembly and strategic placement.",
-      "start": 14.93,
-      "end": 19.73,
+      "start": 15.25,
+      "end": 19.89,
       "words": [
         {
           "w": "They",
-          "s": 14.93,
-          "e": 15.09
-        },
-        {
-          "w": "worked",
-          "s": 15.21,
+          "s": 15.25,
           "e": 15.33
         },
         {
+          "w": "worked",
+          "s": 15.45,
+          "e": 15.57
+        },
+        {
           "w": "on",
-          "s": 15.41,
-          "e": 15.49
+          "s": 15.65,
+          "e": 15.73
         },
         {
           "w": "demolition",
-          "s": 15.57,
-          "e": 16.05
+          "s": 15.85,
+          "e": 16.29
         },
         {
           "w": "knots,",
-          "s": 16.13,
-          "e": 16.69
+          "s": 16.37,
+          "e": 16.93
         },
         {
           "w": "explosive",
-          "s": 16.81,
-          "e": 17.25
+          "s": 17.01,
+          "e": 17.57
         },
         {
           "w": "assembly",
-          "s": 17.33,
-          "e": 17.81
+          "s": 17.89,
+          "e": 18.21
         },
         {
           "w": "and",
-          "s": 18.05,
-          "e": 18.13
+          "s": 18.25,
+          "e": 18.33
         },
         {
           "w": "strategic",
-          "s": 18.21,
-          "e": 18.69
+          "s": 18.37,
+          "e": 18.85
         },
         {
           "w": "placement.",
-          "s": 18.77,
-          "e": 19.73
+          "s": 18.93,
+          "e": 19.89
         }
       ]
     },
     {
       "text": "A time fuse burns at a known rate, so the crew can get clear first.",
-      "start": 19.81,
-      "end": 24.13,
+      "start": 19.97,
+      "end": 24.45,
       "words": [
         {
           "w": "A",
-          "s": 19.81,
-          "e": 19.89
+          "s": 19.97,
+          "e": 20.05
         },
         {
           "w": "time",
-          "s": 20.01,
-          "e": 20.13
+          "s": 20.21,
+          "e": 20.37
         },
         {
           "w": "fuse",
-          "s": 20.29,
-          "e": 20.53
+          "s": 20.45,
+          "e": 20.77
         },
         {
           "w": "burns",
-          "s": 20.61,
-          "e": 20.93
+          "s": 20.89,
+          "e": 21.09
         },
         {
           "w": "at",
-          "s": 20.97,
-          "e": 21.05
+          "s": 21.13,
+          "e": 21.21
         },
         {
           "w": "a",
-          "s": 21.09,
-          "e": 21.17
+          "s": 21.25,
+          "e": 21.33
         },
         {
           "w": "known",
-          "s": 21.17,
-          "e": 21.41
+          "s": 21.45,
+          "e": 21.57
         },
         {
           "w": "rate,",
-          "s": 21.49,
-          "e": 21.97
+          "s": 21.65,
+          "e": 22.263
         },
         {
           "w": "so",
-          "s": 22.05,
-          "e": 22.13
+          "s": 22.317,
+          "e": 22.397
         },
         {
           "w": "the",
-          "s": 22.21,
-          "e": 22.29
-        },
-        {
-          "w": "crew",
-          "s": 22.41,
+          "s": 22.45,
           "e": 22.53
         },
         {
+          "w": "crew",
+          "s": 22.65,
+          "e": 22.77
+        },
+        {
           "w": "can",
-          "s": 22.61,
-          "e": 22.69
+          "s": 22.85,
+          "e": 22.93
         },
         {
           "w": "get",
-          "s": 22.77,
-          "e": 22.85
-        },
-        {
-          "w": "clear",
-          "s": 22.93,
+          "s": 23.05,
           "e": 23.17
         },
         {
+          "w": "clear",
+          "s": 23.33,
+          "e": 23.49
+        },
+        {
           "w": "first.",
-          "s": 23.25,
-          "e": 24.13
+          "s": 23.69,
+          "e": 24.45
         }
       ]
     },
     {
       "text": "Then the next charge went UP.",
-      "start": 24.21,
-      "end": 26.05,
+      "start": 24.736,
+      "end": 26.45,
       "words": [
         {
           "w": "Then",
-          "s": 24.21,
-          "e": 24.37
+          "s": 24.736,
+          "e": 24.816
         },
         {
           "w": "the",
-          "s": 24.45,
-          "e": 24.53
+          "s": 24.85,
+          "e": 24.93
         },
         {
           "w": "next",
-          "s": 24.65,
-          "e": 24.77
+          "s": 25.05,
+          "e": 25.17
         },
         {
           "w": "charge",
-          "s": 24.85,
-          "e": 25.09
+          "s": 25.25,
+          "e": 25.57
         },
         {
           "w": "went",
-          "s": 25.17,
-          "e": 25.33
+          "s": 25.65,
+          "e": 25.73
         },
         {
           "w": "UP.",
-          "s": 25.45,
-          "e": 26.05
+          "s": 25.85,
+          "e": 26.45
         }
       ]
     },
     {
-      "text": "It was the loudest day of their training, and the one they had waited for.",
-      "start": 26.13,
-      "end": 29.89,
+      "text": "Every charge on the line went off, and it was their loudest day of training.",
+      "start": 26.53,
+      "end": 30.61,
       "words": [
         {
-          "w": "It",
-          "s": 26.13,
-          "e": 26.21
+          "w": "Every",
+          "s": 26.53,
+          "e": 26.85
         },
         {
-          "w": "was",
-          "s": 26.29,
-          "e": 26.37
+          "w": "charge",
+          "s": 27.01,
+          "e": 27.17
+        },
+        {
+          "w": "on",
+          "s": 27.21,
+          "e": 27.29
         },
         {
           "w": "the",
-          "s": 26.45,
-          "e": 26.61
+          "s": 27.33,
+          "e": 27.41
         },
         {
-          "w": "loudest",
-          "s": 26.69,
-          "e": 27.09
+          "w": "line",
+          "s": 27.53,
+          "e": 27.65
         },
         {
-          "w": "day",
-          "s": 27.17,
-          "e": 27.25
+          "w": "went",
+          "s": 27.73,
+          "e": 27.89
         },
         {
-          "w": "of",
-          "s": 27.29,
-          "e": 27.37
-        },
-        {
-          "w": "their",
-          "s": 27.41,
-          "e": 27.49
-        },
-        {
-          "w": "training,",
-          "s": 27.57,
-          "e": 28.263
+          "w": "off,",
+          "s": 27.97,
+          "e": 28.503
         },
         {
           "w": "and",
-          "s": 28.317,
-          "e": 28.397
+          "s": 28.557,
+          "e": 28.637
         },
         {
-          "w": "the",
-          "s": 28.45,
-          "e": 28.53
+          "w": "it",
+          "s": 28.65,
+          "e": 28.73
         },
         {
-          "w": "one",
-          "s": 28.61,
-          "e": 28.77
-        },
-        {
-          "w": "they",
-          "s": 28.85,
+          "w": "was",
+          "s": 28.77,
           "e": 28.93
         },
         {
-          "w": "had",
-          "s": 29.01,
-          "e": 29.09
+          "w": "their",
+          "s": 29.05,
+          "e": 29.17
         },
         {
-          "w": "waited",
-          "s": 29.17,
-          "e": 29.41
+          "w": "loudest",
+          "s": 29.21,
+          "e": 29.57
         },
         {
-          "w": "for.",
-          "s": 29.53,
+          "w": "day",
+          "s": 29.65,
+          "e": 29.73
+        },
+        {
+          "w": "of",
+          "s": 29.81,
           "e": 29.89
+        },
+        {
+          "w": "training.",
+          "s": 30.09,
+          "e": 30.61
         }
       ]
     }
@@ -548,15 +552,15 @@
     },
     "duration": {
       "ok": true,
-      "value": 30.1
+      "value": 30.8
     },
     "av_sync": {
       "ok": true,
-      "value": 0.01
+      "value": -0.01
     },
     "fits_narration": {
       "ok": true,
-      "value": 0.21
+      "value": 0.19
     },
     "loudness": {
       "ok": true,
@@ -586,6 +590,6 @@
   },
   "failed_checks": [],
   "render_sheet": "data/shorts/ccf-20261231-25/render_sheet.jpg",
-  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders-2/ccf-20261231-25-r2.mp4",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders-2/ccf-20261231-25-r3.mp4",
   "local_path": "/home/runner/work/_temp/ccf/ccf-20261231-25/ccf-20261231-25.mp4"
 }
