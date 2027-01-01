@@ -1,0 +1,695 @@
+{
+  "short_id": "ccf-20270101-03",
+  "revision": 1,
+  "status": "ok",
+  "built_at": "2027-01-01T13:08:57Z",
+  "duration": 38.41,
+  "source_resolution": "1920x1080",
+  "voice": "elevenlabs",
+  "style": {
+    "name": "pop-v2",
+    "hook_card": "Hovercraft across a fjord",
+    "cold_open": {
+      "start": 117.0,
+      "end": 118.3
+    },
+    "push_ins": 0,
+    "impacts": [
+      {
+        "t": 2.8,
+        "x": 0.5,
+        "y": 0.45,
+        "r": 0.14,
+        "label": null
+      },
+      {
+        "t": 18.933,
+        "x": 0.5,
+        "y": 0.45,
+        "r": 0.14,
+        "label": null
+      }
+    ],
+    "sfx": [
+      [
+        "riser",
+        2.8
+      ],
+      [
+        "whoosh",
+        1.3
+      ],
+      [
+        "whoosh",
+        4.57
+      ],
+      [
+        "whoosh",
+        7.83
+      ],
+      [
+        "whoosh",
+        10.6
+      ],
+      [
+        "whoosh",
+        13.37
+      ],
+      [
+        "whoosh",
+        16.13
+      ],
+      [
+        "whoosh",
+        18.43
+      ],
+      [
+        "whoosh",
+        20.73
+      ],
+      [
+        "whoosh",
+        23.03
+      ],
+      [
+        "whoosh",
+        25.13
+      ],
+      [
+        "whoosh",
+        27.23
+      ],
+      [
+        "whoosh",
+        29.33
+      ],
+      [
+        "whoosh",
+        31.93
+      ],
+      [
+        "whoosh",
+        34.53
+      ],
+      [
+        "whoosh",
+        36.87
+      ],
+      [
+        "impact",
+        2.8
+      ],
+      [
+        "impact",
+        18.93
+      ]
+    ],
+    "loop_hold": true
+  },
+  "timeline": [
+    {
+      "text": "A wall of spray across a Norwegian fjord... and inside it, a Navy hovercraft at full speed.",
+      "start": 0.13,
+      "end": 7.09,
+      "words": [
+        {
+          "w": "A",
+          "s": 0.13,
+          "e": 0.21
+        },
+        {
+          "w": "wall",
+          "s": 0.45,
+          "e": 0.69
+        },
+        {
+          "w": "of",
+          "s": 0.77,
+          "e": 0.85
+        },
+        {
+          "w": "spray",
+          "s": 0.93,
+          "e": 1.41
+        },
+        {
+          "w": "across",
+          "s": 1.49,
+          "e": 1.81
+        },
+        {
+          "w": "a",
+          "s": 1.89,
+          "e": 1.97
+        },
+        {
+          "w": "Norwegian",
+          "s": 2.09,
+          "e": 2.53
+        },
+        {
+          "w": "fjord...",
+          "s": 2.61,
+          "e": 3.65
+        },
+        {
+          "w": "and",
+          "s": 3.73,
+          "e": 3.81
+        },
+        {
+          "w": "inside",
+          "s": 3.89,
+          "e": 4.37
+        },
+        {
+          "w": "it,",
+          "s": 4.41,
+          "e": 4.85
+        },
+        {
+          "w": "a",
+          "s": 4.93,
+          "e": 5.09
+        },
+        {
+          "w": "Navy",
+          "s": 5.17,
+          "e": 5.41
+        },
+        {
+          "w": "hovercraft",
+          "s": 5.49,
+          "e": 6.05
+        },
+        {
+          "w": "at",
+          "s": 6.13,
+          "e": 6.29
+        },
+        {
+          "w": "full",
+          "s": 6.37,
+          "e": 6.53
+        },
+        {
+          "w": "speed.",
+          "s": 6.61,
+          "e": 7.09
+        }
+      ]
+    },
+    {
+      "text": "This was Trident Juncture, a multinational NATO exercise, and the 24th Marine Expeditionary Unit was coming ashore.",
+      "start": 7.73,
+      "end": 15.53,
+      "words": [
+        {
+          "w": "This",
+          "s": 7.73,
+          "e": 7.89
+        },
+        {
+          "w": "was",
+          "s": 7.97,
+          "e": 8.05
+        },
+        {
+          "w": "Trident",
+          "s": 8.21,
+          "e": 8.61
+        },
+        {
+          "w": "Juncture,",
+          "s": 8.69,
+          "e": 9.41
+        },
+        {
+          "w": "a",
+          "s": 9.49,
+          "e": 9.57
+        },
+        {
+          "w": "multinational",
+          "s": 9.69,
+          "e": 10.37
+        },
+        {
+          "w": "NATO",
+          "s": 10.45,
+          "e": 10.69
+        },
+        {
+          "w": "exercise,",
+          "s": 10.77,
+          "e": 11.73
+        },
+        {
+          "w": "and",
+          "s": 11.81,
+          "e": 11.89
+        },
+        {
+          "w": "the",
+          "s": 11.97,
+          "e": 12.05
+        },
+        {
+          "w": "24th",
+          "s": 12.21,
+          "e": 12.69
+        },
+        {
+          "w": "Marine",
+          "s": 12.77,
+          "e": 13.09
+        },
+        {
+          "w": "Expeditionary",
+          "s": 13.17,
+          "e": 13.89
+        },
+        {
+          "w": "Unit",
+          "s": 14.05,
+          "e": 14.21
+        },
+        {
+          "w": "was",
+          "s": 14.29,
+          "e": 14.53
+        },
+        {
+          "w": "coming",
+          "s": 14.65,
+          "e": 14.77
+        },
+        {
+          "w": "ashore.",
+          "s": 14.89,
+          "e": 15.53
+        }
+      ]
+    },
+    {
+      "text": "A hovercraft rides on a cushion of air inside that black rubber skirt, so it never has to stop at the waterline.",
+      "start": 15.88,
+      "end": 22.53,
+      "words": [
+        {
+          "w": "A",
+          "s": 15.88,
+          "e": 15.96
+        },
+        {
+          "w": "hovercraft",
+          "s": 15.97,
+          "e": 16.53
+        },
+        {
+          "w": "rides",
+          "s": 16.61,
+          "e": 16.93
+        },
+        {
+          "w": "on",
+          "s": 16.97,
+          "e": 17.05
+        },
+        {
+          "w": "a",
+          "s": 17.09,
+          "e": 17.17
+        },
+        {
+          "w": "cushion",
+          "s": 17.25,
+          "e": 17.57
+        },
+        {
+          "w": "of",
+          "s": 17.61,
+          "e": 17.69
+        },
+        {
+          "w": "air",
+          "s": 17.73,
+          "e": 17.97
+        },
+        {
+          "w": "inside",
+          "s": 18.17,
+          "e": 18.37
+        },
+        {
+          "w": "that",
+          "s": 18.45,
+          "e": 18.53
+        },
+        {
+          "w": "black",
+          "s": 18.61,
+          "e": 18.85
+        },
+        {
+          "w": "rubber",
+          "s": 18.93,
+          "e": 19.09
+        },
+        {
+          "w": "skirt,",
+          "s": 19.17,
+          "e": 19.89
+        },
+        {
+          "w": "so",
+          "s": 19.97,
+          "e": 20.05
+        },
+        {
+          "w": "it",
+          "s": 20.13,
+          "e": 20.29
+        },
+        {
+          "w": "never",
+          "s": 20.37,
+          "e": 20.61
+        },
+        {
+          "w": "has",
+          "s": 20.69,
+          "e": 20.85
+        },
+        {
+          "w": "to",
+          "s": 20.93,
+          "e": 21.01
+        },
+        {
+          "w": "stop",
+          "s": 21.13,
+          "e": 21.25
+        },
+        {
+          "w": "at",
+          "s": 21.29,
+          "e": 21.37
+        },
+        {
+          "w": "the",
+          "s": 21.41,
+          "e": 21.49
+        },
+        {
+          "w": "waterline.",
+          "s": 21.65,
+          "e": 22.53
+        }
+      ]
+    },
+    {
+      "text": "It slid straight up onto the grass. The ramp dropped, and Marines and Humvees came pouring OUT.",
+      "start": 22.61,
+      "end": 28.69,
+      "words": [
+        {
+          "w": "It",
+          "s": 22.61,
+          "e": 22.69
+        },
+        {
+          "w": "slid",
+          "s": 22.77,
+          "e": 23.09
+        },
+        {
+          "w": "straight",
+          "s": 23.17,
+          "e": 23.49
+        },
+        {
+          "w": "up",
+          "s": 23.57,
+          "e": 23.65
+        },
+        {
+          "w": "onto",
+          "s": 23.77,
+          "e": 23.89
+        },
+        {
+          "w": "the",
+          "s": 23.93,
+          "e": 24.01
+        },
+        {
+          "w": "grass.",
+          "s": 24.05,
+          "e": 24.85
+        },
+        {
+          "w": "The",
+          "s": 24.93,
+          "e": 25.01
+        },
+        {
+          "w": "ramp",
+          "s": 25.09,
+          "e": 25.33
+        },
+        {
+          "w": "dropped,",
+          "s": 25.41,
+          "e": 25.997
+        },
+        {
+          "w": "and",
+          "s": 26.023,
+          "e": 26.103
+        },
+        {
+          "w": "Marines",
+          "s": 26.13,
+          "e": 26.53
+        },
+        {
+          "w": "and",
+          "s": 26.61,
+          "e": 26.69
+        },
+        {
+          "w": "Humvees",
+          "s": 26.77,
+          "e": 27.17
+        },
+        {
+          "w": "came",
+          "s": 27.33,
+          "e": 27.49
+        },
+        {
+          "w": "pouring",
+          "s": 27.57,
+          "e": 27.89
+        },
+        {
+          "w": "OUT.",
+          "s": 27.97,
+          "e": 28.69
+        }
+      ]
+    },
+    {
+      "text": "By dusk they were still coming, one landing craft after another across the shore.",
+      "start": 28.77,
+      "end": 33.81,
+      "words": [
+        {
+          "w": "By",
+          "s": 28.77,
+          "e": 28.93
+        },
+        {
+          "w": "dusk",
+          "s": 29.01,
+          "e": 29.25
+        },
+        {
+          "w": "they",
+          "s": 29.33,
+          "e": 29.41
+        },
+        {
+          "w": "were",
+          "s": 29.53,
+          "e": 29.65
+        },
+        {
+          "w": "still",
+          "s": 29.73,
+          "e": 29.97
+        },
+        {
+          "w": "coming,",
+          "s": 30.13,
+          "e": 30.69
+        },
+        {
+          "w": "one",
+          "s": 30.77,
+          "e": 31.01
+        },
+        {
+          "w": "landing",
+          "s": 31.21,
+          "e": 31.41
+        },
+        {
+          "w": "craft",
+          "s": 31.57,
+          "e": 31.73
+        },
+        {
+          "w": "after",
+          "s": 31.81,
+          "e": 32.05
+        },
+        {
+          "w": "another",
+          "s": 32.25,
+          "e": 32.45
+        },
+        {
+          "w": "across",
+          "s": 32.53,
+          "e": 32.85
+        },
+        {
+          "w": "the",
+          "s": 32.89,
+          "e": 32.97
+        },
+        {
+          "w": "shore.",
+          "s": 33.01,
+          "e": 33.81
+        }
+      ]
+    },
+    {
+      "text": "The hovercraft put the Marines and their vehicles ashore at Alvund, Norway.",
+      "start": 33.89,
+      "end": 38.21,
+      "words": [
+        {
+          "w": "The",
+          "s": 33.89,
+          "e": 33.97
+        },
+        {
+          "w": "hovercraft",
+          "s": 34.13,
+          "e": 34.53
+        },
+        {
+          "w": "put",
+          "s": 34.61,
+          "e": 34.69
+        },
+        {
+          "w": "the",
+          "s": 34.77,
+          "e": 34.85
+        },
+        {
+          "w": "Marines",
+          "s": 34.97,
+          "e": 35.33
+        },
+        {
+          "w": "and",
+          "s": 35.37,
+          "e": 35.45
+        },
+        {
+          "w": "their",
+          "s": 35.49,
+          "e": 35.57
+        },
+        {
+          "w": "vehicles",
+          "s": 35.65,
+          "e": 36.05
+        },
+        {
+          "w": "ashore",
+          "s": 36.17,
+          "e": 36.53
+        },
+        {
+          "w": "at",
+          "s": 36.65,
+          "e": 36.77
+        },
+        {
+          "w": "Alvund,",
+          "s": 36.85,
+          "e": 37.41
+        },
+        {
+          "w": "Norway.",
+          "s": 37.53,
+          "e": 38.21
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 38.4
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.01
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.19
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.6
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.13
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20270101-03/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders-2/ccf-20270101-03-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20270101-03/ccf-20270101-03.mp4"
+}
