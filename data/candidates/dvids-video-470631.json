@@ -15,7 +15,7 @@
   "virin": "160619-A-BC699-001",
   "location": {
     "city": "Tapa",
-    "state": "Lääne-Virumaa",
+    "state": "L\u00e4\u00e4ne-Virumaa",
     "country": "Estonia",
     "state_abbreviation": "59",
     "country_abbreviation": "EE"
@@ -26,7 +26,7 @@
   "time_start": 0.0,
   "aspect_ratio": "16:9",
   "id": "dvids-video-470631",
-  "status": "new",
+  "status": "passed_over",
   "harvested_at": "2026-12-31T09:53:06Z",
   "duration": 354.71,
   "source_file": {
@@ -688,5 +688,6 @@
     298.86,
     321.0,
     343.14
-  ]
+  ],
+  "pass_reason": "artillery live fire, distant and interview heavy; howitzer Shorts keep failing QA"
 }
