@@ -1,0 +1,773 @@
+{
+  "short_id": "ccf-20261231-35",
+  "revision": 1,
+  "status": "ok",
+  "built_at": "2027-01-01T05:06:07Z",
+  "duration": 41.37,
+  "source_resolution": "1920x1080",
+  "voice": "elevenlabs",
+  "style": {
+    "name": "pop-v2",
+    "hook_card": "Two seconds to stop",
+    "cold_open": {
+      "start": 55.6,
+      "end": 56.9
+    },
+    "push_ins": 2,
+    "impacts": [
+      {
+        "t": 3.0,
+        "x": 0.5,
+        "y": 0.45,
+        "r": 0.14,
+        "label": null
+      },
+      {
+        "t": 4.467,
+        "x": 0.5,
+        "y": 0.45,
+        "r": 0.14,
+        "label": null
+      }
+    ],
+    "sfx": [
+      [
+        "riser",
+        3.0
+      ],
+      [
+        "whoosh",
+        1.3
+      ],
+      [
+        "whoosh",
+        5.23
+      ],
+      [
+        "whoosh",
+        7.33
+      ],
+      [
+        "whoosh",
+        11.6
+      ],
+      [
+        "whoosh",
+        14.83
+      ],
+      [
+        "whoosh",
+        19.8
+      ],
+      [
+        "whoosh",
+        22.7
+      ],
+      [
+        "whoosh",
+        25.6
+      ],
+      [
+        "whoosh",
+        27.87
+      ],
+      [
+        "whoosh",
+        30.13
+      ],
+      [
+        "whoosh",
+        32.4
+      ],
+      [
+        "whoosh",
+        34.47
+      ],
+      [
+        "whoosh",
+        36.53
+      ],
+      [
+        "whoosh",
+        39.87
+      ],
+      [
+        "impact",
+        3.0
+      ],
+      [
+        "impact",
+        4.47
+      ]
+    ],
+    "loop_hold": true
+  },
+  "timeline": [
+    {
+      "text": "This stealth fighter had about two seconds to stop... on a moving ship.",
+      "start": 0.13,
+      "end": 4.53,
+      "words": [
+        {
+          "w": "This",
+          "s": 0.13,
+          "e": 0.29
+        },
+        {
+          "w": "stealth",
+          "s": 0.41,
+          "e": 0.69
+        },
+        {
+          "w": "fighter",
+          "s": 0.77,
+          "e": 1.01
+        },
+        {
+          "w": "had",
+          "s": 1.09,
+          "e": 1.17
+        },
+        {
+          "w": "about",
+          "s": 1.25,
+          "e": 1.57
+        },
+        {
+          "w": "two",
+          "s": 1.69,
+          "e": 1.81
+        },
+        {
+          "w": "seconds",
+          "s": 1.97,
+          "e": 2.29
+        },
+        {
+          "w": "to",
+          "s": 2.37,
+          "e": 2.45
+        },
+        {
+          "w": "stop...",
+          "s": 2.53,
+          "e": 3.41
+        },
+        {
+          "w": "on",
+          "s": 3.45,
+          "e": 3.53
+        },
+        {
+          "w": "a",
+          "s": 3.57,
+          "e": 3.73
+        },
+        {
+          "w": "moving",
+          "s": 3.93,
+          "e": 4.13
+        },
+        {
+          "w": "ship.",
+          "s": 4.21,
+          "e": 4.53
+        }
+      ]
+    },
+    {
+      "text": "An F-35C, the Navy's carrier version, with bigger wings and tougher landing gear.",
+      "start": 5.09,
+      "end": 10.85,
+      "words": [
+        {
+          "w": "An",
+          "s": 5.09,
+          "e": 5.257
+        },
+        {
+          "w": "F-35C,",
+          "s": 5.257,
+          "e": 5.758
+        },
+        {
+          "w": "the",
+          "s": 5.758,
+          "e": 6.008
+        },
+        {
+          "w": "Navy's",
+          "s": 6.008,
+          "e": 6.509
+        },
+        {
+          "w": "carrier",
+          "s": 6.509,
+          "e": 7.093
+        },
+        {
+          "w": "version,",
+          "s": 7.093,
+          "e": 7.761
+        },
+        {
+          "w": "with",
+          "s": 7.761,
+          "e": 8.095
+        },
+        {
+          "w": "bigger",
+          "s": 8.095,
+          "e": 8.596
+        },
+        {
+          "w": "wings",
+          "s": 8.596,
+          "e": 9.013
+        },
+        {
+          "w": "and",
+          "s": 9.013,
+          "e": 9.264
+        },
+        {
+          "w": "tougher",
+          "s": 9.264,
+          "e": 9.848
+        },
+        {
+          "w": "landing",
+          "s": 9.848,
+          "e": 10.433
+        },
+        {
+          "w": "gear.",
+          "s": 10.433,
+          "e": 10.85
+        }
+      ]
+    },
+    {
+      "text": "September sixth, 2017. Pilots from the Grim Reapers squadron were landing on the USS Abraham Lincoln in the Atlantic.",
+      "start": 11.49,
+      "end": 19.41,
+      "words": [
+        {
+          "w": "September",
+          "s": 11.49,
+          "e": 11.97
+        },
+        {
+          "w": "sixth,",
+          "s": 12.13,
+          "e": 12.69
+        },
+        {
+          "w": "2017.",
+          "s": 12.81,
+          "e": 13.65
+        },
+        {
+          "w": "Pilots",
+          "s": 14.21,
+          "e": 14.61
+        },
+        {
+          "w": "from",
+          "s": 14.69,
+          "e": 14.77
+        },
+        {
+          "w": "the",
+          "s": 14.81,
+          "e": 14.89
+        },
+        {
+          "w": "Grim",
+          "s": 14.93,
+          "e": 15.17
+        },
+        {
+          "w": "Reapers",
+          "s": 15.21,
+          "e": 15.57
+        },
+        {
+          "w": "squadron",
+          "s": 15.61,
+          "e": 16.05
+        },
+        {
+          "w": "were",
+          "s": 16.13,
+          "e": 16.29
+        },
+        {
+          "w": "landing",
+          "s": 16.37,
+          "e": 16.61
+        },
+        {
+          "w": "on",
+          "s": 16.69,
+          "e": 16.77
+        },
+        {
+          "w": "the",
+          "s": 16.81,
+          "e": 16.89
+        },
+        {
+          "w": "USS",
+          "s": 16.93,
+          "e": 17.41
+        },
+        {
+          "w": "Abraham",
+          "s": 17.57,
+          "e": 18.05
+        },
+        {
+          "w": "Lincoln",
+          "s": 18.13,
+          "e": 18.45
+        },
+        {
+          "w": "in",
+          "s": 18.49,
+          "e": 18.57
+        },
+        {
+          "w": "the",
+          "s": 18.57,
+          "e": 18.65
+        },
+        {
+          "w": "Atlantic.",
+          "s": 18.89,
+          "e": 19.41
+        }
+      ]
+    },
+    {
+      "text": "Each jet came in at full power, so it could fly off again if its tail hook missed the wires.",
+      "start": 19.73,
+      "end": 24.637,
+      "words": [
+        {
+          "w": "Each",
+          "s": 19.73,
+          "e": 19.89
+        },
+        {
+          "w": "jet",
+          "s": 19.97,
+          "e": 20.21
+        },
+        {
+          "w": "came",
+          "s": 20.29,
+          "e": 20.45
+        },
+        {
+          "w": "in",
+          "s": 20.53,
+          "e": 20.61
+        },
+        {
+          "w": "at",
+          "s": 20.61,
+          "e": 20.69
+        },
+        {
+          "w": "full",
+          "s": 20.85,
+          "e": 21.01
+        },
+        {
+          "w": "power,",
+          "s": 21.09,
+          "e": 21.73
+        },
+        {
+          "w": "so",
+          "s": 21.81,
+          "e": 21.89
+        },
+        {
+          "w": "it",
+          "s": 21.93,
+          "e": 22.01
+        },
+        {
+          "w": "could",
+          "s": 22.05,
+          "e": 22.21
+        },
+        {
+          "w": "fly",
+          "s": 22.33,
+          "e": 22.45
+        },
+        {
+          "w": "off",
+          "s": 22.53,
+          "e": 22.69
+        },
+        {
+          "w": "again",
+          "s": 22.77,
+          "e": 23.01
+        },
+        {
+          "w": "if",
+          "s": 23.09,
+          "e": 23.17
+        },
+        {
+          "w": "its",
+          "s": 23.25,
+          "e": 23.33
+        },
+        {
+          "w": "tail",
+          "s": 23.41,
+          "e": 23.57
+        },
+        {
+          "w": "hook",
+          "s": 23.69,
+          "e": 23.81
+        },
+        {
+          "w": "missed",
+          "s": 23.89,
+          "e": 24.05
+        },
+        {
+          "w": "the",
+          "s": 24.09,
+          "e": 24.17
+        },
+        {
+          "w": "wires.",
+          "s": 24.17,
+          "e": 24.637
+        }
+      ]
+    },
+    {
+      "text": "When the hook caught, the jet went from about a hundred and fifty miles an hour to a STOP in two seconds.",
+      "start": 25.394,
+      "end": 31.77,
+      "words": [
+        {
+          "w": "When",
+          "s": 25.394,
+          "e": 25.474
+        },
+        {
+          "w": "the",
+          "s": 25.49,
+          "e": 25.57
+        },
+        {
+          "w": "hook",
+          "s": 25.57,
+          "e": 25.81
+        },
+        {
+          "w": "caught,",
+          "s": 25.89,
+          "e": 26.53
+        },
+        {
+          "w": "the",
+          "s": 26.61,
+          "e": 26.69
+        },
+        {
+          "w": "jet",
+          "s": 26.77,
+          "e": 26.93
+        },
+        {
+          "w": "went",
+          "s": 27.01,
+          "e": 27.17
+        },
+        {
+          "w": "from",
+          "s": 27.25,
+          "e": 27.33
+        },
+        {
+          "w": "about",
+          "s": 27.41,
+          "e": 27.57
+        },
+        {
+          "w": "a",
+          "s": 27.65,
+          "e": 27.81
+        },
+        {
+          "w": "hundred",
+          "s": 27.85,
+          "e": 28.05
+        },
+        {
+          "w": "and",
+          "s": 28.17,
+          "e": 28.29
+        },
+        {
+          "w": "fifty",
+          "s": 28.37,
+          "e": 28.53
+        },
+        {
+          "w": "miles",
+          "s": 28.61,
+          "e": 28.85
+        },
+        {
+          "w": "an",
+          "s": 28.93,
+          "e": 29.01
+        },
+        {
+          "w": "hour",
+          "s": 29.13,
+          "e": 29.25
+        },
+        {
+          "w": "to",
+          "s": 29.57,
+          "e": 29.65
+        },
+        {
+          "w": "a",
+          "s": 29.73,
+          "e": 29.89
+        },
+        {
+          "w": "STOP",
+          "s": 30.17,
+          "e": 30.45
+        },
+        {
+          "w": "in",
+          "s": 30.57,
+          "e": 30.69
+        },
+        {
+          "w": "two",
+          "s": 30.77,
+          "e": 30.85
+        },
+        {
+          "w": "seconds.",
+          "s": 31.01,
+          "e": 31.77
+        }
+      ]
+    },
+    {
+      "text": "Then it taxied clear, so the next one could come in right behind it.",
+      "start": 32.05,
+      "end": 35.73,
+      "words": [
+        {
+          "w": "Then",
+          "s": 32.05,
+          "e": 32.13
+        },
+        {
+          "w": "it",
+          "s": 32.21,
+          "e": 32.29
+        },
+        {
+          "w": "taxied",
+          "s": 32.45,
+          "e": 32.77
+        },
+        {
+          "w": "clear,",
+          "s": 32.85,
+          "e": 33.49
+        },
+        {
+          "w": "so",
+          "s": 33.57,
+          "e": 33.65
+        },
+        {
+          "w": "the",
+          "s": 33.73,
+          "e": 33.81
+        },
+        {
+          "w": "next",
+          "s": 33.93,
+          "e": 34.05
+        },
+        {
+          "w": "one",
+          "s": 34.13,
+          "e": 34.21
+        },
+        {
+          "w": "could",
+          "s": 34.29,
+          "e": 34.45
+        },
+        {
+          "w": "come",
+          "s": 34.53,
+          "e": 34.61
+        },
+        {
+          "w": "in",
+          "s": 34.69,
+          "e": 34.77
+        },
+        {
+          "w": "right",
+          "s": 34.85,
+          "e": 35.01
+        },
+        {
+          "w": "behind",
+          "s": 35.09,
+          "e": 35.33
+        },
+        {
+          "w": "it.",
+          "s": 35.41,
+          "e": 35.73
+        }
+      ]
+    },
+    {
+      "text": "The Grim Reapers' F-35Cs landed and launched on the Lincoln, one after another.",
+      "start": 36.037,
+      "end": 41.17,
+      "words": [
+        {
+          "w": "The",
+          "s": 36.037,
+          "e": 36.267
+        },
+        {
+          "w": "Grim",
+          "s": 36.267,
+          "e": 36.573
+        },
+        {
+          "w": "Reapers'",
+          "s": 36.573,
+          "e": 37.186
+        },
+        {
+          "w": "F-35Cs",
+          "s": 37.186,
+          "e": 37.646
+        },
+        {
+          "w": "landed",
+          "s": 37.646,
+          "e": 38.106
+        },
+        {
+          "w": "and",
+          "s": 38.106,
+          "e": 38.335
+        },
+        {
+          "w": "launched",
+          "s": 38.335,
+          "e": 38.948
+        },
+        {
+          "w": "on",
+          "s": 38.948,
+          "e": 39.101
+        },
+        {
+          "w": "the",
+          "s": 39.101,
+          "e": 39.331
+        },
+        {
+          "w": "Lincoln,",
+          "s": 39.331,
+          "e": 39.944
+        },
+        {
+          "w": "one",
+          "s": 39.944,
+          "e": 40.174
+        },
+        {
+          "w": "after",
+          "s": 40.174,
+          "e": 40.557
+        },
+        {
+          "w": "another.",
+          "s": 40.557,
+          "e": 41.17
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 41.37
+    },
+    "av_sync": {
+      "ok": true,
+      "value": -0.004
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.7
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.13
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20261231-35/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders-2/ccf-20261231-35-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20261231-35/ccf-20261231-35.mp4"
+}
