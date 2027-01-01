@@ -1,21 +1,15 @@
 {
- "at": "2027-01-01T10:25:17Z",
- "healthy": false,
- "numbers": {
-  "dropped": 418,
-  "uploaded": 661,
-  "passed": 208,
-  "scheduled_by_day_mt": {
-   "2027-01-01": 18,
-   "2027-01-02": 18
-  }
- },
- "found": [
-  "no upload run since 03:10 UTC (schedule skipped)",
-  "ccf-20270101-01 build failed true_peak -0.3 (one-off)"
- ],
- "fixed": [
-  "pushed triggers/upload",
-  "ccf-20270101-01 r2 rebuilt clean and passed"
- ]
+  "at": "2027-01-01T14:21:52Z",
+  "healthy": true,
+  "numbers": {
+    "passed": 205,
+    "needs_qa": 3,
+    "scheduled_48h": 36,
+    "scheduled_by_day_mt": {
+      "2027-01-01": 18,
+      "2027-01-02": 18
+    },
+    "daily_target": 18
+  },
+  "notes": "Upload 14:06, harvest 13:12 (0 new, DVIDS blocked), stats today. No build errors repeated, no auth or upload errors in 24h."
 }

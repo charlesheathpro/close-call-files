@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20270101-04",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "dvids-video-911063",
   "lane": "aviation_naval",
   "story_type": "fighter jets and a b-52 take off on afterburner for red flag, smoke trails and wingtip vortices",
@@ -12,11 +12,10 @@
     "[awed] Eight engines, eight trails of black smoke... and a B-52 hauling itself off the runway.",
     "[measured pace] Nellis Air Force Base, Nevada, January twenty twenty four. The jets were launching for Red Flag, just outside Las Vegas.",
     "Stealth F-35s went first, gear folding up as they cleared the desert floor.",
-    "[building tension] Then F-15E Strike Eagles, both afterburners glowing, climbing so hard the wingtips pulled white streaks out of the air.",
-    "Those streaks are wingtip vortices. The pressure drops so fast there that the moisture in the air condenses into a line.",
+    "[building tension] Then F-15E Strike Eagles, both afterburners glowing orange as they climbed away over the desert.",
     "Royal Air Force Typhoons launched too, because Red Flag trains allies to FIGHT side by side."
   ],
-  "outcome": "[relieved] One by one they all got airborne, and the B-52 climbed out last into the gray Nevada sky.",
+  "outcome": "[relieved] One by one, the jets took off from Nellis and headed out on their Red Flag missions.",
   "location_card": {
     "place": "Nellis Air Force Base, Nevada",
     "date": "Jan. 23, 2024"
@@ -134,26 +133,6 @@
     ],
     [
       {
-        "start": 99.5,
-        "end": 102.0,
-        "layout": "crop",
-        "crop_x": 0.58
-      },
-      {
-        "start": 96.5,
-        "end": 99.0,
-        "layout": "crop",
-        "crop_x": 0.5
-      },
-      {
-        "start": 155.5,
-        "end": 158.0,
-        "layout": "crop",
-        "crop_x": 0.5
-      }
-    ],
-    [
-      {
         "start": 147.0,
         "end": 149.5,
         "layout": "crop",
@@ -168,24 +147,18 @@
     ],
     [
       {
-        "start": 152.5,
-        "end": 155.0,
+        "start": 155.5,
+        "end": 158.0,
+        "layout": "crop",
+        "crop_x": 0.45
+      },
+      {
+        "start": 172.0,
+        "end": 174.0,
         "layout": "crop",
         "crop_x": 0.42
-      },
-      {
-        "start": 169.0,
-        "end": 171.5,
-        "layout": "crop",
-        "crop_x": 0.5
-      },
-      {
-        "start": 171.5,
-        "end": 173.9,
-        "layout": "crop",
-        "crop_x": 0.6
       }
     ]
   ],
-  "preview_ok": "EMPTY flags are single-colour overcast sky and desert; each flagged shot was checked and the jet (F-15E, F-35, B-52) is clearly in frame."
+  "preview_ok": "F-15E shots (L4) and the F-35 at L2s2 are clearly in frame against plain overcast sky; EMPTY misfires on the uniform gray"
 }
