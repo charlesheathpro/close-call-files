@@ -1,4 +1,4 @@
-# Playbook (computed 2027-01-01T10:52:40Z from 591 Shorts older than 48 hours)
+# Playbook (computed 2027-01-01T16:00:18Z from 596 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -13,27 +13,27 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: armored amphibious vehicles drive off a ship's stern gate into the sea and swim back aboard (+0.42, 1 Shorts)
 
 ## Do less of
-- story: fishing boat on fire far offshore, crew in a life raft, helicopter hoists all five (-0.79, 1 Shorts)
+- story: fishing boat on fire far offshore, crew in a life raft, helicopter hoists all five (-0.77, 1 Shorts)
+- story: uncrewed module docks to the space station, then its thrusters fire unplanned and push the station out of orientation (-0.52, 1 Shorts)
+- story: fishing boat engulfed in flames far offshore, filmed by a coast guard plane, good samaritan boats rescue the crew (-0.46, 1 Shorts)
+- story: helicopter two-wheel landing on a mountain ridge to pick up a stranded hiker (-0.45, 1 Shorts)
 - story: dog hoist from sinking boat (-0.45, 1 Shorts)
-- story: typhoon flood: hoist camera over a flooded alaska village, basket hoists, cabin fills with survivors (-0.44, 1 Shorts)
-- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.43, 1 Shorts)
+- story: 28 survivors adrift in life rafts after a fishing boat fire, plane circles, tanker picks them up (-0.45, 1 Shorts)
 - story: space shuttle released from the back of a 747 for an unpowered glide test, historic film (-0.43, 1 Shorts)
-- story: fuel tank farm explosion and fire beside a city, filmed from a coast guard aircraft (-0.42, 1 Shorts)
-- story: fighter intercept damages a drone, onboard camera (-0.42, 1 Shorts)
-- story: broken moon rover fender fixed with a map and tape, apollo 17 mission film (-0.42, 1 Shorts)
+- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.42, 1 Shorts)
 
 ## Best Shorts
 - Raft in heavy seas, 40 miles out: 174742 views, 102% watched
-- Recon Marines free fall into the sea: 84582 views, 99% watched
-- A-10 lands on a Michigan highway: 39648 views, 107% watched
+- Recon Marines free fall into the sea: 84583 views, 99% watched
 - Go-fast boat chased with 20,000 lb of drugs: 117901 views, 84% watched
+- A-10 lands on a Michigan highway: 39648 views, 107% watched
 - Helmet cam chase of a low profile boat: 78515 views, 86% watched
 
 ## Weakest Shorts
-- Warship on fire at the pier: 32 views, 57% watched
-- Space shuttle released from a 747: 24 views, 61% watched
-- Hoisted out of a flooded Alaska village: 100 views, 32% watched
 - Dog hoisted from a sinking catamaran: 14 views, 67% watched
+- Black Hawk perched on a mountain ridge: 324 views, 0% watched
+- Fishing boat burning 65 miles out: 301 views, 0% watched
+- Docked, then its thrusters fired: 164 views, 0% watched
 - Fishing boat ablaze 85 miles out: 4 views, 17% watched
 
 ## QA rejections this week (do not repeat these)
