@@ -1,6 +1,6 @@
 {
   "short_id": "ccf-20261231-35",
-  "revision": 1,
+  "revision": 2,
   "candidate_id": "dvids-video-550103",
   "lane": "aviation_naval",
   "story_type": "stealth fighters make arrested landings on a carrier at sea, deck and stern views",
@@ -46,7 +46,7 @@
       {
         "start": 37.0,
         "end": 39.5,
-        "layout": "fit",
+        "layout": "crop",
         "crop_x": 0.55
       }
     ],
@@ -68,8 +68,8 @@
       {
         "start": 9.5,
         "end": 12.0,
-        "layout": "fit",
-        "crop_x": 0.5
+        "layout": "crop",
+        "crop_x": 0.4
       },
       {
         "start": 23.2,
@@ -165,7 +165,7 @@
   "facts": [
     {
       "claim": "F-35C jets of VFA-101 landed and launched on USS Abraham Lincoln in the Atlantic on Sept. 6, 2017",
-      "source_quote": "ATLANTIC OCEAN (Sept. 6, 2017) F-35C Lightning II, from the \u201cGrim Reapers\u201d of Strike Fighter Squadron 101 (VFA 101), lands and launches on the \ufb02ight deck of the Nimitz\u2014class aircraft carrier USS Abraham Lincoln (CVN 72)."
+      "source_quote": "ATLANTIC OCEAN (Sept. 6, 2017) F-35C Lightning II, from the “Grim Reapers” of Strike Fighter Squadron 101 (VFA 101), lands and launches on the ﬂight deck of the Nimitz—class aircraft carrier USS Abraham Lincoln (CVN 72)."
     },
     {
       "claim": "The Lincoln was underway for training",
