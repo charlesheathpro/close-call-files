@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01T03:59:00Z",
+  "at": "2027-01-01T10:52:40Z",
   "mature": 591,
   "features": [
     {
@@ -218,17 +218,17 @@
       "effect": 0.3
     },
     {
-      "feature": "story: fishing boat with 26 aboard trapped in antarctic ice for two weeks, heavy icebreaker tows it out on a short line",
-      "n": 1,
-      "effect": 0.3
-    },
-    {
       "feature": "story: bunker-busting bomb test, fireball out of a tunnel, high-speed impact cameras",
       "n": 1,
       "effect": 0.29
     },
     {
       "feature": "story: cabin cruiser sinking stern first, cutter small boat pulls the boaters across",
+      "n": 1,
+      "effect": 0.29
+    },
+    {
+      "feature": "story: fishing boat with 26 aboard trapped in antarctic ice for two weeks, heavy icebreaker tows it out on a short line",
       "n": 1,
       "effect": 0.29
     },
@@ -1428,9 +1428,19 @@
       "effect": 0.0
     },
     {
+      "feature": "story: fishing boat hard on the rocks below sea cliffs in breaking surf after a night grounding, helicopter and sheriff rescue the two aboard",
+      "n": 1,
+      "effect": -0.0
+    },
+    {
       "feature": "story: flood rooftop family",
       "n": 1,
       "effect": 0.0
+    },
+    {
+      "feature": "story: helicopter matches a speeding boat to hoist a shark bite victim, filmed air to air",
+      "n": 1,
+      "effect": -0.0
     },
     {
       "feature": "story: hurricane hunter turbulence inside the cabin",
@@ -1498,11 +1508,6 @@
       "effect": -0.01
     },
     {
-      "feature": "story: fishing boat hard on the rocks below sea cliffs in breaking surf after a night grounding, helicopter and sheriff rescue the two aboard",
-      "n": 1,
-      "effect": -0.01
-    },
-    {
       "feature": "story: fishing boat plowing through whitecaps far offshore, flight mechanic guides the basket onto the moving deck (hoist cam)",
       "n": 1,
       "effect": -0.01
@@ -1524,11 +1529,6 @@
     },
     {
       "feature": "story: heat shield blowtorch demonstration",
-      "n": 1,
-      "effect": -0.01
-    },
-    {
-      "feature": "story: helicopter matches a speeding boat to hoist a shark bite victim, filmed air to air",
       "n": 1,
       "effect": -0.01
     },
@@ -2223,6 +2223,11 @@
       "effect": -0.1
     },
     {
+      "feature": "story: crewed soyuz launch: liftoff, four boosters fall away in the sky, onboard camera over earth",
+      "n": 1,
+      "effect": -0.1
+    },
+    {
       "feature": "story: helicopter hovers beside the queen mary 2 at sea, swimmer lowered down the hull, litter hoist",
       "n": 1,
       "effect": -0.1
@@ -2289,11 +2294,6 @@
     },
     {
       "feature": "story: crew trapped inside a capsized car carrier, pulled out through the hull",
-      "n": 1,
-      "effect": -0.11
-    },
-    {
-      "feature": "story: crewed soyuz launch: liftoff, four boosters fall away in the sky, onboard camera over earth",
       "n": 1,
       "effect": -0.11
     },
@@ -2883,6 +2883,11 @@
       "effect": -0.3
     },
     {
+      "feature": "story: child basket hoist from flooded street, camera on the basket",
+      "n": 1,
+      "effect": -0.31
+    },
+    {
       "feature": "story: diver with decompression sickness hoisted off a coast guard boat at speed",
       "n": 1,
       "effect": -0.31
@@ -2910,11 +2915,6 @@
     {
       "feature": "music: storm",
       "n": 58,
-      "effect": -0.32
-    },
-    {
-      "feature": "story: child basket hoist from flooded street, camera on the basket",
-      "n": 1,
       "effect": -0.32
     },
     {
@@ -3052,7 +3052,7 @@
     {
       "short_id": "ccf-20261119-10",
       "title": "Raft in heavy seas, 40 miles out",
-      "views": 174741.0,
+      "views": 174742.0,
       "ret": 102.10999999999999,
       "score": 2.405
     },
@@ -3061,7 +3061,7 @@
       "title": "Recon Marines free fall into the sea",
       "views": 84582.0,
       "ret": 99.34,
-      "score": 2.174
+      "score": 2.175
     },
     {
       "short_id": "ccf-20261212-04",
@@ -3082,7 +3082,7 @@
       "title": "Helmet cam chase of a low profile boat",
       "views": 78515.0,
       "ret": 86.5,
-      "score": 1.847
+      "score": 1.848
     }
   ],
   "bottom": [
@@ -3119,7 +3119,7 @@
       "title": "Fishing boat ablaze 85 miles out",
       "views": 4.0,
       "ret": 17.27,
-      "score": -3.14
+      "score": -3.141
     }
   ],
   "query_weights": {
@@ -3273,7 +3273,7 @@
     "ship-fire": 0.77,
     "Space-Launch-Delta-30": 1.02,
     "shark": 1.08,
-    "rss": 1.11,
+    "rss": 1.1,
     "clinging to": 0.95,
     "Air Station Houston rescue": 0.96,
     "editor hand-harvest": 1.06,
@@ -3292,7 +3292,7 @@
     "editor id scan": 0.88,
     "missile firing": 1.0,
     "first landing": 1.35,
-    "vessel aground": 0.89,
+    "vessel aground": 0.88,
     "rescues 2": 0.88,
     "gear up landing": 1.01,
     "stranded": 0.96,
@@ -3390,7 +3390,5 @@
     }
   ],
   "config_changed_at": "2027-01-01T03:59:00Z",
-  "changed": [
-    "query weights for 198 searches"
-  ]
+  "changed": []
 }

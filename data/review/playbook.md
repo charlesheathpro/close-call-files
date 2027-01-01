@@ -1,4 +1,4 @@
-# Playbook (computed 2027-01-01T03:59:00Z from 591 Shorts older than 48 hours)
+# Playbook (computed 2027-01-01T10:52:40Z from 591 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -23,7 +23,7 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: broken moon rover fender fixed with a map and tape, apollo 17 mission film (-0.42, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 174741 views, 102% watched
+- Raft in heavy seas, 40 miles out: 174742 views, 102% watched
 - Recon Marines free fall into the sea: 84582 views, 99% watched
 - A-10 lands on a Michigan highway: 39648 views, 107% watched
 - Go-fast boat chased with 20,000 lb of drugs: 117901 views, 84% watched
@@ -52,6 +52,3 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261231-27: About 8 of 33 seconds is a screen of launch dust and the road launch shot is reused three times; the intercept is never on screen, and it is the fourth Patriot launch Short in two weeks.
 - ccf-20261231-28: Opens on empty cloud, jumpers are only specks, no one is seen leaving the ramp; third Recon Marine jump Short since Dec 17.
 - ccf-20261231-29: Thirty seconds of the same churning whitewater and the same hook as ccf-20261219-22 (dam release, flow per second), which is passed and waiting.
-
-## Changed tonight
-- query weights for 198 searches
