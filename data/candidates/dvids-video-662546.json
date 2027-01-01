@@ -26,7 +26,7 @@
   "time_start": 17.651,
   "aspect_ratio": "16:9",
   "id": "dvids-video-662546",
-  "status": "new",
+  "status": "used",
   "harvested_at": "2026-12-31T17:17:48Z",
   "duration": 65.65,
   "source_file": {
@@ -98,5 +98,6 @@
     57.73,
     60.7,
     63.66
-  ]
+  ],
+  "pass_reason": "already used by an existing Short (status was stale)"
 }
