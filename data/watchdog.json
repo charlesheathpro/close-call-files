@@ -1,1 +1,21 @@
-{"at": "2027-01-01T06:34:38Z", "healthy": true, "numbers": {"dropped": 418, "uploaded": 661, "passed": 207, "scheduled_next_48h": 36, "sched_2026-12-31": 15, "sched_2027-01-01": 18, "sched_2027-01-02": 18}}
+{
+ "at": "2027-01-01T10:25:17Z",
+ "healthy": false,
+ "numbers": {
+  "dropped": 418,
+  "uploaded": 661,
+  "passed": 208,
+  "scheduled_by_day_mt": {
+   "2027-01-01": 18,
+   "2027-01-02": 18
+  }
+ },
+ "found": [
+  "no upload run since 03:10 UTC (schedule skipped)",
+  "ccf-20270101-01 build failed true_peak -0.3 (one-off)"
+ ],
+ "fixed": [
+  "pushed triggers/upload",
+  "ccf-20270101-01 r2 rebuilt clean and passed"
+ ]
+}
