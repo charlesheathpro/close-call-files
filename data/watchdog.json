@@ -1,15 +1,1 @@
-{
-  "at": "2027-01-01T14:21:52Z",
-  "healthy": true,
-  "numbers": {
-    "passed": 205,
-    "needs_qa": 3,
-    "scheduled_48h": 36,
-    "scheduled_by_day_mt": {
-      "2027-01-01": 18,
-      "2027-01-02": 18
-    },
-    "daily_target": 18
-  },
-  "notes": "Upload 14:06, harvest 13:12 (0 new, DVIDS blocked), stats today. No build errors repeated, no auth or upload errors in 24h."
-}
+{"at": "2027-01-01T18:17:11Z", "healthy": true, "numbers": {"passed": 203, "needs_qa": 1, "scheduled_next_48h": 36, "scheduled_jan01_mt": 18, "scheduled_jan02_mt": 18, "daily_target": 18, "last_upload": "2027-01-01T18:08:18Z", "last_harvest": "2027-01-01T18:08:01Z (0 new, DVIDS blocked)"}}
