@@ -1,0 +1,139 @@
+{
+  "short_id": "ccf-20261231-32",
+  "revision": 1,
+  "candidate_id": "nasa-GSFC-20140825-SDO-m11629-SolarFlare",
+  "lane": "hazards",
+  "story_type": "mid-level m5 solar flare on the sun's left edge, close-up views in several wavelengths from the solar dynamics observatory",
+  "music_mood": "hazards",
+  "priority": 6,
+  "hook": "The left edge of the Sun, tearing open.",
+  "hook_card": "The Sun tears open",
+  "narration": [
+    "[awed] The left edge of the Sun... tearing open.",
+    "August 24, 2014. NASA's Solar Dynamics Observatory was watching as it peaked.",
+    "[measured pace] A solar flare is a powerful burst of radiation. This one was an M5, ten times weaker than the strongest class.",
+    "[building tension] When they are strong enough, flares can disturb the layer of the atmosphere where GPS and radio signals travel."
+  ],
+  "outcome": "[relieved] Its radiation could not get through Earth's atmosphere to anyone on the ground.",
+  "location_card": {
+    "place": "The Sun, seen by NASA's SDO",
+    "date": "Aug. 24, 2014"
+  },
+  "line_shots": [
+    [
+      {
+        "start": 44.0,
+        "end": 47.0,
+        "layout": "crop",
+        "crop_x": 0.35
+      },
+      {
+        "start": 25.0,
+        "end": 27.9,
+        "layout": "crop",
+        "crop_x": 0.2
+      }
+    ],
+    [
+      {
+        "start": 8.5,
+        "end": 10.9,
+        "layout": "fit",
+        "crop_x": 0.5
+      },
+      {
+        "start": 11.2,
+        "end": 14.8,
+        "layout": "fit",
+        "crop_x": 0.5
+      }
+    ],
+    [
+      {
+        "start": 15.2,
+        "end": 19.8,
+        "layout": "fit",
+        "crop_x": 0.5
+      },
+      {
+        "start": 29.0,
+        "end": 32.0,
+        "layout": "crop",
+        "crop_x": 0.35
+      },
+      {
+        "start": 41.2,
+        "end": 43.8,
+        "layout": "crop",
+        "crop_x": 0.35
+      }
+    ],
+    [
+      {
+        "start": 34.5,
+        "end": 37.5,
+        "layout": "crop",
+        "crop_x": 0.3
+      },
+      {
+        "start": 38.0,
+        "end": 40.9,
+        "layout": "crop",
+        "crop_x": 0.35
+      },
+      {
+        "start": 64.5,
+        "end": 67.5,
+        "layout": "fit",
+        "crop_x": 0.5
+      }
+    ],
+    [
+      {
+        "start": 48.0,
+        "end": 51.2,
+        "layout": "crop",
+        "crop_x": 0.35
+      },
+      {
+        "start": 20.4,
+        "end": 23.4,
+        "layout": "crop",
+        "crop_x": 0.2
+      }
+    ]
+  ],
+  "keep_source_audio": false,
+  "cold_open": {
+    "start": 44.3,
+    "end": 45.6
+  },
+  "title": "M5 solar flare erupts on camera",
+  "description": "On Aug. 24, 2014, the Sun emitted a mid-level M5 solar flare that peaked at 8:16 a.m. EDT, captured by NASA's Solar Dynamics Observatory as it erupted on the left side of the Sun.\n\nFootage: NASA GSFC video, via the NASA Image and Video Library: https://images.nasa.gov/details/GSFC_20140825_SDO_m11629_SolarFlare\nPublic domain U.S. government footage. Close Call Files is independent and is not affiliated with or endorsed by the U.S. government, the Department of Defense or any military branch.\n\n#shorts #sun #solarflare #nasa",
+  "tags": [
+    "solar flare",
+    "m5 flare",
+    "sun",
+    "solar dynamics observatory",
+    "nasa",
+    "space weather",
+    "sdo",
+    "radiation",
+    "real footage"
+  ],
+  "question_comment": "Did you know the Sun could do this, or is it scarier than you thought?",
+  "facts": [
+    {
+      "claim": "The Sun emitted a mid-level flare on Aug. 24, 2014, captured by SDO, on the left side",
+      "source_quote": "On Aug. 24, 2014, the sun emitted a mid-level solar flare, peaking at 8:16 a.m. EDT. NASA's Solar Dynamics Observatory captured images of the flare, which erupted on the left side of the sun."
+    },
+    {
+      "claim": "Flares are bursts of radiation that cannot reach people on the ground but can disturb GPS and communications layers",
+      "source_quote": "Harmful radiation from a flare cannot pass through Earth's atmosphere to physically affect humans on the ground, however \u2014 when intense enough \u2014 they can disturb the atmosphere in the layer where GPS and communications signals travel."
+    },
+    {
+      "claim": "An M5 flare; M-class is ten times less powerful than X-class",
+      "source_quote": "This flare is classified as an M5 flare. M-class flares are ten times less powerful than the most intense flares, called X-class flares."
+    }
+  ]
+}
