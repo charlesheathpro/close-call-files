@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-02T03:40:16Z",
+  "at": "2027-01-02T10:06:07Z",
   "mature": 606,
   "features": [
     {
@@ -618,11 +618,6 @@
       "effect": 0.14
     },
     {
-      "feature": "story: sinking sailboat in heavy seas, sailor in a dinghy, basket hoist",
-      "n": 1,
-      "effect": 0.14
-    },
-    {
       "feature": "story: sinking vessel",
       "n": 1,
       "effect": 0.14
@@ -669,6 +664,11 @@
     },
     {
       "feature": "story: schooner in 20-foot seas, swimmer and two helicopters",
+      "n": 1,
+      "effect": 0.13
+    },
+    {
+      "feature": "story: sinking sailboat in heavy seas, sailor in a dinghy, basket hoist",
       "n": 1,
       "effect": 0.13
     },
@@ -1918,11 +1918,6 @@
       "effect": -0.05
     },
     {
-      "feature": "story: diver in a rescue basket hoisted off a boat running at speed, hoist camera, gulf of mexico",
-      "n": 1,
-      "effect": -0.05
-    },
-    {
       "feature": "story: dog rescue flood",
       "n": 2,
       "effect": -0.05
@@ -1999,6 +1994,11 @@
     },
     {
       "feature": "story: cockpit view of a maffs c-130 flying under a wildfire smoke column",
+      "n": 1,
+      "effect": -0.06
+    },
+    {
+      "feature": "story: diver in a rescue basket hoisted off a boat running at speed, hoist camera, gulf of mexico",
       "n": 1,
       "effect": -0.06
     },
@@ -2828,6 +2828,11 @@
       "effect": -0.23
     },
     {
+      "feature": "story: five people in the water after their boat capsized on a great lake, basket hoists one by one",
+      "n": 1,
+      "effect": -0.23
+    },
+    {
       "feature": "story: injured hiker hoisted in a litter off a loose lava rock ridge, rescuer rides the litter up",
       "n": 1,
       "effect": -0.23
@@ -2846,11 +2851,6 @@
       "feature": "story: uncrewed module docks to the space station, then its thrusters fire unplanned and push the station out of orientation",
       "n": 1,
       "effect": -0.23
-    },
-    {
-      "feature": "story: five people in the water after their boat capsized on a great lake, basket hoists one by one",
-      "n": 1,
-      "effect": -0.24
     },
     {
       "feature": "story: jet skier overboard in breaking surf at a rock jetty, swimmer carried over the waves to the beach on the hoist",
@@ -2928,11 +2928,6 @@
       "effect": -0.27
     },
     {
-      "feature": "music: storm",
-      "n": 58,
-      "effect": -0.28
-    },
-    {
       "feature": "story: attic flood hoist",
       "n": 1,
       "effect": -0.28
@@ -2945,6 +2940,11 @@
     {
       "feature": "music: night",
       "n": 44,
+      "effect": -0.29
+    },
+    {
+      "feature": "music: storm",
+      "n": 58,
       "effect": -0.29
     },
     {
@@ -3127,7 +3127,7 @@
     {
       "short_id": "ccf-20261119-10",
       "title": "Raft in heavy seas, 40 miles out",
-      "views": 174742.0,
+      "views": 174743.0,
       "ret": 102.10999999999999,
       "score": 2.352
     },
@@ -3148,14 +3148,14 @@
     {
       "short_id": "ccf-20261202-04",
       "title": "Go-fast boat chased with 20,000 lb of drugs",
-      "views": 117904.0,
+      "views": 117906.0,
       "ret": 84.38,
       "score": 1.955
     },
     {
       "short_id": "ccf-20261217-16",
       "title": "Helmet cam chase of a low profile boat",
-      "views": 78515.0,
+      "views": 78521.0,
       "ret": 86.5,
       "score": 1.811
     }
@@ -3173,28 +3173,28 @@
       "title": "Solo rower flipped 52 miles out",
       "views": 16.0,
       "ret": 56.58,
-      "score": -1.873
+      "score": -1.874
     },
     {
       "short_id": "ccf-20261123-03",
       "title": "Fishing boat ablaze 85 miles out",
       "views": 5.0,
       "ret": 50.21,
-      "score": -2.365
+      "score": -2.366
     },
     {
       "short_id": "ccf-20261206-14",
       "title": "Boat circling with no one aboard",
       "views": 6.0,
       "ret": 25.730000000000004,
-      "score": -2.748
+      "score": -2.749
     },
     {
       "short_id": "ccf-20261206-13",
       "title": "Sailboat sank 90 miles off New Jersey",
       "views": 7.0,
       "ret": 17.0,
-      "score": -2.856
+      "score": -2.857
     }
   ],
   "query_weights": {
@@ -3469,7 +3469,5 @@
     }
   ],
   "config_changed_at": "2027-01-02T03:40:16Z",
-  "changed": [
-    "query weights for 202 searches"
-  ]
+  "changed": []
 }

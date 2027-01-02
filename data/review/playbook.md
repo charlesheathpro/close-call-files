@@ -1,4 +1,4 @@
-# Playbook (computed 2027-01-02T03:40:16Z from 606 Shorts older than 48 hours)
+# Playbook (computed 2027-01-02T10:06:07Z from 606 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
@@ -23,11 +23,11 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - story: space shuttle released from the back of a 747 for an unpowered glide test, historic film (-0.41, 1 Shorts)
 
 ## Best Shorts
-- Raft in heavy seas, 40 miles out: 174742 views, 102% watched
+- Raft in heavy seas, 40 miles out: 174743 views, 102% watched
 - Recon Marines free fall into the sea: 84584 views, 99% watched
 - A-10 lands on a Michigan highway: 39649 views, 107% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117904 views, 84% watched
-- Helmet cam chase of a low profile boat: 78515 views, 86% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117906 views, 84% watched
+- Helmet cam chase of a low profile boat: 78521 views, 86% watched
 
 ## Weakest Shorts
 - Rocket filmed its own landing: 14 views, 65% watched
@@ -52,6 +52,3 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20270101-08: Outcome line claims an ambulance was waiting, which neither the release nor the transcript says; footage is rain-smeared with a 6 second static porch shot, and the release describes a medical emergency evacuation, so the resolution cannot be honestly shown.
 - ccf-20270101-11: Staged crash site salvage: Marines cutting and hauling an old airframe with no danger, human hook or extreme moment on screen. Fails the viral bar.
 - ccf-20270101-12: HIMARS launches are saturated (8 uploaded, 3 passed waiting) and this edit is mostly one wide fit-layout shot reused across the cold open, line 3 and the ending, plus an empty hillside road and dust-only shots under the launch lines.
-
-## Changed tonight
-- query weights for 202 searches
