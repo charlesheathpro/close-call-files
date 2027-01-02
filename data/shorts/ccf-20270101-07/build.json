@@ -1,0 +1,298 @@
+{
+  "short_id": "ccf-20270101-07",
+  "revision": 1,
+  "status": "ok",
+  "built_at": "2027-01-02T01:05:38Z",
+  "duration": 12.49,
+  "source_resolution": "1280x720",
+  "voice": "elevenlabs",
+  "style": {
+    "name": "pop-v2",
+    "hook_card": "He lets go, and ducks",
+    "cold_open": {
+      "start": 16.8,
+      "end": 18.0
+    },
+    "push_ins": 0,
+    "impacts": [
+      {
+        "t": 5.3,
+        "x": 0.5,
+        "y": 0.45,
+        "r": 0.14,
+        "label": null
+      }
+    ],
+    "sfx": [
+      [
+        "riser",
+        5.3
+      ],
+      [
+        "whoosh",
+        1.2
+      ],
+      [
+        "whoosh",
+        3.3
+      ],
+      [
+        "whoosh",
+        5.77
+      ],
+      [
+        "whoosh",
+        8.23
+      ],
+      [
+        "whoosh",
+        10.53
+      ],
+      [
+        "impact",
+        5.3
+      ]
+    ],
+    "loop_hold": true
+  },
+  "timeline": [
+    {
+      "text": "He lets go of the round... and DUCKS.",
+      "start": 0.21,
+      "end": 2.61,
+      "words": [
+        {
+          "w": "He",
+          "s": 0.21,
+          "e": 0.29
+        },
+        {
+          "w": "lets",
+          "s": 0.37,
+          "e": 0.53
+        },
+        {
+          "w": "go",
+          "s": 0.61,
+          "e": 0.69
+        },
+        {
+          "w": "of",
+          "s": 0.77,
+          "e": 0.85
+        },
+        {
+          "w": "the",
+          "s": 0.89,
+          "e": 0.97
+        },
+        {
+          "w": "round...",
+          "s": 1.01,
+          "e": 1.97
+        },
+        {
+          "w": "and",
+          "s": 2.05,
+          "e": 2.13
+        },
+        {
+          "w": "DUCKS.",
+          "s": 2.21,
+          "e": 2.61
+        }
+      ]
+    },
+    {
+      "text": "Fort Drum, New York. A mortar fires the instant the round hits the pin.",
+      "start": 3.25,
+      "end": 7.73,
+      "words": [
+        {
+          "w": "Fort",
+          "s": 3.25,
+          "e": 3.41
+        },
+        {
+          "w": "Drum,",
+          "s": 3.49,
+          "e": 3.85
+        },
+        {
+          "w": "New",
+          "s": 3.89,
+          "e": 4.05
+        },
+        {
+          "w": "York.",
+          "s": 4.21,
+          "e": 4.45
+        },
+        {
+          "w": "A",
+          "s": 4.85,
+          "e": 5.01
+        },
+        {
+          "w": "mortar",
+          "s": 5.13,
+          "e": 5.33
+        },
+        {
+          "w": "fires",
+          "s": 5.41,
+          "e": 5.73
+        },
+        {
+          "w": "the",
+          "s": 5.81,
+          "e": 5.97
+        },
+        {
+          "w": "instant",
+          "s": 6.05,
+          "e": 6.45
+        },
+        {
+          "w": "the",
+          "s": 6.49,
+          "e": 6.57
+        },
+        {
+          "w": "round",
+          "s": 6.61,
+          "e": 6.77
+        },
+        {
+          "w": "hits",
+          "s": 6.85,
+          "e": 7.01
+        },
+        {
+          "w": "the",
+          "s": 7.09,
+          "e": 7.17
+        },
+        {
+          "w": "pin.",
+          "s": 7.33,
+          "e": 7.73
+        }
+      ]
+    },
+    {
+      "text": "Downrange, the rounds landed in puffs of smoke across the impact area.",
+      "start": 8.05,
+      "end": 12.29,
+      "words": [
+        {
+          "w": "Downrange,",
+          "s": 8.05,
+          "e": 8.93
+        },
+        {
+          "w": "the",
+          "s": 8.97,
+          "e": 9.05
+        },
+        {
+          "w": "rounds",
+          "s": 9.09,
+          "e": 9.41
+        },
+        {
+          "w": "landed",
+          "s": 9.49,
+          "e": 9.73
+        },
+        {
+          "w": "in",
+          "s": 9.81,
+          "e": 9.97
+        },
+        {
+          "w": "puffs",
+          "s": 10.01,
+          "e": 10.29
+        },
+        {
+          "w": "of",
+          "s": 10.37,
+          "e": 10.45
+        },
+        {
+          "w": "smoke",
+          "s": 10.53,
+          "e": 10.77
+        },
+        {
+          "w": "across",
+          "s": 10.93,
+          "e": 11.17
+        },
+        {
+          "w": "the",
+          "s": 11.21,
+          "e": 11.29
+        },
+        {
+          "w": "impact",
+          "s": 11.33,
+          "e": 11.65
+        },
+        {
+          "w": "area.",
+          "s": 11.73,
+          "e": 12.29
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 12.5
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.01
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.21
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.1
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.7
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.21
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20270101-07/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders-2/ccf-20270101-07-r1.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20270101-07/ccf-20270101-07.mp4"
+}
