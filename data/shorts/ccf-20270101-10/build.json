@@ -1,7 +1,678 @@
 {
   "short_id": "ccf-20270101-10",
-  "revision": 1,
-  "status": "error",
-  "built_at": "2027-01-02T01:15:50Z",
-  "error": "line 1: shots are 2.8, 2.1s even after extending, but the line needs 6.0s; give that line longer or more shots"
+  "revision": 2,
+  "status": "ok",
+  "built_at": "2027-01-02T02:24:17Z",
+  "duration": 38.73,
+  "source_resolution": "1920x1080",
+  "voice": "elevenlabs",
+  "style": {
+    "name": "pop-v2",
+    "hook_card": "27 rescued sea turtles",
+    "cold_open": null,
+    "push_ins": 2,
+    "impacts": [
+      {
+        "t": 1.0,
+        "x": 0.5,
+        "y": 0.45,
+        "r": 0.14,
+        "label": null
+      }
+    ],
+    "sfx": [
+      [
+        "whoosh",
+        1.93
+      ],
+      [
+        "whoosh",
+        3.87
+      ],
+      [
+        "whoosh",
+        5.8
+      ],
+      [
+        "whoosh",
+        8.87
+      ],
+      [
+        "whoosh",
+        11.93
+      ],
+      [
+        "whoosh",
+        15.0
+      ],
+      [
+        "whoosh",
+        18.63
+      ],
+      [
+        "whoosh",
+        22.3
+      ],
+      [
+        "whoosh",
+        24.8
+      ],
+      [
+        "whoosh",
+        27.3
+      ],
+      [
+        "whoosh",
+        29.8
+      ],
+      [
+        "whoosh",
+        32.0
+      ],
+      [
+        "whoosh",
+        34.2
+      ],
+      [
+        "whoosh",
+        36.93
+      ],
+      [
+        "impact",
+        1.0
+      ]
+    ],
+    "loop_hold": true
+  },
+  "timeline": [
+    {
+      "text": "Twenty seven rescued sea turtles, going back to the open ocean.",
+      "start": 0.13,
+      "end": 5.29,
+      "words": [
+        {
+          "w": "Twenty",
+          "s": 0.13,
+          "e": 0.61
+        },
+        {
+          "w": "seven",
+          "s": 0.85,
+          "e": 1.17
+        },
+        {
+          "w": "rescued",
+          "s": 1.33,
+          "e": 1.89
+        },
+        {
+          "w": "sea",
+          "s": 1.97,
+          "e": 2.13
+        },
+        {
+          "w": "turtles,",
+          "s": 2.21,
+          "e": 3.17
+        },
+        {
+          "w": "going",
+          "s": 3.25,
+          "e": 3.57
+        },
+        {
+          "w": "back",
+          "s": 3.65,
+          "e": 3.89
+        },
+        {
+          "w": "to",
+          "s": 3.97,
+          "e": 4.05
+        },
+        {
+          "w": "the",
+          "s": 4.09,
+          "e": 4.17
+        },
+        {
+          "w": "open",
+          "s": 4.29,
+          "e": 4.53
+        },
+        {
+          "w": "ocean.",
+          "s": 4.61,
+          "e": 5.29
+        }
+      ]
+    },
+    {
+      "text": "Atlantic Beach, North Carolina, January twenty seventeen. North Carolina Aquarium crews had rescued them after cold water shock.",
+      "start": 5.65,
+      "end": 14.29,
+      "words": [
+        {
+          "w": "Atlantic",
+          "s": 5.65,
+          "e": 6.13
+        },
+        {
+          "w": "Beach,",
+          "s": 6.21,
+          "e": 6.77
+        },
+        {
+          "w": "North",
+          "s": 6.85,
+          "e": 7.01
+        },
+        {
+          "w": "Carolina,",
+          "s": 7.09,
+          "e": 7.97
+        },
+        {
+          "w": "January",
+          "s": 8.05,
+          "e": 8.53
+        },
+        {
+          "w": "twenty",
+          "s": 8.61,
+          "e": 8.85
+        },
+        {
+          "w": "seventeen.",
+          "s": 8.93,
+          "e": 9.81
+        },
+        {
+          "w": "North",
+          "s": 10.13,
+          "e": 10.29
+        },
+        {
+          "w": "Carolina",
+          "s": 10.37,
+          "e": 10.85
+        },
+        {
+          "w": "Aquarium",
+          "s": 10.93,
+          "e": 11.41
+        },
+        {
+          "w": "crews",
+          "s": 11.49,
+          "e": 11.81
+        },
+        {
+          "w": "had",
+          "s": 11.89,
+          "e": 12.05
+        },
+        {
+          "w": "rescued",
+          "s": 12.13,
+          "e": 12.45
+        },
+        {
+          "w": "them",
+          "s": 12.53,
+          "e": 12.69
+        },
+        {
+          "w": "after",
+          "s": 12.77,
+          "e": 13.01
+        },
+        {
+          "w": "cold",
+          "s": 13.09,
+          "e": 13.25
+        },
+        {
+          "w": "water",
+          "s": 13.33,
+          "e": 13.57
+        },
+        {
+          "w": "shock.",
+          "s": 13.65,
+          "e": 14.29
+        }
+      ]
+    },
+    {
+      "text": "Sea turtles cannot make their own body heat. When the water turns too cold, they go limp and float, helpless.",
+      "start": 14.61,
+      "end": 21.53,
+      "words": [
+        {
+          "w": "Sea",
+          "s": 14.61,
+          "e": 14.77
+        },
+        {
+          "w": "turtles",
+          "s": 14.85,
+          "e": 15.17
+        },
+        {
+          "w": "cannot",
+          "s": 15.25,
+          "e": 15.65
+        },
+        {
+          "w": "make",
+          "s": 15.73,
+          "e": 15.81
+        },
+        {
+          "w": "their",
+          "s": 15.89,
+          "e": 15.97
+        },
+        {
+          "w": "own",
+          "s": 16.05,
+          "e": 16.13
+        },
+        {
+          "w": "body",
+          "s": 16.21,
+          "e": 16.45
+        },
+        {
+          "w": "heat.",
+          "s": 16.57,
+          "e": 16.77
+        },
+        {
+          "w": "When",
+          "s": 17.17,
+          "e": 17.25
+        },
+        {
+          "w": "the",
+          "s": 17.33,
+          "e": 17.41
+        },
+        {
+          "w": "water",
+          "s": 17.53,
+          "e": 17.65
+        },
+        {
+          "w": "turns",
+          "s": 17.73,
+          "e": 18.05
+        },
+        {
+          "w": "too",
+          "s": 18.13,
+          "e": 18.21
+        },
+        {
+          "w": "cold,",
+          "s": 18.29,
+          "e": 18.93
+        },
+        {
+          "w": "they",
+          "s": 19.01,
+          "e": 19.09
+        },
+        {
+          "w": "go",
+          "s": 19.17,
+          "e": 19.25
+        },
+        {
+          "w": "limp",
+          "s": 19.33,
+          "e": 19.65
+        },
+        {
+          "w": "and",
+          "s": 19.73,
+          "e": 19.89
+        },
+        {
+          "w": "float,",
+          "s": 19.97,
+          "e": 20.69
+        },
+        {
+          "w": "helpless.",
+          "s": 20.81,
+          "e": 21.53
+        }
+      ]
+    },
+    {
+      "text": "The crew of Coast Guard Cutter Cushing loaded them aboard and headed out to the Gulf Stream, a current of warm ocean water.",
+      "start": 21.81,
+      "end": 28.81,
+      "words": [
+        {
+          "w": "The",
+          "s": 21.81,
+          "e": 21.97
+        },
+        {
+          "w": "crew",
+          "s": 22.09,
+          "e": 22.21
+        },
+        {
+          "w": "of",
+          "s": 22.25,
+          "e": 22.33
+        },
+        {
+          "w": "Coast",
+          "s": 22.45,
+          "e": 22.69
+        },
+        {
+          "w": "Guard",
+          "s": 22.77,
+          "e": 22.93
+        },
+        {
+          "w": "Cutter",
+          "s": 23.01,
+          "e": 23.25
+        },
+        {
+          "w": "Cushing",
+          "s": 23.33,
+          "e": 23.81
+        },
+        {
+          "w": "loaded",
+          "s": 23.97,
+          "e": 24.21
+        },
+        {
+          "w": "them",
+          "s": 24.29,
+          "e": 24.37
+        },
+        {
+          "w": "aboard",
+          "s": 24.45,
+          "e": 24.85
+        },
+        {
+          "w": "and",
+          "s": 25.09,
+          "e": 25.17
+        },
+        {
+          "w": "headed",
+          "s": 25.25,
+          "e": 25.49
+        },
+        {
+          "w": "out",
+          "s": 25.57,
+          "e": 25.65
+        },
+        {
+          "w": "to",
+          "s": 25.73,
+          "e": 25.81
+        },
+        {
+          "w": "the",
+          "s": 25.85,
+          "e": 25.93
+        },
+        {
+          "w": "Gulf",
+          "s": 25.97,
+          "e": 26.13
+        },
+        {
+          "w": "Stream,",
+          "s": 26.21,
+          "e": 26.93
+        },
+        {
+          "w": "a",
+          "s": 27.01,
+          "e": 27.09
+        },
+        {
+          "w": "current",
+          "s": 27.17,
+          "e": 27.49
+        },
+        {
+          "w": "of",
+          "s": 27.53,
+          "e": 27.61
+        },
+        {
+          "w": "warm",
+          "s": 27.73,
+          "e": 27.89
+        },
+        {
+          "w": "ocean",
+          "s": 27.97,
+          "e": 28.21
+        },
+        {
+          "w": "water.",
+          "s": 28.29,
+          "e": 28.81
+        }
+      ]
+    },
+    {
+      "text": "Then the kids on board lowered them over the side, one by one.",
+      "start": 29.17,
+      "end": 33.05,
+      "words": [
+        {
+          "w": "Then",
+          "s": 29.17,
+          "e": 29.33
+        },
+        {
+          "w": "the",
+          "s": 29.37,
+          "e": 29.45
+        },
+        {
+          "w": "kids",
+          "s": 29.49,
+          "e": 29.73
+        },
+        {
+          "w": "on",
+          "s": 29.81,
+          "e": 29.89
+        },
+        {
+          "w": "board",
+          "s": 29.97,
+          "e": 30.21
+        },
+        {
+          "w": "lowered",
+          "s": 30.37,
+          "e": 30.61
+        },
+        {
+          "w": "them",
+          "s": 30.69,
+          "e": 30.77
+        },
+        {
+          "w": "over",
+          "s": 30.85,
+          "e": 31.01
+        },
+        {
+          "w": "the",
+          "s": 31.09,
+          "e": 31.17
+        },
+        {
+          "w": "side,",
+          "s": 31.37,
+          "e": 31.89
+        },
+        {
+          "w": "one",
+          "s": 31.97,
+          "e": 32.13
+        },
+        {
+          "w": "by",
+          "s": 32.21,
+          "e": 32.45
+        },
+        {
+          "w": "one.",
+          "s": 32.53,
+          "e": 33.05
+        }
+      ]
+    },
+    {
+      "text": "All twenty seven turtles slipped back into the warm Gulf Stream waters off North Carolina.",
+      "start": 33.41,
+      "end": 38.53,
+      "words": [
+        {
+          "w": "All",
+          "s": 33.41,
+          "e": 33.57
+        },
+        {
+          "w": "twenty",
+          "s": 33.73,
+          "e": 33.97
+        },
+        {
+          "w": "seven",
+          "s": 34.037,
+          "e": 34.37
+        },
+        {
+          "w": "turtles",
+          "s": 34.45,
+          "e": 34.85
+        },
+        {
+          "w": "slipped",
+          "s": 34.93,
+          "e": 35.25
+        },
+        {
+          "w": "back",
+          "s": 35.37,
+          "e": 35.49
+        },
+        {
+          "w": "into",
+          "s": 35.61,
+          "e": 35.73
+        },
+        {
+          "w": "the",
+          "s": 35.81,
+          "e": 35.89
+        },
+        {
+          "w": "warm",
+          "s": 35.97,
+          "e": 36.21
+        },
+        {
+          "w": "Gulf",
+          "s": 36.29,
+          "e": 36.45
+        },
+        {
+          "w": "Stream",
+          "s": 36.53,
+          "e": 36.77
+        },
+        {
+          "w": "waters",
+          "s": 36.85,
+          "e": 37.25
+        },
+        {
+          "w": "off",
+          "s": 37.33,
+          "e": 37.49
+        },
+        {
+          "w": "North",
+          "s": 37.57,
+          "e": 37.73
+        },
+        {
+          "w": "Carolina.",
+          "s": 37.81,
+          "e": 38.53
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "resolution": {
+      "ok": true,
+      "value": "1080x1920"
+    },
+    "duration": {
+      "ok": true,
+      "value": 38.73
+    },
+    "av_sync": {
+      "ok": true,
+      "value": 0.003
+    },
+    "fits_narration": {
+      "ok": true,
+      "value": 0.2
+    },
+    "loudness": {
+      "ok": true,
+      "value": -14.0
+    },
+    "true_peak": {
+      "ok": true,
+      "value": -1.7
+    },
+    "dead_air": {
+      "ok": true,
+      "value": []
+    },
+    "starts_talking": {
+      "ok": true,
+      "value": 0.13
+    },
+    "black_frames": {
+      "ok": true,
+      "value": []
+    },
+    "frozen_frames": {
+      "ok": true,
+      "warn": false,
+      "value": []
+    }
+  },
+  "failed_checks": [],
+  "render_sheet": "data/shorts/ccf-20270101-10/render_sheet.jpg",
+  "asset_url": "https://github.com/charlesheathpro/close-call-files/releases/download/renders-2/ccf-20270101-10-r2.mp4",
+  "local_path": "/home/runner/work/_temp/ccf/ccf-20270101-10/ccf-20270101-10.mp4"
 }
