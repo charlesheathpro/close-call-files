@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T06:15:00Z",
+ "at": "2027-01-02T10:20:00Z",
  "healthy": true,
  "numbers": {
   "passed": 197,
@@ -7,7 +7,11 @@
   "needs_build": 0,
   "build_failed": 0,
   "scheduled_next_48h": 36,
-  "scheduled_by_day_mt": {"2027-01-01": 18, "2027-01-02": 18, "2027-01-03": 18}
+  "scheduled_by_day_mt": {
+   "2027-01-01": 18,
+   "2027-01-02": 18,
+   "2027-01-03": 18
+  }
  },
- "notes": "Healthy. Upload run in progress (started 01:35 UTC, last commit 02:43). Harvest 2027-01-01 found 0 new candidates (DVIDS blocked) but 197 passed covers about 11 days at 18/day. Nothing needed QA."
+ "notes": "Healthy. Upload run landed 08:27 UTC (slots full, 197 waiting). Harvest 2027-01-02 landed 08:49 with 0 new candidates (DVIDS still blocked); stats landed. No build errors, no auth or upload_error alerts in 24h."
 }
