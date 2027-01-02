@@ -1,47 +1,42 @@
-# Playbook (computed 2027-01-01T16:00:18Z from 596 Shorts older than 48 hours)
+# Playbook (computed 2027-01-02T03:40:16Z from 606 Shorts older than 48 hours)
 
 Written every night by pipeline/learn.py from the channel's own numbers. Positive effect means Shorts with that feature beat the channel average (score mixes views, average percent watched and subscribers per 1,000 views).
 
 ## Do more of
-- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.6, 1 Shorts)
-- story: recon marines free fall from an open cargo ramp over the ocean with their rubber boats, canopies, then race off in the boats (+0.54, 1 Shorts)
-- story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.5, 1 Shorts)
+- story: three fishermen in a life raft in heavy seas after their boat capsized, cutter crew throws a line (+0.59, 1 Shorts)
+- story: recon marines free fall from an open cargo ramp over the ocean with their rubber boats, canopies, then race off in the boats (+0.53, 1 Shorts)
 - story: first ever military jet landing on a u.s. public highway, cockpit camera (+0.5, 1 Shorts)
-- story: helmet cam chase of a low-profile smuggling boat, boarder steps across, cocaine bales in the hold (+0.46, 1 Shorts)
-- story: helicopter follows a suspected drug boat carving circles at sea (+0.45, 1 Shorts)
+- story: drug smuggling go-fast boat chased at full speed by a coast guard aircraft, record seizure (+0.49, 1 Shorts)
+- story: helmet cam chase of a low-profile smuggling boat, boarder steps across, cocaine bales in the hold (+0.45, 1 Shorts)
+- story: helicopter follows a suspected drug boat carving circles at sea (+0.44, 1 Shorts)
 - story: green berets and polish paratroopers jump from a c-130, side door static line and ramp free fall, helmet cameras (+0.43, 1 Shorts)
 - story: armored amphibious vehicles drive off a ship's stern gate into the sea and swim back aboard (+0.42, 1 Shorts)
 
 ## Do less of
-- story: fishing boat on fire far offshore, crew in a life raft, helicopter hoists all five (-0.77, 1 Shorts)
-- story: uncrewed module docks to the space station, then its thrusters fire unplanned and push the station out of orientation (-0.52, 1 Shorts)
-- story: fishing boat engulfed in flames far offshore, filmed by a coast guard plane, good samaritan boats rescue the crew (-0.46, 1 Shorts)
-- story: helicopter two-wheel landing on a mountain ridge to pick up a stranded hiker (-0.45, 1 Shorts)
-- story: dog hoist from sinking boat (-0.45, 1 Shorts)
-- story: 28 survivors adrift in life rafts after a fishing boat fire, plane circles, tanker picks them up (-0.45, 1 Shorts)
-- story: space shuttle released from the back of a 747 for an unpowered glide test, historic film (-0.43, 1 Shorts)
-- story: warship fire at the pier, firefighters at the hatch, helicopter bucket drops, four days to put it out (-0.42, 1 Shorts)
+- story: solo transatlantic sailor's boat sinks after hitting a submerged object, raft, beacon, helicopter hoist seen from above (-0.72, 1 Shorts)
+- story: runaway boat circling with no one aboard, cutter small boat catches it, man found in the water (-0.69, 1 Shorts)
+- story: fishing boat on fire far offshore, crew in a life raft, helicopter hoists all five (-0.59, 1 Shorts)
+- story: solo ocean rower capsized repeatedly 52 miles out, basket hoist from rowboat (-0.47, 1 Shorts)
+- story: booster camera rides the rocket back down to its landing pad after a crew launch (-0.44, 1 Shorts)
+- story: dog hoist from sinking boat (-0.43, 1 Shorts)
+- story: typhoon flood: hoist camera over a flooded alaska village, basket hoists, cabin fills with survivors (-0.42, 1 Shorts)
+- story: space shuttle released from the back of a 747 for an unpowered glide test, historic film (-0.41, 1 Shorts)
 
 ## Best Shorts
 - Raft in heavy seas, 40 miles out: 174742 views, 102% watched
-- Recon Marines free fall into the sea: 84583 views, 99% watched
-- Go-fast boat chased with 20,000 lb of drugs: 117901 views, 84% watched
-- A-10 lands on a Michigan highway: 39648 views, 107% watched
+- Recon Marines free fall into the sea: 84584 views, 99% watched
+- A-10 lands on a Michigan highway: 39649 views, 107% watched
+- Go-fast boat chased with 20,000 lb of drugs: 117904 views, 84% watched
 - Helmet cam chase of a low profile boat: 78515 views, 86% watched
 
 ## Weakest Shorts
-- Dog hoisted from a sinking catamaran: 14 views, 67% watched
-- Black Hawk perched on a mountain ridge: 324 views, 0% watched
-- Fishing boat burning 65 miles out: 301 views, 0% watched
-- Docked, then its thrusters fired: 164 views, 0% watched
-- Fishing boat ablaze 85 miles out: 4 views, 17% watched
+- Rocket filmed its own landing: 14 views, 65% watched
+- Solo rower flipped 52 miles out: 16 views, 57% watched
+- Fishing boat ablaze 85 miles out: 5 views, 50% watched
+- Boat circling with no one aboard: 6 views, 26% watched
+- Sailboat sank 90 miles off New Jersey: 7 views, 17% watched
 
 ## QA rejections this week (do not repeat these)
-- ccf-20261229-02: Only three short firing shots; 28 to 38 s is close-ups of a static ammo belt and the source has nothing more dramatic to swap in. No visible danger, below the viral bar, dropped.
-- ccf-20261230-07: Clean edit of a routine vertical replenishment: steady hover, nets lowered, crew clears the loads. No danger, human hook or turn on screen beyond choppy water, and 'deck barely wider than the helicopter' is unsourced.
-- ccf-20261230-08: The eruption the hook promises is on screen only briefly at 31 to 33 s; most of the Short is slow static loops reused across lines, the full-disk fit shots are small with black bars, and burned-in wavelength labels (171A, 304A) show cut off at the frame edge.
-- ccf-20261230-09: Strong first 15 s of the lancha in spray, then about 12 s of a tiny boat on open water; same story, place and agency as ccf-20261230-15 (stronger footage) and ccf-20261202-05 already waiting, so it adds nothing to the queue.
-- ccf-20261230-16: Training drill on the Wando River with mock runaway and instructor boats filmed small from high above; no visible danger and the boats are specks in most frames. Fails the viral bar.
 - ccf-20261230-17: Same SpaceX In-Flight Abort story already on the channel as ccf-20261121-15 ('Rocket broke apart, capsule escaped'), with the same fireball hook. A repeat cannot be fixed by a re-cut.
 - ccf-20261230-18: The pad abort leap never shows: the opener and most shots are a pale, distant capsule against haze, the 'engines fired in unison' line plays over a single-engine ground test, and this same event was dropped on Nov 22 (ccf-20261122-01) for the same weak footage.
 - ccf-20261230-19: Story is real but the source is soft, interlaced SD aerial video throughout, the 19 to 23 s shots carry a letterbox artifact, and the danger reads only as thin pump streams. Too blurry to stop a scroll; no swap fixes the source.
@@ -52,3 +47,11 @@ Written every night by pipeline/learn.py from the channel's own numbers. Positiv
 - ccf-20261231-27: About 8 of 33 seconds is a screen of launch dust and the road launch shot is reused three times; the intercept is never on screen, and it is the fourth Patriot launch Short in two weeks.
 - ccf-20261231-28: Opens on empty cloud, jumpers are only specks, no one is seen leaving the ramp; third Recon Marine jump Short since Dec 17.
 - ccf-20261231-29: Thirty seconds of the same churning whitewater and the same hook as ccf-20261219-22 (dam release, flow per second), which is passed and waiting.
+- ccf-20270101-05: Clean C-17 and HIMARS footage, but it is a routine unload with no danger, human hook or turn, so it fails the viral bar. Edit also reuses the overhead C-17 shot cropped to empty tarmac, and the apron is called a runway.
+- ccf-20270101-07: Only about 11 seconds of distinct action in the source (two load-and-duck takes plus a static downrange smoke shot); the build is 12.7s, under the 20s minimum, and repeats shots. Cannot be lengthened without padding.
+- ccf-20270101-08: Outcome line claims an ambulance was waiting, which neither the release nor the transcript says; footage is rain-smeared with a 6 second static porch shot, and the release describes a medical emergency evacuation, so the resolution cannot be honestly shown.
+- ccf-20270101-11: Staged crash site salvage: Marines cutting and hauling an old airframe with no danger, human hook or extreme moment on screen. Fails the viral bar.
+- ccf-20270101-12: HIMARS launches are saturated (8 uploaded, 3 passed waiting) and this edit is mostly one wide fit-layout shot reused across the cold open, line 3 and the ending, plus an empty hillside road and dust-only shots under the launch lines.
+
+## Changed tonight
+- query weights for 202 searches
