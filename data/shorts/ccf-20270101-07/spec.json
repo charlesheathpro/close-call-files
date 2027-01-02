@@ -87,5 +87,7 @@
         "crop_x": 0.4
       }
     ]
-  ]
+  ],
+  "status": "dropped",
+  "drop_reason": "QA 2027-01-02: Only about 11 seconds of distinct action in the source (two load-and-duck takes plus a static downrange smoke shot); the build is 12.7s, under the 20s minimum, and repeats shots. Cannot be lengthened without padding."
 }
