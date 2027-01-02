@@ -1,16 +1,13 @@
 {
- "at": "2027-01-02T02:20:12Z",
+ "at": "2027-01-02T06:15:00Z",
  "healthy": true,
  "numbers": {
-  "passed": 194,
-  "needs_qa": 7,
-  "build_failed": 1,
+  "passed": 197,
+  "needs_qa": 0,
+  "needs_build": 0,
+  "build_failed": 0,
   "scheduled_next_48h": 36,
-  "scheduled_by_day_mt": {
-   "2027-01-01": 18,
-   "2027-01-02": 18,
-   "2027-01-03": 17
-  }
+  "scheduled_by_day_mt": {"2027-01-01": 18, "2027-01-02": 18, "2027-01-03": 18}
  },
- "notes": "Healthy. Harvest 2027-01-01 found 0 new candidates with DVIDS blocked; 194 passed waiting covers ~10 days at 18/day. Fixed ccf-20270101-10 build failure (hook line needed a third shot)."
+ "notes": "Healthy. Upload run in progress (started 01:35 UTC, last commit 02:43). Harvest 2027-01-01 found 0 new candidates (DVIDS blocked) but 197 passed covers about 11 days at 18/day. Nothing needed QA."
 }
